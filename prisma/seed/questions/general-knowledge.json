@@ -1842,34 +1842,6 @@
 "xm": "Lima, termasuk ibu jari."
 },
 {
-"k": "gk-113",
-"t": "MC",
-"d": "N",
-"en": "What is the capital of South Korea?",
-"ms": "Apakah ibu negara Korea Selatan?",
-"o": [
-[
-"Tokyo",
-"Tokyo"
-],
-[
-"Beijing",
-"Beijing"
-],
-[
-"Seoul",
-"Seoul"
-],
-[
-"Busan",
-"Busan"
-]
-],
-"a": 2,
-"xe": "Seoul.",
-"xm": "Seoul."
-},
-{
 "k": "gk-114",
 "t": "MC",
 "d": "N",
@@ -2940,34 +2912,6 @@
 "xm": "Novel Tolstoy diterbitkan 1865–1869."
 },
 {
-"k": "gk-164",
-"t": "MC",
-"d": "X",
-"en": "What is the capital of Canada?",
-"ms": "Apakah ibu negara Kanada?",
-"o": [
-[
-"Vancouver",
-"Vancouver"
-],
-[
-"Montreal",
-"Montreal"
-],
-[
-"Ottawa",
-"Ottawa"
-],
-[
-"Toronto",
-"Toronto"
-]
-],
-"a": 2,
-"xe": "Ottawa.",
-"xm": "Ottawa."
-},
-{
 "k": "gk-165",
 "t": "MC",
 "d": "X",
@@ -3552,19 +3496,6 @@
 "xm": "Pi."
 },
 {
-"k": "gk-194",
-"t": "TX",
-"d": "X",
-"en": "What is the capital of Turkey?",
-"ms": "Apakah ibu negara Turkiye?",
-"a": "Ankara",
-"am": [
-"Ankara"
-],
-"xe": "Ankara.",
-"xm": "Ankara."
-},
-{
 "k": "gk-195",
 "t": "TX",
 "d": "X",
@@ -3683,6 +3614,34 @@
 "a": 52,
 "xe": "Four suits of 13.",
 "xm": "Empat sut 13 kad."
+},
+{
+"k": "gk-206",
+"t": "MC",
+"d": "N",
+"en": "Which is the largest continent by area?",
+"ms": "Benua manakah yang terbesar mengikut keluasan?",
+"o": [
+[
+"Asia",
+"Asia"
+],
+[
+"Africa",
+"Afrika"
+],
+[
+"Europe",
+"Eropah"
+],
+[
+"Australia",
+"Australia"
+]
+],
+"a": 0,
+"xe": "Asia covers about 30% of Earth's land.",
+"xm": "Asia meliputi kira-kira 30% daratan Bumi."
 }
 ]
 }
