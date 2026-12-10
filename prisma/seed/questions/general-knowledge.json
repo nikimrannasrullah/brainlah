@@ -1497,6 +1497,2192 @@
 "a": false,
 "xe": "Jupiter, Uranus and Neptune also have faint rings.",
 "xm": "Musytari, Uranus dan Neptun juga mempunyai gelang yang samar."
+},
+{
+"k": "gk-097",
+"t": "MC",
+"d": "E",
+"en": "How many days are in a week?",
+"ms": "Berapakah hari dalam seminggu?",
+"o": [
+[
+"7",
+"7"
+],
+[
+"5",
+"5"
+],
+[
+"6",
+"6"
+],
+[
+"8",
+"8"
+]
+],
+"a": 0,
+"xe": "Seven days.",
+"xm": "Tujuh hari."
+},
+{
+"k": "gk-098",
+"t": "MC",
+"d": "E",
+"en": "How many months are in a year?",
+"ms": "Berapakah bulan dalam setahun?",
+"o": [
+[
+"13",
+"13"
+],
+[
+"12",
+"12"
+],
+[
+"10",
+"10"
+],
+[
+"11",
+"11"
+]
+],
+"a": 1,
+"xe": "Twelve months.",
+"xm": "Dua belas bulan."
+},
+{
+"k": "gk-099",
+"t": "MC",
+"d": "E",
+"en": "What colour is the sky on a clear day?",
+"ms": "Apakah warna langit pada hari cerah?",
+"o": [
+[
+"Blue",
+"Biru"
+],
+[
+"Green",
+"Hijau"
+],
+[
+"Red",
+"Merah"
+],
+[
+"Yellow",
+"Kuning"
+]
+],
+"a": 0,
+"xe": "Sunlight scattering makes the sky blue.",
+"xm": "Penyerakan cahaya matahari menjadikan langit biru."
+},
+{
+"k": "gk-100",
+"t": "MC",
+"d": "E",
+"en": "What do we use to see?",
+"ms": "Apakah yang kita gunakan untuk melihat?",
+"o": [
+[
+"Hands",
+"Tangan"
+],
+[
+"Eyes",
+"Mata"
+],
+[
+"Ears",
+"Telinga"
+],
+[
+"Nose",
+"Hidung"
+]
+],
+"a": 1,
+"xe": "We see with our eyes.",
+"xm": "Kita melihat dengan mata."
+},
+{
+"k": "gk-101",
+"t": "MC",
+"d": "E",
+"en": "What colour do you get by mixing red and yellow paint?",
+"ms": "Apakah warna yang terhasil apabila mencampurkan cat merah dan kuning?",
+"o": [
+[
+"Purple",
+"Ungu"
+],
+[
+"Green",
+"Hijau"
+],
+[
+"Brown",
+"Coklat"
+],
+[
+"Orange",
+"Oren"
+]
+],
+"a": 3,
+"xe": "Red + yellow = orange.",
+"xm": "Merah + kuning = oren."
+},
+{
+"k": "gk-102",
+"t": "MC",
+"d": "E",
+"en": "Which season comes after winter?",
+"ms": "Musim manakah selepas musim sejuk?",
+"o": [
+[
+"Spring",
+"Musim bunga"
+],
+[
+"Summer",
+"Musim panas"
+],
+[
+"Autumn",
+"Musim luruh"
+],
+[
+"Monsoon",
+"Musim tengkujuh"
+]
+],
+"a": 0,
+"xe": "Winter is followed by spring.",
+"xm": "Musim sejuk diikuti musim bunga."
+},
+{
+"k": "gk-103",
+"t": "MC",
+"d": "E",
+"en": "What is frozen water called?",
+"ms": "Apakah panggilan bagi air yang membeku?",
+"o": [
+[
+"Rain",
+"Hujan"
+],
+[
+"Fog",
+"Kabus"
+],
+[
+"Ice",
+"Ais"
+],
+[
+"Steam",
+"Wap"
+]
+],
+"a": 2,
+"xe": "Water freezes into ice.",
+"xm": "Air membeku menjadi ais."
+},
+{
+"k": "gk-104",
+"t": "MC",
+"d": "E",
+"en": "Which is the biggest: a day, a week or a month?",
+"ms": "Manakah paling lama: sehari, seminggu atau sebulan?",
+"o": [
+[
+"They are equal",
+"Sama"
+],
+[
+"A month",
+"Sebulan"
+],
+[
+"A day",
+"Sehari"
+],
+[
+"A week",
+"Seminggu"
+]
+],
+"a": 1,
+"xe": "A month is longest.",
+"xm": "Sebulan paling lama."
+},
+{
+"k": "gk-105",
+"t": "MC",
+"d": "E",
+"en": "How many sides does a square have?",
+"ms": "Berapakah sisi segi empat sama?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"6",
+"6"
+],
+[
+"4",
+"4"
+],
+[
+"3",
+"3"
+]
+],
+"a": 2,
+"xe": "A square has four equal sides.",
+"xm": "Segi empat sama mempunyai empat sisi sama panjang."
+},
+{
+"k": "gk-106",
+"t": "MC",
+"d": "E",
+"en": "Which planet do we live on?",
+"ms": "Kita tinggal di planet mana?",
+"o": [
+[
+"Jupiter",
+"Musytari"
+],
+[
+"Earth",
+"Bumi"
+],
+[
+"Mars",
+"Marikh"
+],
+[
+"Venus",
+"Zuhrah"
+]
+],
+"a": 1,
+"xe": "We live on Earth.",
+"xm": "Kita tinggal di Bumi."
+},
+{
+"k": "gk-107",
+"t": "TF",
+"d": "E",
+"en": "The Sun is a star.",
+"ms": "Matahari ialah sebuah bintang.",
+"a": true,
+"xe": "The Sun is our nearest star.",
+"xm": "Matahari ialah bintang terdekat kita."
+},
+{
+"k": "gk-108",
+"t": "TF",
+"d": "E",
+"en": "Ice is hot.",
+"ms": "Ais panas.",
+"a": false,
+"xe": "Ice is frozen water and is cold.",
+"xm": "Ais ialah air beku dan sejuk."
+},
+{
+"k": "gk-109",
+"t": "TF",
+"d": "E",
+"en": "There are 24 hours in a day.",
+"ms": "Terdapat 24 jam dalam sehari.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "gk-110",
+"t": "TF",
+"d": "E",
+"en": "A triangle has four sides.",
+"ms": "Segi tiga mempunyai empat sisi.",
+"a": false,
+"xe": "A triangle has three sides.",
+"xm": "Segi tiga mempunyai tiga sisi."
+},
+{
+"k": "gk-111",
+"t": "TX",
+"d": "E",
+"en": "What colour are most leaves in summer?",
+"ms": "Apakah warna kebanyakan daun pada musim panas?",
+"a": "Green",
+"am": [
+"Hijau"
+],
+"xe": "Green, because of chlorophyll.",
+"xm": "Hijau, kerana klorofil."
+},
+{
+"k": "gk-112",
+"t": "NUM",
+"d": "E",
+"en": "How many fingers are on one hand?",
+"ms": "Berapakah jari pada sebelah tangan?",
+"a": 5,
+"xe": "Five, including the thumb.",
+"xm": "Lima, termasuk ibu jari."
+},
+{
+"k": "gk-113",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of South Korea?",
+"ms": "Apakah ibu negara Korea Selatan?",
+"o": [
+[
+"Tokyo",
+"Tokyo"
+],
+[
+"Beijing",
+"Beijing"
+],
+[
+"Seoul",
+"Seoul"
+],
+[
+"Busan",
+"Busan"
+]
+],
+"a": 2,
+"xe": "Seoul.",
+"xm": "Seoul."
+},
+{
+"k": "gk-114",
+"t": "MC",
+"d": "N",
+"en": "What is the hardest natural material used in jewellery?",
+"ms": "Apakah bahan semula jadi paling keras yang digunakan dalam barang kemas?",
+"o": [
+[
+"Gold",
+"Emas"
+],
+[
+"Diamond",
+"Berlian"
+],
+[
+"Ruby",
+"Delima"
+],
+[
+"Pearl",
+"Mutiara"
+]
+],
+"a": 1,
+"xe": "Diamond scores 10 on the Mohs scale.",
+"xm": "Berlian mencatat 10 pada skala Mohs."
+},
+{
+"k": "gk-115",
+"t": "TF",
+"d": "N",
+"en": "A century is 100 years.",
+"ms": "Satu abad ialah 100 tahun.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "gk-116",
+"t": "MC",
+"d": "H",
+"en": "Which organ in the human body produces insulin?",
+"ms": "Organ manakah dalam badan manusia menghasilkan insulin?",
+"o": [
+[
+"Pancreas",
+"Pankreas"
+],
+[
+"Liver",
+"Hati"
+],
+[
+"Kidney",
+"Buah pinggang"
+],
+[
+"Stomach",
+"Perut"
+]
+],
+"a": 0,
+"xe": "The pancreas produces insulin.",
+"xm": "Pankreas menghasilkan insulin."
+},
+{
+"k": "gk-117",
+"t": "MC",
+"d": "H",
+"en": "Which famous scientist developed the theory of evolution by natural selection?",
+"ms": "Saintis terkenal manakah membangunkan teori evolusi melalui pemilihan semula jadi?",
+"o": [
+[
+"Albert Einstein",
+"Albert Einstein"
+],
+[
+"Galileo Galilei",
+"Galileo Galilei"
+],
+[
+"Charles Darwin",
+"Charles Darwin"
+],
+[
+"Isaac Newton",
+"Isaac Newton"
+]
+],
+"a": 2,
+"xe": "Darwin published 'On the Origin of Species' in 1859.",
+"xm": "Darwin menerbitkan 'On the Origin of Species' pada 1859."
+},
+{
+"k": "gk-118",
+"t": "MC",
+"d": "H",
+"en": "What is the largest organ inside the human body?",
+"ms": "Apakah organ dalaman terbesar dalam badan manusia?",
+"o": [
+[
+"Brain",
+"Otak"
+],
+[
+"Lungs",
+"Paru-paru"
+],
+[
+"Liver",
+"Hati"
+],
+[
+"Heart",
+"Jantung"
+]
+],
+"a": 2,
+"xe": "The liver is the largest internal organ.",
+"xm": "Hati ialah organ dalaman terbesar."
+},
+{
+"k": "gk-119",
+"t": "MC",
+"d": "H",
+"en": "How many players are on a standard chess board at the start of a game?",
+"ms": "Berapakah pemain dalam satu permainan catur biasa?",
+"o": [
+[
+"16",
+"16"
+],
+[
+"2",
+"2"
+],
+[
+"1",
+"1"
+],
+[
+"4",
+"4"
+]
+],
+"a": 1,
+"xe": "Chess is a two-player game.",
+"xm": "Catur dimainkan oleh dua pemain."
+},
+{
+"k": "gk-120",
+"t": "MC",
+"d": "H",
+"en": "Which ocean is the deepest?",
+"ms": "Lautan manakah yang paling dalam?",
+"o": [
+[
+"Pacific",
+"Pasifik"
+],
+[
+"Atlantic",
+"Atlantik"
+],
+[
+"Indian",
+"Hindi"
+],
+[
+"Arctic",
+"Artik"
+]
+],
+"a": 0,
+"xe": "The Mariana Trench is in the Pacific.",
+"xm": "Palung Mariana terletak di Pasifik."
+},
+{
+"k": "gk-121",
+"t": "MC",
+"d": "H",
+"en": "Who wrote 'Hamlet'?",
+"ms": "Siapakah penulis 'Hamlet'?",
+"o": [
+[
+"Charles Dickens",
+"Charles Dickens"
+],
+[
+"Leo Tolstoy",
+"Leo Tolstoy"
+],
+[
+"Homer",
+"Homer"
+],
+[
+"William Shakespeare",
+"William Shakespeare"
+]
+],
+"a": 3,
+"xe": "Shakespeare wrote Hamlet around 1600.",
+"xm": "Shakespeare menulis Hamlet sekitar 1600."
+},
+{
+"k": "gk-122",
+"t": "MC",
+"d": "H",
+"en": "What is the currency of India?",
+"ms": "Apakah mata wang India?",
+"o": [
+[
+"Rupee",
+"Rupee"
+],
+[
+"Rupiah",
+"Rupiah"
+],
+[
+"Taka",
+"Taka"
+],
+[
+"Ringgit",
+"Ringgit"
+]
+],
+"a": 0,
+"xe": "The Indian rupee.",
+"xm": "Rupee India."
+},
+{
+"k": "gk-123",
+"t": "MC",
+"d": "H",
+"en": "What is the currency of China?",
+"ms": "Apakah mata wang China?",
+"o": [
+[
+"Yuan (renminbi)",
+"Yuan (renminbi)"
+],
+[
+"Yen",
+"Yen"
+],
+[
+"Won",
+"Won"
+],
+[
+"Dong",
+"Dong"
+]
+],
+"a": 0,
+"xe": "The renminbi, whose unit is the yuan.",
+"xm": "Renminbi, unitnya yuan."
+},
+{
+"k": "gk-124",
+"t": "MC",
+"d": "H",
+"en": "What is the currency of South Korea?",
+"ms": "Apakah mata wang Korea Selatan?",
+"o": [
+[
+"Yen",
+"Yen"
+],
+[
+"Yuan",
+"Yuan"
+],
+[
+"Peso",
+"Peso"
+],
+[
+"Won",
+"Won"
+]
+],
+"a": 3,
+"xe": "The South Korean won.",
+"xm": "Won Korea Selatan."
+},
+{
+"k": "gk-125",
+"t": "MC",
+"d": "H",
+"en": "What is the currency of the Philippines?",
+"ms": "Apakah mata wang Filipina?",
+"o": [
+[
+"Dollar",
+"Dolar"
+],
+[
+"Peso",
+"Peso"
+],
+[
+"Baht",
+"Baht"
+],
+[
+"Rupiah",
+"Rupiah"
+]
+],
+"a": 1,
+"xe": "The Philippine peso.",
+"xm": "Peso Filipina."
+},
+{
+"k": "gk-126",
+"t": "MC",
+"d": "H",
+"en": "Which gas do humans breathe out that plants use?",
+"ms": "Gas manakah dihembus keluar manusia yang digunakan tumbuhan?",
+"o": [
+[
+"Carbon dioxide",
+"Karbon dioksida"
+],
+[
+"Oxygen",
+"Oksigen"
+],
+[
+"Nitrogen",
+"Nitrogen"
+],
+[
+"Helium",
+"Helium"
+]
+],
+"a": 0,
+"xe": "We exhale carbon dioxide.",
+"xm": "Kita menghembus karbon dioksida."
+},
+{
+"k": "gk-127",
+"t": "MC",
+"d": "H",
+"en": "Which language is spoken in Argentina?",
+"ms": "Bahasa apakah dituturkan di Argentina?",
+"o": [
+[
+"Italian",
+"Itali"
+],
+[
+"Spanish",
+"Sepanyol"
+],
+[
+"Portuguese",
+"Portugis"
+],
+[
+"English",
+"Inggeris"
+]
+],
+"a": 1,
+"xe": "Argentina's official language is Spanish.",
+"xm": "Bahasa rasmi Argentina ialah Sepanyol."
+},
+{
+"k": "gk-128",
+"t": "MC",
+"d": "H",
+"en": "Which planet is known as the Morning Star or Evening Star?",
+"ms": "Planet manakah dikenali sebagai Bintang Kejora?",
+"o": [
+[
+"Mercury",
+"Utarid"
+],
+[
+"Venus",
+"Zuhrah"
+],
+[
+"Mars",
+"Marikh"
+],
+[
+"Jupiter",
+"Musytari"
+]
+],
+"a": 1,
+"xe": "Venus is very bright near sunrise or sunset.",
+"xm": "Zuhrah sangat terang ketika matahari terbit atau terbenam."
+},
+{
+"k": "gk-129",
+"t": "MC",
+"d": "H",
+"en": "What is the longest bone in the human body?",
+"ms": "Apakah tulang paling panjang dalam badan manusia?",
+"o": [
+[
+"Tibia",
+"Tibia"
+],
+[
+"Humerus",
+"Humerus"
+],
+[
+"Spine",
+"Tulang belakang"
+],
+[
+"Femur (thigh bone)",
+"Femur (tulang paha)"
+]
+],
+"a": 3,
+"xe": "The femur is the longest bone.",
+"xm": "Femur ialah tulang paling panjang."
+},
+{
+"k": "gk-130",
+"t": "MC",
+"d": "H",
+"en": "What is the smallest bone in the human body?",
+"ms": "Apakah tulang paling kecil dalam badan manusia?",
+"o": [
+[
+"Toe bone",
+"Tulang jari kaki"
+],
+[
+"Rib",
+"Tulang rusuk"
+],
+[
+"Stapes (in the ear)",
+"Stapes (dalam telinga)"
+],
+[
+"Finger bone",
+"Tulang jari"
+]
+],
+"a": 2,
+"xe": "The stapes in the middle ear is about 3 mm.",
+"xm": "Stapes dalam telinga tengah kira-kira 3 mm."
+},
+{
+"k": "gk-131",
+"t": "MC",
+"d": "H",
+"en": "In which country were the modern Olympic Games first held in 1896?",
+"ms": "Di negara manakah Sukan Olimpik moden pertama diadakan pada 1896?",
+"o": [
+[
+"United States",
+"Amerika Syarikat"
+],
+[
+"United Kingdom",
+"United Kingdom"
+],
+[
+"Greece",
+"Greece"
+],
+[
+"France",
+"Perancis"
+]
+],
+"a": 2,
+"xe": "Athens hosted the first modern Olympics.",
+"xm": "Athens menjadi tuan rumah Olimpik moden pertama."
+},
+{
+"k": "gk-132",
+"t": "MC",
+"d": "H",
+"en": "What does 'UN' stand for?",
+"ms": "Apakah maksud 'UN'?",
+"o": [
+[
+"United Nations",
+"Pertubuhan Bangsa-Bangsa Bersatu"
+],
+[
+"Universal Network",
+"Universal Network"
+],
+[
+"United Navy",
+"United Navy"
+],
+[
+"Union of Nations",
+"Union of Nations"
+]
+],
+"a": 0,
+"xe": "The United Nations was founded in 1945.",
+"xm": "PBB ditubuhkan pada 1945."
+},
+{
+"k": "gk-133",
+"t": "MC",
+"d": "H",
+"en": "Where is the headquarters of the United Nations?",
+"ms": "Di manakah ibu pejabat Pertubuhan Bangsa-Bangsa Bersatu?",
+"o": [
+[
+"London",
+"London"
+],
+[
+"Paris",
+"Paris"
+],
+[
+"New York",
+"New York"
+],
+[
+"Geneva",
+"Geneva"
+]
+],
+"a": 2,
+"xe": "The UN HQ is in New York City.",
+"xm": "Ibu pejabat PBB terletak di New York."
+},
+{
+"k": "gk-134",
+"t": "MC",
+"d": "H",
+"en": "Which metal is the main ingredient in steel?",
+"ms": "Logam manakah bahan utama dalam keluli?",
+"o": [
+[
+"Iron",
+"Besi"
+],
+[
+"Copper",
+"Kuprum"
+],
+[
+"Aluminium",
+"Aluminium"
+],
+[
+"Tin",
+"Timah"
+]
+],
+"a": 0,
+"xe": "Steel is iron with a little carbon.",
+"xm": "Keluli ialah besi dengan sedikit karbon."
+},
+{
+"k": "gk-135",
+"t": "MC",
+"d": "H",
+"en": "Which is the tallest building in the world (as of 2025)?",
+"ms": "Bangunan manakah paling tinggi di dunia (setakat 2025)?",
+"o": [
+[
+"Merdeka 118",
+"Merdeka 118"
+],
+[
+"Shanghai Tower",
+"Shanghai Tower"
+],
+[
+"Petronas Twin Towers",
+"Menara Berkembar Petronas"
+],
+[
+"Burj Khalifa",
+"Burj Khalifa"
+]
+],
+"a": 3,
+"xe": "Burj Khalifa in Dubai is about 828 m tall.",
+"xm": "Burj Khalifa di Dubai setinggi kira-kira 828 m."
+},
+{
+"k": "gk-136",
+"t": "MC",
+"d": "H",
+"en": "Which is the second-tallest building in the world, completed in Kuala Lumpur in 2023?",
+"ms": "Bangunan manakah kedua tertinggi di dunia, siap di Kuala Lumpur pada 2023?",
+"o": [
+[
+"Petronas Twin Towers",
+"Menara Berkembar Petronas"
+],
+[
+"KL Tower",
+"Menara KL"
+],
+[
+"The Exchange 106",
+"The Exchange 106"
+],
+[
+"Merdeka 118",
+"Merdeka 118"
+]
+],
+"a": 3,
+"xe": "Merdeka 118 is about 679 m tall.",
+"xm": "Merdeka 118 setinggi kira-kira 679 m."
+},
+{
+"k": "gk-137",
+"t": "TF",
+"d": "H",
+"en": "The Great Wall of China is longer than 10,000 km including all its branches.",
+"ms": "Tembok Besar China lebih panjang daripada 10,000 km termasuk semua cabangnya.",
+"a": true,
+"xe": "A 2012 survey measured all sections at about 21,000 km.",
+"xm": "Tinjauan 2012 mengukur semua bahagian kira-kira 21,000 km."
+},
+{
+"k": "gk-138",
+"t": "TF",
+"d": "H",
+"en": "Sound travels faster in water than in air.",
+"ms": "Bunyi bergerak lebih laju dalam air berbanding udara.",
+"a": true,
+"xe": "About 1,480 m/s in water versus 343 m/s in air.",
+"xm": "Kira-kira 1,480 m/s dalam air berbanding 343 m/s dalam udara."
+},
+{
+"k": "gk-139",
+"t": "TF",
+"d": "H",
+"en": "The human adult has 32 teeth including wisdom teeth.",
+"ms": "Manusia dewasa mempunyai 32 gigi termasuk gigi bongsu.",
+"a": true,
+"xe": "32 permanent teeth.",
+"xm": "32 gigi kekal."
+},
+{
+"k": "gk-140",
+"t": "TF",
+"d": "H",
+"en": "Mount Kilimanjaro is the highest mountain in Africa.",
+"ms": "Gunung Kilimanjaro ialah gunung tertinggi di Afrika.",
+"a": true,
+"xe": "It is about 5,895 m.",
+"xm": "Ia setinggi kira-kira 5,895 m."
+},
+{
+"k": "gk-141",
+"t": "TF",
+"d": "H",
+"en": "The Atlantic Ocean is saltier than the Pacific on average.",
+"ms": "Lautan Atlantik lebih masin daripada Pasifik secara purata.",
+"a": true,
+"xe": "The Atlantic has higher average salinity.",
+"xm": "Atlantik mempunyai kemasinan purata yang lebih tinggi."
+},
+{
+"k": "gk-142",
+"t": "TF",
+"d": "H",
+"en": "Blood in human veins is blue.",
+"ms": "Darah dalam vena manusia berwarna biru.",
+"a": false,
+"xe": "It is dark red; veins only look blue through skin.",
+"xm": "Ia merah gelap; vena hanya kelihatan biru melalui kulit."
+},
+{
+"k": "gk-143",
+"t": "TF",
+"d": "H",
+"en": "Bananas are berries in botany.",
+"ms": "Pisang ialah beri dari segi botani.",
+"a": true,
+"xe": "Botanically, bananas are berries; strawberries are not.",
+"xm": "Dari segi botani, pisang ialah beri; strawberi bukan."
+},
+{
+"k": "gk-144",
+"t": "TF",
+"d": "H",
+"en": "Diamonds and pencil 'lead' are both made of carbon.",
+"ms": "Berlian dan 'plumbum' pensel kedua-duanya diperbuat daripada karbon.",
+"a": true,
+"xe": "Pencil 'lead' is graphite, a form of carbon.",
+"xm": "'Plumbum' pensel ialah grafit, satu bentuk karbon."
+},
+{
+"k": "gk-145",
+"t": "TF",
+"d": "H",
+"en": "Pencil 'lead' contains the metal lead.",
+"ms": "'Plumbum' pensel mengandungi logam plumbum.",
+"a": false,
+"xe": "It is graphite mixed with clay.",
+"xm": "Ia grafit yang dicampur dengan tanah liat."
+},
+{
+"k": "gk-146",
+"t": "TX",
+"d": "H",
+"en": "What is the name of the imaginary line at 0° latitude?",
+"ms": "Apakah nama garisan khayalan pada latitud 0°?",
+"a": "Equator",
+"am": [
+"Khatulistiwa",
+"Garisan Khatulistiwa"
+],
+"xe": "The equator.",
+"xm": "Khatulistiwa."
+},
+{
+"k": "gk-147",
+"t": "TX",
+"d": "H",
+"en": "What is the largest planet in the Solar System?",
+"ms": "Apakah planet terbesar dalam Sistem Suria?",
+"a": "Jupiter",
+"am": [
+"Musytari",
+"Jupiter"
+],
+"xe": "Jupiter.",
+"xm": "Musytari."
+},
+{
+"k": "gk-148",
+"t": "TX",
+"d": "H",
+"en": "In which city is the Colosseum?",
+"ms": "Di bandar manakah terletaknya Colosseum?",
+"a": "Rome",
+"am": [
+"Rom",
+"Rome"
+],
+"xe": "Rome, Italy.",
+"xm": "Rom, Itali."
+},
+{
+"k": "gk-149",
+"t": "NUM",
+"d": "H",
+"en": "How many minutes are in a day?",
+"ms": "Berapakah minit dalam sehari?",
+"a": 1440,
+"xe": "24 × 60 = 1,440.",
+"xm": "24 × 60 = 1,440."
+},
+{
+"k": "gk-150",
+"t": "NUM",
+"d": "H",
+"en": "How many years are in a millennium?",
+"ms": "Berapakah tahun dalam satu alaf?",
+"a": 1000,
+"xe": "1,000 years.",
+"xm": "1,000 tahun."
+},
+{
+"k": "gk-151",
+"t": "NUM",
+"d": "H",
+"en": "How many players are on a volleyball team on court?",
+"ms": "Berapakah pemain bola tampar satu pasukan di gelanggang?",
+"a": 6,
+"xe": "Six per side.",
+"xm": "Enam setiap pasukan."
+},
+{
+"k": "gk-152",
+"t": "NUM",
+"d": "H",
+"en": "How many strings does a violin have?",
+"ms": "Berapakah tali pada biola?",
+"a": 4,
+"xe": "Four strings: G, D, A, E.",
+"xm": "Empat tali: G, D, A, E."
+},
+{
+"k": "gk-153",
+"t": "NUM",
+"d": "H",
+"en": "How many squares are on a standard chessboard?",
+"ms": "Berapakah petak pada papan catur standard?",
+"a": 64,
+"xe": "8 × 8.",
+"xm": "8 × 8."
+},
+{
+"k": "gk-154",
+"t": "NUM",
+"d": "H",
+"en": "How many degrees are in a right angle?",
+"ms": "Berapakah darjah dalam sudut tegak?",
+"a": 90,
+"xe": "90°.",
+"xm": "90°."
+},
+{
+"k": "gk-155",
+"t": "MC",
+"d": "X",
+"en": "What is the chemical symbol for potassium?",
+"ms": "Apakah simbol kimia bagi kalium?",
+"o": [
+[
+"P",
+"P"
+],
+[
+"Po",
+"Po"
+],
+[
+"Pt",
+"Pt"
+],
+[
+"K",
+"K"
+]
+],
+"a": 3,
+"xe": "K, from the Latin 'kalium'.",
+"xm": "K, daripada perkataan Latin 'kalium'."
+},
+{
+"k": "gk-156",
+"t": "MC",
+"d": "X",
+"en": "Who painted the ceiling of the Sistine Chapel?",
+"ms": "Siapakah yang melukis siling Kapel Sistine?",
+"o": [
+[
+"Raphael",
+"Raphael"
+],
+[
+"Donatello",
+"Donatello"
+],
+[
+"Michelangelo",
+"Michelangelo"
+],
+[
+"Leonardo da Vinci",
+"Leonardo da Vinci"
+]
+],
+"a": 2,
+"xe": "Michelangelo painted it between 1508 and 1512.",
+"xm": "Michelangelo melukisnya antara 1508 dan 1512."
+},
+{
+"k": "gk-157",
+"t": "MC",
+"d": "X",
+"en": "Which country has the most time zones, counting overseas territories?",
+"ms": "Negara manakah mempunyai zon waktu paling banyak, termasuk wilayah seberang laut?",
+"o": [
+[
+"France",
+"Perancis"
+],
+[
+"Russia",
+"Rusia"
+],
+[
+"United States",
+"Amerika Syarikat"
+],
+[
+"China",
+"China"
+]
+],
+"a": 0,
+"xe": "France has 12 time zones thanks to its territories.",
+"xm": "Perancis mempunyai 12 zon waktu kerana wilayahnya."
+},
+{
+"k": "gk-158",
+"t": "MC",
+"d": "X",
+"en": "What is the only letter that does not appear in any US state name?",
+"ms": "Apakah satu-satunya huruf yang tidak terdapat dalam nama mana-mana negeri AS?",
+"o": [
+[
+"Z",
+"Z"
+],
+[
+"J",
+"J"
+],
+[
+"Q",
+"Q"
+],
+[
+"X",
+"X"
+]
+],
+"a": 2,
+"xe": "No US state name contains Q.",
+"xm": "Tiada nama negeri AS mengandungi huruf Q."
+},
+{
+"k": "gk-159",
+"t": "MC",
+"d": "X",
+"en": "Which element has the highest melting point?",
+"ms": "Unsur manakah mempunyai takat lebur paling tinggi?",
+"o": [
+[
+"Titanium",
+"Titanium"
+],
+[
+"Platinum",
+"Platinum"
+],
+[
+"Tungsten",
+"Tungsten"
+],
+[
+"Iron",
+"Besi"
+]
+],
+"a": 2,
+"xe": "Tungsten melts at about 3,422 °C.",
+"xm": "Tungsten melebur pada kira-kira 3,422 °C."
+},
+{
+"k": "gk-160",
+"t": "MC",
+"d": "X",
+"en": "What is the most abundant gas in the Sun?",
+"ms": "Apakah gas paling banyak dalam Matahari?",
+"o": [
+[
+"Helium",
+"Helium"
+],
+[
+"Oxygen",
+"Oksigen"
+],
+[
+"Nitrogen",
+"Nitrogen"
+],
+[
+"Hydrogen",
+"Hidrogen"
+]
+],
+"a": 3,
+"xe": "The Sun is about 73% hydrogen by mass.",
+"xm": "Matahari kira-kira 73% hidrogen mengikut jisim."
+},
+{
+"k": "gk-161",
+"t": "MC",
+"d": "X",
+"en": "Who wrote the novel 'Nineteen Eighty-Four'?",
+"ms": "Siapakah penulis novel 'Nineteen Eighty-Four'?",
+"o": [
+[
+"H. G. Wells",
+"H. G. Wells"
+],
+[
+"Ray Bradbury",
+"Ray Bradbury"
+],
+[
+"George Orwell",
+"George Orwell"
+],
+[
+"Aldous Huxley",
+"Aldous Huxley"
+]
+],
+"a": 2,
+"xe": "Orwell published it in 1949.",
+"xm": "Orwell menerbitkannya pada 1949."
+},
+{
+"k": "gk-162",
+"t": "MC",
+"d": "X",
+"en": "Who wrote 'Pride and Prejudice'?",
+"ms": "Siapakah penulis 'Pride and Prejudice'?",
+"o": [
+[
+"Charlotte Brontë",
+"Charlotte Brontë"
+],
+[
+"Emily Brontë",
+"Emily Brontë"
+],
+[
+"Mary Shelley",
+"Mary Shelley"
+],
+[
+"Jane Austen",
+"Jane Austen"
+]
+],
+"a": 3,
+"xe": "Jane Austen published it in 1813.",
+"xm": "Jane Austen menerbitkannya pada 1813."
+},
+{
+"k": "gk-163",
+"t": "MC",
+"d": "X",
+"en": "Who wrote 'War and Peace'?",
+"ms": "Siapakah penulis 'War and Peace'?",
+"o": [
+[
+"Fyodor Dostoevsky",
+"Fyodor Dostoevsky"
+],
+[
+"Anton Chekhov",
+"Anton Chekhov"
+],
+[
+"Alexander Pushkin",
+"Alexander Pushkin"
+],
+[
+"Leo Tolstoy",
+"Leo Tolstoy"
+]
+],
+"a": 3,
+"xe": "Tolstoy's novel was published 1865–1869.",
+"xm": "Novel Tolstoy diterbitkan 1865–1869."
+},
+{
+"k": "gk-164",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Canada?",
+"ms": "Apakah ibu negara Kanada?",
+"o": [
+[
+"Vancouver",
+"Vancouver"
+],
+[
+"Montreal",
+"Montreal"
+],
+[
+"Ottawa",
+"Ottawa"
+],
+[
+"Toronto",
+"Toronto"
+]
+],
+"a": 2,
+"xe": "Ottawa.",
+"xm": "Ottawa."
+},
+{
+"k": "gk-165",
+"t": "MC",
+"d": "X",
+"en": "What is a 'quinquagenarian'?",
+"ms": "Apakah 'quinquagenarian'?",
+"o": [
+[
+"A person in their fifties",
+"Orang berusia lima puluhan"
+],
+[
+"A five-sided shape",
+"Bentuk lima sisi"
+],
+[
+"A group of five musicians",
+"Kumpulan lima pemuzik"
+],
+[
+"A five-year plan",
+"Rancangan lima tahun"
+]
+],
+"a": 0,
+"xe": "Quinquaginta is Latin for fifty.",
+"xm": "'Quinquaginta' bermaksud lima puluh dalam bahasa Latin."
+},
+{
+"k": "gk-166",
+"t": "MC",
+"d": "X",
+"en": "Which instrument measures earthquakes?",
+"ms": "Alat manakah mengukur gempa bumi?",
+"o": [
+[
+"Anemometer",
+"Anemometer"
+],
+[
+"Hygrometer",
+"Higrometer"
+],
+[
+"Seismometer",
+"Seismometer"
+],
+[
+"Barometer",
+"Barometer"
+]
+],
+"a": 2,
+"xe": "Seismometers record ground motion.",
+"xm": "Seismometer merekod gerakan tanah."
+},
+{
+"k": "gk-167",
+"t": "MC",
+"d": "X",
+"en": "What does an anemometer measure?",
+"ms": "Apakah yang diukur oleh anemometer?",
+"o": [
+[
+"Rainfall",
+"Hujan"
+],
+[
+"Humidity",
+"Kelembapan"
+],
+[
+"Air pressure",
+"Tekanan udara"
+],
+[
+"Wind speed",
+"Kelajuan angin"
+]
+],
+"a": 3,
+"xe": "Anemometers measure wind speed.",
+"xm": "Anemometer mengukur kelajuan angin."
+},
+{
+"k": "gk-168",
+"t": "MC",
+"d": "X",
+"en": "Which number is represented by the Roman numeral 'CD'?",
+"ms": "Nombor manakah diwakili angka Roman 'CD'?",
+"o": [
+[
+"1,500",
+"1,500"
+],
+[
+"400",
+"400"
+],
+[
+"600",
+"600"
+],
+[
+"150",
+"150"
+]
+],
+"a": 1,
+"xe": "D = 500, C before it subtracts 100.",
+"xm": "D = 500, C sebelumnya tolak 100."
+},
+{
+"k": "gk-169",
+"t": "MC",
+"d": "X",
+"en": "What is the fear of spiders called?",
+"ms": "Apakah nama bagi fobia labah-labah?",
+"o": [
+[
+"Arachnophobia",
+"Araknofobia"
+],
+[
+"Agoraphobia",
+"Agorafobia"
+],
+[
+"Claustrophobia",
+"Klaustrofobia"
+],
+[
+"Acrophobia",
+"Akrofobia"
+]
+],
+"a": 0,
+"xe": "Arachnophobia is the fear of spiders.",
+"xm": "Araknofobia ialah takut labah-labah."
+},
+{
+"k": "gk-170",
+"t": "MC",
+"d": "X",
+"en": "What is the fear of heights called?",
+"ms": "Apakah nama bagi fobia ketinggian?",
+"o": [
+[
+"Hydrophobia",
+"Hidrofobia"
+],
+[
+"Claustrophobia",
+"Klaustrofobia"
+],
+[
+"Acrophobia",
+"Akrofobia"
+],
+[
+"Arachnophobia",
+"Araknofobia"
+]
+],
+"a": 2,
+"xe": "Acrophobia is the fear of heights.",
+"xm": "Akrofobia ialah takut ketinggian."
+},
+{
+"k": "gk-171",
+"t": "MC",
+"d": "X",
+"en": "Which philosopher wrote 'The Republic'?",
+"ms": "Ahli falsafah manakah menulis 'The Republic'?",
+"o": [
+[
+"Confucius",
+"Confucius"
+],
+[
+"Plato",
+"Plato"
+],
+[
+"Aristotle",
+"Aristotle"
+],
+[
+"Socrates",
+"Socrates"
+]
+],
+"a": 1,
+"xe": "Plato wrote it around 375 BCE.",
+"xm": "Plato menulisnya sekitar 375 SM."
+},
+{
+"k": "gk-172",
+"t": "MC",
+"d": "X",
+"en": "Who developed the first successful smallpox vaccine?",
+"ms": "Siapakah yang membangunkan vaksin cacar pertama yang berjaya?",
+"o": [
+[
+"Edward Jenner",
+"Edward Jenner"
+],
+[
+"Louis Pasteur",
+"Louis Pasteur"
+],
+[
+"Robert Koch",
+"Robert Koch"
+],
+[
+"Joseph Lister",
+"Joseph Lister"
+]
+],
+"a": 0,
+"xe": "Jenner tested it in 1796.",
+"xm": "Jenner mengujinya pada 1796."
+},
+{
+"k": "gk-173",
+"t": "MC",
+"d": "X",
+"en": "What is the largest desert in the world, including cold deserts?",
+"ms": "Apakah gurun terbesar di dunia, termasuk gurun sejuk?",
+"o": [
+[
+"Sahara",
+"Sahara"
+],
+[
+"Gobi",
+"Gobi"
+],
+[
+"Arabian Desert",
+"Gurun Arab"
+],
+[
+"Antarctica",
+"Antartika"
+]
+],
+"a": 3,
+"xe": "Antarctica is the largest desert by area.",
+"xm": "Antartika ialah gurun terbesar mengikut keluasan."
+},
+{
+"k": "gk-174",
+"t": "MC",
+"d": "X",
+"en": "Which unit is used to measure the loudness of sound?",
+"ms": "Unit manakah digunakan untuk mengukur kenyaringan bunyi?",
+"o": [
+[
+"Decibel",
+"Desibel"
+],
+[
+"Hertz",
+"Hertz"
+],
+[
+"Watt",
+"Watt"
+],
+[
+"Newton",
+"Newton"
+]
+],
+"a": 0,
+"xe": "Loudness is measured in decibels (dB).",
+"xm": "Kenyaringan diukur dalam desibel (dB)."
+},
+{
+"k": "gk-175",
+"t": "MC",
+"d": "X",
+"en": "What does 'GMT' stand for?",
+"ms": "Apakah maksud 'GMT'?",
+"o": [
+[
+"Global Main Time",
+"Global Main Time"
+],
+[
+"General Meridian Time",
+"General Meridian Time"
+],
+[
+"Greenland Mean Time",
+"Greenland Mean Time"
+],
+[
+"Greenwich Mean Time",
+"Greenwich Mean Time"
+]
+],
+"a": 3,
+"xe": "Greenwich Mean Time.",
+"xm": "Greenwich Mean Time."
+},
+{
+"k": "gk-176",
+"t": "MC",
+"d": "X",
+"en": "What is Malaysia's time zone relative to GMT/UTC?",
+"ms": "Apakah zon waktu Malaysia berbanding GMT/UTC?",
+"o": [
+[
+"UTC+7",
+"UTC+7"
+],
+[
+"UTC+9",
+"UTC+9"
+],
+[
+"UTC+6",
+"UTC+6"
+],
+[
+"UTC+8",
+"UTC+8"
+]
+],
+"a": 3,
+"xe": "Malaysia uses UTC+8.",
+"xm": "Malaysia menggunakan UTC+8."
+},
+{
+"k": "gk-177",
+"t": "MC",
+"d": "X",
+"en": "Which famous ship's captain is the main character of 'Moby-Dick'?",
+"ms": "Kapten kapal manakah watak utama 'Moby-Dick'?",
+"o": [
+[
+"Captain Hook",
+"Kapten Hook"
+],
+[
+"Captain Nemo",
+"Kapten Nemo"
+],
+[
+"Captain Cook",
+"Kapten Cook"
+],
+[
+"Captain Ahab",
+"Kapten Ahab"
+]
+],
+"a": 3,
+"xe": "Ahab hunts the white whale.",
+"xm": "Ahab memburu paus putih."
+},
+{
+"k": "gk-178",
+"t": "MC",
+"d": "X",
+"en": "What is the hardest mineral after diamond on the Mohs scale?",
+"ms": "Apakah mineral paling keras selepas berlian pada skala Mohs?",
+"o": [
+[
+"Quartz",
+"Kuarza"
+],
+[
+"Topaz",
+"Topaz"
+],
+[
+"Feldspar",
+"Feldspar"
+],
+[
+"Corundum (ruby, sapphire)",
+"Korundum (delima, nilam)"
+]
+],
+"a": 3,
+"xe": "Corundum scores 9.",
+"xm": "Korundum mencatat 9."
+},
+{
+"k": "gk-179",
+"t": "MC",
+"d": "X",
+"en": "Which planet has the most known moons (as of 2025)?",
+"ms": "Planet manakah mempunyai bulan terbanyak yang diketahui (setakat 2025)?",
+"o": [
+[
+"Saturn",
+"Zuhal"
+],
+[
+"Jupiter",
+"Musytari"
+],
+[
+"Uranus",
+"Uranus"
+],
+[
+"Neptune",
+"Neptun"
+]
+],
+"a": 0,
+"xe": "Saturn has over 270 confirmed moons.",
+"xm": "Zuhal mempunyai lebih 270 bulan yang disahkan."
+},
+{
+"k": "gk-180",
+"t": "MC",
+"d": "X",
+"en": "In which year did the first human land on the Moon?",
+"ms": "Pada tahun berapakah manusia pertama mendarat di Bulan?",
+"o": [
+[
+"1965",
+"1965"
+],
+[
+"1972",
+"1972"
+],
+[
+"1959",
+"1959"
+],
+[
+"1969",
+"1969"
+]
+],
+"a": 3,
+"xe": "Apollo 11 landed on 20 July 1969.",
+"xm": "Apollo 11 mendarat pada 20 Julai 1969."
+},
+{
+"k": "gk-181",
+"t": "TF",
+"d": "X",
+"en": "A 'baker's dozen' is 13.",
+"ms": "'Baker's dozen' bermaksud 13.",
+"a": true,
+"xe": "Bakers added one extra to avoid short-selling.",
+"xm": "Pembuat roti menambah satu lagi untuk mengelak kekurangan."
+},
+{
+"k": "gk-182",
+"t": "TF",
+"d": "X",
+"en": "Oxford University is older than the Aztec Empire.",
+"ms": "Universiti Oxford lebih tua daripada Empayar Aztec.",
+"a": true,
+"xe": "Teaching at Oxford began by 1096; Tenochtitlan was founded in 1325.",
+"xm": "Pengajaran di Oxford bermula sekitar 1096; Tenochtitlan diasaskan pada 1325."
+},
+{
+"k": "gk-183",
+"t": "TF",
+"d": "X",
+"en": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+"ms": "Cleopatra hidup lebih hampir dari segi masa dengan pendaratan di Bulan berbanding pembinaan Piramid Besar.",
+"a": true,
+"xe": "The pyramid dates to about 2560 BCE; Cleopatra died in 30 BCE.",
+"xm": "Piramid bertarikh sekitar 2560 SM; Cleopatra mangkat pada 30 SM."
+},
+{
+"k": "gk-184",
+"t": "TF",
+"d": "X",
+"en": "Venus is the hottest planet in the Solar System.",
+"ms": "Zuhrah ialah planet paling panas dalam Sistem Suria.",
+"a": true,
+"xe": "Its thick atmosphere traps heat.",
+"xm": "Atmosferanya yang tebal memerangkap haba."
+},
+{
+"k": "gk-185",
+"t": "TF",
+"d": "X",
+"en": "Mount Everest is the tallest mountain measured from base to peak.",
+"ms": "Gunung Everest ialah gunung tertinggi diukur dari kaki ke puncak.",
+"a": false,
+"xe": "Mauna Kea is taller from its ocean-floor base.",
+"xm": "Mauna Kea lebih tinggi dari dasarnya di lantai laut."
+},
+{
+"k": "gk-186",
+"t": "TF",
+"d": "X",
+"en": "The longest river in Asia is the Yangtze.",
+"ms": "Sungai terpanjang di Asia ialah Yangtze.",
+"a": true,
+"xe": "About 6,300 km.",
+"xm": "Kira-kira 6,300 km."
+},
+{
+"k": "gk-187",
+"t": "TF",
+"d": "X",
+"en": "Light from the Moon reaches Earth in about 1.3 seconds.",
+"ms": "Cahaya dari Bulan sampai ke Bumi dalam kira-kira 1.3 saat.",
+"a": true,
+"xe": "The Moon is about 384,000 km away.",
+"xm": "Bulan kira-kira 384,000 km jauhnya."
+},
+{
+"k": "gk-188",
+"t": "TF",
+"d": "X",
+"en": "Humans have more than 600 muscles.",
+"ms": "Manusia mempunyai lebih 600 otot.",
+"a": true,
+"xe": "There are roughly 600–650 skeletal muscles.",
+"xm": "Terdapat kira-kira 600–650 otot rangka."
+},
+{
+"k": "gk-189",
+"t": "TF",
+"d": "X",
+"en": "The Dead Sea is below sea level.",
+"ms": "Laut Mati berada di bawah aras laut.",
+"a": true,
+"xe": "Its shore is about 430 m below sea level.",
+"xm": "Pantainya kira-kira 430 m di bawah aras laut."
+},
+{
+"k": "gk-190",
+"t": "TF",
+"d": "X",
+"en": "Antarctica has no permanent human residents.",
+"ms": "Antartika tiada penduduk tetap.",
+"a": true,
+"xe": "Only research staff live there temporarily.",
+"xm": "Hanya kakitangan penyelidikan tinggal di sana buat sementara."
+},
+{
+"k": "gk-191",
+"t": "TF",
+"d": "X",
+"en": "Sound can travel through space.",
+"ms": "Bunyi boleh bergerak melalui angkasa lepas.",
+"a": false,
+"xe": "Space is a near vacuum.",
+"xm": "Angkasa hampir vakum."
+},
+{
+"k": "gk-192",
+"t": "TX",
+"d": "X",
+"en": "What is the name of the Greek letter Ω?",
+"ms": "Apakah nama huruf Yunani Ω?",
+"a": "Omega",
+"am": [
+"Omega"
+],
+"xe": "Omega, the last letter of the Greek alphabet.",
+"xm": "Omega, huruf terakhir abjad Yunani."
+},
+{
+"k": "gk-193",
+"t": "TX",
+"d": "X",
+"en": "What is the name of the Greek letter π?",
+"ms": "Apakah nama huruf Yunani π?",
+"a": "Pi",
+"am": [
+"Pi"
+],
+"xe": "Pi.",
+"xm": "Pi."
+},
+{
+"k": "gk-194",
+"t": "TX",
+"d": "X",
+"en": "What is the capital of Turkey?",
+"ms": "Apakah ibu negara Turkiye?",
+"a": "Ankara",
+"am": [
+"Ankara"
+],
+"xe": "Ankara.",
+"xm": "Ankara."
+},
+{
+"k": "gk-195",
+"t": "TX",
+"d": "X",
+"en": "Which element has the chemical symbol 'Pb'?",
+"ms": "Unsur manakah mempunyai simbol kimia 'Pb'?",
+"a": "Lead",
+"am": [
+"Plumbum"
+],
+"xe": "Lead, from the Latin 'plumbum'.",
+"xm": "Plumbum."
+},
+{
+"k": "gk-196",
+"t": "TX",
+"d": "X",
+"en": "What is a word that means the opposite of another word called?",
+"ms": "Apakah istilah bagi perkataan yang bermaksud berlawanan dengan perkataan lain?",
+"a": "Antonym",
+"ae": [
+"Antonyms"
+],
+"am": [
+"Antonim",
+"Lawan kata"
+],
+"xe": "An antonym.",
+"xm": "Antonim."
+},
+{
+"k": "gk-197",
+"t": "NUM",
+"d": "X",
+"en": "How many bones are in the adult human hand (one hand)?",
+"ms": "Berapakah tulang dalam sebelah tangan manusia dewasa?",
+"a": 27,
+"xe": "27 bones: 8 carpals, 5 metacarpals, 14 phalanges.",
+"xm": "27 tulang: 8 karpal, 5 metakarpal, 14 falanks."
+},
+{
+"k": "gk-198",
+"t": "NUM",
+"d": "X",
+"en": "How many keys are on a standard piano?",
+"ms": "Berapakah kekunci pada piano standard?",
+"a": 88,
+"xe": "52 white and 36 black.",
+"xm": "52 putih dan 36 hitam."
+},
+{
+"k": "gk-199",
+"t": "NUM",
+"d": "X",
+"en": "In which year did the Titanic sink?",
+"ms": "Pada tahun berapakah Titanic tenggelam?",
+"a": 1912,
+"xe": "April 1912.",
+"xm": "April 1912."
+},
+{
+"k": "gk-200",
+"t": "NUM",
+"d": "X",
+"en": "How many sides does a dodecagon have?",
+"ms": "Berapakah sisi dodekagon?",
+"a": 12,
+"xe": "Dodeca = twelve.",
+"xm": "Dodeca = dua belas."
+},
+{
+"k": "gk-201",
+"t": "NUM",
+"d": "X",
+"en": "How many players are on a rugby union team on the field?",
+"ms": "Berapakah pemain ragbi union satu pasukan di padang?",
+"a": 15,
+"xe": "15 per side.",
+"xm": "15 setiap pasukan."
+},
+{
+"k": "gk-202",
+"t": "NUM",
+"d": "X",
+"en": "What is the boiling point of water in Fahrenheit at sea level?",
+"ms": "Berapakah takat didih air dalam Fahrenheit pada aras laut?",
+"a": 212,
+"xe": "212 °F = 100 °C.",
+"xm": "212 °F = 100 °C."
+},
+{
+"k": "gk-203",
+"t": "NUM",
+"d": "X",
+"en": "How many time zones does Russia have?",
+"ms": "Berapakah zon waktu di Rusia?",
+"a": 11,
+"xe": "Russia uses 11 time zones.",
+"xm": "Rusia menggunakan 11 zon waktu."
+},
+{
+"k": "gk-204",
+"t": "NUM",
+"d": "X",
+"en": "How many sides does a heptagon have?",
+"ms": "Berapakah sisi heptagon?",
+"a": 7,
+"xe": "Hepta = seven.",
+"xm": "Hepta = tujuh."
+},
+{
+"k": "gk-205",
+"t": "NUM",
+"d": "X",
+"en": "How many cards are in a standard deck, without jokers?",
+"ms": "Berapakah kad dalam satu dek standard, tanpa joker?",
+"a": 52,
+"xe": "Four suits of 13.",
+"xm": "Empat sut 13 kad."
 }
 ]
 }
