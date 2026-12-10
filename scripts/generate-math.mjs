@@ -24,8 +24,10 @@ const RANGES = {
 };
 const TIME = { E: 15, N: 20, H: 30, X: 40 };
 const OPS = ['+', '-', '*', '/'];
-// Per difficulty: 10 typed-number, 9 multiple choice, 6 true/false = 25 questions.
+// Per difficulty and batch: 10 typed-number, 9 multiple choice, 6 true/false = 25 questions.
+// Two batches give 50 per level. New batches are appended so existing keys keep their content.
 const PLAN = [...Array(10).fill('NUM'), ...Array(9).fill('MC'), ...Array(6).fill('TF')];
+const BATCHES = 2;
 
 const seen = new Set();
 function pair(d, op) {
@@ -48,7 +50,7 @@ function wrongAnswers(a, op, b, v) {
 const fmt = (x) => x.toLocaleString('en-US');
 const out = [];
 const counters = { E: 0, N: 0, H: 0, X: 0 };
-for (const d of ['E', 'N', 'H', 'X']) {
+for (let batch = 0; batch < BATCHES; batch++) for (const d of ['E', 'N', 'H', 'X']) {
   PLAN.forEach((type, i) => {
     const op = OPS[i % 4];
     const [a, b] = pair(d, op);
