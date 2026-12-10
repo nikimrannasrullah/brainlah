@@ -1271,6 +1271,3973 @@
 "tol": 100,
 "xe": "Everest is about 8,849 m; 8,700–8,900 accepted.",
 "xm": "Everest kira-kira 8,849 m; 8,700–8,900 diterima."
+},
+{
+"k": "wg-055",
+"t": "MC",
+"d": "E",
+"en": "What is the capital of the United Kingdom?",
+"ms": "Apakah ibu negara United Kingdom?",
+"o": [
+[
+"London",
+"London"
+],
+[
+"Manchester",
+"Manchester"
+],
+[
+"Edinburgh",
+"Edinburgh"
+],
+[
+"Liverpool",
+"Liverpool"
+]
+],
+"a": 0,
+"xe": "London.",
+"xm": "London."
+},
+{
+"k": "wg-056",
+"t": "MC",
+"d": "E",
+"en": "What is the capital of China?",
+"ms": "Apakah ibu negara China?",
+"o": [
+[
+"Shanghai",
+"Shanghai"
+],
+[
+"Hong Kong",
+"Hong Kong"
+],
+[
+"Guangzhou",
+"Guangzhou"
+],
+[
+"Beijing",
+"Beijing"
+]
+],
+"a": 3,
+"xe": "Beijing.",
+"xm": "Beijing."
+},
+{
+"k": "wg-057",
+"t": "MC",
+"d": "E",
+"en": "What is the capital of India?",
+"ms": "Apakah ibu negara India?",
+"o": [
+[
+"Mumbai",
+"Mumbai"
+],
+[
+"Kolkata",
+"Kolkata"
+],
+[
+"Chennai",
+"Chennai"
+],
+[
+"New Delhi",
+"New Delhi"
+]
+],
+"a": 3,
+"xe": "New Delhi.",
+"xm": "New Delhi."
+},
+{
+"k": "wg-058",
+"t": "MC",
+"d": "E",
+"en": "What is the capital of Italy?",
+"ms": "Apakah ibu negara Itali?",
+"o": [
+[
+"Venice",
+"Venice"
+],
+[
+"Naples",
+"Naples"
+],
+[
+"Rome",
+"Rome"
+],
+[
+"Milan",
+"Milan"
+]
+],
+"a": 2,
+"xe": "Rome.",
+"xm": "Rom."
+},
+{
+"k": "wg-059",
+"t": "MC",
+"d": "E",
+"en": "What is the capital of Spain?",
+"ms": "Apakah ibu negara Sepanyol?",
+"o": [
+[
+"Madrid",
+"Madrid"
+],
+[
+"Barcelona",
+"Barcelona"
+],
+[
+"Seville",
+"Seville"
+],
+[
+"Valencia",
+"Valencia"
+]
+],
+"a": 0,
+"xe": "Madrid.",
+"xm": "Madrid."
+},
+{
+"k": "wg-060",
+"t": "MC",
+"d": "E",
+"en": "What is the capital of Germany?",
+"ms": "Apakah ibu negara Jerman?",
+"o": [
+[
+"Hamburg",
+"Hamburg"
+],
+[
+"Berlin",
+"Berlin"
+],
+[
+"Munich",
+"Munich"
+],
+[
+"Frankfurt",
+"Frankfurt"
+]
+],
+"a": 1,
+"xe": "Berlin.",
+"xm": "Berlin."
+},
+{
+"k": "wg-061",
+"t": "MC",
+"d": "E",
+"en": "What is the capital of the United States?",
+"ms": "Apakah ibu negara Amerika Syarikat?",
+"o": [
+[
+"Los Angeles",
+"Los Angeles"
+],
+[
+"Chicago",
+"Chicago"
+],
+[
+"Washington, D.C.",
+"Washington, D.C."
+],
+[
+"New York",
+"New York"
+]
+],
+"a": 2,
+"xe": "Washington, D.C.",
+"xm": "Washington, D.C."
+},
+{
+"k": "wg-062",
+"t": "MC",
+"d": "E",
+"en": "What is the capital of Singapore?",
+"ms": "Apakah ibu negara Singapura?",
+"o": [
+[
+"Jakarta",
+"Jakarta"
+],
+[
+"Manila",
+"Manila"
+],
+[
+"Singapore",
+"Singapura"
+],
+[
+"Johor Bahru",
+"Johor Bahru"
+]
+],
+"a": 2,
+"xe": "A city-state.",
+"xm": "Sebuah negara kota."
+},
+{
+"k": "wg-063",
+"t": "MC",
+"d": "E",
+"en": "What is the capital of Brunei?",
+"ms": "Apakah ibu negara Brunei?",
+"o": [
+[
+"Kuala Belait",
+"Kuala Belait"
+],
+[
+"Seria",
+"Seria"
+],
+[
+"Tutong",
+"Tutong"
+],
+[
+"Bandar Seri Begawan",
+"Bandar Seri Begawan"
+]
+],
+"a": 3,
+"xe": "Bandar Seri Begawan.",
+"xm": "Bandar Seri Begawan."
+},
+{
+"k": "wg-064",
+"t": "MC",
+"d": "E",
+"en": "What is the capital of Saudi Arabia?",
+"ms": "Apakah ibu negara Arab Saudi?",
+"o": [
+[
+"Riyadh",
+"Riyadh"
+],
+[
+"Jeddah",
+"Jeddah"
+],
+[
+"Mecca",
+"Mekah"
+],
+[
+"Medina",
+"Madinah"
+]
+],
+"a": 0,
+"xe": "Riyadh.",
+"xm": "Riyadh."
+},
+{
+"k": "wg-065",
+"t": "MC",
+"d": "E",
+"en": "What is the capital of Russia?",
+"ms": "Apakah ibu negara Rusia?",
+"o": [
+[
+"Sochi",
+"Sochi"
+],
+[
+"Moscow",
+"Moscow"
+],
+[
+"Saint Petersburg",
+"Saint Petersburg"
+],
+[
+"Kazan",
+"Kazan"
+]
+],
+"a": 1,
+"xe": "Moscow.",
+"xm": "Moscow."
+},
+{
+"k": "wg-066",
+"t": "MC",
+"d": "E",
+"en": "Which country is home to the Great Pyramid of Giza?",
+"ms": "Negara manakah tempat Piramid Besar Giza?",
+"o": [
+[
+"Sudan",
+"Sudan"
+],
+[
+"Egypt",
+"Mesir"
+],
+[
+"Mexico",
+"Mexico"
+],
+[
+"Iraq",
+"Iraq"
+]
+],
+"a": 1,
+"xe": "Egypt.",
+"xm": "Mesir."
+},
+{
+"k": "wg-067",
+"t": "MC",
+"d": "E",
+"en": "Which country is home to the Taj Mahal?",
+"ms": "Negara manakah tempat Taj Mahal?",
+"o": [
+[
+"Pakistan",
+"Pakistan"
+],
+[
+"Iran",
+"Iran"
+],
+[
+"Turkey",
+"Turki"
+],
+[
+"India",
+"India"
+]
+],
+"a": 3,
+"xe": "Agra, India.",
+"xm": "Agra, India."
+},
+{
+"k": "wg-068",
+"t": "MC",
+"d": "E",
+"en": "Which country is home to the Great Wall?",
+"ms": "Negara manakah tempat Tembok Besar?",
+"o": [
+[
+"Korea",
+"Korea"
+],
+[
+"China",
+"China"
+],
+[
+"Japan",
+"Jepun"
+],
+[
+"Mongolia",
+"Mongolia"
+]
+],
+"a": 1,
+"xe": "China.",
+"xm": "China."
+},
+{
+"k": "wg-069",
+"t": "MC",
+"d": "E",
+"en": "In which city is the Statue of Liberty?",
+"ms": "Di bandar manakah Patung Liberty?",
+"o": [
+[
+"New York",
+"New York"
+],
+[
+"Washington",
+"Washington"
+],
+[
+"Boston",
+"Boston"
+],
+[
+"Paris",
+"Paris"
+]
+],
+"a": 0,
+"xe": "New York.",
+"xm": "New York."
+},
+{
+"k": "wg-070",
+"t": "MC",
+"d": "E",
+"en": "In which city is Big Ben?",
+"ms": "Di bandar manakah Big Ben?",
+"o": [
+[
+"Paris",
+"Paris"
+],
+[
+"Dublin",
+"Dublin"
+],
+[
+"Edinburgh",
+"Edinburgh"
+],
+[
+"London",
+"London"
+]
+],
+"a": 3,
+"xe": "London.",
+"xm": "London."
+},
+{
+"k": "wg-071",
+"t": "MC",
+"d": "E",
+"en": "In which city is the Sydney Opera House?",
+"ms": "Di bandar manakah Rumah Opera Sydney?",
+"o": [
+[
+"Sydney",
+"Sydney"
+],
+[
+"Melbourne",
+"Melbourne"
+],
+[
+"Auckland",
+"Auckland"
+],
+[
+"Perth",
+"Perth"
+]
+],
+"a": 0,
+"xe": "Sydney, Australia.",
+"xm": "Sydney, Australia."
+},
+{
+"k": "wg-072",
+"t": "MC",
+"d": "E",
+"en": "Which continent is Brazil in?",
+"ms": "Brazil terletak di benua mana?",
+"o": [
+[
+"South America",
+"Amerika Selatan"
+],
+[
+"Africa",
+"Afrika"
+],
+[
+"Europe",
+"Eropah"
+],
+[
+"North America",
+"Amerika Utara"
+]
+],
+"a": 0,
+"xe": "South America.",
+"xm": "Amerika Selatan."
+},
+{
+"k": "wg-073",
+"t": "MC",
+"d": "E",
+"en": "Which continent is Kenya in?",
+"ms": "Kenya terletak di benua mana?",
+"o": [
+[
+"Asia",
+"Asia"
+],
+[
+"South America",
+"Amerika Selatan"
+],
+[
+"Oceania",
+"Oceania"
+],
+[
+"Africa",
+"Afrika"
+]
+],
+"a": 3,
+"xe": "Africa.",
+"xm": "Afrika."
+},
+{
+"k": "wg-074",
+"t": "MC",
+"d": "E",
+"en": "Which continent is Japan in?",
+"ms": "Jepun terletak di benua mana?",
+"o": [
+[
+"Oceania",
+"Oceania"
+],
+[
+"North America",
+"Amerika Utara"
+],
+[
+"Asia",
+"Asia"
+],
+[
+"Europe",
+"Eropah"
+]
+],
+"a": 2,
+"xe": "Asia.",
+"xm": "Asia."
+},
+{
+"k": "wg-075",
+"t": "MC",
+"d": "E",
+"en": "Which continent is France in?",
+"ms": "Perancis terletak di benua mana?",
+"o": [
+[
+"Asia",
+"Asia"
+],
+[
+"Africa",
+"Afrika"
+],
+[
+"North America",
+"Amerika Utara"
+],
+[
+"Europe",
+"Eropah"
+]
+],
+"a": 3,
+"xe": "Europe.",
+"xm": "Eropah."
+},
+{
+"k": "wg-076",
+"t": "MC",
+"d": "E",
+"en": "Which continent is at the South Pole?",
+"ms": "Benua manakah terletak di Kutub Selatan?",
+"o": [
+[
+"South America",
+"Amerika Selatan"
+],
+[
+"Africa",
+"Afrika"
+],
+[
+"Antarctica",
+"Antartika"
+],
+[
+"Australia",
+"Australia"
+]
+],
+"a": 2,
+"xe": "Antarctica.",
+"xm": "Antartika."
+},
+{
+"k": "wg-077",
+"t": "MC",
+"d": "E",
+"en": "Which country is directly south of Malaysia's Johor across a narrow strait?",
+"ms": "Negara manakah terletak betul-betul di selatan Johor merentasi selat sempit?",
+"o": [
+[
+"Singapore",
+"Singapura"
+],
+[
+"Indonesia",
+"Indonesia"
+],
+[
+"Thailand",
+"Thailand"
+],
+[
+"Brunei",
+"Brunei"
+]
+],
+"a": 0,
+"xe": "Singapore.",
+"xm": "Singapura."
+},
+{
+"k": "wg-078",
+"t": "MC",
+"d": "E",
+"en": "Which country borders Malaysia to the north of the peninsula?",
+"ms": "Negara manakah bersempadan dengan Malaysia di utara semenanjung?",
+"o": [
+[
+"Singapore",
+"Singapura"
+],
+[
+"Vietnam",
+"Vietnam"
+],
+[
+"Myanmar",
+"Myanmar"
+],
+[
+"Thailand",
+"Thailand"
+]
+],
+"a": 3,
+"xe": "Thailand.",
+"xm": "Thailand."
+},
+{
+"k": "wg-079",
+"t": "MC",
+"d": "E",
+"en": "Which is the smallest continent?",
+"ms": "Benua manakah paling kecil?",
+"o": [
+[
+"Antarctica",
+"Antartika"
+],
+[
+"South America",
+"Amerika Selatan"
+],
+[
+"Australia (Oceania)",
+"Australia (Oseania)"
+],
+[
+"Europe",
+"Eropah"
+]
+],
+"a": 2,
+"xe": "Australia.",
+"xm": "Australia."
+},
+{
+"k": "wg-080",
+"t": "MC",
+"d": "E",
+"en": "Which country has the most kangaroos?",
+"ms": "Negara manakah mempunyai kanggaru paling banyak?",
+"o": [
+[
+"Brazil",
+"Brazil"
+],
+[
+"Australia",
+"Australia"
+],
+[
+"New Zealand",
+"New Zealand"
+],
+[
+"South Africa",
+"Afrika Selatan"
+]
+],
+"a": 1,
+"xe": "Australia.",
+"xm": "Australia."
+},
+{
+"k": "wg-081",
+"t": "MC",
+"d": "E",
+"en": "What is a large body of salt water smaller than an ocean called?",
+"ms": "Apakah nama badan air masin besar yang lebih kecil daripada lautan?",
+"o": [
+[
+"Pond",
+"Kolam"
+],
+[
+"Sea",
+"Laut"
+],
+[
+"Lake",
+"Tasik"
+],
+[
+"River",
+"Sungai"
+]
+],
+"a": 1,
+"xe": "A sea.",
+"xm": "Laut."
+},
+{
+"k": "wg-082",
+"t": "MC",
+"d": "E",
+"en": "What is land surrounded by water on all sides called?",
+"ms": "Apakah nama tanah yang dikelilingi air di semua sisi?",
+"o": [
+[
+"Desert",
+"Gurun"
+],
+[
+"Island",
+"Pulau"
+],
+[
+"Peninsula",
+"Semenanjung"
+],
+[
+"Valley",
+"Lembah"
+]
+],
+"a": 1,
+"xe": "An island.",
+"xm": "Pulau."
+},
+{
+"k": "wg-083",
+"t": "MC",
+"d": "E",
+"en": "What do we call a mountain that can erupt with lava?",
+"ms": "Apakah nama gunung yang boleh meletus dengan lava?",
+"o": [
+[
+"Hill",
+"Bukit"
+],
+[
+"Plateau",
+"Dataran tinggi"
+],
+[
+"Cliff",
+"Tebing"
+],
+[
+"Volcano",
+"Gunung berapi"
+]
+],
+"a": 3,
+"xe": "A volcano.",
+"xm": "Gunung berapi."
+},
+{
+"k": "wg-084",
+"t": "MC",
+"d": "E",
+"en": "Which direction does the sun rise from?",
+"ms": "Dari arah manakah matahari terbit?",
+"o": [
+[
+"North",
+"Utara"
+],
+[
+"South",
+"Selatan"
+],
+[
+"East",
+"Timur"
+],
+[
+"West",
+"Barat"
+]
+],
+"a": 2,
+"xe": "East.",
+"xm": "Timur."
+},
+{
+"k": "wg-085",
+"t": "MC",
+"d": "E",
+"en": "Which tool shows directions using a magnetic needle?",
+"ms": "Alat manakah menunjukkan arah menggunakan jarum magnet?",
+"o": [
+[
+"Thermometer",
+"Termometer"
+],
+[
+"Ruler",
+"Pembaris"
+],
+[
+"Clock",
+"Jam"
+],
+[
+"Compass",
+"Kompas"
+]
+],
+"a": 3,
+"xe": "A compass.",
+"xm": "Kompas."
+},
+{
+"k": "wg-086",
+"t": "TF",
+"d": "E",
+"en": "Japan is made up of islands.",
+"ms": "Jepun terdiri daripada pulau-pulau.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "wg-087",
+"t": "TF",
+"d": "E",
+"en": "The Sahara Desert is in Africa.",
+"ms": "Gurun Sahara terletak di Afrika.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "wg-088",
+"t": "TF",
+"d": "E",
+"en": "London is the capital of France.",
+"ms": "London ialah ibu negara Perancis.",
+"a": false,
+"xe": "Paris is.",
+"xm": "Paris."
+},
+{
+"k": "wg-089",
+"t": "TF",
+"d": "E",
+"en": "Egypt is in South America.",
+"ms": "Mesir terletak di Amerika Selatan.",
+"a": false,
+"xe": "Africa.",
+"xm": "Afrika."
+},
+{
+"k": "wg-090",
+"t": "TX",
+"d": "E",
+"en": "What is the name of the ocean between Africa and Australia?",
+"ms": "Apakah nama lautan antara Afrika dan Australia?",
+"a": "Indian Ocean",
+"ae": [
+"Indian"
+],
+"am": [
+"Lautan Hindi",
+"Hindi"
+],
+"xe": "The Indian Ocean.",
+"xm": "Lautan Hindi."
+},
+{
+"k": "wg-091",
+"t": "NUM",
+"d": "E",
+"en": "How many oceans are commonly recognised today?",
+"ms": "Berapakah lautan yang biasa diiktiraf hari ini?",
+"a": 5,
+"xe": "Pacific, Atlantic, Indian, Southern, Arctic.",
+"xm": "Pasifik, Atlantik, Hindi, Selatan, Artik."
+},
+{
+"k": "wg-092",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Indonesia's neighbour, Timor-Leste?",
+"ms": "Apakah ibu negara jiran Indonesia, Timor-Leste?",
+"o": [
+[
+"Baucau",
+"Baucau"
+],
+[
+"Suai",
+"Suai"
+],
+[
+"Dili",
+"Dili"
+],
+[
+"Kupang",
+"Kupang"
+]
+],
+"a": 2,
+"xe": "Dili.",
+"xm": "Dili."
+},
+{
+"k": "wg-093",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Myanmar?",
+"ms": "Apakah ibu negara Myanmar?",
+"o": [
+[
+"Yangon",
+"Yangon"
+],
+[
+"Mandalay",
+"Mandalay"
+],
+[
+"Bagan",
+"Bagan"
+],
+[
+"Naypyidaw",
+"Naypyidaw"
+]
+],
+"a": 3,
+"xe": "Naypyidaw, since 2006.",
+"xm": "Naypyidaw, sejak 2006."
+},
+{
+"k": "wg-094",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Laos?",
+"ms": "Apakah ibu negara Laos?",
+"o": [
+[
+"Vientiane",
+"Vientiane"
+],
+[
+"Luang Prabang",
+"Luang Prabang"
+],
+[
+"Pakse",
+"Pakse"
+],
+[
+"Savannakhet",
+"Savannakhet"
+]
+],
+"a": 0,
+"xe": "Vientiane.",
+"xm": "Vientiane."
+},
+{
+"k": "wg-095",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Cambodia?",
+"ms": "Apakah ibu negara Kemboja?",
+"o": [
+[
+"Sihanoukville",
+"Sihanoukville"
+],
+[
+"Phnom Penh",
+"Phnom Penh"
+],
+[
+"Siem Reap",
+"Siem Reap"
+],
+[
+"Battambang",
+"Battambang"
+]
+],
+"a": 1,
+"xe": "Phnom Penh.",
+"xm": "Phnom Penh."
+},
+{
+"k": "wg-096",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Argentina?",
+"ms": "Apakah ibu negara Argentina?",
+"o": [
+[
+"Rosario",
+"Rosario"
+],
+[
+"Mendoza",
+"Mendoza"
+],
+[
+"Buenos Aires",
+"Buenos Aires"
+],
+[
+"Córdoba",
+"Córdoba"
+]
+],
+"a": 2,
+"xe": "Buenos Aires.",
+"xm": "Buenos Aires."
+},
+{
+"k": "wg-097",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Mexico?",
+"ms": "Apakah ibu negara Mexico?",
+"o": [
+[
+"Guadalajara",
+"Guadalajara"
+],
+[
+"Cancún",
+"Cancún"
+],
+[
+"Monterrey",
+"Monterrey"
+],
+[
+"Mexico City",
+"Mexico City"
+]
+],
+"a": 3,
+"xe": "Mexico City.",
+"xm": "Bandar Raya Mexico."
+},
+{
+"k": "wg-098",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Kenya?",
+"ms": "Apakah ibu negara Kenya?",
+"o": [
+[
+"Mombasa",
+"Mombasa"
+],
+[
+"Kisumu",
+"Kisumu"
+],
+[
+"Nakuru",
+"Nakuru"
+],
+[
+"Nairobi",
+"Nairobi"
+]
+],
+"a": 3,
+"xe": "Nairobi.",
+"xm": "Nairobi."
+},
+{
+"k": "wg-099",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Pakistan?",
+"ms": "Apakah ibu negara Pakistan?",
+"o": [
+[
+"Peshawar",
+"Peshawar"
+],
+[
+"Islamabad",
+"Islamabad"
+],
+[
+"Karachi",
+"Karachi"
+],
+[
+"Lahore",
+"Lahore"
+]
+],
+"a": 1,
+"xe": "Islamabad.",
+"xm": "Islamabad."
+},
+{
+"k": "wg-100",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Switzerland?",
+"ms": "Apakah ibu negara Switzerland?",
+"o": [
+[
+"Bern",
+"Bern"
+],
+[
+"Zurich",
+"Zurich"
+],
+[
+"Geneva",
+"Geneva"
+],
+[
+"Basel",
+"Basel"
+]
+],
+"a": 0,
+"xe": "Bern.",
+"xm": "Bern."
+},
+{
+"k": "wg-101",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of the Netherlands?",
+"ms": "Apakah ibu negara Belanda?",
+"o": [
+[
+"Rotterdam",
+"Rotterdam"
+],
+[
+"Utrecht",
+"Utrecht"
+],
+[
+"Amsterdam",
+"Amsterdam"
+],
+[
+"The Hague",
+"The Hague"
+]
+],
+"a": 2,
+"xe": "Amsterdam (government sits in The Hague).",
+"xm": "Amsterdam (kerajaan di The Hague)."
+},
+{
+"k": "wg-102",
+"t": "MC",
+"d": "N",
+"en": "Which country has the most natural lakes?",
+"ms": "Negara manakah mempunyai tasik semula jadi terbanyak?",
+"o": [
+[
+"Finland",
+"Finland"
+],
+[
+"Russia",
+"Rusia"
+],
+[
+"USA",
+"AS"
+],
+[
+"Canada",
+"Kanada"
+]
+],
+"a": 3,
+"xe": "Canada.",
+"xm": "Kanada."
+},
+{
+"k": "wg-103",
+"t": "MC",
+"d": "N",
+"en": "Which river flows through Baghdad?",
+"ms": "Sungai manakah mengalir melalui Baghdad?",
+"o": [
+[
+"Tigris",
+"Tigris"
+],
+[
+"Euphrates",
+"Euphrates"
+],
+[
+"Nile",
+"Nile"
+],
+[
+"Jordan",
+"Jordan"
+]
+],
+"a": 0,
+"xe": "The Tigris.",
+"xm": "Tigris."
+},
+{
+"k": "wg-104",
+"t": "MC",
+"d": "N",
+"en": "Which river flows through Paris?",
+"ms": "Sungai manakah mengalir melalui Paris?",
+"o": [
+[
+"Seine",
+"Seine"
+],
+[
+"Rhine",
+"Rhine"
+],
+[
+"Loire",
+"Loire"
+],
+[
+"Danube",
+"Danube"
+]
+],
+"a": 0,
+"xe": "The Seine.",
+"xm": "Seine."
+},
+{
+"k": "wg-105",
+"t": "MC",
+"d": "N",
+"en": "Which country has the longest coastline in the world?",
+"ms": "Negara manakah mempunyai garis pantai terpanjang di dunia?",
+"o": [
+[
+"Australia",
+"Australia"
+],
+[
+"Canada",
+"Kanada"
+],
+[
+"Russia",
+"Rusia"
+],
+[
+"Indonesia",
+"Indonesia"
+]
+],
+"a": 1,
+"xe": "Canada.",
+"xm": "Kanada."
+},
+{
+"k": "wg-106",
+"t": "MC",
+"d": "N",
+"en": "Which strait separates Peninsular Malaysia from Sumatra?",
+"ms": "Selat manakah memisahkan Semenanjung Malaysia dari Sumatera?",
+"o": [
+[
+"Strait of Malacca",
+"Selat Melaka"
+],
+[
+"Strait of Gibraltar",
+"Selat Gibraltar"
+],
+[
+"Sunda Strait",
+"Selat Sunda"
+],
+[
+"Bosphorus",
+"Bosphorus"
+]
+],
+"a": 0,
+"xe": "Strait of Malacca.",
+"xm": "Selat Melaka."
+},
+{
+"k": "wg-107",
+"t": "MC",
+"d": "N",
+"en": "Which canal connects the Mediterranean and the Red Sea?",
+"ms": "Terusan manakah menghubungkan Laut Mediterranean dan Laut Merah?",
+"o": [
+[
+"Suez Canal",
+"Terusan Suez"
+],
+[
+"Panama Canal",
+"Terusan Panama"
+],
+[
+"Kiel Canal",
+"Terusan Kiel"
+],
+[
+"Corinth Canal",
+"Terusan Corinth"
+]
+],
+"a": 0,
+"xe": "Suez.",
+"xm": "Suez."
+},
+{
+"k": "wg-108",
+"t": "MC",
+"d": "N",
+"en": "Which canal connects the Atlantic and Pacific oceans?",
+"ms": "Terusan manakah menghubungkan lautan Atlantik dan Pasifik?",
+"o": [
+[
+"Panama Canal",
+"Terusan Panama"
+],
+[
+"Suez Canal",
+"Terusan Suez"
+],
+[
+"Erie Canal",
+"Terusan Erie"
+],
+[
+"Grand Canal",
+"Terusan Besar"
+]
+],
+"a": 0,
+"xe": "Panama.",
+"xm": "Panama."
+},
+{
+"k": "wg-109",
+"t": "TF",
+"d": "N",
+"en": "Mount Fuji is in Japan.",
+"ms": "Gunung Fuji terletak di Jepun.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "wg-110",
+"t": "MC",
+"d": "H",
+"en": "What is the capital of Nigeria?",
+"ms": "Apakah ibu negara Nigeria?",
+"o": [
+[
+"Lagos",
+"Lagos"
+],
+[
+"Kano",
+"Kano"
+],
+[
+"Ibadan",
+"Ibadan"
+],
+[
+"Abuja",
+"Abuja"
+]
+],
+"a": 3,
+"xe": "Abuja, since 1991.",
+"xm": "Abuja, sejak 1991."
+},
+{
+"k": "wg-111",
+"t": "MC",
+"d": "H",
+"en": "What is the capital of Morocco?",
+"ms": "Apakah ibu negara Maghribi?",
+"o": [
+[
+"Rabat",
+"Rabat"
+],
+[
+"Casablanca",
+"Casablanca"
+],
+[
+"Marrakesh",
+"Marrakesh"
+],
+[
+"Fez",
+"Fez"
+]
+],
+"a": 0,
+"xe": "Rabat.",
+"xm": "Rabat."
+},
+{
+"k": "wg-112",
+"t": "MC",
+"d": "H",
+"en": "What is the capital of South Africa's executive branch?",
+"ms": "Apakah ibu negara cabang eksekutif Afrika Selatan?",
+"o": [
+[
+"Pretoria",
+"Pretoria"
+],
+[
+"Cape Town",
+"Cape Town"
+],
+[
+"Johannesburg",
+"Johannesburg"
+],
+[
+"Durban",
+"Durban"
+]
+],
+"a": 0,
+"xe": "Pretoria (executive); Cape Town (legislative); Bloemfontein (judicial).",
+"xm": "Pretoria (eksekutif); Cape Town (perundangan); Bloemfontein (kehakiman)."
+},
+{
+"k": "wg-113",
+"t": "MC",
+"d": "H",
+"en": "What is the capital of Bangladesh?",
+"ms": "Apakah ibu negara Bangladesh?",
+"o": [
+[
+"Khulna",
+"Khulna"
+],
+[
+"Sylhet",
+"Sylhet"
+],
+[
+"Dhaka",
+"Dhaka"
+],
+[
+"Chittagong",
+"Chittagong"
+]
+],
+"a": 2,
+"xe": "Dhaka.",
+"xm": "Dhaka."
+},
+{
+"k": "wg-114",
+"t": "MC",
+"d": "H",
+"en": "What is the capital of Nepal?",
+"ms": "Apakah ibu negara Nepal?",
+"o": [
+[
+"Bhaktapur",
+"Bhaktapur"
+],
+[
+"Kathmandu",
+"Kathmandu"
+],
+[
+"Pokhara",
+"Pokhara"
+],
+[
+"Lalitpur",
+"Lalitpur"
+]
+],
+"a": 1,
+"xe": "Kathmandu.",
+"xm": "Kathmandu."
+},
+{
+"k": "wg-115",
+"t": "MC",
+"d": "H",
+"en": "What is the capital of Iran?",
+"ms": "Apakah ibu negara Iran?",
+"o": [
+[
+"Mashhad",
+"Mashhad"
+],
+[
+"Tehran",
+"Tehran"
+],
+[
+"Isfahan",
+"Isfahan"
+],
+[
+"Shiraz",
+"Shiraz"
+]
+],
+"a": 1,
+"xe": "Tehran.",
+"xm": "Tehran."
+},
+{
+"k": "wg-116",
+"t": "MC",
+"d": "H",
+"en": "What is the capital of Norway?",
+"ms": "Apakah ibu negara Norway?",
+"o": [
+[
+"Oslo",
+"Oslo"
+],
+[
+"Bergen",
+"Bergen"
+],
+[
+"Stockholm",
+"Stockholm"
+],
+[
+"Copenhagen",
+"Copenhagen"
+]
+],
+"a": 0,
+"xe": "Oslo.",
+"xm": "Oslo."
+},
+{
+"k": "wg-117",
+"t": "MC",
+"d": "H",
+"en": "What is the capital of Sweden?",
+"ms": "Apakah ibu negara Sweden?",
+"o": [
+[
+"Stockholm",
+"Stockholm"
+],
+[
+"Gothenburg",
+"Gothenburg"
+],
+[
+"Oslo",
+"Oslo"
+],
+[
+"Helsinki",
+"Helsinki"
+]
+],
+"a": 0,
+"xe": "Stockholm.",
+"xm": "Stockholm."
+},
+{
+"k": "wg-118",
+"t": "MC",
+"d": "H",
+"en": "What is the capital of Finland?",
+"ms": "Apakah ibu negara Finland?",
+"o": [
+[
+"Turku",
+"Turku"
+],
+[
+"Oslo",
+"Oslo"
+],
+[
+"Helsinki",
+"Helsinki"
+],
+[
+"Tampere",
+"Tampere"
+]
+],
+"a": 2,
+"xe": "Helsinki.",
+"xm": "Helsinki."
+},
+{
+"k": "wg-119",
+"t": "MC",
+"d": "H",
+"en": "What is the capital of Poland?",
+"ms": "Apakah ibu negara Poland?",
+"o": [
+[
+"Kraków",
+"Kraków"
+],
+[
+"Gdańsk",
+"Gdańsk"
+],
+[
+"Wrocław",
+"Wrocław"
+],
+[
+"Warsaw",
+"Warsaw"
+]
+],
+"a": 3,
+"xe": "Warsaw.",
+"xm": "Warsaw."
+},
+{
+"k": "wg-120",
+"t": "MC",
+"d": "H",
+"en": "What is the capital of Portugal?",
+"ms": "Apakah ibu negara Portugal?",
+"o": [
+[
+"Lisbon",
+"Lisbon"
+],
+[
+"Porto",
+"Porto"
+],
+[
+"Faro",
+"Faro"
+],
+[
+"Coimbra",
+"Coimbra"
+]
+],
+"a": 0,
+"xe": "Lisbon.",
+"xm": "Lisbon."
+},
+{
+"k": "wg-121",
+"t": "MC",
+"d": "H",
+"en": "What is the capital of Greece?",
+"ms": "Apakah ibu negara Greece?",
+"o": [
+[
+"Patras",
+"Patras"
+],
+[
+"Athens",
+"Athens"
+],
+[
+"Thessaloniki",
+"Thessaloniki"
+],
+[
+"Sparta",
+"Sparta"
+]
+],
+"a": 1,
+"xe": "Athens.",
+"xm": "Athens."
+},
+{
+"k": "wg-122",
+"t": "MC",
+"d": "H",
+"en": "What is the capital of Chile?",
+"ms": "Apakah ibu negara Chile?",
+"o": [
+[
+"Lima",
+"Lima"
+],
+[
+"Concepción",
+"Concepción"
+],
+[
+"Santiago",
+"Santiago"
+],
+[
+"Valparaíso",
+"Valparaíso"
+]
+],
+"a": 2,
+"xe": "Santiago.",
+"xm": "Santiago."
+},
+{
+"k": "wg-123",
+"t": "MC",
+"d": "H",
+"en": "What is the capital of Peru?",
+"ms": "Apakah ibu negara Peru?",
+"o": [
+[
+"Lima",
+"Lima"
+],
+[
+"Cusco",
+"Cusco"
+],
+[
+"Quito",
+"Quito"
+],
+[
+"Arequipa",
+"Arequipa"
+]
+],
+"a": 0,
+"xe": "Lima.",
+"xm": "Lima."
+},
+{
+"k": "wg-124",
+"t": "MC",
+"d": "H",
+"en": "What is the capital of Colombia?",
+"ms": "Apakah ibu negara Colombia?",
+"o": [
+[
+"Medellín",
+"Medellín"
+],
+[
+"Cali",
+"Cali"
+],
+[
+"Cartagena",
+"Cartagena"
+],
+[
+"Bogotá",
+"Bogotá"
+]
+],
+"a": 3,
+"xe": "Bogotá.",
+"xm": "Bogotá."
+},
+{
+"k": "wg-125",
+"t": "MC",
+"d": "H",
+"en": "Which African country has the largest population?",
+"ms": "Negara Afrika manakah mempunyai penduduk paling ramai?",
+"o": [
+[
+"Nigeria",
+"Nigeria"
+],
+[
+"Ethiopia",
+"Ethiopia"
+],
+[
+"Egypt",
+"Mesir"
+],
+[
+"South Africa",
+"Afrika Selatan"
+]
+],
+"a": 0,
+"xe": "Over 200 million people.",
+"xm": "Lebih 200 juta orang."
+},
+{
+"k": "wg-126",
+"t": "MC",
+"d": "H",
+"en": "Which is the largest country in Africa by area?",
+"ms": "Negara manakah terbesar di Afrika mengikut keluasan?",
+"o": [
+[
+"DR Congo",
+"DR Congo"
+],
+[
+"Libya",
+"Libya"
+],
+[
+"Algeria",
+"Algeria"
+],
+[
+"Sudan",
+"Sudan"
+]
+],
+"a": 2,
+"xe": "Algeria, since South Sudan split off in 2011.",
+"xm": "Algeria, sejak Sudan Selatan berpisah pada 2011."
+},
+{
+"k": "wg-127",
+"t": "MC",
+"d": "H",
+"en": "Which is the largest country in South America?",
+"ms": "Negara manakah terbesar di Amerika Selatan?",
+"o": [
+[
+"Colombia",
+"Colombia"
+],
+[
+"Brazil",
+"Brazil"
+],
+[
+"Argentina",
+"Argentina"
+],
+[
+"Peru",
+"Peru"
+]
+],
+"a": 1,
+"xe": "Brazil.",
+"xm": "Brazil."
+},
+{
+"k": "wg-128",
+"t": "MC",
+"d": "H",
+"en": "Which mountain is the highest in North America?",
+"ms": "Gunung manakah tertinggi di Amerika Utara?",
+"o": [
+[
+"Mount Rainier",
+"Mount Rainier"
+],
+[
+"Denali",
+"Denali"
+],
+[
+"Mount Whitney",
+"Mount Whitney"
+],
+[
+"Mount Logan",
+"Mount Logan"
+]
+],
+"a": 1,
+"xe": "Denali, Alaska.",
+"xm": "Denali, Alaska."
+},
+{
+"k": "wg-129",
+"t": "MC",
+"d": "H",
+"en": "Which mountain is the highest in South America?",
+"ms": "Gunung manakah tertinggi di Amerika Selatan?",
+"o": [
+[
+"Chimborazo",
+"Chimborazo"
+],
+[
+"Huascarán",
+"Huascarán"
+],
+[
+"Illimani",
+"Illimani"
+],
+[
+"Aconcagua",
+"Aconcagua"
+]
+],
+"a": 3,
+"xe": "Aconcagua, Argentina.",
+"xm": "Aconcagua, Argentina."
+},
+{
+"k": "wg-130",
+"t": "MC",
+"d": "H",
+"en": "Which mountain is the highest in Western Europe (Alps)?",
+"ms": "Gunung manakah tertinggi di Eropah Barat (Alps)?",
+"o": [
+[
+"Matterhorn",
+"Matterhorn"
+],
+[
+"Eiger",
+"Eiger"
+],
+[
+"Zugspitze",
+"Zugspitze"
+],
+[
+"Mont Blanc",
+"Mont Blanc"
+]
+],
+"a": 3,
+"xe": "Mont Blanc.",
+"xm": "Mont Blanc."
+},
+{
+"k": "wg-131",
+"t": "MC",
+"d": "H",
+"en": "What is the second-highest mountain in the world?",
+"ms": "Apakah gunung kedua tertinggi di dunia?",
+"o": [
+[
+"Makalu",
+"Makalu"
+],
+[
+"K2",
+"K2"
+],
+[
+"Kangchenjunga",
+"Kangchenjunga"
+],
+[
+"Lhotse",
+"Lhotse"
+]
+],
+"a": 1,
+"xe": "K2.",
+"xm": "K2."
+},
+{
+"k": "wg-132",
+"t": "MC",
+"d": "H",
+"en": "Which river is the longest in Europe?",
+"ms": "Sungai manakah terpanjang di Eropah?",
+"o": [
+[
+"Danube",
+"Danube"
+],
+[
+"Rhine",
+"Rhine"
+],
+[
+"Dnieper",
+"Dnieper"
+],
+[
+"Volga",
+"Volga"
+]
+],
+"a": 3,
+"xe": "The Volga.",
+"xm": "Volga."
+},
+{
+"k": "wg-133",
+"t": "MC",
+"d": "H",
+"en": "Which river flows through the most countries?",
+"ms": "Sungai manakah mengalir melalui paling banyak negara?",
+"o": [
+[
+"Amazon",
+"Amazon"
+],
+[
+"Danube",
+"Danube"
+],
+[
+"Nile",
+"Nile"
+],
+[
+"Rhine",
+"Rhine"
+]
+],
+"a": 1,
+"xe": "10 countries.",
+"xm": "10 negara."
+},
+{
+"k": "wg-134",
+"t": "MC",
+"d": "H",
+"en": "Which river forms much of the border between the USA and Mexico?",
+"ms": "Sungai manakah membentuk sebahagian besar sempadan AS dan Mexico?",
+"o": [
+[
+"Rio Grande",
+"Rio Grande"
+],
+[
+"Colorado",
+"Colorado"
+],
+[
+"Mississippi",
+"Mississippi"
+],
+[
+"Missouri",
+"Missouri"
+]
+],
+"a": 0,
+"xe": "Rio Grande.",
+"xm": "Rio Grande."
+},
+{
+"k": "wg-135",
+"t": "MC",
+"d": "H",
+"en": "Which is the longest river in North America?",
+"ms": "Sungai manakah terpanjang di Amerika Utara?",
+"o": [
+[
+"Missouri",
+"Missouri"
+],
+[
+"Mississippi",
+"Mississippi"
+],
+[
+"Yukon",
+"Yukon"
+],
+[
+"Colorado",
+"Colorado"
+]
+],
+"a": 0,
+"xe": "Missouri, just ahead of the Mississippi.",
+"xm": "Missouri, sedikit lebih panjang daripada Mississippi."
+},
+{
+"k": "wg-136",
+"t": "MC",
+"d": "H",
+"en": "The Mekong River flows into which sea?",
+"ms": "Sungai Mekong mengalir ke laut mana?",
+"o": [
+[
+"Bay of Bengal",
+"Teluk Benggala"
+],
+[
+"South China Sea",
+"Laut China Selatan"
+],
+[
+"Andaman Sea",
+"Laut Andaman"
+],
+[
+"Java Sea",
+"Laut Jawa"
+]
+],
+"a": 1,
+"xe": "Via Vietnam's delta.",
+"xm": "Melalui delta Vietnam."
+},
+{
+"k": "wg-137",
+"t": "MC",
+"d": "H",
+"en": "Which strait separates Europe and Africa?",
+"ms": "Selat manakah memisahkan Eropah dan Afrika?",
+"o": [
+[
+"Bering Strait",
+"Selat Bering"
+],
+[
+"Strait of Gibraltar",
+"Selat Gibraltar"
+],
+[
+"Bosphorus",
+"Bosphorus"
+],
+[
+"Strait of Hormuz",
+"Selat Hormuz"
+]
+],
+"a": 1,
+"xe": "Gibraltar.",
+"xm": "Gibraltar."
+},
+{
+"k": "wg-138",
+"t": "MC",
+"d": "H",
+"en": "Which strait separates Asia and North America?",
+"ms": "Selat manakah memisahkan Asia dan Amerika Utara?",
+"o": [
+[
+"Bering Strait",
+"Selat Bering"
+],
+[
+"Strait of Malacca",
+"Selat Melaka"
+],
+[
+"Strait of Gibraltar",
+"Selat Gibraltar"
+],
+[
+"Torres Strait",
+"Selat Torres"
+]
+],
+"a": 0,
+"xe": "Bering Strait.",
+"xm": "Selat Bering."
+},
+{
+"k": "wg-139",
+"t": "MC",
+"d": "H",
+"en": "Which country is completely surrounded by South Africa?",
+"ms": "Negara manakah dikelilingi sepenuhnya oleh Afrika Selatan?",
+"o": [
+[
+"Eswatini",
+"Eswatini"
+],
+[
+"Botswana",
+"Botswana"
+],
+[
+"Namibia",
+"Namibia"
+],
+[
+"Lesotho",
+"Lesotho"
+]
+],
+"a": 3,
+"xe": "Lesotho.",
+"xm": "Lesotho."
+},
+{
+"k": "wg-140",
+"t": "MC",
+"d": "H",
+"en": "Which city-state is entirely surrounded by Rome?",
+"ms": "Negara kota manakah dikelilingi sepenuhnya oleh Rom?",
+"o": [
+[
+"Malta",
+"Malta"
+],
+[
+"Vatican City",
+"Kota Vatican"
+],
+[
+"San Marino",
+"San Marino"
+],
+[
+"Monaco",
+"Monaco"
+]
+],
+"a": 1,
+"xe": "Vatican City.",
+"xm": "Kota Vatican."
+},
+{
+"k": "wg-141",
+"t": "MC",
+"d": "H",
+"en": "Which desert covers much of Mongolia and northern China?",
+"ms": "Gurun manakah meliputi sebahagian besar Mongolia dan utara China?",
+"o": [
+[
+"Gobi",
+"Gobi"
+],
+[
+"Kalahari",
+"Kalahari"
+],
+[
+"Atacama",
+"Atacama"
+],
+[
+"Thar",
+"Thar"
+]
+],
+"a": 0,
+"xe": "The Gobi.",
+"xm": "Gobi."
+},
+{
+"k": "wg-142",
+"t": "MC",
+"d": "H",
+"en": "Which is the driest non-polar desert in the world?",
+"ms": "Gurun bukan kutub manakah paling kering di dunia?",
+"o": [
+[
+"Sahara",
+"Sahara"
+],
+[
+"Gobi",
+"Gobi"
+],
+[
+"Namib",
+"Namib"
+],
+[
+"Atacama",
+"Atacama"
+]
+],
+"a": 3,
+"xe": "Atacama, Chile.",
+"xm": "Atacama, Chile."
+},
+{
+"k": "wg-143",
+"t": "MC",
+"d": "H",
+"en": "Which country has the largest area of tropical rainforest?",
+"ms": "Negara manakah mempunyai kawasan hutan hujan tropika terbesar?",
+"o": [
+[
+"Indonesia",
+"Indonesia"
+],
+[
+"DR Congo",
+"DR Congo"
+],
+[
+"Peru",
+"Peru"
+],
+[
+"Brazil",
+"Brazil"
+]
+],
+"a": 3,
+"xe": "The Amazon, mostly in Brazil.",
+"xm": "Amazon, kebanyakannya di Brazil."
+},
+{
+"k": "wg-144",
+"t": "MC",
+"d": "H",
+"en": "Which ocean is the smallest?",
+"ms": "Lautan manakah paling kecil?",
+"o": [
+[
+"Indian",
+"Hindi"
+],
+[
+"Southern",
+"Selatan"
+],
+[
+"Atlantic",
+"Atlantik"
+],
+[
+"Arctic",
+"Artik"
+]
+],
+"a": 3,
+"xe": "The Arctic Ocean.",
+"xm": "Lautan Artik."
+},
+{
+"k": "wg-145",
+"t": "MC",
+"d": "H",
+"en": "Mount Kinabalu is on which island?",
+"ms": "Gunung Kinabalu terletak di pulau mana?",
+"o": [
+[
+"Java",
+"Jawa"
+],
+[
+"Sulawesi",
+"Sulawesi"
+],
+[
+"Borneo",
+"Borneo"
+],
+[
+"Sumatra",
+"Sumatera"
+]
+],
+"a": 2,
+"xe": "Sabah, Borneo.",
+"xm": "Sabah, Borneo."
+},
+{
+"k": "wg-146",
+"t": "MC",
+"d": "H",
+"en": "Which country has the most islands in the world?",
+"ms": "Negara manakah mempunyai pulau terbanyak di dunia?",
+"o": [
+[
+"Philippines",
+"Filipina"
+],
+[
+"Norway",
+"Norway"
+],
+[
+"Sweden",
+"Sweden"
+],
+[
+"Indonesia",
+"Indonesia"
+]
+],
+"a": 2,
+"xe": "About 267,000 islands.",
+"xm": "Kira-kira 267,000 pulau."
+},
+{
+"k": "wg-147",
+"t": "MC",
+"d": "H",
+"en": "Which is the largest country in Europe entirely within the continent?",
+"ms": "Negara manakah terbesar di Eropah yang sepenuhnya dalam benua itu?",
+"o": [
+[
+"Ukraine",
+"Ukraine"
+],
+[
+"France",
+"Perancis"
+],
+[
+"Spain",
+"Sepanyol"
+],
+[
+"Germany",
+"Jerman"
+]
+],
+"a": 0,
+"xe": "Ukraine.",
+"xm": "Ukraine."
+},
+{
+"k": "wg-148",
+"t": "MC",
+"d": "H",
+"en": "The Great Barrier Reef lies off which Australian state?",
+"ms": "Terumbu Great Barrier terletak di luar negeri Australia mana?",
+"o": [
+[
+"New South Wales",
+"New South Wales"
+],
+[
+"Victoria",
+"Victoria"
+],
+[
+"Western Australia",
+"Western Australia"
+],
+[
+"Queensland",
+"Queensland"
+]
+],
+"a": 3,
+"xe": "Queensland.",
+"xm": "Queensland."
+},
+{
+"k": "wg-149",
+"t": "TF",
+"d": "H",
+"en": "The Danube flows through Vienna and Budapest.",
+"ms": "Danube mengalir melalui Vienna dan Budapest.",
+"a": true,
+"xe": "Also Bratislava and Belgrade.",
+"xm": "Juga Bratislava dan Belgrade."
+},
+{
+"k": "wg-150",
+"t": "TF",
+"d": "H",
+"en": "Greenland is part of the Kingdom of Denmark.",
+"ms": "Greenland sebahagian daripada Kerajaan Denmark.",
+"a": true,
+"xe": "An autonomous territory.",
+"xm": "Wilayah autonomi."
+},
+{
+"k": "wg-151",
+"t": "TF",
+"d": "H",
+"en": "Bolivia has a coastline.",
+"ms": "Bolivia mempunyai garis pantai.",
+"a": false,
+"xe": "It's landlocked.",
+"xm": "Ia terkurung daratan."
+},
+{
+"k": "wg-152",
+"t": "NUM",
+"d": "H",
+"en": "How many countries are there in Africa (UN members)?",
+"ms": "Berapakah negara di Afrika (ahli PBB)?",
+"a": 54,
+"xe": "54.",
+"xm": "54."
+},
+{
+"k": "wg-153",
+"t": "NUM",
+"d": "H",
+"en": "How many states does the USA have?",
+"ms": "Berapakah negeri di AS?",
+"a": 50,
+"xe": "50.",
+"xm": "50."
+},
+{
+"k": "wg-154",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Kazakhstan?",
+"ms": "Apakah ibu negara Kazakhstan?",
+"o": [
+[
+"Astana",
+"Astana"
+],
+[
+"Almaty",
+"Almaty"
+],
+[
+"Bishkek",
+"Bishkek"
+],
+[
+"Tashkent",
+"Tashkent"
+]
+],
+"a": 0,
+"xe": "Astana.",
+"xm": "Astana."
+},
+{
+"k": "wg-155",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Mongolia?",
+"ms": "Apakah ibu negara Mongolia?",
+"o": [
+[
+"Hohhot",
+"Hohhot"
+],
+[
+"Ulaanbaatar",
+"Ulaanbaatar"
+],
+[
+"Almaty",
+"Almaty"
+],
+[
+"Erdenet",
+"Erdenet"
+]
+],
+"a": 1,
+"xe": "Ulaanbaatar.",
+"xm": "Ulaanbaatar."
+},
+{
+"k": "wg-156",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Bhutan?",
+"ms": "Apakah ibu negara Bhutan?",
+"o": [
+[
+"Thimphu",
+"Thimphu"
+],
+[
+"Paro",
+"Paro"
+],
+[
+"Punakha",
+"Punakha"
+],
+[
+"Kathmandu",
+"Kathmandu"
+]
+],
+"a": 0,
+"xe": "Thimphu.",
+"xm": "Thimphu."
+},
+{
+"k": "wg-157",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Ethiopia?",
+"ms": "Apakah ibu negara Ethiopia?",
+"o": [
+[
+"Addis Ababa",
+"Addis Ababa"
+],
+[
+"Asmara",
+"Asmara"
+],
+[
+"Nairobi",
+"Nairobi"
+],
+[
+"Djibouti",
+"Djibouti"
+]
+],
+"a": 0,
+"xe": "Addis Ababa.",
+"xm": "Addis Ababa."
+},
+{
+"k": "wg-158",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Tanzania?",
+"ms": "Apakah ibu negara Tanzania?",
+"o": [
+[
+"Arusha",
+"Arusha"
+],
+[
+"Zanzibar",
+"Zanzibar"
+],
+[
+"Dodoma",
+"Dodoma"
+],
+[
+"Dar es Salaam",
+"Dar es Salaam"
+]
+],
+"a": 2,
+"xe": "Dodoma (Dar es Salaam is the largest city).",
+"xm": "Dodoma (Dar es Salaam bandar terbesar)."
+},
+{
+"k": "wg-159",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Côte d'Ivoire?",
+"ms": "Apakah ibu negara Côte d'Ivoire?",
+"o": [
+[
+"Abidjan",
+"Abidjan"
+],
+[
+"Accra",
+"Accra"
+],
+[
+"Dakar",
+"Dakar"
+],
+[
+"Yamoussoukro",
+"Yamoussoukro"
+]
+],
+"a": 3,
+"xe": "Yamoussoukro (Abidjan is the largest city).",
+"xm": "Yamoussoukro (Abidjan bandar terbesar)."
+},
+{
+"k": "wg-160",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Bolivia's government?",
+"ms": "Di manakah pusat kerajaan Bolivia?",
+"o": [
+[
+"Sucre",
+"Sucre"
+],
+[
+"Santa Cruz",
+"Santa Cruz"
+],
+[
+"Cochabamba",
+"Cochabamba"
+],
+[
+"La Paz",
+"La Paz"
+]
+],
+"a": 3,
+"xe": "La Paz (Sucre is the constitutional capital).",
+"xm": "La Paz (Sucre ibu negara perlembagaan)."
+},
+{
+"k": "wg-161",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Ecuador?",
+"ms": "Apakah ibu negara Ecuador?",
+"o": [
+[
+"Lima",
+"Lima"
+],
+[
+"Quito",
+"Quito"
+],
+[
+"Guayaquil",
+"Guayaquil"
+],
+[
+"Cuenca",
+"Cuenca"
+]
+],
+"a": 1,
+"xe": "Quito.",
+"xm": "Quito."
+},
+{
+"k": "wg-162",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Venezuela?",
+"ms": "Apakah ibu negara Venezuela?",
+"o": [
+[
+"Maracaibo",
+"Maracaibo"
+],
+[
+"Bogotá",
+"Bogotá"
+],
+[
+"Valencia",
+"Valencia"
+],
+[
+"Caracas",
+"Caracas"
+]
+],
+"a": 3,
+"xe": "Caracas.",
+"xm": "Caracas."
+},
+{
+"k": "wg-163",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Uruguay?",
+"ms": "Apakah ibu negara Uruguay?",
+"o": [
+[
+"Asunción",
+"Asunción"
+],
+[
+"Buenos Aires",
+"Buenos Aires"
+],
+[
+"Salto",
+"Salto"
+],
+[
+"Montevideo",
+"Montevideo"
+]
+],
+"a": 3,
+"xe": "Montevideo.",
+"xm": "Montevideo."
+},
+{
+"k": "wg-164",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Paraguay?",
+"ms": "Apakah ibu negara Paraguay?",
+"o": [
+[
+"La Paz",
+"La Paz"
+],
+[
+"Encarnación",
+"Encarnación"
+],
+[
+"Asunción",
+"Asunción"
+],
+[
+"Montevideo",
+"Montevideo"
+]
+],
+"a": 2,
+"xe": "Asunción.",
+"xm": "Asunción."
+},
+{
+"k": "wg-165",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Iceland?",
+"ms": "Apakah ibu negara Iceland?",
+"o": [
+[
+"Tórshavn",
+"Tórshavn"
+],
+[
+"Reykjavík",
+"Reykjavík"
+],
+[
+"Akureyri",
+"Akureyri"
+],
+[
+"Oslo",
+"Oslo"
+]
+],
+"a": 1,
+"xe": "Reykjavík.",
+"xm": "Reykjavík."
+},
+{
+"k": "wg-166",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Hungary?",
+"ms": "Apakah ibu negara Hungary?",
+"o": [
+[
+"Budapest",
+"Budapest"
+],
+[
+"Debrecen",
+"Debrecen"
+],
+[
+"Vienna",
+"Vienna"
+],
+[
+"Prague",
+"Prague"
+]
+],
+"a": 0,
+"xe": "Budapest.",
+"xm": "Budapest."
+},
+{
+"k": "wg-167",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of the Czech Republic?",
+"ms": "Apakah ibu negara Republik Czech?",
+"o": [
+[
+"Brno",
+"Brno"
+],
+[
+"Bratislava",
+"Bratislava"
+],
+[
+"Vienna",
+"Vienna"
+],
+[
+"Prague",
+"Prague"
+]
+],
+"a": 3,
+"xe": "Prague.",
+"xm": "Prague."
+},
+{
+"k": "wg-168",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Croatia?",
+"ms": "Apakah ibu negara Croatia?",
+"o": [
+[
+"Dubrovnik",
+"Dubrovnik"
+],
+[
+"Ljubljana",
+"Ljubljana"
+],
+[
+"Zagreb",
+"Zagreb"
+],
+[
+"Split",
+"Split"
+]
+],
+"a": 2,
+"xe": "Zagreb.",
+"xm": "Zagreb."
+},
+{
+"k": "wg-169",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Romania?",
+"ms": "Apakah ibu negara Romania?",
+"o": [
+[
+"Budapest",
+"Budapest"
+],
+[
+"Bucharest",
+"Bucharest"
+],
+[
+"Cluj-Napoca",
+"Cluj-Napoca"
+],
+[
+"Sofia",
+"Sofia"
+]
+],
+"a": 1,
+"xe": "Bucharest.",
+"xm": "Bucharest."
+},
+{
+"k": "wg-170",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Ukraine?",
+"ms": "Apakah ibu negara Ukraine?",
+"o": [
+[
+"Lviv",
+"Lviv"
+],
+[
+"Odesa",
+"Odesa"
+],
+[
+"Kharkiv",
+"Kharkiv"
+],
+[
+"Kyiv",
+"Kyiv"
+]
+],
+"a": 3,
+"xe": "Kyiv.",
+"xm": "Kyiv."
+},
+{
+"k": "wg-171",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Fiji?",
+"ms": "Apakah ibu negara Fiji?",
+"o": [
+[
+"Nadi",
+"Nadi"
+],
+[
+"Apia",
+"Apia"
+],
+[
+"Nukuʻalofa",
+"Nukuʻalofa"
+],
+[
+"Suva",
+"Suva"
+]
+],
+"a": 3,
+"xe": "Suva.",
+"xm": "Suva."
+},
+{
+"k": "wg-172",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Papua New Guinea?",
+"ms": "Apakah ibu negara Papua New Guinea?",
+"o": [
+[
+"Honiara",
+"Honiara"
+],
+[
+"Port Moresby",
+"Port Moresby"
+],
+[
+"Lae",
+"Lae"
+],
+[
+"Jayapura",
+"Jayapura"
+]
+],
+"a": 1,
+"xe": "Port Moresby.",
+"xm": "Port Moresby."
+},
+{
+"k": "wg-173",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of Jordan?",
+"ms": "Apakah ibu negara Jordan?",
+"o": [
+[
+"Amman",
+"Amman"
+],
+[
+"Aqaba",
+"Aqaba"
+],
+[
+"Damascus",
+"Damascus"
+],
+[
+"Beirut",
+"Beirut"
+]
+],
+"a": 0,
+"xe": "Amman.",
+"xm": "Amman."
+},
+{
+"k": "wg-174",
+"t": "MC",
+"d": "X",
+"en": "What is the capital of the United Arab Emirates?",
+"ms": "Apakah ibu negara Emiriah Arab Bersatu?",
+"o": [
+[
+"Doha",
+"Doha"
+],
+[
+"Abu Dhabi",
+"Abu Dhabi"
+],
+[
+"Dubai",
+"Dubai"
+],
+[
+"Sharjah",
+"Sharjah"
+]
+],
+"a": 1,
+"xe": "Abu Dhabi.",
+"xm": "Abu Dhabi."
+},
+{
+"k": "wg-175",
+"t": "MC",
+"d": "X",
+"en": "Which country has the most borders with other countries (land neighbours)?",
+"ms": "Negara manakah mempunyai paling banyak jiran darat?",
+"o": [
+[
+"China (and Russia)",
+"China (dan Rusia)"
+],
+[
+"Brazil",
+"Brazil"
+],
+[
+"Germany",
+"Jerman"
+],
+[
+"India",
+"India"
+]
+],
+"a": 0,
+"xe": "14 neighbours each.",
+"xm": "14 jiran setiap satu."
+},
+{
+"k": "wg-176",
+"t": "MC",
+"d": "X",
+"en": "Which two countries are doubly landlocked, surrounded only by landlocked countries?",
+"ms": "Dua negara manakah terkurung daratan berganda?",
+"o": [
+[
+"Liechtenstein and Uzbekistan",
+"Liechtenstein dan Uzbekistan"
+],
+[
+"Switzerland and Austria",
+"Switzerland dan Austria"
+],
+[
+"Mongolia and Nepal",
+"Mongolia dan Nepal"
+],
+[
+"Bolivia and Paraguay",
+"Bolivia dan Paraguay"
+]
+],
+"a": 0,
+"xe": "Liechtenstein and Uzbekistan.",
+"xm": "Liechtenstein dan Uzbekistan."
+},
+{
+"k": "wg-177",
+"t": "MC",
+"d": "X",
+"en": "What is the largest landlocked country in the world?",
+"ms": "Apakah negara terkurung daratan terbesar di dunia?",
+"o": [
+[
+"Kazakhstan",
+"Kazakhstan"
+],
+[
+"Mongolia",
+"Mongolia"
+],
+[
+"Chad",
+"Chad"
+],
+[
+"Bolivia",
+"Bolivia"
+]
+],
+"a": 0,
+"xe": "Kazakhstan.",
+"xm": "Kazakhstan."
+},
+{
+"k": "wg-178",
+"t": "MC",
+"d": "X",
+"en": "Which lake is the largest in Africa?",
+"ms": "Tasik manakah terbesar di Afrika?",
+"o": [
+[
+"Lake Chad",
+"Tasik Chad"
+],
+[
+"Lake Victoria",
+"Tasik Victoria"
+],
+[
+"Lake Tanganyika",
+"Tasik Tanganyika"
+],
+[
+"Lake Malawi",
+"Tasik Malawi"
+]
+],
+"a": 1,
+"xe": "Lake Victoria.",
+"xm": "Tasik Victoria."
+},
+{
+"k": "wg-179",
+"t": "MC",
+"d": "X",
+"en": "Which is the largest freshwater lake by surface area?",
+"ms": "Tasik air tawar manakah terbesar mengikut keluasan permukaan?",
+"o": [
+[
+"Lake Huron",
+"Tasik Huron"
+],
+[
+"Lake Superior",
+"Tasik Superior"
+],
+[
+"Lake Victoria",
+"Tasik Victoria"
+],
+[
+"Lake Baikal",
+"Tasik Baikal"
+]
+],
+"a": 1,
+"xe": "Lake Superior.",
+"xm": "Tasik Superior."
+},
+{
+"k": "wg-180",
+"t": "MC",
+"d": "X",
+"en": "Which waterfall lies on the border of Zambia and Zimbabwe?",
+"ms": "Air terjun manakah terletak di sempadan Zambia dan Zimbabwe?",
+"o": [
+[
+"Victoria Falls",
+"Air Terjun Victoria"
+],
+[
+"Niagara Falls",
+"Air Terjun Niagara"
+],
+[
+"Iguazu Falls",
+"Air Terjun Iguazu"
+],
+[
+"Angel Falls",
+"Air Terjun Angel"
+]
+],
+"a": 0,
+"xe": "Victoria Falls.",
+"xm": "Air Terjun Victoria."
+},
+{
+"k": "wg-181",
+"t": "MC",
+"d": "X",
+"en": "Iguazu Falls lies on the border of Argentina and which country?",
+"ms": "Air Terjun Iguazu terletak di sempadan Argentina dan negara mana?",
+"o": [
+[
+"Uruguay",
+"Uruguay"
+],
+[
+"Brazil",
+"Brazil"
+],
+[
+"Paraguay",
+"Paraguay"
+],
+[
+"Chile",
+"Chile"
+]
+],
+"a": 1,
+"xe": "Brazil.",
+"xm": "Brazil."
+},
+{
+"k": "wg-182",
+"t": "MC",
+"d": "X",
+"en": "Niagara Falls lies between the USA and which country?",
+"ms": "Air Terjun Niagara terletak antara AS dan negara mana?",
+"o": [
+[
+"Cuba",
+"Cuba"
+],
+[
+"Greenland",
+"Greenland"
+],
+[
+"Canada",
+"Kanada"
+],
+[
+"Mexico",
+"Mexico"
+]
+],
+"a": 2,
+"xe": "Canada.",
+"xm": "Kanada."
+},
+{
+"k": "wg-183",
+"t": "MC",
+"d": "X",
+"en": "Which sea lies between Italy and the Balkans?",
+"ms": "Laut manakah terletak antara Itali dan Balkan?",
+"o": [
+[
+"Adriatic Sea",
+"Laut Adriatik"
+],
+[
+"Aegean Sea",
+"Laut Aegean"
+],
+[
+"Black Sea",
+"Laut Hitam"
+],
+[
+"Tyrrhenian Sea",
+"Laut Tyrrhenia"
+]
+],
+"a": 0,
+"xe": "The Adriatic.",
+"xm": "Adriatik."
+},
+{
+"k": "wg-184",
+"t": "MC",
+"d": "X",
+"en": "Which sea lies between Greece and Turkey?",
+"ms": "Laut manakah terletak antara Greece dan Turki?",
+"o": [
+[
+"Ionian Sea",
+"Laut Ionia"
+],
+[
+"Caspian Sea",
+"Laut Kaspia"
+],
+[
+"Aegean Sea",
+"Laut Aegean"
+],
+[
+"Adriatic Sea",
+"Laut Adriatik"
+]
+],
+"a": 2,
+"xe": "The Aegean.",
+"xm": "Aegean."
+},
+{
+"k": "wg-185",
+"t": "MC",
+"d": "X",
+"en": "What is the world's largest inland body of water?",
+"ms": "Apakah badan air pedalaman terbesar di dunia?",
+"o": [
+[
+"Aral Sea",
+"Laut Aral"
+],
+[
+"Caspian Sea",
+"Laut Kaspia"
+],
+[
+"Lake Superior",
+"Tasik Superior"
+],
+[
+"Lake Baikal",
+"Tasik Baikal"
+]
+],
+"a": 1,
+"xe": "The Caspian Sea.",
+"xm": "Laut Kaspia."
+},
+{
+"k": "wg-186",
+"t": "MC",
+"d": "X",
+"en": "Which sea shrank dramatically due to Soviet irrigation projects?",
+"ms": "Laut manakah mengecil teruk akibat projek pengairan Soviet?",
+"o": [
+[
+"Aral Sea",
+"Laut Aral"
+],
+[
+"Caspian Sea",
+"Laut Kaspia"
+],
+[
+"Black Sea",
+"Laut Hitam"
+],
+[
+"Dead Sea",
+"Laut Mati"
+]
+],
+"a": 0,
+"xe": "The Aral Sea.",
+"xm": "Laut Aral."
+},
+{
+"k": "wg-187",
+"t": "MC",
+"d": "X",
+"en": "Which river has its source in the Black Forest of Germany?",
+"ms": "Sungai manakah berpunca di Black Forest, Jerman?",
+"o": [
+[
+"Rhine",
+"Rhine"
+],
+[
+"Elbe",
+"Elbe"
+],
+[
+"Oder",
+"Oder"
+],
+[
+"Danube",
+"Danube"
+]
+],
+"a": 3,
+"xe": "The Danube.",
+"xm": "Danube."
+},
+{
+"k": "wg-188",
+"t": "MC",
+"d": "X",
+"en": "Which is the highest capital city in the world (seat of government)?",
+"ms": "Ibu negara manakah tertinggi di dunia (pusat kerajaan)?",
+"o": [
+[
+"Bogotá",
+"Bogotá"
+],
+[
+"Thimphu",
+"Thimphu"
+],
+[
+"La Paz",
+"La Paz"
+],
+[
+"Quito",
+"Quito"
+]
+],
+"a": 2,
+"xe": "About 3,600 m.",
+"xm": "Kira-kira 3,600 m."
+},
+{
+"k": "wg-189",
+"t": "MC",
+"d": "X",
+"en": "Which is the northernmost capital city of a sovereign state?",
+"ms": "Ibu negara manakah paling utara bagi negara berdaulat?",
+"o": [
+[
+"Nuuk",
+"Nuuk"
+],
+[
+"Reykjavík",
+"Reykjavík"
+],
+[
+"Oslo",
+"Oslo"
+],
+[
+"Helsinki",
+"Helsinki"
+]
+],
+"a": 1,
+"xe": "Reykjavík.",
+"xm": "Reykjavík."
+},
+{
+"k": "wg-190",
+"t": "MC",
+"d": "X",
+"en": "Which is the southernmost capital city of a sovereign state?",
+"ms": "Ibu negara manakah paling selatan bagi negara berdaulat?",
+"o": [
+[
+"Buenos Aires",
+"Buenos Aires"
+],
+[
+"Montevideo",
+"Montevideo"
+],
+[
+"Wellington",
+"Wellington"
+],
+[
+"Canberra",
+"Canberra"
+]
+],
+"a": 2,
+"xe": "Wellington.",
+"xm": "Wellington."
+},
+{
+"k": "wg-191",
+"t": "MC",
+"d": "X",
+"en": "Which mountain range runs along the western coast of South America?",
+"ms": "Banjaran manakah mengunjur di sepanjang pantai barat Amerika Selatan?",
+"o": [
+[
+"Andes",
+"Andes"
+],
+[
+"Rockies",
+"Rockies"
+],
+[
+"Alps",
+"Alps"
+],
+[
+"Atlas",
+"Atlas"
+]
+],
+"a": 0,
+"xe": "The Andes.",
+"xm": "Andes."
+},
+{
+"k": "wg-192",
+"t": "MC",
+"d": "X",
+"en": "Which mountain range is in north-west Africa?",
+"ms": "Banjaran manakah terletak di barat laut Afrika?",
+"o": [
+[
+"Drakensberg",
+"Drakensberg"
+],
+[
+"Ethiopian Highlands",
+"Tanah Tinggi Ethiopia"
+],
+[
+"Ruwenzori",
+"Ruwenzori"
+],
+[
+"Atlas Mountains",
+"Banjaran Atlas"
+]
+],
+"a": 3,
+"xe": "The Atlas.",
+"xm": "Atlas."
+},
+{
+"k": "wg-193",
+"t": "MC",
+"d": "X",
+"en": "Which line of latitude is at about 23.4° north?",
+"ms": "Garis lintang manakah pada kira-kira 23.4° utara?",
+"o": [
+[
+"Tropic of Capricorn",
+"Garisan Jadi"
+],
+[
+"Arctic Circle",
+"Bulatan Artik"
+],
+[
+"Equator",
+"Khatulistiwa"
+],
+[
+"Tropic of Cancer",
+"Garisan Sartan"
+]
+],
+"a": 3,
+"xe": "Tropic of Cancer.",
+"xm": "Garisan Sartan."
+},
+{
+"k": "wg-194",
+"t": "MC",
+"d": "X",
+"en": "Which line roughly follows 180° longitude?",
+"ms": "Garisan manakah lebih kurang mengikut longitud 180°?",
+"o": [
+[
+"International Date Line",
+"Garisan Tarikh Antarabangsa"
+],
+[
+"Prime Meridian",
+"Meridian Utama"
+],
+[
+"Equator",
+"Khatulistiwa"
+],
+[
+"Tropic of Capricorn",
+"Garisan Jadi"
+]
+],
+"a": 0,
+"xe": "Date Line.",
+"xm": "Garisan Tarikh."
+},
+{
+"k": "wg-195",
+"t": "MC",
+"d": "X",
+"en": "Which country contains the 'Ring of Fire' volcano Krakatoa?",
+"ms": "Negara manakah mempunyai gunung berapi Krakatoa?",
+"o": [
+[
+"Papua New Guinea",
+"Papua New Guinea"
+],
+[
+"Indonesia",
+"Indonesia"
+],
+[
+"Philippines",
+"Filipina"
+],
+[
+"Japan",
+"Jepun"
+]
+],
+"a": 1,
+"xe": "Sunda Strait, Indonesia.",
+"xm": "Selat Sunda, Indonesia."
+},
+{
+"k": "wg-196",
+"t": "MC",
+"d": "X",
+"en": "Which large island nation lies off the south-east coast of Africa?",
+"ms": "Negara pulau besar manakah terletak di luar pantai tenggara Afrika?",
+"o": [
+[
+"Iceland",
+"Iceland"
+],
+[
+"Cuba",
+"Cuba"
+],
+[
+"Madagascar",
+"Madagascar"
+],
+[
+"Sri Lanka",
+"Sri Lanka"
+]
+],
+"a": 2,
+"xe": "Madagascar.",
+"xm": "Madagascar."
+},
+{
+"k": "wg-197",
+"t": "MC",
+"d": "X",
+"en": "Which country owns the Galápagos Islands?",
+"ms": "Negara manakah memiliki Kepulauan Galápagos?",
+"o": [
+[
+"Ecuador",
+"Ecuador"
+],
+[
+"Peru",
+"Peru"
+],
+[
+"Chile",
+"Chile"
+],
+[
+"Colombia",
+"Colombia"
+]
+],
+"a": 0,
+"xe": "Ecuador.",
+"xm": "Ecuador."
+},
+{
+"k": "wg-198",
+"t": "MC",
+"d": "X",
+"en": "Which country owns the Canary Islands?",
+"ms": "Negara manakah memiliki Kepulauan Canary?",
+"o": [
+[
+"Portugal",
+"Portugal"
+],
+[
+"Morocco",
+"Maghribi"
+],
+[
+"France",
+"Perancis"
+],
+[
+"Spain",
+"Sepanyol"
+]
+],
+"a": 3,
+"xe": "Spain.",
+"xm": "Sepanyol."
+},
+{
+"k": "wg-199",
+"t": "MC",
+"d": "X",
+"en": "Which country owns the Azores?",
+"ms": "Negara manakah memiliki Azores?",
+"o": [
+[
+"France",
+"Perancis"
+],
+[
+"Portugal",
+"Portugal"
+],
+[
+"Spain",
+"Sepanyol"
+],
+[
+"UK",
+"UK"
+]
+],
+"a": 1,
+"xe": "Portugal.",
+"xm": "Portugal."
+},
+{
+"k": "wg-200",
+"t": "MC",
+"d": "X",
+"en": "Which mountain is the highest in Southeast Asia?",
+"ms": "Gunung manakah tertinggi di Asia Tenggara?",
+"o": [
+[
+"Kinabalu",
+"Kinabalu"
+],
+[
+"Puncak Jaya",
+"Puncak Jaya"
+],
+[
+"Fansipan",
+"Fansipan"
+],
+[
+"Hkakabo Razi",
+"Hkakabo Razi"
+]
+],
+"a": 3,
+"xe": "Myanmar, about 5,881 m.",
+"xm": "Myanmar, kira-kira 5,881 m."
+},
+{
+"k": "wg-201",
+"t": "MC",
+"d": "X",
+"en": "Which is the highest island peak in the world, in Indonesia's Papua?",
+"ms": "Puncak pulau manakah tertinggi di dunia, di Papua Indonesia?",
+"o": [
+[
+"Puncak Jaya",
+"Puncak Jaya"
+],
+[
+"Kinabalu",
+"Kinabalu"
+],
+[
+"Mount Wilhelm",
+"Mount Wilhelm"
+],
+[
+"Semeru",
+"Semeru"
+]
+],
+"a": 0,
+"xe": "4,884 m on New Guinea.",
+"xm": "4,884 m di New Guinea."
+},
+{
+"k": "wg-202",
+"t": "TF",
+"d": "X",
+"en": "Lake Baikal holds about a fifth of the world's unfrozen surface fresh water.",
+"ms": "Tasik Baikal menyimpan kira-kira satu perlima air tawar permukaan dunia yang tidak beku.",
+"a": true,
+"xe": "About 20%.",
+"xm": "Kira-kira 20%."
+},
+{
+"k": "wg-203",
+"t": "TF",
+"d": "X",
+"en": "Australia is wider than the Moon.",
+"ms": "Australia lebih lebar daripada Bulan.",
+"a": true,
+"xe": "~4,000 km vs ~3,474 km.",
+"xm": "~4,000 km lawan ~3,474 km."
+},
+{
+"k": "wg-204",
+"t": "TF",
+"d": "X",
+"en": "Alaska is the largest US state by area.",
+"ms": "Alaska ialah negeri AS terbesar mengikut keluasan.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "wg-205",
+"t": "TF",
+"d": "X",
+"en": "Mount Kinabalu is higher than 4,000 metres.",
+"ms": "Gunung Kinabalu lebih tinggi daripada 4,000 meter.",
+"a": true,
+"xe": "4,095 m.",
+"xm": "4,095 m."
+},
+{
+"k": "wg-206",
+"t": "NUM",
+"d": "X",
+"en": "How many US states border Canada?",
+"ms": "Berapakah negeri AS bersempadan dengan Kanada?",
+"a": 13,
+"xe": "Including Alaska.",
+"xm": "Termasuk Alaska."
+},
+{
+"k": "wg-207",
+"t": "NUM",
+"d": "X",
+"en": "How many countries border Germany?",
+"ms": "Berapakah negara bersempadan dengan Jerman?",
+"a": 9,
+"xe": "Nine.",
+"xm": "Sembilan."
 }
 ]
 }
