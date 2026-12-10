@@ -1425,34 +1425,6 @@
 "xm": "MH370, dalam perjalanan ke Beijing."
 },
 {
-"k": "myh-061",
-"t": "MC",
-"d": "E",
-"en": "Who was the first Malaysian in space, in 2007?",
-"ms": "Siapakah rakyat Malaysia pertama ke angkasa lepas pada 2007?",
-"o": [
-[
-"Mahathir Mohamad",
-"Mahathir Mohamad"
-],
-[
-"Lee Chong Wei",
-"Lee Chong Wei"
-],
-[
-"Sheikh Muszaphar Shukor",
-"Sheikh Muszaphar Shukor"
-],
-[
-"Azhar Mansor",
-"Azhar Mansor"
-]
-],
-"a": 2,
-"xe": "He flew to the International Space Station.",
-"xm": "Beliau terbang ke Stesen Angkasa Antarabangsa."
-},
-{
 "k": "myh-062",
 "t": "MC",
 "d": "E",
@@ -3860,62 +3832,6 @@
 "xm": "Ditandatangani pada 2 Disember 1989."
 },
 {
-"k": "myh-162",
-"t": "MC",
-"d": "X",
-"en": "Who was the first Malaysian to reach the summit of Mount Everest, in 1997?",
-"ms": "Siapakah rakyat Malaysia pertama tiba di puncak Gunung Everest pada 1997?",
-"o": [
-[
-"Sheikh Muszaphar",
-"Sheikh Muszaphar"
-],
-[
-"M. Magendran",
-"M. Magendran"
-],
-[
-"N. Mohanadas",
-"N. Mohanadas"
-],
-[
-"Azhar Mansor",
-"Azhar Mansor"
-]
-],
-"a": 1,
-"xe": "M. Magendran, 23 May 1997.",
-"xm": "M. Magendran, 23 Mei 1997."
-},
-{
-"k": "myh-163",
-"t": "MC",
-"d": "X",
-"en": "Who became the first Malaysian to sail solo around the world in 1999?",
-"ms": "Siapakah rakyat Malaysia pertama belayar solo mengelilingi dunia pada 1999?",
-"o": [
-[
-"M. Magendran",
-"M. Magendran"
-],
-[
-"Sheikh Muszaphar",
-"Sheikh Muszaphar"
-],
-[
-"Nicol David",
-"Nicol David"
-],
-[
-"Azhar Mansor",
-"Azhar Mansor"
-]
-],
-"a": 3,
-"xe": "Azhar Mansor.",
-"xm": "Azhar Mansor."
-},
-{
 "k": "myh-164",
 "t": "MC",
 "d": "X",
@@ -4792,6 +4708,72 @@
 "a": true,
 "xe": "Some of the first rubber trees in Malaya.",
 "xm": "Antara pokok getah pertama di Tanah Melayu."
+},
+{
+"k": "myh-205",
+"t": "MC",
+"d": "E",
+"en": "Which city became Malaysia's new administrative centre near Kuala Lumpur?",
+"ms": "Bandar manakah menjadi pusat pentadbiran baharu Malaysia berhampiran Kuala Lumpur?",
+"o": [
+[
+"Shah Alam",
+"Shah Alam"
+],
+[
+"Petaling Jaya",
+"Petaling Jaya"
+],
+[
+"Putrajaya",
+"Putrajaya"
+],
+[
+"Cyberjaya",
+"Cyberjaya"
+]
+],
+"a": 2,
+"xe": "Putrajaya.",
+"xm": "Putrajaya."
+},
+{
+"k": "myh-206",
+"t": "TF",
+"d": "E",
+"en": "The Portuguese ruled Melaka before the Dutch.",
+"ms": "Portugis memerintah Melaka sebelum Belanda.",
+"a": true,
+"xe": "1511–1641.",
+"xm": "1511–1641."
+},
+{
+"k": "myh-207",
+"t": "MC",
+"d": "X",
+"en": "Which Japanese general led the invasion of Malaya, nicknamed the 'Tiger of Malaya'?",
+"ms": "Jeneral Jepun manakah memimpin serangan ke atas Tanah Melayu, digelar 'Harimau Malaya'?",
+"o": [
+[
+"Tomoyuki Yamashita",
+"Tomoyuki Yamashita"
+],
+[
+"Hideki Tojo",
+"Hideki Tojo"
+],
+[
+"Isoroku Yamamoto",
+"Isoroku Yamamoto"
+],
+[
+"Masaharu Homma",
+"Masaharu Homma"
+]
+],
+"a": 0,
+"xe": "General Yamashita.",
+"xm": "Jeneral Yamashita."
 }
 ]
 }

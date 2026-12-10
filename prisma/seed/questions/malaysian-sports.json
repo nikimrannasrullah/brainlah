@@ -742,6 +742,4006 @@
 "a": 2010,
 "xe": "2010.",
 "xm": "2010."
+},
+{
+"k": "mys-039",
+"t": "MC",
+"d": "E",
+"en": "Which sport is Malaysia most famous for at the Olympics?",
+"ms": "Sukan manakah paling terkenal bagi Malaysia di Olimpik?",
+"o": [
+[
+"Badminton",
+"Badminton"
+],
+[
+"Swimming",
+"Renang"
+],
+[
+"Football",
+"Bola sepak"
+],
+[
+"Tennis",
+"Tenis"
+]
+],
+"a": 0,
+"xe": "Most of Malaysia's Olympic medals are in badminton.",
+"xm": "Kebanyakan pingat Olimpik Malaysia dalam badminton."
+},
+{
+"k": "mys-040",
+"t": "MC",
+"d": "E",
+"en": "What is the rattan ball game played over a net with feet and heads?",
+"ms": "Apakah permainan bola rotan yang dimainkan merentasi jaring dengan kaki dan kepala?",
+"o": [
+[
+"Netball",
+"Bola jaring"
+],
+[
+"Sepak takraw",
+"Sepak takraw"
+],
+[
+"Volleyball",
+"Bola tampar"
+],
+[
+"Futsal",
+"Futsal"
+]
+],
+"a": 1,
+"xe": "Sepak takraw.",
+"xm": "Sepak takraw."
+},
+{
+"k": "mys-041",
+"t": "MC",
+"d": "E",
+"en": "Which Malaysian cyclist is called the 'Pocket Rocketman'?",
+"ms": "Pelumba basikal Malaysia manakah digelar 'Pocket Rocketman'?",
+"o": [
+[
+"Lee Chong Wei",
+"Lee Chong Wei"
+],
+[
+"Mohd Shahrul",
+"Mohd Shahrul"
+],
+[
+"Josiah Ng",
+"Josiah Ng"
+],
+[
+"Azizulhasni Awang",
+"Azizulhasni Awang"
+]
+],
+"a": 3,
+"xe": "Azizulhasni Awang.",
+"xm": "Azizulhasni Awang."
+},
+{
+"k": "mys-042",
+"t": "MC",
+"d": "E",
+"en": "Which sport did Pandelela Rinong win Olympic medals in?",
+"ms": "Pandelela Rinong memenangi pingat Olimpik dalam sukan apa?",
+"o": [
+[
+"Swimming",
+"Renang"
+],
+[
+"Archery",
+"Memanah"
+],
+[
+"Badminton",
+"Badminton"
+],
+[
+"Diving",
+"Terjun"
+]
+],
+"a": 3,
+"xe": "Platform diving.",
+"xm": "Terjun platform."
+},
+{
+"k": "mys-043",
+"t": "MC",
+"d": "E",
+"en": "What is the shuttlecock used in?",
+"ms": "Bulu tangkis digunakan dalam sukan apa?",
+"o": [
+[
+"Tennis",
+"Tenis"
+],
+[
+"Squash",
+"Skuasy"
+],
+[
+"Golf",
+"Golf"
+],
+[
+"Badminton",
+"Badminton"
+]
+],
+"a": 3,
+"xe": "Badminton.",
+"xm": "Badminton."
+},
+{
+"k": "mys-044",
+"t": "MC",
+"d": "E",
+"en": "Which Malaysian circuit hosts MotoGP races?",
+"ms": "Litar Malaysia manakah menganjurkan perlumbaan MotoGP?",
+"o": [
+[
+"Batu Kawan Circuit",
+"Litar Batu Kawan"
+],
+[
+"Shah Alam Circuit",
+"Litar Shah Alam"
+],
+[
+"Johor Circuit",
+"Litar Johor"
+],
+[
+"Sepang International Circuit",
+"Litar Antarabangsa Sepang"
+]
+],
+"a": 3,
+"xe": "Sepang.",
+"xm": "Sepang."
+},
+{
+"k": "mys-045",
+"t": "MC",
+"d": "E",
+"en": "Which stadium is Malaysia's national stadium, in Bukit Jalil?",
+"ms": "Stadium manakah stadium nasional Malaysia, di Bukit Jalil?",
+"o": [
+[
+"Darul Makmur Stadium",
+"Stadium Darul Makmur"
+],
+[
+"Bukit Jalil National Stadium",
+"Stadium Nasional Bukit Jalil"
+],
+[
+"Stadium Merdeka",
+"Stadium Merdeka"
+],
+[
+"Shah Alam Stadium",
+"Stadium Shah Alam"
+]
+],
+"a": 1,
+"xe": "Bukit Jalil.",
+"xm": "Bukit Jalil."
+},
+{
+"k": "mys-046",
+"t": "MC",
+"d": "E",
+"en": "Which famous Malaysian football striker was nicknamed 'Supermokh'?",
+"ms": "Penyerang bola sepak terkenal Malaysia manakah digelar 'Supermokh'?",
+"o": [
+[
+"Soh Chin Ann",
+"Soh Chin Ann"
+],
+[
+"Hassan Sani",
+"Hassan Sani"
+],
+[
+"Mokhtar Dahari",
+"Mokhtar Dahari"
+],
+[
+"Safee Sali",
+"Safee Sali"
+]
+],
+"a": 2,
+"xe": "Mokhtar Dahari.",
+"xm": "Mokhtar Dahari."
+},
+{
+"k": "mys-047",
+"t": "MC",
+"d": "E",
+"en": "Which Malaysian badminton player won Olympic silver medals in 2008, 2012 and 2016?",
+"ms": "Pemain badminton Malaysia manakah memenangi pingat perak Olimpik pada 2008, 2012 dan 2016?",
+"o": [
+[
+"Lee Chong Wei",
+"Lee Chong Wei"
+],
+[
+"Lee Zii Jia",
+"Lee Zii Jia"
+],
+[
+"Rashid Sidek",
+"Rashid Sidek"
+],
+[
+"Misbun Sidek",
+"Misbun Sidek"
+]
+],
+"a": 0,
+"xe": "Lee Chong Wei.",
+"xm": "Lee Chong Wei."
+},
+{
+"k": "mys-048",
+"t": "MC",
+"d": "E",
+"en": "Which sport uses a racket in an enclosed court where the ball hits the walls?",
+"ms": "Sukan manakah menggunakan raket dalam gelanggang tertutup di mana bola memantul dinding?",
+"o": [
+[
+"Badminton",
+"Badminton"
+],
+[
+"Tennis",
+"Tenis"
+],
+[
+"Volleyball",
+"Bola tampar"
+],
+[
+"Squash",
+"Skuasy"
+]
+],
+"a": 3,
+"xe": "Squash.",
+"xm": "Skuasy."
+},
+{
+"k": "mys-049",
+"t": "MC",
+"d": "E",
+"en": "What is the small indoor version of football popular in Malaysia?",
+"ms": "Apakah versi kecil bola sepak dalam dewan yang popular di Malaysia?",
+"o": [
+[
+"Futsal",
+"Futsal"
+],
+[
+"Sepak takraw",
+"Sepak takraw"
+],
+[
+"Netball",
+"Bola jaring"
+],
+[
+"Hockey",
+"Hoki"
+]
+],
+"a": 0,
+"xe": "Futsal.",
+"xm": "Futsal."
+},
+{
+"k": "mys-050",
+"t": "MC",
+"d": "E",
+"en": "Which team is Malaysia's national football team called, after a big cat?",
+"ms": "Apakah gelaran pasukan bola sepak kebangsaan, sempena kucing besar?",
+"o": [
+[
+"Singa Malaya",
+"Singa Malaya"
+],
+[
+"Gajah Malaya",
+"Gajah Malaya"
+],
+[
+"Helang Malaya",
+"Helang Malaya"
+],
+[
+"Harimau Malaya",
+"Harimau Malaya"
+]
+],
+"a": 3,
+"xe": "The Malayan Tigers.",
+"xm": "Harimau Malaya."
+},
+{
+"k": "mys-051",
+"t": "MC",
+"d": "E",
+"en": "Which sport is played with a stick and a small hard ball on grass or turf, and Malaysia hosts the Sultan Azlan Shah Cup?",
+"ms": "Sukan manakah dimainkan dengan kayu dan bola keras di padang, dan Malaysia menganjurkan Piala Sultan Azlan Shah?",
+"o": [
+[
+"Polo",
+"Polo"
+],
+[
+"Hockey",
+"Hoki"
+],
+[
+"Golf",
+"Golf"
+],
+[
+"Cricket",
+"Kriket"
+]
+],
+"a": 1,
+"xe": "Field hockey.",
+"xm": "Hoki padang."
+},
+{
+"k": "mys-052",
+"t": "MC",
+"d": "E",
+"en": "Which Malaysian squash player was world number one for over nine years?",
+"ms": "Pemain skuasy Malaysia manakah menjadi nombor satu dunia lebih sembilan tahun?",
+"o": [
+[
+"Low Wee Wern",
+"Low Wee Wern"
+],
+[
+"Sivasangari",
+"Sivasangari"
+],
+[
+"Nicol David",
+"Nicol David"
+],
+[
+"Ong Beng Hee",
+"Ong Beng Hee"
+]
+],
+"a": 2,
+"xe": "Nicol David.",
+"xm": "Nicol David."
+},
+{
+"k": "mys-053",
+"t": "MC",
+"d": "E",
+"en": "Which badminton cup is the men's world team championship that Malaysia has won five times?",
+"ms": "Piala badminton manakah kejohanan berpasukan lelaki dunia yang dimenangi Malaysia lima kali?",
+"o": [
+[
+"Davis Cup",
+"Piala Davis"
+],
+[
+"Thomas Cup",
+"Piala Thomas"
+],
+[
+"Uber Cup",
+"Piala Uber"
+],
+[
+"Sudirman Cup",
+"Piala Sudirman"
+]
+],
+"a": 1,
+"xe": "The Thomas Cup.",
+"xm": "Piala Thomas."
+},
+{
+"k": "mys-054",
+"t": "MC",
+"d": "E",
+"en": "Which famous cycling race is held around Malaysia every year?",
+"ms": "Perlumbaan basikal terkenal manakah diadakan di sekitar Malaysia setiap tahun?",
+"o": [
+[
+"Giro d'Italia",
+"Giro d'Italia"
+],
+[
+"Vuelta",
+"Vuelta"
+],
+[
+"Le Tour de Langkawi",
+"Le Tour de Langkawi"
+],
+[
+"Tour de France",
+"Tour de France"
+]
+],
+"a": 2,
+"xe": "Le Tour de Langkawi.",
+"xm": "Le Tour de Langkawi."
+},
+{
+"k": "mys-055",
+"t": "MC",
+"d": "E",
+"en": "Which Malaysian national team plays in yellow and black?",
+"ms": "Pasukan kebangsaan Malaysia manakah bermain dengan warna kuning dan hitam?",
+"o": [
+[
+"Rugby team",
+"Pasukan ragbi"
+],
+[
+"Harimau Malaya (football)",
+"Harimau Malaya (bola sepak)"
+],
+[
+"Badminton team",
+"Pasukan badminton"
+],
+[
+"Hockey team",
+"Pasukan hoki"
+]
+],
+"a": 1,
+"xe": "Yellow and black tiger colours.",
+"xm": "Warna kuning dan hitam harimau."
+},
+{
+"k": "mys-056",
+"t": "MC",
+"d": "E",
+"en": "What is the main tournament for Malaysian state football teams, one of the oldest in Asia?",
+"ms": "Apakah kejohanan utama pasukan bola sepak negeri, antara yang tertua di Asia?",
+"o": [
+[
+"Malaysia Cup",
+"Piala Malaysia"
+],
+[
+"FA Cup",
+"Piala FA"
+],
+[
+"AFF Cup",
+"Piala AFF"
+],
+[
+"Asian Cup",
+"Piala Asia"
+]
+],
+"a": 0,
+"xe": "First held in 1921.",
+"xm": "Mula diadakan pada 1921."
+},
+{
+"k": "mys-057",
+"t": "MC",
+"d": "E",
+"en": "Which badminton star from Kedah won the All England title in 2021?",
+"ms": "Bintang badminton dari Kedah manakah memenangi gelaran All England 2021?",
+"o": [
+[
+"Liew Daren",
+"Liew Daren"
+],
+[
+"Lee Zii Jia",
+"Lee Zii Jia"
+],
+[
+"Lee Chong Wei",
+"Lee Chong Wei"
+],
+[
+"Ng Tze Yong",
+"Ng Tze Yong"
+]
+],
+"a": 1,
+"xe": "Lee Zii Jia.",
+"xm": "Lee Zii Jia."
+},
+{
+"k": "mys-058",
+"t": "TF",
+"d": "E",
+"en": "Badminton is very popular in Malaysia.",
+"ms": "Badminton sangat popular di Malaysia.",
+"a": true,
+"xe": "It is one of the most followed sports.",
+"xm": "Ia antara sukan paling diikuti."
+},
+{
+"k": "mys-059",
+"t": "TF",
+"d": "E",
+"en": "Sepang has hosted Formula One races.",
+"ms": "Sepang pernah menganjurkan perlumbaan Formula Satu.",
+"a": true,
+"xe": "From 1999 to 2017.",
+"xm": "Dari 1999 hingga 2017."
+},
+{
+"k": "mys-060",
+"t": "TF",
+"d": "E",
+"en": "Nicol David played tennis.",
+"ms": "Nicol David bermain tenis.",
+"a": false,
+"xe": "She played squash.",
+"xm": "Beliau bermain skuasy."
+},
+{
+"k": "mys-061",
+"t": "TF",
+"d": "E",
+"en": "Lee Chong Wei is a badminton player.",
+"ms": "Lee Chong Wei pemain badminton.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "mys-062",
+"t": "TF",
+"d": "E",
+"en": "Sepak takraw players can use their head.",
+"ms": "Pemain sepak takraw boleh menggunakan kepala.",
+"a": true,
+"xe": "Feet, knees, chest and head are allowed.",
+"xm": "Kaki, lutut, dada dan kepala dibenarkan."
+},
+{
+"k": "mys-063",
+"t": "TF",
+"d": "E",
+"en": "Pandelela Rinong is a diver.",
+"ms": "Pandelela Rinong ialah penerjun.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "mys-064",
+"t": "TF",
+"d": "E",
+"en": "Azizulhasni Awang is a cyclist.",
+"ms": "Azizulhasni Awang ialah pelumba basikal.",
+"a": true,
+"xe": "Track cycling, keirin.",
+"xm": "Berbasikal trek, keirin."
+},
+{
+"k": "mys-065",
+"t": "TF",
+"d": "E",
+"en": "Malaysia's football team is called Harimau Malaya.",
+"ms": "Pasukan bola sepak Malaysia digelar Harimau Malaya.",
+"a": true,
+"xe": "'Malayan Tigers'.",
+"xm": "'Harimau Malaya'."
+},
+{
+"k": "mys-066",
+"t": "TF",
+"d": "E",
+"en": "Futsal is played on a large grass field.",
+"ms": "Futsal dimainkan di padang rumput yang besar.",
+"a": false,
+"xe": "It's played on a small hard court.",
+"xm": "Ia dimainkan di gelanggang keras kecil."
+},
+{
+"k": "mys-067",
+"t": "TF",
+"d": "E",
+"en": "A sepak takraw team on court has three players.",
+"ms": "Satu pasukan sepak takraw di gelanggang mempunyai tiga pemain.",
+"a": true,
+"xe": "A 'regu' has three players.",
+"xm": "Satu 'regu' tiga pemain."
+},
+{
+"k": "mys-068",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian men's doubles pair became world champions in 2022?",
+"ms": "Beregu lelaki Malaysia manakah menjadi juara dunia pada 2022?",
+"o": [
+[
+"Aaron Chia and Soh Wooi Yik",
+"Aaron Chia dan Soh Wooi Yik"
+],
+[
+"Goh V Shem and Tan Wee Kiong",
+"Goh V Shem dan Tan Wee Kiong"
+],
+[
+"Koo Kien Keat and Tan Boon Heong",
+"Koo Kien Keat dan Tan Boon Heong"
+],
+[
+"Razif and Jalani Sidek",
+"Razif dan Jalani Sidek"
+]
+],
+"a": 0,
+"xe": "In Tokyo, 2022.",
+"xm": "Di Tokyo, 2022."
+},
+{
+"k": "mys-069",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian men's doubles pair won silver at Rio 2016?",
+"ms": "Beregu lelaki Malaysia manakah memenangi perak di Rio 2016?",
+"o": [
+[
+"Cheah Soon Kit and Yap Kim Hock",
+"Cheah Soon Kit dan Yap Kim Hock"
+],
+[
+"Goh V Shem and Tan Wee Kiong",
+"Goh V Shem dan Tan Wee Kiong"
+],
+[
+"Aaron Chia and Soh Wooi Yik",
+"Aaron Chia dan Soh Wooi Yik"
+],
+[
+"Koo Kien Keat and Tan Boon Heong",
+"Koo Kien Keat dan Tan Boon Heong"
+]
+],
+"a": 1,
+"xe": "Goh V Shem and Tan Wee Kiong.",
+"xm": "Goh V Shem dan Tan Wee Kiong."
+},
+{
+"k": "mys-070",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian mixed doubles pair won silver at Rio 2016?",
+"ms": "Beregu campuran Malaysia manakah memenangi perak di Rio 2016?",
+"o": [
+[
+"Chan Peng Soon and Goh Liu Ying",
+"Chan Peng Soon dan Goh Liu Ying"
+],
+[
+"Tan Kian Meng and Lai Pei Jing",
+"Tan Kian Meng dan Lai Pei Jing"
+],
+[
+"Goh Soon Huat and Shevon Lai",
+"Goh Soon Huat dan Shevon Lai"
+],
+[
+"Chen Tang Jie and Toh Ee Wei",
+"Chen Tang Jie dan Toh Ee Wei"
+]
+],
+"a": 0,
+"xe": "Chan Peng Soon and Goh Liu Ying.",
+"xm": "Chan Peng Soon dan Goh Liu Ying."
+},
+{
+"k": "mys-071",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian diver won bronze at London 2012, Malaysia's first Olympic medal by a woman?",
+"ms": "Penerjun Malaysia manakah memenangi gangsa di London 2012, pingat Olimpik pertama Malaysia oleh wanita?",
+"o": [
+[
+"Pandelela Rinong",
+"Pandelela Rinong"
+],
+[
+"Cheong Jun Hoong",
+"Cheong Jun Hoong"
+],
+[
+"Leong Mun Yee",
+"Leong Mun Yee"
+],
+[
+"Nur Dhabitah",
+"Nur Dhabitah"
+]
+],
+"a": 0,
+"xe": "Pandelela Rinong, 10 m platform.",
+"xm": "Pandelela Rinong, platform 10 m."
+},
+{
+"k": "mys-072",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian won silver in the keirin at Tokyo 2020?",
+"ms": "Rakyat Malaysia manakah memenangi perak keirin di Tokyo 2020?",
+"o": [
+[
+"Shah Firdaus Sahrom",
+"Shah Firdaus Sahrom"
+],
+[
+"Josiah Ng",
+"Josiah Ng"
+],
+[
+"Rizal Tisin",
+"Rizal Tisin"
+],
+[
+"Azizulhasni Awang",
+"Azizulhasni Awang"
+]
+],
+"a": 3,
+"xe": "Azizulhasni Awang.",
+"xm": "Azizulhasni Awang."
+},
+{
+"k": "mys-073",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian badminton player won Olympic bronze in men's singles at Paris 2024?",
+"ms": "Pemain badminton Malaysia manakah memenangi gangsa perseorangan lelaki di Paris 2024?",
+"o": [
+[
+"Lee Zii Jia",
+"Lee Zii Jia"
+],
+[
+"Ng Tze Yong",
+"Ng Tze Yong"
+],
+[
+"Lee Chong Wei",
+"Lee Chong Wei"
+],
+[
+"Leong Jun Hao",
+"Leong Jun Hao"
+]
+],
+"a": 0,
+"xe": "Lee Zii Jia.",
+"xm": "Lee Zii Jia."
+},
+{
+"k": "mys-074",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian became the first to race in MotoGP's premier class, in 2018?",
+"ms": "Rakyat Malaysia manakah pertama berlumba dalam kelas utama MotoGP pada 2018?",
+"o": [
+[
+"Adam Norrodin",
+"Adam Norrodin"
+],
+[
+"Khairul Idham Pawi",
+"Khairul Idham Pawi"
+],
+[
+"Hafizh Syahrin",
+"Hafizh Syahrin"
+],
+[
+"Zulfahmi Khairuddin",
+"Zulfahmi Khairuddin"
+]
+],
+"a": 2,
+"xe": "With the Tech3 team.",
+"xm": "Bersama pasukan Tech3."
+},
+{
+"k": "mys-075",
+"t": "MC",
+"d": "N",
+"en": "Who was Malaysia's first Formula One driver?",
+"ms": "Siapakah pemandu Formula Satu pertama Malaysia?",
+"o": [
+[
+"Fairuz Fauzy",
+"Fairuz Fauzy"
+],
+[
+"Hafizh Syahrin",
+"Hafizh Syahrin"
+],
+[
+"Alex Yoong",
+"Alex Yoong"
+],
+[
+"Jazeman Jaafar",
+"Jazeman Jaafar"
+]
+],
+"a": 2,
+"xe": "Alex Yoong drove for Minardi from 2001.",
+"xm": "Alex Yoong memandu untuk Minardi mulai 2001."
+},
+{
+"k": "mys-076",
+"t": "MC",
+"d": "N",
+"en": "Which year did Sepang host its first Formula One race?",
+"ms": "Pada tahun berapakah Sepang menganjurkan perlumbaan F1 pertama?",
+"o": [
+[
+"2008",
+"2008"
+],
+[
+"1999",
+"1999"
+],
+[
+"1995",
+"1995"
+],
+[
+"2003",
+"2003"
+]
+],
+"a": 1,
+"xe": "October 1999.",
+"xm": "Oktober 1999."
+},
+{
+"k": "mys-077",
+"t": "MC",
+"d": "N",
+"en": "Which state team has won the Malaysia Cup the most times?",
+"ms": "Pasukan negeri manakah memenangi Piala Malaysia paling banyak?",
+"o": [
+[
+"Kelantan",
+"Kelantan"
+],
+[
+"Selangor",
+"Selangor"
+],
+[
+"Johor Darul Ta'zim",
+"Johor Darul Ta'zim"
+],
+[
+"Kedah",
+"Kedah"
+]
+],
+"a": 1,
+"xe": "Selangor holds the record.",
+"xm": "Selangor memegang rekod."
+},
+{
+"k": "mys-078",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian club won the AFC Cup in 2015?",
+"ms": "Kelab Malaysia manakah memenangi Piala AFC pada 2015?",
+"o": [
+[
+"Johor Darul Ta'zim",
+"Johor Darul Ta'zim"
+],
+[
+"Selangor",
+"Selangor"
+],
+[
+"Kelantan",
+"Kelantan"
+],
+[
+"Pahang",
+"Pahang"
+]
+],
+"a": 0,
+"xe": "JDT, the first Malaysian club to win it.",
+"xm": "JDT, kelab Malaysia pertama memenanginya."
+},
+{
+"k": "mys-079",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian football team qualified for the 1980 Moscow Olympics but did not go?",
+"ms": "Pasukan bola sepak Malaysia manakah layak ke Olimpik Moscow 1980 tetapi tidak menyertainya?",
+"o": [
+[
+"Selangor",
+"Selangor"
+],
+[
+"Kedah",
+"Kedah"
+],
+[
+"Penang",
+"Pulau Pinang"
+],
+[
+"The national team",
+"Pasukan kebangsaan"
+]
+],
+"a": 3,
+"xe": "Malaysia joined the boycott.",
+"xm": "Malaysia menyertai pemulauan."
+},
+{
+"k": "mys-080",
+"t": "MC",
+"d": "N",
+"en": "What is the server in sepak takraw called?",
+"ms": "Apakah gelaran pemain servis dalam sepak takraw?",
+"o": [
+[
+"Killer",
+"Penyerang"
+],
+[
+"Feeder",
+"Pengumpan"
+],
+[
+"Libero",
+"Libero"
+],
+[
+"Tekong",
+"Tekong"
+]
+],
+"a": 3,
+"xe": "The tekong.",
+"xm": "Tekong."
+},
+{
+"k": "mys-081",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian sprinter of the 1960s was nicknamed the 'Flying Doctor'?",
+"ms": "Pelari pecut Malaysia 1960-an manakah digelar 'Flying Doctor'?",
+"o": [
+[
+"Watson Nyambek",
+"Watson Nyambek"
+],
+[
+"Rabuan Pit",
+"Rabuan Pit"
+],
+[
+"Khairul Hafiz",
+"Khairul Hafiz"
+],
+[
+"M. Jegathesan",
+"M. Jegathesan"
+]
+],
+"a": 3,
+"xe": "Dr Mani Jegathesan.",
+"xm": "Dr Mani Jegathesan."
+},
+{
+"k": "mys-082",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian female gymnast competed at the Rio 2016 Olympics in artistic gymnastics?",
+"ms": "Ahli gimnas wanita Malaysia manakah bertanding gimnastik artistik di Olimpik Rio 2016?",
+"o": [
+[
+"Nicol David",
+"Nicol David"
+],
+[
+"Elena Ng",
+"Elena Ng"
+],
+[
+"Farah Ann Abdul Hadi",
+"Farah Ann Abdul Hadi"
+],
+[
+"Pandelela Rinong",
+"Pandelela Rinong"
+]
+],
+"a": 2,
+"xe": "Farah Ann.",
+"xm": "Farah Ann."
+},
+{
+"k": "mys-083",
+"t": "TF",
+"d": "N",
+"en": "Lee Chong Wei won three Olympic silver medals.",
+"ms": "Lee Chong Wei memenangi tiga pingat perak Olimpik.",
+"a": true,
+"xe": "2008, 2012 and 2016.",
+"xm": "2008, 2012 dan 2016."
+},
+{
+"k": "mys-084",
+"t": "TF",
+"d": "N",
+"en": "Aaron Chia and Soh Wooi Yik have won two Olympic bronze medals.",
+"ms": "Aaron Chia dan Soh Wooi Yik memenangi dua pingat gangsa Olimpik.",
+"a": true,
+"xe": "Tokyo 2020 and Paris 2024.",
+"xm": "Tokyo 2020 dan Paris 2024."
+},
+{
+"k": "mys-085",
+"t": "MC",
+"d": "H",
+"en": "Who donated the Thomas Cup?",
+"ms": "Siapakah yang mendermakan Piala Thomas?",
+"o": [
+[
+"Sir George Alan Thomas",
+"Sir George Alan Thomas"
+],
+[
+"Herbert Scheele",
+"Herbert Scheele"
+],
+[
+"Dick Sudirman",
+"Dick Sudirman"
+],
+[
+"Betty Uber",
+"Betty Uber"
+]
+],
+"a": 0,
+"xe": "An English badminton player.",
+"xm": "Pemain badminton Inggeris."
+},
+{
+"k": "mys-086",
+"t": "MC",
+"d": "H",
+"en": "After whom is the Sudirman Cup named?",
+"ms": "Piala Sudirman dinamakan sempena siapa?",
+"o": [
+[
+"Sudirman Arshad, the Malaysian singer",
+"Penyanyi Sudirman Arshad"
+],
+[
+"A Malaysian sultan",
+"Sultan Malaysia"
+],
+[
+"A British player",
+"Pemain British"
+],
+[
+"An Indonesian badminton official",
+"Pegawai badminton Indonesia"
+]
+],
+"a": 3,
+"xe": "Dick Sudirman of Indonesia.",
+"xm": "Dick Sudirman dari Indonesia."
+},
+{
+"k": "mys-087",
+"t": "MC",
+"d": "H",
+"en": "In which year did Malaysia last win the Thomas Cup?",
+"ms": "Pada tahun berapakah Malaysia kali terakhir memenangi Piala Thomas?",
+"o": [
+[
+"1967",
+"1967"
+],
+[
+"2000",
+"2000"
+],
+[
+"2014",
+"2014"
+],
+[
+"1992",
+"1992"
+]
+],
+"a": 3,
+"xe": "In Kuala Lumpur, 1992.",
+"xm": "Di Kuala Lumpur, 1992."
+},
+{
+"k": "mys-088",
+"t": "MC",
+"d": "H",
+"en": "How many All England singles titles did Lee Chong Wei win?",
+"ms": "Berapakah gelaran perseorangan All England dimenangi Lee Chong Wei?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"2",
+"2"
+],
+[
+"6",
+"6"
+],
+[
+"1",
+"1"
+]
+],
+"a": 0,
+"xe": "2010, 2011, 2014 and 2017.",
+"xm": "2010, 2011, 2014 dan 2017."
+},
+{
+"k": "mys-089",
+"t": "MC",
+"d": "H",
+"en": "Which famous Malaysian badminton family had five brothers playing internationally?",
+"ms": "Keluarga badminton Malaysia terkenal manakah mempunyai lima adik-beradik bermain di peringkat antarabangsa?",
+"o": [
+[
+"The Wong brothers",
+"Adik-beradik Wong"
+],
+[
+"The Sidek brothers",
+"Adik-beradik Sidek"
+],
+[
+"The Lee brothers",
+"Adik-beradik Lee"
+],
+[
+"The Tan brothers",
+"Adik-beradik Tan"
+]
+],
+"a": 1,
+"xe": "Misbun, Razif, Jalani, Rahman and Rashid.",
+"xm": "Misbun, Razif, Jalani, Rahman dan Rashid."
+},
+{
+"k": "mys-090",
+"t": "MC",
+"d": "H",
+"en": "Which Sidek brother won men's singles bronze at Atlanta 1996?",
+"ms": "Adik-beradik Sidek manakah memenangi gangsa perseorangan lelaki di Atlanta 1996?",
+"o": [
+[
+"Jalani Sidek",
+"Jalani Sidek"
+],
+[
+"Rashid Sidek",
+"Rashid Sidek"
+],
+[
+"Misbun Sidek",
+"Misbun Sidek"
+],
+[
+"Razif Sidek",
+"Razif Sidek"
+]
+],
+"a": 1,
+"xe": "Rashid Sidek.",
+"xm": "Rashid Sidek."
+},
+{
+"k": "mys-091",
+"t": "MC",
+"d": "H",
+"en": "Which Malaysian pair won men's doubles silver at Atlanta 1996?",
+"ms": "Beregu Malaysia manakah memenangi perak beregu lelaki di Atlanta 1996?",
+"o": [
+[
+"Koo Kien Keat and Tan Boon Heong",
+"Koo Kien Keat dan Tan Boon Heong"
+],
+[
+"Choong Tan Fook and Lee Wan Wah",
+"Choong Tan Fook dan Lee Wan Wah"
+],
+[
+"Cheah Soon Kit and Yap Kim Hock",
+"Cheah Soon Kit dan Yap Kim Hock"
+],
+[
+"Razif and Jalani Sidek",
+"Razif dan Jalani Sidek"
+]
+],
+"a": 2,
+"xe": "Cheah Soon Kit and Yap Kim Hock.",
+"xm": "Cheah Soon Kit dan Yap Kim Hock."
+},
+{
+"k": "mys-092",
+"t": "MC",
+"d": "H",
+"en": "Which Malaysian diver became world champion on the 10 m platform in 2017?",
+"ms": "Penerjun Malaysia manakah menjadi juara dunia platform 10 m pada 2017?",
+"o": [
+[
+"Leong Mun Yee",
+"Leong Mun Yee"
+],
+[
+"Nur Dhabitah Sabri",
+"Nur Dhabitah Sabri"
+],
+[
+"Cheong Jun Hoong",
+"Cheong Jun Hoong"
+],
+[
+"Pandelela Rinong",
+"Pandelela Rinong"
+]
+],
+"a": 2,
+"xe": "Cheong Jun Hoong, in Budapest.",
+"xm": "Cheong Jun Hoong, di Budapest."
+},
+{
+"k": "mys-093",
+"t": "MC",
+"d": "H",
+"en": "Who partnered Pandelela Rinong to win synchronised 10 m silver at Rio 2016?",
+"ms": "Siapakah pasangan Pandelela Rinong memenangi perak 10 m seirama di Rio 2016?",
+"o": [
+[
+"Leong Mun Yee",
+"Leong Mun Yee"
+],
+[
+"Nur Dhabitah",
+"Nur Dhabitah"
+],
+[
+"Ng Yan Yee",
+"Ng Yan Yee"
+],
+[
+"Cheong Jun Hoong",
+"Cheong Jun Hoong"
+]
+],
+"a": 3,
+"xe": "Cheong Jun Hoong.",
+"xm": "Cheong Jun Hoong."
+},
+{
+"k": "mys-094",
+"t": "MC",
+"d": "H",
+"en": "In which year did Azizulhasni Awang become keirin world champion?",
+"ms": "Pada tahun berapakah Azizulhasni Awang menjadi juara dunia keirin?",
+"o": [
+[
+"2009",
+"2009"
+],
+[
+"2017",
+"2017"
+],
+[
+"2012",
+"2012"
+],
+[
+"2020",
+"2020"
+]
+],
+"a": 1,
+"xe": "In Hong Kong, 2017.",
+"xm": "Di Hong Kong, 2017."
+},
+{
+"k": "mys-095",
+"t": "MC",
+"d": "H",
+"en": "Which Terengganu town is Azizulhasni Awang from?",
+"ms": "Dari pekan Terengganu manakah Azizulhasni Awang berasal?",
+"o": [
+[
+"Marang",
+"Marang"
+],
+[
+"Besut",
+"Besut"
+],
+[
+"Dungun",
+"Dungun"
+],
+[
+"Kemaman",
+"Kemaman"
+]
+],
+"a": 2,
+"xe": "Dungun.",
+"xm": "Dungun."
+},
+{
+"k": "mys-096",
+"t": "MC",
+"d": "H",
+"en": "Which Malaysian state is Pandelela Rinong from?",
+"ms": "Pandelela Rinong berasal dari negeri mana?",
+"o": [
+[
+"Penang",
+"Pulau Pinang"
+],
+[
+"Selangor",
+"Selangor"
+],
+[
+"Sarawak",
+"Sarawak"
+],
+[
+"Sabah",
+"Sabah"
+]
+],
+"a": 2,
+"xe": "Sarawak; she is Bidayuh.",
+"xm": "Sarawak; beliau berketurunan Bidayuh."
+},
+{
+"k": "mys-097",
+"t": "MC",
+"d": "H",
+"en": "Which striker was Malaysia's hero in the 2010 AFF Suzuki Cup final?",
+"ms": "Penyerang manakah wira Malaysia dalam final Piala AFF Suzuki 2010?",
+"o": [
+[
+"Mokhtar Dahari",
+"Mokhtar Dahari"
+],
+[
+"Norshahrul Idlan",
+"Norshahrul Idlan"
+],
+[
+"Amri Yahyah",
+"Amri Yahyah"
+],
+[
+"Safee Sali",
+"Safee Sali"
+]
+],
+"a": 3,
+"xe": "Safee Sali scored in both legs.",
+"xm": "Safee Sali menjaring dalam kedua-dua perlawanan."
+},
+{
+"k": "mys-098",
+"t": "MC",
+"d": "H",
+"en": "Which legendary Malaysian goalkeeper was nicknamed 'Spiderman'?",
+"ms": "Penjaga gol lagenda Malaysia manakah digelar 'Spiderman'?",
+"o": [
+[
+"R. Arumugam",
+"R. Arumugam"
+],
+[
+"Khairul Fahmi",
+"Khairul Fahmi"
+],
+[
+"Soh Chin Ann",
+"Soh Chin Ann"
+],
+[
+"Wong Kam Fook",
+"Wong Kam Fook"
+]
+],
+"a": 0,
+"xe": "R. Arumugam.",
+"xm": "R. Arumugam."
+},
+{
+"k": "mys-099",
+"t": "MC",
+"d": "H",
+"en": "Which Malaysian defender is known for his record number of international caps?",
+"ms": "Pemain pertahanan Malaysia manakah terkenal dengan rekod penampilan antarabangsa?",
+"o": [
+[
+"Santokh Singh",
+"Santokh Singh"
+],
+[
+"Safee Sali",
+"Safee Sali"
+],
+[
+"Soh Chin Ann",
+"Soh Chin Ann"
+],
+[
+"Mokhtar Dahari",
+"Mokhtar Dahari"
+]
+],
+"a": 2,
+"xe": "Soh Chin Ann.",
+"xm": "Soh Chin Ann."
+},
+{
+"k": "mys-100",
+"t": "MC",
+"d": "H",
+"en": "Which Malaysian state team is known as 'The Red Warriors'?",
+"ms": "Pasukan negeri Malaysia manakah digelar 'The Red Warriors'?",
+"o": [
+[
+"Kedah",
+"Kedah"
+],
+[
+"Perak",
+"Perak"
+],
+[
+"Kelantan",
+"Kelantan"
+],
+[
+"Selangor",
+"Selangor"
+]
+],
+"a": 2,
+"xe": "Kelantan.",
+"xm": "Kelantan."
+},
+{
+"k": "mys-101",
+"t": "MC",
+"d": "H",
+"en": "In which year did Malaysia host the Hockey World Cup and finish fourth?",
+"ms": "Pada tahun berapakah Malaysia menjadi tuan rumah Piala Dunia Hoki dan menduduki tempat keempat?",
+"o": [
+[
+"1982",
+"1982"
+],
+[
+"2002",
+"2002"
+],
+[
+"1990",
+"1990"
+],
+[
+"1975",
+"1975"
+]
+],
+"a": 3,
+"xe": "1975 in Kuala Lumpur.",
+"xm": "1975 di Kuala Lumpur."
+},
+{
+"k": "mys-102",
+"t": "MC",
+"d": "H",
+"en": "In which city is the Sultan Azlan Shah Cup hockey tournament held?",
+"ms": "Di bandar manakah kejohanan hoki Piala Sultan Azlan Shah diadakan?",
+"o": [
+[
+"Ipoh",
+"Ipoh"
+],
+[
+"Kuala Lumpur",
+"Kuala Lumpur"
+],
+[
+"Johor Bahru",
+"Johor Bahru"
+],
+[
+"Kuantan",
+"Kuantan"
+]
+],
+"a": 0,
+"xe": "Ipoh, Perak.",
+"xm": "Ipoh, Perak."
+},
+{
+"k": "mys-103",
+"t": "MC",
+"d": "H",
+"en": "In which year did Malaysia top the SEA Games medal table as hosts in Kuala Lumpur?",
+"ms": "Pada tahun berapakah Malaysia mendahului carta pingat Sukan SEA sebagai tuan rumah di Kuala Lumpur?",
+"o": [
+[
+"2011",
+"2011"
+],
+[
+"2017",
+"2017"
+],
+[
+"2001",
+"2001"
+],
+[
+"1989",
+"1989"
+]
+],
+"a": 1,
+"xe": "KL 2017.",
+"xm": "KL 2017."
+},
+{
+"k": "mys-104",
+"t": "MC",
+"d": "H",
+"en": "What is the name of Malaysia's national sports council?",
+"ms": "Apakah nama majlis sukan kebangsaan Malaysia?",
+"o": [
+[
+"BAM",
+"BAM"
+],
+[
+"FAM",
+"FAM"
+],
+[
+"OCM",
+"OCM"
+],
+[
+"Majlis Sukan Negara (MSN)",
+"Majlis Sukan Negara (MSN)"
+]
+],
+"a": 3,
+"xe": "National Sports Council.",
+"xm": "Majlis Sukan Negara."
+},
+{
+"k": "mys-105",
+"t": "MC",
+"d": "H",
+"en": "What does FAM stand for?",
+"ms": "Apakah maksud FAM?",
+"o": [
+[
+"Football Association of Malaysia",
+"Persatuan Bola Sepak Malaysia"
+],
+[
+"Federation of Athletes Malaysia",
+"Federation of Athletes Malaysia"
+],
+[
+"Futsal Association Malaysia",
+"Futsal Association Malaysia"
+],
+[
+"Fitness Association Malaysia",
+"Fitness Association Malaysia"
+]
+],
+"a": 0,
+"xe": "FAM runs Malaysian football.",
+"xm": "FAM mentadbir bola sepak Malaysia."
+},
+{
+"k": "mys-106",
+"t": "MC",
+"d": "H",
+"en": "What does BAM stand for?",
+"ms": "Apakah maksud BAM?",
+"o": [
+[
+"Bowling Association of Malaysia",
+"Bowling Association of Malaysia"
+],
+[
+"Boxing Association of Malaysia",
+"Boxing Association of Malaysia"
+],
+[
+"Badminton Association of Malaysia",
+"Persatuan Badminton Malaysia"
+],
+[
+"Basketball Association of Malaysia",
+"Basketball Association of Malaysia"
+]
+],
+"a": 2,
+"xe": "BAM.",
+"xm": "BAM."
+},
+{
+"k": "mys-107",
+"t": "MC",
+"d": "H",
+"en": "Which sailing race was held in Terengganu from 2005 to 2014?",
+"ms": "Perlumbaan layar manakah diadakan di Terengganu dari 2005 hingga 2014?",
+"o": [
+[
+"Langkawi Regatta",
+"Langkawi Regatta"
+],
+[
+"Royal Cup",
+"Royal Cup"
+],
+[
+"Monsoon Cup",
+"Piala Monsun"
+],
+[
+"America's Cup",
+"America's Cup"
+]
+],
+"a": 2,
+"xe": "The Monsoon Cup.",
+"xm": "Piala Monsun."
+},
+{
+"k": "mys-108",
+"t": "MC",
+"d": "H",
+"en": "In which year was Le Tour de Langkawi first held?",
+"ms": "Pada tahun berapakah Le Tour de Langkawi mula diadakan?",
+"o": [
+[
+"1985",
+"1985"
+],
+[
+"1996",
+"1996"
+],
+[
+"1990",
+"1990"
+],
+[
+"2001",
+"2001"
+]
+],
+"a": 1,
+"xe": "1996.",
+"xm": "1996."
+},
+{
+"k": "mys-109",
+"t": "MC",
+"d": "H",
+"en": "Which Malaysian bodybuilder won the Mr Universe title several times?",
+"ms": "Ahli bina badan Malaysia manakah memenangi gelaran Mr Universe beberapa kali?",
+"o": [
+[
+"Malek Noor",
+"Malek Noor"
+],
+[
+"Azizul Awang",
+"Azizul Awang"
+],
+[
+"Shahrul Nizam",
+"Shahrul Nizam"
+],
+[
+"Sazali Samad",
+"Sazali Samad"
+]
+],
+"a": 3,
+"xe": "Sazali Samad.",
+"xm": "Sazali Samad."
+},
+{
+"k": "mys-110",
+"t": "MC",
+"d": "H",
+"en": "Which Malaysian ten-pin bowler was a world champion and Asian Games gold medallist?",
+"ms": "Pemain boling Malaysia manakah juara dunia dan pemenang emas Sukan Asia?",
+"o": [
+[
+"Shalin Zulkifli",
+"Shalin Zulkifli"
+],
+[
+"Nicol David",
+"Nicol David"
+],
+[
+"Esther Cheah",
+"Esther Cheah"
+],
+[
+"Pandelela",
+"Pandelela"
+]
+],
+"a": 0,
+"xe": "Shalin Zulkifli.",
+"xm": "Shalin Zulkifli."
+},
+{
+"k": "mys-111",
+"t": "TF",
+"d": "H",
+"en": "Lee Chong Wei never won a World Championship title.",
+"ms": "Lee Chong Wei tidak pernah memenangi gelaran Kejohanan Dunia.",
+"a": true,
+"xe": "He finished runner-up three times.",
+"xm": "Beliau naib juara tiga kali."
+},
+{
+"k": "mys-112",
+"t": "TF",
+"d": "H",
+"en": "Malaysia's football team played at the 1972 Munich Olympics.",
+"ms": "Pasukan bola sepak Malaysia bermain di Olimpik Munich 1972.",
+"a": true,
+"xe": "Malaysia qualified for 1972.",
+"xm": "Malaysia layak ke 1972."
+},
+{
+"k": "mys-113",
+"t": "TF",
+"d": "H",
+"en": "Sepak takraw has been part of the Asian Games since 1990.",
+"ms": "Sepak takraw sebahagian Sukan Asia sejak 1990.",
+"a": true,
+"xe": "Beijing 1990.",
+"xm": "Beijing 1990."
+},
+{
+"k": "mys-114",
+"t": "TF",
+"d": "H",
+"en": "Bukit Jalil National Stadium was built for the 1998 Commonwealth Games.",
+"ms": "Stadium Nasional Bukit Jalil dibina untuk Sukan Komanwel 1998.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "mys-115",
+"t": "NUM",
+"d": "H",
+"en": "How many times has Malaysia won the Thomas Cup?",
+"ms": "Berapa kali Malaysia memenangi Piala Thomas?",
+"a": 5,
+"xe": "1949, 1952, 1955, 1967 and 1992.",
+"xm": "1949, 1952, 1955, 1967 dan 1992."
+},
+{
+"k": "mys-116",
+"t": "MC",
+"d": "X",
+"en": "Who won the first Malaysian Formula One Grand Prix in 1999?",
+"ms": "Siapakah memenangi Grand Prix F1 Malaysia pertama pada 1999?",
+"o": [
+[
+"David Coulthard",
+"David Coulthard"
+],
+[
+"Eddie Irvine",
+"Eddie Irvine"
+],
+[
+"Michael Schumacher",
+"Michael Schumacher"
+],
+[
+"Mika Häkkinen",
+"Mika Häkkinen"
+]
+],
+"a": 1,
+"xe": "Eddie Irvine for Ferrari.",
+"xm": "Eddie Irvine untuk Ferrari."
+},
+{
+"k": "mys-117",
+"t": "MC",
+"d": "X",
+"en": "What was the final year Sepang hosted a Formula One race?",
+"ms": "Apakah tahun terakhir Sepang menganjurkan perlumbaan F1?",
+"o": [
+[
+"2015",
+"2015"
+],
+[
+"2019",
+"2019"
+],
+[
+"2012",
+"2012"
+],
+[
+"2017",
+"2017"
+]
+],
+"a": 3,
+"xe": "2017.",
+"xm": "2017."
+},
+{
+"k": "mys-118",
+"t": "MC",
+"d": "X",
+"en": "Who won the last Malaysian F1 Grand Prix in 2017?",
+"ms": "Siapakah memenangi Grand Prix F1 Malaysia terakhir pada 2017?",
+"o": [
+[
+"Lewis Hamilton",
+"Lewis Hamilton"
+],
+[
+"Sebastian Vettel",
+"Sebastian Vettel"
+],
+[
+"Daniel Ricciardo",
+"Daniel Ricciardo"
+],
+[
+"Max Verstappen",
+"Max Verstappen"
+]
+],
+"a": 3,
+"xe": "Max Verstappen.",
+"xm": "Max Verstappen."
+},
+{
+"k": "mys-119",
+"t": "MC",
+"d": "X",
+"en": "Which Formula One team did Alex Yoong drive for?",
+"ms": "Pasukan F1 manakah dipandu Alex Yoong?",
+"o": [
+[
+"Sauber",
+"Sauber"
+],
+[
+"Jordan",
+"Jordan"
+],
+[
+"Minardi",
+"Minardi"
+],
+[
+"Lotus",
+"Lotus"
+]
+],
+"a": 2,
+"xe": "Minardi (2001–2002).",
+"xm": "Minardi (2001–2002)."
+},
+{
+"k": "mys-120",
+"t": "MC",
+"d": "X",
+"en": "In which year did Malaya first compete at the Olympics?",
+"ms": "Pada tahun berapakah Tanah Melayu mula bertanding di Olimpik?",
+"o": [
+[
+"1964",
+"1964"
+],
+[
+"1960",
+"1960"
+],
+[
+"1956",
+"1956"
+],
+[
+"1948",
+"1948"
+]
+],
+"a": 2,
+"xe": "Melbourne 1956.",
+"xm": "Melbourne 1956."
+},
+{
+"k": "mys-121",
+"t": "MC",
+"d": "X",
+"en": "At Rio 2016, how many silver medals did Malaysia win?",
+"ms": "Di Rio 2016, berapakah pingat perak dimenangi Malaysia?",
+"o": [
+[
+"6",
+"6"
+],
+[
+"4",
+"4"
+],
+[
+"1",
+"1"
+],
+[
+"2",
+"2"
+]
+],
+"a": 1,
+"xe": "Four silvers and one bronze, Malaysia's best Games.",
+"xm": "Empat perak dan satu gangsa, temasya terbaik Malaysia."
+},
+{
+"k": "mys-122",
+"t": "MC",
+"d": "X",
+"en": "Who won Malaysia's first Paralympic gold medal, at Rio 2016?",
+"ms": "Siapakah memenangi pingat emas Paralimpik pertama Malaysia di Rio 2016?",
+"o": [
+[
+"Abdul Latif Romly",
+"Abdul Latif Romly"
+],
+[
+"Cheah Liek Hou",
+"Cheah Liek Hou"
+],
+[
+"Mohamad Ridzuan Puzi",
+"Mohamad Ridzuan Puzi"
+],
+[
+"Ziyad Zolkefli",
+"Ziyad Zolkefli"
+]
+],
+"a": 2,
+"xe": "Ridzuan Puzi, 100 m T36.",
+"xm": "Ridzuan Puzi, 100 m T36."
+},
+{
+"k": "mys-123",
+"t": "MC",
+"d": "X",
+"en": "Which Malaysian para-badminton player won gold at Tokyo 2020?",
+"ms": "Pemain para-badminton Malaysia manakah memenangi emas di Tokyo 2020?",
+"o": [
+[
+"Bonnie Bunyau Gustin",
+"Bonnie Bunyau Gustin"
+],
+[
+"Ridzuan Puzi",
+"Ridzuan Puzi"
+],
+[
+"Ziyad Zolkefli",
+"Ziyad Zolkefli"
+],
+[
+"Cheah Liek Hou",
+"Cheah Liek Hou"
+]
+],
+"a": 3,
+"xe": "Cheah Liek Hou, SU5.",
+"xm": "Cheah Liek Hou, SU5."
+},
+{
+"k": "mys-124",
+"t": "MC",
+"d": "X",
+"en": "Which Malaysian powerlifter won Paralympic gold at Tokyo 2020?",
+"ms": "Atlet angkat berat Malaysia manakah memenangi emas Paralimpik di Tokyo 2020?",
+"o": [
+[
+"Jong Yee Khie",
+"Jong Yee Khie"
+],
+[
+"Bonnie Bunyau Gustin",
+"Bonnie Bunyau Gustin"
+],
+[
+"Cheah Liek Hou",
+"Cheah Liek Hou"
+],
+[
+"Abdul Latif Romly",
+"Abdul Latif Romly"
+]
+],
+"a": 1,
+"xe": "Bonnie Bunyau Gustin.",
+"xm": "Bonnie Bunyau Gustin."
+},
+{
+"k": "mys-125",
+"t": "MC",
+"d": "X",
+"en": "In which event did Ziyad Zolkefli win Paralympic gold?",
+"ms": "Dalam acara manakah Ziyad Zolkefli memenangi emas Paralimpik?",
+"o": [
+[
+"100 m sprint",
+"Pecut 100 m"
+],
+[
+"Powerlifting",
+"Angkat berat"
+],
+[
+"Shot put",
+"Lontar peluru"
+],
+[
+"Long jump",
+"Lompat jauh"
+]
+],
+"a": 2,
+"xe": "Shot put F20.",
+"xm": "Lontar peluru F20."
+},
+{
+"k": "mys-126",
+"t": "MC",
+"d": "X",
+"en": "In which event did Abdul Latif Romly win Paralympic gold at Rio 2016?",
+"ms": "Dalam acara manakah Abdul Latif Romly memenangi emas Paralimpik di Rio 2016?",
+"o": [
+[
+"400 m",
+"400 m"
+],
+[
+"High jump",
+"Lompat tinggi"
+],
+[
+"Long jump",
+"Lompat jauh"
+],
+[
+"Shot put",
+"Lontar peluru"
+]
+],
+"a": 2,
+"xe": "Long jump T20.",
+"xm": "Lompat jauh T20."
+},
+{
+"k": "mys-127",
+"t": "MC",
+"d": "X",
+"en": "Which famous Malaysian badminton serve was banned by the IBF?",
+"ms": "Servis badminton Malaysia terkenal manakah diharamkan oleh IBF?",
+"o": [
+[
+"The Lee serve",
+"Servis Lee"
+],
+[
+"The Tiger serve",
+"Servis Harimau"
+],
+[
+"The spin serve",
+"Servis putar"
+],
+[
+"The Sidek 'S' serve",
+"Servis 'S' Sidek"
+]
+],
+"a": 3,
+"xe": "It made the shuttle spin unpredictably.",
+"xm": "Ia membuat bulu tangkis berpusing tidak menentu."
+},
+{
+"k": "mys-128",
+"t": "MC",
+"d": "X",
+"en": "Which 1950s Malayan player won the All England singles four times?",
+"ms": "Pemain Tanah Melayu 1950-an manakah memenangi perseorangan All England empat kali?",
+"o": [
+[
+"Wong Peng Soon",
+"Wong Peng Soon"
+],
+[
+"Eddy Choong",
+"Eddy Choong"
+],
+[
+"Tan Aik Huang",
+"Tan Aik Huang"
+],
+[
+"Punch Gunalan",
+"Punch Gunalan"
+]
+],
+"a": 0,
+"xe": "Wong Peng Soon.",
+"xm": "Wong Peng Soon."
+},
+{
+"k": "mys-129",
+"t": "MC",
+"d": "X",
+"en": "How many weeks did Lee Chong Wei spend as world number one, roughly?",
+"ms": "Berapakah anggaran minggu Lee Chong Wei menjadi nombor satu dunia?",
+"o": [
+[
+"About 600",
+"Kira-kira 600"
+],
+[
+"About 349",
+"Kira-kira 349"
+],
+[
+"About 50",
+"Kira-kira 50"
+],
+[
+"About 100",
+"Kira-kira 100"
+]
+],
+"a": 1,
+"xe": "Around 349 weeks.",
+"xm": "Kira-kira 349 minggu."
+},
+{
+"k": "mys-130",
+"t": "MC",
+"d": "X",
+"en": "Who beat Lee Chong Wei in the 2008 and 2012 Olympic finals?",
+"ms": "Siapakah mengalahkan Lee Chong Wei dalam final Olimpik 2008 dan 2012?",
+"o": [
+[
+"Taufik Hidayat",
+"Taufik Hidayat"
+],
+[
+"Viktor Axelsen",
+"Viktor Axelsen"
+],
+[
+"Lin Dan",
+"Lin Dan"
+],
+[
+"Chen Long",
+"Chen Long"
+]
+],
+"a": 2,
+"xe": "Lin Dan.",
+"xm": "Lin Dan."
+},
+{
+"k": "mys-131",
+"t": "MC",
+"d": "X",
+"en": "Who beat Lee Chong Wei in the Rio 2016 Olympic final?",
+"ms": "Siapakah mengalahkan Lee Chong Wei dalam final Olimpik Rio 2016?",
+"o": [
+[
+"Viktor Axelsen",
+"Viktor Axelsen"
+],
+[
+"Kento Momota",
+"Kento Momota"
+],
+[
+"Chen Long",
+"Chen Long"
+],
+[
+"Lin Dan",
+"Lin Dan"
+]
+],
+"a": 2,
+"xe": "Chen Long.",
+"xm": "Chen Long."
+},
+{
+"k": "mys-132",
+"t": "MC",
+"d": "X",
+"en": "What animal was 'Wira', the 1998 Commonwealth Games mascot?",
+"ms": "Apakah haiwan 'Wira', maskot Sukan Komanwel 1998?",
+"o": [
+[
+"Orangutan",
+"Orang utan"
+],
+[
+"Tiger",
+"Harimau"
+],
+[
+"Hornbill",
+"Enggang"
+],
+[
+"Tapir",
+"Tapir"
+]
+],
+"a": 0,
+"xe": "Wira was an orangutan.",
+"xm": "Wira ialah orang utan."
+},
+{
+"k": "mys-133",
+"t": "MC",
+"d": "X",
+"en": "Which Malaysian male squash player was world top-10 and Asian champion in the 2000s?",
+"ms": "Pemain skuasy lelaki Malaysia manakah dalam 10 teratas dunia dan juara Asia pada 2000-an?",
+"o": [
+[
+"Ivan Yuen",
+"Ivan Yuen"
+],
+[
+"Ong Beng Hee",
+"Ong Beng Hee"
+],
+[
+"Mohd Azlan Iskandar",
+"Mohd Azlan Iskandar"
+],
+[
+"Nafiizwan Adnan",
+"Nafiizwan Adnan"
+]
+],
+"a": 1,
+"xe": "Ong Beng Hee.",
+"xm": "Ong Beng Hee."
+},
+{
+"k": "mys-134",
+"t": "MC",
+"d": "X",
+"en": "In which year did Nicol David win her first World Open title?",
+"ms": "Pada tahun berapakah Nicol David memenangi gelaran Terbuka Dunia pertama?",
+"o": [
+[
+"2010",
+"2010"
+],
+[
+"2005",
+"2005"
+],
+[
+"2000",
+"2000"
+],
+[
+"2008",
+"2008"
+]
+],
+"a": 1,
+"xe": "Hong Kong, 2005.",
+"xm": "Hong Kong, 2005."
+},
+{
+"k": "mys-135",
+"t": "MC",
+"d": "X",
+"en": "In which year did the Malaysia Cup start?",
+"ms": "Pada tahun berapakah Piala Malaysia bermula?",
+"o": [
+[
+"1957",
+"1957"
+],
+[
+"1963",
+"1963"
+],
+[
+"1935",
+"1935"
+],
+[
+"1921",
+"1921"
+]
+],
+"a": 3,
+"xe": "As the Malaya Cup in 1921.",
+"xm": "Sebagai Piala Malaya pada 1921."
+},
+{
+"k": "mys-136",
+"t": "MC",
+"d": "X",
+"en": "In which year did the Malaysia Super League begin?",
+"ms": "Pada tahun berapakah Liga Super Malaysia bermula?",
+"o": [
+[
+"1989",
+"1989"
+],
+[
+"2004",
+"2004"
+],
+[
+"1994",
+"1994"
+],
+[
+"2010",
+"2010"
+]
+],
+"a": 1,
+"xe": "2004.",
+"xm": "2004."
+},
+{
+"k": "mys-137",
+"t": "MC",
+"d": "X",
+"en": "What is the approximate capacity of Bukit Jalil National Stadium?",
+"ms": "Berapakah anggaran kapasiti Stadium Nasional Bukit Jalil?",
+"o": [
+[
+"About 40,000",
+"Kira-kira 40,000"
+],
+[
+"About 120,000",
+"Kira-kira 120,000"
+],
+[
+"About 60,000",
+"Kira-kira 60,000"
+],
+[
+"About 87,000",
+"Kira-kira 87,000"
+]
+],
+"a": 3,
+"xe": "Around 87,000.",
+"xm": "Kira-kira 87,000."
+},
+{
+"k": "mys-138",
+"t": "MC",
+"d": "X",
+"en": "In which year did the Sultan Azlan Shah Cup start?",
+"ms": "Pada tahun berapakah Piala Sultan Azlan Shah bermula?",
+"o": [
+[
+"1998",
+"1998"
+],
+[
+"1983",
+"1983"
+],
+[
+"1975",
+"1975"
+],
+[
+"1990",
+"1990"
+]
+],
+"a": 1,
+"xe": "1983.",
+"xm": "1983."
+},
+{
+"k": "mys-139",
+"t": "MC",
+"d": "X",
+"en": "What are the attacking spikers in sepak takraw called?",
+"ms": "Apakah gelaran pemain penyerang dalam sepak takraw?",
+"o": [
+[
+"Setter",
+"Setter"
+],
+[
+"Killer (striker)",
+"Penyerang (killer)"
+],
+[
+"Tekong",
+"Tekong"
+],
+[
+"Feeder",
+"Pengumpan"
+]
+],
+"a": 1,
+"xe": "The killer, or striker.",
+"xm": "Penyerang."
+},
+{
+"k": "mys-140",
+"t": "MC",
+"d": "X",
+"en": "Which country dominates sepak takraw internationally?",
+"ms": "Negara manakah mendominasi sepak takraw di peringkat antarabangsa?",
+"o": [
+[
+"Indonesia",
+"Indonesia"
+],
+[
+"Myanmar",
+"Myanmar"
+],
+[
+"Thailand",
+"Thailand"
+],
+[
+"Malaysia",
+"Malaysia"
+]
+],
+"a": 2,
+"xe": "Thailand has won most titles.",
+"xm": "Thailand memenangi kebanyakan gelaran."
+},
+{
+"k": "mys-141",
+"t": "MC",
+"d": "X",
+"en": "What year did Mokhtar Dahari die?",
+"ms": "Pada tahun berapakah Mokhtar Dahari meninggal dunia?",
+"o": [
+[
+"2001",
+"2001"
+],
+[
+"1991",
+"1991"
+],
+[
+"1985",
+"1985"
+],
+[
+"1999",
+"1999"
+]
+],
+"a": 1,
+"xe": "July 1991.",
+"xm": "Julai 1991."
+},
+{
+"k": "mys-142",
+"t": "MC",
+"d": "X",
+"en": "In which Olympic Games did Pandelela Rinong win silver?",
+"ms": "Di Sukan Olimpik manakah Pandelela Rinong memenangi perak?",
+"o": [
+[
+"Rio 2016",
+"Rio 2016"
+],
+[
+"London 2012",
+"London 2012"
+],
+[
+"Tokyo 2020",
+"Tokyo 2020"
+],
+[
+"Beijing 2008",
+"Beijing 2008"
+]
+],
+"a": 0,
+"xe": "Synchronised 10 m.",
+"xm": "10 m seirama."
+},
+{
+"k": "mys-143",
+"t": "MC",
+"d": "X",
+"en": "How many World Championship finals did Lee Chong Wei lose?",
+"ms": "Berapakah final Kejohanan Dunia yang Lee Chong Wei tewas?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"3",
+"3"
+],
+[
+"1",
+"1"
+],
+[
+"2",
+"2"
+]
+],
+"a": 1,
+"xe": "2011, 2013 and 2015.",
+"xm": "2011, 2013 dan 2015."
+},
+{
+"k": "mys-144",
+"t": "TF",
+"d": "X",
+"en": "Malaysia has not won an Olympic gold medal as of 2024.",
+"ms": "Malaysia belum memenangi pingat emas Olimpik setakat 2024.",
+"a": true,
+"xe": "Malaysia's best results are silver.",
+"xm": "Keputusan terbaik Malaysia ialah perak."
+},
+{
+"k": "mys-145",
+"t": "TF",
+"d": "X",
+"en": "Malaysia won its first Paralympic golds at Rio 2016.",
+"ms": "Malaysia memenangi emas Paralimpik pertama di Rio 2016.",
+"a": true,
+"xe": "Three golds at Rio.",
+"xm": "Tiga emas di Rio."
+},
+{
+"k": "mys-146",
+"t": "TF",
+"d": "X",
+"en": "Malaysia hosted the 1975 Hockey World Cup.",
+"ms": "Malaysia menjadi tuan rumah Piala Dunia Hoki 1975.",
+"a": true,
+"xe": "In Kuala Lumpur.",
+"xm": "Di Kuala Lumpur."
+},
+{
+"k": "mys-147",
+"t": "TF",
+"d": "X",
+"en": "Nicol David won eight World Open titles.",
+"ms": "Nicol David memenangi lapan gelaran Terbuka Dunia.",
+"a": true,
+"xe": "Between 2005 and 2014.",
+"xm": "Antara 2005 dan 2014."
+},
+{
+"k": "mys-148",
+"t": "TF",
+"d": "X",
+"en": "Lee Zii Jia beat Viktor Axelsen in the 2021 All England final.",
+"ms": "Lee Zii Jia mengalahkan Viktor Axelsen dalam final All England 2021.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "mys-149",
+"t": "NUM",
+"d": "X",
+"en": "How many medals did Malaysia win at the Paris 2024 Olympics?",
+"ms": "Berapakah pingat dimenangi Malaysia di Olimpik Paris 2024?",
+"a": 2,
+"xe": "Two bronzes in badminton.",
+"xm": "Dua gangsa badminton."
+},
+{
+"k": "mys-150",
+"t": "NUM",
+"d": "X",
+"en": "In what year was Sepang International Circuit opened?",
+"ms": "Pada tahun berapakah Litar Antarabangsa Sepang dibuka?",
+"a": 1999,
+"xe": "March 1999.",
+"xm": "Mac 1999."
+},
+{
+"k": "mys-151",
+"t": "MC",
+"d": "E",
+"en": "What is 'bola sepak' in English?",
+"ms": "Apakah 'bola sepak' dalam bahasa Inggeris?",
+"o": [
+[
+"Netball",
+"Netball"
+],
+[
+"Football",
+"Football"
+],
+[
+"Basketball",
+"Basketball"
+],
+[
+"Volleyball",
+"Volleyball"
+]
+],
+"a": 1,
+"xe": "Bola sepak = football.",
+"xm": "Bola sepak = football."
+},
+{
+"k": "mys-152",
+"t": "MC",
+"d": "E",
+"en": "What is 'bola tampar' in English?",
+"ms": "Apakah 'bola tampar' dalam bahasa Inggeris?",
+"o": [
+[
+"Handball",
+"Handball"
+],
+[
+"Tennis",
+"Tennis"
+],
+[
+"Volleyball",
+"Volleyball"
+],
+[
+"Football",
+"Football"
+]
+],
+"a": 2,
+"xe": "Bola tampar = volleyball.",
+"xm": "Bola tampar = volleyball."
+},
+{
+"k": "mys-153",
+"t": "MC",
+"d": "E",
+"en": "What is 'bola jaring' in English?",
+"ms": "Apakah 'bola jaring' dalam bahasa Inggeris?",
+"o": [
+[
+"Volleyball",
+"Volleyball"
+],
+[
+"Water polo",
+"Water polo"
+],
+[
+"Netball",
+"Netball"
+],
+[
+"Basketball",
+"Basketball"
+]
+],
+"a": 2,
+"xe": "Bola jaring = netball.",
+"xm": "Bola jaring = netball."
+},
+{
+"k": "mys-154",
+"t": "MC",
+"d": "E",
+"en": "What is 'renang' in English?",
+"ms": "Apakah 'renang' dalam bahasa Inggeris?",
+"o": [
+[
+"Cycling",
+"Cycling"
+],
+[
+"Diving",
+"Diving"
+],
+[
+"Swimming",
+"Swimming"
+],
+[
+"Running",
+"Running"
+]
+],
+"a": 2,
+"xe": "Renang = swimming.",
+"xm": "Renang = swimming."
+},
+{
+"k": "mys-155",
+"t": "MC",
+"d": "E",
+"en": "What is 'memanah' in English?",
+"ms": "Apakah 'memanah' dalam bahasa Inggeris?",
+"o": [
+[
+"Bowling",
+"Bowling"
+],
+[
+"Archery",
+"Archery"
+],
+[
+"Fencing",
+"Fencing"
+],
+[
+"Shooting",
+"Shooting"
+]
+],
+"a": 1,
+"xe": "Memanah = archery.",
+"xm": "Memanah = archery."
+},
+{
+"k": "mys-156",
+"t": "MC",
+"d": "E",
+"en": "Which sport is Lee Zii Jia famous for?",
+"ms": "Lee Zii Jia terkenal dalam sukan apa?",
+"o": [
+[
+"Cycling",
+"Berbasikal"
+],
+[
+"Badminton",
+"Badminton"
+],
+[
+"Squash",
+"Skuasy"
+],
+[
+"Diving",
+"Terjun"
+]
+],
+"a": 1,
+"xe": "Badminton.",
+"xm": "Badminton."
+},
+{
+"k": "mys-157",
+"t": "MC",
+"d": "E",
+"en": "Which badminton event do Aaron Chia and Soh Wooi Yik play?",
+"ms": "Acara badminton manakah dimainkan Aaron Chia dan Soh Wooi Yik?",
+"o": [
+[
+"Men's singles",
+"Perseorangan lelaki"
+],
+[
+"Mixed doubles",
+"Beregu campuran"
+],
+[
+"Women's doubles",
+"Beregu wanita"
+],
+[
+"Men's doubles",
+"Beregu lelaki"
+]
+],
+"a": 3,
+"xe": "Men's doubles.",
+"xm": "Beregu lelaki."
+},
+{
+"k": "mys-158",
+"t": "MC",
+"d": "E",
+"en": "What do Malaysian fans famously chant to cheer their athletes?",
+"ms": "Apakah laungan terkenal peminat Malaysia untuk menyokong atlet?",
+"o": [
+[
+"Jom Makan!",
+"Jom Makan!"
+],
+[
+"Selamat Pagi!",
+"Selamat Pagi!"
+],
+[
+"Apa Khabar!",
+"Apa Khabar!"
+],
+[
+"Malaysia Boleh!",
+"Malaysia Boleh!"
+]
+],
+"a": 3,
+"xe": "'Malaysia Boleh!'",
+"xm": "'Malaysia Boleh!'"
+},
+{
+"k": "mys-159",
+"t": "MC",
+"d": "E",
+"en": "What is the nickname of Malaysia's national hockey team?",
+"ms": "Apakah gelaran pasukan hoki kebangsaan Malaysia?",
+"o": [
+[
+"Flying Tigers",
+"Flying Tigers"
+],
+[
+"Speedy Tigers",
+"Speedy Tigers"
+],
+[
+"Harimau Malaya",
+"Harimau Malaya"
+],
+[
+"Red Warriors",
+"Red Warriors"
+]
+],
+"a": 1,
+"xe": "The Speedy Tigers.",
+"xm": "Speedy Tigers."
+},
+{
+"k": "mys-160",
+"t": "TF",
+"d": "E",
+"en": "The Thomas Cup is a badminton team competition for men.",
+"ms": "Piala Thomas ialah kejohanan berpasukan badminton lelaki.",
+"a": true,
+"xe": "The Uber Cup is for women.",
+"xm": "Piala Uber untuk wanita."
+},
+{
+"k": "mys-161",
+"t": "TF",
+"d": "E",
+"en": "A sepak takraw ball is traditionally made of rattan.",
+"ms": "Bola sepak takraw secara tradisi diperbuat daripada rotan.",
+"a": true,
+"xe": "Modern balls are synthetic.",
+"xm": "Bola moden diperbuat daripada bahan sintetik."
+},
+{
+"k": "mys-162",
+"t": "TF",
+"d": "E",
+"en": "Lee Chong Wei won an Olympic medal.",
+"ms": "Lee Chong Wei memenangi pingat Olimpik.",
+"a": true,
+"xe": "Three silvers.",
+"xm": "Tiga perak."
+},
+{
+"k": "mys-163",
+"t": "TF",
+"d": "E",
+"en": "Malaysia's national hockey team is called the Speedy Tigers.",
+"ms": "Pasukan hoki kebangsaan Malaysia digelar Speedy Tigers.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "mys-164",
+"t": "MC",
+"d": "N",
+"en": "What is the traditional version of sepak takraw played in a circle without a net?",
+"ms": "Apakah versi tradisional sepak takraw yang dimainkan dalam bulatan tanpa jaring?",
+"o": [
+[
+"Sepak raga",
+"Sepak raga"
+],
+[
+"Sepak bola",
+"Sepak bola"
+],
+[
+"Gasing",
+"Gasing"
+],
+[
+"Congkak",
+"Congkak"
+]
+],
+"a": 0,
+"xe": "Sepak raga.",
+"xm": "Sepak raga."
+},
+{
+"k": "mys-165",
+"t": "MC",
+"d": "N",
+"en": "What is Johor Darul Ta'zim's nickname?",
+"ms": "Apakah gelaran Johor Darul Ta'zim?",
+"o": [
+[
+"Speedy Tigers",
+"Speedy Tigers"
+],
+[
+"Southern Tigers",
+"Harimau Selatan"
+],
+[
+"Red Giants",
+"Gergasi Merah"
+],
+[
+"Red Warriors",
+"Pahlawan Merah"
+]
+],
+"a": 1,
+"xe": "The Southern Tigers.",
+"xm": "Harimau Selatan."
+},
+{
+"k": "mys-166",
+"t": "MC",
+"d": "N",
+"en": "Which country did Malaysia beat in the 2010 AFF Suzuki Cup final?",
+"ms": "Negara manakah dikalahkan Malaysia dalam final Piala AFF Suzuki 2010?",
+"o": [
+[
+"Singapore",
+"Singapura"
+],
+[
+"Indonesia",
+"Indonesia"
+],
+[
+"Thailand",
+"Thailand"
+],
+[
+"Vietnam",
+"Vietnam"
+]
+],
+"a": 1,
+"xe": "4–2 on aggregate.",
+"xm": "4–2 agregat."
+},
+{
+"k": "mys-167",
+"t": "MC",
+"d": "N",
+"en": "Who was the first Asian woman to become world number one in squash?",
+"ms": "Siapakah wanita Asia pertama menjadi nombor satu dunia skuasy?",
+"o": [
+[
+"Nicol David",
+"Nicol David"
+],
+[
+"Low Wee Wern",
+"Low Wee Wern"
+],
+[
+"Delia Arnold",
+"Delia Arnold"
+],
+[
+"Sivasangari",
+"Sivasangari"
+]
+],
+"a": 0,
+"xe": "Nicol David, in 2006.",
+"xm": "Nicol David, pada 2006."
+},
+{
+"k": "mys-168",
+"t": "MC",
+"d": "N",
+"en": "In which year did Nicol David retire?",
+"ms": "Pada tahun berapakah Nicol David bersara?",
+"o": [
+[
+"2022",
+"2022"
+],
+[
+"2019",
+"2019"
+],
+[
+"2014",
+"2014"
+],
+[
+"2016",
+"2016"
+]
+],
+"a": 1,
+"xe": "2019.",
+"xm": "2019."
+},
+{
+"k": "mys-169",
+"t": "MC",
+"d": "N",
+"en": "Which 2018 biopic told Lee Chong Wei's story?",
+"ms": "Filem biografi 2018 manakah mengisahkan Lee Chong Wei?",
+"o": [
+[
+"Smash!",
+"Smash!"
+],
+[
+"Lee Chong Wei: Rise of the Legend",
+"Lee Chong Wei: Rise of the Legend"
+],
+[
+"Ola Bola",
+"Ola Bola"
+],
+[
+"The Journey",
+"The Journey"
+]
+],
+"a": 1,
+"xe": "Lee Chong Wei: Rise of the Legend.",
+"xm": "Lee Chong Wei: Rise of the Legend."
+},
+{
+"k": "mys-170",
+"t": "MC",
+"d": "N",
+"en": "What illness forced Lee Chong Wei to step away from badminton in 2018?",
+"ms": "Penyakit apakah memaksa Lee Chong Wei berehat dari badminton pada 2018?",
+"o": [
+[
+"Asthma",
+"Asma"
+],
+[
+"Heart disease",
+"Penyakit jantung"
+],
+[
+"Nose cancer",
+"Kanser hidung"
+],
+[
+"A broken leg",
+"Patah kaki"
+]
+],
+"a": 2,
+"xe": "Early-stage nose cancer.",
+"xm": "Kanser hidung peringkat awal."
+},
+{
+"k": "mys-171",
+"t": "MC",
+"d": "N",
+"en": "What is SUKMA?",
+"ms": "Apakah SUKMA?",
+"o": [
+[
+"A sports shoe brand",
+"Jenama kasut sukan"
+],
+[
+"A stadium",
+"Stadium"
+],
+[
+"The Malaysia Games",
+"Sukan Malaysia"
+],
+[
+"A football club",
+"Kelab bola sepak"
+]
+],
+"a": 2,
+"xe": "A multi-sport event between states.",
+"xm": "Temasya sukan pelbagai antara negeri."
+},
+{
+"k": "mys-172",
+"t": "MC",
+"d": "N",
+"en": "Which annual race goes up and down Mount Kinabalu?",
+"ms": "Perlumbaan tahunan manakah mendaki dan menuruni Gunung Kinabalu?",
+"o": [
+[
+"KL Marathon",
+"KL Marathon"
+],
+[
+"Kinabalu Climbathon",
+"Kinabalu Climbathon"
+],
+[
+"Ironman Langkawi",
+"Ironman Langkawi"
+],
+[
+"Le Tour de Langkawi",
+"Le Tour de Langkawi"
+]
+],
+"a": 1,
+"xe": "The Climbathon.",
+"xm": "Climbathon."
+},
+{
+"k": "mys-173",
+"t": "TF",
+"d": "N",
+"en": "Sepak raga is played without a net.",
+"ms": "Sepak raga dimainkan tanpa jaring.",
+"a": true,
+"xe": "Players keep the ball in the air in a circle.",
+"xm": "Pemain mengekalkan bola di udara dalam bulatan."
+},
+{
+"k": "mys-174",
+"t": "MC",
+"d": "H",
+"en": "In which state was Lee Chong Wei born?",
+"ms": "Di negeri manakah Lee Chong Wei dilahirkan?",
+"o": [
+[
+"Selangor",
+"Selangor"
+],
+[
+"Kedah",
+"Kedah"
+],
+[
+"Perak",
+"Perak"
+],
+[
+"Penang",
+"Pulau Pinang"
+]
+],
+"a": 2,
+"xe": "Born in Bagan Serai, Perak; raised in Penang.",
+"xm": "Lahir di Bagan Serai, Perak; dibesarkan di Pulau Pinang."
+},
+{
+"k": "mys-175",
+"t": "MC",
+"d": "H",
+"en": "Which badminton player is Lee Chong Wei's wife?",
+"ms": "Pemain badminton manakah isteri Lee Chong Wei?",
+"o": [
+[
+"Wong Mew Choo",
+"Wong Mew Choo"
+],
+[
+"Goh Liu Ying",
+"Goh Liu Ying"
+],
+[
+"Goh Jin Wei",
+"Goh Jin Wei"
+],
+[
+"Chin Eei Hui",
+"Chin Eei Hui"
+]
+],
+"a": 0,
+"xe": "Wong Mew Choo.",
+"xm": "Wong Mew Choo."
+},
+{
+"k": "mys-176",
+"t": "MC",
+"d": "H",
+"en": "Which Malaysian pair won the All England men's doubles in 2007?",
+"ms": "Beregu Malaysia manakah memenangi beregu lelaki All England 2007?",
+"o": [
+[
+"Koo Kien Keat and Tan Boon Heong",
+"Koo Kien Keat dan Tan Boon Heong"
+],
+[
+"Goh V Shem and Tan Wee Kiong",
+"Goh V Shem dan Tan Wee Kiong"
+],
+[
+"Aaron Chia and Soh Wooi Yik",
+"Aaron Chia dan Soh Wooi Yik"
+],
+[
+"Razif and Jalani Sidek",
+"Razif dan Jalani Sidek"
+]
+],
+"a": 0,
+"xe": "Koo Kien Keat and Tan Boon Heong.",
+"xm": "Koo Kien Keat dan Tan Boon Heong."
+},
+{
+"k": "mys-177",
+"t": "MC",
+"d": "H",
+"en": "What is JDT's home stadium, opened in 2020?",
+"ms": "Apakah stadium JDT, dibuka pada 2020?",
+"o": [
+[
+"Sultan Ibrahim Stadium",
+"Stadium Sultan Ibrahim"
+],
+[
+"Larkin Stadium",
+"Stadium Larkin"
+],
+[
+"Bukit Jalil",
+"Bukit Jalil"
+],
+[
+"Shah Alam Stadium",
+"Stadium Shah Alam"
+]
+],
+"a": 0,
+"xe": "In Iskandar Puteri.",
+"xm": "Di Iskandar Puteri."
+},
+{
+"k": "mys-178",
+"t": "MC",
+"d": "H",
+"en": "What does OCM stand for?",
+"ms": "Apakah maksud OCM?",
+"o": [
+[
+"Official Cycling Malaysia",
+"Official Cycling Malaysia"
+],
+[
+"Organising Committee Malaysia",
+"Organising Committee Malaysia"
+],
+[
+"Open Championship Malaysia",
+"Open Championship Malaysia"
+],
+[
+"Olympic Council of Malaysia",
+"Majlis Olimpik Malaysia"
+]
+],
+"a": 3,
+"xe": "Majlis Olimpik Malaysia.",
+"xm": "Majlis Olimpik Malaysia."
+},
+{
+"k": "mys-179",
+"t": "MC",
+"d": "H",
+"en": "Which triathlon event is held on the island of Langkawi?",
+"ms": "Acara triatlon manakah diadakan di Pulau Langkawi?",
+"o": [
+[
+"Ironman Langkawi",
+"Ironman Langkawi"
+],
+[
+"Langkawi Climbathon",
+"Langkawi Climbathon"
+],
+[
+"Le Tour de Langkawi",
+"Le Tour de Langkawi"
+],
+[
+"Langkawi Marathon",
+"Langkawi Marathon"
+]
+],
+"a": 0,
+"xe": "Ironman Malaysia in Langkawi.",
+"xm": "Ironman Malaysia di Langkawi."
+},
+{
+"k": "mys-180",
+"t": "MC",
+"d": "H",
+"en": "Which Sarawak sprinter set Malaysia's 100 m record in 1998?",
+"ms": "Pelari pecut Sarawak manakah mencipta rekod 100 m Malaysia pada 1998?",
+"o": [
+[
+"Watson Nyambek",
+"Watson Nyambek"
+],
+[
+"M. Jegathesan",
+"M. Jegathesan"
+],
+[
+"Rabuan Pit",
+"Rabuan Pit"
+],
+[
+"Khairul Hafiz",
+"Khairul Hafiz"
+]
+],
+"a": 0,
+"xe": "10.30 s in 1998.",
+"xm": "10.30 s pada 1998."
+},
+{
+"k": "mys-181",
+"t": "MC",
+"d": "H",
+"en": "In which year did SUKMA, the Malaysia Games, begin?",
+"ms": "Pada tahun berapakah SUKMA bermula?",
+"o": [
+[
+"1998",
+"1998"
+],
+[
+"2000",
+"2000"
+],
+[
+"1986",
+"1986"
+],
+[
+"1970",
+"1970"
+]
+],
+"a": 2,
+"xe": "1986.",
+"xm": "1986."
+},
+{
+"k": "mys-182",
+"t": "MC",
+"d": "H",
+"en": "What is the PGA Tour golf event that was held in Kuala Lumpur from 2010 to 2018?",
+"ms": "Acara golf Jelajah PGA manakah diadakan di Kuala Lumpur dari 2010 hingga 2018?",
+"o": [
+[
+"Asian Tour Final",
+"Asian Tour Final"
+],
+[
+"CIMB Classic",
+"CIMB Classic"
+],
+[
+"Maybank Championship",
+"Maybank Championship"
+],
+[
+"Malaysian Open",
+"Malaysian Open"
+]
+],
+"a": 1,
+"xe": "Played at TPC Kuala Lumpur.",
+"xm": "Dimainkan di TPC Kuala Lumpur."
+},
+{
+"k": "mys-183",
+"t": "MC",
+"d": "H",
+"en": "When were Malaysia's football team last at the Olympic Games?",
+"ms": "Bilakah pasukan bola sepak Malaysia kali terakhir bermain di Sukan Olimpik?",
+"o": [
+[
+"2008",
+"2008"
+],
+[
+"1972",
+"1972"
+],
+[
+"1980",
+"1980"
+],
+[
+"1996",
+"1996"
+]
+],
+"a": 1,
+"xe": "Munich 1972.",
+"xm": "Munich 1972."
+},
+{
+"k": "mys-184",
+"t": "TF",
+"d": "H",
+"en": "Nicol David became world number one in 2006.",
+"ms": "Nicol David menjadi nombor satu dunia pada 2006.",
+"a": true,
+"xe": "January 2006.",
+"xm": "Januari 2006."
+},
+{
+"k": "mys-185",
+"t": "TF",
+"d": "H",
+"en": "The Sidek brothers' 'S serve' was banned by badminton's governing body.",
+"ms": "Servis 'S' adik-beradik Sidek diharamkan oleh badan induk badminton.",
+"a": true,
+"xe": "It was ruled illegal.",
+"xm": "Ia diisytiharkan tidak sah."
+},
+{
+"k": "mys-186",
+"t": "TF",
+"d": "H",
+"en": "Koo Kien Keat and Tan Boon Heong won gold at the 2006 Asian Games.",
+"ms": "Koo Kien Keat dan Tan Boon Heong memenangi emas di Sukan Asia 2006.",
+"a": true,
+"xe": "In Doha.",
+"xm": "Di Doha."
+},
+{
+"k": "mys-187",
+"t": "TF",
+"d": "H",
+"en": "The Malaysia Open badminton tournament dates back to the 1930s.",
+"ms": "Kejohanan badminton Terbuka Malaysia bermula sejak 1930-an.",
+"a": true,
+"xe": "First held in 1937.",
+"xm": "Mula diadakan pada 1937."
+},
+{
+"k": "mys-188",
+"t": "MC",
+"d": "X",
+"en": "What is the size of a sepak takraw court, similar to which other sport's court?",
+"ms": "Saiz gelanggang sepak takraw serupa dengan gelanggang sukan apa?",
+"o": [
+[
+"Tennis",
+"Tenis"
+],
+[
+"Basketball",
+"Bola keranjang"
+],
+[
+"Volleyball",
+"Bola tampar"
+],
+[
+"Badminton doubles",
+"Beregu badminton"
+]
+],
+"a": 3,
+"xe": "About 13.4 m × 6.1 m.",
+"xm": "Kira-kira 13.4 m × 6.1 m."
+},
+{
+"k": "mys-189",
+"t": "MC",
+"d": "X",
+"en": "How high is the men's sepak takraw net at the centre, roughly?",
+"ms": "Berapakah anggaran ketinggian jaring sepak takraw lelaki di tengah?",
+"o": [
+[
+"2.0 m",
+"2.0 m"
+],
+[
+"1.52 m",
+"1.52 m"
+],
+[
+"2.43 m",
+"2.43 m"
+],
+[
+"1.0 m",
+"1.0 m"
+]
+],
+"a": 1,
+"xe": "About 1.52 m.",
+"xm": "Kira-kira 1.52 m."
+},
+{
+"k": "mys-190",
+"t": "MC",
+"d": "X",
+"en": "How often is SUKMA held?",
+"ms": "Berapa kerap SUKMA diadakan?",
+"o": [
+[
+"Every five years",
+"Setiap lima tahun"
+],
+[
+"Every two years",
+"Setiap dua tahun"
+],
+[
+"Every year",
+"Setiap tahun"
+],
+[
+"Every four years",
+"Setiap empat tahun"
+]
+],
+"a": 1,
+"xe": "Biennially.",
+"xm": "Dua tahun sekali."
+},
+{
+"k": "mys-191",
+"t": "MC",
+"d": "X",
+"en": "In which city is the Bukit Jalil Sports School?",
+"ms": "Di bandar manakah Sekolah Sukan Bukit Jalil?",
+"o": [
+[
+"Ipoh",
+"Ipoh"
+],
+[
+"Kuala Lumpur",
+"Kuala Lumpur"
+],
+[
+"Putrajaya",
+"Putrajaya"
+],
+[
+"Shah Alam",
+"Shah Alam"
+]
+],
+"a": 1,
+"xe": "Bukit Jalil, KL.",
+"xm": "Bukit Jalil, KL."
+},
+{
+"k": "mys-192",
+"t": "MC",
+"d": "X",
+"en": "When did Malaysia's men's hockey team last play at the Olympics?",
+"ms": "Bilakah pasukan hoki lelaki Malaysia kali terakhir bermain di Olimpik?",
+"o": [
+[
+"2000",
+"2000"
+],
+[
+"1992",
+"1992"
+],
+[
+"2012",
+"2012"
+],
+[
+"2020",
+"2020"
+]
+],
+"a": 0,
+"xe": "Sydney 2000.",
+"xm": "Sydney 2000."
+},
+{
+"k": "mys-193",
+"t": "MC",
+"d": "X",
+"en": "Where did Azizulhasni Awang base himself for much of his training?",
+"ms": "Di manakah Azizulhasni Awang berpangkalan untuk kebanyakan latihannya?",
+"o": [
+[
+"Manchester, UK",
+"Manchester, UK"
+],
+[
+"Aigle, Switzerland",
+"Aigle, Switzerland"
+],
+[
+"Melbourne, Australia",
+"Melbourne, Australia"
+],
+[
+"Tokyo, Japan",
+"Tokyo, Jepun"
+]
+],
+"a": 2,
+"xe": "He trained for years in Melbourne.",
+"xm": "Beliau berlatih bertahun-tahun di Melbourne."
+},
+{
+"k": "mys-194",
+"t": "MC",
+"d": "X",
+"en": "In which year did Hafizh Syahrin make his MotoGP debut?",
+"ms": "Pada tahun berapakah Hafizh Syahrin membuat penampilan sulung MotoGP?",
+"o": [
+[
+"2020",
+"2020"
+],
+[
+"2016",
+"2016"
+],
+[
+"2018",
+"2018"
+],
+[
+"2014",
+"2014"
+]
+],
+"a": 2,
+"xe": "2018 with Tech3.",
+"xm": "2018 bersama Tech3."
+},
+{
+"k": "mys-195",
+"t": "MC",
+"d": "X",
+"en": "What is the BASE-jumping event held off KL Tower?",
+"ms": "Apakah acara terjun BASE yang diadakan dari Menara KL?",
+"o": [
+[
+"Merdeka Jump",
+"Merdeka Jump"
+],
+[
+"Petronas Leap",
+"Petronas Leap"
+],
+[
+"Bukit Jalil Dive",
+"Bukit Jalil Dive"
+],
+[
+"KL Tower International Jump",
+"KL Tower International Jump"
+]
+],
+"a": 3,
+"xe": "KL Tower International Jump.",
+"xm": "KL Tower International Jump."
+},
+{
+"k": "mys-196",
+"t": "MC",
+"d": "X",
+"en": "Which Malaysian city hosted the 2017 SEA Games?",
+"ms": "Bandar Malaysia manakah menjadi tuan rumah Sukan SEA 2017?",
+"o": [
+[
+"Kuching",
+"Kuching"
+],
+[
+"Penang",
+"Pulau Pinang"
+],
+[
+"Kuala Lumpur",
+"Kuala Lumpur"
+],
+[
+"Johor Bahru",
+"Johor Bahru"
+]
+],
+"a": 2,
+"xe": "Kuala Lumpur.",
+"xm": "Kuala Lumpur."
+},
+{
+"k": "mys-197",
+"t": "MC",
+"d": "X",
+"en": "In which year did Malaysia's Thomas Cup win in Kuala Lumpur end a 25-year drought?",
+"ms": "Pada tahun berapakah kemenangan Piala Thomas di Kuala Lumpur menamatkan kemarau 25 tahun?",
+"o": [
+[
+"1988",
+"1988"
+],
+[
+"1992",
+"1992"
+],
+[
+"1982",
+"1982"
+],
+[
+"2002",
+"2002"
+]
+],
+"a": 1,
+"xe": "1992, the previous win being 1967.",
+"xm": "1992, kemenangan sebelumnya pada 1967."
+},
+{
+"k": "mys-198",
+"t": "TF",
+"d": "X",
+"en": "Watson Nyambek ran 100 m in 10.30 seconds.",
+"ms": "Watson Nyambek berlari 100 m dalam 10.30 saat.",
+"a": true,
+"xe": "A national record set in 1998.",
+"xm": "Rekod kebangsaan pada 1998."
+},
+{
+"k": "mys-199",
+"t": "TF",
+"d": "X",
+"en": "Malaysia has hosted the Asian Games.",
+"ms": "Malaysia pernah menjadi tuan rumah Sukan Asia.",
+"a": false,
+"xe": "Malaysia has not hosted the Asian Games.",
+"xm": "Malaysia belum pernah menjadi tuan rumah Sukan Asia."
+},
+{
+"k": "mys-200",
+"t": "TF",
+"d": "X",
+"en": "The Malaysian Grand Prix in MotoGP is held at Sepang.",
+"ms": "Grand Prix Malaysia MotoGP diadakan di Sepang.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "mys-201",
+"t": "MC",
+"d": "H",
+"en": "Which famous Malaysian badminton player of the 1980s became BAM's long-time coach, Misbun…?",
+"ms": "Pemain badminton terkenal 1980-an manakah menjadi jurulatih BAM, Misbun…?",
+"o": [
+[
+"Misbun Hassan",
+"Misbun Hassan"
+],
+[
+"Misbun Omar",
+"Misbun Omar"
+],
+[
+"Misbun Sidek",
+"Misbun Sidek"
+],
+[
+"Misbun Ramli",
+"Misbun Ramli"
+]
+],
+"a": 2,
+"xe": "Misbun Sidek.",
+"xm": "Misbun Sidek."
+},
+{
+"k": "mys-202",
+"t": "MC",
+"d": "H",
+"en": "Which Kedah town is Lee Zii Jia from?",
+"ms": "Lee Zii Jia berasal dari pekan Kedah mana?",
+"o": [
+[
+"Langkawi",
+"Langkawi"
+],
+[
+"Alor Setar",
+"Alor Setar"
+],
+[
+"Sungai Petani",
+"Sungai Petani"
+],
+[
+"Kulim",
+"Kulim"
+]
+],
+"a": 1,
+"xe": "Alor Setar.",
+"xm": "Alor Setar."
+},
+{
+"k": "mys-203",
+"t": "MC",
+"d": "X",
+"en": "In which year did Nicol David win her eighth and final World Open?",
+"ms": "Pada tahun berapakah Nicol David memenangi gelaran Terbuka Dunia kelapan dan terakhir?",
+"o": [
+[
+"2010",
+"2010"
+],
+[
+"2014",
+"2014"
+],
+[
+"2012",
+"2012"
+],
+[
+"2016",
+"2016"
+]
+],
+"a": 1,
+"xe": "Penang, 2014.",
+"xm": "Pulau Pinang, 2014."
+},
+{
+"k": "mys-204",
+"t": "MC",
+"d": "X",
+"en": "Which Malaysian team event did Malaysia win at the 2022 Commonwealth Games badminton?",
+"ms": "Acara berpasukan manakah dimenangi Malaysia dalam badminton Sukan Komanwel 2022?",
+"o": [
+[
+"Nothing",
+"Tiada"
+],
+[
+"Men's team only",
+"Berpasukan lelaki sahaja"
+],
+[
+"Women's team",
+"Berpasukan wanita"
+],
+[
+"Mixed team gold",
+"Emas berpasukan campuran"
+]
+],
+"a": 3,
+"xe": "Malaysia beat India in Birmingham.",
+"xm": "Malaysia mengalahkan India di Birmingham."
 }
 ]
 }
