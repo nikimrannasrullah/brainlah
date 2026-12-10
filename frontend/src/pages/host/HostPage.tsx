@@ -10,6 +10,8 @@ import { storage } from '../../services/storage';
 import { emitAck, getSocket } from '../../sockets/socket';
 import { HostGame } from './HostGame';
 import { HostHome } from './HostHome';
+import { useHostSound } from '../../audio/useSound';
+import { SoundControl } from '../../components/SoundControl';
 
 export default function HostPage() {
   const { view, setView, offsetRef } = useRoomState<HostRoomView>();
@@ -22,6 +24,7 @@ export default function HostPage() {
   const lang = view?.settings.language ?? uiLang;
   const { t, te } = useT(lang);
   const sessionRef = useRef(storage.getHost());
+  useHostSound(view, offsetRef);
 
   const reconnect = useCallback(async () => {
     const s = sessionRef.current;
@@ -112,6 +115,7 @@ export default function HostPage() {
   return (
     <>
       <ConnectionBanner show={!connected} text={t('reconnecting')} />
+      {view && (view.state === 'FINAL_RESULTS' || view.state === 'FINISHED') && <SoundControl lang={lang} floating />}
       {view ? (
         <HostGame view={view} offsetRef={offsetRef} onLeave={leave} />
       ) : (

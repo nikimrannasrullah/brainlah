@@ -14,6 +14,8 @@ import { api } from '../../services/api';
 import { SettingsModal } from '../host/SettingsModal';
 import type { StringKey } from '../../i18n/strings';
 import { NumericKeypad } from './NumericKeypad';
+import { SoundControl } from '../../components/SoundControl';
+import { sound } from '../../audio/sound';
 
 export function PlayerGame({
   view,
@@ -40,6 +42,7 @@ export function PlayerGame({
         <div className="flex items-center gap-2">
           <span className="chip tabular">{me.score.toLocaleString()} {t('points')}</span>
           <span className="chip font-black tracking-widest">{view.code}</span>
+          <SoundControl lang={view.settings.language} compact />
         </div>
       </header>
 
@@ -187,6 +190,7 @@ function AnswerScreen({ view, offsetRef }: { view: PlayerRoomView; offsetRef: Mu
     if (q.type === 'NUMERIC_INPUT' && !parseNumericAnswer(answer)) return setError(t('invalidNumber'));
     setPending(answer);
     setError(null);
+    sound.tap();
     if (navigator.vibrate) navigator.vibrate(30);
     const res = await emitAck('submit_answer', { questionIndex: q.index, answer });
     if (!res.ok) {

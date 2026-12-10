@@ -11,6 +11,7 @@ import { HostFinal } from './HostFinal';
 import { HostLobby } from './HostLobby';
 import { HostQuestion } from './HostQuestion';
 import { HostReveal } from './HostReveal';
+import { SoundControl } from '../../components/SoundControl';
 
 export function HostGame({ view, offsetRef, onLeave }: { view: HostRoomView; offsetRef: MutableRefObject<number>; onLeave: () => void }) {
   const { t, te } = useT(view.settings.language);
@@ -50,6 +51,7 @@ export function HostGame({ view, offsetRef, onLeave }: { view: HostRoomView; off
           <button className="btn btn-secondary py-2" onClick={() => act('host_next')} disabled={!canSkip}>
             <SkipForward size={18} /> {t('next')}
           </button>
+          <SoundControl lang={view.settings.language} />
           <button className="btn btn-ghost py-2" onClick={() => setConfirmEnd(true)} aria-label={t('endGame')}>
             <Flag size={18} />
           </button>

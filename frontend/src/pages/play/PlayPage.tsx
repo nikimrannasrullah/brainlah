@@ -14,12 +14,14 @@ import { emitAck, getSocket } from '../../sockets/socket';
 import { JoinScreen } from './JoinScreen';
 import { MessageScreen } from './MessageScreen';
 import { PlayerGame } from './PlayerGame';
+import { usePlayerSound } from '../../audio/useSound';
 
 export default function PlayPage() {
   const [params, setParams] = useSearchParams();
   const roomParam = (params.get('room') ?? '').toUpperCase();
   const { view, setView, offsetRef } = useRoomState<PlayerRoomView>();
   const connected = useConnection();
+  usePlayerSound(view);
   const [preLang, setPreLang] = useState<Language>(storage.getLang());
   const [restoring, setRestoring] = useState(() => {
     const s = storage.getPlayer();

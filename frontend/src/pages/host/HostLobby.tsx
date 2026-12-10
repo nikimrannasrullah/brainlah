@@ -8,6 +8,7 @@ import { Logo } from '../../components/Logo';
 import { useT } from '../../hooks/useLang';
 import { api } from '../../services/api';
 import { SettingsModal } from './SettingsModal';
+import { SoundControl } from '../../components/SoundControl';
 
 export function HostLobby({
   view,
@@ -57,6 +58,7 @@ export function HostLobby({
       <header className="mb-6 flex items-center justify-between">
         <Logo size="sm" />
         <div className="flex items-center gap-2">
+          <SoundControl lang={lang} />
           <button className="btn btn-secondary py-2" onClick={() => setSettingsOpen(true)}>
             <Settings size={18} /> {t('settings')}
           </button>

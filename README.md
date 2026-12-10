@@ -172,8 +172,9 @@ Open this on the computer that is connected to the TV.
 2. Click **Game settings** to choose the mode, language, number of questions, time per question, difficulty, categories and player limit.
 3. Wait for players to join. You can remove a player by hovering over their name.
 4. Click **Start game** once at least 2 players are connected.
-5. During the game, **Next** skips the wait on the answer screen, and the flag button ends the game early.
-6. At the end, choose **Play again** (same players, new questions) or **Return home**.
+5. **Sound:** the TV plays background music (calm in the lobby, upbeat during questions), ticking in the last five seconds, a buzzer when time runs out, a chime on the reveal and a fanfare at the end. Phones play a short sound for right and wrong answers. The speaker button in the top bar turns music and effects on or off and sets the volume. All sound is generated in the browser, so it works offline. Browsers only allow sound after a click, so after refreshing the TV page, click anywhere once.
+6. During the game, **Next** skips the wait on the answer screen, and the flag button ends the game early.
+7. At the end, choose **Play again** (same players, new questions) or **Return home**.
 
 > **Important:** open the host screen using your server's **network address** (e.g. `http://192.168.1.50:3000`), not `localhost`. The QR code is built from that address (or from `PUBLIC_URL` if set), and phones cannot reach `localhost`. The lobby shows a warning if this happens.
 
