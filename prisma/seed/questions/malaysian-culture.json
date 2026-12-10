@@ -1187,6 +1187,3665 @@
 "a": 1960,
 "xe": "The Bunga Raya was declared the national flower in 1960.",
 "xm": "Bunga Raya diisytiharkan sebagai bunga kebangsaan pada 1960."
+},
+{
+"k": "myc-051",
+"t": "MC",
+"d": "E",
+"en": "Which festival marks the end of Ramadan?",
+"ms": "Perayaan manakah menandakan berakhirnya Ramadan?",
+"o": [
+[
+"Chinese New Year",
+"Tahun Baru Cina"
+],
+[
+"Christmas",
+"Krismas"
+],
+[
+"Hari Raya Aidilfitri",
+"Hari Raya Aidilfitri"
+],
+[
+"Deepavali",
+"Deepavali"
+]
+],
+"a": 2,
+"xe": "Aidilfitri ends the fasting month.",
+"xm": "Aidilfitri menandakan tamatnya bulan puasa."
+},
+{
+"k": "myc-052",
+"t": "MC",
+"d": "E",
+"en": "What is ketupat wrapped in?",
+"ms": "Ketupat dibalut dengan apa?",
+"o": [
+[
+"Paper",
+"Kertas"
+],
+[
+"Plastic",
+"Plastik"
+],
+[
+"Woven coconut leaves",
+"Daun kelapa yang dianyam"
+],
+[
+"Banana leaves only",
+"Daun pisang sahaja"
+]
+],
+"a": 2,
+"xe": "Young coconut leaves are woven into a pouch.",
+"xm": "Daun kelapa muda dianyam menjadi sarung."
+},
+{
+"k": "myc-053",
+"t": "MC",
+"d": "E",
+"en": "Lemang is glutinous rice cooked inside what?",
+"ms": "Lemang ialah pulut yang dimasak di dalam apa?",
+"o": [
+[
+"A clay pot",
+"Periuk tanah"
+],
+[
+"A coconut",
+"Kelapa"
+],
+[
+"A wok",
+"Kuali"
+],
+[
+"Bamboo",
+"Buluh"
+]
+],
+"a": 3,
+"xe": "Cooked over fire in bamboo tubes.",
+"xm": "Dimasak atas api dalam buluh."
+},
+{
+"k": "myc-054",
+"t": "MC",
+"d": "E",
+"en": "What is the colourful floor art made during Deepavali called?",
+"ms": "Apakah nama seni lantai berwarna yang dibuat semasa Deepavali?",
+"o": [
+[
+"Kolam",
+"Kolam"
+],
+[
+"Batik",
+"Batik"
+],
+[
+"Songket",
+"Songket"
+],
+[
+"Wau",
+"Wau"
+]
+],
+"a": 0,
+"xe": "Kolam is made with coloured rice or powder.",
+"xm": "Kolam dibuat dengan beras atau serbuk berwarna."
+},
+{
+"k": "myc-055",
+"t": "MC",
+"d": "E",
+"en": "What greeting is said during Chinese New Year?",
+"ms": "Apakah ucapan semasa Tahun Baru Cina?",
+"o": [
+[
+"Gong Xi Fa Cai",
+"Gong Xi Fa Cai"
+],
+[
+"Selamat Hari Raya",
+"Selamat Hari Raya"
+],
+[
+"Happy Deepavali",
+"Selamat Deepavali"
+],
+[
+"Merry Christmas",
+"Selamat Hari Krismas"
+]
+],
+"a": 0,
+"xe": "Gong Xi Fa Cai wishes prosperity.",
+"xm": "Gong Xi Fa Cai mendoakan kemakmuran."
+},
+{
+"k": "myc-056",
+"t": "MC",
+"d": "E",
+"en": "Which dance with a costumed 'lion' is performed at Chinese New Year?",
+"ms": "Tarian manakah dengan 'singa' berkostum dipersembahkan semasa Tahun Baru Cina?",
+"o": [
+[
+"Ngajat",
+"Ngajat"
+],
+[
+"Lion dance",
+"Tarian singa"
+],
+[
+"Zapin",
+"Zapin"
+],
+[
+"Joget",
+"Joget"
+]
+],
+"a": 1,
+"xe": "The lion dance brings good luck.",
+"xm": "Tarian singa membawa tuah."
+},
+{
+"k": "myc-057",
+"t": "MC",
+"d": "E",
+"en": "On which date is Malaysia's National Day (Hari Merdeka)?",
+"ms": "Pada tarikh berapakah Hari Kebangsaan Malaysia?",
+"o": [
+[
+"1 May",
+"1 Mei"
+],
+[
+"31 August",
+"31 Ogos"
+],
+[
+"16 September",
+"16 September"
+],
+[
+"1 January",
+"1 Januari"
+]
+],
+"a": 1,
+"xe": "Independence was declared on 31 August 1957.",
+"xm": "Kemerdekaan diisytiharkan pada 31 Ogos 1957."
+},
+{
+"k": "myc-058",
+"t": "MC",
+"d": "E",
+"en": "On which date is Malaysia Day?",
+"ms": "Pada tarikh berapakah Hari Malaysia?",
+"o": [
+[
+"16 September",
+"16 September"
+],
+[
+"31 August",
+"31 Ogos"
+],
+[
+"1 June",
+"1 Jun"
+],
+[
+"25 December",
+"25 Disember"
+]
+],
+"a": 0,
+"xe": "Malaysia was formed on 16 September 1963.",
+"xm": "Malaysia dibentuk pada 16 September 1963."
+},
+{
+"k": "myc-059",
+"t": "MC",
+"d": "E",
+"en": "What is the traditional loose-fitting dress worn by Malay women called?",
+"ms": "Apakah nama pakaian tradisional longgar yang dipakai wanita Melayu?",
+"o": [
+[
+"Cheongsam",
+"Cheongsam"
+],
+[
+"Sari",
+"Sari"
+],
+[
+"Kimono",
+"Kimono"
+],
+[
+"Baju kurung",
+"Baju kurung"
+]
+],
+"a": 3,
+"xe": "Baju kurung.",
+"xm": "Baju kurung."
+},
+{
+"k": "myc-060",
+"t": "MC",
+"d": "E",
+"en": "What is the traditional cap worn by Malay men called?",
+"ms": "Apakah nama topi tradisional yang dipakai lelaki Melayu?",
+"o": [
+[
+"Turban",
+"Serban"
+],
+[
+"Beret",
+"Beret"
+],
+[
+"Fez only",
+"Fez sahaja"
+],
+[
+"Songkok",
+"Songkok"
+]
+],
+"a": 3,
+"xe": "The songkok.",
+"xm": "Songkok."
+},
+{
+"k": "myc-061",
+"t": "MC",
+"d": "E",
+"en": "What is the traditional dress worn by many Indian women called?",
+"ms": "Apakah pakaian tradisional yang dipakai ramai wanita India?",
+"o": [
+[
+"Kebaya",
+"Kebaya"
+],
+[
+"Sari",
+"Sari"
+],
+[
+"Baju kurung",
+"Baju kurung"
+],
+[
+"Cheongsam",
+"Cheongsam"
+]
+],
+"a": 1,
+"xe": "The sari.",
+"xm": "Sari."
+},
+{
+"k": "myc-062",
+"t": "MC",
+"d": "E",
+"en": "What is the traditional fitted dress worn by Chinese women called?",
+"ms": "Apakah pakaian tradisional ketat yang dipakai wanita Cina?",
+"o": [
+[
+"Sari",
+"Sari"
+],
+[
+"Baju kurung",
+"Baju kurung"
+],
+[
+"Sarong",
+"Sarong"
+],
+[
+"Cheongsam",
+"Cheongsam"
+]
+],
+"a": 3,
+"xe": "Also called qipao.",
+"xm": "Juga dipanggil qipao."
+},
+{
+"k": "myc-063",
+"t": "MC",
+"d": "E",
+"en": "Which animal appears on Malaysia's coat of arms?",
+"ms": "Haiwan manakah terdapat pada jata negara Malaysia?",
+"o": [
+[
+"Eagle",
+"Helang"
+],
+[
+"Hornbill",
+"Enggang"
+],
+[
+"Tiger",
+"Harimau"
+],
+[
+"Elephant",
+"Gajah"
+]
+],
+"a": 2,
+"xe": "Two tigers hold the shield.",
+"xm": "Dua ekor harimau memegang perisai."
+},
+{
+"k": "myc-064",
+"t": "MC",
+"d": "E",
+"en": "Who is the head of state of Malaysia?",
+"ms": "Siapakah ketua negara Malaysia?",
+"o": [
+[
+"Chief Justice",
+"Ketua Hakim"
+],
+[
+"Speaker",
+"Speaker"
+],
+[
+"Yang di-Pertuan Agong",
+"Yang di-Pertuan Agong"
+],
+[
+"Prime Minister",
+"Perdana Menteri"
+]
+],
+"a": 2,
+"xe": "The King is head of state.",
+"xm": "Raja ialah ketua negara."
+},
+{
+"k": "myc-065",
+"t": "MC",
+"d": "E",
+"en": "Which clever mousedeer is the hero of many Malay folk tales?",
+"ms": "Kancil bijak manakah wira banyak cerita rakyat Melayu?",
+"o": [
+[
+"Sang Kura-kura",
+"Sang Kura-kura"
+],
+[
+"Sang Kancil",
+"Sang Kancil"
+],
+[
+"Sang Buaya",
+"Sang Buaya"
+],
+[
+"Sang Belang",
+"Sang Belang"
+]
+],
+"a": 1,
+"xe": "Sang Kancil outwits bigger animals.",
+"xm": "Sang Kancil memperdaya haiwan yang lebih besar."
+},
+{
+"k": "myc-066",
+"t": "MC",
+"d": "E",
+"en": "What does 'Terima kasih' mean?",
+"ms": "Apakah maksud 'Terima kasih' dalam bahasa Inggeris?",
+"o": [
+[
+"Sorry",
+"Sorry"
+],
+[
+"Thank you",
+"Thank you"
+],
+[
+"Good morning",
+"Good morning"
+],
+[
+"Goodbye",
+"Goodbye"
+]
+],
+"a": 1,
+"xe": "'Terima kasih' means thank you.",
+"xm": "'Terima kasih' bermaksud 'thank you'."
+},
+{
+"k": "myc-067",
+"t": "MC",
+"d": "E",
+"en": "What does 'Selamat pagi' mean?",
+"ms": "Apakah maksud 'Selamat pagi' dalam bahasa Inggeris?",
+"o": [
+[
+"Happy birthday",
+"Happy birthday"
+],
+[
+"Good morning",
+"Good morning"
+],
+[
+"Good night",
+"Good night"
+],
+[
+"Welcome",
+"Welcome"
+]
+],
+"a": 1,
+"xe": "'Pagi' means morning.",
+"xm": "'Pagi' bermaksud morning."
+},
+{
+"k": "myc-068",
+"t": "MC",
+"d": "E",
+"en": "Which fabric is made by drawing with wax and dyeing?",
+"ms": "Kain manakah dihasilkan dengan melukis lilin dan mencelup warna?",
+"o": [
+[
+"Batik",
+"Batik"
+],
+[
+"Songket",
+"Songket"
+],
+[
+"Denim",
+"Denim"
+],
+[
+"Silk only",
+"Sutera sahaja"
+]
+],
+"a": 0,
+"xe": "Batik uses wax resist.",
+"xm": "Batik menggunakan lilin sebagai penghalang warna."
+},
+{
+"k": "myc-069",
+"t": "MC",
+"d": "E",
+"en": "Which month do Muslims fast during daylight?",
+"ms": "Dalam bulan apakah umat Islam berpuasa pada siang hari?",
+"o": [
+[
+"Syawal",
+"Syawal"
+],
+[
+"Muharram",
+"Muharram"
+],
+[
+"Rejab",
+"Rejab"
+],
+[
+"Ramadan",
+"Ramadan"
+]
+],
+"a": 3,
+"xe": "Ramadan.",
+"xm": "Ramadan."
+},
+{
+"k": "myc-070",
+"t": "MC",
+"d": "E",
+"en": "Which hand do Malaysians traditionally use to eat and pass things?",
+"ms": "Tangan manakah digunakan secara tradisi untuk makan dan memberi barang?",
+"o": [
+[
+"Left hand",
+"Tangan kiri"
+],
+[
+"Either",
+"Mana-mana"
+],
+[
+"Both",
+"Kedua-dua"
+],
+[
+"Right hand",
+"Tangan kanan"
+]
+],
+"a": 3,
+"xe": "The right hand is used out of politeness.",
+"xm": "Tangan kanan digunakan sebagai tanda sopan."
+},
+{
+"k": "myc-071",
+"t": "MC",
+"d": "E",
+"en": "What is the largest ethnic group in Malaysia?",
+"ms": "Apakah kumpulan etnik terbesar di Malaysia?",
+"o": [
+[
+"Malays",
+"Melayu"
+],
+[
+"Chinese",
+"Cina"
+],
+[
+"Indians",
+"India"
+],
+[
+"Iban",
+"Iban"
+]
+],
+"a": 0,
+"xe": "Malays are the largest group.",
+"xm": "Melayu ialah kumpulan terbesar."
+},
+{
+"k": "myc-072",
+"t": "MC",
+"d": "E",
+"en": "Which festival do Hindus celebrate by lighting oil lamps?",
+"ms": "Perayaan manakah disambut penganut Hindu dengan menyalakan pelita?",
+"o": [
+[
+"Thaipusam",
+"Thaipusam"
+],
+[
+"Christmas",
+"Krismas"
+],
+[
+"Deepavali",
+"Deepavali"
+],
+[
+"Wesak",
+"Wesak"
+]
+],
+"a": 2,
+"xe": "Deepavali, the Festival of Lights.",
+"xm": "Deepavali, Pesta Cahaya."
+},
+{
+"k": "myc-073",
+"t": "MC",
+"d": "E",
+"en": "What is the official religion of Malaysia?",
+"ms": "Apakah agama rasmi Malaysia?",
+"o": [
+[
+"Buddhism",
+"Buddha"
+],
+[
+"Hinduism",
+"Hindu"
+],
+[
+"Christianity",
+"Kristian"
+],
+[
+"Islam",
+"Islam"
+]
+],
+"a": 3,
+"xe": "Islam, with freedom of religion for others.",
+"xm": "Islam, dengan kebebasan beragama untuk lain-lain."
+},
+{
+"k": "myc-074",
+"t": "TF",
+"d": "E",
+"en": "Malaysians usually take off their shoes before entering a home.",
+"ms": "Rakyat Malaysia biasanya menanggalkan kasut sebelum masuk rumah.",
+"a": true,
+"xe": "It is a common custom.",
+"xm": "Ia adat biasa."
+},
+{
+"k": "myc-075",
+"t": "TF",
+"d": "E",
+"en": "Hari Raya Aidilfitri comes after the fasting month.",
+"ms": "Hari Raya Aidilfitri tiba selepas bulan puasa.",
+"a": true,
+"xe": "It follows Ramadan.",
+"xm": "Ia selepas Ramadan."
+},
+{
+"k": "myc-076",
+"t": "TF",
+"d": "E",
+"en": "Malaysia Day celebrates independence from Britain in 1957.",
+"ms": "Hari Malaysia meraikan kemerdekaan daripada British pada 1957.",
+"a": false,
+"xe": "Merdeka Day does; Malaysia Day marks the 1963 federation.",
+"xm": "Hari Merdeka yang meraikannya; Hari Malaysia menandakan pembentukan 1963."
+},
+{
+"k": "myc-077",
+"t": "TF",
+"d": "E",
+"en": "The Malayan tiger is Malaysia's national animal.",
+"ms": "Harimau Malaya ialah haiwan kebangsaan Malaysia.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "myc-078",
+"t": "TF",
+"d": "E",
+"en": "Wesak Day is a Buddhist celebration.",
+"ms": "Hari Wesak ialah perayaan penganut Buddha.",
+"a": true,
+"xe": "It honours the Buddha.",
+"xm": "Ia memperingati Buddha."
+},
+{
+"k": "myc-079",
+"t": "TF",
+"d": "E",
+"en": "Christmas is a public holiday in Malaysia.",
+"ms": "Krismas ialah cuti umum di Malaysia.",
+"a": true,
+"xe": "25 December.",
+"xm": "25 Disember."
+},
+{
+"k": "myc-080",
+"t": "TF",
+"d": "E",
+"en": "A songket is a kind of food.",
+"ms": "Songket ialah sejenis makanan.",
+"a": false,
+"xe": "Songket is a woven fabric.",
+"xm": "Songket ialah kain tenunan."
+},
+{
+"k": "myc-081",
+"t": "TX",
+"d": "E",
+"en": "What is the Malay greeting said at Hari Raya, 'Selamat Hari …'?",
+"ms": "Lengkapkan ucapan Hari Raya: 'Selamat Hari …'?",
+"a": "Raya",
+"am": [
+"Raya"
+],
+"xe": "'Selamat Hari Raya'.",
+"xm": "'Selamat Hari Raya'."
+},
+{
+"k": "myc-082",
+"t": "TX",
+"d": "E",
+"en": "What do Malay names use between a man's name and his father's name?",
+"ms": "Apakah yang digunakan antara nama lelaki Melayu dan nama bapanya?",
+"a": "Bin",
+"am": [
+"Bin"
+],
+"xe": "'Bin' means 'son of'.",
+"xm": "'Bin' bermaksud 'anak lelaki kepada'."
+},
+{
+"k": "myc-083",
+"t": "TX",
+"d": "E",
+"en": "What do Malay names use between a woman's name and her father's name?",
+"ms": "Apakah yang digunakan antara nama wanita Melayu dan nama bapanya?",
+"a": "Binti",
+"ae": [
+"Binte"
+],
+"am": [
+"Binti"
+],
+"xe": "'Binti' means 'daughter of'.",
+"xm": "'Binti' bermaksud 'anak perempuan kepada'."
+},
+{
+"k": "myc-084",
+"t": "NUM",
+"d": "E",
+"en": "In what year did Malaya gain independence?",
+"ms": "Pada tahun berapakah Tanah Melayu mencapai kemerdekaan?",
+"a": 1957,
+"xe": "31 August 1957.",
+"xm": "31 Ogos 1957."
+},
+{
+"k": "myc-085",
+"t": "NUM",
+"d": "E",
+"en": "In what year was Malaysia formed?",
+"ms": "Pada tahun berapakah Malaysia dibentuk?",
+"a": 1963,
+"xe": "16 September 1963.",
+"xm": "16 September 1963."
+},
+{
+"k": "myc-086",
+"t": "MC",
+"d": "N",
+"en": "What is the Kelantanese group chant performed by a lead singer and chorus called?",
+"ms": "Apakah persembahan nyanyian berkumpulan Kelantan dengan tok juara dan awok-awok?",
+"o": [
+[
+"Zapin",
+"Zapin"
+],
+[
+"Joget",
+"Joget"
+],
+[
+"Boria",
+"Boria"
+],
+[
+"Dikir barat",
+"Dikir barat"
+]
+],
+"a": 3,
+"xe": "Dikir barat.",
+"xm": "Dikir barat."
+},
+{
+"k": "myc-087",
+"t": "MC",
+"d": "N",
+"en": "Which Malay dance with Arab influence is strongly linked to Johor?",
+"ms": "Tarian Melayu manakah dengan pengaruh Arab dikaitkan dengan Johor?",
+"o": [
+[
+"Zapin",
+"Zapin"
+],
+[
+"Joget",
+"Joget"
+],
+[
+"Ngajat",
+"Ngajat"
+],
+[
+"Sumazau",
+"Sumazau"
+]
+],
+"a": 0,
+"xe": "Zapin.",
+"xm": "Zapin."
+},
+{
+"k": "myc-088",
+"t": "MC",
+"d": "N",
+"en": "Which lively dance shows Portuguese influence and is linked to Melaka?",
+"ms": "Tarian rancak manakah menunjukkan pengaruh Portugis dan dikaitkan dengan Melaka?",
+"o": [
+[
+"Zapin",
+"Zapin"
+],
+[
+"Mak yong",
+"Mak yong"
+],
+[
+"Inang",
+"Inang"
+],
+[
+"Joget",
+"Joget"
+]
+],
+"a": 3,
+"xe": "Joget.",
+"xm": "Joget."
+},
+{
+"k": "myc-089",
+"t": "MC",
+"d": "N",
+"en": "Which Iban warrior dance is performed during Gawai?",
+"ms": "Tarian pahlawan Iban manakah dipersembahkan semasa Gawai?",
+"o": [
+[
+"Joget",
+"Joget"
+],
+[
+"Ngajat",
+"Ngajat"
+],
+[
+"Sumazau",
+"Sumazau"
+],
+[
+"Zapin",
+"Zapin"
+]
+],
+"a": 1,
+"xe": "Ngajat.",
+"xm": "Ngajat."
+},
+{
+"k": "myc-090",
+"t": "MC",
+"d": "N",
+"en": "Which Kadazan-Dusun dance imitates birds in flight?",
+"ms": "Tarian Kadazan-Dusun manakah meniru burung terbang?",
+"o": [
+[
+"Sumazau",
+"Sumazau"
+],
+[
+"Ngajat",
+"Ngajat"
+],
+[
+"Zapin",
+"Zapin"
+],
+[
+"Inang",
+"Inang"
+]
+],
+"a": 0,
+"xe": "Sumazau.",
+"xm": "Sumazau."
+},
+{
+"k": "myc-091",
+"t": "MC",
+"d": "N",
+"en": "Which legendary Melaka warrior is the hero of Hikayat Hang Tuah?",
+"ms": "Pahlawan lagenda Melaka manakah wira Hikayat Hang Tuah?",
+"o": [
+[
+"Hang Tuah",
+"Hang Tuah"
+],
+[
+"Hang Jebat",
+"Hang Jebat"
+],
+[
+"Mat Kilau",
+"Mat Kilau"
+],
+[
+"Tok Janggut",
+"Tok Janggut"
+]
+],
+"a": 0,
+"xe": "Hang Tuah.",
+"xm": "Hang Tuah."
+},
+{
+"k": "myc-092",
+"t": "MC",
+"d": "N",
+"en": "Which Langkawi legend tells of a woman whose execution brought a seven-generation curse?",
+"ms": "Lagenda Langkawi manakah mengisahkan wanita yang hukuman bunuhnya membawa sumpahan tujuh keturunan?",
+"o": [
+[
+"Puteri Saadong",
+"Puteri Saadong"
+],
+[
+"Dang Anum",
+"Dang Anum"
+],
+[
+"Mahsuri",
+"Mahsuri"
+],
+[
+"Puteri Gunung Ledang",
+"Puteri Gunung Ledang"
+]
+],
+"a": 2,
+"xe": "Mahsuri.",
+"xm": "Mahsuri."
+},
+{
+"k": "myc-093",
+"t": "MC",
+"d": "N",
+"en": "Which folk tale is about a son who disowns his mother and is turned to stone?",
+"ms": "Cerita rakyat manakah mengisahkan anak yang menderhaka kepada ibunya lalu menjadi batu?",
+"o": [
+[
+"Si Tanggang",
+"Si Tanggang"
+],
+[
+"Pak Pandir",
+"Pak Pandir"
+],
+[
+"Bawang Putih Bawang Merah",
+"Bawang Putih Bawang Merah"
+],
+[
+"Sang Kancil",
+"Sang Kancil"
+]
+],
+"a": 0,
+"xe": "Si Tanggang.",
+"xm": "Si Tanggang."
+},
+{
+"k": "myc-094",
+"t": "MC",
+"d": "N",
+"en": "What is the five-stone throwing game called in Malay?",
+"ms": "Apakah nama permainan lima batu dalam bahasa Melayu?",
+"o": [
+[
+"Batu seremban",
+"Batu seremban"
+],
+[
+"Congkak",
+"Congkak"
+],
+[
+"Gasing",
+"Gasing"
+],
+[
+"Galah panjang",
+"Galah panjang"
+]
+],
+"a": 0,
+"xe": "Batu seremban.",
+"xm": "Batu seremban."
+},
+{
+"k": "myc-095",
+"t": "MC",
+"d": "N",
+"en": "Which script based on Arabic letters is used to write Malay?",
+"ms": "Tulisan manakah berasaskan huruf Arab digunakan untuk menulis bahasa Melayu?",
+"o": [
+[
+"Jawi",
+"Jawi"
+],
+[
+"Rumi",
+"Rumi"
+],
+[
+"Kawi",
+"Kawi"
+],
+[
+"Tamil",
+"Tamil"
+]
+],
+"a": 0,
+"xe": "Jawi.",
+"xm": "Jawi."
+},
+{
+"k": "myc-096",
+"t": "MC",
+"d": "N",
+"en": "How many hereditary Malay rulers take turns to be Yang di-Pertuan Agong?",
+"ms": "Berapakah raja Melayu yang bergilir menjadi Yang di-Pertuan Agong?",
+"o": [
+[
+"13",
+"13"
+],
+[
+"7",
+"7"
+],
+[
+"5",
+"5"
+],
+[
+"9",
+"9"
+]
+],
+"a": 3,
+"xe": "Nine rulers rotate.",
+"xm": "Sembilan raja bergilir."
+},
+{
+"k": "myc-097",
+"t": "MC",
+"d": "N",
+"en": "How long is a Yang di-Pertuan Agong's term?",
+"ms": "Berapakah tempoh pemerintahan seorang Yang di-Pertuan Agong?",
+"o": [
+[
+"4 years",
+"4 tahun"
+],
+[
+"6 years",
+"6 tahun"
+],
+[
+"For life",
+"Seumur hidup"
+],
+[
+"5 years",
+"5 tahun"
+]
+],
+"a": 3,
+"xe": "Five years.",
+"xm": "Lima tahun."
+},
+{
+"k": "myc-098",
+"t": "MC",
+"d": "N",
+"en": "What is the henna ceremony before a Malay wedding called?",
+"ms": "Apakah nama majlis berinai sebelum perkahwinan Melayu?",
+"o": [
+[
+"Bersanding",
+"Bersanding"
+],
+[
+"Merisik",
+"Merisik"
+],
+[
+"Akad nikah",
+"Akad nikah"
+],
+[
+"Berinai",
+"Berinai"
+]
+],
+"a": 3,
+"xe": "Malam berinai.",
+"xm": "Malam berinai."
+},
+{
+"k": "myc-099",
+"t": "MC",
+"d": "N",
+"en": "Which Chinese festival involves sweeping and cleaning ancestors' graves?",
+"ms": "Perayaan Cina manakah melibatkan pembersihan kubur nenek moyang?",
+"o": [
+[
+"Chap Goh Meh",
+"Chap Goh Meh"
+],
+[
+"Qingming",
+"Cheng Beng"
+],
+[
+"Mid-Autumn",
+"Pesta Kuih Bulan"
+],
+[
+"Dongzhi",
+"Dongzhi"
+]
+],
+"a": 1,
+"xe": "Qingming (Cheng Beng).",
+"xm": "Qingming (Cheng Beng)."
+},
+{
+"k": "myc-100",
+"t": "MC",
+"d": "N",
+"en": "Which Tamil harvest festival involves boiling rice until the pot overflows?",
+"ms": "Perayaan menuai Tamil manakah melibatkan mendidih nasi sehingga melimpah?",
+"o": [
+[
+"Vaisakhi",
+"Vaisakhi"
+],
+[
+"Ponggal",
+"Ponggal"
+],
+[
+"Deepavali",
+"Deepavali"
+],
+[
+"Thaipusam",
+"Thaipusam"
+]
+],
+"a": 1,
+"xe": "Ponggal.",
+"xm": "Ponggal."
+},
+{
+"k": "myc-101",
+"t": "MC",
+"d": "N",
+"en": "What do Thaipusam devotees carry as an act of devotion?",
+"ms": "Apakah yang dibawa penganut semasa Thaipusam sebagai tanda nazar?",
+"o": [
+[
+"Kolam",
+"Kolam"
+],
+[
+"Lantern",
+"Tanglung"
+],
+[
+"Ketupat",
+"Ketupat"
+],
+[
+"Kavadi",
+"Kavadi"
+]
+],
+"a": 3,
+"xe": "The kavadi.",
+"xm": "Kavadi."
+},
+{
+"k": "myc-102",
+"t": "MC",
+"d": "N",
+"en": "Which community of mixed Chinese and Malay heritage lives mainly in Melaka and Penang?",
+"ms": "Komuniti campuran warisan Cina dan Melayu manakah tinggal terutamanya di Melaka dan Pulau Pinang?",
+"o": [
+[
+"Chitty",
+"Chitty"
+],
+[
+"Bajau",
+"Bajau"
+],
+[
+"Peranakan (Baba Nyonya)",
+"Peranakan (Baba Nyonya)"
+],
+[
+"Kristang",
+"Kristang"
+]
+],
+"a": 2,
+"xe": "Peranakan Chinese.",
+"xm": "Cina Peranakan."
+},
+{
+"k": "myc-103",
+"t": "MC",
+"d": "N",
+"en": "What is the largest ethnic group in Sarawak?",
+"ms": "Apakah kumpulan etnik terbesar di Sarawak?",
+"o": [
+[
+"Iban",
+"Iban"
+],
+[
+"Bidayuh",
+"Bidayuh"
+],
+[
+"Melanau",
+"Melanau"
+],
+[
+"Malay",
+"Melayu"
+]
+],
+"a": 0,
+"xe": "The Iban.",
+"xm": "Iban."
+},
+{
+"k": "myc-104",
+"t": "MC",
+"d": "N",
+"en": "What is the largest indigenous group in Sabah?",
+"ms": "Apakah kumpulan peribumi terbesar di Sabah?",
+"o": [
+[
+"Kadazan-Dusun",
+"Kadazan-Dusun"
+],
+[
+"Bajau",
+"Bajau"
+],
+[
+"Murut",
+"Murut"
+],
+[
+"Iban",
+"Iban"
+]
+],
+"a": 0,
+"xe": "Kadazan-Dusun.",
+"xm": "Kadazan-Dusun."
+},
+{
+"k": "myc-105",
+"t": "MC",
+"d": "N",
+"en": "What are the indigenous peoples of Peninsular Malaysia collectively called?",
+"ms": "Apakah panggilan kolektif bagi masyarakat peribumi Semenanjung Malaysia?",
+"o": [
+[
+"Dayak",
+"Dayak"
+],
+[
+"Bumiputera Sabah",
+"Bumiputera Sabah"
+],
+[
+"Orang Asli",
+"Orang Asli"
+],
+[
+"Orang Ulu",
+"Orang Ulu"
+]
+],
+"a": 2,
+"xe": "Orang Asli.",
+"xm": "Orang Asli."
+},
+{
+"k": "myc-106",
+"t": "TF",
+"d": "N",
+"en": "Gawai Dayak is celebrated on 1 June.",
+"ms": "Gawai Dayak disambut pada 1 Jun.",
+"a": true,
+"xe": "Gawai falls on 1 June each year.",
+"xm": "Gawai jatuh pada 1 Jun setiap tahun."
+},
+{
+"k": "myc-107",
+"t": "TF",
+"d": "N",
+"en": "The crescent on the Jalur Gemilang represents Islam.",
+"ms": "Bulan sabit pada Jalur Gemilang melambangkan Islam.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "myc-108",
+"t": "TF",
+"d": "N",
+"en": "Pointing with the thumb is considered more polite than pointing with the index finger.",
+"ms": "Menunjuk dengan ibu jari dianggap lebih sopan daripada jari telunjuk.",
+"a": true,
+"xe": "A common Malay courtesy.",
+"xm": "Adab biasa Melayu."
+},
+{
+"k": "myc-109",
+"t": "TX",
+"d": "N",
+"en": "What is Malaysia's national monument in Kuala Lumpur called in Malay?",
+"ms": "Apakah nama Malaysia bagi monumen kebangsaan di Kuala Lumpur?",
+"a": "Tugu Negara",
+"am": [
+"Tugu Negara"
+],
+"xe": "Tugu Negara.",
+"xm": "Tugu Negara."
+},
+{
+"k": "myc-110",
+"t": "MC",
+"d": "H",
+"en": "What is Malaysia's national motto?",
+"ms": "Apakah moto kebangsaan Malaysia?",
+"o": [
+[
+"Satu Malaysia",
+"Satu Malaysia"
+],
+[
+"Bersekutu Bertambah Mutu",
+"Bersekutu Bertambah Mutu"
+],
+[
+"Malaysia Boleh",
+"Malaysia Boleh"
+],
+[
+"Rakyat Didahulukan",
+"Rakyat Didahulukan"
+]
+],
+"a": 1,
+"xe": "'Unity is Strength'.",
+"xm": "'Bersekutu Bertambah Mutu'."
+},
+{
+"k": "myc-111",
+"t": "MC",
+"d": "H",
+"en": "In which year was the national flag officially named 'Jalur Gemilang'?",
+"ms": "Pada tahun berapakah bendera kebangsaan dinamakan 'Jalur Gemilang'?",
+"o": [
+[
+"1997",
+"1997"
+],
+[
+"1963",
+"1963"
+],
+[
+"1957",
+"1957"
+],
+[
+"1988",
+"1988"
+]
+],
+"a": 0,
+"xe": "Named on 31 August 1997.",
+"xm": "Dinamakan pada 31 Ogos 1997."
+},
+{
+"k": "myc-112",
+"t": "MC",
+"d": "H",
+"en": "Who was the first Yang di-Pertuan Agong?",
+"ms": "Siapakah Yang di-Pertuan Agong pertama?",
+"o": [
+[
+"Tunku Abdul Rahman",
+"Tunku Abdul Rahman"
+],
+[
+"Sultan Hisamuddin",
+"Sultan Hisamuddin"
+],
+[
+"Tuanku Syed Putra",
+"Tuanku Syed Putra"
+],
+[
+"Tuanku Abdul Rahman",
+"Tuanku Abdul Rahman"
+]
+],
+"a": 3,
+"xe": "Tuanku Abdul Rahman of Negeri Sembilan.",
+"xm": "Tuanku Abdul Rahman dari Negeri Sembilan."
+},
+{
+"k": "myc-113",
+"t": "MC",
+"d": "H",
+"en": "What is the title of the King's consort?",
+"ms": "Apakah gelaran permaisuri kepada Yang di-Pertuan Agong?",
+"o": [
+[
+"Puan Sri",
+"Puan Sri"
+],
+[
+"Sultanah",
+"Sultanah"
+],
+[
+"Raja Permaisuri Agong",
+"Raja Permaisuri Agong"
+],
+[
+"Tengku Ampuan",
+"Tengku Ampuan"
+]
+],
+"a": 2,
+"xe": "Raja Permaisuri Agong.",
+"xm": "Raja Permaisuri Agong."
+},
+{
+"k": "myc-114",
+"t": "MC",
+"d": "H",
+"en": "Which four states have a governor (Yang di-Pertua Negeri) instead of a ruler?",
+"ms": "Empat negeri manakah mempunyai Yang di-Pertua Negeri dan bukan raja?",
+"o": [
+[
+"Johor, Melaka, Sabah, Selangor",
+"Johor, Melaka, Sabah, Selangor"
+],
+[
+"Sabah, Sarawak, Labuan, Putrajaya",
+"Sabah, Sarawak, Labuan, Putrajaya"
+],
+[
+"Penang, Melaka, Sabah, Sarawak",
+"Pulau Pinang, Melaka, Sabah, Sarawak"
+],
+[
+"Perlis, Kedah, Penang, Perak",
+"Perlis, Kedah, Pulau Pinang, Perak"
+]
+],
+"a": 2,
+"xe": "Those four.",
+"xm": "Empat negeri itu."
+},
+{
+"k": "myc-115",
+"t": "MC",
+"d": "H",
+"en": "What is the highest federal title of honour in Malaysia?",
+"ms": "Apakah gelaran kehormatan persekutuan tertinggi di Malaysia?",
+"o": [
+[
+"Dato' Seri",
+"Dato' Seri"
+],
+[
+"Tun",
+"Tun"
+],
+[
+"Tan Sri",
+"Tan Sri"
+],
+[
+"Datuk",
+"Datuk"
+]
+],
+"a": 1,
+"xe": "Tun.",
+"xm": "Tun."
+},
+{
+"k": "myc-116",
+"t": "MC",
+"d": "H",
+"en": "Which matrilineal customary law is practised in Negeri Sembilan?",
+"ms": "Adat matrilineal manakah diamalkan di Negeri Sembilan?",
+"o": [
+[
+"Adat Perpatih",
+"Adat Perpatih"
+],
+[
+"Adat Temenggung",
+"Adat Temenggung"
+],
+[
+"Adat Istiadat",
+"Adat Istiadat"
+],
+[
+"Adat Resam",
+"Adat Resam"
+]
+],
+"a": 0,
+"xe": "Adat Perpatih.",
+"xm": "Adat Perpatih."
+},
+{
+"k": "myc-117",
+"t": "MC",
+"d": "H",
+"en": "Negeri Sembilan's traditional houses have curved roofs from which culture?",
+"ms": "Rumah tradisional Negeri Sembilan mempunyai bumbung melengkung daripada budaya apa?",
+"o": [
+[
+"Siamese",
+"Siam"
+],
+[
+"Minangkabau",
+"Minangkabau"
+],
+[
+"Javanese",
+"Jawa"
+],
+[
+"Bugis",
+"Bugis"
+]
+],
+"a": 1,
+"xe": "Minangkabau roofs look like buffalo horns.",
+"xm": "Bumbung Minangkabau seperti tanduk kerbau."
+},
+{
+"k": "myc-118",
+"t": "MC",
+"d": "H",
+"en": "What is the puppet master in wayang kulit called?",
+"ms": "Apakah gelaran dalang wayang kulit?",
+"o": [
+[
+"Tok Juara",
+"Tok Juara"
+],
+[
+"Tok Dalang",
+"Tok Dalang"
+],
+[
+"Tok Batin",
+"Tok Batin"
+],
+[
+"Tok Penghulu",
+"Tok Penghulu"
+]
+],
+"a": 1,
+"xe": "Tok Dalang.",
+"xm": "Tok Dalang."
+},
+{
+"k": "myc-119",
+"t": "MC",
+"d": "H",
+"en": "Which epic provides most stories for Kelantan wayang kulit?",
+"ms": "Epik manakah memberi kebanyakan cerita wayang kulit Kelantan?",
+"o": [
+[
+"Sejarah Melayu",
+"Sejarah Melayu"
+],
+[
+"Ramayana (Hikayat Seri Rama)",
+"Ramayana (Hikayat Seri Rama)"
+],
+[
+"Mahabharata only",
+"Mahabharata sahaja"
+],
+[
+"Hikayat Hang Tuah",
+"Hikayat Hang Tuah"
+]
+],
+"a": 1,
+"xe": "The Hikayat Seri Rama.",
+"xm": "Hikayat Seri Rama."
+},
+{
+"k": "myc-120",
+"t": "MC",
+"d": "H",
+"en": "Which classic Malay text is also known as the Malay Annals?",
+"ms": "Teks Melayu klasik manakah juga dikenali sebagai Malay Annals?",
+"o": [
+[
+"Hikayat Hang Tuah",
+"Hikayat Hang Tuah"
+],
+[
+"Hikayat Merong Mahawangsa",
+"Hikayat Merong Mahawangsa"
+],
+[
+"Tuhfat al-Nafis",
+"Tuhfat al-Nafis"
+],
+[
+"Sejarah Melayu",
+"Sejarah Melayu"
+]
+],
+"a": 3,
+"xe": "Sejarah Melayu (Sulalatus Salatin).",
+"xm": "Sejarah Melayu (Sulalatus Salatin)."
+},
+{
+"k": "myc-121",
+"t": "MC",
+"d": "H",
+"en": "What is the name of Hang Tuah's legendary keris?",
+"ms": "Apakah nama keris lagenda Hang Tuah?",
+"o": [
+[
+"Lading",
+"Lading"
+],
+[
+"Taming Sari",
+"Taming Sari"
+],
+[
+"Sempana Riau",
+"Sempana Riau"
+],
+[
+"Kerambit",
+"Kerambit"
+]
+],
+"a": 1,
+"xe": "Taming Sari.",
+"xm": "Taming Sari."
+},
+{
+"k": "myc-122",
+"t": "MC",
+"d": "H",
+"en": "Which Hang Tuah companion rebelled against the Sultan in the legend?",
+"ms": "Rakan Hang Tuah manakah menderhaka kepada Sultan dalam lagenda?",
+"o": [
+[
+"Hang Lekiu",
+"Hang Lekiu"
+],
+[
+"Hang Jebat",
+"Hang Jebat"
+],
+[
+"Hang Kasturi only",
+"Hang Kasturi sahaja"
+],
+[
+"Hang Lekir",
+"Hang Lekir"
+]
+],
+"a": 1,
+"xe": "Hang Jebat (Hang Kasturi in some versions).",
+"xm": "Hang Jebat (Hang Kasturi dalam sesetengah versi)."
+},
+{
+"k": "myc-123",
+"t": "MC",
+"d": "H",
+"en": "Which Perak town is famous for the labu sayong clay water jug?",
+"ms": "Pekan Perak manakah terkenal dengan labu sayong?",
+"o": [
+[
+"Taiping",
+"Taiping"
+],
+[
+"Teluk Intan",
+"Teluk Intan"
+],
+[
+"Kuala Kangsar",
+"Kuala Kangsar"
+],
+[
+"Ipoh",
+"Ipoh"
+]
+],
+"a": 2,
+"xe": "Sayong is near Kuala Kangsar.",
+"xm": "Sayong berhampiran Kuala Kangsar."
+},
+{
+"k": "myc-124",
+"t": "MC",
+"d": "H",
+"en": "Which Kelantan drum is so big it is played with sticks while lying on the ground?",
+"ms": "Gendang Kelantan manakah begitu besar dimainkan dengan kayu sambil diletak di tanah?",
+"o": [
+[
+"Kompang",
+"Kompang"
+],
+[
+"Tabla",
+"Tabla"
+],
+[
+"Kertok",
+"Kertok"
+],
+[
+"Rebana ubi",
+"Rebana ubi"
+]
+],
+"a": 3,
+"xe": "Rebana ubi.",
+"xm": "Rebana ubi."
+},
+{
+"k": "myc-125",
+"t": "MC",
+"d": "H",
+"en": "Which Kelantan instrument is made from a coconut shell and struck with a padded stick?",
+"ms": "Alat muzik Kelantan manakah diperbuat daripada tempurung kelapa dan dipukul?",
+"o": [
+[
+"Rebab",
+"Rebab"
+],
+[
+"Serunai",
+"Serunai"
+],
+[
+"Sape",
+"Sape"
+],
+[
+"Kertok",
+"Kertok"
+]
+],
+"a": 3,
+"xe": "Kertok.",
+"xm": "Kertok."
+},
+{
+"k": "myc-126",
+"t": "MC",
+"d": "H",
+"en": "Which Malay bowed string instrument is used in mak yong?",
+"ms": "Alat muzik bertali gesek Melayu manakah digunakan dalam mak yong?",
+"o": [
+[
+"Rebab",
+"Rebab"
+],
+[
+"Sape",
+"Sape"
+],
+[
+"Gambus",
+"Gambus"
+],
+[
+"Serunai",
+"Serunai"
+]
+],
+"a": 0,
+"xe": "Rebab.",
+"xm": "Rebab."
+},
+{
+"k": "myc-127",
+"t": "MC",
+"d": "H",
+"en": "Which Arab-style lute is used in zapin and ghazal music?",
+"ms": "Alat muzik seperti lut gaya Arab manakah digunakan dalam muzik zapin dan ghazal?",
+"o": [
+[
+"Gambus",
+"Gambus"
+],
+[
+"Sape",
+"Sape"
+],
+[
+"Rebab",
+"Rebab"
+],
+[
+"Sitar",
+"Sitar"
+]
+],
+"a": 0,
+"xe": "Gambus.",
+"xm": "Gambus."
+},
+{
+"k": "myc-128",
+"t": "MC",
+"d": "H",
+"en": "Which Sabah instrument is a set of small gongs in a row?",
+"ms": "Alat muzik Sabah manakah ialah set gong kecil dalam satu baris?",
+"o": [
+[
+"Kulintangan",
+"Kulintangan"
+],
+[
+"Sompoton",
+"Sompoton"
+],
+[
+"Sape",
+"Sape"
+],
+[
+"Gendang",
+"Gendang"
+]
+],
+"a": 0,
+"xe": "Kulintangan.",
+"xm": "Kulintangan."
+},
+{
+"k": "myc-129",
+"t": "MC",
+"d": "H",
+"en": "Which Johor dance features dancers on 'horses' made of woven bamboo or hide?",
+"ms": "Tarian Johor manakah menampilkan penari menunggang 'kuda' anyaman?",
+"o": [
+[
+"Joget",
+"Joget"
+],
+[
+"Inang",
+"Inang"
+],
+[
+"Kuda kepang",
+"Kuda kepang"
+],
+[
+"Zapin",
+"Zapin"
+]
+],
+"a": 2,
+"xe": "Kuda kepang.",
+"xm": "Kuda kepang."
+},
+{
+"k": "myc-130",
+"t": "MC",
+"d": "H",
+"en": "Which Sarawak festival in Santubong celebrates world music?",
+"ms": "Festival Sarawak di Santubong manakah meraikan muzik dunia?",
+"o": [
+[
+"Kaul",
+"Kaul"
+],
+[
+"Rainforest World Music Festival",
+"Rainforest World Music Festival"
+],
+[
+"Borneo Jazz",
+"Borneo Jazz"
+],
+[
+"Gawai",
+"Gawai"
+]
+],
+"a": 1,
+"xe": "Held near Kuching since 1998.",
+"xm": "Diadakan berhampiran Kuching sejak 1998."
+},
+{
+"k": "myc-131",
+"t": "MC",
+"d": "H",
+"en": "Which bird is sacred to the Iban and is Sarawak's state symbol?",
+"ms": "Burung manakah suci bagi Iban dan simbol negeri Sarawak?",
+"o": [
+[
+"Rhinoceros hornbill (kenyalang)",
+"Enggang (kenyalang)"
+],
+[
+"Eagle",
+"Helang"
+],
+[
+"Peacock",
+"Merak"
+],
+[
+"Kingfisher",
+"Pekaka"
+]
+],
+"a": 0,
+"xe": "The kenyalang.",
+"xm": "Kenyalang."
+},
+{
+"k": "myc-132",
+"t": "MC",
+"d": "H",
+"en": "What is the Iban rice wine called?",
+"ms": "Apakah nama arak beras Iban?",
+"o": [
+[
+"Lihing",
+"Lihing"
+],
+[
+"Todi",
+"Todi"
+],
+[
+"Sake",
+"Sake"
+],
+[
+"Tuak",
+"Tuak"
+]
+],
+"a": 3,
+"xe": "Tuak.",
+"xm": "Tuak."
+},
+{
+"k": "myc-133",
+"t": "MC",
+"d": "H",
+"en": "Which Sabah people are known as 'Cowboys of the East' for their horsemanship?",
+"ms": "Masyarakat Sabah manakah dikenali sebagai 'Koboi dari Timur'?",
+"o": [
+[
+"Kadazan",
+"Kadazan"
+],
+[
+"Bajau of Kota Belud",
+"Bajau Kota Belud"
+],
+[
+"Murut",
+"Murut"
+],
+[
+"Rungus",
+"Rungus"
+]
+],
+"a": 1,
+"xe": "The West Coast Bajau.",
+"xm": "Bajau Pantai Barat."
+},
+{
+"k": "myc-134",
+"t": "MC",
+"d": "H",
+"en": "Which giant statue stands at the entrance of Batu Caves?",
+"ms": "Patung gergasi manakah berdiri di pintu masuk Batu Caves?",
+"o": [
+[
+"Buddha",
+"Buddha"
+],
+[
+"Guan Yin",
+"Guan Yin"
+],
+[
+"Hanuman",
+"Hanuman"
+],
+[
+"Lord Murugan",
+"Dewa Murugan"
+]
+],
+"a": 3,
+"xe": "About 42.7 m tall.",
+"xm": "Kira-kira 42.7 m tinggi."
+},
+{
+"k": "myc-135",
+"t": "MC",
+"d": "H",
+"en": "What is the 15th night of Chinese New Year called in Malaysia?",
+"ms": "Apakah nama malam ke-15 Tahun Baru Cina di Malaysia?",
+"o": [
+[
+"Dongzhi",
+"Dongzhi"
+],
+[
+"Zhongyuan",
+"Zhongyuan"
+],
+[
+"Chap Goh Meh",
+"Chap Goh Meh"
+],
+[
+"Qingming",
+"Qingming"
+]
+],
+"a": 2,
+"xe": "Single women traditionally toss oranges into the sea.",
+"xm": "Wanita bujang secara tradisi melempar oren ke laut."
+},
+{
+"k": "myc-136",
+"t": "MC",
+"d": "H",
+"en": "Which Chinese festival is held in the seventh lunar month to appease wandering spirits?",
+"ms": "Perayaan Cina manakah diadakan pada bulan ketujuh lunar untuk menenangkan roh berkeliaran?",
+"o": [
+[
+"Mid-Autumn",
+"Pertengahan Musim Luruh"
+],
+[
+"Lantern Festival",
+"Pesta Tanglung"
+],
+[
+"Hungry Ghost Festival",
+"Pesta Hantu Lapar"
+],
+[
+"Qingming",
+"Qingming"
+]
+],
+"a": 2,
+"xe": "The Hungry Ghost Festival.",
+"xm": "Pesta Hantu Lapar."
+},
+{
+"k": "myc-137",
+"t": "MC",
+"d": "H",
+"en": "Which Sikh festival marks the harvest and the founding of the Khalsa?",
+"ms": "Perayaan Sikh manakah menandakan musim menuai dan penubuhan Khalsa?",
+"o": [
+[
+"Ponggal",
+"Ponggal"
+],
+[
+"Diwali",
+"Diwali"
+],
+[
+"Holi",
+"Holi"
+],
+[
+"Vaisakhi",
+"Vaisakhi"
+]
+],
+"a": 3,
+"xe": "Vaisakhi.",
+"xm": "Vaisakhi."
+},
+{
+"k": "myc-138",
+"t": "MC",
+"d": "H",
+"en": "Which Penang clan house is one of the grandest Chinese clan temples in Malaysia?",
+"ms": "Rumah suku Pulau Pinang manakah antara kuil suku Cina paling megah di Malaysia?",
+"o": [
+[
+"Kek Lok Si",
+"Kek Lok Si"
+],
+[
+"Cheng Hoon Teng",
+"Cheng Hoon Teng"
+],
+[
+"Khoo Kongsi",
+"Khoo Kongsi"
+],
+[
+"Thean Hou",
+"Thean Hou"
+]
+],
+"a": 2,
+"xe": "Khoo Kongsi.",
+"xm": "Khoo Kongsi."
+},
+{
+"k": "myc-139",
+"t": "MC",
+"d": "H",
+"en": "Which group in Melaka is of Portuguese-Eurasian descent?",
+"ms": "Kumpulan manakah di Melaka berketurunan Serani-Portugis?",
+"o": [
+[
+"Baba Nyonya",
+"Baba Nyonya"
+],
+[
+"Bugis",
+"Bugis"
+],
+[
+"Kristang",
+"Kristang"
+],
+[
+"Chitty",
+"Chitty"
+]
+],
+"a": 2,
+"xe": "The Kristang.",
+"xm": "Kristang."
+},
+{
+"k": "myc-140",
+"t": "TF",
+"d": "H",
+"en": "Silat was inscribed by UNESCO in 2019.",
+"ms": "Silat disenaraikan UNESCO pada 2019.",
+"a": true,
+"xe": "Yes, in December 2019.",
+"xm": "Ya, pada Disember 2019."
+},
+{
+"k": "myc-141",
+"t": "TF",
+"d": "H",
+"en": "Pantun was inscribed by UNESCO jointly by Malaysia and Indonesia.",
+"ms": "Pantun disenaraikan UNESCO bersama oleh Malaysia dan Indonesia.",
+"a": true,
+"xe": "In 2020.",
+"xm": "Pada 2020."
+},
+{
+"k": "myc-142",
+"t": "TF",
+"d": "H",
+"en": "Wayang kulit stories are told by a group of puppeteers with no single leader.",
+"ms": "Cerita wayang kulit disampaikan oleh sekumpulan dalang tanpa ketua.",
+"a": false,
+"xe": "One Tok Dalang voices all the puppets.",
+"xm": "Seorang Tok Dalang menyuarakan semua patung."
+},
+{
+"k": "myc-143",
+"t": "TF",
+"d": "H",
+"en": "Dewan Bahasa dan Pustaka was founded in 1956.",
+"ms": "Dewan Bahasa dan Pustaka ditubuhkan pada 1956.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "myc-144",
+"t": "TF",
+"d": "H",
+"en": "The Sumazau is a dance from Sarawak.",
+"ms": "Sumazau ialah tarian dari Sarawak.",
+"a": false,
+"xe": "It is Kadazan-Dusun, from Sabah.",
+"xm": "Ia tarian Kadazan-Dusun dari Sabah."
+},
+{
+"k": "myc-145",
+"t": "TF",
+"d": "H",
+"en": "The National Mosque (Masjid Negara) has a roof shaped like a partly open umbrella.",
+"ms": "Masjid Negara mempunyai bumbung berbentuk payung separuh terbuka.",
+"a": true,
+"xe": "Its 18-pointed star roof resembles an umbrella.",
+"xm": "Bumbung bintang 18 bucunya menyerupai payung."
+},
+{
+"k": "myc-146",
+"t": "TX",
+"d": "H",
+"en": "What is the Malay word for the hand-shaking greeting with the hand then touched to the chest?",
+"ms": "Apakah perkataan bagi ucap salam berjabat tangan lalu menyentuh dada?",
+"a": "Salam",
+"am": [
+"Salam"
+],
+"xe": "Salam.",
+"xm": "Salam."
+},
+{
+"k": "myc-147",
+"t": "TX",
+"d": "H",
+"en": "Which Malay word means the traditional formal wedding ceremony of the bride and groom on the dais?",
+"ms": "Apakah perkataan bagi upacara pengantin duduk di pelamin?",
+"a": "Bersanding",
+"am": [
+"Bersanding"
+],
+"xe": "Bersanding.",
+"xm": "Bersanding."
+},
+{
+"k": "myc-148",
+"t": "NUM",
+"d": "H",
+"en": "How tall is the Lord Murugan statue at Batu Caves, to the nearest metre?",
+"ms": "Berapakah ketinggian patung Dewa Murugan di Batu Caves, dalam meter?",
+"tol": 1,
+"a": 43,
+"xe": "About 42.7 m.",
+"xm": "Kira-kira 42.7 m."
+},
+{
+"k": "myc-149",
+"t": "NUM",
+"d": "H",
+"en": "How many principles are in the Rukun Negara?",
+"ms": "Berapakah prinsip dalam Rukun Negara?",
+"a": 5,
+"xe": "Five principles.",
+"xm": "Lima prinsip."
+},
+{
+"k": "myc-150",
+"t": "MC",
+"d": "X",
+"en": "Which Malaysian art form did UNESCO inscribe in 2018?",
+"ms": "Seni Malaysia manakah disenaraikan UNESCO pada 2018?",
+"o": [
+[
+"Pantun",
+"Pantun"
+],
+[
+"Songket",
+"Songket"
+],
+[
+"Dondang Sayang",
+"Dondang Sayang"
+],
+[
+"Silat",
+"Silat"
+]
+],
+"a": 2,
+"xe": "Dondang Sayang, the Melaka love ballad.",
+"xm": "Dondang Sayang, lagu cinta Melaka."
+},
+{
+"k": "myc-151",
+"t": "MC",
+"d": "X",
+"en": "Which Malaysian craft did UNESCO inscribe in 2021?",
+"ms": "Kraf Malaysia manakah disenaraikan UNESCO pada 2021?",
+"o": [
+[
+"Batik",
+"Batik"
+],
+[
+"Pua kumbu",
+"Pua kumbu"
+],
+[
+"Labu sayong",
+"Labu sayong"
+],
+[
+"Songket",
+"Songket"
+]
+],
+"a": 3,
+"xe": "Songket.",
+"xm": "Songket."
+},
+{
+"k": "myc-152",
+"t": "MC",
+"d": "X",
+"en": "Which Kedah dance-drama was added to UNESCO's urgent safeguarding list in 2023?",
+"ms": "Teater tari Kedah manakah ditambah ke senarai perlindungan segera UNESCO pada 2023?",
+"o": [
+[
+"Mek Mulung",
+"Mek Mulung"
+],
+[
+"Mak Yong",
+"Mak Yong"
+],
+[
+"Menora",
+"Menora"
+],
+[
+"Bangsawan",
+"Bangsawan"
+]
+],
+"a": 0,
+"xe": "Mek Mulung.",
+"xm": "Mek Mulung."
+},
+{
+"k": "myc-153",
+"t": "MC",
+"d": "X",
+"en": "The tune of 'Negaraku' was adapted from which state anthem?",
+"ms": "Lagu 'Negaraku' diadaptasi daripada lagu negeri mana?",
+"o": [
+[
+"Perak",
+"Perak"
+],
+[
+"Johor",
+"Johor"
+],
+[
+"Selangor",
+"Selangor"
+],
+[
+"Kedah",
+"Kedah"
+]
+],
+"a": 0,
+"xe": "Perak's anthem, 'Allah Lanjutkan Usia Sultan'.",
+"xm": "Lagu negeri Perak, 'Allah Lanjutkan Usia Sultan'."
+},
+{
+"k": "myc-154",
+"t": "MC",
+"d": "X",
+"en": "Which American sculptor created the Tugu Negara?",
+"ms": "Pengukir Amerika manakah menghasilkan Tugu Negara?",
+"o": [
+[
+"Gutzon Borglum",
+"Gutzon Borglum"
+],
+[
+"Henry Moore",
+"Henry Moore"
+],
+[
+"Felix de Weldon",
+"Felix de Weldon"
+],
+[
+"Daniel Chester French",
+"Daniel Chester French"
+]
+],
+"a": 2,
+"xe": "He also made the Iwo Jima memorial.",
+"xm": "Beliau juga menghasilkan tugu Iwo Jima."
+},
+{
+"k": "myc-155",
+"t": "MC",
+"d": "X",
+"en": "Which date is Malaysia's Warriors' Day (Hari Pahlawan)?",
+"ms": "Pada tarikh berapakah Hari Pahlawan Malaysia?",
+"o": [
+[
+"1 February",
+"1 Februari"
+],
+[
+"31 July",
+"31 Julai"
+],
+[
+"31 August",
+"31 Ogos"
+],
+[
+"16 September",
+"16 September"
+]
+],
+"a": 1,
+"xe": "31 July.",
+"xm": "31 Julai."
+},
+{
+"k": "myc-156",
+"t": "MC",
+"d": "X",
+"en": "In which year was the National Mosque (Masjid Negara) opened?",
+"ms": "Pada tahun berapakah Masjid Negara dibuka?",
+"o": [
+[
+"1985",
+"1985"
+],
+[
+"1965",
+"1965"
+],
+[
+"1957",
+"1957"
+],
+[
+"1975",
+"1975"
+]
+],
+"a": 1,
+"xe": "27 August 1965.",
+"xm": "27 Ogos 1965."
+},
+{
+"k": "myc-157",
+"t": "MC",
+"d": "X",
+"en": "Which date is Federal Territory Day?",
+"ms": "Pada tarikh berapakah Hari Wilayah Persekutuan?",
+"o": [
+[
+"31 August",
+"31 Ogos"
+],
+[
+"1 June",
+"1 Jun"
+],
+[
+"1 February",
+"1 Februari"
+],
+[
+"1 May",
+"1 Mei"
+]
+],
+"a": 2,
+"xe": "Marks 1 February 1974.",
+"xm": "Menandakan 1 Februari 1974."
+},
+{
+"k": "myc-158",
+"t": "MC",
+"d": "X",
+"en": "Which article of the Federal Constitution makes Malay the national language?",
+"ms": "Perkara manakah dalam Perlembagaan Persekutuan menjadikan bahasa Melayu bahasa kebangsaan?",
+"o": [
+[
+"Article 160",
+"Perkara 160"
+],
+[
+"Article 152",
+"Perkara 152"
+],
+[
+"Article 3",
+"Perkara 3"
+],
+[
+"Article 153",
+"Perkara 153"
+]
+],
+"a": 1,
+"xe": "Article 152.",
+"xm": "Perkara 152."
+},
+{
+"k": "myc-159",
+"t": "MC",
+"d": "X",
+"en": "Which article of the Federal Constitution makes Islam the religion of the Federation?",
+"ms": "Perkara manakah dalam Perlembagaan menjadikan Islam agama Persekutuan?",
+"o": [
+[
+"Article 3",
+"Perkara 3"
+],
+[
+"Article 152",
+"Perkara 152"
+],
+[
+"Article 11",
+"Perkara 11"
+],
+[
+"Article 32",
+"Perkara 32"
+]
+],
+"a": 0,
+"xe": "Article 3.",
+"xm": "Perkara 3."
+},
+{
+"k": "myc-160",
+"t": "MC",
+"d": "X",
+"en": "What is a syair?",
+"ms": "Apakah syair?",
+"o": [
+[
+"A two-line saying",
+"Pepatah dua baris"
+],
+[
+"A dance",
+"Tarian"
+],
+[
+"A drum",
+"Gendang"
+],
+[
+"A four-line verse where all lines rhyme",
+"Puisi empat baris yang semua barisnya berima"
+]
+],
+"a": 3,
+"xe": "Syair lines follow an aaaa rhyme.",
+"xm": "Rima syair aaaa."
+},
+{
+"k": "myc-161",
+"t": "MC",
+"d": "X",
+"en": "Who was the first Malaysian National Laureate (Sasterawan Negara), named in 1981?",
+"ms": "Siapakah Sasterawan Negara pertama, dinamakan pada 1981?",
+"o": [
+[
+"Shahnon Ahmad",
+"Shahnon Ahmad"
+],
+[
+"Keris Mas",
+"Keris Mas"
+],
+[
+"Usman Awang",
+"Usman Awang"
+],
+[
+"A. Samad Said",
+"A. Samad Said"
+]
+],
+"a": 1,
+"xe": "Keris Mas (Kamaluddin Muhammad).",
+"xm": "Keris Mas (Kamaluddin Muhammad)."
+},
+{
+"k": "myc-162",
+"t": "MC",
+"d": "X",
+"en": "Which form of Malay opera began in Penang in the late 1800s?",
+"ms": "Bentuk opera Melayu manakah bermula di Pulau Pinang pada akhir 1800-an?",
+"o": [
+[
+"Mak yong",
+"Mak yong"
+],
+[
+"Dikir barat",
+"Dikir barat"
+],
+[
+"Menora",
+"Menora"
+],
+[
+"Bangsawan",
+"Bangsawan"
+]
+],
+"a": 3,
+"xe": "Bangsawan.",
+"xm": "Bangsawan."
+},
+{
+"k": "myc-163",
+"t": "MC",
+"d": "X",
+"en": "Which Penang street performance mixes singing and comedy, traditionally during Muharram?",
+"ms": "Persembahan Pulau Pinang manakah menggabungkan nyanyian dan jenaka, secara tradisi semasa Muharram?",
+"o": [
+[
+"Boria",
+"Boria"
+],
+[
+"Bangsawan",
+"Bangsawan"
+],
+[
+"Dondang Sayang",
+"Dondang Sayang"
+],
+[
+"Mek Mulung",
+"Mek Mulung"
+]
+],
+"a": 0,
+"xe": "Boria.",
+"xm": "Boria."
+},
+{
+"k": "myc-164",
+"t": "MC",
+"d": "X",
+"en": "Which Thai-influenced dance-drama is performed in Kedah and Kelantan?",
+"ms": "Teater tari pengaruh Thai manakah dipersembahkan di Kedah dan Kelantan?",
+"o": [
+[
+"Zapin",
+"Zapin"
+],
+[
+"Kuda kepang",
+"Kuda kepang"
+],
+[
+"Ulek mayang",
+"Ulek mayang"
+],
+[
+"Menora",
+"Menora"
+]
+],
+"a": 3,
+"xe": "Menora (Manora).",
+"xm": "Menora."
+},
+{
+"k": "myc-165",
+"t": "MC",
+"d": "X",
+"en": "Which Terengganu dance is linked to a legend of sea spirits and a fisherman?",
+"ms": "Tarian Terengganu manakah dikaitkan dengan lagenda puteri laut dan nelayan?",
+"o": [
+[
+"Zapin",
+"Zapin"
+],
+[
+"Joget",
+"Joget"
+],
+[
+"Inang",
+"Inang"
+],
+[
+"Ulek mayang",
+"Ulek mayang"
+]
+],
+"a": 3,
+"xe": "Ulek mayang.",
+"xm": "Ulek mayang."
+},
+{
+"k": "myc-166",
+"t": "MC",
+"d": "X",
+"en": "What is the royal ceremonial orchestra of some Malay sultanates called?",
+"ms": "Apakah nama pancaragam istiadat diraja kesultanan Melayu?",
+"o": [
+[
+"Gamelan",
+"Gamelan"
+],
+[
+"Kompang",
+"Kompang"
+],
+[
+"Caklempong",
+"Caklempong"
+],
+[
+"Nobat",
+"Nobat"
+]
+],
+"a": 3,
+"xe": "The nobat plays at installations.",
+"xm": "Nobat dimainkan semasa pertabalan."
+},
+{
+"k": "myc-167",
+"t": "MC",
+"d": "X",
+"en": "Which Sabah instrument is a gourd mouth organ with bamboo pipes?",
+"ms": "Alat muzik Sabah manakah ialah organ mulut labu dengan paip buluh?",
+"o": [
+[
+"Tongkungon",
+"Tongkungon"
+],
+[
+"Sompoton",
+"Sompoton"
+],
+[
+"Kulintangan",
+"Kulintangan"
+],
+[
+"Sape",
+"Sape"
+]
+],
+"a": 1,
+"xe": "Sompoton.",
+"xm": "Sompoton."
+},
+{
+"k": "myc-168",
+"t": "MC",
+"d": "X",
+"en": "What is the Kadazan-Dusun rice spirit honoured at Kaamatan?",
+"ms": "Apakah semangat padi Kadazan-Dusun yang dimuliakan semasa Kaamatan?",
+"o": [
+[
+"Huminodun",
+"Huminodun"
+],
+[
+"Kinoingan",
+"Kinoingan"
+],
+[
+"Bobohizan",
+"Bobohizan"
+],
+[
+"Bambaazon",
+"Bambaazon"
+]
+],
+"a": 3,
+"xe": "Bambaazon.",
+"xm": "Bambaazon."
+},
+{
+"k": "myc-169",
+"t": "MC",
+"d": "X",
+"en": "What is a Kadazan-Dusun ritual priestess called?",
+"ms": "Apakah gelaran bomoh wanita ritual Kadazan-Dusun?",
+"o": [
+[
+"Bobohizan",
+"Bobohizan"
+],
+[
+"Bambaazon",
+"Bambaazon"
+],
+[
+"Tok Batin",
+"Tok Batin"
+],
+[
+"Manang",
+"Manang"
+]
+],
+"a": 0,
+"xe": "Bobohizan.",
+"xm": "Bobohizan."
+},
+{
+"k": "myc-170",
+"t": "MC",
+"d": "X",
+"en": "What is the Iban tattoo design worn on the shoulder called, meaning 'eggplant flower'?",
+"ms": "Apakah corak tatu Iban di bahu, bermaksud 'bunga terung'?",
+"o": [
+[
+"Bunga kantan",
+"Bunga kantan"
+],
+[
+"Bunga tanjung",
+"Bunga tanjung"
+],
+[
+"Bunga terung",
+"Bunga terung"
+],
+[
+"Bunga raya",
+"Bunga raya"
+]
+],
+"a": 2,
+"xe": "Bunga terung.",
+"xm": "Bunga terung."
+},
+{
+"k": "myc-171",
+"t": "MC",
+"d": "X",
+"en": "Which Sarawak people celebrate the Kaul festival in Mukah?",
+"ms": "Masyarakat Sarawak manakah menyambut Pesta Kaul di Mukah?",
+"o": [
+[
+"Kelabit",
+"Kelabit"
+],
+[
+"Melanau",
+"Melanau"
+],
+[
+"Iban",
+"Iban"
+],
+[
+"Bidayuh",
+"Bidayuh"
+]
+],
+"a": 1,
+"xe": "The Melanau.",
+"xm": "Melanau."
+},
+{
+"k": "myc-172",
+"t": "MC",
+"d": "X",
+"en": "Which Sarawak people traditionally built round 'baruk' head-houses?",
+"ms": "Masyarakat Sarawak manakah secara tradisi membina rumah 'baruk' bulat?",
+"o": [
+[
+"Bidayuh",
+"Bidayuh"
+],
+[
+"Iban",
+"Iban"
+],
+[
+"Melanau",
+"Melanau"
+],
+[
+"Penan",
+"Penan"
+]
+],
+"a": 0,
+"xe": "The Bidayuh.",
+"xm": "Bidayuh."
+},
+{
+"k": "myc-173",
+"t": "MC",
+"d": "X",
+"en": "Which Sabah people are known for the 'lansaran' bouncing dance floor?",
+"ms": "Masyarakat Sabah manakah terkenal dengan lantai tari melantun 'lansaran'?",
+"o": [
+[
+"Kadazan",
+"Kadazan"
+],
+[
+"Murut",
+"Murut"
+],
+[
+"Bajau",
+"Bajau"
+],
+[
+"Rungus",
+"Rungus"
+]
+],
+"a": 1,
+"xe": "The Murut.",
+"xm": "Murut."
+},
+{
+"k": "myc-174",
+"t": "MC",
+"d": "X",
+"en": "What is the largest Orang Asli group in Peninsular Malaysia?",
+"ms": "Apakah kumpulan Orang Asli terbesar di Semenanjung Malaysia?",
+"o": [
+[
+"Jakun",
+"Jakun"
+],
+[
+"Senoi",
+"Senoi"
+],
+[
+"Semai",
+"Semai"
+],
+[
+"Temiar",
+"Temiar"
+]
+],
+"a": 2,
+"xe": "The Semai.",
+"xm": "Semai."
+},
+{
+"k": "myc-175",
+"t": "MC",
+"d": "X",
+"en": "Which Melaka community is of Indian-Peranakan heritage?",
+"ms": "Komuniti Melaka manakah berwarisan Peranakan India?",
+"o": [
+[
+"Jawi Peranakan only",
+"Jawi Peranakan sahaja"
+],
+[
+"Chitty",
+"Chitty"
+],
+[
+"Kristang",
+"Kristang"
+],
+[
+"Baba Nyonya",
+"Baba Nyonya"
+]
+],
+"a": 1,
+"xe": "The Chitty of Kampung Chetti.",
+"xm": "Chitty di Kampung Chetti."
+},
+{
+"k": "myc-176",
+"t": "MC",
+"d": "X",
+"en": "Which is the oldest functioning Hindu temple in Kuala Lumpur, founded in 1873?",
+"ms": "Kuil Hindu manakah yang tertua di Kuala Lumpur, diasaskan pada 1873?",
+"o": [
+[
+"Sri Ganesar Temple",
+"Kuil Sri Ganesar"
+],
+[
+"Sri Mahamariamman Temple",
+"Kuil Sri Mahamariamman"
+],
+[
+"Sri Kandaswamy Kovil",
+"Sri Kandaswamy Kovil"
+],
+[
+"Batu Caves Temple",
+"Kuil Batu Caves"
+]
+],
+"a": 1,
+"xe": "Sri Mahamariamman.",
+"xm": "Sri Mahamariamman."
+},
+{
+"k": "myc-177",
+"t": "MC",
+"d": "X",
+"en": "Which Melaka temple is the oldest functioning Chinese temple in Malaysia?",
+"ms": "Kuil Melaka manakah kuil Cina tertua yang masih berfungsi di Malaysia?",
+"o": [
+[
+"Kek Lok Si",
+"Kek Lok Si"
+],
+[
+"Khoo Kongsi",
+"Khoo Kongsi"
+],
+[
+"Cheng Hoon Teng",
+"Cheng Hoon Teng"
+],
+[
+"Thean Hou",
+"Thean Hou"
+]
+],
+"a": 2,
+"xe": "Founded in the 1600s.",
+"xm": "Diasaskan pada 1600-an."
+},
+{
+"k": "myc-178",
+"t": "MC",
+"d": "X",
+"en": "Which collar style of baju Melayu has a buttoned stand-up collar?",
+"ms": "Gaya kolar baju Melayu manakah mempunyai kolar tegak berbutang?",
+"o": [
+[
+"Sikap",
+"Sikap"
+],
+[
+"Cekak musang",
+"Cekak musang"
+],
+[
+"Teluk belanga",
+"Teluk belanga"
+],
+[
+"Kurung kedah",
+"Kurung kedah"
+]
+],
+"a": 1,
+"xe": "Cekak musang.",
+"xm": "Cekak musang."
+},
+{
+"k": "myc-179",
+"t": "MC",
+"d": "X",
+"en": "What is the Malay gold-thread embroidery associated with Perak called?",
+"ms": "Apakah sulaman benang emas Melayu yang dikaitkan dengan Perak?",
+"o": [
+[
+"Tenun",
+"Tenun"
+],
+[
+"Kelingkan",
+"Kelingkan"
+],
+[
+"Tekat",
+"Tekat"
+],
+[
+"Songket",
+"Songket"
+]
+],
+"a": 2,
+"xe": "Tekat.",
+"xm": "Tekat."
+},
+{
+"k": "myc-180",
+"t": "MC",
+"d": "X",
+"en": "What is the hilt of a keris called?",
+"ms": "Apakah nama hulu keris?",
+"o": [
+[
+"Sampir",
+"Sampir"
+],
+[
+"Mata",
+"Mata"
+],
+[
+"Pamor",
+"Pamor"
+],
+[
+"Hulu",
+"Hulu"
+]
+],
+"a": 3,
+"xe": "Hulu (also ulu).",
+"xm": "Hulu."
+},
+{
+"k": "myc-181",
+"t": "MC",
+"d": "X",
+"en": "What is the wavy pattern in a keris blade's metal called?",
+"ms": "Apakah nama corak dalam logam bilah keris?",
+"o": [
+[
+"Sampir",
+"Sampir"
+],
+[
+"Hulu",
+"Hulu"
+],
+[
+"Pamor",
+"Pamor"
+],
+[
+"Luk",
+"Luk"
+]
+],
+"a": 2,
+"xe": "Pamor comes from layered metals.",
+"xm": "Pamor terhasil daripada lapisan logam."
+},
+{
+"k": "myc-182",
+"t": "TF",
+"d": "X",
+"en": "Kebaya was inscribed by UNESCO in 2024 as a joint nomination including Malaysia.",
+"ms": "Kebaya disenaraikan UNESCO pada 2024 sebagai pencalonan bersama termasuk Malaysia.",
+"a": true,
+"xe": "With Brunei, Indonesia, Singapore and Thailand.",
+"xm": "Bersama Brunei, Indonesia, Singapura dan Thailand."
+},
+{
+"k": "myc-183",
+"t": "TF",
+"d": "X",
+"en": "Mak yong was first proclaimed by UNESCO in 2005.",
+"ms": "Mak yong mula diisytiharkan oleh UNESCO pada 2005.",
+"a": true,
+"xe": "Proclaimed a Masterpiece in 2005, inscribed in 2008.",
+"xm": "Diisytihar Karya Agung pada 2005, disenaraikan pada 2008."
+},
+{
+"k": "myc-184",
+"t": "TF",
+"d": "X",
+"en": "A gurindam is a two-line Malay verse form.",
+"ms": "Gurindam ialah puisi Melayu dua baris.",
+"a": true,
+"xe": "Famous example: Gurindam Dua Belas.",
+"xm": "Contoh terkenal: Gurindam Dua Belas."
+},
+{
+"k": "myc-185",
+"t": "TF",
+"d": "X",
+"en": "Under Adat Perpatih, ancestral land is passed down through women.",
+"ms": "Di bawah Adat Perpatih, tanah pusaka diwarisi melalui wanita.",
+"a": true,
+"xe": "It is matrilineal.",
+"xm": "Ia bersifat matrilineal."
+},
+{
+"k": "myc-186",
+"t": "TF",
+"d": "X",
+"en": "Kaamatan is celebrated on 30 and 31 May.",
+"ms": "Kaamatan disambut pada 30 dan 31 Mei.",
+"a": true,
+"xe": "The state holidays are 30–31 May.",
+"xm": "Cuti negeri pada 30–31 Mei."
+},
+{
+"k": "myc-187",
+"t": "TX",
+"d": "X",
+"en": "What is the dais used in a Malay wedding called?",
+"ms": "Apakah nama pelamin dalam perkahwinan Melayu?",
+"a": "Pelamin",
+"am": [
+"Pelamin"
+],
+"xe": "Pelamin.",
+"xm": "Pelamin."
+},
+{
+"k": "myc-188",
+"t": "TX",
+"d": "X",
+"en": "What is the Kadazan-Dusun rice wine called?",
+"ms": "Apakah nama arak beras Kadazan-Dusun?",
+"a": "Lihing",
+"ae": [
+"Tapai"
+],
+"am": [
+"Lihing",
+"Tapai"
+],
+"xe": "Lihing (also tapai).",
+"xm": "Lihing (juga tapai)."
+},
+{
+"k": "myc-189",
+"t": "NUM",
+"d": "X",
+"en": "How tall is the Dataran Merdeka flagpole, in metres?",
+"ms": "Berapakah ketinggian tiang bendera Dataran Merdeka dalam meter?",
+"tol": 5,
+"a": 95,
+"xe": "About 95 m.",
+"xm": "Kira-kira 95 m."
+},
+{
+"k": "myc-190",
+"t": "MC",
+"d": "E",
+"en": "What is the name of Malaysia's national language?",
+"ms": "Apakah nama bahasa kebangsaan Malaysia?",
+"o": [
+[
+"Mandarin",
+"Mandarin"
+],
+[
+"Tamil",
+"Tamil"
+],
+[
+"Bahasa Melayu",
+"Bahasa Melayu"
+],
+[
+"English",
+"Bahasa Inggeris"
+]
+],
+"a": 2,
+"xe": "Bahasa Melayu (Malay).",
+"xm": "Bahasa Melayu."
+},
+{
+"k": "myc-191",
+"t": "MC",
+"d": "H",
+"en": "What is the traditional Malay men's head cloth worn on formal occasions called?",
+"ms": "Apakah nama kain ikat kepala lelaki Melayu yang dipakai pada majlis rasmi?",
+"o": [
+[
+"Serban",
+"Serban"
+],
+[
+"Tengkolok (tanjak)",
+"Tengkolok (tanjak)"
+],
+[
+"Songkok",
+"Songkok"
+],
+[
+"Kopiah",
+"Kopiah"
+]
+],
+"a": 1,
+"xe": "Tengkolok or tanjak.",
+"xm": "Tengkolok atau tanjak."
+},
+{
+"k": "myc-192",
+"t": "MC",
+"d": "H",
+"en": "What are the decorated egg favours traditionally given to guests at Malay weddings?",
+"ms": "Apakah cenderamata telur berhias yang diberi kepada tetamu majlis perkahwinan Melayu?",
+"o": [
+[
+"Bunga manggar",
+"Bunga manggar"
+],
+[
+"Hantaran",
+"Hantaran"
+],
+[
+"Sireh junjung",
+"Sireh junjung"
+],
+[
+"Bunga telur",
+"Bunga telur"
+]
+],
+"a": 3,
+"xe": "Bunga telur symbolises fertility.",
+"xm": "Bunga telur melambangkan kesuburan."
+},
+{
+"k": "myc-193",
+"t": "MC",
+"d": "X",
+"en": "What is the first formal step of asking about a prospective bride in Malay custom?",
+"ms": "Apakah langkah pertama adat Melayu untuk menyelidik bakal pengantin perempuan?",
+"o": [
+[
+"Bertunang",
+"Bertunang"
+],
+[
+"Bersanding",
+"Bersanding"
+],
+[
+"Merisik",
+"Merisik"
+],
+[
+"Meminang",
+"Meminang"
+]
+],
+"a": 2,
+"xe": "Merisik comes before meminang.",
+"xm": "Merisik sebelum meminang."
+},
+{
+"k": "myc-194",
+"t": "MC",
+"d": "X",
+"en": "Which Melaka art form is a bantering song between singers with violin and drums?",
+"ms": "Seni Melaka manakah ialah nyanyian berbalas pantun dengan biola dan gendang?",
+"o": [
+[
+"Keroncong",
+"Keroncong"
+],
+[
+"Dondang Sayang",
+"Dondang Sayang"
+],
+[
+"Boria",
+"Boria"
+],
+[
+"Ghazal",
+"Ghazal"
+]
+],
+"a": 1,
+"xe": "Dondang Sayang.",
+"xm": "Dondang Sayang."
+},
+{
+"k": "myc-195",
+"t": "MC",
+"d": "X",
+"en": "Which Malaysian National Laureate wrote the novel 'Salina'?",
+"ms": "Sasterawan Negara manakah menulis novel 'Salina'?",
+"o": [
+[
+"A. Samad Said",
+"A. Samad Said"
+],
+[
+"Keris Mas",
+"Keris Mas"
+],
+[
+"Shahnon Ahmad",
+"Shahnon Ahmad"
+],
+[
+"Usman Awang",
+"Usman Awang"
+]
+],
+"a": 0,
+"xe": "A. Samad Said.",
+"xm": "A. Samad Said."
+},
+{
+"k": "myc-196",
+"t": "MC",
+"d": "X",
+"en": "Which Malaysian National Laureate wrote the novel 'Ranjau Sepanjang Jalan'?",
+"ms": "Sasterawan Negara manakah menulis novel 'Ranjau Sepanjang Jalan'?",
+"o": [
+[
+"Keris Mas",
+"Keris Mas"
+],
+[
+"Arena Wati",
+"Arena Wati"
+],
+[
+"Shahnon Ahmad",
+"Shahnon Ahmad"
+],
+[
+"A. Samad Said",
+"A. Samad Said"
+]
+],
+"a": 2,
+"xe": "Shahnon Ahmad.",
+"xm": "Shahnon Ahmad."
+},
+{
+"k": "myc-197",
+"t": "MC",
+"d": "X",
+"en": "Which poet, pen name 'Tongkat Warrant', became a National Laureate in 1983?",
+"ms": "Penyair manakah, nama pena 'Tongkat Warrant', menjadi Sasterawan Negara pada 1983?",
+"o": [
+[
+"A. Samad Said",
+"A. Samad Said"
+],
+[
+"Keris Mas",
+"Keris Mas"
+],
+[
+"Muhammad Haji Salleh",
+"Muhammad Haji Salleh"
+],
+[
+"Usman Awang",
+"Usman Awang"
+]
+],
+"a": 3,
+"xe": "Usman Awang.",
+"xm": "Usman Awang."
+},
+{
+"k": "myc-198",
+"t": "MC",
+"d": "X",
+"en": "Which Chinese festival marks the winter solstice with glutinous rice balls (tangyuan)?",
+"ms": "Perayaan Cina manakah menandakan solstis musim sejuk dengan ondeh-ondeh tangyuan?",
+"o": [
+[
+"Duanwu",
+"Duanwu"
+],
+[
+"Dongzhi",
+"Dongzhi"
+],
+[
+"Qingming",
+"Qingming"
+],
+[
+"Chap Goh Meh",
+"Chap Goh Meh"
+]
+],
+"a": 1,
+"xe": "Dongzhi.",
+"xm": "Dongzhi."
+},
+{
+"k": "myc-199",
+"t": "MC",
+"d": "X",
+"en": "Which Chinese festival is celebrated with dumplings wrapped in bamboo leaves (bak chang)?",
+"ms": "Perayaan Cina manakah disambut dengan ladu dibalut daun buluh (bak chang)?",
+"o": [
+[
+"Dragon Boat Festival",
+"Pesta Perahu Naga"
+],
+[
+"Mid-Autumn",
+"Pertengahan Musim Luruh"
+],
+[
+"Qingming",
+"Qingming"
+],
+[
+"Dongzhi",
+"Dongzhi"
+]
+],
+"a": 0,
+"xe": "Duanwu, the Dragon Boat Festival.",
+"xm": "Duanwu, Pesta Perahu Naga."
+},
+{
+"k": "myc-200",
+"t": "MC",
+"d": "X",
+"en": "Which nine-day Taoist festival is famous in Penang and Ampang in the ninth lunar month?",
+"ms": "Perayaan Tao sembilan hari manakah terkenal di Pulau Pinang dan Ampang dalam bulan lunar kesembilan?",
+"o": [
+[
+"Qingming",
+"Qingming"
+],
+[
+"Nine Emperor Gods Festival",
+"Perayaan Dewa Sembilan Maharaja"
+],
+[
+"Hungry Ghost Festival",
+"Pesta Hantu Lapar"
+],
+[
+"Lantern Festival",
+"Pesta Tanglung"
+]
+],
+"a": 1,
+"xe": "The Nine Emperor Gods Festival.",
+"xm": "Perayaan Dewa Sembilan Maharaja."
+},
+{
+"k": "myc-201",
+"t": "TF",
+"d": "X",
+"en": "Thaipusam is held in the Tamil month of Thai.",
+"ms": "Thaipusam diadakan dalam bulan Tamil Thai.",
+"a": true,
+"xe": "Hence the name.",
+"xm": "Oleh itu namanya."
+},
+{
+"k": "myc-202",
+"t": "MC",
+"d": "X",
+"en": "Which Sabah village is a cultural village named after a legendary Kadazan headhunter?",
+"ms": "Perkampungan budaya Sabah manakah dinamakan sempena pahlawan lagenda Kadazan?",
+"o": [
+[
+"Sarawak Cultural Village",
+"Sarawak Cultural Village"
+],
+[
+"Monsopiad",
+"Monsopiad"
+],
+[
+"Mari Mari",
+"Mari Mari"
+],
+[
+"Kampung Air",
+"Kampung Air"
+]
+],
+"a": 1,
+"xe": "Monsopiad Cultural Village near Penampang.",
+"xm": "Perkampungan Budaya Monsopiad dekat Penampang."
 }
 ]
 }
