@@ -35,6 +35,8 @@ export interface SeedQuestion {
 
 export interface SeedFile {
   category: string;
+  /** Default verification status for questions in this file (per-question "s" overrides). */
+  status?: 'A' | 'R' | 'P';
   questions: SeedQuestion[];
 }
 
@@ -43,7 +45,7 @@ const DIFF = { E: 'EASY', N: 'NORMAL', H: 'HARD', X: 'EXPERT' } as const;
 const STATUS = { A: 'APPROVED', R: 'NEEDS_REVIEW', P: 'PENDING' } as const;
 const DEFAULT_TIME = { MC: 20, TF: 15, TX: 30, NUM: 30 } as const;
 
-export function seedToInput(s: SeedQuestion, categoryId: number): QuestionInput {
+export function seedToInput(s: SeedQuestion, categoryId: number, fileStatus: 'A' | 'R' | 'P' = 'P'): QuestionInput {
   const type = TYPE[s.t];
   const ids = ['a', 'b', 'c', 'd'];
   let correctAnswer = '';
@@ -65,7 +67,7 @@ export function seedToInput(s: SeedQuestion, categoryId: number): QuestionInput 
     timeLimit: s.tl ?? DEFAULT_TIME[s.t],
     imageReference: s.img ?? null,
     sourceReference: s.src ?? null,
-    verificationStatus: STATUS[s.s ?? 'P'],
+    verificationStatus: STATUS[s.s ?? fileStatus],
     verificationNote: s.note ?? null,
     isActive: true,
   };

@@ -94,7 +94,7 @@ export async function seedQuestions(overwrite = process.env.SEED_OVERWRITE === '
       report.total++;
       let input;
       try {
-        input = canonicalizeQuestion(questionInputSchema.parse(seedToInput(sq, categoryId)));
+        input = canonicalizeQuestion(questionInputSchema.parse(seedToInput(sq, categoryId, file.status)));
       } catch (err) {
         report.invalid.push({ key: sq.k, errors: [String(err)] });
         continue;

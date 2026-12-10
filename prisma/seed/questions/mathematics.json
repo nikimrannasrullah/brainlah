@@ -1,0 +1,1318 @@
+{
+ "category": "mathematics",
+ "status": "A",
+ "questions": [
+  {
+   "k": "mat-001",
+   "t": "NUM",
+   "d": "E",
+   "tl": 20,
+   "en": "What is 25 + 17?",
+   "ms": "Berapakah 25 + 17?",
+   "a": 42,
+   "xe": "25 + 17 = 42.",
+   "xm": "25 + 17 = 42."
+  },
+  {
+   "k": "mat-002",
+   "t": "NUM",
+   "d": "E",
+   "tl": 25,
+   "en": "What is 125 × 8?",
+   "ms": "Berapakah 125 × 8?",
+   "a": 1000,
+   "xe": "125 × 8 = 1000.",
+   "xm": "125 × 8 = 1000."
+  },
+  {
+   "k": "mat-003",
+   "t": "NUM",
+   "d": "N",
+   "tl": 30,
+   "en": "What is 144 ÷ 12 + 35?",
+   "ms": "Berapakah 144 ÷ 12 + 35?",
+   "a": 47,
+   "xe": "144 ÷ 12 + 35 = 47. Brackets first, then multiplication and division, then addition and subtraction.",
+   "xm": "144 ÷ 12 + 35 = 47. Kurungan dahulu, kemudian darab dan bahagi, kemudian tambah dan tolak."
+  },
+  {
+   "k": "mat-004",
+   "t": "NUM",
+   "d": "N",
+   "tl": 35,
+   "en": "What is (48 × 25) - 175?",
+   "ms": "Berapakah (48 × 25) - 175?",
+   "a": 1025,
+   "xe": "(48 × 25) - 175 = 1025. Brackets first, then multiplication and division, then addition and subtraction.",
+   "xm": "(48 × 25) - 175 = 1025. Kurungan dahulu, kemudian darab dan bahagi, kemudian tambah dan tolak."
+  },
+  {
+   "k": "mat-005",
+   "t": "NUM",
+   "d": "E",
+   "tl": 20,
+   "en": "What is 63 + 29?",
+   "ms": "Berapakah 63 + 29?",
+   "a": 92,
+   "xe": "63 + 29 = 92.",
+   "xm": "63 + 29 = 92."
+  },
+  {
+   "k": "mat-006",
+   "t": "NUM",
+   "d": "E",
+   "tl": 20,
+   "en": "What is 100 - 37?",
+   "ms": "Berapakah 100 - 37?",
+   "a": 63,
+   "xe": "100 - 37 = 63.",
+   "xm": "100 - 37 = 63."
+  },
+  {
+   "k": "mat-007",
+   "t": "NUM",
+   "d": "E",
+   "tl": 20,
+   "en": "What is 12 × 12?",
+   "ms": "Berapakah 12 × 12?",
+   "a": 144,
+   "xe": "12 × 12 = 144.",
+   "xm": "12 × 12 = 144."
+  },
+  {
+   "k": "mat-008",
+   "t": "NUM",
+   "d": "E",
+   "tl": 15,
+   "en": "What is 81 ÷ 9?",
+   "ms": "Berapakah 81 ÷ 9?",
+   "a": 9,
+   "xe": "81 ÷ 9 = 9.",
+   "xm": "81 ÷ 9 = 9."
+  },
+  {
+   "k": "mat-009",
+   "t": "NUM",
+   "d": "E",
+   "tl": 15,
+   "en": "What is 7 × 8?",
+   "ms": "Berapakah 7 × 8?",
+   "a": 56,
+   "xe": "7 × 8 = 56.",
+   "xm": "7 × 8 = 56."
+  },
+  {
+   "k": "mat-010",
+   "t": "NUM",
+   "d": "E",
+   "tl": 20,
+   "en": "What is 250 + 375?",
+   "ms": "Berapakah 250 + 375?",
+   "a": 625,
+   "xe": "250 + 375 = 625.",
+   "xm": "250 + 375 = 625."
+  },
+  {
+   "k": "mat-011",
+   "t": "NUM",
+   "d": "N",
+   "tl": 25,
+   "en": "What is 1000 - 456?",
+   "ms": "Berapakah 1000 - 456?",
+   "a": 544,
+   "xe": "1000 - 456 = 544.",
+   "xm": "1000 - 456 = 544."
+  },
+  {
+   "k": "mat-012",
+   "t": "NUM",
+   "d": "E",
+   "tl": 20,
+   "en": "What is 15 × 6?",
+   "ms": "Berapakah 15 × 6?",
+   "a": 90,
+   "xe": "15 × 6 = 90.",
+   "xm": "15 × 6 = 90."
+  },
+  {
+   "k": "mat-013",
+   "t": "NUM",
+   "d": "N",
+   "tl": 25,
+   "en": "What is 17 × 3 + 9?",
+   "ms": "Berapakah 17 × 3 + 9?",
+   "a": 60,
+   "xe": "17 × 3 + 9 = 60. Brackets first, then multiplication and division, then addition and subtraction.",
+   "xm": "17 × 3 + 9 = 60. Kurungan dahulu, kemudian darab dan bahagi, kemudian tambah dan tolak."
+  },
+  {
+   "k": "mat-014",
+   "t": "NUM",
+   "d": "N",
+   "tl": 25,
+   "en": "What is 96 ÷ 8 - 5?",
+   "ms": "Berapakah 96 ÷ 8 - 5?",
+   "a": 7,
+   "xe": "96 ÷ 8 - 5 = 7. Brackets first, then multiplication and division, then addition and subtraction.",
+   "xm": "96 ÷ 8 - 5 = 7. Kurungan dahulu, kemudian darab dan bahagi, kemudian tambah dan tolak."
+  },
+  {
+   "k": "mat-015",
+   "t": "NUM",
+   "d": "N",
+   "tl": 30,
+   "en": "What is 45 + 55 × 2?",
+   "ms": "Berapakah 45 + 55 × 2?",
+   "a": 155,
+   "xe": "45 + 55 × 2 = 155. Brackets first, then multiplication and division, then addition and subtraction.",
+   "xm": "45 + 55 × 2 = 155. Kurungan dahulu, kemudian darab dan bahagi, kemudian tambah dan tolak."
+  },
+  {
+   "k": "mat-016",
+   "t": "NUM",
+   "d": "N",
+   "tl": 25,
+   "en": "What is (45 + 55) × 2?",
+   "ms": "Berapakah (45 + 55) × 2?",
+   "a": 200,
+   "xe": "(45 + 55) × 2 = 200. Brackets first, then multiplication and division, then addition and subtraction.",
+   "xm": "(45 + 55) × 2 = 200. Kurungan dahulu, kemudian darab dan bahagi, kemudian tambah dan tolak."
+  },
+  {
+   "k": "mat-017",
+   "t": "NUM",
+   "d": "N",
+   "tl": 25,
+   "en": "What is 13 × 13?",
+   "ms": "Berapakah 13 × 13?",
+   "a": 169,
+   "xe": "13 × 13 = 169.",
+   "xm": "13 × 13 = 169."
+  },
+  {
+   "k": "mat-018",
+   "t": "NUM",
+   "d": "N",
+   "tl": 25,
+   "en": "What is 25 × 24?",
+   "ms": "Berapakah 25 × 24?",
+   "a": 600,
+   "xe": "25 × 24 = 600.",
+   "xm": "25 × 24 = 600."
+  },
+  {
+   "k": "mat-019",
+   "t": "NUM",
+   "d": "N",
+   "tl": 25,
+   "en": "What is 999 + 999?",
+   "ms": "Berapakah 999 + 999?",
+   "a": 1998,
+   "xe": "999 + 999 = 1998.",
+   "xm": "999 + 999 = 1998."
+  },
+  {
+   "k": "mat-020",
+   "t": "NUM",
+   "d": "H",
+   "tl": 30,
+   "en": "What is 2^10?",
+   "ms": "Berapakah 2^10?",
+   "a": 1024,
+   "xe": "2^10 = 1024.",
+   "xm": "2^10 = 1024."
+  },
+  {
+   "k": "mat-021",
+   "t": "NUM",
+   "d": "H",
+   "tl": 30,
+   "en": "What is 18 × 15?",
+   "ms": "Berapakah 18 × 15?",
+   "a": 270,
+   "xe": "18 × 15 = 270.",
+   "xm": "18 × 15 = 270."
+  },
+  {
+   "k": "mat-022",
+   "t": "NUM",
+   "d": "N",
+   "tl": 30,
+   "en": "What is (120 ÷ 4) × 7?",
+   "ms": "Berapakah (120 ÷ 4) × 7?",
+   "a": 210,
+   "xe": "(120 ÷ 4) × 7 = 210. Brackets first, then multiplication and division, then addition and subtraction.",
+   "xm": "(120 ÷ 4) × 7 = 210. Kurungan dahulu, kemudian darab dan bahagi, kemudian tambah dan tolak."
+  },
+  {
+   "k": "mat-023",
+   "t": "NUM",
+   "d": "H",
+   "tl": 35,
+   "en": "What is 3 × (14 + 26) - 20?",
+   "ms": "Berapakah 3 × (14 + 26) - 20?",
+   "a": 100,
+   "xe": "3 × (14 + 26) - 20 = 100. Brackets first, then multiplication and division, then addition and subtraction.",
+   "xm": "3 × (14 + 26) - 20 = 100. Kurungan dahulu, kemudian darab dan bahagi, kemudian tambah dan tolak."
+  },
+  {
+   "k": "mat-024",
+   "t": "NUM",
+   "d": "H",
+   "tl": 30,
+   "en": "What is 56 × 11?",
+   "ms": "Berapakah 56 × 11?",
+   "a": 616,
+   "xe": "56 × 11 = 616.",
+   "xm": "56 × 11 = 616."
+  },
+  {
+   "k": "mat-025",
+   "t": "NUM",
+   "d": "N",
+   "tl": 25,
+   "en": "What is 625 ÷ 25?",
+   "ms": "Berapakah 625 ÷ 25?",
+   "a": 25,
+   "xe": "625 ÷ 25 = 25.",
+   "xm": "625 ÷ 25 = 25."
+  },
+  {
+   "k": "mat-026",
+   "t": "NUM",
+   "d": "N",
+   "tl": 20,
+   "en": "What is 15 - 22?",
+   "ms": "Berapakah 15 - 22?",
+   "a": -7,
+   "xe": "15 - 22 = -7.",
+   "xm": "15 - 22 = -7."
+  },
+  {
+   "k": "mat-027",
+   "t": "NUM",
+   "d": "N",
+   "tl": 20,
+   "en": "What is -8 × 7?",
+   "ms": "Berapakah -8 × 7?",
+   "a": -56,
+   "xe": "-8 × 7 = -56. Brackets first, then multiplication and division, then addition and subtraction.",
+   "xm": "-8 × 7 = -56. Kurungan dahulu, kemudian darab dan bahagi, kemudian tambah dan tolak."
+  },
+  {
+   "k": "mat-028",
+   "t": "NUM",
+   "d": "H",
+   "tl": 30,
+   "en": "What is -36 ÷ 4 + 2?",
+   "ms": "Berapakah -36 ÷ 4 + 2?",
+   "a": -7,
+   "xe": "-36 ÷ 4 + 2 = -7. Brackets first, then multiplication and division, then addition and subtraction.",
+   "xm": "-36 ÷ 4 + 2 = -7. Kurungan dahulu, kemudian darab dan bahagi, kemudian tambah dan tolak."
+  },
+  {
+   "k": "mat-029",
+   "t": "NUM",
+   "d": "N",
+   "tl": 25,
+   "en": "What is 7.5 + 2.75?",
+   "ms": "Berapakah 7.5 + 2.75?",
+   "a": 10.25,
+   "xe": "7.5 + 2.75 = 10.25.",
+   "xm": "7.5 + 2.75 = 10.25."
+  },
+  {
+   "k": "mat-030",
+   "t": "NUM",
+   "d": "N",
+   "tl": 20,
+   "en": "What is 0.6 × 5?",
+   "ms": "Berapakah 0.6 × 5?",
+   "a": 3,
+   "xe": "0.6 × 5 = 3.",
+   "xm": "0.6 × 5 = 3."
+  },
+  {
+   "k": "mat-031",
+   "t": "NUM",
+   "d": "H",
+   "tl": 30,
+   "en": "What is 4.8 ÷ 0.4?",
+   "ms": "Berapakah 4.8 ÷ 0.4?",
+   "a": 11.999999999999998,
+   "xe": "4.8 ÷ 0.4 = 12.",
+   "xm": "4.8 ÷ 0.4 = 12."
+  },
+  {
+   "k": "mat-032",
+   "t": "NUM",
+   "d": "X",
+   "tl": 40,
+   "en": "What is 48 × 52?",
+   "ms": "Berapakah 48 × 52?",
+   "a": 2496,
+   "xe": "48 × 52 = 2496.",
+   "xm": "48 × 52 = 2496."
+  },
+  {
+   "k": "mat-033",
+   "t": "NUM",
+   "d": "X",
+   "tl": 40,
+   "en": "What is 37 × 27?",
+   "ms": "Berapakah 37 × 27?",
+   "a": 999,
+   "xe": "37 × 27 = 999.",
+   "xm": "37 × 27 = 999."
+  },
+  {
+   "k": "mat-034",
+   "t": "NUM",
+   "d": "X",
+   "tl": 45,
+   "en": "What is (17 × 17) - (13 × 13)?",
+   "ms": "Berapakah (17 × 17) - (13 × 13)?",
+   "a": 120,
+   "xe": "(17 × 17) - (13 × 13) = 120. Brackets first, then multiplication and division, then addition and subtraction.",
+   "xm": "(17 × 17) - (13 × 13) = 120. Kurungan dahulu, kemudian darab dan bahagi, kemudian tambah dan tolak."
+  },
+  {
+   "k": "mat-035",
+   "t": "NUM",
+   "d": "E",
+   "tl": 30,
+   "en": "What is 10% of 250?",
+   "ms": "Berapakah 10% daripada 250?",
+   "a": 25,
+   "xe": "10% of 250 = 10/100 × 250 = 25.",
+   "xm": "10% daripada 250 = 10/100 × 250 = 25."
+  },
+  {
+   "k": "mat-036",
+   "t": "NUM",
+   "d": "E",
+   "tl": 30,
+   "en": "What is 25% of 80?",
+   "ms": "Berapakah 25% daripada 80?",
+   "a": 20,
+   "xe": "25% of 80 = 25/100 × 80 = 20.",
+   "xm": "25% daripada 80 = 25/100 × 80 = 20."
+  },
+  {
+   "k": "mat-037",
+   "t": "NUM",
+   "d": "E",
+   "tl": 30,
+   "en": "What is 50% of 46?",
+   "ms": "Berapakah 50% daripada 46?",
+   "a": 23,
+   "xe": "50% of 46 = 50/100 × 46 = 23.",
+   "xm": "50% daripada 46 = 50/100 × 46 = 23."
+  },
+  {
+   "k": "mat-038",
+   "t": "NUM",
+   "d": "N",
+   "tl": 30,
+   "en": "What is 20% of 150?",
+   "ms": "Berapakah 20% daripada 150?",
+   "a": 30,
+   "xe": "20% of 150 = 20/100 × 150 = 30.",
+   "xm": "20% daripada 150 = 20/100 × 150 = 30."
+  },
+  {
+   "k": "mat-039",
+   "t": "NUM",
+   "d": "N",
+   "tl": 30,
+   "en": "What is 15% of 60?",
+   "ms": "Berapakah 15% daripada 60?",
+   "a": 9,
+   "xe": "15% of 60 = 15/100 × 60 = 9.",
+   "xm": "15% daripada 60 = 15/100 × 60 = 9."
+  },
+  {
+   "k": "mat-040",
+   "t": "NUM",
+   "d": "N",
+   "tl": 30,
+   "en": "What is 75% of 120?",
+   "ms": "Berapakah 75% daripada 120?",
+   "a": 90,
+   "xe": "75% of 120 = 75/100 × 120 = 90.",
+   "xm": "75% daripada 120 = 75/100 × 120 = 90."
+  },
+  {
+   "k": "mat-041",
+   "t": "NUM",
+   "d": "H",
+   "tl": 30,
+   "en": "What is 12% of 50?",
+   "ms": "Berapakah 12% daripada 50?",
+   "a": 6,
+   "xe": "12% of 50 = 12/100 × 50 = 6.",
+   "xm": "12% daripada 50 = 12/100 × 50 = 6."
+  },
+  {
+   "k": "mat-042",
+   "t": "NUM",
+   "d": "H",
+   "tl": 30,
+   "en": "What is 35% of 240?",
+   "ms": "Berapakah 35% daripada 240?",
+   "a": 84,
+   "xe": "35% of 240 = 35/100 × 240 = 84.",
+   "xm": "35% daripada 240 = 35/100 × 240 = 84."
+  },
+  {
+   "k": "mat-043",
+   "t": "NUM",
+   "d": "H",
+   "tl": 30,
+   "en": "What is 6% of 350?",
+   "ms": "Berapakah 6% daripada 350?",
+   "a": 21,
+   "xe": "6% of 350 = 6/100 × 350 = 21.",
+   "xm": "6% daripada 350 = 6/100 × 350 = 21."
+  },
+  {
+   "k": "mat-044",
+   "t": "NUM",
+   "d": "N",
+   "tl": 35,
+   "en": "A shirt costs RM80. It is 25% off. What is the sale price in RM?",
+   "ms": "Sehelai baju berharga RM80. Ia diberi diskaun 25%. Berapakah harga jualannya dalam RM?",
+   "a": 60,
+   "xe": "25% of RM80 is RM20, so the price is RM80 − RM20 = RM60.",
+   "xm": "25% daripada RM80 ialah RM20, jadi harganya RM80 − RM20 = RM60."
+  },
+  {
+   "k": "mat-045",
+   "t": "NUM",
+   "d": "H",
+   "tl": 35,
+   "en": "A shirt costs RM120. It is 30% off. What is the sale price in RM?",
+   "ms": "Sehelai baju berharga RM120. Ia diberi diskaun 30%. Berapakah harga jualannya dalam RM?",
+   "a": 84,
+   "xe": "30% of RM120 is RM36, so the price is RM120 − RM36 = RM84.",
+   "xm": "30% daripada RM120 ialah RM36, jadi harganya RM120 − RM36 = RM84."
+  },
+  {
+   "k": "mat-046",
+   "t": "NUM",
+   "d": "N",
+   "tl": 35,
+   "en": "A shirt costs RM45. It is 20% off. What is the sale price in RM?",
+   "ms": "Sehelai baju berharga RM45. Ia diberi diskaun 20%. Berapakah harga jualannya dalam RM?",
+   "a": 36,
+   "xe": "20% of RM45 is RM9, so the price is RM45 − RM9 = RM36.",
+   "xm": "20% daripada RM45 ialah RM9, jadi harganya RM45 − RM9 = RM36."
+  },
+  {
+   "k": "mat-047",
+   "t": "NUM",
+   "d": "N",
+   "tl": 40,
+   "en": "What is 1/2 + 1/4? (You can answer as a fraction or a decimal)",
+   "ms": "Berapakah 1/2 + 1/4? (Jawab dalam bentuk pecahan atau perpuluhan)",
+   "a": 0.75,
+   "tol": 0.001,
+   "xe": "1/2 + 1/4 = 3/4 (≈ 0.75).",
+   "xm": "1/2 + 1/4 = 3/4 (≈ 0.75)."
+  },
+  {
+   "k": "mat-048",
+   "t": "NUM",
+   "d": "H",
+   "tl": 40,
+   "en": "What is 2/3 + 1/6? (You can answer as a fraction or a decimal)",
+   "ms": "Berapakah 2/3 + 1/6? (Jawab dalam bentuk pecahan atau perpuluhan)",
+   "a": 0.8333333333333334,
+   "tol": 0.001,
+   "xe": "2/3 + 1/6 = 5/6 (≈ 0.833333).",
+   "xm": "2/3 + 1/6 = 5/6 (≈ 0.833333)."
+  },
+  {
+   "k": "mat-049",
+   "t": "NUM",
+   "d": "N",
+   "tl": 40,
+   "en": "What is 3/4 - 1/2? (You can answer as a fraction or a decimal)",
+   "ms": "Berapakah 3/4 - 1/2? (Jawab dalam bentuk pecahan atau perpuluhan)",
+   "a": 0.25,
+   "tol": 0.001,
+   "xe": "3/4 - 1/2 = 1/4 (≈ 0.25).",
+   "xm": "3/4 - 1/2 = 1/4 (≈ 0.25)."
+  },
+  {
+   "k": "mat-050",
+   "t": "NUM",
+   "d": "H",
+   "tl": 40,
+   "en": "What is 1/2 × 2/5? (You can answer as a fraction or a decimal)",
+   "ms": "Berapakah 1/2 × 2/5? (Jawab dalam bentuk pecahan atau perpuluhan)",
+   "a": 0.2,
+   "tol": 0.001,
+   "xe": "1/2 × 2/5 = 1/5 (≈ 0.2).",
+   "xm": "1/2 × 2/5 = 1/5 (≈ 0.2)."
+  },
+  {
+   "k": "mat-051",
+   "t": "NUM",
+   "d": "H",
+   "tl": 40,
+   "en": "What is 3/5 + 1/10? (You can answer as a fraction or a decimal)",
+   "ms": "Berapakah 3/5 + 1/10? (Jawab dalam bentuk pecahan atau perpuluhan)",
+   "a": 0.7,
+   "tol": 0.001,
+   "xe": "3/5 + 1/10 = 7/10 (≈ 0.7).",
+   "xm": "3/5 + 1/10 = 7/10 (≈ 0.7)."
+  },
+  {
+   "k": "mat-052",
+   "t": "NUM",
+   "d": "E",
+   "tl": 25,
+   "en": "What is the square root of 49?",
+   "ms": "Apakah punca kuasa dua bagi 49?",
+   "a": 7,
+   "xe": "7 × 7 = 49.",
+   "xm": "7 × 7 = 49."
+  },
+  {
+   "k": "mat-053",
+   "t": "NUM",
+   "d": "N",
+   "tl": 25,
+   "en": "What is the square root of 144?",
+   "ms": "Apakah punca kuasa dua bagi 144?",
+   "a": 12,
+   "xe": "12 × 12 = 144.",
+   "xm": "12 × 12 = 144."
+  },
+  {
+   "k": "mat-054",
+   "t": "NUM",
+   "d": "N",
+   "tl": 25,
+   "en": "What is the square root of 225?",
+   "ms": "Apakah punca kuasa dua bagi 225?",
+   "a": 15,
+   "xe": "15 × 15 = 225.",
+   "xm": "15 × 15 = 225."
+  },
+  {
+   "k": "mat-055",
+   "t": "NUM",
+   "d": "N",
+   "tl": 25,
+   "en": "What is the square root of 400?",
+   "ms": "Apakah punca kuasa dua bagi 400?",
+   "a": 20,
+   "xe": "20 × 20 = 400.",
+   "xm": "20 × 20 = 400."
+  },
+  {
+   "k": "mat-056",
+   "t": "NUM",
+   "d": "H",
+   "tl": 25,
+   "en": "What is the square root of 729?",
+   "ms": "Apakah punca kuasa dua bagi 729?",
+   "a": 27,
+   "xe": "27 × 27 = 729.",
+   "xm": "27 × 27 = 729."
+  },
+  {
+   "k": "mat-057",
+   "t": "MC",
+   "d": "E",
+   "tl": 20,
+   "en": "How many sides does a hexagon have?",
+   "ms": "Berapakah bilangan sisi sebuah heksagon?",
+   "o": [
+    [
+     "6",
+     "6"
+    ],
+    [
+     "5",
+     "5"
+    ],
+    [
+     "7",
+     "7"
+    ],
+    [
+     "8",
+     "8"
+    ]
+   ],
+   "a": 0,
+   "xe": "A hexagon has 6 sides.",
+   "xm": "Heksagon mempunyai 6 sisi."
+  },
+  {
+   "k": "mat-058",
+   "t": "MC",
+   "d": "E",
+   "tl": 20,
+   "en": "How many degrees are in a right angle?",
+   "ms": "Berapakah darjah dalam satu sudut tegak?",
+   "o": [
+    [
+     "45",
+     "45"
+    ],
+    [
+     "180",
+     "180"
+    ],
+    [
+     "100",
+     "100"
+    ],
+    [
+     "90",
+     "90"
+    ]
+   ],
+   "a": 3,
+   "xe": "A right angle measures exactly 90 degrees.",
+   "xm": "Sudut tegak berukuran tepat 90 darjah."
+  },
+  {
+   "k": "mat-059",
+   "t": "MC",
+   "d": "E",
+   "tl": 20,
+   "en": "What do the interior angles of a triangle add up to?",
+   "ms": "Berapakah jumlah sudut pedalaman sebuah segi tiga?",
+   "o": [
+    [
+     "270°",
+     "270°"
+    ],
+    [
+     "360°",
+     "360°"
+    ],
+    [
+     "180°",
+     "180°"
+    ],
+    [
+     "90°",
+     "90°"
+    ]
+   ],
+   "a": 2,
+   "xe": "The interior angles of any triangle sum to 180°.",
+   "xm": "Jumlah sudut pedalaman mana-mana segi tiga ialah 180°."
+  },
+  {
+   "k": "mat-060",
+   "t": "MC",
+   "d": "E",
+   "tl": 20,
+   "en": "What is the area of a rectangle 8 cm long and 5 cm wide?",
+   "ms": "Berapakah luas segi empat tepat yang panjangnya 8 cm dan lebarnya 5 cm?",
+   "o": [
+    [
+     "45 cm²",
+     "45 cm²"
+    ],
+    [
+     "40 cm²",
+     "40 cm²"
+    ],
+    [
+     "13 cm²",
+     "13 cm²"
+    ],
+    [
+     "26 cm²",
+     "26 cm²"
+    ]
+   ],
+   "a": 1,
+   "xe": "Area = length × width = 8 × 5 = 40 cm².",
+   "xm": "Luas = panjang × lebar = 8 × 5 = 40 cm²."
+  },
+  {
+   "k": "mat-061",
+   "t": "MC",
+   "d": "E",
+   "tl": 20,
+   "en": "What is the perimeter of a square with sides of 9 cm?",
+   "ms": "Berapakah perimeter segi empat sama yang sisinya 9 cm?",
+   "o": [
+    [
+     "36 cm",
+     "36 cm"
+    ],
+    [
+     "18 cm",
+     "18 cm"
+    ],
+    [
+     "81 cm",
+     "81 cm"
+    ],
+    [
+     "27 cm",
+     "27 cm"
+    ]
+   ],
+   "a": 0,
+   "xe": "Perimeter = 4 × 9 = 36 cm.",
+   "xm": "Perimeter = 4 × 9 = 36 cm."
+  },
+  {
+   "k": "mat-062",
+   "t": "MC",
+   "d": "N",
+   "tl": 20,
+   "en": "Which of these is a prime number?",
+   "ms": "Yang manakah antara berikut nombor perdana?",
+   "o": [
+    [
+     "21",
+     "21"
+    ],
+    [
+     "27",
+     "27"
+    ],
+    [
+     "33",
+     "33"
+    ],
+    [
+     "29",
+     "29"
+    ]
+   ],
+   "a": 3,
+   "xe": "29 has no divisors other than 1 and itself. 21 = 3×7, 27 = 3×9, 33 = 3×11.",
+   "xm": "29 tiada pembahagi selain 1 dan dirinya. 21 = 3×7, 27 = 3×9, 33 = 3×11."
+  },
+  {
+   "k": "mat-063",
+   "t": "MC",
+   "d": "N",
+   "tl": 20,
+   "en": "What is the smallest prime number?",
+   "ms": "Apakah nombor perdana yang paling kecil?",
+   "o": [
+    [
+     "3",
+     "3"
+    ],
+    [
+     "0",
+     "0"
+    ],
+    [
+     "2",
+     "2"
+    ],
+    [
+     "1",
+     "1"
+    ]
+   ],
+   "a": 2,
+   "xe": "2 is the smallest prime and the only even prime. 1 is not prime.",
+   "xm": "2 ialah nombor perdana terkecil dan satu-satunya nombor perdana genap. 1 bukan nombor perdana."
+  },
+  {
+   "k": "mat-064",
+   "t": "MC",
+   "d": "N",
+   "tl": 20,
+   "en": "How many minutes are in 3.5 hours?",
+   "ms": "Berapakah minit dalam 3.5 jam?",
+   "o": [
+    [
+     "350",
+     "350"
+    ],
+    [
+     "210",
+     "210"
+    ],
+    [
+     "180",
+     "180"
+    ],
+    [
+     "200",
+     "200"
+    ]
+   ],
+   "a": 1,
+   "xe": "3.5 × 60 = 210 minutes.",
+   "xm": "3.5 × 60 = 210 minit."
+  },
+  {
+   "k": "mat-065",
+   "t": "MC",
+   "d": "E",
+   "tl": 20,
+   "en": "What is 0.25 written as a fraction?",
+   "ms": "Apakah 0.25 dalam bentuk pecahan?",
+   "o": [
+    [
+     "1/4",
+     "1/4"
+    ],
+    [
+     "1/2",
+     "1/2"
+    ],
+    [
+     "2/5",
+     "2/5"
+    ],
+    [
+     "1/25",
+     "1/25"
+    ]
+   ],
+   "a": 0,
+   "xe": "0.25 = 25/100 = 1/4.",
+   "xm": "0.25 = 25/100 = 1/4."
+  },
+  {
+   "k": "mat-066",
+   "t": "MC",
+   "d": "E",
+   "tl": 20,
+   "en": "What is the value of π (pi) to two decimal places?",
+   "ms": "Apakah nilai π (pi) hingga dua tempat perpuluhan?",
+   "o": [
+    [
+     "3.41",
+     "3.41"
+    ],
+    [
+     "3.12",
+     "3.12"
+    ],
+    [
+     "3.16",
+     "3.16"
+    ],
+    [
+     "3.14",
+     "3.14"
+    ]
+   ],
+   "a": 3,
+   "xe": "π ≈ 3.14159…, which rounds to 3.14.",
+   "xm": "π ≈ 3.14159…, dibundarkan menjadi 3.14."
+  },
+  {
+   "k": "mat-067",
+   "t": "MC",
+   "d": "E",
+   "tl": 20,
+   "en": "What is the next number: 2, 4, 8, 16, …?",
+   "ms": "Apakah nombor seterusnya: 2, 4, 8, 16, …?",
+   "o": [
+    [
+     "20",
+     "20"
+    ],
+    [
+     "30",
+     "30"
+    ],
+    [
+     "32",
+     "32"
+    ],
+    [
+     "24",
+     "24"
+    ]
+   ],
+   "a": 2,
+   "xe": "Each number doubles: 16 × 2 = 32.",
+   "xm": "Setiap nombor digandakan: 16 × 2 = 32."
+  },
+  {
+   "k": "mat-068",
+   "t": "MC",
+   "d": "E",
+   "tl": 20,
+   "en": "How many millimetres are in one metre?",
+   "ms": "Berapakah milimeter dalam satu meter?",
+   "o": [
+    [
+     "10000",
+     "10000"
+    ],
+    [
+     "1000",
+     "1000"
+    ],
+    [
+     "100",
+     "100"
+    ],
+    [
+     "10",
+     "10"
+    ]
+   ],
+   "a": 1,
+   "xe": "1 m = 100 cm = 1,000 mm.",
+   "xm": "1 m = 100 cm = 1,000 mm."
+  },
+  {
+   "k": "mat-069",
+   "t": "MC",
+   "d": "N",
+   "tl": 20,
+   "en": "A triangle has angles of 50° and 60°. What is the third angle?",
+   "ms": "Sebuah segi tiga mempunyai sudut 50° dan 60°. Berapakah sudut ketiga?",
+   "o": [
+    [
+     "70°",
+     "70°"
+    ],
+    [
+     "60°",
+     "60°"
+    ],
+    [
+     "80°",
+     "80°"
+    ],
+    [
+     "90°",
+     "90°"
+    ]
+   ],
+   "a": 0,
+   "xe": "180° − 50° − 60° = 70°.",
+   "xm": "180° − 50° − 60° = 70°."
+  },
+  {
+   "k": "mat-070",
+   "t": "MC",
+   "d": "N",
+   "tl": 20,
+   "en": "What is the Roman numeral for 50?",
+   "ms": "Apakah angka Roman bagi 50?",
+   "o": [
+    [
+     "C",
+     "C"
+    ],
+    [
+     "D",
+     "D"
+    ],
+    [
+     "X",
+     "X"
+    ],
+    [
+     "L",
+     "L"
+    ]
+   ],
+   "a": 3,
+   "xe": "L = 50, C = 100, D = 500, X = 10.",
+   "xm": "L = 50, C = 100, D = 500, X = 10."
+  },
+  {
+   "k": "mat-071",
+   "t": "MC",
+   "d": "E",
+   "tl": 20,
+   "en": "What is 15% expressed as a decimal?",
+   "ms": "Apakah 15% dalam bentuk perpuluhan?",
+   "o": [
+    [
+     "0.015",
+     "0.015"
+    ],
+    [
+     "15.0",
+     "15.0"
+    ],
+    [
+     "0.15",
+     "0.15"
+    ],
+    [
+     "1.5",
+     "1.5"
+    ]
+   ],
+   "a": 2,
+   "xe": "15% = 15/100 = 0.15.",
+   "xm": "15% = 15/100 = 0.15."
+  },
+  {
+   "k": "mat-072",
+   "t": "MC",
+   "d": "N",
+   "tl": 20,
+   "en": "How many edges does a cube have?",
+   "ms": "Berapakah bilangan tepi sebuah kubus?",
+   "o": [
+    [
+     "10",
+     "10"
+    ],
+    [
+     "12",
+     "12"
+    ],
+    [
+     "6",
+     "6"
+    ],
+    [
+     "8",
+     "8"
+    ]
+   ],
+   "a": 1,
+   "xe": "A cube has 6 faces, 8 vertices and 12 edges.",
+   "xm": "Kubus mempunyai 6 muka, 8 bucu dan 12 tepi."
+  },
+  {
+   "k": "mat-073",
+   "t": "MC",
+   "d": "H",
+   "tl": 30,
+   "en": "What is the area of a circle with radius 10 cm? (use π ≈ 3.14)",
+   "ms": "Berapakah luas bulatan berjejari 10 cm? (guna π ≈ 3.14)",
+   "o": [
+    [
+     "314 cm²",
+     "314 cm²"
+    ],
+    [
+     "31.4 cm²",
+     "31.4 cm²"
+    ],
+    [
+     "62.8 cm²",
+     "62.8 cm²"
+    ],
+    [
+     "628 cm²",
+     "628 cm²"
+    ]
+   ],
+   "a": 0,
+   "xe": "Area = πr² = 3.14 × 10² = 314 cm².",
+   "xm": "Luas = πj² = 3.14 × 10² = 314 cm²."
+  },
+  {
+   "k": "mat-074",
+   "t": "MC",
+   "d": "N",
+   "tl": 30,
+   "en": "What is the average (mean) of 4, 8, 15 and 21?",
+   "ms": "Berapakah purata (min) bagi 4, 8, 15 dan 21?",
+   "o": [
+    [
+     "11",
+     "11"
+    ],
+    [
+     "13",
+     "13"
+    ],
+    [
+     "15",
+     "15"
+    ],
+    [
+     "12",
+     "12"
+    ]
+   ],
+   "a": 3,
+   "xe": "(4 + 8 + 15 + 21) ÷ 4 = 48 ÷ 4 = 12.",
+   "xm": "(4 + 8 + 15 + 21) ÷ 4 = 48 ÷ 4 = 12."
+  },
+  {
+   "k": "mat-075",
+   "t": "MC",
+   "d": "H",
+   "tl": 30,
+   "en": "In a right-angled triangle the two shorter sides are 6 and 8. How long is the hypotenuse?",
+   "ms": "Dalam segi tiga bersudut tegak, dua sisi terpendek ialah 6 dan 8. Berapakah panjang hipotenus?",
+   "o": [
+    [
+     "14",
+     "14"
+    ],
+    [
+     "9",
+     "9"
+    ],
+    [
+     "10",
+     "10"
+    ],
+    [
+     "12",
+     "12"
+    ]
+   ],
+   "a": 2,
+   "xe": "By Pythagoras: √(6² + 8²) = √100 = 10.",
+   "xm": "Teorem Pythagoras: √(6² + 8²) = √100 = 10."
+  },
+  {
+   "k": "mat-076",
+   "t": "TF",
+   "d": "E",
+   "en": "7 × 8 = 54",
+   "ms": "7 × 8 = 54",
+   "a": false,
+   "xe": "7 × 8 = 56.",
+   "xm": "7 × 8 = 56."
+  },
+  {
+   "k": "mat-077",
+   "t": "TF",
+   "d": "E",
+   "en": "9 × 9 = 81",
+   "ms": "9 × 9 = 81",
+   "a": true,
+   "xe": "9 × 9 = 81.",
+   "xm": "9 × 9 = 81."
+  },
+  {
+   "k": "mat-078",
+   "t": "TF",
+   "d": "E",
+   "en": "Half of 150 is 75.",
+   "ms": "Separuh daripada 150 ialah 75.",
+   "a": true,
+   "xe": "150 ÷ 2 = 75.",
+   "xm": "150 ÷ 2 = 75."
+  },
+  {
+   "k": "mat-079",
+   "t": "TF",
+   "d": "E",
+   "en": "0.5 is greater than 0.45.",
+   "ms": "0.5 lebih besar daripada 0.45.",
+   "a": true,
+   "xe": "0.50 > 0.45.",
+   "xm": "0.50 > 0.45."
+  },
+  {
+   "k": "mat-080",
+   "t": "TF",
+   "d": "E",
+   "en": "1/3 is greater than 1/2.",
+   "ms": "1/3 lebih besar daripada 1/2.",
+   "a": false,
+   "xe": "1/3 ≈ 0.333 and 1/2 = 0.5, so 1/3 is smaller.",
+   "xm": "1/3 ≈ 0.333 dan 1/2 = 0.5, jadi 1/3 lebih kecil."
+  },
+  {
+   "k": "mat-081",
+   "t": "TF",
+   "d": "N",
+   "en": "A square is a special kind of rectangle.",
+   "ms": "Segi empat sama ialah sejenis segi empat tepat yang istimewa.",
+   "a": true,
+   "xe": "A square has four right angles like every rectangle, with all sides equal.",
+   "xm": "Segi empat sama mempunyai empat sudut tegak seperti segi empat tepat, dengan semua sisi sama panjang."
+  },
+  {
+   "k": "mat-082",
+   "t": "TF",
+   "d": "N",
+   "en": "Every even number greater than 2 is prime.",
+   "ms": "Setiap nombor genap lebih besar daripada 2 ialah nombor perdana.",
+   "a": false,
+   "xe": "Every even number greater than 2 is divisible by 2, so none of them is prime.",
+   "xm": "Setiap nombor genap lebih besar daripada 2 boleh dibahagi dengan 2, jadi tiada satu pun nombor perdana."
+  },
+  {
+   "k": "mat-083",
+   "t": "TF",
+   "d": "E",
+   "en": "25% of 200 is 50.",
+   "ms": "25% daripada 200 ialah 50.",
+   "a": true,
+   "xe": "25% of 200 = 200 ÷ 4 = 50.",
+   "xm": "25% daripada 200 = 200 ÷ 4 = 50."
+  },
+  {
+   "k": "mat-084",
+   "t": "TF",
+   "d": "N",
+   "en": "The number 1 is a prime number.",
+   "ms": "Nombor 1 ialah nombor perdana.",
+   "a": false,
+   "xe": "By definition a prime has exactly two different divisors; 1 has only one.",
+   "xm": "Mengikut takrif, nombor perdana mempunyai tepat dua pembahagi berbeza; 1 hanya ada satu."
+  },
+  {
+   "k": "mat-085",
+   "t": "TF",
+   "d": "E",
+   "en": "Zero multiplied by any number is zero.",
+   "ms": "Sifar didarab dengan sebarang nombor ialah sifar.",
+   "a": true,
+   "xe": "Any number × 0 = 0.",
+   "xm": "Sebarang nombor × 0 = 0."
+  },
+  {
+   "k": "mat-086",
+   "t": "TF",
+   "d": "H",
+   "en": "111 is divisible by 3.",
+   "ms": "111 boleh dibahagi dengan 3.",
+   "a": true,
+   "xe": "111 ÷ 3 = 37. Its digits add up to 3, which is divisible by 3.",
+   "xm": "111 ÷ 3 = 37. Hasil tambah digitnya ialah 3, yang boleh dibahagi dengan 3."
+  },
+  {
+   "k": "mat-087",
+   "t": "TF",
+   "d": "E",
+   "en": "A circle has 360 degrees.",
+   "ms": "Satu bulatan mempunyai 360 darjah.",
+   "a": true,
+   "xe": "A full turn is 360°.",
+   "xm": "Satu pusingan penuh ialah 360°."
+  },
+  {
+   "k": "mat-088",
+   "t": "TF",
+   "d": "N",
+   "en": "(-3) × (-4) = -12",
+   "ms": "(-3) × (-4) = -12",
+   "a": false,
+   "xe": "A negative times a negative is positive: (-3) × (-4) = 12.",
+   "xm": "Negatif darab negatif menghasilkan positif: (-3) × (-4) = 12."
+  },
+  {
+   "k": "mat-089",
+   "t": "TF",
+   "d": "N",
+   "en": "2 to the power of 5 is 32.",
+   "ms": "2 kuasa 5 ialah 32.",
+   "a": true,
+   "xe": "2 × 2 × 2 × 2 × 2 = 32.",
+   "xm": "2 × 2 × 2 × 2 × 2 = 32."
+  }
+ ]
+}
