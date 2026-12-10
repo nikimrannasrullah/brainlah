@@ -1118,6 +1118,3676 @@
 "a": 0,
 "xe": "0 °C.",
 "xm": "0 °C."
+},
+{
+"k": "sn-052",
+"t": "MC",
+"d": "E",
+"en": "What do we call animals that eat only plants?",
+"ms": "Apakah panggilan haiwan yang hanya makan tumbuhan?",
+"o": [
+[
+"Omnivores",
+"Omnivor"
+],
+[
+"Insectivores",
+"Insektivor"
+],
+[
+"Herbivores",
+"Herbivor"
+],
+[
+"Carnivores",
+"Karnivor"
+]
+],
+"a": 2,
+"xe": "Herbivores eat plants.",
+"xm": "Herbivor makan tumbuhan."
+},
+{
+"k": "sn-053",
+"t": "MC",
+"d": "E",
+"en": "What do we call animals that eat only meat?",
+"ms": "Apakah panggilan haiwan yang hanya makan daging?",
+"o": [
+[
+"Herbivores",
+"Herbivor"
+],
+[
+"Omnivores",
+"Omnivor"
+],
+[
+"Decomposers",
+"Pengurai"
+],
+[
+"Carnivores",
+"Karnivor"
+]
+],
+"a": 3,
+"xe": "Carnivores eat meat.",
+"xm": "Karnivor makan daging."
+},
+{
+"k": "sn-054",
+"t": "MC",
+"d": "E",
+"en": "What does a caterpillar turn into?",
+"ms": "Ulat beluncas bertukar menjadi apa?",
+"o": [
+[
+"Beetle",
+"Kumbang"
+],
+[
+"Butterfly or moth",
+"Rama-rama atau kupu-kupu"
+],
+[
+"Bee",
+"Lebah"
+],
+[
+"Spider",
+"Labah-labah"
+]
+],
+"a": 1,
+"xe": "Through metamorphosis.",
+"xm": "Melalui metamorfosis."
+},
+{
+"k": "sn-055",
+"t": "MC",
+"d": "E",
+"en": "What does a tadpole grow into?",
+"ms": "Berudu membesar menjadi apa?",
+"o": [
+[
+"Frog",
+"Katak"
+],
+[
+"Fish",
+"Ikan"
+],
+[
+"Lizard",
+"Cicak"
+],
+[
+"Snake",
+"Ular"
+]
+],
+"a": 0,
+"xe": "Tadpoles become frogs.",
+"xm": "Berudu menjadi katak."
+},
+{
+"k": "sn-056",
+"t": "MC",
+"d": "E",
+"en": "What is the main source of light and heat for Earth?",
+"ms": "Apakah sumber utama cahaya dan haba bagi Bumi?",
+"o": [
+[
+"The Sun",
+"Matahari"
+],
+[
+"The Moon",
+"Bulan"
+],
+[
+"Volcanoes",
+"Gunung berapi"
+],
+[
+"Stars",
+"Bintang lain"
+]
+],
+"a": 0,
+"xe": "The Sun.",
+"xm": "Matahari."
+},
+{
+"k": "sn-057",
+"t": "MC",
+"d": "E",
+"en": "Which part of a plant absorbs water from the soil?",
+"ms": "Bahagian tumbuhan manakah menyerap air dari tanah?",
+"o": [
+[
+"Fruit",
+"Buah"
+],
+[
+"Roots",
+"Akar"
+],
+[
+"Leaves",
+"Daun"
+],
+[
+"Flowers",
+"Bunga"
+]
+],
+"a": 1,
+"xe": "Roots.",
+"xm": "Akar."
+},
+{
+"k": "sn-058",
+"t": "MC",
+"d": "E",
+"en": "Which part of a plant makes food using sunlight?",
+"ms": "Bahagian tumbuhan manakah membuat makanan menggunakan cahaya matahari?",
+"o": [
+[
+"Stem",
+"Batang"
+],
+[
+"Seeds",
+"Biji"
+],
+[
+"Leaves",
+"Daun"
+],
+[
+"Roots",
+"Akar"
+]
+],
+"a": 2,
+"xe": "Leaves contain chlorophyll.",
+"xm": "Daun mengandungi klorofil."
+},
+{
+"k": "sn-059",
+"t": "MC",
+"d": "E",
+"en": "What is the force that pulls things down to Earth?",
+"ms": "Apakah daya yang menarik benda ke Bumi?",
+"o": [
+[
+"Friction",
+"Geseran"
+],
+[
+"Wind",
+"Angin"
+],
+[
+"Gravity",
+"Graviti"
+],
+[
+"Magnetism",
+"Kemagnetan"
+]
+],
+"a": 2,
+"xe": "Gravity.",
+"xm": "Graviti."
+},
+{
+"k": "sn-060",
+"t": "MC",
+"d": "E",
+"en": "What is H₂O better known as?",
+"ms": "H₂O lebih dikenali sebagai apa?",
+"o": [
+[
+"Sugar",
+"Gula"
+],
+[
+"Water",
+"Air"
+],
+[
+"Salt",
+"Garam"
+],
+[
+"Oxygen",
+"Oksigen"
+]
+],
+"a": 1,
+"xe": "Two hydrogen atoms and one oxygen.",
+"xm": "Dua atom hidrogen dan satu oksigen."
+},
+{
+"k": "sn-061",
+"t": "MC",
+"d": "E",
+"en": "Which organ do we use to think?",
+"ms": "Organ manakah kita gunakan untuk berfikir?",
+"o": [
+[
+"Heart",
+"Jantung"
+],
+[
+"Lungs",
+"Paru-paru"
+],
+[
+"Stomach",
+"Perut"
+],
+[
+"Brain",
+"Otak"
+]
+],
+"a": 3,
+"xe": "The brain.",
+"xm": "Otak."
+},
+{
+"k": "sn-062",
+"t": "MC",
+"d": "E",
+"en": "Which organ do we use to breathe?",
+"ms": "Organ manakah kita gunakan untuk bernafas?",
+"o": [
+[
+"Lungs",
+"Paru-paru"
+],
+[
+"Heart",
+"Jantung"
+],
+[
+"Liver",
+"Hati"
+],
+[
+"Kidneys",
+"Buah pinggang"
+]
+],
+"a": 0,
+"xe": "The lungs.",
+"xm": "Paru-paru."
+},
+{
+"k": "sn-063",
+"t": "MC",
+"d": "E",
+"en": "What is the closest natural object in space to Earth?",
+"ms": "Apakah objek semula jadi di angkasa paling dekat dengan Bumi?",
+"o": [
+[
+"Mars",
+"Marikh"
+],
+[
+"The Sun",
+"Matahari"
+],
+[
+"Venus",
+"Zuhrah"
+],
+[
+"The Moon",
+"Bulan"
+]
+],
+"a": 3,
+"xe": "The Moon.",
+"xm": "Bulan."
+},
+{
+"k": "sn-064",
+"t": "MC",
+"d": "E",
+"en": "What are the three states of matter?",
+"ms": "Apakah tiga keadaan jirim?",
+"o": [
+[
+"Solid, liquid, gas",
+"Pepejal, cecair, gas"
+],
+[
+"Hot, warm, cold",
+"Panas, suam, sejuk"
+],
+[
+"Big, medium, small",
+"Besar, sederhana, kecil"
+],
+[
+"Rock, water, air",
+"Batu, air, udara"
+]
+],
+"a": 0,
+"xe": "Solid, liquid and gas.",
+"xm": "Pepejal, cecair dan gas."
+},
+{
+"k": "sn-065",
+"t": "MC",
+"d": "E",
+"en": "What happens to ice when it is heated?",
+"ms": "Apakah yang berlaku kepada ais apabila dipanaskan?",
+"o": [
+[
+"It freezes",
+"Ia membeku"
+],
+[
+"It grows",
+"Ia membesar"
+],
+[
+"It burns",
+"Ia terbakar"
+],
+[
+"It melts",
+"Ia mencair"
+]
+],
+"a": 3,
+"xe": "Ice melts into water.",
+"xm": "Ais mencair menjadi air."
+},
+{
+"k": "sn-066",
+"t": "MC",
+"d": "E",
+"en": "Which tool do scientists use to see very small things?",
+"ms": "Alat manakah digunakan saintis untuk melihat benda yang sangat kecil?",
+"o": [
+[
+"Microscope",
+"Mikroskop"
+],
+[
+"Telescope",
+"Teleskop"
+],
+[
+"Thermometer",
+"Termometer"
+],
+[
+"Compass",
+"Kompas"
+]
+],
+"a": 0,
+"xe": "A microscope.",
+"xm": "Mikroskop."
+},
+{
+"k": "sn-067",
+"t": "MC",
+"d": "E",
+"en": "Which tool is used to look at stars and planets?",
+"ms": "Alat manakah digunakan untuk melihat bintang dan planet?",
+"o": [
+[
+"Barometer",
+"Barometer"
+],
+[
+"Ruler",
+"Pembaris"
+],
+[
+"Telescope",
+"Teleskop"
+],
+[
+"Microscope",
+"Mikroskop"
+]
+],
+"a": 2,
+"xe": "A telescope.",
+"xm": "Teleskop."
+},
+{
+"k": "sn-068",
+"t": "MC",
+"d": "E",
+"en": "Which tool measures temperature?",
+"ms": "Alat manakah mengukur suhu?",
+"o": [
+[
+"Thermometer",
+"Termometer"
+],
+[
+"Ruler",
+"Pembaris"
+],
+[
+"Scale",
+"Penimbang"
+],
+[
+"Clock",
+"Jam"
+]
+],
+"a": 0,
+"xe": "A thermometer.",
+"xm": "Termometer."
+},
+{
+"k": "sn-069",
+"t": "MC",
+"d": "E",
+"en": "What do magnets attract?",
+"ms": "Apakah yang ditarik oleh magnet?",
+"o": [
+[
+"Plastic",
+"Plastik"
+],
+[
+"Glass",
+"Kaca"
+],
+[
+"Iron",
+"Besi"
+],
+[
+"Wood",
+"Kayu"
+]
+],
+"a": 2,
+"xe": "Iron and some other metals.",
+"xm": "Besi dan beberapa logam lain."
+},
+{
+"k": "sn-070",
+"t": "MC",
+"d": "E",
+"en": "Which natural event shakes the ground?",
+"ms": "Fenomena semula jadi manakah menggegarkan tanah?",
+"o": [
+[
+"Eclipse",
+"Gerhana"
+],
+[
+"Earthquake",
+"Gempa bumi"
+],
+[
+"Rainbow",
+"Pelangi"
+],
+[
+"Tide",
+"Air pasang"
+]
+],
+"a": 1,
+"xe": "An earthquake.",
+"xm": "Gempa bumi."
+},
+{
+"k": "sn-071",
+"t": "MC",
+"d": "E",
+"en": "Which mountain erupts with lava?",
+"ms": "Gunung manakah memuntahkan lava?",
+"o": [
+[
+"Plateau",
+"Dataran tinggi"
+],
+[
+"Glacier",
+"Glasier"
+],
+[
+"Volcano",
+"Gunung berapi"
+],
+[
+"Hill",
+"Bukit"
+]
+],
+"a": 2,
+"xe": "A volcano.",
+"xm": "Gunung berapi."
+},
+{
+"k": "sn-072",
+"t": "MC",
+"d": "E",
+"en": "What is the name of frozen water falling from clouds in flakes?",
+"ms": "Apakah nama air beku yang jatuh dari awan dalam bentuk kepingan?",
+"o": [
+[
+"Snow",
+"Salji"
+],
+[
+"Rain",
+"Hujan"
+],
+[
+"Fog",
+"Kabus"
+],
+[
+"Dew",
+"Embun"
+]
+],
+"a": 0,
+"xe": "Snow.",
+"xm": "Salji."
+},
+{
+"k": "sn-073",
+"t": "MC",
+"d": "E",
+"en": "What is the colour of chlorophyll?",
+"ms": "Apakah warna klorofil?",
+"o": [
+[
+"Green",
+"Hijau"
+],
+[
+"Red",
+"Merah"
+],
+[
+"Yellow",
+"Kuning"
+],
+[
+"Blue",
+"Biru"
+]
+],
+"a": 0,
+"xe": "Chlorophyll is green.",
+"xm": "Klorofil berwarna hijau."
+},
+{
+"k": "sn-074",
+"t": "TF",
+"d": "E",
+"en": "Plants need sunlight to grow.",
+"ms": "Tumbuhan memerlukan cahaya matahari untuk membesar.",
+"a": true,
+"xe": "For photosynthesis.",
+"xm": "Untuk fotosintesis."
+},
+{
+"k": "sn-075",
+"t": "TF",
+"d": "E",
+"en": "The Earth goes around the Sun.",
+"ms": "Bumi mengelilingi Matahari.",
+"a": true,
+"xe": "Once a year.",
+"xm": "Sekali setahun."
+},
+{
+"k": "sn-076",
+"t": "TF",
+"d": "E",
+"en": "Fish breathe with lungs.",
+"ms": "Ikan bernafas dengan paru-paru.",
+"a": false,
+"xe": "Most fish breathe with gills.",
+"xm": "Kebanyakan ikan bernafas dengan insang."
+},
+{
+"k": "sn-077",
+"t": "TF",
+"d": "E",
+"en": "A spider is an insect.",
+"ms": "Labah-labah ialah serangga.",
+"a": false,
+"xe": "Spiders are arachnids with eight legs.",
+"xm": "Labah-labah ialah araknid berkaki lapan."
+},
+{
+"k": "sn-078",
+"t": "TF",
+"d": "E",
+"en": "Bats are mammals.",
+"ms": "Kelawar ialah mamalia.",
+"a": true,
+"xe": "The only mammals that truly fly.",
+"xm": "Satu-satunya mamalia yang benar-benar terbang."
+},
+{
+"k": "sn-079",
+"t": "TF",
+"d": "E",
+"en": "The Sun rises in the east.",
+"ms": "Matahari terbit di timur.",
+"a": true,
+"xe": "Because Earth spins eastward.",
+"xm": "Kerana Bumi berputar ke timur."
+},
+{
+"k": "sn-080",
+"t": "TF",
+"d": "E",
+"en": "Metal conducts electricity well.",
+"ms": "Logam mengalirkan elektrik dengan baik.",
+"a": true,
+"xe": "Copper is used in wires.",
+"xm": "Kuprum digunakan dalam wayar."
+},
+{
+"k": "sn-081",
+"t": "TX",
+"d": "E",
+"en": "What is the name of our planet?",
+"ms": "Apakah nama planet kita?",
+"a": "Earth",
+"am": [
+"Bumi"
+],
+"xe": "Earth.",
+"xm": "Bumi."
+},
+{
+"k": "sn-082",
+"t": "TX",
+"d": "E",
+"en": "What gas do we breathe out?",
+"ms": "Gas apakah yang kita hembus keluar?",
+"a": "Carbon dioxide",
+"ae": [
+"CO2"
+],
+"am": [
+"Karbon dioksida",
+"CO2"
+],
+"xe": "Carbon dioxide.",
+"xm": "Karbon dioksida."
+},
+{
+"k": "sn-083",
+"t": "NUM",
+"d": "E",
+"en": "How many hours does Earth take to spin once?",
+"ms": "Berapa jam Bumi mengambil masa untuk berputar sekali?",
+"a": 24,
+"xe": "About 24 hours.",
+"xm": "Kira-kira 24 jam."
+},
+{
+"k": "sn-084",
+"t": "NUM",
+"d": "E",
+"en": "How many days does Earth take to orbit the Sun, roughly?",
+"ms": "Berapa hari Bumi mengelilingi Matahari, anggaran?",
+"tol": 1,
+"a": 365,
+"xe": "About 365.25 days.",
+"xm": "Kira-kira 365.25 hari."
+},
+{
+"k": "sn-085",
+"t": "MC",
+"d": "N",
+"en": "What is the chemical symbol for silver?",
+"ms": "Apakah simbol kimia bagi perak?",
+"o": [
+[
+"Sv",
+"Sv"
+],
+[
+"Au",
+"Au"
+],
+[
+"Ag",
+"Ag"
+],
+[
+"Si",
+"Si"
+]
+],
+"a": 2,
+"xe": "Ag, from Latin 'argentum'.",
+"xm": "Ag, daripada Latin 'argentum'."
+},
+{
+"k": "sn-086",
+"t": "MC",
+"d": "N",
+"en": "What is the chemical symbol for copper?",
+"ms": "Apakah simbol kimia bagi kuprum?",
+"o": [
+[
+"Cp",
+"Cp"
+],
+[
+"C",
+"C"
+],
+[
+"Cu",
+"Cu"
+],
+[
+"Co",
+"Co"
+]
+],
+"a": 2,
+"xe": "Cu, from Latin 'cuprum'.",
+"xm": "Cu, daripada Latin 'cuprum'."
+},
+{
+"k": "sn-087",
+"t": "MC",
+"d": "N",
+"en": "What type of energy is stored in food?",
+"ms": "Jenis tenaga apakah disimpan dalam makanan?",
+"o": [
+[
+"Light energy",
+"Tenaga cahaya"
+],
+[
+"Chemical energy",
+"Tenaga kimia"
+],
+[
+"Nuclear energy",
+"Tenaga nuklear"
+],
+[
+"Sound energy",
+"Tenaga bunyi"
+]
+],
+"a": 1,
+"xe": "Chemical energy.",
+"xm": "Tenaga kimia."
+},
+{
+"k": "sn-088",
+"t": "MC",
+"d": "N",
+"en": "What is the boiling point of water in Kelvin, approximately?",
+"ms": "Berapakah takat didih air dalam Kelvin, anggaran?",
+"o": [
+[
+"273 K",
+"273 K"
+],
+[
+"100 K",
+"100 K"
+],
+[
+"212 K",
+"212 K"
+],
+[
+"373 K",
+"373 K"
+]
+],
+"a": 3,
+"xe": "100 °C ≈ 373 K.",
+"xm": "100 °C ≈ 373 K."
+},
+{
+"k": "sn-089",
+"t": "MC",
+"d": "N",
+"en": "Which type of rock forms from layers of sediment?",
+"ms": "Jenis batuan manakah terbentuk daripada lapisan sedimen?",
+"o": [
+[
+"Sedimentary",
+"Enapan"
+],
+[
+"Igneous",
+"Igneus"
+],
+[
+"Metamorphic",
+"Metamorfik"
+],
+[
+"Volcanic",
+"Gunung berapi"
+]
+],
+"a": 0,
+"xe": "Sedimentary rock.",
+"xm": "Batuan enapan."
+},
+{
+"k": "sn-090",
+"t": "MC",
+"d": "N",
+"en": "Which blood cells carry oxygen?",
+"ms": "Sel darah manakah membawa oksigen?",
+"o": [
+[
+"White blood cells",
+"Sel darah putih"
+],
+[
+"Platelets",
+"Platelet"
+],
+[
+"Plasma",
+"Plasma"
+],
+[
+"Red blood cells",
+"Sel darah merah"
+]
+],
+"a": 3,
+"xe": "Using haemoglobin.",
+"xm": "Menggunakan hemoglobin."
+},
+{
+"k": "sn-091",
+"t": "MC",
+"d": "N",
+"en": "Which blood component helps blood clot?",
+"ms": "Komponen darah manakah membantu darah membeku?",
+"o": [
+[
+"White cells",
+"Sel putih"
+],
+[
+"Plasma",
+"Plasma"
+],
+[
+"Platelets",
+"Platelet"
+],
+[
+"Red cells",
+"Sel merah"
+]
+],
+"a": 2,
+"xe": "Platelets.",
+"xm": "Platelet."
+},
+{
+"k": "sn-092",
+"t": "MC",
+"d": "N",
+"en": "Which planet is famous for its Great Red Spot storm?",
+"ms": "Planet manakah terkenal dengan ribut Bintik Merah Besar?",
+"o": [
+[
+"Jupiter",
+"Musytari"
+],
+[
+"Mars",
+"Marikh"
+],
+[
+"Saturn",
+"Zuhal"
+],
+[
+"Neptune",
+"Neptun"
+]
+],
+"a": 0,
+"xe": "Jupiter.",
+"xm": "Musytari."
+},
+{
+"k": "sn-093",
+"t": "MC",
+"d": "N",
+"en": "What do you call a scientist who studies rocks?",
+"ms": "Apakah panggilan saintis yang mengkaji batu?",
+"o": [
+[
+"Biologist",
+"Ahli biologi"
+],
+[
+"Astronomer",
+"Ahli astronomi"
+],
+[
+"Chemist",
+"Ahli kimia"
+],
+[
+"Geologist",
+"Ahli geologi"
+]
+],
+"a": 3,
+"xe": "A geologist.",
+"xm": "Ahli geologi."
+},
+{
+"k": "sn-094",
+"t": "MC",
+"d": "N",
+"en": "What do you call a scientist who studies stars and planets?",
+"ms": "Apakah panggilan saintis yang mengkaji bintang dan planet?",
+"o": [
+[
+"Astrologer",
+"Ahli nujum"
+],
+[
+"Geologist",
+"Ahli geologi"
+],
+[
+"Zoologist",
+"Ahli zoologi"
+],
+[
+"Astronomer",
+"Ahli astronomi"
+]
+],
+"a": 3,
+"xe": "An astronomer.",
+"xm": "Ahli astronomi."
+},
+{
+"k": "sn-095",
+"t": "MC",
+"d": "N",
+"en": "What is the process of a liquid turning into gas called?",
+"ms": "Apakah nama proses cecair menjadi gas?",
+"o": [
+[
+"Melting",
+"Peleburan"
+],
+[
+"Evaporation",
+"Penyejatan"
+],
+[
+"Condensation",
+"Kondensasi"
+],
+[
+"Freezing",
+"Pembekuan"
+]
+],
+"a": 1,
+"xe": "Evaporation.",
+"xm": "Penyejatan."
+},
+{
+"k": "sn-096",
+"t": "MC",
+"d": "N",
+"en": "What is the process of gas turning into liquid called?",
+"ms": "Apakah nama proses gas menjadi cecair?",
+"o": [
+[
+"Sublimation",
+"Pemejalwapan"
+],
+[
+"Melting",
+"Peleburan"
+],
+[
+"Condensation",
+"Kondensasi"
+],
+[
+"Evaporation",
+"Penyejatan"
+]
+],
+"a": 2,
+"xe": "Condensation.",
+"xm": "Kondensasi."
+},
+{
+"k": "sn-097",
+"t": "MC",
+"d": "N",
+"en": "Which planet is the coldest on average?",
+"ms": "Planet manakah paling sejuk secara purata?",
+"o": [
+[
+"Uranus",
+"Uranus"
+],
+[
+"Neptune",
+"Neptun"
+],
+[
+"Mars",
+"Marikh"
+],
+[
+"Saturn",
+"Zuhal"
+]
+],
+"a": 0,
+"xe": "Uranus has the coldest recorded atmosphere.",
+"xm": "Uranus mempunyai atmosfera paling sejuk yang direkodkan."
+},
+{
+"k": "sn-098",
+"t": "MC",
+"d": "N",
+"en": "What is the study of living things called?",
+"ms": "Apakah nama kajian tentang benda hidup?",
+"o": [
+[
+"Astronomy",
+"Astronomi"
+],
+[
+"Biology",
+"Biologi"
+],
+[
+"Geology",
+"Geologi"
+],
+[
+"Physics",
+"Fizik"
+]
+],
+"a": 1,
+"xe": "Biology.",
+"xm": "Biologi."
+},
+{
+"k": "sn-099",
+"t": "TF",
+"d": "N",
+"en": "Electrons have a negative charge.",
+"ms": "Elektron bercas negatif.",
+"a": true,
+"xe": "Protons are positive.",
+"xm": "Proton bercas positif."
+},
+{
+"k": "sn-100",
+"t": "TF",
+"d": "N",
+"en": "Mars has the tallest volcano in the Solar System.",
+"ms": "Marikh mempunyai gunung berapi tertinggi dalam Sistem Suria.",
+"a": true,
+"xe": "Olympus Mons, about 22 km high.",
+"xm": "Olympus Mons, kira-kira 22 km tinggi."
+},
+{
+"k": "sn-101",
+"t": "TX",
+"d": "N",
+"en": "What is the chemical symbol for oxygen?",
+"ms": "Apakah simbol kimia bagi oksigen?",
+"a": "O",
+"am": [
+"O"
+],
+"xe": "O.",
+"xm": "O."
+},
+{
+"k": "sn-102",
+"t": "MC",
+"d": "H",
+"en": "What is the chemical formula for table salt?",
+"ms": "Apakah formula kimia bagi garam meja?",
+"o": [
+[
+"KCl",
+"KCl"
+],
+[
+"NaOH",
+"NaOH"
+],
+[
+"CaCO₃",
+"CaCO₃"
+],
+[
+"NaCl",
+"NaCl"
+]
+],
+"a": 3,
+"xe": "Sodium chloride.",
+"xm": "Natrium klorida."
+},
+{
+"k": "sn-103",
+"t": "MC",
+"d": "H",
+"en": "What is the chemical formula for carbon dioxide?",
+"ms": "Apakah formula kimia bagi karbon dioksida?",
+"o": [
+[
+"O₂C₂",
+"O₂C₂"
+],
+[
+"CO₂",
+"CO₂"
+],
+[
+"CO",
+"CO"
+],
+[
+"C₂O",
+"C₂O"
+]
+],
+"a": 1,
+"xe": "One carbon, two oxygen.",
+"xm": "Satu karbon, dua oksigen."
+},
+{
+"k": "sn-104",
+"t": "MC",
+"d": "H",
+"en": "Which particle in an atom has no charge?",
+"ms": "Zarah manakah dalam atom tidak bercas?",
+"o": [
+[
+"Electron",
+"Elektron"
+],
+[
+"Ion",
+"Ion"
+],
+[
+"Neutron",
+"Neutron"
+],
+[
+"Proton",
+"Proton"
+]
+],
+"a": 2,
+"xe": "The neutron.",
+"xm": "Neutron."
+},
+{
+"k": "sn-105",
+"t": "MC",
+"d": "H",
+"en": "Who developed the periodic table in 1869?",
+"ms": "Siapakah membangunkan jadual berkala pada 1869?",
+"o": [
+[
+"Marie Curie",
+"Marie Curie"
+],
+[
+"Niels Bohr",
+"Niels Bohr"
+],
+[
+"Dmitri Mendeleev",
+"Dmitri Mendeleev"
+],
+[
+"John Dalton",
+"John Dalton"
+]
+],
+"a": 2,
+"xe": "Mendeleev.",
+"xm": "Mendeleev."
+},
+{
+"k": "sn-106",
+"t": "MC",
+"d": "H",
+"en": "What is the most abundant element in Earth's crust?",
+"ms": "Apakah unsur paling banyak dalam kerak Bumi?",
+"o": [
+[
+"Oxygen",
+"Oksigen"
+],
+[
+"Silicon",
+"Silikon"
+],
+[
+"Iron",
+"Besi"
+],
+[
+"Aluminium",
+"Aluminium"
+]
+],
+"a": 0,
+"xe": "About 46% by mass.",
+"xm": "Kira-kira 46% mengikut jisim."
+},
+{
+"k": "sn-107",
+"t": "MC",
+"d": "H",
+"en": "What is the most abundant element in the universe?",
+"ms": "Apakah unsur paling banyak di alam semesta?",
+"o": [
+[
+"Helium",
+"Helium"
+],
+[
+"Oxygen",
+"Oksigen"
+],
+[
+"Carbon",
+"Karbon"
+],
+[
+"Hydrogen",
+"Hidrogen"
+]
+],
+"a": 3,
+"xe": "Hydrogen.",
+"xm": "Hidrogen."
+},
+{
+"k": "sn-108",
+"t": "MC",
+"d": "H",
+"en": "Which gas gives balloons lift and makes voices squeaky?",
+"ms": "Gas manakah memberi daya angkat belon dan menjadikan suara nyaring?",
+"o": [
+[
+"Helium",
+"Helium"
+],
+[
+"Hydrogen",
+"Hidrogen"
+],
+[
+"Neon",
+"Neon"
+],
+[
+"Argon",
+"Argon"
+]
+],
+"a": 0,
+"xe": "Helium.",
+"xm": "Helium."
+},
+{
+"k": "sn-109",
+"t": "MC",
+"d": "H",
+"en": "Which noble gas glows red-orange in signs?",
+"ms": "Gas adi manakah bercahaya merah-oren dalam papan tanda?",
+"o": [
+[
+"Neon",
+"Neon"
+],
+[
+"Argon",
+"Argon"
+],
+[
+"Krypton",
+"Krypton"
+],
+[
+"Xenon",
+"Xenon"
+]
+],
+"a": 0,
+"xe": "Neon.",
+"xm": "Neon."
+},
+{
+"k": "sn-110",
+"t": "MC",
+"d": "H",
+"en": "What is the unit of electrical current?",
+"ms": "Apakah unit arus elektrik?",
+"o": [
+[
+"Ampere",
+"Ampere"
+],
+[
+"Volt",
+"Volt"
+],
+[
+"Watt",
+"Watt"
+],
+[
+"Ohm",
+"Ohm"
+]
+],
+"a": 0,
+"xe": "The ampere (A).",
+"xm": "Ampere (A)."
+},
+{
+"k": "sn-111",
+"t": "MC",
+"d": "H",
+"en": "What is the unit of power?",
+"ms": "Apakah unit kuasa?",
+"o": [
+[
+"Watt",
+"Watt"
+],
+[
+"Joule",
+"Joule"
+],
+[
+"Newton",
+"Newton"
+],
+[
+"Volt",
+"Volt"
+]
+],
+"a": 0,
+"xe": "The watt (W).",
+"xm": "Watt (W)."
+},
+{
+"k": "sn-112",
+"t": "MC",
+"d": "H",
+"en": "What is the unit of energy?",
+"ms": "Apakah unit tenaga?",
+"o": [
+[
+"Pascal",
+"Pascal"
+],
+[
+"Joule",
+"Joule"
+],
+[
+"Watt",
+"Watt"
+],
+[
+"Newton",
+"Newton"
+]
+],
+"a": 1,
+"xe": "The joule (J).",
+"xm": "Joule (J)."
+},
+{
+"k": "sn-113",
+"t": "MC",
+"d": "H",
+"en": "What is the unit of frequency?",
+"ms": "Apakah unit frekuensi?",
+"o": [
+[
+"Hertz",
+"Hertz"
+],
+[
+"Decibel",
+"Desibel"
+],
+[
+"Watt",
+"Watt"
+],
+[
+"Tesla",
+"Tesla"
+]
+],
+"a": 0,
+"xe": "Hertz (Hz).",
+"xm": "Hertz (Hz)."
+},
+{
+"k": "sn-114",
+"t": "MC",
+"d": "H",
+"en": "What is the powerhouse molecule cells use for energy?",
+"ms": "Apakah molekul tenaga yang digunakan sel?",
+"o": [
+[
+"ATP",
+"ATP"
+],
+[
+"DNA",
+"DNA"
+],
+[
+"RNA",
+"RNA"
+],
+[
+"Glucose",
+"Glukosa"
+]
+],
+"a": 0,
+"xe": "Adenosine triphosphate.",
+"xm": "Adenosina trifosfat."
+},
+{
+"k": "sn-115",
+"t": "MC",
+"d": "H",
+"en": "What shape is the DNA molecule?",
+"ms": "Apakah bentuk molekul DNA?",
+"o": [
+[
+"Straight line",
+"Garis lurus"
+],
+[
+"Double helix",
+"Heliks ganda dua"
+],
+[
+"Single circle",
+"Bulatan tunggal"
+],
+[
+"Triangle",
+"Segi tiga"
+]
+],
+"a": 1,
+"xe": "A double helix.",
+"xm": "Heliks ganda dua."
+},
+{
+"k": "sn-116",
+"t": "MC",
+"d": "H",
+"en": "Who first described the double helix structure of DNA in 1953 with Francis Crick?",
+"ms": "Siapakah pertama menghuraikan struktur heliks ganda dua DNA pada 1953 bersama Francis Crick?",
+"o": [
+[
+"Louis Pasteur",
+"Louis Pasteur"
+],
+[
+"James Watson",
+"James Watson"
+],
+[
+"Gregor Mendel",
+"Gregor Mendel"
+],
+[
+"Charles Darwin",
+"Charles Darwin"
+]
+],
+"a": 1,
+"xe": "Watson and Crick, using Rosalind Franklin's data.",
+"xm": "Watson dan Crick, menggunakan data Rosalind Franklin."
+},
+{
+"k": "sn-117",
+"t": "MC",
+"d": "H",
+"en": "Who is called the father of genetics for his pea plant experiments?",
+"ms": "Siapakah digelar bapa genetik kerana eksperimen kacang pea?",
+"o": [
+[
+"Gregor Mendel",
+"Gregor Mendel"
+],
+[
+"Charles Darwin",
+"Charles Darwin"
+],
+[
+"James Watson",
+"James Watson"
+],
+[
+"Louis Pasteur",
+"Louis Pasteur"
+]
+],
+"a": 0,
+"xe": "Gregor Mendel.",
+"xm": "Gregor Mendel."
+},
+{
+"k": "sn-118",
+"t": "MC",
+"d": "H",
+"en": "Which scientist developed pasteurisation?",
+"ms": "Saintis manakah membangunkan pempasteuran?",
+"o": [
+[
+"Louis Pasteur",
+"Louis Pasteur"
+],
+[
+"Joseph Lister",
+"Joseph Lister"
+],
+[
+"Robert Koch",
+"Robert Koch"
+],
+[
+"Edward Jenner",
+"Edward Jenner"
+]
+],
+"a": 0,
+"xe": "Louis Pasteur.",
+"xm": "Louis Pasteur."
+},
+{
+"k": "sn-119",
+"t": "MC",
+"d": "H",
+"en": "Which planet has a day longer than its year?",
+"ms": "Planet manakah harinya lebih panjang daripada tahunnya?",
+"o": [
+[
+"Neptune",
+"Neptun"
+],
+[
+"Venus",
+"Zuhrah"
+],
+[
+"Mercury",
+"Utarid"
+],
+[
+"Mars",
+"Marikh"
+]
+],
+"a": 1,
+"xe": "Venus spins very slowly.",
+"xm": "Zuhrah berputar sangat perlahan."
+},
+{
+"k": "sn-120",
+"t": "MC",
+"d": "H",
+"en": "What is the name of the boundary around a black hole beyond which nothing escapes?",
+"ms": "Apakah nama sempadan di sekitar lubang hitam yang tiada apa dapat melepasinya?",
+"o": [
+[
+"Photon ring",
+"Gelang foton"
+],
+[
+"Accretion disc",
+"Cakera akresi"
+],
+[
+"Event horizon",
+"Ufuk peristiwa"
+],
+[
+"Singularity",
+"Singulariti"
+]
+],
+"a": 2,
+"xe": "The event horizon.",
+"xm": "Ufuk peristiwa."
+},
+{
+"k": "sn-121",
+"t": "MC",
+"d": "H",
+"en": "What is the largest moon in the Solar System?",
+"ms": "Apakah bulan terbesar dalam Sistem Suria?",
+"o": [
+[
+"Ganymede",
+"Ganymede"
+],
+[
+"Titan",
+"Titan"
+],
+[
+"Europa",
+"Europa"
+],
+[
+"Callisto",
+"Callisto"
+]
+],
+"a": 0,
+"xe": "Jupiter's Ganymede.",
+"xm": "Ganymede milik Musytari."
+},
+{
+"k": "sn-122",
+"t": "MC",
+"d": "H",
+"en": "Which moon of Saturn has a thick atmosphere?",
+"ms": "Bulan Zuhal manakah mempunyai atmosfera tebal?",
+"o": [
+[
+"Mimas",
+"Mimas"
+],
+[
+"Rhea",
+"Rhea"
+],
+[
+"Titan",
+"Titan"
+],
+[
+"Enceladus",
+"Enceladus"
+]
+],
+"a": 2,
+"xe": "Titan.",
+"xm": "Titan."
+},
+{
+"k": "sn-123",
+"t": "MC",
+"d": "H",
+"en": "What is the layer of the atmosphere that contains the ozone layer?",
+"ms": "Apakah lapisan atmosfera yang mengandungi lapisan ozon?",
+"o": [
+[
+"Troposphere",
+"Troposfera"
+],
+[
+"Mesosphere",
+"Mesosfera"
+],
+[
+"Thermosphere",
+"Termosfera"
+],
+[
+"Stratosphere",
+"Stratosfera"
+]
+],
+"a": 3,
+"xe": "The stratosphere.",
+"xm": "Stratosfera."
+},
+{
+"k": "sn-124",
+"t": "MC",
+"d": "H",
+"en": "Which layer of the atmosphere do we live in?",
+"ms": "Lapisan atmosfera manakah tempat kita tinggal?",
+"o": [
+[
+"Stratosphere",
+"Stratosfera"
+],
+[
+"Ionosphere",
+"Ionosfera"
+],
+[
+"Exosphere",
+"Eksosfera"
+],
+[
+"Troposphere",
+"Troposfera"
+]
+],
+"a": 3,
+"xe": "The troposphere.",
+"xm": "Troposfera."
+},
+{
+"k": "sn-125",
+"t": "MC",
+"d": "H",
+"en": "What is Earth's outermost solid layer called?",
+"ms": "Apakah nama lapisan pepejal paling luar Bumi?",
+"o": [
+[
+"Crust",
+"Kerak"
+],
+[
+"Mantle",
+"Mantel"
+],
+[
+"Outer core",
+"Teras luar"
+],
+[
+"Inner core",
+"Teras dalam"
+]
+],
+"a": 0,
+"xe": "The crust.",
+"xm": "Kerak."
+},
+{
+"k": "sn-126",
+"t": "MC",
+"d": "H",
+"en": "What scale measures earthquake magnitude, now mostly replaced by the moment magnitude scale?",
+"ms": "Skala manakah mengukur magnitud gempa bumi, kini kebanyakannya digantikan skala magnitud momen?",
+"o": [
+[
+"Beaufort scale",
+"Skala Beaufort"
+],
+[
+"Mohs scale",
+"Skala Mohs"
+],
+[
+"Kelvin scale",
+"Skala Kelvin"
+],
+[
+"Richter scale",
+"Skala Richter"
+]
+],
+"a": 3,
+"xe": "The Richter scale.",
+"xm": "Skala Richter."
+},
+{
+"k": "sn-127",
+"t": "MC",
+"d": "H",
+"en": "Which scale measures wind strength?",
+"ms": "Skala manakah mengukur kekuatan angin?",
+"o": [
+[
+"Beaufort scale",
+"Skala Beaufort"
+],
+[
+"Richter scale",
+"Skala Richter"
+],
+[
+"Mohs scale",
+"Skala Mohs"
+],
+[
+"pH scale",
+"Skala pH"
+]
+],
+"a": 0,
+"xe": "Beaufort 0–12.",
+"xm": "Beaufort 0–12."
+},
+{
+"k": "sn-128",
+"t": "MC",
+"d": "H",
+"en": "Which scale measures mineral hardness?",
+"ms": "Skala manakah mengukur kekerasan mineral?",
+"o": [
+[
+"Mohs scale",
+"Skala Mohs"
+],
+[
+"Richter scale",
+"Skala Richter"
+],
+[
+"Beaufort scale",
+"Skala Beaufort"
+],
+[
+"Scoville scale",
+"Skala Scoville"
+]
+],
+"a": 0,
+"xe": "Talc 1 to diamond 10.",
+"xm": "Talkum 1 hingga berlian 10."
+},
+{
+"k": "sn-129",
+"t": "MC",
+"d": "H",
+"en": "Which scale measures how spicy chillies are?",
+"ms": "Skala manakah mengukur kepedasan cili?",
+"o": [
+[
+"pH scale",
+"Skala pH"
+],
+[
+"Decibel scale",
+"Skala desibel"
+],
+[
+"Scoville scale",
+"Skala Scoville"
+],
+[
+"Mohs scale",
+"Skala Mohs"
+]
+],
+"a": 2,
+"xe": "Scoville heat units.",
+"xm": "Unit haba Scoville."
+},
+{
+"k": "sn-130",
+"t": "TF",
+"d": "H",
+"en": "Acids have a pH below 7.",
+"ms": "Asid mempunyai pH di bawah 7.",
+"a": true,
+"xe": "Bases are above 7.",
+"xm": "Bes di atas 7."
+},
+{
+"k": "sn-132",
+"t": "TF",
+"d": "H",
+"en": "Glass is a liquid that flows slowly at room temperature.",
+"ms": "Kaca ialah cecair yang mengalir perlahan pada suhu bilik.",
+"a": false,
+"xe": "Glass is an amorphous solid; old windows were just made unevenly.",
+"xm": "Kaca ialah pepejal amorfus; tingkap lama dibuat tidak sekata."
+},
+{
+"k": "sn-133",
+"t": "TF",
+"d": "H",
+"en": "Neutron stars are extremely dense.",
+"ms": "Bintang neutron sangat tumpat.",
+"a": true,
+"xe": "A teaspoon would weigh billions of tonnes.",
+"xm": "Satu sudu teh boleh seberat berbilion tan."
+},
+{
+"k": "sn-134",
+"t": "TX",
+"d": "H",
+"en": "What is the chemical symbol for helium?",
+"ms": "Apakah simbol kimia bagi helium?",
+"a": "He",
+"am": [
+"He"
+],
+"xe": "He.",
+"xm": "He."
+},
+{
+"k": "sn-135",
+"t": "NUM",
+"d": "H",
+"en": "What is the atomic number of oxygen?",
+"ms": "Apakah nombor atom oksigen?",
+"a": 8,
+"xe": "Eight protons.",
+"xm": "Lapan proton."
+},
+{
+"k": "sn-136",
+"t": "NUM",
+"d": "H",
+"en": "How many elements were on the periodic table as of 2025?",
+"ms": "Berapakah unsur dalam jadual berkala setakat 2025?",
+"a": 118,
+"xe": "118 confirmed elements.",
+"xm": "118 unsur disahkan."
+},
+{
+"k": "sn-137",
+"t": "NUM",
+"d": "H",
+"en": "How many chromosomes do humans normally have?",
+"ms": "Berapakah kromosom yang biasanya dimiliki manusia?",
+"a": 46,
+"xe": "23 pairs.",
+"xm": "23 pasang."
+},
+{
+"k": "sn-138",
+"t": "MC",
+"d": "X",
+"en": "What is the heaviest naturally occurring element in significant amounts?",
+"ms": "Apakah unsur semula jadi paling berat dalam jumlah ketara?",
+"o": [
+[
+"Gold",
+"Emas"
+],
+[
+"Plutonium",
+"Plutonium"
+],
+[
+"Uranium",
+"Uranium"
+],
+[
+"Lead",
+"Plumbum"
+]
+],
+"a": 2,
+"xe": "Uranium (atomic number 92).",
+"xm": "Uranium (nombor atom 92)."
+},
+{
+"k": "sn-139",
+"t": "MC",
+"d": "X",
+"en": "What is the chemical symbol for tin?",
+"ms": "Apakah simbol kimia bagi timah?",
+"o": [
+[
+"Ti",
+"Ti"
+],
+[
+"Tn",
+"Tn"
+],
+[
+"St",
+"St"
+],
+[
+"Sn",
+"Sn"
+]
+],
+"a": 3,
+"xe": "Sn, from Latin 'stannum'.",
+"xm": "Sn, daripada Latin 'stannum'."
+},
+{
+"k": "sn-140",
+"t": "MC",
+"d": "X",
+"en": "What is the chemical symbol for mercury?",
+"ms": "Apakah simbol kimia bagi merkuri?",
+"o": [
+[
+"Mc",
+"Mc"
+],
+[
+"Hg",
+"Hg"
+],
+[
+"Me",
+"Me"
+],
+[
+"Mr",
+"Mr"
+]
+],
+"a": 1,
+"xe": "Hg, from 'hydrargyrum'.",
+"xm": "Hg, daripada 'hydrargyrum'."
+},
+{
+"k": "sn-141",
+"t": "MC",
+"d": "X",
+"en": "What is the chemical symbol for tungsten?",
+"ms": "Apakah simbol kimia bagi tungsten?",
+"o": [
+[
+"Tu",
+"Tu"
+],
+[
+"Tg",
+"Tg"
+],
+[
+"Tn",
+"Tn"
+],
+[
+"W",
+"W"
+]
+],
+"a": 3,
+"xe": "W, from 'wolfram'.",
+"xm": "W, daripada 'wolfram'."
+},
+{
+"k": "sn-142",
+"t": "MC",
+"d": "X",
+"en": "Which element is named after the scientist Albert Einstein?",
+"ms": "Unsur manakah dinamakan sempena saintis Albert Einstein?",
+"o": [
+[
+"Fermium",
+"Fermium"
+],
+[
+"Nobelium",
+"Nobelium"
+],
+[
+"Einsteinium",
+"Einsteinium"
+],
+[
+"Curium",
+"Curium"
+]
+],
+"a": 2,
+"xe": "Einsteinium (Es, 99).",
+"xm": "Einsteinium (Es, 99)."
+},
+{
+"k": "sn-143",
+"t": "MC",
+"d": "X",
+"en": "Which element is named after Marie and Pierre Curie?",
+"ms": "Unsur manakah dinamakan sempena Marie dan Pierre Curie?",
+"o": [
+[
+"Radium",
+"Radium"
+],
+[
+"Francium",
+"Francium"
+],
+[
+"Curium",
+"Curium"
+],
+[
+"Polonium",
+"Polonium"
+]
+],
+"a": 2,
+"xe": "Curium (Cm, 96).",
+"xm": "Curium (Cm, 96)."
+},
+{
+"k": "sn-144",
+"t": "MC",
+"d": "X",
+"en": "Which element did Marie Curie name after her home country?",
+"ms": "Unsur manakah dinamakan Marie Curie sempena negara asalnya?",
+"o": [
+[
+"Polonium",
+"Polonium"
+],
+[
+"Radium",
+"Radium"
+],
+[
+"Francium",
+"Francium"
+],
+[
+"Germanium",
+"Germanium"
+]
+],
+"a": 0,
+"xe": "Polonium, after Poland.",
+"xm": "Polonium, sempena Poland."
+},
+{
+"k": "sn-145",
+"t": "MC",
+"d": "X",
+"en": "Which subatomic particle was discovered by J. J. Thomson in 1897?",
+"ms": "Zarah subatom manakah ditemui oleh J. J. Thomson pada 1897?",
+"o": [
+[
+"Neutron",
+"Neutron"
+],
+[
+"Photon",
+"Foton"
+],
+[
+"Electron",
+"Elektron"
+],
+[
+"Proton",
+"Proton"
+]
+],
+"a": 2,
+"xe": "The electron.",
+"xm": "Elektron."
+},
+{
+"k": "sn-146",
+"t": "MC",
+"d": "X",
+"en": "Who discovered the neutron in 1932?",
+"ms": "Siapakah menemui neutron pada 1932?",
+"o": [
+[
+"James Chadwick",
+"James Chadwick"
+],
+[
+"Ernest Rutherford",
+"Ernest Rutherford"
+],
+[
+"Niels Bohr",
+"Niels Bohr"
+],
+[
+"Enrico Fermi",
+"Enrico Fermi"
+]
+],
+"a": 0,
+"xe": "James Chadwick.",
+"xm": "James Chadwick."
+},
+{
+"k": "sn-147",
+"t": "MC",
+"d": "X",
+"en": "Which particle, predicted in 1964, was confirmed at CERN in 2012?",
+"ms": "Zarah manakah, diramal pada 1964, disahkan di CERN pada 2012?",
+"o": [
+[
+"Graviton",
+"Graviton"
+],
+[
+"Tachyon",
+"Tachyon"
+],
+[
+"Quark",
+"Quark"
+],
+[
+"Higgs boson",
+"Higgs boson"
+]
+],
+"a": 3,
+"xe": "The Higgs boson.",
+"xm": "Boson Higgs."
+},
+{
+"k": "sn-148",
+"t": "MC",
+"d": "X",
+"en": "What is absolute zero in degrees Celsius?",
+"ms": "Berapakah sifar mutlak dalam darjah Celsius?",
+"o": [
+[
+"−459.67 °C",
+"−459.67 °C"
+],
+[
+"0 °C",
+"0 °C"
+],
+[
+"−273.15 °C",
+"−273.15 °C"
+],
+[
+"−100 °C",
+"−100 °C"
+]
+],
+"a": 2,
+"xe": "0 K = −273.15 °C.",
+"xm": "0 K = −273.15 °C."
+},
+{
+"k": "sn-149",
+"t": "MC",
+"d": "X",
+"en": "Whose constant links a photon's energy to its frequency?",
+"ms": "Pemalar siapakah menghubungkan tenaga foton dengan frekuensinya?",
+"o": [
+[
+"Avogadro's number",
+"Nombor Avogadro"
+],
+[
+"Boltzmann's constant",
+"Pemalar Boltzmann"
+],
+[
+"Hubble's constant",
+"Pemalar Hubble"
+],
+[
+"Planck's constant",
+"Pemalar Planck"
+]
+],
+"a": 3,
+"xe": "E = hf.",
+"xm": "E = hf."
+},
+{
+"k": "sn-150",
+"t": "MC",
+"d": "X",
+"en": "What is Avogadro's number, approximately?",
+"ms": "Berapakah nombor Avogadro, anggaran?",
+"o": [
+[
+"1.6 × 10⁻¹⁹",
+"1.6 × 10⁻¹⁹"
+],
+[
+"6.022 × 10²³",
+"6.022 × 10²³"
+],
+[
+"3.0 × 10⁸",
+"3.0 × 10⁸"
+],
+[
+"9.81",
+"9.81"
+]
+],
+"a": 1,
+"xe": "Particles per mole.",
+"xm": "Zarah per mol."
+},
+{
+"k": "sn-151",
+"t": "MC",
+"d": "X",
+"en": "What is the approximate acceleration due to gravity on Earth?",
+"ms": "Berapakah anggaran pecutan graviti di Bumi?",
+"o": [
+[
+"3.0 m/s²",
+"3.0 m/s²"
+],
+[
+"15 m/s²",
+"15 m/s²"
+],
+[
+"1.6 m/s²",
+"1.6 m/s²"
+],
+[
+"9.8 m/s²",
+"9.8 m/s²"
+]
+],
+"a": 3,
+"xe": "About 9.81 m/s².",
+"xm": "Kira-kira 9.81 m/s²."
+},
+{
+"k": "sn-152",
+"t": "MC",
+"d": "X",
+"en": "Which law states that pressure and volume of a gas are inversely proportional at constant temperature?",
+"ms": "Hukum manakah menyatakan tekanan dan isi padu gas berkadar songsang pada suhu tetap?",
+"o": [
+[
+"Boyle's law",
+"Hukum Boyle"
+],
+[
+"Charles's law",
+"Hukum Charles"
+],
+[
+"Ohm's law",
+"Hukum Ohm"
+],
+[
+"Hooke's law",
+"Hukum Hooke"
+]
+],
+"a": 0,
+"xe": "Boyle's law.",
+"xm": "Hukum Boyle."
+},
+{
+"k": "sn-153",
+"t": "MC",
+"d": "X",
+"en": "Which law states V = IR?",
+"ms": "Hukum manakah menyatakan V = IR?",
+"o": [
+[
+"Boyle's law",
+"Hukum Boyle"
+],
+[
+"Newton's second law",
+"Hukum kedua Newton"
+],
+[
+"Coulomb's law",
+"Hukum Coulomb"
+],
+[
+"Ohm's law",
+"Hukum Ohm"
+]
+],
+"a": 3,
+"xe": "Ohm's law.",
+"xm": "Hukum Ohm."
+},
+{
+"k": "sn-154",
+"t": "MC",
+"d": "X",
+"en": "Which organelle carries out photosynthesis?",
+"ms": "Organel manakah menjalankan fotosintesis?",
+"o": [
+[
+"Mitochondrion",
+"Mitokondria"
+],
+[
+"Ribosome",
+"Ribosom"
+],
+[
+"Vacuole",
+"Vakuol"
+],
+[
+"Chloroplast",
+"Kloroplas"
+]
+],
+"a": 3,
+"xe": "The chloroplast.",
+"xm": "Kloroplas."
+},
+{
+"k": "sn-155",
+"t": "MC",
+"d": "X",
+"en": "Which organelle makes proteins?",
+"ms": "Organel manakah menghasilkan protein?",
+"o": [
+[
+"Lysosome",
+"Lisosom"
+],
+[
+"Golgi body",
+"Jasad Golgi"
+],
+[
+"Nucleus",
+"Nukleus"
+],
+[
+"Ribosome",
+"Ribosom"
+]
+],
+"a": 3,
+"xe": "Ribosomes.",
+"xm": "Ribosom."
+},
+{
+"k": "sn-156",
+"t": "MC",
+"d": "X",
+"en": "Which base pairs with adenine in DNA?",
+"ms": "Bes manakah berpasangan dengan adenina dalam DNA?",
+"o": [
+[
+"Cytosine",
+"Sitosina"
+],
+[
+"Uracil",
+"Urasil"
+],
+[
+"Thymine",
+"Timina"
+],
+[
+"Guanine",
+"Guanina"
+]
+],
+"a": 2,
+"xe": "A–T and G–C.",
+"xm": "A–T dan G–C."
+},
+{
+"k": "sn-157",
+"t": "MC",
+"d": "X",
+"en": "Which base replaces thymine in RNA?",
+"ms": "Bes manakah menggantikan timina dalam RNA?",
+"o": [
+[
+"Cytosine",
+"Sitosina"
+],
+[
+"Uracil",
+"Urasil"
+],
+[
+"Adenine",
+"Adenina"
+],
+[
+"Guanine",
+"Guanina"
+]
+],
+"a": 1,
+"xe": "Uracil.",
+"xm": "Urasil."
+},
+{
+"k": "sn-158",
+"t": "MC",
+"d": "X",
+"en": "Which gland is called the 'master gland'?",
+"ms": "Kelenjar manakah digelar 'kelenjar induk'?",
+"o": [
+[
+"Thyroid",
+"Tiroid"
+],
+[
+"Adrenal",
+"Adrenal"
+],
+[
+"Pancreas",
+"Pankreas"
+],
+[
+"Pituitary gland",
+"Kelenjar pituitari"
+]
+],
+"a": 3,
+"xe": "The pituitary.",
+"xm": "Pituitari."
+},
+{
+"k": "sn-159",
+"t": "MC",
+"d": "X",
+"en": "What is the name of the closest star system to the Sun?",
+"ms": "Apakah nama sistem bintang paling hampir dengan Matahari?",
+"o": [
+[
+"Vega",
+"Vega"
+],
+[
+"Alpha Centauri",
+"Alpha Centauri"
+],
+[
+"Sirius",
+"Sirius"
+],
+[
+"Betelgeuse",
+"Betelgeuse"
+]
+],
+"a": 1,
+"xe": "About 4.2–4.4 light-years away.",
+"xm": "Kira-kira 4.2–4.4 tahun cahaya."
+},
+{
+"k": "sn-160",
+"t": "MC",
+"d": "X",
+"en": "What is the brightest star in the night sky?",
+"ms": "Apakah bintang paling terang di langit malam?",
+"o": [
+[
+"Polaris",
+"Polaris"
+],
+[
+"Betelgeuse",
+"Betelgeuse"
+],
+[
+"Vega",
+"Vega"
+],
+[
+"Sirius",
+"Sirius"
+]
+],
+"a": 3,
+"xe": "Sirius, the Dog Star.",
+"xm": "Sirius."
+},
+{
+"k": "sn-161",
+"t": "MC",
+"d": "X",
+"en": "Which galaxy is the nearest large spiral galaxy to the Milky Way?",
+"ms": "Galaksi manakah galaksi lingkaran besar terdekat dengan Bima Sakti?",
+"o": [
+[
+"Whirlpool",
+"Whirlpool"
+],
+[
+"Sombrero",
+"Sombrero"
+],
+[
+"Andromeda",
+"Andromeda"
+],
+[
+"Triangulum",
+"Triangulum"
+]
+],
+"a": 2,
+"xe": "About 2.5 million light-years away.",
+"xm": "Kira-kira 2.5 juta tahun cahaya."
+},
+{
+"k": "sn-162",
+"t": "MC",
+"d": "X",
+"en": "Which space telescope launched in December 2021 observes in infrared?",
+"ms": "Teleskop angkasa manakah dilancarkan pada Disember 2021 untuk pemerhatian inframerah?",
+"o": [
+[
+"James Webb Space Telescope",
+"James Webb Space Telescope"
+],
+[
+"Hubble",
+"Hubble"
+],
+[
+"Kepler",
+"Kepler"
+],
+[
+"Spitzer",
+"Spitzer"
+]
+],
+"a": 0,
+"xe": "JWST.",
+"xm": "JWST."
+},
+{
+"k": "sn-163",
+"t": "MC",
+"d": "X",
+"en": "Which spacecraft is the farthest human-made object from Earth?",
+"ms": "Kapal angkasa manakah objek buatan manusia paling jauh dari Bumi?",
+"o": [
+[
+"Pioneer 10",
+"Pioneer 10"
+],
+[
+"New Horizons",
+"New Horizons"
+],
+[
+"Voyager 2",
+"Voyager 2"
+],
+[
+"Voyager 1",
+"Voyager 1"
+]
+],
+"a": 3,
+"xe": "Launched in 1977.",
+"xm": "Dilancarkan pada 1977."
+},
+{
+"k": "sn-164",
+"t": "MC",
+"d": "X",
+"en": "Which probe flew past Pluto in 2015?",
+"ms": "Prob manakah melintasi Pluto pada 2015?",
+"o": [
+[
+"New Horizons",
+"New Horizons"
+],
+[
+"Voyager 2",
+"Voyager 2"
+],
+[
+"Cassini",
+"Cassini"
+],
+[
+"Juno",
+"Juno"
+]
+],
+"a": 0,
+"xe": "New Horizons.",
+"xm": "New Horizons."
+},
+{
+"k": "sn-165",
+"t": "MC",
+"d": "X",
+"en": "Which era did the dinosaurs live in?",
+"ms": "Dinosaur hidup pada era mana?",
+"o": [
+[
+"Mesozoic",
+"Mesozoik"
+],
+[
+"Cenozoic",
+"Kenozoik"
+],
+[
+"Paleozoic",
+"Paleozoik"
+],
+[
+"Precambrian",
+"Prakambrium"
+]
+],
+"a": 0,
+"xe": "About 252–66 million years ago.",
+"xm": "Kira-kira 252–66 juta tahun lalu."
+},
+{
+"k": "sn-166",
+"t": "MC",
+"d": "X",
+"en": "About how old is the Earth?",
+"ms": "Berapakah anggaran usia Bumi?",
+"o": [
+[
+"4.5 billion years",
+"4.5 bilion tahun"
+],
+[
+"6,000 years",
+"6,000 tahun"
+],
+[
+"100 million years",
+"100 juta tahun"
+],
+[
+"13.8 billion years",
+"13.8 bilion tahun"
+]
+],
+"a": 0,
+"xe": "About 4.54 billion years.",
+"xm": "Kira-kira 4.54 bilion tahun."
+},
+{
+"k": "sn-167",
+"t": "MC",
+"d": "X",
+"en": "About how old is the universe?",
+"ms": "Berapakah anggaran usia alam semesta?",
+"o": [
+[
+"100 billion years",
+"100 bilion tahun"
+],
+[
+"1 million years",
+"1 juta tahun"
+],
+[
+"13.8 billion years",
+"13.8 bilion tahun"
+],
+[
+"4.5 billion years",
+"4.5 bilion tahun"
+]
+],
+"a": 2,
+"xe": "About 13.8 billion years.",
+"xm": "Kira-kira 13.8 bilion tahun."
+},
+{
+"k": "sn-168",
+"t": "MC",
+"d": "X",
+"en": "Which supercontinent existed about 300 million years ago?",
+"ms": "Superbenua manakah wujud kira-kira 300 juta tahun lalu?",
+"o": [
+[
+"Rodinia",
+"Rodinia"
+],
+[
+"Pangaea",
+"Pangaea"
+],
+[
+"Gondwana only",
+"Gondwana sahaja"
+],
+[
+"Laurasia only",
+"Laurasia sahaja"
+]
+],
+"a": 1,
+"xe": "Pangaea.",
+"xm": "Pangaea."
+},
+{
+"k": "sn-169",
+"t": "MC",
+"d": "X",
+"en": "Which vitamin deficiency causes scurvy?",
+"ms": "Kekurangan vitamin manakah menyebabkan skurvi?",
+"o": [
+[
+"Vitamin B12",
+"Vitamin B12"
+],
+[
+"Vitamin C",
+"Vitamin C"
+],
+[
+"Vitamin A",
+"Vitamin A"
+],
+[
+"Vitamin D",
+"Vitamin D"
+]
+],
+"a": 1,
+"xe": "Vitamin C.",
+"xm": "Vitamin C."
+},
+{
+"k": "sn-170",
+"t": "MC",
+"d": "X",
+"en": "Which vitamin is essential for blood clotting?",
+"ms": "Vitamin manakah penting untuk pembekuan darah?",
+"o": [
+[
+"Vitamin C",
+"Vitamin C"
+],
+[
+"Vitamin E",
+"Vitamin E"
+],
+[
+"Vitamin B1",
+"Vitamin B1"
+],
+[
+"Vitamin K",
+"Vitamin K"
+]
+],
+"a": 3,
+"xe": "Vitamin K.",
+"xm": "Vitamin K."
+},
+{
+"k": "sn-171",
+"t": "TF",
+"d": "X",
+"en": "A light-year is a measure of distance.",
+"ms": "Tahun cahaya ialah ukuran jarak.",
+"a": true,
+"xe": "About 9.46 trillion km.",
+"xm": "Kira-kira 9.46 trilion km."
+},
+{
+"k": "sn-172",
+"t": "TF",
+"d": "X",
+"en": "Tardigrades can survive in outer space.",
+"ms": "Tardigrad boleh hidup di angkasa lepas.",
+"a": true,
+"xe": "They survived exposure in 2007 experiments.",
+"xm": "Mereka hidup selepas didedahkan dalam eksperimen 2007."
+},
+{
+"k": "sn-173",
+"t": "TF",
+"d": "X",
+"en": "Saturn would float in water if a big enough ocean existed.",
+"ms": "Zuhal akan terapung dalam air jika ada lautan cukup besar.",
+"a": true,
+"xe": "Its average density is less than water.",
+"xm": "Ketumpatan puratanya kurang daripada air."
+},
+{
+"k": "sn-174",
+"t": "TF",
+"d": "X",
+"en": "Helium is the second most abundant element in the universe.",
+"ms": "Helium ialah unsur kedua paling banyak di alam semesta.",
+"a": true,
+"xe": "After hydrogen.",
+"xm": "Selepas hidrogen."
+},
+{
+"k": "sn-175",
+"t": "NUM",
+"d": "X",
+"en": "What is the atomic number of gold?",
+"ms": "Apakah nombor atom emas?",
+"a": 79,
+"xe": "Gold is element 79.",
+"xm": "Emas ialah unsur 79."
+},
+{
+"k": "sn-176",
+"t": "NUM",
+"d": "X",
+"en": "What is the atomic number of iron?",
+"ms": "Apakah nombor atom besi?",
+"a": 26,
+"xe": "Iron is element 26.",
+"xm": "Besi ialah unsur 26."
+},
+{
+"k": "sn-177",
+"t": "NUM",
+"d": "X",
+"en": "How many bones are in the adult human skull, roughly?",
+"ms": "Berapakah anggaran tulang dalam tengkorak manusia dewasa?",
+"tol": 1,
+"a": 22,
+"xe": "22 bones (8 cranial, 14 facial).",
+"xm": "22 tulang (8 kranium, 14 muka)."
+},
+{
+"k": "sn-178",
+"t": "MC",
+"d": "E",
+"en": "Which season has the hottest weather in countries with four seasons?",
+"ms": "Musim manakah paling panas di negara empat musim?",
+"o": [
+[
+"Spring",
+"Musim bunga"
+],
+[
+"Autumn",
+"Musim luruh"
+],
+[
+"Summer",
+"Musim panas"
+],
+[
+"Winter",
+"Musim sejuk"
+]
+],
+"a": 2,
+"xe": "Summer.",
+"xm": "Musim panas."
+},
+{
+"k": "sn-179",
+"t": "MC",
+"d": "E",
+"en": "What do silkworms make?",
+"ms": "Apakah yang dihasilkan ulat sutera?",
+"o": [
+[
+"Honey",
+"Madu"
+],
+[
+"Cotton",
+"Kapas"
+],
+[
+"Wool",
+"Bulu"
+],
+[
+"Silk",
+"Sutera"
+]
+],
+"a": 3,
+"xe": "Silk.",
+"xm": "Sutera."
+},
+{
+"k": "sn-180",
+"t": "TF",
+"d": "E",
+"en": "Seeds can grow into new plants.",
+"ms": "Biji benih boleh tumbuh menjadi tumbuhan baharu.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "sn-181",
+"t": "TF",
+"d": "E",
+"en": "The Moon is bigger than the Earth.",
+"ms": "Bulan lebih besar daripada Bumi.",
+"a": false,
+"xe": "The Moon is about a quarter of Earth's width.",
+"xm": "Bulan kira-kira suku lebar Bumi."
+},
+{
+"k": "sn-182",
+"t": "MC",
+"d": "N",
+"en": "What is the chemical symbol for calcium?",
+"ms": "Apakah simbol kimia bagi kalsium?",
+"o": [
+[
+"Cl",
+"Cl"
+],
+[
+"Cm",
+"Cm"
+],
+[
+"Ca",
+"Ca"
+],
+[
+"C",
+"C"
+]
+],
+"a": 2,
+"xe": "Ca.",
+"xm": "Ca."
+},
+{
+"k": "sn-183",
+"t": "MC",
+"d": "N",
+"en": "Which mineral is important for strong bones and teeth?",
+"ms": "Mineral manakah penting untuk tulang dan gigi yang kuat?",
+"o": [
+[
+"Calcium",
+"Kalsium"
+],
+[
+"Iron",
+"Besi"
+],
+[
+"Sodium",
+"Natrium"
+],
+[
+"Zinc",
+"Zink"
+]
+],
+"a": 0,
+"xe": "Calcium.",
+"xm": "Kalsium."
+},
+{
+"k": "sn-184",
+"t": "MC",
+"d": "N",
+"en": "Which mineral helps red blood cells carry oxygen?",
+"ms": "Mineral manakah membantu sel darah merah membawa oksigen?",
+"o": [
+[
+"Calcium",
+"Kalsium"
+],
+[
+"Iodine",
+"Iodin"
+],
+[
+"Potassium",
+"Kalium"
+],
+[
+"Iron",
+"Besi"
+]
+],
+"a": 3,
+"xe": "Iron, in haemoglobin.",
+"xm": "Besi, dalam hemoglobin."
+},
+{
+"k": "sn-185",
+"t": "MC",
+"d": "N",
+"en": "What do we call the path a planet takes around the Sun?",
+"ms": "Apakah nama laluan planet mengelilingi Matahari?",
+"o": [
+[
+"Equator",
+"Khatulistiwa"
+],
+[
+"Rotation",
+"Putaran"
+],
+[
+"Orbit",
+"Orbit"
+],
+[
+"Axis",
+"Paksi"
+]
+],
+"a": 2,
+"xe": "An orbit.",
+"xm": "Orbit."
+},
+{
+"k": "sn-186",
+"t": "TF",
+"d": "N",
+"en": "Plants release oxygen during photosynthesis.",
+"ms": "Tumbuhan membebaskan oksigen semasa fotosintesis.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "sn-187",
+"t": "MC",
+"d": "H",
+"en": "Which moon of Jupiter is the most volcanically active body in the Solar System?",
+"ms": "Bulan Musytari manakah jasad paling aktif gunung berapinya dalam Sistem Suria?",
+"o": [
+[
+"Io",
+"Io"
+],
+[
+"Europa",
+"Europa"
+],
+[
+"Ganymede",
+"Ganymede"
+],
+[
+"Callisto",
+"Callisto"
+]
+],
+"a": 0,
+"xe": "Io.",
+"xm": "Io."
+},
+{
+"k": "sn-188",
+"t": "MC",
+"d": "H",
+"en": "Which gas is the main component of natural gas?",
+"ms": "Gas manakah komponen utama gas asli?",
+"o": [
+[
+"Ethane",
+"Etana"
+],
+[
+"Methane",
+"Metana"
+],
+[
+"Propane",
+"Propana"
+],
+[
+"Butane",
+"Butana"
+]
+],
+"a": 1,
+"xe": "Methane (CH₄).",
+"xm": "Metana (CH₄)."
+},
+{
+"k": "sn-189",
+"t": "MC",
+"d": "H",
+"en": "Which acid is found in the human stomach?",
+"ms": "Asid manakah terdapat dalam perut manusia?",
+"o": [
+[
+"Citric acid",
+"Asid sitrik"
+],
+[
+"Nitric acid",
+"Asid nitrik"
+],
+[
+"Hydrochloric acid",
+"Asid hidroklorik"
+],
+[
+"Sulphuric acid",
+"Asid sulfurik"
+]
+],
+"a": 2,
+"xe": "HCl.",
+"xm": "HCl."
+},
+{
+"k": "sn-190",
+"t": "MC",
+"d": "H",
+"en": "Which acid is found in citrus fruits?",
+"ms": "Asid manakah terdapat dalam buah sitrus?",
+"o": [
+[
+"Formic acid",
+"Asid formik"
+],
+[
+"Citric acid",
+"Asid sitrik"
+],
+[
+"Lactic acid",
+"Asid laktik"
+],
+[
+"Acetic acid",
+"Asid asetik"
+]
+],
+"a": 1,
+"xe": "Citric acid.",
+"xm": "Asid sitrik."
+},
+{
+"k": "sn-191",
+"t": "MC",
+"d": "H",
+"en": "Which acid is in vinegar?",
+"ms": "Asid manakah terdapat dalam cuka?",
+"o": [
+[
+"Hydrochloric acid",
+"Asid hidroklorik"
+],
+[
+"Lactic acid",
+"Asid laktik"
+],
+[
+"Acetic acid",
+"Asid asetik"
+],
+[
+"Citric acid",
+"Asid sitrik"
+]
+],
+"a": 2,
+"xe": "Acetic acid.",
+"xm": "Asid asetik."
+},
+{
+"k": "sn-192",
+"t": "TF",
+"d": "H",
+"en": "Ants can carry many times their own body weight.",
+"ms": "Semut boleh membawa beban berkali ganda berat badannya.",
+"a": true,
+"xe": "Some carry 10–50 times their weight.",
+"xm": "Ada yang membawa 10–50 kali beratnya."
+},
+{
+"k": "sn-193",
+"t": "MC",
+"d": "X",
+"en": "Which element has the highest electronegativity?",
+"ms": "Unsur manakah mempunyai keelektronegatifan tertinggi?",
+"o": [
+[
+"Oxygen",
+"Oksigen"
+],
+[
+"Chlorine",
+"Klorin"
+],
+[
+"Nitrogen",
+"Nitrogen"
+],
+[
+"Fluorine",
+"Fluorin"
+]
+],
+"a": 3,
+"xe": "Fluorine (3.98 Pauling).",
+"xm": "Fluorin (3.98 Pauling)."
+},
+{
+"k": "sn-194",
+"t": "MC",
+"d": "X",
+"en": "Which is the lightest metal?",
+"ms": "Apakah logam paling ringan?",
+"o": [
+[
+"Sodium",
+"Natrium"
+],
+[
+"Magnesium",
+"Magnesium"
+],
+[
+"Lithium",
+"Litium"
+],
+[
+"Aluminium",
+"Aluminium"
+]
+],
+"a": 2,
+"xe": "Lithium.",
+"xm": "Litium."
+},
+{
+"k": "sn-195",
+"t": "MC",
+"d": "X",
+"en": "Which is the densest naturally occurring element?",
+"ms": "Apakah unsur semula jadi paling tumpat?",
+"o": [
+[
+"Gold",
+"Emas"
+],
+[
+"Uranium",
+"Uranium"
+],
+[
+"Osmium",
+"Osmium"
+],
+[
+"Lead",
+"Plumbum"
+]
+],
+"a": 2,
+"xe": "Osmium (about 22.6 g/cm³).",
+"xm": "Osmium (kira-kira 22.6 g/cm³)."
+},
+{
+"k": "sn-196",
+"t": "MC",
+"d": "X",
+"en": "What is the half-life of carbon-14, roughly?",
+"ms": "Berapakah anggaran separuh hayat karbon-14?",
+"o": [
+[
+"About 1 million years",
+"Kira-kira 1 juta tahun"
+],
+[
+"About 24,000 years",
+"Kira-kira 24,000 tahun"
+],
+[
+"About 5,730 years",
+"Kira-kira 5,730 tahun"
+],
+[
+"About 50 years",
+"Kira-kira 50 tahun"
+]
+],
+"a": 2,
+"xe": "Used in radiocarbon dating.",
+"xm": "Digunakan dalam pentarikhan radiokarbon."
+},
+{
+"k": "sn-197",
+"t": "MC",
+"d": "X",
+"en": "Which scientist proposed the uncertainty principle?",
+"ms": "Saintis manakah mencadangkan prinsip ketidakpastian?",
+"o": [
+[
+"Erwin Schrödinger",
+"Erwin Schrödinger"
+],
+[
+"Max Planck",
+"Max Planck"
+],
+[
+"Paul Dirac",
+"Paul Dirac"
+],
+[
+"Werner Heisenberg",
+"Werner Heisenberg"
+]
+],
+"a": 3,
+"xe": "Heisenberg, 1927.",
+"xm": "Heisenberg, 1927."
+},
+{
+"k": "sn-198",
+"t": "MC",
+"d": "X",
+"en": "Which scientist's thought experiment involves a cat in a box?",
+"ms": "Eksperimen minda saintis manakah melibatkan kucing dalam kotak?",
+"o": [
+[
+"Einstein",
+"Einstein"
+],
+[
+"Bohr",
+"Bohr"
+],
+[
+"Erwin Schrödinger",
+"Erwin Schrödinger"
+],
+[
+"Heisenberg",
+"Heisenberg"
+]
+],
+"a": 2,
+"xe": "Schrödinger's cat.",
+"xm": "Kucing Schrödinger."
+},
+{
+"k": "sn-199",
+"t": "MC",
+"d": "X",
+"en": "Which astronomer showed that the universe is expanding?",
+"ms": "Ahli astronomi manakah menunjukkan alam semesta mengembang?",
+"o": [
+[
+"Galileo",
+"Galileo"
+],
+[
+"Kepler",
+"Kepler"
+],
+[
+"Edwin Hubble",
+"Edwin Hubble"
+],
+[
+"Carl Sagan",
+"Carl Sagan"
+]
+],
+"a": 2,
+"xe": "Hubble, 1929.",
+"xm": "Hubble, 1929."
+},
+{
+"k": "sn-200",
+"t": "MC",
+"d": "X",
+"en": "Which astronomer formulated the three laws of planetary motion?",
+"ms": "Ahli astronomi manakah merumuskan tiga hukum gerakan planet?",
+"o": [
+[
+"Tycho Brahe",
+"Tycho Brahe"
+],
+[
+"Galileo",
+"Galileo"
+],
+[
+"Johannes Kepler",
+"Johannes Kepler"
+],
+[
+"Copernicus",
+"Copernicus"
+]
+],
+"a": 2,
+"xe": "Kepler.",
+"xm": "Kepler."
+},
+{
+"k": "sn-201",
+"t": "MC",
+"d": "X",
+"en": "Who proposed the Sun-centred model of the Solar System in 1543?",
+"ms": "Siapakah mencadangkan model Sistem Suria berpusatkan Matahari pada 1543?",
+"o": [
+[
+"Ptolemy",
+"Ptolemy"
+],
+[
+"Galileo",
+"Galileo"
+],
+[
+"Kepler",
+"Kepler"
+],
+[
+"Nicolaus Copernicus",
+"Nicolaus Copernicus"
+]
+],
+"a": 3,
+"xe": "Copernicus.",
+"xm": "Copernicus."
+},
+{
+"k": "sn-202",
+"t": "MC",
+"d": "X",
+"en": "Which woman's X-ray images were key to discovering DNA's structure?",
+"ms": "Imej sinar-X wanita manakah penting dalam menemui struktur DNA?",
+"o": [
+[
+"Rosalind Franklin",
+"Rosalind Franklin"
+],
+[
+"Marie Curie",
+"Marie Curie"
+],
+[
+"Barbara McClintock",
+"Barbara McClintock"
+],
+[
+"Dorothy Hodgkin",
+"Dorothy Hodgkin"
+]
+],
+"a": 0,
+"xe": "'Photo 51'.",
+"xm": "'Photo 51'."
+},
+{
+"k": "sn-203",
+"t": "MC",
+"d": "X",
+"en": "Which kingdom do mushrooms belong to?",
+"ms": "Mushroom tergolong dalam alam mana?",
+"o": [
+[
+"Animals",
+"Haiwan"
+],
+[
+"Bacteria",
+"Bakteria"
+],
+[
+"Fungi",
+"Kulat"
+],
+[
+"Plants",
+"Tumbuhan"
+]
+],
+"a": 2,
+"xe": "Fungi.",
+"xm": "Kulat."
 }
 ]
 }
