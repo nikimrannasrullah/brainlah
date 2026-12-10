@@ -1073,6 +1073,3916 @@
 "a": 256,
 "xe": "2⁸ = 256.",
 "xm": "2⁸ = 256."
+},
+{
+"k": "te-047",
+"t": "MC",
+"d": "E",
+"en": "Which device do you use to move the pointer on a computer screen?",
+"ms": "Peranti manakah digunakan untuk menggerakkan penunjuk pada skrin komputer?",
+"o": [
+[
+"Scanner",
+"Pengimbas"
+],
+[
+"Mouse",
+"Tetikus"
+],
+[
+"Printer",
+"Pencetak"
+],
+[
+"Speaker",
+"Pembesar suara"
+]
+],
+"a": 1,
+"xe": "The mouse.",
+"xm": "Tetikus."
+},
+{
+"k": "te-048",
+"t": "MC",
+"d": "E",
+"en": "Which device prints documents on paper?",
+"ms": "Peranti manakah mencetak dokumen di atas kertas?",
+"o": [
+[
+"Printer",
+"Pencetak"
+],
+[
+"Monitor",
+"Monitor"
+],
+[
+"Keyboard",
+"Papan kekunci"
+],
+[
+"Webcam",
+"Kamera web"
+]
+],
+"a": 0,
+"xe": "A printer.",
+"xm": "Pencetak."
+},
+{
+"k": "te-049",
+"t": "MC",
+"d": "E",
+"en": "What do you type on to enter letters into a computer?",
+"ms": "Apakah yang anda taip untuk memasukkan huruf ke dalam komputer?",
+"o": [
+[
+"Mouse",
+"Tetikus"
+],
+[
+"Monitor",
+"Monitor"
+],
+[
+"Speaker",
+"Pembesar suara"
+],
+[
+"Keyboard",
+"Papan kekunci"
+]
+],
+"a": 3,
+"xe": "The keyboard.",
+"xm": "Papan kekunci."
+},
+{
+"k": "te-050",
+"t": "MC",
+"d": "E",
+"en": "Which part of a computer shows pictures and text?",
+"ms": "Bahagian komputer manakah memaparkan gambar dan teks?",
+"o": [
+[
+"Keyboard",
+"Papan kekunci"
+],
+[
+"Mouse",
+"Tetikus"
+],
+[
+"Printer",
+"Pencetak"
+],
+[
+"Monitor",
+"Monitor"
+]
+],
+"a": 3,
+"xe": "The monitor or screen.",
+"xm": "Monitor atau skrin."
+},
+{
+"k": "te-051",
+"t": "MC",
+"d": "E",
+"en": "Which company owns Google Search?",
+"ms": "Syarikat manakah memiliki Google Search?",
+"o": [
+[
+"Apple",
+"Apple"
+],
+[
+"Amazon",
+"Amazon"
+],
+[
+"Alphabet (Google)",
+"Alphabet (Google)"
+],
+[
+"Microsoft",
+"Microsoft"
+]
+],
+"a": 2,
+"xe": "Alphabet, Google's parent.",
+"xm": "Alphabet, syarikat induk Google."
+},
+{
+"k": "te-052",
+"t": "MC",
+"d": "E",
+"en": "Which app is known for short videos and was made by ByteDance?",
+"ms": "Aplikasi manakah terkenal dengan video pendek dan dibuat oleh ByteDance?",
+"o": [
+[
+"Telegram",
+"Telegram"
+],
+[
+"TikTok",
+"TikTok"
+],
+[
+"Instagram",
+"Instagram"
+],
+[
+"Snapchat",
+"Snapchat"
+]
+],
+"a": 1,
+"xe": "TikTok.",
+"xm": "TikTok."
+},
+{
+"k": "te-053",
+"t": "MC",
+"d": "E",
+"en": "Which company owns Instagram?",
+"ms": "Syarikat manakah memiliki Instagram?",
+"o": [
+[
+"ByteDance",
+"ByteDance"
+],
+[
+"Meta",
+"Meta"
+],
+[
+"Google",
+"Google"
+],
+[
+"Apple",
+"Apple"
+]
+],
+"a": 1,
+"xe": "Meta (formerly Facebook).",
+"xm": "Meta (dahulunya Facebook)."
+},
+{
+"k": "te-054",
+"t": "MC",
+"d": "E",
+"en": "Who founded Facebook?",
+"ms": "Siapakah pengasas Facebook?",
+"o": [
+[
+"Bill Gates",
+"Bill Gates"
+],
+[
+"Steve Jobs",
+"Steve Jobs"
+],
+[
+"Elon Musk",
+"Elon Musk"
+],
+[
+"Mark Zuckerberg",
+"Mark Zuckerberg"
+]
+],
+"a": 3,
+"xe": "Mark Zuckerberg, 2004.",
+"xm": "Mark Zuckerberg, 2004."
+},
+{
+"k": "te-055",
+"t": "MC",
+"d": "E",
+"en": "Who co-founded Apple and introduced the iPhone in 2007?",
+"ms": "Siapakah pengasas bersama Apple yang memperkenalkan iPhone pada 2007?",
+"o": [
+[
+"Steve Jobs",
+"Steve Jobs"
+],
+[
+"Bill Gates",
+"Bill Gates"
+],
+[
+"Jeff Bezos",
+"Jeff Bezos"
+],
+[
+"Larry Page",
+"Larry Page"
+]
+],
+"a": 0,
+"xe": "Steve Jobs.",
+"xm": "Steve Jobs."
+},
+{
+"k": "te-056",
+"t": "MC",
+"d": "E",
+"en": "Which company makes the Galaxy smartphones?",
+"ms": "Syarikat manakah membuat telefon pintar Galaxy?",
+"o": [
+[
+"Sony",
+"Sony"
+],
+[
+"Nokia",
+"Nokia"
+],
+[
+"Samsung",
+"Samsung"
+],
+[
+"Apple",
+"Apple"
+]
+],
+"a": 2,
+"xe": "Samsung.",
+"xm": "Samsung."
+},
+{
+"k": "te-057",
+"t": "MC",
+"d": "E",
+"en": "Which button do you press to make capital letters while typing?",
+"ms": "Butang manakah ditekan untuk membuat huruf besar semasa menaip?",
+"o": [
+[
+"Shift",
+"Shift"
+],
+[
+"Tab",
+"Tab"
+],
+[
+"Enter",
+"Enter"
+],
+[
+"Space",
+"Ruang"
+]
+],
+"a": 0,
+"xe": "Shift (or Caps Lock).",
+"xm": "Shift (atau Caps Lock)."
+},
+{
+"k": "te-058",
+"t": "MC",
+"d": "E",
+"en": "What is the '@' symbol used for in email addresses?",
+"ms": "Untuk apakah simbol '@' digunakan dalam alamat e-mel?",
+"o": [
+[
+"Making it bold",
+"Menebalkan"
+],
+[
+"Separating the name and domain",
+"Memisahkan nama dan domain"
+],
+[
+"Ending the address",
+"Menamatkan alamat"
+],
+[
+"Adding a space",
+"Menambah ruang"
+]
+],
+"a": 1,
+"xe": "user@domain.",
+"xm": "pengguna@domain."
+},
+{
+"k": "te-059",
+"t": "MC",
+"d": "E",
+"en": "Which device stores electricity to power a phone?",
+"ms": "Peranti manakah menyimpan elektrik untuk menghidupkan telefon?",
+"o": [
+[
+"SIM card",
+"Kad SIM"
+],
+[
+"Battery",
+"Bateri"
+],
+[
+"Screen",
+"Skrin"
+],
+[
+"Camera",
+"Kamera"
+]
+],
+"a": 1,
+"xe": "The battery.",
+"xm": "Bateri."
+},
+{
+"k": "te-060",
+"t": "MC",
+"d": "E",
+"en": "What do you call a picture you take of your own phone or computer screen?",
+"ms": "Apakah nama gambar yang anda ambil pada skrin telefon atau komputer sendiri?",
+"o": [
+[
+"Selfie",
+"Swafoto"
+],
+[
+"Wallpaper",
+"Kertas dinding"
+],
+[
+"Icon",
+"Ikon"
+],
+[
+"Screenshot",
+"Tangkapan skrin"
+]
+],
+"a": 3,
+"xe": "A screenshot.",
+"xm": "Tangkapan skrin."
+},
+{
+"k": "te-061",
+"t": "MC",
+"d": "E",
+"en": "What is a photo you take of yourself called?",
+"ms": "Apakah nama gambar yang anda ambil pada diri sendiri?",
+"o": [
+[
+"Avatar",
+"Avatar"
+],
+[
+"Selfie",
+"Swafoto"
+],
+[
+"Screenshot",
+"Tangkapan skrin"
+],
+[
+"Portrait mode",
+"Mod potret"
+]
+],
+"a": 1,
+"xe": "A selfie.",
+"xm": "Swafoto."
+},
+{
+"k": "te-062",
+"t": "MC",
+"d": "E",
+"en": "Which shortcut usually pastes text on Windows?",
+"ms": "Pintasan manakah biasanya menampal teks pada Windows?",
+"o": [
+[
+"Ctrl + V",
+"Ctrl + V"
+],
+[
+"Ctrl + C",
+"Ctrl + C"
+],
+[
+"Ctrl + X",
+"Ctrl + X"
+],
+[
+"Ctrl + P",
+"Ctrl + P"
+]
+],
+"a": 0,
+"xe": "Ctrl + V.",
+"xm": "Ctrl + V."
+},
+{
+"k": "te-063",
+"t": "MC",
+"d": "E",
+"en": "Which company makes the Windows Surface and Xbox?",
+"ms": "Syarikat manakah membuat Windows Surface dan Xbox?",
+"o": [
+[
+"Dell",
+"Dell"
+],
+[
+"Microsoft",
+"Microsoft"
+],
+[
+"Apple",
+"Apple"
+],
+[
+"Sony",
+"Sony"
+]
+],
+"a": 1,
+"xe": "Microsoft.",
+"xm": "Microsoft."
+},
+{
+"k": "te-064",
+"t": "MC",
+"d": "E",
+"en": "Which web browser is made by Google?",
+"ms": "Pelayar web manakah dibuat oleh Google?",
+"o": [
+[
+"Chrome",
+"Chrome"
+],
+[
+"Safari",
+"Safari"
+],
+[
+"Firefox",
+"Firefox"
+],
+[
+"Edge",
+"Edge"
+]
+],
+"a": 0,
+"xe": "Google Chrome.",
+"xm": "Google Chrome."
+},
+{
+"k": "te-065",
+"t": "MC",
+"d": "E",
+"en": "Which web browser comes with Apple devices?",
+"ms": "Pelayar web manakah disertakan dengan peranti Apple?",
+"o": [
+[
+"Chrome",
+"Chrome"
+],
+[
+"Firefox",
+"Firefox"
+],
+[
+"Opera",
+"Opera"
+],
+[
+"Safari",
+"Safari"
+]
+],
+"a": 3,
+"xe": "Safari.",
+"xm": "Safari."
+},
+{
+"k": "te-066",
+"t": "MC",
+"d": "E",
+"en": "Which company sells the Kindle e-reader?",
+"ms": "Syarikat manakah menjual e-pembaca Kindle?",
+"o": [
+[
+"Amazon",
+"Amazon"
+],
+[
+"Apple",
+"Apple"
+],
+[
+"Google",
+"Google"
+],
+[
+"Samsung",
+"Samsung"
+]
+],
+"a": 0,
+"xe": "Amazon.",
+"xm": "Amazon."
+},
+{
+"k": "te-067",
+"t": "MC",
+"d": "E",
+"en": "What do you need to connect to a Wi-Fi network that is locked?",
+"ms": "Apakah yang diperlukan untuk menyambung ke rangkaian Wi-Fi yang berkunci?",
+"o": [
+[
+"Password",
+"Kata laluan"
+],
+[
+"Printer",
+"Pencetak"
+],
+[
+"Charger",
+"Pengecas"
+],
+[
+"Mouse",
+"Tetikus"
+]
+],
+"a": 0,
+"xe": "The Wi-Fi password.",
+"xm": "Kata laluan Wi-Fi."
+},
+{
+"k": "te-068",
+"t": "MC",
+"d": "E",
+"en": "What is the small picture you tap to open an app called?",
+"ms": "Apakah nama gambar kecil yang anda ketik untuk membuka aplikasi?",
+"o": [
+[
+"Icon",
+"Ikon"
+],
+[
+"Cursor",
+"Kursor"
+],
+[
+"Pixel",
+"Piksel"
+],
+[
+"Folder",
+"Folder"
+]
+],
+"a": 0,
+"xe": "An icon.",
+"xm": "Ikon."
+},
+{
+"k": "te-069",
+"t": "MC",
+"d": "E",
+"en": "Which messaging app has a green logo with a phone inside a speech bubble?",
+"ms": "Aplikasi pesanan manakah mempunyai logo hijau dengan telefon dalam belon pertuturan?",
+"o": [
+[
+"WhatsApp",
+"WhatsApp"
+],
+[
+"Telegram",
+"Telegram"
+],
+[
+"Messenger",
+"Messenger"
+],
+[
+"WeChat",
+"WeChat"
+]
+],
+"a": 0,
+"xe": "WhatsApp.",
+"xm": "WhatsApp."
+},
+{
+"k": "te-070",
+"t": "MC",
+"d": "E",
+"en": "Which famous electric car company is led by Elon Musk?",
+"ms": "Syarikat kereta elektrik terkenal manakah diterajui Elon Musk?",
+"o": [
+[
+"Ford",
+"Ford"
+],
+[
+"BYD",
+"BYD"
+],
+[
+"Tesla",
+"Tesla"
+],
+[
+"Toyota",
+"Toyota"
+]
+],
+"a": 2,
+"xe": "Tesla.",
+"xm": "Tesla."
+},
+{
+"k": "te-071",
+"t": "MC",
+"d": "E",
+"en": "What is a 'robot'?",
+"ms": "Apakah 'robot'?",
+"o": [
+[
+"A machine that can do tasks automatically",
+"Mesin yang boleh melakukan tugas secara automatik"
+],
+[
+"A type of food",
+"Sejenis makanan"
+],
+[
+"A musical instrument",
+"Alat muzik"
+],
+[
+"A kind of plant",
+"Sejenis tumbuhan"
+]
+],
+"a": 0,
+"xe": "A programmable machine.",
+"xm": "Mesin yang boleh diprogram."
+},
+{
+"k": "te-072",
+"t": "MC",
+"d": "E",
+"en": "Which of these is a search engine?",
+"ms": "Antara berikut, yang manakah enjin carian?",
+"o": [
+[
+"Photoshop",
+"Photoshop"
+],
+[
+"Zoom",
+"Zoom"
+],
+[
+"Google",
+"Google"
+],
+[
+"Excel",
+"Excel"
+]
+],
+"a": 2,
+"xe": "Google.",
+"xm": "Google."
+},
+{
+"k": "te-073",
+"t": "MC",
+"d": "E",
+"en": "Which app is mainly used for video meetings?",
+"ms": "Aplikasi manakah digunakan terutamanya untuk mesyuarat video?",
+"o": [
+[
+"Canva",
+"Canva"
+],
+[
+"Waze",
+"Waze"
+],
+[
+"Zoom",
+"Zoom"
+],
+[
+"Spotify",
+"Spotify"
+]
+],
+"a": 2,
+"xe": "Zoom.",
+"xm": "Zoom."
+},
+{
+"k": "te-074",
+"t": "MC",
+"d": "E",
+"en": "Which app is used for navigation and traffic directions?",
+"ms": "Aplikasi manakah digunakan untuk navigasi dan arah trafik?",
+"o": [
+[
+"Netflix",
+"Netflix"
+],
+[
+"Shopee",
+"Shopee"
+],
+[
+"Waze",
+"Waze"
+],
+[
+"Spotify",
+"Spotify"
+]
+],
+"a": 2,
+"xe": "Waze (or Google Maps).",
+"xm": "Waze (atau Google Maps)."
+},
+{
+"k": "te-075",
+"t": "MC",
+"d": "E",
+"en": "Which service is mainly for streaming music?",
+"ms": "Perkhidmatan manakah terutamanya untuk penstriman muzik?",
+"o": [
+[
+"Spotify",
+"Spotify"
+],
+[
+"Netflix",
+"Netflix"
+],
+[
+"Grab",
+"Grab"
+],
+[
+"Gmail",
+"Gmail"
+]
+],
+"a": 0,
+"xe": "Spotify.",
+"xm": "Spotify."
+},
+{
+"k": "te-076",
+"t": "MC",
+"d": "E",
+"en": "Which service is mainly for streaming films and series?",
+"ms": "Perkhidmatan manakah terutamanya untuk penstriman filem dan siri?",
+"o": [
+[
+"Netflix",
+"Netflix"
+],
+[
+"Spotify",
+"Spotify"
+],
+[
+"WhatsApp",
+"WhatsApp"
+],
+[
+"Grab",
+"Grab"
+]
+],
+"a": 0,
+"xe": "Netflix.",
+"xm": "Netflix."
+},
+{
+"k": "te-077",
+"t": "TF",
+"d": "E",
+"en": "You need the internet to send an email.",
+"ms": "Anda memerlukan internet untuk menghantar e-mel.",
+"a": true,
+"xe": "Email travels over the internet.",
+"xm": "E-mel bergerak melalui internet."
+},
+{
+"k": "te-078",
+"t": "TF",
+"d": "E",
+"en": "A laptop is a portable computer.",
+"ms": "Komputer riba ialah komputer mudah alih.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "te-079",
+"t": "TF",
+"d": "E",
+"en": "A keyboard is an output device.",
+"ms": "Papan kekunci ialah peranti output.",
+"a": false,
+"xe": "It's an input device.",
+"xm": "Ia peranti input."
+},
+{
+"k": "te-080",
+"t": "TF",
+"d": "E",
+"en": "You should share your password with strangers online.",
+"ms": "Anda patut berkongsi kata laluan dengan orang asing dalam talian.",
+"a": false,
+"xe": "Never share it.",
+"xm": "Jangan sekali-kali berkongsi."
+},
+{
+"k": "te-081",
+"t": "TF",
+"d": "E",
+"en": "A tablet usually has a touchscreen.",
+"ms": "Tablet biasanya mempunyai skrin sentuh.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "te-082",
+"t": "TF",
+"d": "E",
+"en": "Emojis are small pictures used in messages.",
+"ms": "Emoji ialah gambar kecil yang digunakan dalam mesej.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "te-083",
+"t": "TF",
+"d": "E",
+"en": "A printer is used to take photos.",
+"ms": "Pencetak digunakan untuk mengambil gambar.",
+"a": false,
+"xe": "It prints; a camera takes photos.",
+"xm": "Ia mencetak; kamera mengambil gambar."
+},
+{
+"k": "te-084",
+"t": "TX",
+"d": "E",
+"en": "What do you call the cable or plug used to charge a phone?",
+"ms": "Apakah nama kabel atau palam untuk mengecas telefon?",
+"a": "Charger",
+"ae": [
+"Charging cable"
+],
+"am": [
+"Pengecas",
+"Kabel pengecas"
+],
+"xe": "A charger.",
+"xm": "Pengecas."
+},
+{
+"k": "te-085",
+"t": "TX",
+"d": "E",
+"en": "Which company makes the MacBook?",
+"ms": "Syarikat manakah membuat MacBook?",
+"a": "Apple",
+"am": [
+"Apple"
+],
+"xe": "Apple.",
+"xm": "Apple."
+},
+{
+"k": "te-086",
+"t": "NUM",
+"d": "E",
+"en": "How many keys do you press for Ctrl + C?",
+"ms": "Berapakah kekunci yang ditekan untuk Ctrl + C?",
+"a": 2,
+"xe": "Ctrl and C.",
+"xm": "Ctrl dan C."
+},
+{
+"k": "te-087",
+"t": "NUM",
+"d": "E",
+"en": "In '4G' and '5G', what number comes after 4G?",
+"ms": "Dalam '4G' dan '5G', nombor apakah selepas 4G?",
+"a": 5,
+"xe": "5G.",
+"xm": "5G."
+},
+{
+"k": "te-088",
+"t": "MC",
+"d": "N",
+"en": "Which company makes the PlayStation and Bravia TVs?",
+"ms": "Syarikat manakah membuat PlayStation dan TV Bravia?",
+"o": [
+[
+"Panasonic",
+"Panasonic"
+],
+[
+"Sony",
+"Sony"
+],
+[
+"Samsung",
+"Samsung"
+],
+[
+"LG",
+"LG"
+]
+],
+"a": 1,
+"xe": "Sony.",
+"xm": "Sony."
+},
+{
+"k": "te-089",
+"t": "MC",
+"d": "N",
+"en": "What does 'PDF' stand for?",
+"ms": "Apakah maksud 'PDF'?",
+"o": [
+[
+"Portable Document Format",
+"Portable Document Format"
+],
+[
+"Printed Data File",
+"Printed Data File"
+],
+[
+"Public Document File",
+"Public Document File"
+],
+[
+"Page Design Format",
+"Page Design Format"
+]
+],
+"a": 0,
+"xe": "Created by Adobe.",
+"xm": "Dicipta oleh Adobe."
+},
+{
+"k": "te-090",
+"t": "MC",
+"d": "N",
+"en": "Which company created the PDF format?",
+"ms": "Syarikat manakah mencipta format PDF?",
+"o": [
+[
+"IBM",
+"IBM"
+],
+[
+"Adobe",
+"Adobe"
+],
+[
+"Microsoft",
+"Microsoft"
+],
+[
+"Apple",
+"Apple"
+]
+],
+"a": 1,
+"xe": "Adobe, 1993.",
+"xm": "Adobe, 1993."
+},
+{
+"k": "te-091",
+"t": "MC",
+"d": "N",
+"en": "Which company makes Photoshop?",
+"ms": "Syarikat manakah membuat Photoshop?",
+"o": [
+[
+"Corel",
+"Corel"
+],
+[
+"Apple",
+"Apple"
+],
+[
+"Adobe",
+"Adobe"
+],
+[
+"Microsoft",
+"Microsoft"
+]
+],
+"a": 2,
+"xe": "Adobe.",
+"xm": "Adobe."
+},
+{
+"k": "te-092",
+"t": "MC",
+"d": "N",
+"en": "What does 'SSD' stand for?",
+"ms": "Apakah maksud 'SSD'?",
+"o": [
+[
+"Secure Saved Data",
+"Secure Saved Data"
+],
+[
+"Solid State Drive",
+"Solid State Drive"
+],
+[
+"Super Speed Disk",
+"Super Speed Disk"
+],
+[
+"System Storage Device",
+"System Storage Device"
+]
+],
+"a": 1,
+"xe": "Flash-based storage.",
+"xm": "Storan berasaskan kilat."
+},
+{
+"k": "te-093",
+"t": "MC",
+"d": "N",
+"en": "What is a 'firewall' used for?",
+"ms": "Untuk apakah 'tembok api' digunakan?",
+"o": [
+[
+"Printing",
+"Mencetak"
+],
+[
+"Charging",
+"Mengecas"
+],
+[
+"Blocking unwanted network traffic",
+"Menyekat trafik rangkaian yang tidak diingini"
+],
+[
+"Cooling the CPU",
+"Menyejukkan CPU"
+]
+],
+"a": 2,
+"xe": "Network security.",
+"xm": "Keselamatan rangkaian."
+},
+{
+"k": "te-094",
+"t": "MC",
+"d": "N",
+"en": "Which company developed ChatGPT?",
+"ms": "Syarikat manakah membangunkan ChatGPT?",
+"o": [
+[
+"OpenAI",
+"OpenAI"
+],
+[
+"Google",
+"Google"
+],
+[
+"Meta",
+"Meta"
+],
+[
+"Microsoft",
+"Microsoft"
+]
+],
+"a": 0,
+"xe": "OpenAI, launched Nov 2022.",
+"xm": "OpenAI, dilancar Nov 2022."
+},
+{
+"k": "te-095",
+"t": "MC",
+"d": "N",
+"en": "Who founded SpaceX?",
+"ms": "Siapakah pengasas SpaceX?",
+"o": [
+[
+"Larry Page",
+"Larry Page"
+],
+[
+"Elon Musk",
+"Elon Musk"
+],
+[
+"Jeff Bezos",
+"Jeff Bezos"
+],
+[
+"Richard Branson",
+"Richard Branson"
+]
+],
+"a": 1,
+"xe": "Elon Musk, 2002.",
+"xm": "Elon Musk, 2002."
+},
+{
+"k": "te-096",
+"t": "MC",
+"d": "N",
+"en": "Which two people founded Google?",
+"ms": "Siapakah dua pengasas Google?",
+"o": [
+[
+"Jack Ma and Pony Ma",
+"Jack Ma dan Pony Ma"
+],
+[
+"Larry Page and Sergey Brin",
+"Larry Page dan Sergey Brin"
+],
+[
+"Bill Gates and Paul Allen",
+"Bill Gates dan Paul Allen"
+],
+[
+"Steve Jobs and Steve Wozniak",
+"Steve Jobs dan Steve Wozniak"
+]
+],
+"a": 1,
+"xe": "1998, at Stanford.",
+"xm": "1998, di Stanford."
+},
+{
+"k": "te-097",
+"t": "MC",
+"d": "N",
+"en": "What does 'LED' stand for?",
+"ms": "Apakah maksud 'LED'?",
+"o": [
+[
+"Laser Emission Diode",
+"Laser Emission Diode"
+],
+[
+"Light-Emitting Diode",
+"Light-Emitting Diode"
+],
+[
+"Low Energy Device",
+"Low Energy Device"
+],
+[
+"Light Electric Display",
+"Light Electric Display"
+]
+],
+"a": 1,
+"xe": "Light-Emitting Diode.",
+"xm": "Diod Pemancar Cahaya."
+},
+{
+"k": "te-098",
+"t": "MC",
+"d": "N",
+"en": "What does 'OS' stand for in computing?",
+"ms": "Apakah maksud 'OS' dalam pengkomputeran?",
+"o": [
+[
+"Output Signal",
+"Output Signal"
+],
+[
+"Operating System",
+"Operating System"
+],
+[
+"Online Service",
+"Online Service"
+],
+[
+"Open Source",
+"Open Source"
+]
+],
+"a": 1,
+"xe": "Operating System.",
+"xm": "Sistem Pengendalian."
+},
+{
+"k": "te-099",
+"t": "MC",
+"d": "N",
+"en": "Which of these is an open-source operating system?",
+"ms": "Antara berikut, yang manakah sistem pengendalian sumber terbuka?",
+"o": [
+[
+"Linux",
+"Linux"
+],
+[
+"Windows",
+"Windows"
+],
+[
+"macOS",
+"macOS"
+],
+[
+"iOS",
+"iOS"
+]
+],
+"a": 0,
+"xe": "Linux.",
+"xm": "Linux."
+},
+{
+"k": "te-100",
+"t": "MC",
+"d": "N",
+"en": "Which file extension is commonly used for images?",
+"ms": "Sambungan fail manakah biasa digunakan untuk imej?",
+"o": [
+[
+".exe",
+".exe"
+],
+[
+".docx",
+".docx"
+],
+[
+".jpg",
+".jpg"
+],
+[
+".mp3",
+".mp3"
+]
+],
+"a": 2,
+"xe": "JPEG images.",
+"xm": "Imej JPEG."
+},
+{
+"k": "te-101",
+"t": "MC",
+"d": "N",
+"en": "Which file extension is commonly used for music?",
+"ms": "Sambungan fail manakah biasa digunakan untuk muzik?",
+"o": [
+[
+".xlsx",
+".xlsx"
+],
+[
+".mp3",
+".mp3"
+],
+[
+".jpg",
+".jpg"
+],
+[
+".pdf",
+".pdf"
+]
+],
+"a": 1,
+"xe": "MP3 audio.",
+"xm": "Audio MP3."
+},
+{
+"k": "te-102",
+"t": "MC",
+"d": "N",
+"en": "Which Microsoft program is mainly used for spreadsheets?",
+"ms": "Program Microsoft manakah digunakan terutamanya untuk hamparan?",
+"o": [
+[
+"Word",
+"Word"
+],
+[
+"PowerPoint",
+"PowerPoint"
+],
+[
+"Outlook",
+"Outlook"
+],
+[
+"Excel",
+"Excel"
+]
+],
+"a": 3,
+"xe": "Excel.",
+"xm": "Excel."
+},
+{
+"k": "te-103",
+"t": "MC",
+"d": "N",
+"en": "Which Microsoft program is used for slide presentations?",
+"ms": "Program Microsoft manakah digunakan untuk persembahan slaid?",
+"o": [
+[
+"Access",
+"Access"
+],
+[
+"PowerPoint",
+"PowerPoint"
+],
+[
+"Excel",
+"Excel"
+],
+[
+"Word",
+"Word"
+]
+],
+"a": 1,
+"xe": "PowerPoint.",
+"xm": "PowerPoint."
+},
+{
+"k": "te-104",
+"t": "TF",
+"d": "N",
+"en": "'Spam' refers to unwanted bulk email.",
+"ms": "'Spam' merujuk kepada e-mel pukal yang tidak diingini.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "te-105",
+"t": "TF",
+"d": "N",
+"en": "Two-factor authentication makes accounts more secure.",
+"ms": "Pengesahan dua faktor menjadikan akaun lebih selamat.",
+"a": true,
+"xe": "It adds a second check.",
+"xm": "Ia menambah semakan kedua."
+},
+{
+"k": "te-106",
+"t": "NUM",
+"d": "N",
+"en": "How many kilobytes are in one megabyte (decimal/SI definition)?",
+"ms": "Berapakah kilobait dalam satu megabait (takrifan perpuluhan/SI)?",
+"a": 1000,
+"xe": "1,000 (1,024 in binary).",
+"xm": "1,000 (1,024 dalam binari)."
+},
+{
+"k": "te-107",
+"t": "MC",
+"d": "E",
+"en": "What does a webcam do?",
+"ms": "Apakah fungsi kamera web?",
+"o": [
+[
+"Captures video for the computer",
+"Merakam video untuk komputer"
+],
+[
+"Prints pages",
+"Mencetak halaman"
+],
+[
+"Plays music",
+"Memainkan muzik"
+],
+[
+"Stores files",
+"Menyimpan fail"
+]
+],
+"a": 0,
+"xe": "It captures video.",
+"xm": "Ia merakam video."
+},
+{
+"k": "te-108",
+"t": "TF",
+"d": "E",
+"en": "A USB flash drive can store files.",
+"ms": "Pemacu kilat USB boleh menyimpan fail.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "te-109",
+"t": "TF",
+"d": "E",
+"en": "Bluetooth lets devices connect wirelessly over short distances.",
+"ms": "Bluetooth membolehkan peranti bersambung tanpa wayar dalam jarak dekat.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "te-110",
+"t": "MC",
+"d": "N",
+"en": "Which company makes the Pixel phones?",
+"ms": "Syarikat manakah membuat telefon Pixel?",
+"o": [
+[
+"Google",
+"Google"
+],
+[
+"Samsung",
+"Samsung"
+],
+[
+"Huawei",
+"Huawei"
+],
+[
+"Xiaomi",
+"Xiaomi"
+]
+],
+"a": 0,
+"xe": "Google.",
+"xm": "Google."
+},
+{
+"k": "te-111",
+"t": "MC",
+"d": "H",
+"en": "What does 'HTML' stand for?",
+"ms": "Apakah maksud 'HTML'?",
+"o": [
+[
+"Home Tool Markup Language",
+"Home Tool Markup Language"
+],
+[
+"HyperText Markup Language",
+"HyperText Markup Language"
+],
+[
+"High Tech Modern Language",
+"High Tech Modern Language"
+],
+[
+"HyperTransfer Main Link",
+"HyperTransfer Main Link"
+]
+],
+"a": 1,
+"xe": "HyperText Markup Language.",
+"xm": "HyperText Markup Language."
+},
+{
+"k": "te-112",
+"t": "MC",
+"d": "H",
+"en": "What does 'CSS' stand for?",
+"ms": "Apakah maksud 'CSS'?",
+"o": [
+[
+"Creative Site Software",
+"Creative Site Software"
+],
+[
+"Coded Style Syntax",
+"Coded Style Syntax"
+],
+[
+"Cascading Style Sheets",
+"Cascading Style Sheets"
+],
+[
+"Computer Style System",
+"Computer Style System"
+]
+],
+"a": 2,
+"xe": "Styles web pages.",
+"xm": "Menggayakan laman web."
+},
+{
+"k": "te-113",
+"t": "MC",
+"d": "H",
+"en": "What does 'GPU' stand for?",
+"ms": "Apakah maksud 'GPU'?",
+"o": [
+[
+"Graphics Processing Unit",
+"Graphics Processing Unit"
+],
+[
+"General Processing Unit",
+"General Processing Unit"
+],
+[
+"Graphical Power Utility",
+"Graphical Power Utility"
+],
+[
+"Game Performance Unit",
+"Game Performance Unit"
+]
+],
+"a": 0,
+"xe": "Graphics Processing Unit.",
+"xm": "Unit Pemprosesan Grafik."
+},
+{
+"k": "te-114",
+"t": "MC",
+"d": "H",
+"en": "What does 'IP' stand for in 'IP address'?",
+"ms": "Apakah maksud 'IP' dalam 'alamat IP'?",
+"o": [
+[
+"Internet Provider",
+"Internet Provider"
+],
+[
+"Information Packet",
+"Information Packet"
+],
+[
+"Internet Protocol",
+"Internet Protocol"
+],
+[
+"Internal Port",
+"Internal Port"
+]
+],
+"a": 2,
+"xe": "Internet Protocol.",
+"xm": "Protokol Internet."
+},
+{
+"k": "te-115",
+"t": "MC",
+"d": "H",
+"en": "What does 'DNS' do?",
+"ms": "Apakah fungsi 'DNS'?",
+"o": [
+[
+"Blocks viruses",
+"Menyekat virus"
+],
+[
+"Turns domain names into IP addresses",
+"Menukar nama domain kepada alamat IP"
+],
+[
+"Encrypts files",
+"Menyulitkan fail"
+],
+[
+"Speeds up the CPU",
+"Mempercepat CPU"
+]
+],
+"a": 1,
+"xe": "The internet's phone book.",
+"xm": "Buku telefon internet."
+},
+{
+"k": "te-116",
+"t": "MC",
+"d": "H",
+"en": "What does 'VPN' stand for?",
+"ms": "Apakah maksud 'VPN'?",
+"o": [
+[
+"Virtual Private Network",
+"Virtual Private Network"
+],
+[
+"Very Protected Node",
+"Very Protected Node"
+],
+[
+"Virtual Public Net",
+"Virtual Public Net"
+],
+[
+"Verified Personal Network",
+"Verified Personal Network"
+]
+],
+"a": 0,
+"xe": "Virtual Private Network.",
+"xm": "Rangkaian Peribadi Maya."
+},
+{
+"k": "te-117",
+"t": "MC",
+"d": "H",
+"en": "What does 'ROM' stand for?",
+"ms": "Apakah maksud 'ROM'?",
+"o": [
+[
+"Read-Only Memory",
+"Read-Only Memory"
+],
+[
+"Random Output Memory",
+"Random Output Memory"
+],
+[
+"Run On Machine",
+"Run On Machine"
+],
+[
+"Rapid Operating Mode",
+"Rapid Operating Mode"
+]
+],
+"a": 0,
+"xe": "Read-Only Memory.",
+"xm": "Ingatan Baca Sahaja."
+},
+{
+"k": "te-118",
+"t": "MC",
+"d": "H",
+"en": "What does 'LAN' stand for?",
+"ms": "Apakah maksud 'LAN'?",
+"o": [
+[
+"Long-range Antenna Network",
+"Long-range Antenna Network"
+],
+[
+"Local Area Network",
+"Local Area Network"
+],
+[
+"Large Access Node",
+"Large Access Node"
+],
+[
+"Linked Area Net",
+"Linked Area Net"
+]
+],
+"a": 1,
+"xe": "Local Area Network.",
+"xm": "Rangkaian Kawasan Setempat."
+},
+{
+"k": "te-119",
+"t": "MC",
+"d": "H",
+"en": "What does 'ISP' stand for?",
+"ms": "Apakah maksud 'ISP'?",
+"o": [
+[
+"Internet Safety Protocol",
+"Internet Safety Protocol"
+],
+[
+"Integrated Signal Processor",
+"Integrated Signal Processor"
+],
+[
+"Internet Service Provider",
+"Internet Service Provider"
+],
+[
+"Internal System Program",
+"Internal System Program"
+]
+],
+"a": 2,
+"xe": "E.g. Unifi, Maxis, TIME.",
+"xm": "Cth. Unifi, Maxis, TIME."
+},
+{
+"k": "te-120",
+"t": "MC",
+"d": "H",
+"en": "What does 'SIM' stand for in 'SIM card'?",
+"ms": "Apakah maksud 'SIM' dalam 'kad SIM'?",
+"o": [
+[
+"Smart Internet Module",
+"Smart Internet Module"
+],
+[
+"Secure Information Memory",
+"Secure Information Memory"
+],
+[
+"System Identity Mode",
+"System Identity Mode"
+],
+[
+"Subscriber Identity Module",
+"Subscriber Identity Module"
+]
+],
+"a": 3,
+"xe": "Subscriber Identity Module.",
+"xm": "Subscriber Identity Module."
+},
+{
+"k": "te-121",
+"t": "MC",
+"d": "H",
+"en": "Who created the Linux kernel in 1991?",
+"ms": "Siapakah mencipta kernel Linux pada 1991?",
+"o": [
+[
+"Richard Stallman",
+"Richard Stallman"
+],
+[
+"Dennis Ritchie",
+"Dennis Ritchie"
+],
+[
+"Ken Thompson",
+"Ken Thompson"
+],
+[
+"Linus Torvalds",
+"Linus Torvalds"
+]
+],
+"a": 3,
+"xe": "Linus Torvalds.",
+"xm": "Linus Torvalds."
+},
+{
+"k": "te-122",
+"t": "MC",
+"d": "H",
+"en": "Who is often called the 'father of the computer' for designing the Analytical Engine?",
+"ms": "Siapakah sering digelar 'bapa komputer' kerana mereka Enjin Analitis?",
+"o": [
+[
+"Charles Babbage",
+"Charles Babbage"
+],
+[
+"Alan Turing",
+"Alan Turing"
+],
+[
+"John von Neumann",
+"John von Neumann"
+],
+[
+"Blaise Pascal",
+"Blaise Pascal"
+]
+],
+"a": 0,
+"xe": "Charles Babbage.",
+"xm": "Charles Babbage."
+},
+{
+"k": "te-123",
+"t": "MC",
+"d": "H",
+"en": "Who is considered the first computer programmer?",
+"ms": "Siapakah dianggap pengatur cara komputer pertama?",
+"o": [
+[
+"Alan Turing",
+"Alan Turing"
+],
+[
+"Margaret Hamilton",
+"Margaret Hamilton"
+],
+[
+"Ada Lovelace",
+"Ada Lovelace"
+],
+[
+"Grace Hopper",
+"Grace Hopper"
+]
+],
+"a": 2,
+"xe": "Ada Lovelace, 1840s.",
+"xm": "Ada Lovelace, 1840-an."
+},
+{
+"k": "te-124",
+"t": "MC",
+"d": "H",
+"en": "Which British mathematician helped break the Enigma code?",
+"ms": "Ahli matematik British manakah membantu memecahkan kod Enigma?",
+"o": [
+[
+"Isaac Newton",
+"Isaac Newton"
+],
+[
+"Tim Berners-Lee",
+"Tim Berners-Lee"
+],
+[
+"Alan Turing",
+"Alan Turing"
+],
+[
+"Charles Babbage",
+"Charles Babbage"
+]
+],
+"a": 2,
+"xe": "Alan Turing.",
+"xm": "Alan Turing."
+},
+{
+"k": "te-125",
+"t": "MC",
+"d": "H",
+"en": "Which programming language is mainly used to make web pages interactive in the browser?",
+"ms": "Bahasa pengaturcaraan manakah digunakan terutamanya untuk menjadikan laman web interaktif dalam pelayar?",
+"o": [
+[
+"Fortran",
+"Fortran"
+],
+[
+"JavaScript",
+"JavaScript"
+],
+[
+"C",
+"C"
+],
+[
+"COBOL",
+"COBOL"
+]
+],
+"a": 1,
+"xe": "JavaScript.",
+"xm": "JavaScript."
+},
+{
+"k": "te-126",
+"t": "MC",
+"d": "H",
+"en": "Which company developed the Swift programming language?",
+"ms": "Syarikat manakah membangunkan bahasa pengaturcaraan Swift?",
+"o": [
+[
+"Meta",
+"Meta"
+],
+[
+"Apple",
+"Apple"
+],
+[
+"Google",
+"Google"
+],
+[
+"Microsoft",
+"Microsoft"
+]
+],
+"a": 1,
+"xe": "Apple, 2014.",
+"xm": "Apple, 2014."
+},
+{
+"k": "te-127",
+"t": "MC",
+"d": "H",
+"en": "Which company created the Kotlin language?",
+"ms": "Syarikat manakah mencipta bahasa Kotlin?",
+"o": [
+[
+"Google",
+"Google"
+],
+[
+"Oracle",
+"Oracle"
+],
+[
+"Apple",
+"Apple"
+],
+[
+"JetBrains",
+"JetBrains"
+]
+],
+"a": 3,
+"xe": "JetBrains.",
+"xm": "JetBrains."
+},
+{
+"k": "te-128",
+"t": "MC",
+"d": "H",
+"en": "Which company bought YouTube in 2006?",
+"ms": "Syarikat manakah membeli YouTube pada 2006?",
+"o": [
+[
+"Google",
+"Google"
+],
+[
+"Yahoo",
+"Yahoo"
+],
+[
+"Microsoft",
+"Microsoft"
+],
+[
+"Facebook",
+"Facebook"
+]
+],
+"a": 0,
+"xe": "Google, for $1.65 billion.",
+"xm": "Google, AS$1.65 bilion."
+},
+{
+"k": "te-129",
+"t": "MC",
+"d": "H",
+"en": "Which company did Elon Musk buy in 2022 and rename 'X'?",
+"ms": "Syarikat manakah dibeli Elon Musk pada 2022 dan dinamakan semula 'X'?",
+"o": [
+[
+"Tumblr",
+"Tumblr"
+],
+[
+"LinkedIn",
+"LinkedIn"
+],
+[
+"Twitter",
+"Twitter"
+],
+[
+"Reddit",
+"Reddit"
+]
+],
+"a": 2,
+"xe": "Twitter.",
+"xm": "Twitter."
+},
+{
+"k": "te-130",
+"t": "MC",
+"d": "H",
+"en": "Which company owns LinkedIn?",
+"ms": "Syarikat manakah memiliki LinkedIn?",
+"o": [
+[
+"Microsoft",
+"Microsoft"
+],
+[
+"Meta",
+"Meta"
+],
+[
+"Google",
+"Google"
+],
+[
+"Oracle",
+"Oracle"
+]
+],
+"a": 0,
+"xe": "Microsoft, since 2016.",
+"xm": "Microsoft, sejak 2016."
+},
+{
+"k": "te-131",
+"t": "MC",
+"d": "H",
+"en": "Which company makes the GeForce graphics cards?",
+"ms": "Syarikat manakah membuat kad grafik GeForce?",
+"o": [
+[
+"Intel",
+"Intel"
+],
+[
+"Qualcomm",
+"Qualcomm"
+],
+[
+"Nvidia",
+"Nvidia"
+],
+[
+"AMD",
+"AMD"
+]
+],
+"a": 2,
+"xe": "Nvidia.",
+"xm": "Nvidia."
+},
+{
+"k": "te-132",
+"t": "MC",
+"d": "H",
+"en": "Which company makes Snapdragon mobile chips?",
+"ms": "Syarikat manakah membuat cip mudah alih Snapdragon?",
+"o": [
+[
+"MediaTek",
+"MediaTek"
+],
+[
+"Apple",
+"Apple"
+],
+[
+"Qualcomm",
+"Qualcomm"
+],
+[
+"Intel",
+"Intel"
+]
+],
+"a": 2,
+"xe": "Qualcomm.",
+"xm": "Qualcomm."
+},
+{
+"k": "te-133",
+"t": "MC",
+"d": "H",
+"en": "Which Taiwanese company is the world's largest contract chipmaker?",
+"ms": "Syarikat Taiwan manakah pembuat cip kontrak terbesar dunia?",
+"o": [
+[
+"Foxconn",
+"Foxconn"
+],
+[
+"Acer",
+"Acer"
+],
+[
+"ASUS",
+"ASUS"
+],
+[
+"TSMC",
+"TSMC"
+]
+],
+"a": 3,
+"xe": "TSMC.",
+"xm": "TSMC."
+},
+{
+"k": "te-134",
+"t": "MC",
+"d": "H",
+"en": "Which Chinese company makes the WeChat app?",
+"ms": "Syarikat China manakah membuat aplikasi WeChat?",
+"o": [
+[
+"Tencent",
+"Tencent"
+],
+[
+"Alibaba",
+"Alibaba"
+],
+[
+"Baidu",
+"Baidu"
+],
+[
+"Huawei",
+"Huawei"
+]
+],
+"a": 0,
+"xe": "Tencent.",
+"xm": "Tencent."
+},
+{
+"k": "te-135",
+"t": "MC",
+"d": "H",
+"en": "Who founded Alibaba?",
+"ms": "Siapakah pengasas Alibaba?",
+"o": [
+[
+"Lei Jun",
+"Lei Jun"
+],
+[
+"Jack Ma",
+"Jack Ma"
+],
+[
+"Pony Ma",
+"Pony Ma"
+],
+[
+"Robin Li",
+"Robin Li"
+]
+],
+"a": 1,
+"xe": "Jack Ma, 1999.",
+"xm": "Jack Ma, 1999."
+},
+{
+"k": "te-136",
+"t": "MC",
+"d": "H",
+"en": "In which year was the World Wide Web proposed by Tim Berners-Lee?",
+"ms": "Pada tahun berapakah World Wide Web dicadangkan oleh Tim Berners-Lee?",
+"o": [
+[
+"1979",
+"1979"
+],
+[
+"1995",
+"1995"
+],
+[
+"2000",
+"2000"
+],
+[
+"1989",
+"1989"
+]
+],
+"a": 3,
+"xe": "March 1989, at CERN.",
+"xm": "Mac 1989, di CERN."
+},
+{
+"k": "te-137",
+"t": "MC",
+"d": "H",
+"en": "What is the brain of a computer called?",
+"ms": "Apakah nama otak komputer?",
+"o": [
+[
+"CPU",
+"CPU"
+],
+[
+"RAM",
+"RAM"
+],
+[
+"SSD",
+"SSD"
+],
+[
+"PSU",
+"PSU"
+]
+],
+"a": 0,
+"xe": "The processor.",
+"xm": "Pemproses."
+},
+{
+"k": "te-138",
+"t": "MC",
+"d": "H",
+"en": "Which unit measures a CPU's clock speed?",
+"ms": "Unit manakah mengukur kelajuan jam CPU?",
+"o": [
+[
+"Watts",
+"Watt"
+],
+[
+"Pixels",
+"Piksel"
+],
+[
+"Gigahertz",
+"Gigahertz"
+],
+[
+"Gigabytes",
+"Gigabait"
+]
+],
+"a": 2,
+"xe": "GHz.",
+"xm": "GHz."
+},
+{
+"k": "te-139",
+"t": "MC",
+"d": "H",
+"en": "What is a 'pixel'?",
+"ms": "Apakah 'piksel'?",
+"o": [
+[
+"A cable",
+"Kabel"
+],
+[
+"The smallest dot of a digital image",
+"Titik terkecil imej digital"
+],
+[
+"A type of virus",
+"Sejenis virus"
+],
+[
+"A unit of storage",
+"Unit storan"
+]
+],
+"a": 1,
+"xe": "Picture element.",
+"xm": "Unsur gambar."
+},
+{
+"k": "te-140",
+"t": "MC",
+"d": "H",
+"en": "What does '4K' resolution roughly refer to?",
+"ms": "Resolusi '4K' merujuk lebih kurang kepada apa?",
+"o": [
+[
+"4 screens",
+"4 skrin"
+],
+[
+"About 4,000 pixels wide",
+"Kira-kira 4,000 piksel lebar"
+],
+[
+"4,000 colours",
+"4,000 warna"
+],
+[
+"4 kilobytes",
+"4 kilobait"
+]
+],
+"a": 1,
+"xe": "3840 × 2160 for TVs.",
+"xm": "3840 × 2160 untuk TV."
+},
+{
+"k": "te-141",
+"t": "MC",
+"d": "H",
+"en": "What kind of malware locks your files and demands payment?",
+"ms": "Perisian hasad jenis apakah mengunci fail anda dan meminta bayaran?",
+"o": [
+[
+"Freeware",
+"Perisian percuma"
+],
+[
+"Ransomware",
+"Perisian tebusan"
+],
+[
+"Adware",
+"Perisian iklan"
+],
+[
+"Spyware",
+"Perisian intip"
+]
+],
+"a": 1,
+"xe": "Ransomware.",
+"xm": "Perisian tebusan."
+},
+{
+"k": "te-142",
+"t": "MC",
+"d": "H",
+"en": "What is a 'bug' in software?",
+"ms": "Apakah 'pepijat' dalam perisian?",
+"o": [
+[
+"An error in the code",
+"Ralat dalam kod"
+],
+[
+"A fast computer",
+"Komputer laju"
+],
+[
+"A security key",
+"Kunci keselamatan"
+],
+[
+"A new feature",
+"Ciri baharu"
+]
+],
+"a": 0,
+"xe": "A defect.",
+"xm": "Kecacatan."
+},
+{
+"k": "te-143",
+"t": "MC",
+"d": "H",
+"en": "Which company first released the Walkman in 1979?",
+"ms": "Syarikat manakah mula mengeluarkan Walkman pada 1979?",
+"o": [
+[
+"Sony",
+"Sony"
+],
+[
+"Panasonic",
+"Panasonic"
+],
+[
+"Philips",
+"Philips"
+],
+[
+"Toshiba",
+"Toshiba"
+]
+],
+"a": 0,
+"xe": "Sony.",
+"xm": "Sony."
+},
+{
+"k": "te-144",
+"t": "MC",
+"d": "H",
+"en": "Which Finnish company was once the world's largest mobile-phone maker?",
+"ms": "Syarikat Finland manakah pernah menjadi pembuat telefon bimbit terbesar dunia?",
+"o": [
+[
+"Nokia",
+"Nokia"
+],
+[
+"Ericsson",
+"Ericsson"
+],
+[
+"Motorola",
+"Motorola"
+],
+[
+"BlackBerry",
+"BlackBerry"
+]
+],
+"a": 0,
+"xe": "Nokia.",
+"xm": "Nokia."
+},
+{
+"k": "te-145",
+"t": "TF",
+"d": "H",
+"en": "Wi-Fi and Bluetooth both use radio waves.",
+"ms": "Wi-Fi dan Bluetooth kedua-duanya menggunakan gelombang radio.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "te-146",
+"t": "TF",
+"d": "H",
+"en": "'Open source' means the source code is publicly available.",
+"ms": "'Sumber terbuka' bermaksud kod sumber tersedia secara terbuka.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "te-147",
+"t": "TF",
+"d": "H",
+"en": "An SSD has spinning disks inside.",
+"ms": "SSD mempunyai cakera berputar di dalamnya.",
+"a": false,
+"xe": "SSDs use flash memory; HDDs spin.",
+"xm": "SSD guna memori kilat; HDD berputar."
+},
+{
+"k": "te-148",
+"t": "NUM",
+"d": "H",
+"en": "How many bits are in an IPv4 address?",
+"ms": "Berapakah bit dalam alamat IPv4?",
+"a": 32,
+"xe": "32 bits.",
+"xm": "32 bit."
+},
+{
+"k": "te-149",
+"t": "MC",
+"d": "X",
+"en": "What does 'ASCII' stand for?",
+"ms": "Apakah maksud 'ASCII'?",
+"o": [
+[
+"American Standard Code for Information Interchange",
+"American Standard Code for Information Interchange"
+],
+[
+"Advanced System Code for Internet Interface",
+"Advanced System Code for Internet Interface"
+],
+[
+"Automatic Signal Coding for Information Input",
+"Automatic Signal Coding for Information Input"
+],
+[
+"American Software Character Index",
+"American Software Character Index"
+]
+],
+"a": 0,
+"xe": "A 7-bit character code.",
+"xm": "Kod aksara 7-bit."
+},
+{
+"k": "te-150",
+"t": "MC",
+"d": "X",
+"en": "How many characters can standard 7-bit ASCII represent?",
+"ms": "Berapakah aksara boleh diwakili ASCII 7-bit standard?",
+"o": [
+[
+"256",
+"256"
+],
+[
+"64",
+"64"
+],
+[
+"512",
+"512"
+],
+[
+"128",
+"128"
+]
+],
+"a": 3,
+"xe": "2^7 = 128.",
+"xm": "2^7 = 128."
+},
+{
+"k": "te-151",
+"t": "MC",
+"d": "X",
+"en": "How many bits are in an IPv6 address?",
+"ms": "Berapakah bit dalam alamat IPv6?",
+"o": [
+[
+"128",
+"128"
+],
+[
+"64",
+"64"
+],
+[
+"32",
+"32"
+],
+[
+"256",
+"256"
+]
+],
+"a": 0,
+"xe": "128 bits.",
+"xm": "128 bit."
+},
+{
+"k": "te-152",
+"t": "MC",
+"d": "X",
+"en": "Which port number is the default for HTTPS?",
+"ms": "Nombor port manakah lalai untuk HTTPS?",
+"o": [
+[
+"80",
+"80"
+],
+[
+"21",
+"21"
+],
+[
+"8080",
+"8080"
+],
+[
+"443",
+"443"
+]
+],
+"a": 3,
+"xe": "443.",
+"xm": "443."
+},
+{
+"k": "te-153",
+"t": "MC",
+"d": "X",
+"en": "Which port number is the default for HTTP?",
+"ms": "Nombor port manakah lalai untuk HTTP?",
+"o": [
+[
+"25",
+"25"
+],
+[
+"80",
+"80"
+],
+[
+"443",
+"443"
+],
+[
+"22",
+"22"
+]
+],
+"a": 1,
+"xe": "80.",
+"xm": "80."
+},
+{
+"k": "te-154",
+"t": "MC",
+"d": "X",
+"en": "Which port does SSH use by default?",
+"ms": "Port manakah digunakan SSH secara lalai?",
+"o": [
+[
+"25",
+"25"
+],
+[
+"22",
+"22"
+],
+[
+"21",
+"21"
+],
+[
+"23",
+"23"
+]
+],
+"a": 1,
+"xe": "22.",
+"xm": "22."
+},
+{
+"k": "te-155",
+"t": "MC",
+"d": "X",
+"en": "What does 'SQL' stand for?",
+"ms": "Apakah maksud 'SQL'?",
+"o": [
+[
+"Structured Query Language",
+"Structured Query Language"
+],
+[
+"Simple Question Logic",
+"Simple Question Logic"
+],
+[
+"System Query Link",
+"System Query Link"
+],
+[
+"Standard Quality Language",
+"Standard Quality Language"
+]
+],
+"a": 0,
+"xe": "Database language.",
+"xm": "Bahasa pangkalan data."
+},
+{
+"k": "te-156",
+"t": "MC",
+"d": "X",
+"en": "Who created the C programming language?",
+"ms": "Siapakah mencipta bahasa pengaturcaraan C?",
+"o": [
+[
+"James Gosling",
+"James Gosling"
+],
+[
+"Guido van Rossum",
+"Guido van Rossum"
+],
+[
+"Dennis Ritchie",
+"Dennis Ritchie"
+],
+[
+"Bjarne Stroustrup",
+"Bjarne Stroustrup"
+]
+],
+"a": 2,
+"xe": "Dennis Ritchie, Bell Labs.",
+"xm": "Dennis Ritchie, Bell Labs."
+},
+{
+"k": "te-157",
+"t": "MC",
+"d": "X",
+"en": "Who created C++?",
+"ms": "Siapakah mencipta C++?",
+"o": [
+[
+"James Gosling",
+"James Gosling"
+],
+[
+"Ken Thompson",
+"Ken Thompson"
+],
+[
+"Bjarne Stroustrup",
+"Bjarne Stroustrup"
+],
+[
+"Dennis Ritchie",
+"Dennis Ritchie"
+]
+],
+"a": 2,
+"xe": "Bjarne Stroustrup.",
+"xm": "Bjarne Stroustrup."
+},
+{
+"k": "te-158",
+"t": "MC",
+"d": "X",
+"en": "Who created Python?",
+"ms": "Siapakah mencipta Python?",
+"o": [
+[
+"James Gosling",
+"James Gosling"
+],
+[
+"Larry Wall",
+"Larry Wall"
+],
+[
+"Yukihiro Matsumoto",
+"Yukihiro Matsumoto"
+],
+[
+"Guido van Rossum",
+"Guido van Rossum"
+]
+],
+"a": 3,
+"xe": "Guido van Rossum, 1991.",
+"xm": "Guido van Rossum, 1991."
+},
+{
+"k": "te-159",
+"t": "MC",
+"d": "X",
+"en": "Who is credited as the main creator of Java?",
+"ms": "Siapakah dikreditkan sebagai pencipta utama Java?",
+"o": [
+[
+"Brendan Eich",
+"Brendan Eich"
+],
+[
+"Dennis Ritchie",
+"Dennis Ritchie"
+],
+[
+"Anders Hejlsberg",
+"Anders Hejlsberg"
+],
+[
+"James Gosling",
+"James Gosling"
+]
+],
+"a": 3,
+"xe": "James Gosling, Sun Microsystems.",
+"xm": "James Gosling, Sun Microsystems."
+},
+{
+"k": "te-160",
+"t": "MC",
+"d": "X",
+"en": "Who created JavaScript in 1995?",
+"ms": "Siapakah mencipta JavaScript pada 1995?",
+"o": [
+[
+"Rasmus Lerdorf",
+"Rasmus Lerdorf"
+],
+[
+"Brendan Eich",
+"Brendan Eich"
+],
+[
+"James Gosling",
+"James Gosling"
+],
+[
+"Tim Berners-Lee",
+"Tim Berners-Lee"
+]
+],
+"a": 1,
+"xe": "Brendan Eich, at Netscape.",
+"xm": "Brendan Eich, di Netscape."
+},
+{
+"k": "te-161",
+"t": "MC",
+"d": "X",
+"en": "Who created the Ruby language?",
+"ms": "Siapakah mencipta bahasa Ruby?",
+"o": [
+[
+"Guido van Rossum",
+"Guido van Rossum"
+],
+[
+"Larry Wall",
+"Larry Wall"
+],
+[
+"Rasmus Lerdorf",
+"Rasmus Lerdorf"
+],
+[
+"Yukihiro Matsumoto",
+"Yukihiro Matsumoto"
+]
+],
+"a": 3,
+"xe": "'Matz', Japan.",
+"xm": "'Matz', Jepun."
+},
+{
+"k": "te-162",
+"t": "MC",
+"d": "X",
+"en": "Who created the PHP language?",
+"ms": "Siapakah mencipta bahasa PHP?",
+"o": [
+[
+"Brendan Eich",
+"Brendan Eich"
+],
+[
+"Linus Torvalds",
+"Linus Torvalds"
+],
+[
+"Rasmus Lerdorf",
+"Rasmus Lerdorf"
+],
+[
+"Larry Wall",
+"Larry Wall"
+]
+],
+"a": 2,
+"xe": "Rasmus Lerdorf.",
+"xm": "Rasmus Lerdorf."
+},
+{
+"k": "te-163",
+"t": "MC",
+"d": "X",
+"en": "Who created Git?",
+"ms": "Siapakah mencipta Git?",
+"o": [
+[
+"Linus Torvalds",
+"Linus Torvalds"
+],
+[
+"Richard Stallman",
+"Richard Stallman"
+],
+[
+"Bill Joy",
+"Bill Joy"
+],
+[
+"Ken Thompson",
+"Ken Thompson"
+]
+],
+"a": 0,
+"xe": "Linus Torvalds, 2005.",
+"xm": "Linus Torvalds, 2005."
+},
+{
+"k": "te-164",
+"t": "MC",
+"d": "X",
+"en": "Which company bought GitHub in 2018?",
+"ms": "Syarikat manakah membeli GitHub pada 2018?",
+"o": [
+[
+"Oracle",
+"Oracle"
+],
+[
+"IBM",
+"IBM"
+],
+[
+"Microsoft",
+"Microsoft"
+],
+[
+"Google",
+"Google"
+]
+],
+"a": 2,
+"xe": "Microsoft.",
+"xm": "Microsoft."
+},
+{
+"k": "te-165",
+"t": "MC",
+"d": "X",
+"en": "Which company acquired Sun Microsystems (and Java) in 2010?",
+"ms": "Syarikat manakah mengambil alih Sun Microsystems (dan Java) pada 2010?",
+"o": [
+[
+"IBM",
+"IBM"
+],
+[
+"Microsoft",
+"Microsoft"
+],
+[
+"Google",
+"Google"
+],
+[
+"Oracle",
+"Oracle"
+]
+],
+"a": 3,
+"xe": "Oracle.",
+"xm": "Oracle."
+},
+{
+"k": "te-166",
+"t": "MC",
+"d": "X",
+"en": "What was the precursor network to the internet, funded by the US Defense Department?",
+"ms": "Apakah rangkaian pendahulu internet yang dibiayai Jabatan Pertahanan AS?",
+"o": [
+[
+"USENET",
+"USENET"
+],
+[
+"BITNET",
+"BITNET"
+],
+[
+"ARPANET",
+"ARPANET"
+],
+[
+"ETHERNET",
+"ETHERNET"
+]
+],
+"a": 2,
+"xe": "ARPANET, 1969.",
+"xm": "ARPANET, 1969."
+},
+{
+"k": "te-167",
+"t": "MC",
+"d": "X",
+"en": "Who sent the first network email, using the '@' sign, in 1971?",
+"ms": "Siapakah menghantar e-mel rangkaian pertama, menggunakan '@', pada 1971?",
+"o": [
+[
+"Vint Cerf",
+"Vint Cerf"
+],
+[
+"Tim Berners-Lee",
+"Tim Berners-Lee"
+],
+[
+"Bob Kahn",
+"Bob Kahn"
+],
+[
+"Ray Tomlinson",
+"Ray Tomlinson"
+]
+],
+"a": 3,
+"xe": "Ray Tomlinson.",
+"xm": "Ray Tomlinson."
+},
+{
+"k": "te-168",
+"t": "MC",
+"d": "X",
+"en": "Which two people are called the 'fathers of the internet' for designing TCP/IP?",
+"ms": "Siapakah dua orang digelar 'bapa internet' kerana mereka TCP/IP?",
+"o": [
+[
+"Vint Cerf and Bob Kahn",
+"Vint Cerf dan Bob Kahn"
+],
+[
+"Bill Gates and Paul Allen",
+"Bill Gates dan Paul Allen"
+],
+[
+"Larry Page and Sergey Brin",
+"Larry Page dan Sergey Brin"
+],
+[
+"Ken Thompson and Dennis Ritchie",
+"Ken Thompson dan Dennis Ritchie"
+]
+],
+"a": 0,
+"xe": "Cerf and Kahn.",
+"xm": "Cerf dan Kahn."
+},
+{
+"k": "te-169",
+"t": "MC",
+"d": "X",
+"en": "Who coined the term 'artificial intelligence' in 1955–56?",
+"ms": "Siapakah mencipta istilah 'kecerdasan buatan' pada 1955–56?",
+"o": [
+[
+"Marvin Minsky",
+"Marvin Minsky"
+],
+[
+"Herbert Simon",
+"Herbert Simon"
+],
+[
+"John McCarthy",
+"John McCarthy"
+],
+[
+"Alan Turing",
+"Alan Turing"
+]
+],
+"a": 2,
+"xe": "John McCarthy.",
+"xm": "John McCarthy."
+},
+{
+"k": "te-170",
+"t": "MC",
+"d": "X",
+"en": "What is the 'Turing test' meant to check?",
+"ms": "Apakah tujuan 'ujian Turing'?",
+"o": [
+[
+"Battery life",
+"Hayat bateri"
+],
+[
+"Whether a machine's conversation is indistinguishable from a human's",
+"Sama ada perbualan mesin tidak dapat dibezakan daripada manusia"
+],
+[
+"A CPU's speed",
+"Kelajuan CPU"
+],
+[
+"Network security",
+"Keselamatan rangkaian"
+]
+],
+"a": 1,
+"xe": "Proposed by Alan Turing in 1950.",
+"xm": "Dicadangkan Alan Turing pada 1950."
+},
+{
+"k": "te-171",
+"t": "MC",
+"d": "X",
+"en": "What does 'GPT' stand for in ChatGPT?",
+"ms": "Apakah maksud 'GPT' dalam ChatGPT?",
+"o": [
+[
+"Global Processing Tool",
+"Global Processing Tool"
+],
+[
+"Guided Prediction Text",
+"Guided Prediction Text"
+],
+[
+"Generative Pre-trained Transformer",
+"Generative Pre-trained Transformer"
+],
+[
+"General Purpose Technology",
+"General Purpose Technology"
+]
+],
+"a": 2,
+"xe": "Generative Pre-trained Transformer.",
+"xm": "Generative Pre-trained Transformer."
+},
+{
+"k": "te-172",
+"t": "MC",
+"d": "X",
+"en": "Which company's co-founder Gordon Moore gave his name to 'Moore's Law'?",
+"ms": "Pengasas bersama syarikat manakah, Gordon Moore, memberi nama kepada 'Hukum Moore'?",
+"o": [
+[
+"AMD",
+"AMD"
+],
+[
+"Texas Instruments",
+"Texas Instruments"
+],
+[
+"Intel",
+"Intel"
+],
+[
+"IBM",
+"IBM"
+]
+],
+"a": 2,
+"xe": "Intel.",
+"xm": "Intel."
+},
+{
+"k": "te-173",
+"t": "MC",
+"d": "X",
+"en": "What does Moore's Law describe?",
+"ms": "Apakah yang diterangkan Hukum Moore?",
+"o": [
+[
+"Transistor counts doubling about every two years",
+"Bilangan transistor berganda kira-kira setiap dua tahun"
+],
+[
+"Internet speed halving yearly",
+"Kelajuan internet berkurang separuh setiap tahun"
+],
+[
+"Battery life doubling",
+"Hayat bateri berganda"
+],
+[
+"Screen size growth",
+"Pertumbuhan saiz skrin"
+]
+],
+"a": 0,
+"xe": "Chip density trend.",
+"xm": "Trend ketumpatan cip."
+},
+{
+"k": "te-174",
+"t": "MC",
+"d": "X",
+"en": "Which component replaced vacuum tubes and was invented at Bell Labs in 1947?",
+"ms": "Komponen manakah menggantikan tiub vakum dan dicipta di Bell Labs pada 1947?",
+"o": [
+[
+"Transistor",
+"Transistor"
+],
+[
+"Integrated circuit",
+"Litar bersepadu"
+],
+[
+"Diode",
+"Diod"
+],
+[
+"Capacitor",
+"Kapasitor"
+]
+],
+"a": 0,
+"xe": "The transistor.",
+"xm": "Transistor."
+},
+{
+"k": "te-175",
+"t": "MC",
+"d": "X",
+"en": "What was the first commercial microprocessor, released in 1971?",
+"ms": "Apakah mikropemproses komersial pertama, dikeluarkan pada 1971?",
+"o": [
+[
+"Zilog Z80",
+"Zilog Z80"
+],
+[
+"MOS 6502",
+"MOS 6502"
+],
+[
+"Intel 4004",
+"Intel 4004"
+],
+[
+"Intel 8086",
+"Intel 8086"
+]
+],
+"a": 2,
+"xe": "Intel 4004.",
+"xm": "Intel 4004."
+},
+{
+"k": "te-176",
+"t": "MC",
+"d": "X",
+"en": "Which operating system was famously launched with the song 'Start Me Up'?",
+"ms": "Sistem pengendalian manakah terkenal dilancar dengan lagu 'Start Me Up'?",
+"o": [
+[
+"Windows 95",
+"Windows 95"
+],
+[
+"Windows XP",
+"Windows XP"
+],
+[
+"Mac OS X",
+"Mac OS X"
+],
+[
+"Windows 3.1",
+"Windows 3.1"
+]
+],
+"a": 0,
+"xe": "Windows 95.",
+"xm": "Windows 95."
+},
+{
+"k": "te-177",
+"t": "MC",
+"d": "X",
+"en": "Which 1984 computer launched with a famous Super Bowl advert?",
+"ms": "Komputer 1984 manakah dilancar dengan iklan Super Bowl yang terkenal?",
+"o": [
+[
+"IBM PC",
+"IBM PC"
+],
+[
+"Commodore 64",
+"Commodore 64"
+],
+[
+"Amiga",
+"Amiga"
+],
+[
+"Apple Macintosh",
+"Apple Macintosh"
+]
+],
+"a": 3,
+"xe": "The Macintosh.",
+"xm": "Macintosh."
+},
+{
+"k": "te-178",
+"t": "MC",
+"d": "X",
+"en": "What was the name of the first web browser, made by Tim Berners-Lee?",
+"ms": "Apakah nama pelayar web pertama, dibuat oleh Tim Berners-Lee?",
+"o": [
+[
+"WorldWideWeb",
+"WorldWideWeb"
+],
+[
+"Mosaic",
+"Mosaic"
+],
+[
+"Netscape Navigator",
+"Netscape Navigator"
+],
+[
+"Lynx",
+"Lynx"
+]
+],
+"a": 0,
+"xe": "Later renamed Nexus.",
+"xm": "Kemudian dinamakan Nexus."
+},
+{
+"k": "te-179",
+"t": "MC",
+"d": "X",
+"en": "Which early graphical browser (1993) helped popularise the web?",
+"ms": "Pelayar grafik awal (1993) manakah membantu mempopularkan web?",
+"o": [
+[
+"Mosaic",
+"Mosaic"
+],
+[
+"Opera",
+"Opera"
+],
+[
+"Safari",
+"Safari"
+],
+[
+"Chrome",
+"Chrome"
+]
+],
+"a": 0,
+"xe": "NCSA Mosaic.",
+"xm": "NCSA Mosaic."
+},
+{
+"k": "te-180",
+"t": "MC",
+"d": "X",
+"en": "Which data structure works on a 'last in, first out' basis?",
+"ms": "Struktur data manakah berfungsi secara 'masuk terakhir, keluar dahulu'?",
+"o": [
+[
+"Stack",
+"Tindanan"
+],
+[
+"Queue",
+"Baris gilir"
+],
+[
+"Tree",
+"Pokok"
+],
+[
+"Graph",
+"Graf"
+]
+],
+"a": 0,
+"xe": "A stack (LIFO).",
+"xm": "Tindanan (LIFO)."
+},
+{
+"k": "te-181",
+"t": "MC",
+"d": "X",
+"en": "Which data structure works on a 'first in, first out' basis?",
+"ms": "Struktur data manakah berfungsi secara 'masuk dahulu, keluar dahulu'?",
+"o": [
+[
+"Array",
+"Tatasusunan"
+],
+[
+"Queue",
+"Baris gilir"
+],
+[
+"Stack",
+"Tindanan"
+],
+[
+"Heap",
+"Timbunan"
+]
+],
+"a": 1,
+"xe": "A queue (FIFO).",
+"xm": "Baris gilir (FIFO)."
+},
+{
+"k": "te-182",
+"t": "MC",
+"d": "X",
+"en": "What is the time complexity of binary search on a sorted list?",
+"ms": "Apakah kerumitan masa carian binari pada senarai tersusun?",
+"o": [
+[
+"O(1)",
+"O(1)"
+],
+[
+"O(log n)",
+"O(log n)"
+],
+[
+"O(n)",
+"O(n)"
+],
+[
+"O(n²)",
+"O(n²)"
+]
+],
+"a": 1,
+"xe": "Halves the range each step.",
+"xm": "Membahagi dua julat setiap langkah."
+},
+{
+"k": "te-183",
+"t": "MC",
+"d": "X",
+"en": "What is 1010 in binary as a decimal number?",
+"ms": "Apakah 1010 dalam binari sebagai nombor perpuluhan?",
+"o": [
+[
+"8",
+"8"
+],
+[
+"5",
+"5"
+],
+[
+"10",
+"10"
+],
+[
+"12",
+"12"
+]
+],
+"a": 2,
+"xe": "8 + 2 = 10.",
+"xm": "8 + 2 = 10."
+},
+{
+"k": "te-184",
+"t": "MC",
+"d": "X",
+"en": "What is the hexadecimal value 'FF' in decimal?",
+"ms": "Apakah nilai heksadesimal 'FF' dalam perpuluhan?",
+"o": [
+[
+"15",
+"15"
+],
+[
+"100",
+"100"
+],
+[
+"255",
+"255"
+],
+[
+"256",
+"256"
+]
+],
+"a": 2,
+"xe": "15×16 + 15.",
+"xm": "15×16 + 15."
+},
+{
+"k": "te-185",
+"t": "MC",
+"d": "X",
+"en": "Which type of encryption uses a public key and a private key?",
+"ms": "Jenis penyulitan manakah menggunakan kunci awam dan kunci peribadi?",
+"o": [
+[
+"Hashing",
+"Pencincangan"
+],
+[
+"Caesar cipher",
+"Sifer Caesar"
+],
+[
+"Asymmetric",
+"Asimetri"
+],
+[
+"Symmetric",
+"Simetri"
+]
+],
+"a": 2,
+"xe": "E.g. RSA.",
+"xm": "Cth. RSA."
+},
+{
+"k": "te-186",
+"t": "MC",
+"d": "X",
+"en": "What does a hash function produce?",
+"ms": "Apakah yang dihasilkan fungsi cincang?",
+"o": [
+[
+"A fixed-size digest",
+"Ringkasan bersaiz tetap"
+],
+[
+"A decrypted message",
+"Mesej dinyahsulit"
+],
+[
+"A random password",
+"Kata laluan rawak"
+],
+[
+"An IP address",
+"Alamat IP"
+]
+],
+"a": 0,
+"xe": "One-way, fixed length.",
+"xm": "Sehala, panjang tetap."
+},
+{
+"k": "te-187",
+"t": "MC",
+"d": "X",
+"en": "In 2000, which worm spread through emails with the subject 'ILOVEYOU'?",
+"ms": "Pada 2000, cecacing manakah merebak melalui e-mel bertajuk 'ILOVEYOU'?",
+"o": [
+[
+"ILOVEYOU (Love Bug)",
+"ILOVEYOU (Love Bug)"
+],
+[
+"Melissa",
+"Melissa"
+],
+[
+"Code Red",
+"Code Red"
+],
+[
+"Mydoom",
+"Mydoom"
+]
+],
+"a": 0,
+"xe": "Originated in the Philippines.",
+"xm": "Berasal dari Filipina."
+},
+{
+"k": "te-188",
+"t": "MC",
+"d": "X",
+"en": "What was the 'Y2K bug' about?",
+"ms": "Apakah 'pepijat Y2K'?",
+"o": [
+[
+"Years stored as two digits",
+"Tahun disimpan sebagai dua digit"
+],
+[
+"A virus from 2000",
+"Virus dari 2000"
+],
+[
+"Overheating chips",
+"Cip terlalu panas"
+],
+[
+"A Wi-Fi flaw",
+"Kecacatan Wi-Fi"
+]
+],
+"a": 0,
+"xe": "'00' might be read as 1900.",
+"xm": "'00' mungkin dibaca sebagai 1900."
+},
+{
+"k": "te-189",
+"t": "MC",
+"d": "X",
+"en": "Which company developed the Android operating system before Google bought it in 2005?",
+"ms": "Syarikat manakah membangunkan Android sebelum dibeli Google pada 2005?",
+"o": [
+[
+"BlackBerry",
+"BlackBerry"
+],
+[
+"Android Inc.",
+"Android Inc."
+],
+[
+"Palm",
+"Palm"
+],
+[
+"Symbian",
+"Symbian"
+]
+],
+"a": 1,
+"xe": "Android Inc., founded by Andy Rubin and others.",
+"xm": "Android Inc., diasaskan Andy Rubin dan lain-lain."
+},
+{
+"k": "te-190",
+"t": "MC",
+"d": "X",
+"en": "Which company invented the compact disc together with Sony?",
+"ms": "Syarikat manakah mencipta cakera padat bersama Sony?",
+"o": [
+[
+"Panasonic",
+"Panasonic"
+],
+[
+"Toshiba",
+"Toshiba"
+],
+[
+"Samsung",
+"Samsung"
+],
+[
+"Philips",
+"Philips"
+]
+],
+"a": 3,
+"xe": "Philips and Sony.",
+"xm": "Philips dan Sony."
+},
+{
+"k": "te-191",
+"t": "MC",
+"d": "X",
+"en": "What does 'NFC' stand for?",
+"ms": "Apakah maksud 'NFC'?",
+"o": [
+[
+"Narrow Frequency Channel",
+"Narrow Frequency Channel"
+],
+[
+"Near Field Communication",
+"Near Field Communication"
+],
+[
+"Network File Control",
+"Network File Control"
+],
+[
+"New Fast Connection",
+"New Fast Connection"
+]
+],
+"a": 1,
+"xe": "Used for tap-to-pay.",
+"xm": "Digunakan untuk bayaran sentuh."
+},
+{
+"k": "te-192",
+"t": "TF",
+"d": "X",
+"en": "The first iPhone did not have an App Store at launch.",
+"ms": "iPhone pertama tidak mempunyai App Store semasa pelancaran.",
+"a": true,
+"xe": "The App Store opened in 2008.",
+"xm": "App Store dibuka pada 2008."
+},
+{
+"k": "te-193",
+"t": "TF",
+"d": "X",
+"en": "Grace Hopper worked on early compilers and COBOL.",
+"ms": "Grace Hopper bekerja pada pengkompil awal dan COBOL.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "te-194",
+"t": "TF",
+"d": "X",
+"en": "IPv6 was created mainly because IPv4 addresses were running out.",
+"ms": "IPv6 dicipta terutamanya kerana alamat IPv4 semakin habis.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "te-195",
+"t": "TF",
+"d": "X",
+"en": "A kilobyte in binary terms is 1,000 bytes.",
+"ms": "Satu kilobait dalam istilah binari ialah 1,000 bait.",
+"a": false,
+"xe": "Binary: 1,024 bytes (a kibibyte).",
+"xm": "Binari: 1,024 bait (kibibait)."
+},
+{
+"k": "te-196",
+"t": "NUM",
+"d": "X",
+"en": "What is binary 1111 in decimal?",
+"ms": "Apakah binari 1111 dalam perpuluhan?",
+"a": 15,
+"xe": "8+4+2+1.",
+"xm": "8+4+2+1."
+},
+{
+"k": "te-197",
+"t": "NUM",
+"d": "X",
+"en": "How many bytes are in a kibibyte (KiB)?",
+"ms": "Berapakah bait dalam satu kibibait (KiB)?",
+"a": 1024,
+"xe": "2^10.",
+"xm": "2^10."
+},
+{
+"k": "te-198",
+"t": "MC",
+"d": "H",
+"en": "Which company makes the Ryzen processors?",
+"ms": "Syarikat manakah membuat pemproses Ryzen?",
+"o": [
+[
+"Nvidia",
+"Nvidia"
+],
+[
+"Qualcomm",
+"Qualcomm"
+],
+[
+"AMD",
+"AMD"
+],
+[
+"Intel",
+"Intel"
+]
+],
+"a": 2,
+"xe": "AMD.",
+"xm": "AMD."
+},
+{
+"k": "te-199",
+"t": "MC",
+"d": "H",
+"en": "What does 'IoT' stand for?",
+"ms": "Apakah maksud 'IoT'?",
+"o": [
+[
+"Internet of Things",
+"Internet of Things"
+],
+[
+"Input or Transfer",
+"Input or Transfer"
+],
+[
+"Internal Online Tool",
+"Internal Online Tool"
+],
+[
+"Integrated Operating Technology",
+"Integrated Operating Technology"
+]
+],
+"a": 0,
+"xe": "Connected everyday devices.",
+"xm": "Peranti harian yang bersambung."
+},
+{
+"k": "te-200",
+"t": "MC",
+"d": "H",
+"en": "What name does the creator of Bitcoin go by?",
+"ms": "Apakah nama yang digunakan oleh pencipta Bitcoin?",
+"o": [
+[
+"Vitalik Buterin",
+"Vitalik Buterin"
+],
+[
+"Hal Finney",
+"Hal Finney"
+],
+[
+"Nick Szabo",
+"Nick Szabo"
+],
+[
+"Satoshi Nakamoto",
+"Satoshi Nakamoto"
+]
+],
+"a": 3,
+"xe": "A pseudonym, 2008.",
+"xm": "Nama samaran, 2008."
+},
+{
+"k": "te-201",
+"t": "MC",
+"d": "X",
+"en": "Which cryptocurrency was co-founded by Vitalik Buterin?",
+"ms": "Mata wang kripto manakah diasaskan bersama Vitalik Buterin?",
+"o": [
+[
+"Ethereum",
+"Ethereum"
+],
+[
+"Bitcoin",
+"Bitcoin"
+],
+[
+"Dogecoin",
+"Dogecoin"
+],
+[
+"Litecoin",
+"Litecoin"
+]
+],
+"a": 0,
+"xe": "Ethereum, 2015.",
+"xm": "Ethereum, 2015."
+},
+{
+"k": "te-202",
+"t": "MC",
+"d": "X",
+"en": "What does 'RAID' stand for in storage?",
+"ms": "Apakah maksud 'RAID' dalam storan?",
+"o": [
+[
+"Redundant Array of Independent Disks",
+"Redundant Array of Independent Disks"
+],
+[
+"Rapid Access Integrated Drive",
+"Rapid Access Integrated Drive"
+],
+[
+"Random Allocation of Indexed Data",
+"Random Allocation of Indexed Data"
+],
+[
+"Remote Archive and Internet Disk",
+"Remote Archive and Internet Disk"
+]
+],
+"a": 0,
+"xe": "Combines disks.",
+"xm": "Menggabungkan cakera."
 }
 ]
 }
