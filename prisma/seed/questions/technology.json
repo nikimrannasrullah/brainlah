@@ -1,0 +1,1078 @@
+{
+"category": "technology",
+"status": "A",
+"questions": [
+{
+"k": "te-001",
+"t": "MC",
+"d": "E",
+"en": "What does 'CPU' stand for?",
+"ms": "Apakah maksud 'CPU'?",
+"o": [
+[
+"Central Processing Unit",
+"Central Processing Unit (Unit Pemprosesan Pusat)"
+],
+[
+"Computer Personal Unit",
+"Computer Personal Unit"
+],
+[
+"Central Program Utility",
+"Central Program Utility"
+],
+[
+"Core Power Unit",
+"Core Power Unit"
+]
+],
+"a": 0,
+"xe": "The CPU executes program instructions.",
+"xm": "CPU melaksanakan arahan program."
+},
+{
+"k": "te-002",
+"t": "MC",
+"d": "E",
+"en": "What does 'WWW' stand for in a website address?",
+"ms": "Apakah maksud 'WWW' dalam alamat laman web?",
+"o": [
+[
+"World Wide Web",
+"World Wide Web"
+],
+[
+"World Web Wide",
+"World Web Wide"
+],
+[
+"Wide World Web",
+"Wide World Web"
+],
+[
+"Web World Wide",
+"Web World Wide"
+]
+],
+"a": 0,
+"xe": "World Wide Web.",
+"xm": "World Wide Web."
+},
+{
+"k": "te-003",
+"t": "MC",
+"d": "N",
+"en": "Who is credited with inventing the World Wide Web?",
+"ms": "Siapakah yang dikreditkan mencipta World Wide Web?",
+"o": [
+[
+"Tim Berners-Lee",
+"Tim Berners-Lee"
+],
+[
+"Bill Gates",
+"Bill Gates"
+],
+[
+"Steve Jobs",
+"Steve Jobs"
+],
+[
+"Vint Cerf",
+"Vint Cerf"
+]
+],
+"a": 0,
+"xe": "Berners-Lee proposed it at CERN in 1989.",
+"xm": "Berners-Lee mencadangkannya di CERN pada 1989."
+},
+{
+"k": "te-004",
+"t": "MC",
+"d": "E",
+"en": "Which company makes the iPhone?",
+"ms": "Syarikat manakah mengeluarkan iPhone?",
+"o": [
+[
+"Apple",
+"Apple"
+],
+[
+"Samsung",
+"Samsung"
+],
+[
+"Google",
+"Google"
+],
+[
+"Huawei",
+"Huawei"
+]
+],
+"a": 0,
+"xe": "Apple launched the iPhone in 2007.",
+"xm": "Apple melancarkan iPhone pada 2007."
+},
+{
+"k": "te-005",
+"t": "MC",
+"d": "N",
+"en": "In what year was the first iPhone released?",
+"ms": "Pada tahun berapakah iPhone pertama dilancarkan?",
+"o": [
+[
+"2007",
+"2007"
+],
+[
+"2005",
+"2005"
+],
+[
+"2010",
+"2010"
+],
+[
+"2001",
+"2001"
+]
+],
+"a": 0,
+"xe": "It went on sale in June 2007.",
+"xm": "Ia mula dijual pada Jun 2007."
+},
+{
+"k": "te-006",
+"t": "MC",
+"d": "N",
+"en": "Which company developed the Android operating system (now owned by)?",
+"ms": "Syarikat manakah memiliki sistem pengendalian Android?",
+"o": [
+[
+"Google",
+"Google"
+],
+[
+"Apple",
+"Apple"
+],
+[
+"Microsoft",
+"Microsoft"
+],
+[
+"Nokia",
+"Nokia"
+]
+],
+"a": 0,
+"xe": "Google bought Android Inc. in 2005.",
+"xm": "Google membeli Android Inc. pada 2005."
+},
+{
+"k": "te-007",
+"t": "MC",
+"d": "N",
+"en": "Who co-founded Microsoft with Paul Allen?",
+"ms": "Siapakah yang mengasaskan Microsoft bersama Paul Allen?",
+"o": [
+[
+"Bill Gates",
+"Bill Gates"
+],
+[
+"Steve Jobs",
+"Steve Jobs"
+],
+[
+"Larry Page",
+"Larry Page"
+],
+[
+"Mark Zuckerberg",
+"Mark Zuckerberg"
+]
+],
+"a": 0,
+"xe": "Microsoft was founded in 1975.",
+"xm": "Microsoft diasaskan pada 1975."
+},
+{
+"k": "te-008",
+"t": "MC",
+"d": "N",
+"en": "What does 'USB' stand for?",
+"ms": "Apakah maksud 'USB'?",
+"o": [
+[
+"Universal Serial Bus",
+"Universal Serial Bus"
+],
+[
+"United System Board",
+"United System Board"
+],
+[
+"Universal Storage Box",
+"Universal Storage Box"
+],
+[
+"Ultra Speed Bus",
+"Ultra Speed Bus"
+]
+],
+"a": 0,
+"xe": "Universal Serial Bus.",
+"xm": "Universal Serial Bus."
+},
+{
+"k": "te-009",
+"t": "MC",
+"d": "N",
+"en": "How many bits are in one byte?",
+"ms": "Berapakah bit dalam satu bait?",
+"o": [
+[
+"8",
+"8"
+],
+[
+"4",
+"4"
+],
+[
+"16",
+"16"
+],
+[
+"10",
+"10"
+]
+],
+"a": 0,
+"xe": "1 byte = 8 bits.",
+"xm": "1 bait = 8 bit."
+},
+{
+"k": "te-010",
+"t": "MC",
+"d": "N",
+"en": "Which number system do computers use internally?",
+"ms": "Sistem nombor manakah digunakan komputer secara dalaman?",
+"o": [
+[
+"Binary",
+"Perduaan (binari)"
+],
+[
+"Decimal",
+"Perpuluhan"
+],
+[
+"Roman",
+"Rom"
+],
+[
+"Octal",
+"Perlapanan"
+]
+],
+"a": 0,
+"xe": "Computers use binary: 0s and 1s.",
+"xm": "Komputer menggunakan binari: 0 dan 1."
+},
+{
+"k": "te-011",
+"t": "MC",
+"d": "N",
+"en": "What does 'RAM' stand for?",
+"ms": "Apakah maksud 'RAM'?",
+"o": [
+[
+"Random Access Memory",
+"Random Access Memory"
+],
+[
+"Read Always Memory",
+"Read Always Memory"
+],
+[
+"Rapid Action Module",
+"Rapid Action Module"
+],
+[
+"Run All Memory",
+"Run All Memory"
+]
+],
+"a": 0,
+"xe": "RAM is a computer's short-term working memory.",
+"xm": "RAM ialah memori kerja jangka pendek komputer."
+},
+{
+"k": "te-012",
+"t": "MC",
+"d": "N",
+"en": "Which programming language shares its name with an Indonesian island?",
+"ms": "Bahasa pengaturcaraan manakah berkongsi nama dengan sebuah pulau di Indonesia?",
+"o": [
+[
+"Java",
+"Java"
+],
+[
+"Python",
+"Python"
+],
+[
+"Ruby",
+"Ruby"
+],
+[
+"Swift",
+"Swift"
+]
+],
+"a": 0,
+"xe": "Java (Jawa) is an Indonesian island.",
+"xm": "Java (Jawa) ialah pulau di Indonesia."
+},
+{
+"k": "te-013",
+"t": "MC",
+"d": "N",
+"en": "Which language is mainly used to structure web pages?",
+"ms": "Bahasa manakah digunakan terutamanya untuk menstruktur laman web?",
+"o": [
+[
+"HTML",
+"HTML"
+],
+[
+"Python",
+"Python"
+],
+[
+"SQL",
+"SQL"
+],
+[
+"C++",
+"C++"
+]
+],
+"a": 0,
+"xe": "HTML (HyperText Markup Language) structures web pages.",
+"xm": "HTML (HyperText Markup Language) menstruktur laman web."
+},
+{
+"k": "te-014",
+"t": "MC",
+"d": "N",
+"en": "What does 'AI' stand for?",
+"ms": "Apakah maksud 'AI'?",
+"o": [
+[
+"Artificial Intelligence",
+"Kecerdasan Buatan"
+],
+[
+"Automated Internet",
+"Internet Automatik"
+],
+[
+"Advanced Interface",
+"Antara Muka Lanjutan"
+],
+[
+"Applied Information",
+"Maklumat Gunaan"
+]
+],
+"a": 0,
+"xe": "Artificial Intelligence.",
+"xm": "Kecerdasan Buatan (Artificial Intelligence)."
+},
+{
+"k": "te-015",
+"t": "MC",
+"d": "N",
+"en": "Which company created the Windows operating system?",
+"ms": "Syarikat manakah mencipta sistem pengendalian Windows?",
+"o": [
+[
+"Microsoft",
+"Microsoft"
+],
+[
+"Apple",
+"Apple"
+],
+[
+"IBM",
+"IBM"
+],
+[
+"Google",
+"Google"
+]
+],
+"a": 0,
+"xe": "Windows 1.0 was released in 1985.",
+"xm": "Windows 1.0 dilancarkan pada 1985."
+},
+{
+"k": "te-016",
+"t": "MC",
+"d": "N",
+"en": "What does 'Wi-Fi' let devices do?",
+"ms": "Apakah fungsi 'Wi-Fi' kepada peranti?",
+"o": [
+[
+"Connect to a network wirelessly",
+"Bersambung ke rangkaian tanpa wayar"
+],
+[
+"Charge wirelessly",
+"Mengecas tanpa wayar"
+],
+[
+"Print documents",
+"Mencetak dokumen"
+],
+[
+"Store files",
+"Menyimpan fail"
+]
+],
+"a": 0,
+"xe": "Wi-Fi is wireless networking.",
+"xm": "Wi-Fi ialah rangkaian tanpa wayar."
+},
+{
+"k": "te-017",
+"t": "MC",
+"d": "N",
+"en": "Which keyboard shortcut usually copies selected text on Windows?",
+"ms": "Pintasan papan kekunci manakah biasanya menyalin teks yang dipilih di Windows?",
+"o": [
+[
+"Ctrl + C",
+"Ctrl + C"
+],
+[
+"Ctrl + V",
+"Ctrl + V"
+],
+[
+"Ctrl + X",
+"Ctrl + X"
+],
+[
+"Ctrl + Z",
+"Ctrl + Z"
+]
+],
+"a": 0,
+"xe": "Ctrl+C copies, Ctrl+V pastes.",
+"xm": "Ctrl+C menyalin, Ctrl+V menampal."
+},
+{
+"k": "te-018",
+"t": "MC",
+"d": "N",
+"en": "Which keyboard shortcut usually undoes the last action on Windows?",
+"ms": "Pintasan papan kekunci manakah biasanya membatalkan tindakan terakhir di Windows?",
+"o": [
+[
+"Ctrl + Z",
+"Ctrl + Z"
+],
+[
+"Ctrl + Y",
+"Ctrl + Y"
+],
+[
+"Ctrl + U",
+"Ctrl + U"
+],
+[
+"Ctrl + D",
+"Ctrl + D"
+]
+],
+"a": 0,
+"xe": "Ctrl+Z is undo.",
+"xm": "Ctrl+Z ialah batal."
+},
+{
+"k": "te-019",
+"t": "MC",
+"d": "H",
+"en": "Which was the first widely known general-purpose electronic computer, completed in 1945?",
+"ms": "Apakah komputer elektronik serba guna pertama yang terkenal, siap pada 1945?",
+"o": [
+[
+"ENIAC",
+"ENIAC"
+],
+[
+"Apple I",
+"Apple I"
+],
+[
+"IBM PC",
+"IBM PC"
+],
+[
+"Commodore 64",
+"Commodore 64"
+]
+],
+"a": 0,
+"xe": "ENIAC was built at the University of Pennsylvania.",
+"xm": "ENIAC dibina di Universiti Pennsylvania."
+},
+{
+"k": "te-020",
+"t": "MC",
+"d": "N",
+"en": "What is the name for malicious software designed to harm computers?",
+"ms": "Apakah nama bagi perisian berniat jahat yang direka untuk merosakkan komputer?",
+"o": [
+[
+"Malware",
+"Perisian hasad (malware)"
+],
+[
+"Firmware",
+"Perisian tegar"
+],
+[
+"Freeware",
+"Perisian percuma"
+],
+[
+"Shareware",
+"Perisian kongsi"
+]
+],
+"a": 0,
+"xe": "Malware includes viruses, worms and ransomware.",
+"xm": "Perisian hasad termasuk virus, cecacing dan perisian tebusan."
+},
+{
+"k": "te-021",
+"t": "MC",
+"d": "N",
+"en": "What is 'phishing'?",
+"ms": "Apakah itu 'pancingan data' (phishing)?",
+"o": [
+[
+"Tricking people into revealing personal information",
+"Memperdaya orang supaya mendedahkan maklumat peribadi"
+],
+[
+"A type of computer cooling",
+"Sejenis penyejukan komputer"
+],
+[
+"Fast file downloading",
+"Muat turun fail pantas"
+],
+[
+"A programming language",
+"Bahasa pengaturcaraan"
+]
+],
+"a": 0,
+"xe": "Phishing uses fake messages to steal passwords or data.",
+"xm": "Pancingan data menggunakan mesej palsu untuk mencuri kata laluan atau data."
+},
+{
+"k": "te-022",
+"t": "MC",
+"d": "N",
+"en": "Which company owns YouTube?",
+"ms": "Syarikat manakah memiliki YouTube?",
+"o": [
+[
+"Google (Alphabet)",
+"Google (Alphabet)"
+],
+[
+"Meta",
+"Meta"
+],
+[
+"Microsoft",
+"Microsoft"
+],
+[
+"Amazon",
+"Amazon"
+]
+],
+"a": 0,
+"xe": "Google bought YouTube in 2006.",
+"xm": "Google membeli YouTube pada 2006."
+},
+{
+"k": "te-023",
+"t": "MC",
+"d": "N",
+"en": "Which company bought WhatsApp in 2014?",
+"ms": "Syarikat manakah membeli WhatsApp pada 2014?",
+"o": [
+[
+"Facebook (now Meta)",
+"Facebook (kini Meta)"
+],
+[
+"Google",
+"Google"
+],
+[
+"Apple",
+"Apple"
+],
+[
+"Tencent",
+"Tencent"
+]
+],
+"a": 0,
+"xe": "Facebook bought WhatsApp for about US$19 billion.",
+"xm": "Facebook membeli WhatsApp dengan harga kira-kira AS$19 bilion."
+},
+{
+"k": "te-024",
+"t": "MC",
+"d": "N",
+"en": "What does 'GPS' stand for?",
+"ms": "Apakah maksud 'GPS'?",
+"o": [
+[
+"Global Positioning System",
+"Global Positioning System"
+],
+[
+"General Path Service",
+"General Path Service"
+],
+[
+"Global Phone Signal",
+"Global Phone Signal"
+],
+[
+"Geo Position Sensor",
+"Geo Position Sensor"
+]
+],
+"a": 0,
+"xe": "GPS uses satellites to find your location.",
+"xm": "GPS menggunakan satelit untuk menentukan lokasi."
+},
+{
+"k": "te-025",
+"t": "MC",
+"d": "H",
+"en": "What does 'HTTP' stand for?",
+"ms": "Apakah maksud 'HTTP'?",
+"o": [
+[
+"HyperText Transfer Protocol",
+"HyperText Transfer Protocol"
+],
+[
+"High Tech Transfer Program",
+"High Tech Transfer Program"
+],
+[
+"HyperText Transmission Process",
+"HyperText Transmission Process"
+],
+[
+"Home Tool Transfer Protocol",
+"Home Tool Transfer Protocol"
+]
+],
+"a": 0,
+"xe": "HTTP is the protocol used by the web.",
+"xm": "HTTP ialah protokol yang digunakan web."
+},
+{
+"k": "te-026",
+"t": "MC",
+"d": "H",
+"en": "What does the 'S' in 'HTTPS' stand for?",
+"ms": "Apakah maksud huruf 'S' dalam 'HTTPS'?",
+"o": [
+[
+"Secure",
+"Secure (selamat)"
+],
+[
+"Server",
+"Server"
+],
+[
+"Speed",
+"Speed"
+],
+[
+"System",
+"System"
+]
+],
+"a": 0,
+"xe": "HTTPS encrypts the connection.",
+"xm": "HTTPS menyulitkan sambungan."
+},
+{
+"k": "te-027",
+"t": "MC",
+"d": "N",
+"en": "Which unit is larger: a gigabyte or a terabyte?",
+"ms": "Unit manakah lebih besar: gigabait atau terabait?",
+"o": [
+[
+"Terabyte",
+"Terabait"
+],
+[
+"Gigabyte",
+"Gigabait"
+],
+[
+"They are equal",
+"Sama besar"
+],
+[
+"It depends on the device",
+"Bergantung pada peranti"
+]
+],
+"a": 0,
+"xe": "1 TB is about 1,000 GB.",
+"xm": "1 TB kira-kira 1,000 GB."
+},
+{
+"k": "te-028",
+"t": "MC",
+"d": "H",
+"en": "Which company created the PlayStation?",
+"ms": "Syarikat manakah mencipta PlayStation?",
+"o": [
+[
+"Sony",
+"Sony"
+],
+[
+"Nintendo",
+"Nintendo"
+],
+[
+"Sega",
+"Sega"
+],
+[
+"Microsoft",
+"Microsoft"
+]
+],
+"a": 0,
+"xe": "The first PlayStation launched in 1994.",
+"xm": "PlayStation pertama dilancarkan pada 1994."
+},
+{
+"k": "te-029",
+"t": "MC",
+"d": "N",
+"en": "What do you call a program that translates high-level code into machine code all at once?",
+"ms": "Apakah nama program yang menterjemah kod aras tinggi kepada kod mesin sekali gus?",
+"o": [
+[
+"Compiler",
+"Pengkompil"
+],
+[
+"Browser",
+"Pelayar"
+],
+[
+"Debugger",
+"Penyahpepijat"
+],
+[
+"Spreadsheet",
+"Hamparan"
+]
+],
+"a": 0,
+"xe": "A compiler translates the whole program before running it.",
+"xm": "Pengkompil menterjemah keseluruhan program sebelum dijalankan."
+},
+{
+"k": "te-030",
+"t": "MC",
+"d": "N",
+"en": "What is the 'cloud' in cloud computing?",
+"ms": "Apakah 'awan' dalam pengkomputeran awan?",
+"o": [
+[
+"Remote servers accessed over the internet",
+"Pelayan jauh yang diakses melalui internet"
+],
+[
+"Weather satellites",
+"Satelit cuaca"
+],
+[
+"A wireless router",
+"Penghala tanpa wayar"
+],
+[
+"A type of hard disk",
+"Sejenis cakera keras"
+]
+],
+"a": 0,
+"xe": "Cloud services run on remote data centres.",
+"xm": "Perkhidmatan awan berjalan di pusat data jauh."
+},
+{
+"k": "te-031",
+"t": "MC",
+"d": "H",
+"en": "Who co-founded Apple with Steve Wozniak and Ronald Wayne?",
+"ms": "Siapakah yang mengasaskan Apple bersama Steve Wozniak dan Ronald Wayne?",
+"o": [
+[
+"Steve Jobs",
+"Steve Jobs"
+],
+[
+"Bill Gates",
+"Bill Gates"
+],
+[
+"Elon Musk",
+"Elon Musk"
+],
+[
+"Jeff Bezos",
+"Jeff Bezos"
+]
+],
+"a": 0,
+"xe": "Apple was founded in 1976.",
+"xm": "Apple diasaskan pada 1976."
+},
+{
+"k": "te-032",
+"t": "MC",
+"d": "N",
+"en": "Which company was founded by Jeff Bezos as an online bookstore?",
+"ms": "Syarikat manakah diasaskan Jeff Bezos sebagai kedai buku dalam talian?",
+"o": [
+[
+"Amazon",
+"Amazon"
+],
+[
+"eBay",
+"eBay"
+],
+[
+"Alibaba",
+"Alibaba"
+],
+[
+"Shopee",
+"Shopee"
+]
+],
+"a": 0,
+"xe": "Amazon started in 1994.",
+"xm": "Amazon bermula pada 1994."
+},
+{
+"k": "te-033",
+"t": "MC",
+"d": "H",
+"en": "In computing, what does 'URL' stand for?",
+"ms": "Dalam pengkomputeran, apakah maksud 'URL'?",
+"o": [
+[
+"Uniform Resource Locator",
+"Uniform Resource Locator"
+],
+[
+"Universal Real Link",
+"Universal Real Link"
+],
+[
+"User Resource Line",
+"User Resource Line"
+],
+[
+"Unique Remote Location",
+"Unique Remote Location"
+]
+],
+"a": 0,
+"xe": "A URL is a web address.",
+"xm": "URL ialah alamat web."
+},
+{
+"k": "te-034",
+"t": "TF",
+"d": "E",
+"en": "A smartphone is a type of computer.",
+"ms": "Telefon pintar ialah sejenis komputer.",
+"a": true,
+"xe": "It has a processor, memory and an operating system.",
+"xm": "Ia mempunyai pemproses, memori dan sistem pengendalian."
+},
+{
+"k": "te-035",
+"t": "TF",
+"d": "N",
+"en": "Python was named after a snake.",
+"ms": "Bahasa Python dinamakan sempena seekor ular.",
+"a": false,
+"xe": "It was named after the comedy group Monty Python.",
+"xm": "Ia dinamakan sempena kumpulan komedi Monty Python."
+},
+{
+"k": "te-036",
+"t": "TF",
+"d": "N",
+"en": "QR stands for 'Quick Response'.",
+"ms": "QR bermaksud 'Quick Response'.",
+"a": true,
+"xe": "QR codes were invented by Denso Wave in Japan in 1994.",
+"xm": "Kod QR dicipta oleh Denso Wave di Jepun pada 1994."
+},
+{
+"k": "te-037",
+"t": "TF",
+"d": "N",
+"en": "Bluetooth was named after a Viking-era king.",
+"ms": "Bluetooth dinamakan sempena seorang raja zaman Viking.",
+"a": true,
+"xe": "It is named after Harald 'Bluetooth' Gormsson of Denmark.",
+"xm": "Ia dinamakan sempena Harald 'Bluetooth' Gormsson dari Denmark."
+},
+{
+"k": "te-038",
+"t": "TF",
+"d": "N",
+"en": "Deleting a file always erases it permanently straight away.",
+"ms": "Memadam fail sentiasa menghapuskannya secara kekal serta-merta.",
+"a": false,
+"xe": "Files often go to a recycle bin and data can often be recovered.",
+"xm": "Fail biasanya masuk ke tong kitar semula dan data selalunya boleh dipulihkan."
+},
+{
+"k": "te-039",
+"t": "TF",
+"d": "H",
+"en": "The first computer 'bug' was a real moth found in a computer.",
+"ms": "'Pepijat' komputer pertama yang direkodkan ialah seekor rama-rama sebenar yang ditemui dalam komputer.",
+"a": true,
+"xe": "In 1947 a moth was found in the Harvard Mark II and taped into the log as the 'first actual case of bug being found'.",
+"xm": "Pada 1947 seekor rama-rama ditemui dalam Harvard Mark II dan ditampal dalam log sebagai 'kes pepijat sebenar pertama'."
+},
+{
+"k": "te-040",
+"t": "TF",
+"d": "N",
+"en": "A strong password should use your birthday.",
+"ms": "Kata laluan yang kuat patut menggunakan tarikh lahir anda.",
+"a": false,
+"xe": "Birthdays are easy to guess; use long, unique passphrases.",
+"xm": "Tarikh lahir mudah diteka; gunakan frasa laluan yang panjang dan unik."
+},
+{
+"k": "te-041",
+"t": "TF",
+"d": "H",
+"en": "Email was invented before the World Wide Web.",
+"ms": "E-mel dicipta sebelum World Wide Web.",
+"a": true,
+"xe": "Network email dates to 1971; the Web to 1989–91.",
+"xm": "E-mel rangkaian bermula pada 1971; Web pada 1989–91."
+},
+{
+"k": "te-042",
+"t": "TX",
+"d": "N",
+"en": "What is the name of the small file a website stores in your browser to remember you?",
+"ms": "Apakah nama fail kecil yang disimpan laman web dalam pelayar anda untuk mengingati anda?",
+"a": "Cookie",
+"ae": [
+"Cookies",
+"HTTP cookie"
+],
+"am": [
+"Kuki",
+"Cookie"
+],
+"xe": "A cookie.",
+"xm": "Kuki (cookie)."
+},
+{
+"k": "te-043",
+"t": "TX",
+"d": "N",
+"en": "What is the name of Apple's operating system for Mac computers?",
+"ms": "Apakah nama sistem pengendalian Apple untuk komputer Mac?",
+"a": "macOS",
+"ae": [
+"Mac OS",
+"OS X",
+"Mac OS X"
+],
+"am": [
+"macOS",
+"Mac OS",
+"OS X"
+],
+"xe": "macOS (formerly OS X).",
+"xm": "macOS (dahulunya OS X)."
+},
+{
+"k": "te-044",
+"t": "NUM",
+"d": "N",
+"en": "How many megabytes are in one gigabyte (decimal/SI definition)?",
+"ms": "Berapakah megabait dalam satu gigabait (takrif perpuluhan/SI)?",
+"a": 1000,
+"xe": "1,000 in SI units (1,024 in binary units, a gibibyte).",
+"xm": "1,000 dalam unit SI (1,024 dalam unit binari, gibibait)."
+},
+{
+"k": "te-045",
+"t": "NUM",
+"d": "N",
+"en": "How many different values can one bit hold?",
+"ms": "Berapakah nilai berbeza yang boleh disimpan oleh satu bit?",
+"a": 2,
+"xe": "0 or 1.",
+"xm": "0 atau 1."
+},
+{
+"k": "te-046",
+"t": "NUM",
+"d": "H",
+"en": "How many different values can one byte (8 bits) represent?",
+"ms": "Berapakah nilai berbeza yang boleh diwakili satu bait (8 bit)?",
+"a": 256,
+"xe": "2⁸ = 256.",
+"xm": "2⁸ = 256."
+}
+]
+}

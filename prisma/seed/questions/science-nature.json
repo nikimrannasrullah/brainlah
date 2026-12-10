@@ -1,0 +1,1123 @@
+{
+"category": "science-nature",
+"status": "A",
+"questions": [
+{
+"k": "sn-001",
+"t": "MC",
+"d": "E",
+"en": "What is the chemical symbol for water?",
+"ms": "Apakah formula kimia bagi air?",
+"o": [
+[
+"H₂O",
+"H₂O"
+],
+[
+"CO₂",
+"CO₂"
+],
+[
+"O₂",
+"O₂"
+],
+[
+"NaCl",
+"NaCl"
+]
+],
+"a": 0,
+"xe": "Two hydrogen atoms and one oxygen atom.",
+"xm": "Dua atom hidrogen dan satu atom oksigen."
+},
+{
+"k": "sn-002",
+"t": "MC",
+"d": "E",
+"en": "Which planet is known as the Red Planet?",
+"ms": "Planet manakah dikenali sebagai Planet Merah?",
+"o": [
+[
+"Mars",
+"Marikh"
+],
+[
+"Venus",
+"Zuhrah"
+],
+[
+"Jupiter",
+"Musytari"
+],
+[
+"Mercury",
+"Utarid"
+]
+],
+"a": 0,
+"xe": "Iron oxide on its surface makes Mars look red.",
+"xm": "Ferum oksida di permukaannya menjadikan Marikh kelihatan merah."
+},
+{
+"k": "sn-003",
+"t": "MC",
+"d": "E",
+"en": "What is the largest planet in our Solar System?",
+"ms": "Apakah planet terbesar dalam Sistem Suria kita?",
+"o": [
+[
+"Jupiter",
+"Musytari"
+],
+[
+"Saturn",
+"Zuhal"
+],
+[
+"Neptune",
+"Neptun"
+],
+[
+"Earth",
+"Bumi"
+]
+],
+"a": 0,
+"xe": "Jupiter is more than twice as massive as all other planets combined.",
+"xm": "Musytari lebih dua kali ganda jisim semua planet lain digabungkan."
+},
+{
+"k": "sn-004",
+"t": "MC",
+"d": "E",
+"en": "Which gas do plants absorb from the air for photosynthesis?",
+"ms": "Gas manakah diserap tumbuhan daripada udara untuk fotosintesis?",
+"o": [
+[
+"Carbon dioxide",
+"Karbon dioksida"
+],
+[
+"Oxygen",
+"Oksigen"
+],
+[
+"Nitrogen",
+"Nitrogen"
+],
+[
+"Hydrogen",
+"Hidrogen"
+]
+],
+"a": 0,
+"xe": "Plants take in CO₂ and release oxygen.",
+"xm": "Tumbuhan menyerap CO₂ dan membebaskan oksigen."
+},
+{
+"k": "sn-005",
+"t": "MC",
+"d": "E",
+"en": "What is the hardest natural substance?",
+"ms": "Apakah bahan semula jadi paling keras?",
+"o": [
+[
+"Diamond",
+"Berlian"
+],
+[
+"Gold",
+"Emas"
+],
+[
+"Iron",
+"Besi"
+],
+[
+"Quartz",
+"Kuarza"
+]
+],
+"a": 0,
+"xe": "Diamond scores 10 on the Mohs scale.",
+"xm": "Berlian mencatat 10 pada skala Mohs."
+},
+{
+"k": "sn-006",
+"t": "MC",
+"d": "N",
+"en": "Which gas makes up most of Earth's atmosphere?",
+"ms": "Gas manakah membentuk sebahagian besar atmosfera Bumi?",
+"o": [
+[
+"Nitrogen",
+"Nitrogen"
+],
+[
+"Oxygen",
+"Oksigen"
+],
+[
+"Carbon dioxide",
+"Karbon dioksida"
+],
+[
+"Argon",
+"Argon"
+]
+],
+"a": 0,
+"xe": "Nitrogen is about 78% of the air.",
+"xm": "Nitrogen kira-kira 78% daripada udara."
+},
+{
+"k": "sn-007",
+"t": "MC",
+"d": "N",
+"en": "What is the chemical symbol for gold?",
+"ms": "Apakah simbol kimia bagi emas?",
+"o": [
+[
+"Au",
+"Au"
+],
+[
+"Ag",
+"Ag"
+],
+[
+"Gd",
+"Gd"
+],
+[
+"Go",
+"Go"
+]
+],
+"a": 0,
+"xe": "Au comes from the Latin 'aurum'.",
+"xm": "Au berasal daripada perkataan Latin 'aurum'."
+},
+{
+"k": "sn-008",
+"t": "MC",
+"d": "N",
+"en": "What is the chemical symbol for sodium?",
+"ms": "Apakah simbol kimia bagi natrium?",
+"o": [
+[
+"Na",
+"Na"
+],
+[
+"So",
+"So"
+],
+[
+"S",
+"S"
+],
+[
+"Sd",
+"Sd"
+]
+],
+"a": 0,
+"xe": "Na comes from the Latin 'natrium'.",
+"xm": "Na berasal daripada perkataan Latin 'natrium'."
+},
+{
+"k": "sn-009",
+"t": "MC",
+"d": "N",
+"en": "Which organ pumps blood around the human body?",
+"ms": "Organ manakah mengepam darah ke seluruh badan manusia?",
+"o": [
+[
+"Heart",
+"Jantung"
+],
+[
+"Lungs",
+"Paru-paru"
+],
+[
+"Liver",
+"Hati"
+],
+[
+"Kidneys",
+"Buah pinggang"
+]
+],
+"a": 0,
+"xe": "The heart pumps blood through the circulatory system.",
+"xm": "Jantung mengepam darah melalui sistem peredaran."
+},
+{
+"k": "sn-010",
+"t": "MC",
+"d": "N",
+"en": "What is the largest organ of the human body?",
+"ms": "Apakah organ terbesar badan manusia?",
+"o": [
+[
+"Skin",
+"Kulit"
+],
+[
+"Liver",
+"Hati"
+],
+[
+"Brain",
+"Otak"
+],
+[
+"Lungs",
+"Paru-paru"
+]
+],
+"a": 0,
+"xe": "The skin is the largest organ by area and weight.",
+"xm": "Kulit ialah organ terbesar dari segi luas dan berat."
+},
+{
+"k": "sn-011",
+"t": "MC",
+"d": "N",
+"en": "Which part of the cell contains genetic material (DNA) in plants and animals?",
+"ms": "Bahagian sel manakah mengandungi bahan genetik (DNA) dalam tumbuhan dan haiwan?",
+"o": [
+[
+"Nucleus",
+"Nukleus"
+],
+[
+"Cell wall",
+"Dinding sel"
+],
+[
+"Ribosome",
+"Ribosom"
+],
+[
+"Vacuole",
+"Vakuol"
+]
+],
+"a": 0,
+"xe": "Most DNA is in the nucleus.",
+"xm": "Kebanyakan DNA terdapat dalam nukleus."
+},
+{
+"k": "sn-012",
+"t": "MC",
+"d": "N",
+"en": "Which part of the cell is known as its powerhouse?",
+"ms": "Bahagian sel manakah dikenali sebagai 'janakuasa' sel?",
+"o": [
+[
+"Mitochondrion",
+"Mitokondria"
+],
+[
+"Nucleus",
+"Nukleus"
+],
+[
+"Chloroplast",
+"Kloroplas"
+],
+[
+"Golgi body",
+"Jasad Golgi"
+]
+],
+"a": 0,
+"xe": "Mitochondria release energy through respiration.",
+"xm": "Mitokondria membebaskan tenaga melalui respirasi."
+},
+{
+"k": "sn-013",
+"t": "MC",
+"d": "N",
+"en": "What force keeps the planets in orbit around the Sun?",
+"ms": "Daya apakah mengekalkan planet dalam orbit mengelilingi Matahari?",
+"o": [
+[
+"Gravity",
+"Graviti"
+],
+[
+"Magnetism",
+"Kemagnetan"
+],
+[
+"Friction",
+"Geseran"
+],
+[
+"Static electricity",
+"Elektrik statik"
+]
+],
+"a": 0,
+"xe": "The Sun's gravity holds the planets in orbit.",
+"xm": "Graviti Matahari mengekalkan planet dalam orbit."
+},
+{
+"k": "sn-014",
+"t": "MC",
+"d": "N",
+"en": "Which planet is closest to the Sun?",
+"ms": "Planet manakah paling hampir dengan Matahari?",
+"o": [
+[
+"Mercury",
+"Utarid"
+],
+[
+"Venus",
+"Zuhrah"
+],
+[
+"Earth",
+"Bumi"
+],
+[
+"Mars",
+"Marikh"
+]
+],
+"a": 0,
+"xe": "Mercury orbits closest to the Sun.",
+"xm": "Utarid mengorbit paling hampir dengan Matahari."
+},
+{
+"k": "sn-015",
+"t": "MC",
+"d": "N",
+"en": "Which is the hottest planet in the Solar System?",
+"ms": "Planet manakah paling panas dalam Sistem Suria?",
+"o": [
+[
+"Venus",
+"Zuhrah"
+],
+[
+"Mercury",
+"Utarid"
+],
+[
+"Mars",
+"Marikh"
+],
+[
+"Jupiter",
+"Musytari"
+]
+],
+"a": 0,
+"xe": "Venus's thick CO₂ atmosphere traps heat, making it hotter than Mercury.",
+"xm": "Atmosfera CO₂ Zuhrah yang tebal memerangkap haba, menjadikannya lebih panas daripada Utarid."
+},
+{
+"k": "sn-016",
+"t": "MC",
+"d": "N",
+"en": "Which planet is famous for its prominent rings?",
+"ms": "Planet manakah terkenal dengan gelangnya yang jelas?",
+"o": [
+[
+"Saturn",
+"Zuhal"
+],
+[
+"Mars",
+"Marikh"
+],
+[
+"Venus",
+"Zuhrah"
+],
+[
+"Mercury",
+"Utarid"
+]
+],
+"a": 0,
+"xe": "Saturn's rings are made of ice and rock.",
+"xm": "Gelang Zuhal terdiri daripada ais dan batu."
+},
+{
+"k": "sn-017",
+"t": "MC",
+"d": "N",
+"en": "Who proposed the theory of general relativity?",
+"ms": "Siapakah yang mengemukakan teori kerelatifan am?",
+"o": [
+[
+"Albert Einstein",
+"Albert Einstein"
+],
+[
+"Isaac Newton",
+"Isaac Newton"
+],
+[
+"Galileo Galilei",
+"Galileo Galilei"
+],
+[
+"Stephen Hawking",
+"Stephen Hawking"
+]
+],
+"a": 0,
+"xe": "Einstein published it in 1915.",
+"xm": "Einstein menerbitkannya pada 1915."
+},
+{
+"k": "sn-018",
+"t": "MC",
+"d": "N",
+"en": "Who discovered penicillin in 1928?",
+"ms": "Siapakah yang menemui penisilin pada 1928?",
+"o": [
+[
+"Alexander Fleming",
+"Alexander Fleming"
+],
+[
+"Louis Pasteur",
+"Louis Pasteur"
+],
+[
+"Marie Curie",
+"Marie Curie"
+],
+[
+"Edward Jenner",
+"Edward Jenner"
+]
+],
+"a": 0,
+"xe": "Fleming noticed mould killing bacteria.",
+"xm": "Fleming mendapati kulat membunuh bakteria."
+},
+{
+"k": "sn-019",
+"t": "MC",
+"d": "N",
+"en": "Who was the first person to win Nobel Prizes in two different sciences?",
+"ms": "Siapakah orang pertama memenangi Hadiah Nobel dalam dua bidang sains berbeza?",
+"o": [
+[
+"Marie Curie",
+"Marie Curie"
+],
+[
+"Albert Einstein",
+"Albert Einstein"
+],
+[
+"Linus Pauling",
+"Linus Pauling"
+],
+[
+"Niels Bohr",
+"Niels Bohr"
+]
+],
+"a": 0,
+"xe": "Curie won Physics (1903) and Chemistry (1911).",
+"xm": "Curie memenangi Fizik (1903) dan Kimia (1911)."
+},
+{
+"k": "sn-020",
+"t": "MC",
+"d": "N",
+"en": "What is the pH of pure water at 25 °C?",
+"ms": "Berapakah pH air tulen pada 25 °C?",
+"o": [
+[
+"7",
+"7"
+],
+[
+"0",
+"0"
+],
+[
+"14",
+"14"
+],
+[
+"1",
+"1"
+]
+],
+"a": 0,
+"xe": "Pure water is neutral, pH 7.",
+"xm": "Air tulen adalah neutral, pH 7."
+},
+{
+"k": "sn-021",
+"t": "MC",
+"d": "N",
+"en": "What is the unit of electrical resistance?",
+"ms": "Apakah unit rintangan elektrik?",
+"o": [
+[
+"Ohm",
+"Ohm"
+],
+[
+"Volt",
+"Volt"
+],
+[
+"Ampere",
+"Ampere"
+],
+[
+"Watt",
+"Watt"
+]
+],
+"a": 0,
+"xe": "Resistance is measured in ohms (Ω).",
+"xm": "Rintangan diukur dalam ohm (Ω)."
+},
+{
+"k": "sn-022",
+"t": "MC",
+"d": "N",
+"en": "What is the SI unit of force?",
+"ms": "Apakah unit SI bagi daya?",
+"o": [
+[
+"Newton",
+"Newton"
+],
+[
+"Joule",
+"Joule"
+],
+[
+"Pascal",
+"Pascal"
+],
+[
+"Watt",
+"Watt"
+]
+],
+"a": 0,
+"xe": "Force is measured in newtons (N).",
+"xm": "Daya diukur dalam newton (N)."
+},
+{
+"k": "sn-023",
+"t": "MC",
+"d": "H",
+"en": "Which element has the atomic number 1?",
+"ms": "Unsur manakah mempunyai nombor atom 1?",
+"o": [
+[
+"Hydrogen",
+"Hidrogen"
+],
+[
+"Helium",
+"Helium"
+],
+[
+"Oxygen",
+"Oksigen"
+],
+[
+"Carbon",
+"Karbon"
+]
+],
+"a": 0,
+"xe": "Hydrogen is the lightest element.",
+"xm": "Hidrogen ialah unsur paling ringan."
+},
+{
+"k": "sn-024",
+"t": "MC",
+"d": "H",
+"en": "Which metal is liquid at room temperature?",
+"ms": "Logam manakah berbentuk cecair pada suhu bilik?",
+"o": [
+[
+"Mercury",
+"Merkuri"
+],
+[
+"Lead",
+"Plumbum"
+],
+[
+"Aluminium",
+"Aluminium"
+],
+[
+"Tin",
+"Timah"
+]
+],
+"a": 0,
+"xe": "Mercury melts at about −39 °C.",
+"xm": "Merkuri melebur pada kira-kira −39 °C."
+},
+{
+"k": "sn-025",
+"t": "MC",
+"d": "N",
+"en": "What type of rock is formed from cooled lava or magma?",
+"ms": "Jenis batuan apakah terbentuk daripada lava atau magma yang menyejuk?",
+"o": [
+[
+"Igneous",
+"Igneus"
+],
+[
+"Sedimentary",
+"Enapan"
+],
+[
+"Metamorphic",
+"Metamorfik"
+],
+[
+"Fossil",
+"Fosil"
+]
+],
+"a": 0,
+"xe": "Granite and basalt are igneous rocks.",
+"xm": "Granit dan basalt ialah batuan igneus."
+},
+{
+"k": "sn-026",
+"t": "MC",
+"d": "N",
+"en": "Which blood cells help fight infection?",
+"ms": "Sel darah manakah membantu melawan jangkitan?",
+"o": [
+[
+"White blood cells",
+"Sel darah putih"
+],
+[
+"Red blood cells",
+"Sel darah merah"
+],
+[
+"Platelets",
+"Platelet"
+],
+[
+"Plasma",
+"Plasma"
+]
+],
+"a": 0,
+"xe": "White blood cells are part of the immune system.",
+"xm": "Sel darah putih sebahagian daripada sistem imun."
+},
+{
+"k": "sn-027",
+"t": "MC",
+"d": "H",
+"en": "Which vitamin does the skin produce when exposed to sunlight?",
+"ms": "Vitamin manakah dihasilkan kulit apabila terdedah kepada cahaya matahari?",
+"o": [
+[
+"Vitamin D",
+"Vitamin D"
+],
+[
+"Vitamin C",
+"Vitamin C"
+],
+[
+"Vitamin A",
+"Vitamin A"
+],
+[
+"Vitamin K",
+"Vitamin K"
+]
+],
+"a": 0,
+"xe": "UVB light triggers vitamin D production.",
+"xm": "Cahaya UVB merangsang penghasilan vitamin D."
+},
+{
+"k": "sn-028",
+"t": "MC",
+"d": "N",
+"en": "What is the nearest star to Earth?",
+"ms": "Apakah bintang paling hampir dengan Bumi?",
+"o": [
+[
+"The Sun",
+"Matahari"
+],
+[
+"Proxima Centauri",
+"Proxima Centauri"
+],
+[
+"Sirius",
+"Sirius"
+],
+[
+"Polaris",
+"Polaris"
+]
+],
+"a": 0,
+"xe": "The Sun is a star; Proxima Centauri is the next nearest.",
+"xm": "Matahari ialah bintang; Proxima Centauri yang seterusnya paling hampir."
+},
+{
+"k": "sn-029",
+"t": "MC",
+"d": "H",
+"en": "What is the name of our galaxy?",
+"ms": "Apakah nama galaksi kita?",
+"o": [
+[
+"Milky Way",
+"Bima Sakti"
+],
+[
+"Andromeda",
+"Andromeda"
+],
+[
+"Triangulum",
+"Triangulum"
+],
+[
+"Sombrero",
+"Sombrero"
+]
+],
+"a": 0,
+"xe": "The Solar System is in the Milky Way.",
+"xm": "Sistem Suria terletak dalam Bima Sakti."
+},
+{
+"k": "sn-030",
+"t": "MC",
+"d": "N",
+"en": "At sea level, at what temperature does water boil in Celsius?",
+"ms": "Pada aras laut, pada suhu berapakah air mendidih dalam Celsius?",
+"o": [
+[
+"100 °C",
+"100 °C"
+],
+[
+"90 °C",
+"90 °C"
+],
+[
+"120 °C",
+"120 °C"
+],
+[
+"80 °C",
+"80 °C"
+]
+],
+"a": 0,
+"xe": "Water boils at 100 °C at standard pressure.",
+"xm": "Air mendidih pada 100 °C pada tekanan piawai."
+},
+{
+"k": "sn-031",
+"t": "MC",
+"d": "H",
+"en": "Which scientist is known for the laws of motion and universal gravitation?",
+"ms": "Saintis manakah terkenal dengan hukum gerakan dan graviti semesta?",
+"o": [
+[
+"Isaac Newton",
+"Isaac Newton"
+],
+[
+"Albert Einstein",
+"Albert Einstein"
+],
+[
+"Johannes Kepler",
+"Johannes Kepler"
+],
+[
+"Nikola Tesla",
+"Nikola Tesla"
+]
+],
+"a": 0,
+"xe": "Newton published the Principia in 1687.",
+"xm": "Newton menerbitkan Principia pada 1687."
+},
+{
+"k": "sn-032",
+"t": "MC",
+"d": "H",
+"en": "What is the speed of light in a vacuum, approximately?",
+"ms": "Berapakah anggaran kelajuan cahaya dalam vakum?",
+"o": [
+[
+"300,000 km/s",
+"300,000 km/s"
+],
+[
+"30,000 km/s",
+"30,000 km/s"
+],
+[
+"3,000 km/s",
+"3,000 km/s"
+],
+[
+"3,000,000 km/s",
+"3,000,000 km/s"
+]
+],
+"a": 0,
+"xe": "Exactly 299,792.458 km/s.",
+"xm": "Tepat 299,792.458 km/s."
+},
+{
+"k": "sn-033",
+"t": "MC",
+"d": "N",
+"en": "What do bees collect from flowers to make honey?",
+"ms": "Apakah yang dikumpul lebah daripada bunga untuk membuat madu?",
+"o": [
+[
+"Nectar",
+"Nektar"
+],
+[
+"Pollen",
+"Debunga"
+],
+[
+"Sap",
+"Getah"
+],
+[
+"Dew",
+"Embun"
+]
+],
+"a": 0,
+"xe": "Bees turn nectar into honey.",
+"xm": "Lebah menukar nektar menjadi madu."
+},
+{
+"k": "sn-034",
+"t": "TF",
+"d": "E",
+"en": "Sound travels faster than light.",
+"ms": "Bunyi bergerak lebih laju daripada cahaya.",
+"a": false,
+"xe": "Light is about a million times faster.",
+"xm": "Cahaya kira-kira sejuta kali lebih laju."
+},
+{
+"k": "sn-035",
+"t": "TF",
+"d": "E",
+"en": "The Moon produces its own light.",
+"ms": "Bulan menghasilkan cahayanya sendiri.",
+"a": false,
+"xe": "Moonlight is reflected sunlight.",
+"xm": "Cahaya bulan ialah pantulan cahaya matahari."
+},
+{
+"k": "sn-036",
+"t": "TF",
+"d": "N",
+"en": "An adult human has 206 bones.",
+"ms": "Manusia dewasa mempunyai 206 tulang.",
+"a": true,
+"xe": "Babies have more; some fuse as they grow.",
+"xm": "Bayi mempunyai lebih banyak; sebahagiannya bercantum apabila membesar."
+},
+{
+"k": "sn-037",
+"t": "TF",
+"d": "N",
+"en": "Sound cannot travel through a vacuum.",
+"ms": "Bunyi tidak boleh bergerak melalui vakum.",
+"a": true,
+"xe": "Sound needs a medium such as air or water.",
+"xm": "Bunyi memerlukan medium seperti udara atau air."
+},
+{
+"k": "sn-038",
+"t": "TF",
+"d": "N",
+"en": "Pluto is classified as a dwarf planet.",
+"ms": "Pluto dikelaskan sebagai planet kerdil.",
+"a": true,
+"xe": "The IAU reclassified Pluto in 2006.",
+"xm": "IAU mengelaskan semula Pluto pada 2006."
+},
+{
+"k": "sn-039",
+"t": "TF",
+"d": "N",
+"en": "Humans and dinosaurs lived at the same time.",
+"ms": "Manusia dan dinosaur hidup pada zaman yang sama.",
+"a": false,
+"xe": "Non-bird dinosaurs died out about 66 million years before humans appeared.",
+"xm": "Dinosaur (bukan burung) pupus kira-kira 66 juta tahun sebelum manusia wujud."
+},
+{
+"k": "sn-040",
+"t": "TF",
+"d": "N",
+"en": "Lightning is hotter than the surface of the Sun.",
+"ms": "Kilat lebih panas daripada permukaan Matahari.",
+"a": true,
+"xe": "Lightning can reach about 30,000 °C; the Sun's surface is about 5,500 °C.",
+"xm": "Kilat boleh mencapai kira-kira 30,000 °C; permukaan Matahari kira-kira 5,500 °C."
+},
+{
+"k": "sn-041",
+"t": "TF",
+"d": "H",
+"en": "Diamonds are made of carbon.",
+"ms": "Berlian diperbuat daripada karbon.",
+"a": true,
+"xe": "Diamond and graphite are both forms of carbon.",
+"xm": "Berlian dan grafit kedua-duanya bentuk karbon."
+},
+{
+"k": "sn-042",
+"t": "TF",
+"d": "N",
+"en": "Water expands when it freezes.",
+"ms": "Air mengembang apabila membeku.",
+"a": true,
+"xe": "That's why ice floats.",
+"xm": "Itulah sebabnya ais terapung."
+},
+{
+"k": "sn-043",
+"t": "TF",
+"d": "H",
+"en": "Venus rotates in the opposite direction to most planets.",
+"ms": "Zuhrah berputar ke arah bertentangan dengan kebanyakan planet.",
+"a": true,
+"xe": "Venus has retrograde rotation.",
+"xm": "Zuhrah mempunyai putaran songsang."
+},
+{
+"k": "sn-044",
+"t": "TX",
+"d": "E",
+"en": "What gas do humans need to breathe in to survive?",
+"ms": "Gas apakah perlu dihidu manusia untuk terus hidup?",
+"a": "Oxygen",
+"ae": [
+"O2"
+],
+"am": [
+"Oksigen",
+"O2"
+],
+"xe": "Oxygen.",
+"xm": "Oksigen."
+},
+{
+"k": "sn-045",
+"t": "TX",
+"d": "N",
+"en": "What is the process by which plants make food using sunlight?",
+"ms": "Apakah proses tumbuhan membuat makanan menggunakan cahaya matahari?",
+"a": "Photosynthesis",
+"am": [
+"Fotosintesis"
+],
+"xe": "Photosynthesis.",
+"xm": "Fotosintesis."
+},
+{
+"k": "sn-046",
+"t": "TX",
+"d": "N",
+"en": "What is the chemical symbol for iron?",
+"ms": "Apakah simbol kimia bagi besi (ferum)?",
+"a": "Fe",
+"am": [
+"Fe"
+],
+"xe": "Fe, from the Latin 'ferrum'.",
+"xm": "Fe, daripada perkataan Latin 'ferrum'."
+},
+{
+"k": "sn-047",
+"t": "NUM",
+"d": "E",
+"en": "How many planets are in our Solar System?",
+"ms": "Berapakah bilangan planet dalam Sistem Suria kita?",
+"a": 8,
+"xe": "Eight, since Pluto became a dwarf planet.",
+"xm": "Lapan, sejak Pluto menjadi planet kerdil."
+},
+{
+"k": "sn-048",
+"t": "NUM",
+"d": "N",
+"en": "How many chambers does the human heart have?",
+"ms": "Berapakah bilangan ruang dalam jantung manusia?",
+"a": 4,
+"xe": "Two atria and two ventricles.",
+"xm": "Dua atrium dan dua ventrikel."
+},
+{
+"k": "sn-049",
+"t": "NUM",
+"d": "N",
+"en": "How many teeth does a full adult set have, including wisdom teeth?",
+"ms": "Berapakah bilangan gigi dalam set penuh orang dewasa, termasuk gigi bongsu?",
+"a": 32,
+"xe": "32 permanent teeth, including four wisdom teeth.",
+"xm": "32 gigi kekal, termasuk empat gigi bongsu."
+},
+{
+"k": "sn-050",
+"t": "NUM",
+"d": "H",
+"en": "What is the atomic number of carbon?",
+"ms": "Apakah nombor atom karbon?",
+"a": 6,
+"xe": "Carbon has 6 protons.",
+"xm": "Karbon mempunyai 6 proton."
+},
+{
+"k": "sn-051",
+"t": "NUM",
+"d": "N",
+"en": "At what temperature in °C does water freeze at sea level?",
+"ms": "Pada suhu berapakah (°C) air membeku pada aras laut?",
+"a": 0,
+"xe": "0 °C.",
+"xm": "0 °C."
+}
+]
+}

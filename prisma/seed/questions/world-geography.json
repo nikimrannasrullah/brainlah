@@ -1,0 +1,1276 @@
+{
+"category": "world-geography",
+"status": "A",
+"questions": [
+{
+"k": "wg-001",
+"t": "MC",
+"d": "E",
+"en": "What is the capital of Japan?",
+"ms": "Apakah ibu negara Jepun?",
+"o": [
+[
+"Tokyo",
+"Tokyo"
+],
+[
+"Osaka",
+"Osaka"
+],
+[
+"Kyoto",
+"Kyoto"
+],
+[
+"Seoul",
+"Seoul"
+]
+],
+"a": 0,
+"xe": "Tokyo has been Japan's capital since 1868.",
+"xm": "Tokyo menjadi ibu negara Jepun sejak 1868."
+},
+{
+"k": "wg-002",
+"t": "MC",
+"d": "E",
+"en": "What is the largest ocean on Earth?",
+"ms": "Apakah lautan terbesar di Bumi?",
+"o": [
+[
+"Pacific Ocean",
+"Lautan Pasifik"
+],
+[
+"Atlantic Ocean",
+"Lautan Atlantik"
+],
+[
+"Indian Ocean",
+"Lautan Hindi"
+],
+[
+"Arctic Ocean",
+"Lautan Artik"
+]
+],
+"a": 0,
+"xe": "The Pacific covers about a third of Earth's surface.",
+"xm": "Lautan Pasifik meliputi kira-kira satu pertiga permukaan Bumi."
+},
+{
+"k": "wg-003",
+"t": "MC",
+"d": "E",
+"en": "What is the largest continent by area?",
+"ms": "Apakah benua terbesar mengikut keluasan?",
+"o": [
+[
+"Asia",
+"Asia"
+],
+[
+"Africa",
+"Afrika"
+],
+[
+"North America",
+"Amerika Utara"
+],
+[
+"Europe",
+"Eropah"
+]
+],
+"a": 0,
+"xe": "Asia covers about 30% of Earth's land area.",
+"xm": "Asia meliputi kira-kira 30% daripada kawasan daratan Bumi."
+},
+{
+"k": "wg-004",
+"t": "MC",
+"d": "E",
+"en": "What is the highest mountain on Earth above sea level?",
+"ms": "Apakah gunung tertinggi di Bumi dari aras laut?",
+"o": [
+[
+"Mount Everest",
+"Gunung Everest"
+],
+[
+"K2",
+"K2"
+],
+[
+"Kilimanjaro",
+"Kilimanjaro"
+],
+[
+"Mont Blanc",
+"Mont Blanc"
+]
+],
+"a": 0,
+"xe": "Everest is about 8,849 m tall.",
+"xm": "Everest setinggi kira-kira 8,849 m."
+},
+{
+"k": "wg-005",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Australia?",
+"ms": "Apakah ibu negara Australia?",
+"o": [
+[
+"Canberra",
+"Canberra"
+],
+[
+"Sydney",
+"Sydney"
+],
+[
+"Melbourne",
+"Melbourne"
+],
+[
+"Perth",
+"Perth"
+]
+],
+"a": 0,
+"xe": "Canberra was purpose-built as a compromise between Sydney and Melbourne.",
+"xm": "Canberra dibina khas sebagai kompromi antara Sydney dan Melbourne."
+},
+{
+"k": "wg-006",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Canada?",
+"ms": "Apakah ibu negara Kanada?",
+"o": [
+[
+"Ottawa",
+"Ottawa"
+],
+[
+"Toronto",
+"Toronto"
+],
+[
+"Vancouver",
+"Vancouver"
+],
+[
+"Montreal",
+"Montreal"
+]
+],
+"a": 0,
+"xe": "Ottawa, in Ontario, is Canada's capital.",
+"xm": "Ottawa, di Ontario, ialah ibu negara Kanada."
+},
+{
+"k": "wg-007",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Turkey?",
+"ms": "Apakah ibu negara Turkiye?",
+"o": [
+[
+"Ankara",
+"Ankara"
+],
+[
+"Istanbul",
+"Istanbul"
+],
+[
+"Izmir",
+"Izmir"
+],
+[
+"Antalya",
+"Antalya"
+]
+],
+"a": 0,
+"xe": "Ankara became the capital in 1923.",
+"xm": "Ankara menjadi ibu negara pada 1923."
+},
+{
+"k": "wg-008",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Brazil?",
+"ms": "Apakah ibu negara Brazil?",
+"o": [
+[
+"Brasília",
+"Brasília"
+],
+[
+"Rio de Janeiro",
+"Rio de Janeiro"
+],
+[
+"São Paulo",
+"São Paulo"
+],
+[
+"Salvador",
+"Salvador"
+]
+],
+"a": 0,
+"xe": "Brasília replaced Rio de Janeiro as capital in 1960.",
+"xm": "Brasília menggantikan Rio de Janeiro sebagai ibu negara pada 1960."
+},
+{
+"k": "wg-009",
+"t": "MC",
+"d": "E",
+"en": "What is the capital of Thailand?",
+"ms": "Apakah ibu negara Thailand?",
+"o": [
+[
+"Bangkok",
+"Bangkok"
+],
+[
+"Chiang Mai",
+"Chiang Mai"
+],
+[
+"Phuket",
+"Phuket"
+],
+[
+"Hat Yai",
+"Hat Yai"
+]
+],
+"a": 0,
+"xe": "Bangkok is Thailand's capital.",
+"xm": "Bangkok ialah ibu negara Thailand."
+},
+{
+"k": "wg-010",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Vietnam?",
+"ms": "Apakah ibu negara Vietnam?",
+"o": [
+[
+"Hanoi",
+"Hanoi"
+],
+[
+"Ho Chi Minh City",
+"Bandar Ho Chi Minh"
+],
+[
+"Da Nang",
+"Da Nang"
+],
+[
+"Hue",
+"Hue"
+]
+],
+"a": 0,
+"xe": "Hanoi is the capital; Ho Chi Minh City is the largest city.",
+"xm": "Hanoi ialah ibu negara; Bandar Ho Chi Minh ialah bandar terbesar."
+},
+{
+"k": "wg-011",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of the Philippines?",
+"ms": "Apakah ibu negara Filipina?",
+"o": [
+[
+"Manila",
+"Manila"
+],
+[
+"Cebu",
+"Cebu"
+],
+[
+"Davao",
+"Davao"
+],
+[
+"Quezon City",
+"Quezon City"
+]
+],
+"a": 0,
+"xe": "Manila is the capital of the Philippines.",
+"xm": "Manila ialah ibu negara Filipina."
+},
+{
+"k": "wg-012",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of South Korea?",
+"ms": "Apakah ibu negara Korea Selatan?",
+"o": [
+[
+"Seoul",
+"Seoul"
+],
+[
+"Busan",
+"Busan"
+],
+[
+"Pyongyang",
+"Pyongyang"
+],
+[
+"Incheon",
+"Incheon"
+]
+],
+"a": 0,
+"xe": "Seoul is South Korea's capital; Pyongyang is North Korea's.",
+"xm": "Seoul ialah ibu negara Korea Selatan; Pyongyang ibu negara Korea Utara."
+},
+{
+"k": "wg-013",
+"t": "MC",
+"d": "N",
+"en": "What is the longest river in the world, according to most sources?",
+"ms": "Apakah sungai terpanjang di dunia menurut kebanyakan sumber?",
+"o": [
+[
+"Nile",
+"Sungai Nil"
+],
+[
+"Amazon",
+"Sungai Amazon"
+],
+[
+"Yangtze",
+"Sungai Yangtze"
+],
+[
+"Mississippi",
+"Sungai Mississippi"
+]
+],
+"a": 0,
+"xe": "The Nile (about 6,650 km) is usually listed as longest, though some studies favour the Amazon.",
+"xm": "Sungai Nil (kira-kira 6,650 km) biasanya disenaraikan sebagai terpanjang, walaupun sesetengah kajian memilih Amazon."
+},
+{
+"k": "wg-014",
+"t": "MC",
+"d": "N",
+"en": "Which river carries the most water in the world?",
+"ms": "Sungai manakah yang mengalirkan air paling banyak di dunia?",
+"o": [
+[
+"Amazon",
+"Sungai Amazon"
+],
+[
+"Nile",
+"Sungai Nil"
+],
+[
+"Congo",
+"Sungai Congo"
+],
+[
+"Ganges",
+"Sungai Ganges"
+]
+],
+"a": 0,
+"xe": "The Amazon discharges far more water than any other river.",
+"xm": "Sungai Amazon mengalirkan air jauh lebih banyak daripada sungai lain."
+},
+{
+"k": "wg-015",
+"t": "MC",
+"d": "E",
+"en": "What is the largest hot desert in the world?",
+"ms": "Apakah gurun panas terbesar di dunia?",
+"o": [
+[
+"Sahara",
+"Sahara"
+],
+[
+"Gobi",
+"Gobi"
+],
+[
+"Kalahari",
+"Kalahari"
+],
+[
+"Arabian Desert",
+"Gurun Arab"
+]
+],
+"a": 0,
+"xe": "The Sahara is the largest hot desert; Antarctica is the largest desert overall.",
+"xm": "Sahara ialah gurun panas terbesar; Antartika ialah gurun terbesar secara keseluruhan."
+},
+{
+"k": "wg-016",
+"t": "MC",
+"d": "N",
+"en": "Which country has the largest population in the world?",
+"ms": "Negara manakah mempunyai penduduk paling ramai di dunia?",
+"o": [
+[
+"India",
+"India"
+],
+[
+"China",
+"China"
+],
+[
+"United States",
+"Amerika Syarikat"
+],
+[
+"Indonesia",
+"Indonesia"
+]
+],
+"a": 0,
+"xe": "India overtook China as the most populous country in 2023, according to UN estimates.",
+"xm": "India mengatasi China sebagai negara paling ramai penduduk pada 2023, menurut anggaran PBB.",
+"s": "R",
+"note": "Population figures change."
+},
+{
+"k": "wg-017",
+"t": "MC",
+"d": "E",
+"en": "Which is the largest country in the world by area?",
+"ms": "Negara manakah terbesar di dunia mengikut keluasan?",
+"o": [
+[
+"Russia",
+"Rusia"
+],
+[
+"Canada",
+"Kanada"
+],
+[
+"China",
+"China"
+],
+[
+"United States",
+"Amerika Syarikat"
+]
+],
+"a": 0,
+"xe": "Russia covers about 17 million km².",
+"xm": "Rusia meliputi kira-kira 17 juta km²."
+},
+{
+"k": "wg-018",
+"t": "MC",
+"d": "N",
+"en": "Which is the smallest country in the world?",
+"ms": "Negara manakah yang terkecil di dunia?",
+"o": [
+[
+"Vatican City",
+"Kota Vatican"
+],
+[
+"Monaco",
+"Monaco"
+],
+[
+"Singapore",
+"Singapura"
+],
+[
+"San Marino",
+"San Marino"
+]
+],
+"a": 0,
+"xe": "Vatican City covers about 0.44 km².",
+"xm": "Kota Vatican meliputi kira-kira 0.44 km²."
+},
+{
+"k": "wg-019",
+"t": "MC",
+"d": "N",
+"en": "Which country is the world's largest archipelagic state, with over 17,000 islands?",
+"ms": "Negara manakah yang mempunyai lebih 17,000 pulau dan merupakan negara kepulauan terbesar di dunia?",
+"o": [
+[
+"Indonesia",
+"Indonesia"
+],
+[
+"Philippines",
+"Filipina"
+],
+[
+"Japan",
+"Jepun"
+],
+[
+"Greece",
+"Greece"
+]
+],
+"a": 0,
+"xe": "Indonesia is the world's largest archipelagic state.",
+"xm": "Indonesia ialah negara kepulauan terbesar di dunia."
+},
+{
+"k": "wg-020",
+"t": "MC",
+"d": "N",
+"en": "Through which city does the River Thames flow?",
+"ms": "Sungai Thames mengalir melalui bandar mana?",
+"o": [
+[
+"London",
+"London"
+],
+[
+"Paris",
+"Paris"
+],
+[
+"Dublin",
+"Dublin"
+],
+[
+"Edinburgh",
+"Edinburgh"
+]
+],
+"a": 0,
+"xe": "The Thames flows through London.",
+"xm": "Sungai Thames mengalir melalui London."
+},
+{
+"k": "wg-021",
+"t": "MC",
+"d": "N",
+"en": "On which continent is Egypt?",
+"ms": "Mesir terletak di benua mana?",
+"o": [
+[
+"Africa",
+"Afrika"
+],
+[
+"Asia",
+"Asia"
+],
+[
+"Europe",
+"Eropah"
+],
+[
+"Oceania",
+"Oceania"
+]
+],
+"a": 0,
+"xe": "Egypt is in north-east Africa (the Sinai Peninsula extends into Asia).",
+"xm": "Mesir terletak di timur laut Afrika (Semenanjung Sinai menganjur ke Asia)."
+},
+{
+"k": "wg-022",
+"t": "MC",
+"d": "N",
+"en": "Which mountain range separates Europe from Asia in Russia?",
+"ms": "Banjaran gunung manakah memisahkan Eropah dan Asia di Rusia?",
+"o": [
+[
+"Ural Mountains",
+"Banjaran Ural"
+],
+[
+"Alps",
+"Alps"
+],
+[
+"Andes",
+"Andes"
+],
+[
+"Himalayas",
+"Himalaya"
+]
+],
+"a": 0,
+"xe": "The Urals are the traditional boundary between Europe and Asia.",
+"xm": "Banjaran Ural ialah sempadan tradisional antara Eropah dan Asia."
+},
+{
+"k": "wg-023",
+"t": "MC",
+"d": "N",
+"en": "Which is the longest mountain range on land?",
+"ms": "Apakah banjaran gunung terpanjang di daratan?",
+"o": [
+[
+"Andes",
+"Andes"
+],
+[
+"Rockies",
+"Rockies"
+],
+[
+"Himalayas",
+"Himalaya"
+],
+[
+"Alps",
+"Alps"
+]
+],
+"a": 0,
+"xe": "The Andes run about 7,000 km along South America.",
+"xm": "Banjaran Andes sepanjang kira-kira 7,000 km di Amerika Selatan."
+},
+{
+"k": "wg-024",
+"t": "MC",
+"d": "H",
+"en": "What is the deepest known point in the world's oceans?",
+"ms": "Apakah titik terdalam yang diketahui di lautan dunia?",
+"o": [
+[
+"Challenger Deep",
+"Challenger Deep"
+],
+[
+"Puerto Rico Trench",
+"Palung Puerto Rico"
+],
+[
+"Java Trench",
+"Palung Jawa"
+],
+[
+"Tonga Trench",
+"Palung Tonga"
+]
+],
+"a": 0,
+"xe": "Challenger Deep in the Mariana Trench is nearly 11,000 m deep.",
+"xm": "Challenger Deep di Palung Mariana sedalam hampir 11,000 m."
+},
+{
+"k": "wg-025",
+"t": "MC",
+"d": "N",
+"en": "Which waterfall is the highest in the world?",
+"ms": "Air terjun manakah yang tertinggi di dunia?",
+"o": [
+[
+"Angel Falls",
+"Air Terjun Angel"
+],
+[
+"Niagara Falls",
+"Air Terjun Niagara"
+],
+[
+"Victoria Falls",
+"Air Terjun Victoria"
+],
+[
+"Iguazu Falls",
+"Air Terjun Iguazu"
+]
+],
+"a": 0,
+"xe": "Angel Falls in Venezuela drops about 979 m.",
+"xm": "Air Terjun Angel di Venezuela setinggi kira-kira 979 m."
+},
+{
+"k": "wg-026",
+"t": "MC",
+"d": "N",
+"en": "Which country is home to Machu Picchu?",
+"ms": "Machu Picchu terletak di negara mana?",
+"o": [
+[
+"Peru",
+"Peru"
+],
+[
+"Mexico",
+"Mexico"
+],
+[
+"Chile",
+"Chile"
+],
+[
+"Bolivia",
+"Bolivia"
+]
+],
+"a": 0,
+"xe": "Machu Picchu is a 15th-century Inca citadel in Peru.",
+"xm": "Machu Picchu ialah kota Inca abad ke-15 di Peru."
+},
+{
+"k": "wg-027",
+"t": "MC",
+"d": "E",
+"en": "In which city is the Eiffel Tower?",
+"ms": "Menara Eiffel terletak di bandar mana?",
+"o": [
+[
+"Paris",
+"Paris"
+],
+[
+"Rome",
+"Rom"
+],
+[
+"London",
+"London"
+],
+[
+"Berlin",
+"Berlin"
+]
+],
+"a": 0,
+"xe": "The Eiffel Tower was completed in Paris in 1889.",
+"xm": "Menara Eiffel siap dibina di Paris pada 1889."
+},
+{
+"k": "wg-028",
+"t": "MC",
+"d": "N",
+"en": "Which country has the city of Petra, carved into rock?",
+"ms": "Bandar Petra yang dipahat pada batu terletak di negara mana?",
+"o": [
+[
+"Jordan",
+"Jordan"
+],
+[
+"Egypt",
+"Mesir"
+],
+[
+"Turkey",
+"Turkiye"
+],
+[
+"Iran",
+"Iran"
+]
+],
+"a": 0,
+"xe": "Petra is in southern Jordan.",
+"xm": "Petra terletak di selatan Jordan."
+},
+{
+"k": "wg-029",
+"t": "MC",
+"d": "N",
+"en": "Angkor Wat is in which country?",
+"ms": "Angkor Wat terletak di negara mana?",
+"o": [
+[
+"Cambodia",
+"Kemboja"
+],
+[
+"Thailand",
+"Thailand"
+],
+[
+"Laos",
+"Laos"
+],
+[
+"Myanmar",
+"Myanmar"
+]
+],
+"a": 0,
+"xe": "Angkor Wat, near Siem Reap, appears on Cambodia's flag.",
+"xm": "Angkor Wat, berhampiran Siem Reap, terdapat pada bendera Kemboja."
+},
+{
+"k": "wg-030",
+"t": "MC",
+"d": "N",
+"en": "Borobudur, the world's largest Buddhist temple, is in which country?",
+"ms": "Borobudur, kuil Buddha terbesar di dunia, terletak di negara mana?",
+"o": [
+[
+"Indonesia",
+"Indonesia"
+],
+[
+"Thailand",
+"Thailand"
+],
+[
+"Sri Lanka",
+"Sri Lanka"
+],
+[
+"Nepal",
+"Nepal"
+]
+],
+"a": 0,
+"xe": "Borobudur is in Central Java.",
+"xm": "Borobudur terletak di Jawa Tengah."
+},
+{
+"k": "wg-031",
+"t": "MC",
+"d": "N",
+"en": "Which line divides Earth into Northern and Southern Hemispheres?",
+"ms": "Garisan manakah membahagikan Bumi kepada Hemisfera Utara dan Selatan?",
+"o": [
+[
+"Equator",
+"Khatulistiwa"
+],
+[
+"Prime Meridian",
+"Meridian Utama"
+],
+[
+"Tropic of Cancer",
+"Garisan Sartan"
+],
+[
+"International Date Line",
+"Garisan Tarikh Antarabangsa"
+]
+],
+"a": 0,
+"xe": "The equator is at 0° latitude.",
+"xm": "Khatulistiwa berada pada latitud 0°."
+},
+{
+"k": "wg-032",
+"t": "MC",
+"d": "H",
+"en": "The Prime Meridian (0° longitude) passes through which London district?",
+"ms": "Meridian Utama (longitud 0°) melalui daerah mana di London?",
+"o": [
+[
+"Greenwich",
+"Greenwich"
+],
+[
+"Westminster",
+"Westminster"
+],
+[
+"Camden",
+"Camden"
+],
+[
+"Kensington",
+"Kensington"
+]
+],
+"a": 0,
+"xe": "It runs through the Royal Observatory in Greenwich.",
+"xm": "Ia melalui Balai Cerap Diraja di Greenwich."
+},
+{
+"k": "wg-033",
+"t": "MC",
+"d": "N",
+"en": "Which is the largest island in the world (not counting continents)?",
+"ms": "Apakah pulau terbesar di dunia (tidak termasuk benua)?",
+"o": [
+[
+"Greenland",
+"Greenland"
+],
+[
+"Borneo",
+"Borneo"
+],
+[
+"New Guinea",
+"New Guinea"
+],
+[
+"Madagascar",
+"Madagascar"
+]
+],
+"a": 0,
+"xe": "Greenland is largest; New Guinea second and Borneo third.",
+"xm": "Greenland terbesar; New Guinea kedua dan Borneo ketiga."
+},
+{
+"k": "wg-034",
+"t": "MC",
+"d": "H",
+"en": "Borneo is shared by Malaysia, Brunei and which other country?",
+"ms": "Borneo dikongsi oleh Malaysia, Brunei dan negara mana lagi?",
+"o": [
+[
+"Indonesia",
+"Indonesia"
+],
+[
+"Philippines",
+"Filipina"
+],
+[
+"Papua New Guinea",
+"Papua New Guinea"
+],
+[
+"Timor-Leste",
+"Timor-Leste"
+]
+],
+"a": 0,
+"xe": "Indonesia's part of Borneo is Kalimantan.",
+"xm": "Bahagian Borneo milik Indonesia ialah Kalimantan."
+},
+{
+"k": "wg-035",
+"t": "MC",
+"d": "N",
+"en": "Which sea is so salty that people float easily in it?",
+"ms": "Laut manakah sangat masin sehingga orang mudah terapung di dalamnya?",
+"o": [
+[
+"Dead Sea",
+"Laut Mati"
+],
+[
+"Red Sea",
+"Laut Merah"
+],
+[
+"Black Sea",
+"Laut Hitam"
+],
+[
+"Caspian Sea",
+"Laut Caspian"
+]
+],
+"a": 0,
+"xe": "The Dead Sea is about ten times saltier than the ocean.",
+"xm": "Laut Mati kira-kira sepuluh kali lebih masin daripada lautan."
+},
+{
+"k": "wg-036",
+"t": "MC",
+"d": "H",
+"en": "What is the largest lake in the world by area?",
+"ms": "Apakah tasik terbesar di dunia mengikut keluasan?",
+"o": [
+[
+"Caspian Sea",
+"Laut Caspian"
+],
+[
+"Lake Superior",
+"Tasik Superior"
+],
+[
+"Lake Victoria",
+"Tasik Victoria"
+],
+[
+"Lake Baikal",
+"Tasik Baikal"
+]
+],
+"a": 0,
+"xe": "The Caspian Sea, despite its name, is the largest lake.",
+"xm": "Laut Caspian, walaupun namanya laut, ialah tasik terbesar."
+},
+{
+"k": "wg-037",
+"t": "MC",
+"d": "H",
+"en": "Which is the deepest lake in the world?",
+"ms": "Tasik manakah yang terdalam di dunia?",
+"o": [
+[
+"Lake Baikal",
+"Tasik Baikal"
+],
+[
+"Lake Tanganyika",
+"Tasik Tanganyika"
+],
+[
+"Caspian Sea",
+"Laut Caspian"
+],
+[
+"Lake Superior",
+"Tasik Superior"
+]
+],
+"a": 0,
+"xe": "Lake Baikal in Siberia is over 1,600 m deep.",
+"xm": "Tasik Baikal di Siberia sedalam lebih 1,600 m."
+},
+{
+"k": "wg-038",
+"t": "MC",
+"d": "N",
+"en": "Which country is shaped like a boot?",
+"ms": "Negara manakah berbentuk seperti but?",
+"o": [
+[
+"Italy",
+"Itali"
+],
+[
+"Chile",
+"Chile"
+],
+[
+"Norway",
+"Norway"
+],
+[
+"Portugal",
+"Portugal"
+]
+],
+"a": 0,
+"xe": "Italy's peninsula looks like a boot.",
+"xm": "Semenanjung Itali kelihatan seperti but."
+},
+{
+"k": "wg-039",
+"t": "MC",
+"d": "N",
+"en": "How many countries are members of ASEAN?",
+"ms": "Berapakah bilangan negara anggota ASEAN?",
+"o": [
+[
+"10",
+"10"
+],
+[
+"11",
+"11"
+],
+[
+"8",
+"8"
+],
+[
+"12",
+"12"
+]
+],
+"a": 1,
+"xe": "Timor-Leste became ASEAN's 11th member in October 2025.",
+"xm": "Timor-Leste menjadi anggota ke-11 ASEAN pada Oktober 2025.",
+"s": "R",
+"note": "Timor-Leste admission (Oct 2025) should be confirmed."
+},
+{
+"k": "wg-040",
+"t": "TF",
+"d": "E",
+"en": "Australia is both a country and a continent.",
+"ms": "Australia ialah sebuah negara dan juga benua.",
+"a": true,
+"xe": "Australia is the only country that occupies an entire continental mainland.",
+"xm": "Australia satu-satunya negara yang meliputi seluruh tanah besar benua."
+},
+{
+"k": "wg-041",
+"t": "TF",
+"d": "N",
+"en": "The Amazon rainforest is mostly in Brazil.",
+"ms": "Hutan hujan Amazon kebanyakannya terletak di Brazil.",
+"a": true,
+"xe": "About 60% of the Amazon rainforest is in Brazil.",
+"xm": "Kira-kira 60% hutan hujan Amazon terletak di Brazil."
+},
+{
+"k": "wg-042",
+"t": "TF",
+"d": "N",
+"en": "Mount Kilimanjaro is in Kenya.",
+"ms": "Gunung Kilimanjaro terletak di Kenya.",
+"a": false,
+"xe": "Kilimanjaro is in Tanzania, near the Kenyan border.",
+"xm": "Kilimanjaro terletak di Tanzania, berhampiran sempadan Kenya."
+},
+{
+"k": "wg-043",
+"t": "TF",
+"d": "N",
+"en": "Iceland has active volcanoes.",
+"ms": "Iceland mempunyai gunung berapi yang aktif.",
+"a": true,
+"xe": "Iceland sits on the Mid-Atlantic Ridge and has frequent eruptions.",
+"xm": "Iceland terletak di Rabung Tengah Atlantik dan kerap mengalami letusan."
+},
+{
+"k": "wg-044",
+"t": "TF",
+"d": "E",
+"en": "The equator passes through Malaysia.",
+"ms": "Garisan khatulistiwa melalui Malaysia.",
+"a": false,
+"xe": "The equator passes through Indonesia, south of Malaysia.",
+"xm": "Khatulistiwa melalui Indonesia, di selatan Malaysia."
+},
+{
+"k": "wg-045",
+"t": "TF",
+"d": "N",
+"en": "Russia spans eleven time zones.",
+"ms": "Rusia merentasi sebelas zon waktu.",
+"a": true,
+"xe": "Russia uses 11 time zones.",
+"xm": "Rusia menggunakan 11 zon waktu."
+},
+{
+"k": "wg-046",
+"t": "TF",
+"d": "H",
+"en": "Istanbul lies on two continents.",
+"ms": "Istanbul terletak di dua benua.",
+"a": true,
+"xe": "The Bosphorus divides Istanbul between Europe and Asia.",
+"xm": "Selat Bosporus membahagikan Istanbul antara Eropah dan Asia."
+},
+{
+"k": "wg-047",
+"t": "TF",
+"d": "N",
+"en": "Antarctica is the coldest continent.",
+"ms": "Antartika ialah benua paling sejuk.",
+"a": true,
+"xe": "The lowest natural temperature recorded, −89.2 °C, was in Antarctica.",
+"xm": "Suhu semula jadi terendah yang direkodkan, −89.2 °C, berlaku di Antartika."
+},
+{
+"k": "wg-048",
+"t": "TX",
+"d": "E",
+"en": "What is the capital of France?",
+"ms": "Apakah ibu negara Perancis?",
+"a": "Paris",
+"am": [
+"Paris"
+],
+"xe": "Paris.",
+"xm": "Paris."
+},
+{
+"k": "wg-049",
+"t": "TX",
+"d": "N",
+"en": "What is the capital of Egypt?",
+"ms": "Apakah ibu negara Mesir?",
+"a": "Cairo",
+"am": [
+"Kaherah",
+"Cairo"
+],
+"xe": "Cairo is Egypt's capital.",
+"xm": "Kaherah ialah ibu negara Mesir."
+},
+{
+"k": "wg-050",
+"t": "TX",
+"d": "N",
+"en": "Which city is the capital of Indonesia (a new capital, Nusantara, is being developed)?",
+"ms": "Apakah ibu negara Indonesia?",
+"a": "Jakarta",
+"am": [
+"Jakarta"
+],
+"xe": "Jakarta, though a new capital, Nusantara, is being built in Kalimantan.",
+"xm": "Jakarta, walaupun ibu negara baharu, Nusantara, sedang dibina di Kalimantan.",
+"s": "R",
+"note": "Capital relocation in progress."
+},
+{
+"k": "wg-051",
+"t": "TX",
+"d": "N",
+"en": "Which country is home to the city of Mecca?",
+"ms": "Kota Mekah terletak di negara mana?",
+"a": "Saudi Arabia",
+"ae": [
+"KSA",
+"Saudi"
+],
+"am": [
+"Arab Saudi",
+"Saudi"
+],
+"xe": "Mecca is in Saudi Arabia.",
+"xm": "Mekah terletak di Arab Saudi."
+},
+{
+"k": "wg-052",
+"t": "TX",
+"d": "H",
+"en": "What is the capital of New Zealand?",
+"ms": "Apakah ibu negara New Zealand?",
+"a": "Wellington",
+"am": [
+"Wellington"
+],
+"xe": "Wellington, not Auckland, is the capital.",
+"xm": "Wellington, bukan Auckland, ialah ibu negara."
+},
+{
+"k": "wg-053",
+"t": "NUM",
+"d": "E",
+"en": "How many continents are there (using the common seven-continent model)?",
+"ms": "Berapakah bilangan benua (menggunakan model tujuh benua yang biasa)?",
+"a": 7,
+"xe": "Asia, Africa, North America, South America, Antarctica, Europe and Australia.",
+"xm": "Asia, Afrika, Amerika Utara, Amerika Selatan, Antartika, Eropah dan Australia."
+},
+{
+"k": "wg-054",
+"t": "NUM",
+"d": "H",
+"en": "To the nearest 100 m, how tall is Mount Everest in metres?",
+"ms": "Hingga 100 m terdekat, berapakah ketinggian Gunung Everest dalam meter?",
+"a": 8800,
+"tol": 100,
+"xe": "Everest is about 8,849 m; 8,700–8,900 accepted.",
+"xm": "Everest kira-kira 8,849 m; 8,700–8,900 diterima."
+}
+]
+}
