@@ -1160,6 +1160,3849 @@
 ],
 "xe": "Lemang is glutinous rice cooked in bamboo.",
 "xm": "Lemang ialah pulut yang dimasak dalam buluh."
+},
+{
+"k": "myf-051",
+"t": "MC",
+"d": "E",
+"en": "What is 'karipap'?",
+"ms": "Apakah 'karipap'?",
+"o": [
+[
+"A curry puff",
+"Kuih berinti kari"
+],
+[
+"A rice cake",
+"Kuih beras"
+],
+[
+"A drink",
+"Minuman"
+],
+[
+"A noodle soup",
+"Sup mi"
+]
+],
+"a": 0,
+"xe": "A fried pastry with curry potato filling.",
+"xm": "Pastri goreng berinti kentang kari."
+},
+{
+"k": "myf-052",
+"t": "MC",
+"d": "E",
+"en": "Which small anchovies are served with nasi lemak?",
+"ms": "Ikan kecil manakah dihidang bersama nasi lemak?",
+"o": [
+[
+"Ikan bilis",
+"Ikan bilis"
+],
+[
+"Ikan keli",
+"Ikan keli"
+],
+[
+"Ikan patin",
+"Ikan patin"
+],
+[
+"Ikan tongkol",
+"Ikan tongkol"
+]
+],
+"a": 0,
+"xe": "Fried ikan bilis.",
+"xm": "Ikan bilis goreng."
+},
+{
+"k": "myf-053",
+"t": "MC",
+"d": "E",
+"en": "What is 'pisang goreng'?",
+"ms": "Apakah 'pisang goreng'?",
+"o": [
+[
+"Banana juice",
+"Jus pisang"
+],
+[
+"Banana cake",
+"Kek pisang"
+],
+[
+"Banana leaf rice",
+"Nasi daun pisang"
+],
+[
+"Fried banana fritters",
+"Pisang yang digoreng bersalut tepung"
+]
+],
+"a": 3,
+"xe": "A popular tea-time snack.",
+"xm": "Snek minum petang popular."
+},
+{
+"k": "myf-054",
+"t": "MC",
+"d": "E",
+"en": "What is 'nasi goreng'?",
+"ms": "Apakah 'nasi goreng'?",
+"o": [
+[
+"Boiled rice",
+"Nasi rebus"
+],
+[
+"Rice porridge",
+"Bubur"
+],
+[
+"Rice cake",
+"Kuih beras"
+],
+[
+"Fried rice",
+"Nasi yang digoreng"
+]
+],
+"a": 3,
+"xe": "Nasi goreng means fried rice.",
+"xm": "Nasi goreng ialah nasi yang digoreng."
+},
+{
+"k": "myf-055",
+"t": "MC",
+"d": "E",
+"en": "What are 'onde-onde' filled with?",
+"ms": "Onde-onde berintikan apa?",
+"o": [
+[
+"Palm sugar",
+"Gula Melaka"
+],
+[
+"Chocolate",
+"Coklat"
+],
+[
+"Cheese",
+"Keju"
+],
+[
+"Jam",
+"Jem"
+]
+],
+"a": 0,
+"xe": "Gula Melaka bursts out when you bite.",
+"xm": "Gula Melaka terpancut apabila digigit."
+},
+{
+"k": "myf-056",
+"t": "MC",
+"d": "E",
+"en": "What is 'roti canai' made from?",
+"ms": "Roti canai diperbuat daripada apa?",
+"o": [
+[
+"Rice",
+"Beras"
+],
+[
+"Potato",
+"Kentang"
+],
+[
+"Corn",
+"Jagung"
+],
+[
+"Flour dough",
+"Doh tepung"
+]
+],
+"a": 3,
+"xe": "Stretched, folded wheat dough.",
+"xm": "Doh tepung gandum yang ditebar."
+},
+{
+"k": "myf-057",
+"t": "MC",
+"d": "E",
+"en": "Which hairy red fruit gets its name from the Malay word for hair?",
+"ms": "Buah merah berbulu manakah mendapat namanya daripada perkataan 'rambut'?",
+"o": [
+[
+"Rambutan",
+"Rambutan"
+],
+[
+"Mangosteen",
+"Manggis"
+],
+[
+"Durian",
+"Durian"
+],
+[
+"Langsat",
+"Langsat"
+]
+],
+"a": 0,
+"xe": "'Rambut' means hair.",
+"xm": "'Rambut' bermaksud hair."
+},
+{
+"k": "myf-058",
+"t": "MC",
+"d": "E",
+"en": "What is 'murtabak'?",
+"ms": "Apakah 'murtabak'?",
+"o": [
+[
+"A soup",
+"Sup"
+],
+[
+"A cake",
+"Kek"
+],
+[
+"A rice dish",
+"Hidangan nasi"
+],
+[
+"Stuffed pan-fried bread",
+"Roti berinti yang digoreng"
+]
+],
+"a": 3,
+"xe": "Filled with minced meat, egg and onion.",
+"xm": "Berinti daging cincang, telur dan bawang."
+},
+{
+"k": "myf-059",
+"t": "MC",
+"d": "E",
+"en": "What is 'ikan bakar'?",
+"ms": "Apakah 'ikan bakar'?",
+"o": [
+[
+"Fried fish",
+"Ikan goreng"
+],
+[
+"Fish soup",
+"Sup ikan"
+],
+[
+"Raw fish",
+"Ikan mentah"
+],
+[
+"Grilled fish",
+"Ikan yang dibakar"
+]
+],
+"a": 3,
+"xe": "Fish grilled with sambal.",
+"xm": "Ikan dibakar bersama sambal."
+},
+{
+"k": "myf-060",
+"t": "MC",
+"d": "E",
+"en": "What is 'mee goreng'?",
+"ms": "Apakah 'mee goreng'?",
+"o": [
+[
+"Rice cake",
+"Kuih beras"
+],
+[
+"Bread",
+"Roti"
+],
+[
+"Fried noodles",
+"Mi goreng"
+],
+[
+"Noodle soup",
+"Sup mi"
+]
+],
+"a": 2,
+"xe": "Stir-fried yellow noodles.",
+"xm": "Mi kuning yang digoreng."
+},
+{
+"k": "myf-061",
+"t": "MC",
+"d": "E",
+"en": "What does 'ais' mean in drinks like 'teh ais'?",
+"ms": "Apakah maksud 'ais' dalam minuman seperti 'teh ais'?",
+"o": [
+[
+"Big",
+"Besar"
+],
+[
+"Iced",
+"Dengan ais"
+],
+[
+"Hot",
+"Panas"
+],
+[
+"Sweet",
+"Manis"
+]
+],
+"a": 1,
+"xe": "Teh ais is iced milk tea.",
+"xm": "Teh ais ialah teh susu berais."
+},
+{
+"k": "myf-062",
+"t": "MC",
+"d": "E",
+"en": "Which snack is made from fish or prawn and puffs up when fried?",
+"ms": "Snek manakah dibuat daripada ikan atau udang dan mengembang apabila digoreng?",
+"o": [
+[
+"Keropok",
+"Keropok"
+],
+[
+"Kuih lapis",
+"Kuih lapis"
+],
+[
+"Dodol",
+"Dodol"
+],
+[
+"Kaya",
+"Kaya"
+]
+],
+"a": 0,
+"xe": "Keropok (crackers).",
+"xm": "Keropok."
+},
+{
+"k": "myf-063",
+"t": "MC",
+"d": "E",
+"en": "Which festive treat is made by stirring coconut milk, sugar and rice flour for hours?",
+"ms": "Juadah perayaan manakah dibuat dengan mengacau santan, gula dan tepung beras berjam-jam?",
+"o": [
+[
+"Dodol",
+"Dodol"
+],
+[
+"Ketupat",
+"Ketupat"
+],
+[
+"Lemang",
+"Lemang"
+],
+[
+"Rendang",
+"Rendang"
+]
+],
+"a": 0,
+"xe": "Dodol is sticky and sweet.",
+"xm": "Dodol melekit dan manis."
+},
+{
+"k": "myf-064",
+"t": "MC",
+"d": "E",
+"en": "What is 'kuih lapis'?",
+"ms": "Apakah 'kuih lapis'?",
+"o": [
+[
+"A colourful layered steamed cake",
+"Kuih berlapis warna yang dikukus"
+],
+[
+"A fried dumpling",
+"Ladu goreng"
+],
+[
+"A noodle dish",
+"Hidangan mi"
+],
+[
+"A drink",
+"Minuman"
+]
+],
+"a": 0,
+"xe": "Peel it layer by layer!",
+"xm": "Kopek lapis demi lapis!"
+},
+{
+"k": "myf-065",
+"t": "MC",
+"d": "E",
+"en": "Which sauce is satay dipped in?",
+"ms": "Satay dicicah dengan kuah apa?",
+"o": [
+[
+"Tomato sauce",
+"Sos tomato"
+],
+[
+"Soy sauce",
+"Kicap"
+],
+[
+"Mayonnaise",
+"Mayonis"
+],
+[
+"Peanut sauce",
+"Kuah kacang"
+]
+],
+"a": 3,
+"xe": "Spicy peanut sauce.",
+"xm": "Kuah kacang pedas."
+},
+{
+"k": "myf-066",
+"t": "MC",
+"d": "E",
+"en": "What is 'kopi'?",
+"ms": "Apakah 'kopi'?",
+"o": [
+[
+"Tea",
+"Teh"
+],
+[
+"Juice",
+"Jus"
+],
+[
+"Milk",
+"Susu"
+],
+[
+"Coffee",
+"Kopi"
+]
+],
+"a": 3,
+"xe": "Kopi is coffee.",
+"xm": "Kopi ialah coffee."
+},
+{
+"k": "myf-067",
+"t": "MC",
+"d": "E",
+"en": "What is 'ayam goreng'?",
+"ms": "Apakah 'ayam goreng'?",
+"o": [
+[
+"Grilled fish",
+"Ikan bakar"
+],
+[
+"Chicken rice",
+"Nasi ayam"
+],
+[
+"Fried chicken",
+"Ayam yang digoreng"
+],
+[
+"Chicken soup",
+"Sup ayam"
+]
+],
+"a": 2,
+"xe": "Ayam = chicken, goreng = fried.",
+"xm": "Ayam goreng."
+},
+{
+"k": "myf-068",
+"t": "MC",
+"d": "E",
+"en": "What is 'teh'?",
+"ms": "Apakah 'teh'?",
+"o": [
+[
+"Tea",
+"Teh"
+],
+[
+"Coffee",
+"Kopi"
+],
+[
+"Milk",
+"Susu"
+],
+[
+"Soup",
+"Sup"
+]
+],
+"a": 0,
+"xe": "Teh is tea.",
+"xm": "Teh ialah tea."
+},
+{
+"k": "myf-069",
+"t": "MC",
+"d": "E",
+"en": "Which fruit is famous for its very strong smell and thorny husk?",
+"ms": "Buah manakah terkenal dengan bau yang kuat dan kulit berduri?",
+"o": [
+[
+"Durian",
+"Durian"
+],
+[
+"Banana",
+"Pisang"
+],
+[
+"Papaya",
+"Betik"
+],
+[
+"Watermelon",
+"Tembikai"
+]
+],
+"a": 0,
+"xe": "Durian.",
+"xm": "Durian."
+},
+{
+"k": "myf-070",
+"t": "MC",
+"d": "E",
+"en": "What is 'nasi ayam'?",
+"ms": "Apakah 'nasi ayam'?",
+"o": [
+[
+"Rice porridge",
+"Bubur"
+],
+[
+"Coconut rice",
+"Nasi lemak"
+],
+[
+"Chicken rice",
+"Nasi dengan ayam"
+],
+[
+"Fried rice",
+"Nasi goreng"
+]
+],
+"a": 2,
+"xe": "Chicken rice.",
+"xm": "Nasi ayam."
+},
+{
+"k": "myf-071",
+"t": "MC",
+"d": "E",
+"en": "What is 'rojak buah'?",
+"ms": "Apakah 'rojak buah'?",
+"o": [
+[
+"Fruit salad with sweet shrimp-paste sauce",
+"Salad buah dengan kuah petis"
+],
+[
+"Fruit juice",
+"Jus buah"
+],
+[
+"Fruit cake",
+"Kek buah"
+],
+[
+"Fruit ice cream",
+"Aiskrim buah"
+]
+],
+"a": 0,
+"xe": "Fruits tossed in a sticky dark sauce.",
+"xm": "Buah digaul dengan kuah pekat."
+},
+{
+"k": "myf-072",
+"t": "MC",
+"d": "E",
+"en": "What is 'sambal'?",
+"ms": "Apakah 'sambal'?",
+"o": [
+[
+"A bread",
+"Roti"
+],
+[
+"A chilli paste",
+"Pes cili"
+],
+[
+"A dessert",
+"Pencuci mulut"
+],
+[
+"A drink",
+"Minuman"
+]
+],
+"a": 1,
+"xe": "Spicy chilli paste.",
+"xm": "Pes cili pedas."
+},
+{
+"k": "myf-073",
+"t": "MC",
+"d": "E",
+"en": "Which bread is eaten at kopitiams with kaya and butter?",
+"ms": "Roti apakah dimakan di kopitiam bersama kaya dan mentega?",
+"o": [
+[
+"Roti jala",
+"Roti jala"
+],
+[
+"Roti bakar (toast)",
+"Roti bakar"
+],
+[
+"Naan",
+"Naan"
+],
+[
+"Chapati",
+"Chapati"
+]
+],
+"a": 1,
+"xe": "Kaya toast.",
+"xm": "Roti bakar kaya."
+},
+{
+"k": "myf-074",
+"t": "MC",
+"d": "E",
+"en": "What is 'bubur'?",
+"ms": "Apakah 'bubur'?",
+"o": [
+[
+"Cake",
+"Kek"
+],
+[
+"Porridge",
+"Bubur"
+],
+[
+"Bread",
+"Roti"
+],
+[
+"Noodles",
+"Mi"
+]
+],
+"a": 1,
+"xe": "Bubur is porridge.",
+"xm": "Bubur ialah porridge."
+},
+{
+"k": "myf-075",
+"t": "TF",
+"d": "E",
+"en": "Nasi lemak is usually served with sambal, egg, peanuts and cucumber.",
+"ms": "Nasi lemak biasanya dihidang bersama sambal, telur, kacang dan timun.",
+"a": true,
+"xe": "The classic set.",
+"xm": "Set klasik."
+},
+{
+"k": "myf-076",
+"t": "TF",
+"d": "E",
+"en": "Satay is grilled on skewers.",
+"ms": "Satay dibakar dengan cucuk.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "myf-077",
+"t": "TF",
+"d": "E",
+"en": "Cendol is a hot soup.",
+"ms": "Cendol ialah sup panas.",
+"a": false,
+"xe": "It is an iced dessert.",
+"xm": "Ia pencuci mulut berais."
+},
+{
+"k": "myf-078",
+"t": "TF",
+"d": "E",
+"en": "Roti canai is eaten with dhal or curry.",
+"ms": "Roti canai dimakan bersama dal atau kari.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "myf-079",
+"t": "TF",
+"d": "E",
+"en": "Durian is a fruit.",
+"ms": "Durian ialah sejenis buah.",
+"a": true,
+"xe": "The King of Fruits.",
+"xm": "Raja Buah."
+},
+{
+"k": "myf-080",
+"t": "TF",
+"d": "E",
+"en": "Teh tarik is 'pulled' between two containers to make it frothy.",
+"ms": "Teh tarik 'ditarik' antara dua bekas supaya berbuih.",
+"a": true,
+"xe": "That's how it gets its name.",
+"xm": "Itulah asal namanya."
+},
+{
+"k": "myf-081",
+"t": "TF",
+"d": "E",
+"en": "Keropok lekor comes from Terengganu.",
+"ms": "Keropok lekor berasal dari Terengganu.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "myf-082",
+"t": "TF",
+"d": "E",
+"en": "Ketupat is often eaten during Hari Raya.",
+"ms": "Ketupat sering dimakan semasa Hari Raya.",
+"a": true,
+"xe": "With rendang.",
+"xm": "Bersama rendang."
+},
+{
+"k": "myf-083",
+"t": "TX",
+"d": "E",
+"en": "What Malay word means 'fried' as in nasi goreng?",
+"ms": "Apakah perkataan Melayu bagi 'fried' seperti dalam nasi goreng?",
+"a": "Goreng",
+"am": [
+"Goreng"
+],
+"xe": "Goreng means fried.",
+"xm": "Goreng."
+},
+{
+"k": "myf-084",
+"t": "TX",
+"d": "E",
+"en": "What is the iced dessert with green jelly strands, coconut milk and palm sugar?",
+"ms": "Apakah pencuci mulut berais dengan jeli hijau, santan dan gula Melaka?",
+"a": "Cendol",
+"ae": [
+"Chendol"
+],
+"am": [
+"Cendol"
+],
+"xe": "Cendol.",
+"xm": "Cendol."
+},
+{
+"k": "myf-085",
+"t": "TX",
+"d": "E",
+"en": "What do Malaysians call the drink of Milo with ice?",
+"ms": "Apakah nama minuman Milo dengan ais?",
+"a": "Milo ais",
+"ae": [
+"Milo ice",
+"Iced Milo"
+],
+"am": [
+"Milo ais"
+],
+"xe": "Milo ais.",
+"xm": "Milo ais."
+},
+{
+"k": "myf-086",
+"t": "TX",
+"d": "E",
+"en": "What is the Malay word for chicken?",
+"ms": "Apakah perkataan Melayu bagi 'chicken'?",
+"a": "Ayam",
+"am": [
+"Ayam"
+],
+"xe": "Ayam.",
+"xm": "Ayam."
+},
+{
+"k": "myf-087",
+"t": "MC",
+"d": "N",
+"en": "Which Terengganu breakfast is rice steamed with coconut milk, served with tuna curry?",
+"ms": "Sarapan Terengganu manakah nasi dikukus dengan santan, dihidang bersama gulai ikan tongkol?",
+"o": [
+[
+"Nasi tumpang",
+"Nasi tumpang"
+],
+[
+"Nasi kandar",
+"Nasi kandar"
+],
+[
+"Nasi dagang",
+"Nasi dagang"
+],
+[
+"Nasi kerabu",
+"Nasi kerabu"
+]
+],
+"a": 2,
+"xe": "Nasi dagang.",
+"xm": "Nasi dagang."
+},
+{
+"k": "myf-088",
+"t": "MC",
+"d": "N",
+"en": "Which Kelantan dish is rice layered with fillings, wrapped in a cone of banana leaf?",
+"ms": "Hidangan Kelantan manakah nasi berlapis inti, dibungkus kon daun pisang?",
+"o": [
+[
+"Nasi kerabu",
+"Nasi kerabu"
+],
+[
+"Nasi lemak",
+"Nasi lemak"
+],
+[
+"Nasi tumpang",
+"Nasi tumpang"
+],
+[
+"Nasi dagang",
+"Nasi dagang"
+]
+],
+"a": 2,
+"xe": "Nasi tumpang.",
+"xm": "Nasi tumpang."
+},
+{
+"k": "myf-089",
+"t": "MC",
+"d": "N",
+"en": "Which Kelantan grilled chicken is basted with spiced coconut sauce?",
+"ms": "Ayam bakar Kelantan manakah disapu kuah santan berempah?",
+"o": [
+[
+"Ayam pansoh",
+"Ayam pansoh"
+],
+[
+"Ayam penyet",
+"Ayam penyet"
+],
+[
+"Ayam percik",
+"Ayam percik"
+],
+[
+"Ayam masak merah",
+"Ayam masak merah"
+]
+],
+"a": 2,
+"xe": "Ayam percik.",
+"xm": "Ayam percik."
+},
+{
+"k": "myf-090",
+"t": "MC",
+"d": "N",
+"en": "Which Pahang specialty is catfish cooked with fermented durian?",
+"ms": "Hidangan istimewa Pahang manakah ikan patin dimasak dengan tempoyak?",
+"o": [
+[
+"Asam pedas",
+"Asam pedas"
+],
+[
+"Ikan bakar",
+"Ikan bakar"
+],
+[
+"Gulai kawah",
+"Gulai kawah"
+],
+[
+"Ikan patin masak tempoyak",
+"Ikan patin masak tempoyak"
+]
+],
+"a": 3,
+"xe": "Patin tempoyak.",
+"xm": "Patin tempoyak."
+},
+{
+"k": "myf-091",
+"t": "MC",
+"d": "N",
+"en": "What is 'tempoyak'?",
+"ms": "Apakah 'tempoyak'?",
+"o": [
+[
+"Fermented durian",
+"Durian yang diperam"
+],
+[
+"Fermented shrimp",
+"Udang yang diperam"
+],
+[
+"Palm sugar",
+"Gula Melaka"
+],
+[
+"Pickled mango",
+"Jeruk mangga"
+]
+],
+"a": 0,
+"xe": "Fermented durian paste.",
+"xm": "Durian yang diperam."
+},
+{
+"k": "myf-092",
+"t": "MC",
+"d": "N",
+"en": "Which Negeri Sembilan dish is famous for its fiery coconut gravy with bird's eye chillies?",
+"ms": "Hidangan Negeri Sembilan manakah terkenal dengan kuah santan pedas cili api?",
+"o": [
+[
+"Kari kepala ikan",
+"Kari kepala ikan"
+],
+[
+"Rendang tok",
+"Rendang tok"
+],
+[
+"Masak lemak cili api",
+"Masak lemak cili api"
+],
+[
+"Asam pedas",
+"Asam pedas"
+]
+],
+"a": 2,
+"xe": "Masak lemak cili api.",
+"xm": "Masak lemak cili api."
+},
+{
+"k": "myf-093",
+"t": "MC",
+"d": "N",
+"en": "Which Johor laksa is unusual for using spaghetti?",
+"ms": "Laksa negeri manakah luar biasa kerana menggunakan spageti?",
+"o": [
+[
+"Laksa Johor",
+"Laksa Johor"
+],
+[
+"Laksa Penang",
+"Laksa Penang"
+],
+[
+"Laksa Sarawak",
+"Laksa Sarawak"
+],
+[
+"Laksa Kedah",
+"Laksa Kedah"
+]
+],
+"a": 0,
+"xe": "Laksa Johor.",
+"xm": "Laksa Johor."
+},
+{
+"k": "myf-094",
+"t": "MC",
+"d": "N",
+"en": "Which Sarawak noodle dish did Anthony Bourdain call 'breakfast of the gods'?",
+"ms": "Hidangan mi Sarawak manakah digelar 'sarapan dewa' oleh Anthony Bourdain?",
+"o": [
+[
+"Kampua mee",
+"Kampua mee"
+],
+[
+"Mee Tuaran",
+"Mee Tuaran"
+],
+[
+"Sarawak laksa",
+"Laksa Sarawak"
+],
+[
+"Kolo mee",
+"Kolo mee"
+]
+],
+"a": 2,
+"xe": "Sarawak laksa.",
+"xm": "Laksa Sarawak."
+},
+{
+"k": "myf-095",
+"t": "MC",
+"d": "N",
+"en": "Which Sarawak dry noodle is tossed in lard or oil with char siu or minced meat?",
+"ms": "Mi kering Sarawak manakah digaul dengan minyak bersama daging?",
+"o": [
+[
+"Kampua mee only",
+"Kampua sahaja"
+],
+[
+"Laksa Sarawak",
+"Laksa Sarawak"
+],
+[
+"Mee Tuaran",
+"Mee Tuaran"
+],
+[
+"Kolo mee",
+"Kolo mee"
+]
+],
+"a": 3,
+"xe": "Kolo mee from Kuching.",
+"xm": "Kolo mee dari Kuching."
+},
+{
+"k": "myf-096",
+"t": "MC",
+"d": "N",
+"en": "Which town is famous for bak kut teh?",
+"ms": "Bandar manakah terkenal dengan bak kut teh?",
+"o": [
+[
+"Klang",
+"Klang"
+],
+[
+"Ipoh",
+"Ipoh"
+],
+[
+"Kuantan",
+"Kuantan"
+],
+[
+"Kota Bharu",
+"Kota Bharu"
+]
+],
+"a": 0,
+"xe": "Klang.",
+"xm": "Klang."
+},
+{
+"k": "myf-097",
+"t": "MC",
+"d": "N",
+"en": "Which Hakka noodle dish has hand-torn flat noodles in anchovy soup?",
+"ms": "Hidangan mi Hakka manakah mempunyai mi pipih dicubit dalam sup ikan bilis?",
+"o": [
+[
+"Wantan mee",
+"Wantan mee"
+],
+[
+"Lor mee",
+"Lor mee"
+],
+[
+"Curry mee",
+"Curry mee"
+],
+[
+"Pan mee",
+"Pan mee"
+]
+],
+"a": 3,
+"xe": "Pan mee.",
+"xm": "Pan mee."
+},
+{
+"k": "myf-098",
+"t": "MC",
+"d": "N",
+"en": "What is 'yong tau foo'?",
+"ms": "Apakah 'yong tau foo'?",
+"o": [
+[
+"Rice dumpling",
+"Ladu nasi"
+],
+[
+"Tofu and vegetables stuffed with fish paste",
+"Tauhu dan sayur berinti pes ikan"
+],
+[
+"Noodle soup",
+"Sup mi"
+],
+[
+"Fried rice",
+"Nasi goreng"
+]
+],
+"a": 1,
+"xe": "Stuffed tofu and vegetables.",
+"xm": "Tauhu dan sayur berinti."
+},
+{
+"k": "myf-099",
+"t": "MC",
+"d": "N",
+"en": "What is 'rendang tok', a dry rendang, associated with?",
+"ms": "Rendang tok dikaitkan dengan negeri mana?",
+"o": [
+[
+"Perak",
+"Perak"
+],
+[
+"Kedah",
+"Kedah"
+],
+[
+"Sabah",
+"Sabah"
+],
+[
+"Johor",
+"Johor"
+]
+],
+"a": 0,
+"xe": "Perak's royal-style rendang.",
+"xm": "Rendang gaya diraja Perak."
+},
+{
+"k": "myf-100",
+"t": "MC",
+"d": "N",
+"en": "Which dessert has sweet potato, yam and coconut milk?",
+"ms": "Pencuci mulut manakah mengandungi keledek, keladi dan santan?",
+"o": [
+[
+"Cendol",
+"Cendol"
+],
+[
+"ABC",
+"ABC"
+],
+[
+"Pengat durian",
+"Pengat durian"
+],
+[
+"Bubur cha cha",
+"Bubur cha cha"
+]
+],
+"a": 3,
+"xe": "Bubur cha cha.",
+"xm": "Bubur cha cha."
+},
+{
+"k": "myf-101",
+"t": "MC",
+"d": "N",
+"en": "Which kuih has a glutinous rice bottom and a green pandan custard top?",
+"ms": "Kuih manakah mempunyai lapisan bawah pulut dan atas kastard pandan hijau?",
+"o": [
+[
+"Kuih lapis",
+"Kuih lapis"
+],
+[
+"Onde-onde",
+"Onde-onde"
+],
+[
+"Kuih koci",
+"Kuih koci"
+],
+[
+"Kuih seri muka",
+"Kuih seri muka"
+]
+],
+"a": 3,
+"xe": "Seri muka.",
+"xm": "Seri muka."
+},
+{
+"k": "myf-102",
+"t": "MC",
+"d": "N",
+"en": "Which drink is made from dried longan and monk fruit, nicknamed 'cat's tears'?",
+"ms": "Minuman manakah dibuat daripada longan kering dan buah lohan, digelar 'air mata kucing'?",
+"o": [
+[
+"Air bandung",
+"Air bandung"
+],
+[
+"Air tebu",
+"Air tebu"
+],
+[
+"Air barli",
+"Air barli"
+],
+[
+"Air mata kucing",
+"Air mata kucing"
+]
+],
+"a": 3,
+"xe": "Air mata kucing.",
+"xm": "Air mata kucing."
+},
+{
+"k": "myf-103",
+"t": "MC",
+"d": "N",
+"en": "What does 'kosong' mean when ordering a drink?",
+"ms": "Apakah maksud 'kosong' apabila memesan minuman?",
+"o": [
+[
+"Large",
+"Besar"
+],
+[
+"No sugar",
+"Tanpa gula"
+],
+[
+"Extra sugar",
+"Gula lebih"
+],
+[
+"No ice",
+"Tanpa ais"
+]
+],
+"a": 1,
+"xe": "Kosong = no sugar.",
+"xm": "Kosong = tanpa gula."
+},
+{
+"k": "myf-104",
+"t": "TF",
+"d": "N",
+"en": "Bak kut teh literally means 'meat bone tea'.",
+"ms": "Bak kut teh secara harfiah bermaksud 'teh tulang daging'.",
+"a": true,
+"xe": "Though it contains no tea.",
+"xm": "Walaupun tiada teh di dalamnya."
+},
+{
+"k": "myf-105",
+"t": "TF",
+"d": "N",
+"en": "Nasi dagang is a Terengganu and Kelantan breakfast.",
+"ms": "Nasi dagang ialah sarapan Terengganu dan Kelantan.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "myf-106",
+"t": "MC",
+"d": "H",
+"en": "Which leaf is essential in asam laksa?",
+"ms": "Daun manakah penting dalam asam laksa?",
+"o": [
+[
+"Pandan leaf",
+"Daun pandan"
+],
+[
+"Lime leaf",
+"Daun limau purut"
+],
+[
+"Daun kesum (laksa leaf)",
+"Daun kesum"
+],
+[
+"Curry leaf",
+"Daun kari"
+]
+],
+"a": 2,
+"xe": "Daun kesum.",
+"xm": "Daun kesum."
+},
+{
+"k": "myf-107",
+"t": "MC",
+"d": "H",
+"en": "Which pink flower bud is sliced into asam laksa and rojak?",
+"ms": "Kudup bunga merah jambu manakah dihiris ke dalam asam laksa dan rojak?",
+"o": [
+[
+"Rose",
+"Mawar"
+],
+[
+"Lotus",
+"Teratai"
+],
+[
+"Torch ginger (bunga kantan)",
+"Bunga kantan"
+],
+[
+"Hibiscus",
+"Bunga raya"
+]
+],
+"a": 2,
+"xe": "Bunga kantan.",
+"xm": "Bunga kantan."
+},
+{
+"k": "myf-108",
+"t": "MC",
+"d": "H",
+"en": "What is 'kerisik', used in rendang?",
+"ms": "Apakah 'kerisik', yang digunakan dalam rendang?",
+"o": [
+[
+"Dried shrimp",
+"Udang kering"
+],
+[
+"Fried shallots",
+"Bawang goreng"
+],
+[
+"Ground peanuts",
+"Kacang tumbuk"
+],
+[
+"Toasted grated coconut",
+"Kelapa parut yang digoreng kering"
+]
+],
+"a": 3,
+"xe": "Toasted coconut paste.",
+"xm": "Pes kelapa sangai."
+},
+{
+"k": "myf-109",
+"t": "MC",
+"d": "H",
+"en": "Which pungent green bean, often fried with sambal and prawns, is called 'stink bean'?",
+"ms": "Kekacang hijau berbau manakah, sering digoreng dengan sambal udang?",
+"o": [
+[
+"Kacang botol",
+"Kacang botol"
+],
+[
+"Petai",
+"Petai"
+],
+[
+"Kacang panjang",
+"Kacang panjang"
+],
+[
+"Kacang buncis",
+"Kacang buncis"
+]
+],
+"a": 1,
+"xe": "Petai.",
+"xm": "Petai."
+},
+{
+"k": "myf-110",
+"t": "MC",
+"d": "H",
+"en": "Which nut is ground to thicken many Malay curries?",
+"ms": "Kacang manakah ditumbuk untuk memekatkan gulai Melayu?",
+"o": [
+[
+"Walnut",
+"Walnut"
+],
+[
+"Candlenut (buah keras)",
+"Buah keras"
+],
+[
+"Almond",
+"Badam"
+],
+[
+"Cashew",
+"Gajus"
+]
+],
+"a": 1,
+"xe": "Buah keras.",
+"xm": "Buah keras."
+},
+{
+"k": "myf-111",
+"t": "MC",
+"d": "H",
+"en": "Which tiny chilli is called 'cili padi'?",
+"ms": "Cili kecil manakah dipanggil 'cili padi'?",
+"o": [
+[
+"Bird's eye chilli",
+"Cili padi"
+],
+[
+"Bell pepper",
+"Lada benggala"
+],
+[
+"Jalapeño",
+"Jalapeño"
+],
+[
+"Paprika",
+"Paprika"
+]
+],
+"a": 0,
+"xe": "Small but very hot.",
+"xm": "Kecil tetapi sangat pedas."
+},
+{
+"k": "myf-112",
+"t": "MC",
+"d": "H",
+"en": "Which Penang Indian-Muslim salad has fritters, cucumber and sweet potato sauce?",
+"ms": "Salad India-Muslim Pulau Pinang manakah mempunyai cucur, timun dan kuah keledek?",
+"o": [
+[
+"Ulam",
+"Ulam"
+],
+[
+"Pasembur",
+"Pasembur"
+],
+[
+"Rojak buah",
+"Rojak buah"
+],
+[
+"Kerabu",
+"Kerabu"
+]
+],
+"a": 1,
+"xe": "Pasembur.",
+"xm": "Pasembur."
+},
+{
+"k": "myf-113",
+"t": "MC",
+"d": "H",
+"en": "Which flaky Penang biscuit is filled with sweet mung bean paste?",
+"ms": "Biskut Pulau Pinang yang rangup manakah berinti kacang hijau manis?",
+"o": [
+[
+"Kuih kapit",
+"Kuih kapit"
+],
+[
+"Kuih bangkit",
+"Kuih bangkit"
+],
+[
+"Tau sar pneah",
+"Tau sar pneah"
+],
+[
+"Heong peng",
+"Heong peng"
+]
+],
+"a": 2,
+"xe": "Tau sar pneah.",
+"xm": "Tau sar pneah."
+},
+{
+"k": "myf-114",
+"t": "MC",
+"d": "H",
+"en": "Which Ipoh biscuit is a sweet maltose-filled bun?",
+"ms": "Biskut Ipoh manakah ialah roti manis berinti gula malt?",
+"o": [
+[
+"Kuih bahulu",
+"Kuih bahulu"
+],
+[
+"Kuih kapit",
+"Kuih kapit"
+],
+[
+"Heong peng",
+"Heong peng"
+],
+[
+"Tau sar pneah",
+"Tau sar pneah"
+]
+],
+"a": 2,
+"xe": "Heong peng.",
+"xm": "Heong peng."
+},
+{
+"k": "myf-115",
+"t": "MC",
+"d": "H",
+"en": "Which Ipoh noodle dish is silky flat rice noodles with shredded chicken in prawn broth?",
+"ms": "Hidangan mi Ipoh manakah kuey teow licin dengan ayam carik dalam sup udang?",
+"o": [
+[
+"Mee rebus",
+"Mee rebus"
+],
+[
+"Ipoh hor fun (kai si hor fun)",
+"Ipoh hor fun (kai si hor fun)"
+],
+[
+"Pan mee",
+"Pan mee"
+],
+[
+"Kolo mee",
+"Kolo mee"
+]
+],
+"a": 1,
+"xe": "Kai si hor fun.",
+"xm": "Kai si hor fun."
+},
+{
+"k": "myf-116",
+"t": "MC",
+"d": "H",
+"en": "Which Melaka dish has skewers dipped into a pot of boiling satay sauce?",
+"ms": "Hidangan Melaka manakah cucuk dicelup ke dalam periuk kuah satay mendidih?",
+"o": [
+[
+"Satay Kajang",
+"Satay Kajang"
+],
+[
+"Lok lok",
+"Lok lok"
+],
+[
+"Steamboat only",
+"Stimbot sahaja"
+],
+[
+"Satay celup",
+"Satay celup"
+]
+],
+"a": 3,
+"xe": "Satay celup.",
+"xm": "Satay celup."
+},
+{
+"k": "myf-117",
+"t": "MC",
+"d": "H",
+"en": "What is 'cincalok'?",
+"ms": "Apakah 'cincalok'?",
+"o": [
+[
+"Fermented fish",
+"Ikan yang diperam"
+],
+[
+"Pickled vegetables",
+"Jeruk sayur"
+],
+[
+"Sweet sauce",
+"Sos manis"
+],
+[
+"Fermented tiny shrimp",
+"Udang geragau yang diperam"
+]
+],
+"a": 3,
+"xe": "A Melaka condiment.",
+"xm": "Perencah Melaka."
+},
+{
+"k": "myf-118",
+"t": "MC",
+"d": "H",
+"en": "Which Nyonya dish is chicken braised with fermented soybean paste?",
+"ms": "Hidangan Nyonya manakah ayam direneh dengan taucu?",
+"o": [
+[
+"Ayam percik",
+"Ayam percik"
+],
+[
+"Ayam masak merah",
+"Ayam masak merah"
+],
+[
+"Ayam pongteh",
+"Ayam pongteh"
+],
+[
+"Ayam buah keluak",
+"Ayam buah keluak"
+]
+],
+"a": 2,
+"xe": "Ayam pongteh.",
+"xm": "Ayam pongteh."
+},
+{
+"k": "myf-119",
+"t": "MC",
+"d": "H",
+"en": "Which Nyonya snack is a crispy pastry cup called 'top hats'?",
+"ms": "Snek Nyonya manakah cawan pastri rangup digelar 'top hats'?",
+"o": [
+[
+"Kuih bangkit",
+"Kuih bangkit"
+],
+[
+"Pie tee",
+"Pie tee"
+],
+[
+"Popiah",
+"Popiah"
+],
+[
+"Kuih kapit",
+"Kuih kapit"
+]
+],
+"a": 1,
+"xe": "Pie tee.",
+"xm": "Pie tee."
+},
+{
+"k": "myf-120",
+"t": "MC",
+"d": "H",
+"en": "Which crisp rolled wafers eaten at Chinese New Year are called 'love letters'?",
+"ms": "Wafer gulung rangup manakah dimakan semasa Tahun Baru Cina digelar 'love letters'?",
+"o": [
+[
+"Kuih bahulu",
+"Kuih bahulu"
+],
+[
+"Kuih loyang",
+"Kuih loyang"
+],
+[
+"Kuih kapit",
+"Kuih kapit"
+],
+[
+"Kuih bangkit",
+"Kuih bangkit"
+]
+],
+"a": 2,
+"xe": "Kuih kapit.",
+"xm": "Kuih kapit."
+},
+{
+"k": "myf-121",
+"t": "MC",
+"d": "H",
+"en": "Which melt-in-the-mouth CNY cookie is made from tapioca flour and coconut milk?",
+"ms": "Biskut TBC manakah cair di mulut dibuat daripada tepung ubi dan santan?",
+"o": [
+[
+"Kuih bangkit",
+"Kuih bangkit"
+],
+[
+"Kuih kapit",
+"Kuih kapit"
+],
+[
+"Pineapple tart",
+"Tart nanas"
+],
+[
+"Kuih bahulu",
+"Kuih bahulu"
+]
+],
+"a": 0,
+"xe": "Kuih bangkit.",
+"xm": "Kuih bangkit."
+},
+{
+"k": "myf-122",
+"t": "MC",
+"d": "H",
+"en": "Which crunchy spiral snack is popular at Deepavali?",
+"ms": "Snek rangup berpintal manakah popular semasa Deepavali?",
+"o": [
+[
+"Kerepek pisang",
+"Kerepek pisang"
+],
+[
+"Murukku",
+"Murukku"
+],
+[
+"Kuih kapit",
+"Kuih kapit"
+],
+[
+"Keropok",
+"Keropok"
+]
+],
+"a": 1,
+"xe": "Murukku.",
+"xm": "Murukku."
+},
+{
+"k": "myf-123",
+"t": "MC",
+"d": "H",
+"en": "Which rice porridge is cooked in big pots and given out at mosques during Ramadan?",
+"ms": "Bubur manakah dimasak dalam kawah besar dan diagihkan di masjid semasa Ramadan?",
+"o": [
+[
+"Bubur pulut hitam",
+"Bubur pulut hitam"
+],
+[
+"Bubur lambuk",
+"Bubur lambuk"
+],
+[
+"Bubur cha cha",
+"Bubur cha cha"
+],
+[
+"Bubur kacang",
+"Bubur kacang"
+]
+],
+"a": 1,
+"xe": "Bubur lambuk.",
+"xm": "Bubur lambuk."
+},
+{
+"k": "myf-124",
+"t": "MC",
+"d": "H",
+"en": "Which Johor dish of mashed fava beans comes with bread?",
+"ms": "Hidangan Johor manakah kacang fava lenyek dimakan bersama roti?",
+"o": [
+[
+"Mee bandung",
+"Mee bandung"
+],
+[
+"Lontong",
+"Lontong"
+],
+[
+"Kacang pool",
+"Kacang pool"
+],
+[
+"Roti john",
+"Roti john"
+]
+],
+"a": 2,
+"xe": "Kacang pool.",
+"xm": "Kacang pool."
+},
+{
+"k": "myf-125",
+"t": "MC",
+"d": "H",
+"en": "Which noodle dish is the specialty of Muar?",
+"ms": "Hidangan mi manakah istimewa dari Muar?",
+"o": [
+[
+"Mee kari",
+"Mee kari"
+],
+[
+"Mee hailam",
+"Mee hailam"
+],
+[
+"Mee bandung",
+"Mee bandung"
+],
+[
+"Mee rebus",
+"Mee rebus"
+]
+],
+"a": 2,
+"xe": "Mee bandung Muar.",
+"xm": "Mee bandung Muar."
+},
+{
+"k": "myf-126",
+"t": "MC",
+"d": "H",
+"en": "Which Johor town is famous for its otak-otak?",
+"ms": "Pekan Johor manakah terkenal dengan otak-otak?",
+"o": [
+[
+"Kluang",
+"Kluang"
+],
+[
+"Pontian",
+"Pontian"
+],
+[
+"Muar",
+"Muar"
+],
+[
+"Mersing",
+"Mersing"
+]
+],
+"a": 2,
+"xe": "Muar.",
+"xm": "Muar."
+},
+{
+"k": "myf-127",
+"t": "MC",
+"d": "H",
+"en": "Which Sarawak dish is chicken cooked inside bamboo?",
+"ms": "Hidangan Sarawak manakah ayam dimasak dalam buluh?",
+"o": [
+[
+"Manok pansoh",
+"Manok pansoh"
+],
+[
+"Ayam percik",
+"Ayam percik"
+],
+[
+"Ayam pongteh",
+"Ayam pongteh"
+],
+[
+"Umai",
+"Umai"
+]
+],
+"a": 0,
+"xe": "Manok pansoh.",
+"xm": "Manok pansoh."
+},
+{
+"k": "myf-128",
+"t": "MC",
+"d": "H",
+"en": "Which Sarawak jungle fern is a favourite stir-fried vegetable?",
+"ms": "Paku-pakis hutan Sarawak manakah sayuran tumis kegemaran?",
+"o": [
+[
+"Kangkung",
+"Kangkung"
+],
+[
+"Pucuk paku only",
+"Pucuk paku sahaja"
+],
+[
+"Sawi",
+"Sawi"
+],
+[
+"Midin",
+"Midin"
+]
+],
+"a": 3,
+"xe": "Midin.",
+"xm": "Midin."
+},
+{
+"k": "myf-129",
+"t": "MC",
+"d": "H",
+"en": "Which Sabah vegetable is famous from the Lahad Datu area and stir-fried with egg?",
+"ms": "Sayur Sabah manakah terkenal dari kawasan Lahad Datu?",
+"o": [
+[
+"Bayam",
+"Bayam"
+],
+[
+"Sayur manis",
+"Sayur manis"
+],
+[
+"Midin",
+"Midin"
+],
+[
+"Kangkung",
+"Kangkung"
+]
+],
+"a": 1,
+"xe": "Sabah sayur manis.",
+"xm": "Sayur manis Sabah."
+},
+{
+"k": "myf-130",
+"t": "MC",
+"d": "H",
+"en": "Which Sabah coffee comes from the interior district of Tenom?",
+"ms": "Kopi Sabah manakah berasal dari daerah pedalaman Tenom?",
+"o": [
+[
+"Kopi Tenom",
+"Kopi Tenom"
+],
+[
+"Kopi Kluang",
+"Kopi Kluang"
+],
+[
+"Kopi 434",
+"Kopi 434"
+],
+[
+"Kopi Ipoh",
+"Kopi Ipoh"
+]
+],
+"a": 0,
+"xe": "Tenom coffee.",
+"xm": "Kopi Tenom."
+},
+{
+"k": "myf-131",
+"t": "MC",
+"d": "H",
+"en": "Which Sabah noodle dish is named after a west-coast town?",
+"ms": "Hidangan mi Sabah manakah dinamakan sempena pekan pantai barat?",
+"o": [
+[
+"Mee Kampua",
+"Mee Kampua"
+],
+[
+"Mee Bandung",
+"Mee Bandung"
+],
+[
+"Mee Tuaran",
+"Mee Tuaran"
+],
+[
+"Kolo mee",
+"Kolo mee"
+]
+],
+"a": 2,
+"xe": "Mee Tuaran.",
+"xm": "Mee Tuaran."
+},
+{
+"k": "myf-132",
+"t": "TF",
+"d": "H",
+"en": "Kolo mee comes from Sarawak.",
+"ms": "Kolo mee berasal dari Sarawak.",
+"a": true,
+"xe": "Kuching.",
+"xm": "Kuching."
+},
+{
+"k": "myf-134",
+"t": "TF",
+"d": "H",
+"en": "Bubur lambuk is mostly served during Chinese New Year.",
+"ms": "Bubur lambuk kebanyakannya dihidang semasa Tahun Baru Cina.",
+"a": false,
+"xe": "It is a Ramadan dish.",
+"xm": "Ia hidangan Ramadan."
+},
+{
+"k": "myf-135",
+"t": "TF",
+"d": "H",
+"en": "Maggi goreng was invented in Malaysian mamak restaurants.",
+"ms": "Maggi goreng dicipta di restoran mamak Malaysia.",
+"a": true,
+"xe": "A mamak creation.",
+"xm": "Ciptaan mamak."
+},
+{
+"k": "myf-136",
+"t": "TF",
+"d": "H",
+"en": "Kuih koci is wrapped in banana leaf in a pyramid shape.",
+"ms": "Kuih koci dibalut daun pisang berbentuk piramid.",
+"a": true,
+"xe": "Filled with sweet coconut.",
+"xm": "Berinti kelapa manis."
+},
+{
+"k": "myf-137",
+"t": "TX",
+"d": "H",
+"en": "What is the Malay word for coconut milk?",
+"ms": "Apakah perkataan Melayu bagi 'coconut milk'?",
+"a": "Santan",
+"am": [
+"Santan"
+],
+"xe": "Santan.",
+"xm": "Santan."
+},
+{
+"k": "myf-138",
+"t": "TX",
+"d": "H",
+"en": "Which Pahang condiment is made from fermented durian?",
+"ms": "Perencah Pahang manakah dibuat daripada durian yang diperam?",
+"a": "Tempoyak",
+"am": [
+"Tempoyak"
+],
+"xe": "Tempoyak.",
+"xm": "Tempoyak."
+},
+{
+"k": "myf-139",
+"t": "MC",
+"d": "X",
+"en": "Musang King durian was originally called what?",
+"ms": "Durian Musang King asalnya dipanggil apa?",
+"o": [
+[
+"Duri Hitam",
+"Duri Hitam"
+],
+[
+"Raja Kunyit",
+"Raja Kunyit"
+],
+[
+"Udang Merah",
+"Udang Merah"
+],
+[
+"D24",
+"D24"
+]
+],
+"a": 1,
+"xe": "It came from Gua Musang, Kelantan.",
+"xm": "Ia berasal dari Gua Musang, Kelantan."
+},
+{
+"k": "myf-140",
+"t": "MC",
+"d": "X",
+"en": "What is the registered clone number of Musang King durian?",
+"ms": "Apakah nombor klon berdaftar durian Musang King?",
+"o": [
+[
+"D200",
+"D200"
+],
+[
+"D101",
+"D101"
+],
+[
+"D197",
+"D197"
+],
+[
+"D24",
+"D24"
+]
+],
+"a": 2,
+"xe": "D197.",
+"xm": "D197."
+},
+{
+"k": "myf-141",
+"t": "MC",
+"d": "X",
+"en": "Which durian variety is called Black Thorn (Duri Hitam)?",
+"ms": "Varieti durian manakah dipanggil Duri Hitam?",
+"o": [
+[
+"D24",
+"D24"
+],
+[
+"D13",
+"D13"
+],
+[
+"D200",
+"D200"
+],
+[
+"D197",
+"D197"
+]
+],
+"a": 2,
+"xe": "D200.",
+"xm": "D200."
+},
+{
+"k": "myf-142",
+"t": "MC",
+"d": "X",
+"en": "Which famous older durian clone is also called 'Sultan'?",
+"ms": "Klon durian lama manakah juga dipanggil 'Sultan'?",
+"o": [
+[
+"D24",
+"D24"
+],
+[
+"D197",
+"D197"
+],
+[
+"D200",
+"D200"
+],
+[
+"D99",
+"D99"
+]
+],
+"a": 0,
+"xe": "D24.",
+"xm": "D24."
+},
+{
+"k": "myf-143",
+"t": "MC",
+"d": "X",
+"en": "Which Perlis mango variety is prized for its sweetness?",
+"ms": "Varieti mangga Perlis manakah dihargai kerana manisnya?",
+"o": [
+[
+"Apple mango",
+"Mangga epal"
+],
+[
+"Harumanis",
+"Harumanis"
+],
+[
+"Chokanan",
+"Chokanan"
+],
+[
+"Sala",
+"Sala"
+]
+],
+"a": 1,
+"xe": "Harumanis.",
+"xm": "Harumanis."
+},
+{
+"k": "myf-144",
+"t": "MC",
+"d": "X",
+"en": "Which Malaysian pineapple hybrid was released by MARDI in 1996?",
+"ms": "Hibrid nanas Malaysia manakah dikeluarkan oleh MARDI pada 1996?",
+"o": [
+[
+"MD2",
+"MD2"
+],
+[
+"Smooth Cayenne",
+"Smooth Cayenne"
+],
+[
+"Queen",
+"Queen"
+],
+[
+"Josapine",
+"Josapine"
+]
+],
+"a": 3,
+"xe": "Josapine, a cross of Johor and Sarawak varieties.",
+"xm": "Josapine, kacukan varieti Johor dan Sarawak."
+},
+{
+"k": "myf-145",
+"t": "MC",
+"d": "X",
+"en": "What does 'kandar' in nasi kandar refer to?",
+"ms": "Apakah yang dimaksudkan dengan 'kandar' dalam nasi kandar?",
+"o": [
+[
+"A curry pot",
+"Periuk kari"
+],
+[
+"A shoulder pole for carrying food",
+"Kayu pikulan"
+],
+[
+"A type of rice",
+"Jenis beras"
+],
+[
+"A spice",
+"Rempah"
+]
+],
+"a": 1,
+"xe": "Hawkers carried food on a pole.",
+"xm": "Penjaja memikul makanan dengan kayu."
+},
+{
+"k": "myf-146",
+"t": "MC",
+"d": "X",
+"en": "What is 'umai'?",
+"ms": "Apakah 'umai'?",
+"o": [
+[
+"A Melanau raw fish salad",
+"Salad ikan mentah Melanau"
+],
+[
+"A sago cake",
+"Kuih sagu"
+],
+[
+"A fern",
+"Pakis"
+],
+[
+"A rice wine",
+"Arak beras"
+]
+],
+"a": 0,
+"xe": "Raw fish with lime, onion and chilli.",
+"xm": "Ikan mentah dengan limau, bawang dan cili."
+},
+{
+"k": "myf-147",
+"t": "MC",
+"d": "X",
+"en": "What is 'tebaloi'?",
+"ms": "Apakah 'tebaloi'?",
+"o": [
+[
+"A bamboo dish",
+"Hidangan buluh"
+],
+[
+"A Melanau sago biscuit",
+"Biskut sagu Melanau"
+],
+[
+"A sour fruit",
+"Buah masam"
+],
+[
+"A fish curry",
+"Kari ikan"
+]
+],
+"a": 1,
+"xe": "A crisp sago-and-coconut biscuit from Mukah.",
+"xm": "Biskut sagu dan kelapa dari Mukah."
+},
+{
+"k": "myf-148",
+"t": "MC",
+"d": "X",
+"en": "Which Sibu noodle is similar to kolo mee but from the Foochow community?",
+"ms": "Mi Sibu manakah serupa kolo mee tetapi dari masyarakat Foochow?",
+"o": [
+[
+"Pan mee",
+"Pan mee"
+],
+[
+"Lor mee",
+"Lor mee"
+],
+[
+"Kampua mee",
+"Kampua mee"
+],
+[
+"Mee Tuaran",
+"Mee Tuaran"
+]
+],
+"a": 2,
+"xe": "Kampua mee.",
+"xm": "Kampua mee."
+},
+{
+"k": "myf-149",
+"t": "MC",
+"d": "X",
+"en": "What is Sabah 'bambangan'?",
+"ms": "Apakah 'bambangan' Sabah?",
+"o": [
+[
+"A dessert",
+"Pencuci mulut"
+],
+[
+"A wild mango, often pickled",
+"Mangga hutan, selalu dijeruk"
+],
+[
+"A fish",
+"Ikan"
+],
+[
+"A rice dish",
+"Hidangan nasi"
+]
+],
+"a": 1,
+"xe": "Pickled bambangan is a Kadazan-Dusun favourite.",
+"xm": "Jeruk bambangan kegemaran Kadazan-Dusun."
+},
+{
+"k": "myf-150",
+"t": "MC",
+"d": "X",
+"en": "What is Kadazan-Dusun 'tuhau'?",
+"ms": "Apakah 'tuhau' Kadazan-Dusun?",
+"o": [
+[
+"A noodle soup",
+"Sup mi"
+],
+[
+"A rice cake",
+"Kuih beras"
+],
+[
+"A coffee",
+"Kopi"
+],
+[
+"A wild ginger relish",
+"Jeruk halia hutan"
+]
+],
+"a": 3,
+"xe": "Pungent wild ginger stems pickled.",
+"xm": "Batang halia hutan berbau yang dijeruk."
+},
+{
+"k": "myf-151",
+"t": "MC",
+"d": "X",
+"en": "What is Sabah 'ngiu chap'?",
+"ms": "Apakah 'ngiu chap' Sabah?",
+"o": [
+[
+"Mixed beef noodle soup",
+"Sup mi daging campur"
+],
+[
+"Pickled mango",
+"Jeruk mangga"
+],
+[
+"Raw fish",
+"Ikan mentah"
+],
+[
+"Fern salad",
+"Salad pakis"
+]
+],
+"a": 0,
+"xe": "A Hakka-style beef noodle dish.",
+"xm": "Hidangan mi daging gaya Hakka."
+},
+{
+"k": "myf-152",
+"t": "MC",
+"d": "X",
+"en": "What is the Kristang 'devil's curry' (curry debal) traditionally eaten after?",
+"ms": "Kari 'debal' Kristang secara tradisi dimakan selepas apa?",
+"o": [
+[
+"Christmas",
+"Krismas"
+],
+[
+"Ramadan",
+"Ramadan"
+],
+[
+"Deepavali",
+"Deepavali"
+],
+[
+"Vesak",
+"Wesak"
+]
+],
+"a": 0,
+"xe": "It uses Christmas leftovers.",
+"xm": "Ia menggunakan lebihan makanan Krismas."
+},
+{
+"k": "myf-153",
+"t": "MC",
+"d": "X",
+"en": "What is 'buah keluak' in ayam buah keluak?",
+"ms": "Apakah 'buah keluak' dalam ayam buah keluak?",
+"o": [
+[
+"A sour fruit",
+"Buah masam"
+],
+[
+"A sweet bean",
+"Kacang manis"
+],
+[
+"A mushroom",
+"Cendawan"
+],
+[
+"A black nut that must be fermented to be safe",
+"Biji hitam yang mesti diperam supaya selamat"
+]
+],
+"a": 3,
+"xe": "The raw nut contains cyanide.",
+"xm": "Biji mentahnya mengandungi sianida."
+},
+{
+"k": "myf-154",
+"t": "MC",
+"d": "X",
+"en": "Which Terengganu fish paste is wrapped in banana leaf triangles and grilled?",
+"ms": "Pes ikan Terengganu manakah dibalut daun pisang segi tiga dan dibakar?",
+"o": [
+[
+"Pekasam",
+"Pekasam"
+],
+[
+"Satar",
+"Satar"
+],
+[
+"Otak-otak",
+"Otak-otak"
+],
+[
+"Keropok lekor",
+"Keropok lekor"
+]
+],
+"a": 1,
+"xe": "Satar.",
+"xm": "Satar."
+},
+{
+"k": "myf-155",
+"t": "MC",
+"d": "X",
+"en": "What is 'pekasam'?",
+"ms": "Apakah 'pekasam'?",
+"o": [
+[
+"Fermented durian",
+"Durian diperam"
+],
+[
+"Shrimp crackers",
+"Keropok udang"
+],
+[
+"Sweet rice",
+"Pulut manis"
+],
+[
+"Fermented fish",
+"Ikan yang diperam"
+]
+],
+"a": 3,
+"xe": "Fish fermented with rice and salt.",
+"xm": "Ikan diperam dengan beras dan garam."
+},
+{
+"k": "myf-156",
+"t": "MC",
+"d": "X",
+"en": "What is 'tapai'?",
+"ms": "Apakah 'tapai'?",
+"o": [
+[
+"Fried banana",
+"Pisang goreng"
+],
+[
+"Coconut jam",
+"Kaya"
+],
+[
+"Shrimp paste",
+"Belacan"
+],
+[
+"Fermented rice or cassava",
+"Pulut atau ubi diperam"
+]
+],
+"a": 3,
+"xe": "Sweet and slightly alcoholic.",
+"xm": "Manis dan sedikit beralkohol."
+},
+{
+"k": "myf-157",
+"t": "MC",
+"d": "X",
+"en": "What is 'serunding'?",
+"ms": "Apakah 'serunding'?",
+"o": [
+[
+"Fish soup",
+"Sup ikan"
+],
+[
+"Coconut drink",
+"Air kelapa"
+],
+[
+"Spiced meat floss",
+"Serunding daging berempah"
+],
+[
+"Rice cake",
+"Kuih beras"
+]
+],
+"a": 2,
+"xe": "Shredded meat or coconut fried with spices.",
+"xm": "Daging atau kelapa dicarik dan digoreng berempah."
+},
+{
+"k": "myf-158",
+"t": "MC",
+"d": "X",
+"en": "What is 'kuih tepung pelita'?",
+"ms": "Apakah 'kuih tepung pelita'?",
+"o": [
+[
+"Durian pancake",
+"Lempeng durian"
+],
+[
+"Pandan custard with coconut cream in leaf cups",
+"Kastard pandan dengan santan dalam bekas daun"
+],
+[
+"Fried dough",
+"Doh goreng"
+],
+[
+"Rice dumplings",
+"Ladu nasi"
+]
+],
+"a": 1,
+"xe": "Two layers in pandan-leaf boxes.",
+"xm": "Dua lapisan dalam bekas daun pandan."
+},
+{
+"k": "myf-159",
+"t": "MC",
+"d": "X",
+"en": "What is 'putu mayam'?",
+"ms": "Apakah 'putu mayam'?",
+"o": [
+[
+"String hoppers with coconut and sugar",
+"Mi tepung beras dengan kelapa dan gula"
+],
+[
+"Pancakes",
+"Lempeng"
+],
+[
+"Fried dough",
+"Doh goreng"
+],
+[
+"Rice porridge",
+"Bubur"
+]
+],
+"a": 0,
+"xe": "Steamed rice-flour noodle nests.",
+"xm": "Sarang mi tepung beras kukus."
+},
+{
+"k": "myf-160",
+"t": "MC",
+"d": "X",
+"en": "What gives 'pulut tai tai' (pulut tekan) its blue patches?",
+"ms": "Apakah yang memberi tompok biru pada pulut tai tai (pulut tekan)?",
+"o": [
+[
+"Food dye only",
+"Pewarna sahaja"
+],
+[
+"Pandan",
+"Pandan"
+],
+[
+"Butterfly pea flowers",
+"Bunga telang"
+],
+[
+"Blueberries",
+"Beri biru"
+]
+],
+"a": 2,
+"xe": "Bunga telang.",
+"xm": "Bunga telang."
+},
+{
+"k": "myf-161",
+"t": "MC",
+"d": "X",
+"en": "What does 'Milo Godzilla' add on top of a Milo Dinosaur?",
+"ms": "Apakah yang ditambah 'Milo Godzilla' di atas Milo Dinosaur?",
+"o": [
+[
+"Condensed milk only",
+"Susu pekat sahaja"
+],
+[
+"Ice cream",
+"Aiskrim"
+],
+[
+"Chocolate sauce",
+"Sos coklat"
+],
+[
+"Coffee",
+"Kopi"
+]
+],
+"a": 1,
+"xe": "A scoop of ice cream.",
+"xm": "Satu skop aiskrim."
+},
+{
+"k": "myf-162",
+"t": "MC",
+"d": "X",
+"en": "What is 'Neslo'?",
+"ms": "Apakah 'Neslo'?",
+"o": [
+[
+"Iced lemon tea",
+"Teh limau ais"
+],
+[
+"Barley water",
+"Air barli"
+],
+[
+"Soya milk",
+"Susu soya"
+],
+[
+"A mix of Nescafé and Milo",
+"Campuran Nescafé dan Milo"
+]
+],
+"a": 3,
+"xe": "Nescafé + Milo.",
+"xm": "Nescafé + Milo."
+},
+{
+"k": "myf-163",
+"t": "MC",
+"d": "X",
+"en": "What is 'kopi peng' in Hokkien-style kopitiam slang?",
+"ms": "Apakah 'kopi peng' dalam bahasa kopitiam Hokkien?",
+"o": [
+[
+"Hot coffee",
+"Kopi panas"
+],
+[
+"Black coffee",
+"Kopi O"
+],
+[
+"Coffee with egg",
+"Kopi telur"
+],
+[
+"Iced coffee",
+"Kopi ais"
+]
+],
+"a": 3,
+"xe": "Peng = ice.",
+"xm": "Peng = ais."
+},
+{
+"k": "myf-164",
+"t": "MC",
+"d": "X",
+"en": "Which state produces most of Malaysia's pepper?",
+"ms": "Negeri manakah menghasilkan kebanyakan lada hitam Malaysia?",
+"o": [
+[
+"Johor",
+"Johor"
+],
+[
+"Pahang",
+"Pahang"
+],
+[
+"Sarawak",
+"Sarawak"
+],
+[
+"Sabah",
+"Sabah"
+]
+],
+"a": 2,
+"xe": "Sarawak pepper.",
+"xm": "Lada Sarawak."
+},
+{
+"k": "myf-165",
+"t": "MC",
+"d": "X",
+"en": "What is 'lor mee'?",
+"ms": "Apakah 'lor mee'?",
+"o": [
+[
+"Fried rice noodles",
+"Kuey teow goreng"
+],
+[
+"Curry noodles",
+"Mi kari"
+],
+[
+"Dry noodles",
+"Mi kering"
+],
+[
+"Noodles in thick starchy gravy",
+"Mi dalam kuah pekat berkanji"
+]
+],
+"a": 3,
+"xe": "Thick braised gravy, often with vinegar and garlic.",
+"xm": "Kuah pekat, selalunya dengan cuka dan bawang putih."
+},
+{
+"k": "myf-166",
+"t": "MC",
+"d": "X",
+"en": "Which Penang noodle soup is called 'Hokkien mee' locally but 'prawn mee' in KL?",
+"ms": "Sup mi Pulau Pinang manakah dipanggil 'Hokkien mee' di Pulau Pinang tetapi 'prawn mee' di KL?",
+"o": [
+[
+"Prawn noodle soup",
+"Sup mi udang"
+],
+[
+"Dark fried noodles",
+"Mi goreng hitam"
+],
+[
+"Curry noodles",
+"Mi kari"
+],
+[
+"Wantan noodles",
+"Mi wantan"
+]
+],
+"a": 0,
+"xe": "In KL, 'Hokkien mee' means dark fried noodles.",
+"xm": "Di KL, 'Hokkien mee' ialah mi goreng hitam."
+},
+{
+"k": "myf-167",
+"t": "MC",
+"d": "X",
+"en": "What are 'chee cheong fun'?",
+"ms": "Apakah 'chee cheong fun'?",
+"o": [
+[
+"Fried dumplings",
+"Ladu goreng"
+],
+[
+"Pork buns",
+"Pau babi"
+],
+[
+"Egg tarts",
+"Tart telur"
+],
+[
+"Steamed rice noodle rolls",
+"Gulungan mi beras kukus"
+]
+],
+"a": 3,
+"xe": "Rolled rice sheets with sweet sauce.",
+"xm": "Kepingan beras bergulung dengan sos manis."
+},
+{
+"k": "myf-168",
+"t": "MC",
+"d": "X",
+"en": "What are 'lou shu fun' noodles also called?",
+"ms": "Apakah nama lain mi 'lou shu fun'?",
+"o": [
+[
+"Rat noodles (silver needle noodles)",
+"Mi tikus (mi jarum perak)"
+],
+[
+"Glass noodles",
+"Mihun kaca"
+],
+[
+"Egg noodles",
+"Mi telur"
+],
+[
+"Flat noodles",
+"Mi pipih"
+]
+],
+"a": 0,
+"xe": "Short, tapered rice noodles.",
+"xm": "Mi beras pendek dan tirus."
+},
+{
+"k": "myf-169",
+"t": "MC",
+"d": "X",
+"en": "Which Selangor area is famous for yong tau foo?",
+"ms": "Kawasan Selangor manakah terkenal dengan yong tau foo?",
+"o": [
+[
+"Ampang",
+"Ampang"
+],
+[
+"Klang",
+"Klang"
+],
+[
+"Kajang",
+"Kajang"
+],
+[
+"Sepang",
+"Sepang"
+]
+],
+"a": 0,
+"xe": "Ampang yong tau foo.",
+"xm": "Yong tau foo Ampang."
+},
+{
+"k": "myf-170",
+"t": "MC",
+"d": "X",
+"en": "Which Negeri Sembilan town is famous for its siew pau?",
+"ms": "Bandar Negeri Sembilan manakah terkenal dengan siew pau?",
+"o": [
+[
+"Seremban",
+"Seremban"
+],
+[
+"Port Dickson",
+"Port Dickson"
+],
+[
+"Nilai",
+"Nilai"
+],
+[
+"Kuala Pilah",
+"Kuala Pilah"
+]
+],
+"a": 0,
+"xe": "Seremban siew pau.",
+"xm": "Siew pau Seremban."
+},
+{
+"k": "myf-171",
+"t": "MC",
+"d": "X",
+"en": "Which Johor town is famous for its rail coffee?",
+"ms": "Pekan Johor manakah terkenal dengan kopi kereta api?",
+"o": [
+[
+"Muar",
+"Muar"
+],
+[
+"Batu Pahat",
+"Batu Pahat"
+],
+[
+"Segamat",
+"Segamat"
+],
+[
+"Kluang",
+"Kluang"
+]
+],
+"a": 3,
+"xe": "Kluang Rail Coffee.",
+"xm": "Kluang Rail Coffee."
+},
+{
+"k": "myf-172",
+"t": "MC",
+"d": "X",
+"en": "Which Johor town is famous for nasi briyani gam?",
+"ms": "Pekan Johor manakah terkenal dengan nasi beriani gam?",
+"o": [
+[
+"Batu Pahat",
+"Batu Pahat"
+],
+[
+"Mersing",
+"Mersing"
+],
+[
+"Kota Tinggi",
+"Kota Tinggi"
+],
+[
+"Pontian",
+"Pontian"
+]
+],
+"a": 0,
+"xe": "Batu Pahat.",
+"xm": "Batu Pahat."
+},
+{
+"k": "myf-173",
+"t": "MC",
+"d": "X",
+"en": "Which famous KL street is a night food street in Bukit Bintang?",
+"ms": "Jalan terkenal di KL manakah jalan makanan malam di Bukit Bintang?",
+"o": [
+[
+"Jalan Alor",
+"Jalan Alor"
+],
+[
+"Jalan TAR",
+"Jalan TAR"
+],
+[
+"Jalan Ampang",
+"Jalan Ampang"
+],
+[
+"Jalan Raja Laut",
+"Jalan Raja Laut"
+]
+],
+"a": 0,
+"xe": "Jalan Alor.",
+"xm": "Jalan Alor."
+},
+{
+"k": "myf-174",
+"t": "MC",
+"d": "X",
+"en": "Which Malaysian dish, according to legend, was inspired by a Sultan's trip to Italy?",
+"ms": "Hidangan Malaysia manakah, menurut lagenda, diilhamkan oleh lawatan Sultan ke Itali?",
+"o": [
+[
+"Laksa Johor",
+"Laksa Johor"
+],
+[
+"Mee bandung",
+"Mee bandung"
+],
+[
+"Roti john",
+"Roti john"
+],
+[
+"Laksa Kedah",
+"Laksa Kedah"
+]
+],
+"a": 0,
+"xe": "Sultan Abu Bakar of Johor.",
+"xm": "Sultan Abu Bakar dari Johor."
+},
+{
+"k": "myf-175",
+"t": "TF",
+"d": "X",
+"en": "Malaysia is one of the world's top two palm oil producers.",
+"ms": "Malaysia antara dua pengeluar minyak sawit terbesar dunia.",
+"a": true,
+"xe": "Second only to Indonesia.",
+"xm": "Kedua selepas Indonesia."
+},
+{
+"k": "myf-177",
+"t": "TF",
+"d": "X",
+"en": "Raw buah keluak is poisonous.",
+"ms": "Buah keluak mentah beracun.",
+"a": true,
+"xe": "It contains hydrogen cyanide.",
+"xm": "Ia mengandungi hidrogen sianida."
+},
+{
+"k": "myf-178",
+"t": "TF",
+"d": "X",
+"en": "Musang King durians originated in Pahang.",
+"ms": "Durian Musang King berasal dari Pahang.",
+"a": false,
+"xe": "They came from Gua Musang, Kelantan.",
+"xm": "Ia dari Gua Musang, Kelantan."
+},
+{
+"k": "myf-179",
+"t": "TF",
+"d": "X",
+"en": "Kampua mee comes from Sibu.",
+"ms": "Mi kampua berasal dari Sibu.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "myf-180",
+"t": "TX",
+"d": "X",
+"en": "What Sarawak raw fish dish is made by the Melanau?",
+"ms": "Hidangan ikan mentah Sarawak manakah dibuat oleh Melanau?",
+"a": "Umai",
+"am": [
+"Umai"
+],
+"xe": "Umai.",
+"xm": "Umai."
+},
+{
+"k": "myf-181",
+"t": "TX",
+"d": "X",
+"en": "What is the Malay name for Melaka's fermented tiny shrimp condiment?",
+"ms": "Apakah nama perencah udang geragau diperam dari Melaka?",
+"a": "Cincalok",
+"ae": [
+"Cencaluk"
+],
+"am": [
+"Cincalok",
+"Cencaluk"
+],
+"xe": "Cincalok.",
+"xm": "Cincalok."
+},
+{
+"k": "myf-182",
+"t": "MC",
+"d": "E",
+"en": "What is 'kuih bahulu'?",
+"ms": "Apakah 'kuih bahulu'?",
+"o": [
+[
+"A drink",
+"Minuman"
+],
+[
+"A small sponge cake baked in moulds",
+"Kek span kecil dibakar dalam acuan"
+],
+[
+"A fried noodle",
+"Mi goreng"
+],
+[
+"A spicy soup",
+"Sup pedas"
+]
+],
+"a": 1,
+"xe": "Popular at Hari Raya.",
+"xm": "Popular semasa Hari Raya."
+},
+{
+"k": "myf-183",
+"t": "MC",
+"d": "E",
+"en": "What is 'roti john'?",
+"ms": "Apakah 'roti john'?",
+"o": [
+[
+"A noodle soup",
+"Sup mi"
+],
+[
+"A cake",
+"Kek"
+],
+[
+"An omelette sandwich in a long bun",
+"Sandwic telur dadar dalam roti panjang"
+],
+[
+"A curry",
+"Kari"
+]
+],
+"a": 2,
+"xe": "A favourite at Ramadan bazaars.",
+"xm": "Kegemaran di bazar Ramadan."
+},
+{
+"k": "myf-184",
+"t": "MC",
+"d": "E",
+"en": "What is 'air tebu'?",
+"ms": "Apakah 'air tebu'?",
+"o": [
+[
+"Sugarcane juice",
+"Jus tebu"
+],
+[
+"Coconut water",
+"Air kelapa"
+],
+[
+"Soya milk",
+"Susu soya"
+],
+[
+"Lime juice",
+"Jus limau"
+]
+],
+"a": 0,
+"xe": "Freshly pressed sugarcane.",
+"xm": "Tebu yang diperah segar."
+},
+{
+"k": "myf-185",
+"t": "MC",
+"d": "E",
+"en": "What is 'air kelapa'?",
+"ms": "Apakah 'air kelapa'?",
+"o": [
+[
+"Iced tea",
+"Teh ais"
+],
+[
+"Barley water",
+"Air barli"
+],
+[
+"Coconut water",
+"Air kelapa"
+],
+[
+"Sugarcane juice",
+"Jus tebu"
+]
+],
+"a": 2,
+"xe": "Coconut water.",
+"xm": "Air kelapa."
+},
+{
+"k": "myf-186",
+"t": "MC",
+"d": "H",
+"en": "Which Kelantan kuih is a baked egg-and-coconut cake?",
+"ms": "Kuih Kelantan manakah kek telur dan santan yang dibakar?",
+"o": [
+[
+"Kuih bahulu",
+"Kuih bahulu"
+],
+[
+"Kuih lapis",
+"Kuih lapis"
+],
+[
+"Dodol",
+"Dodol"
+],
+[
+"Akok",
+"Akok"
+]
+],
+"a": 3,
+"xe": "Akok.",
+"xm": "Akok."
+},
+{
+"k": "myf-187",
+"t": "MC",
+"d": "H",
+"en": "Which Kelantan dish is rice noodle rolls in a thick fish gravy?",
+"ms": "Hidangan Kelantan manakah gulungan mi beras dalam kuah ikan pekat?",
+"o": [
+[
+"Laksa Johor",
+"Laksa Johor"
+],
+[
+"Mee rebus",
+"Mee rebus"
+],
+[
+"Kuey teow kungfu",
+"Kuey teow kungfu"
+],
+[
+"Laksam",
+"Laksam"
+]
+],
+"a": 3,
+"xe": "Laksam.",
+"xm": "Laksam."
+},
+{
+"k": "myf-188",
+"t": "MC",
+"d": "H",
+"en": "Which Kelantan dish is green chillies stuffed with fish and coconut?",
+"ms": "Hidangan Kelantan manakah cili hijau disumbat ikan dan kelapa?",
+"o": [
+[
+"Ayam percik",
+"Ayam percik"
+],
+[
+"Nasi kerabu",
+"Nasi kerabu"
+],
+[
+"Satar",
+"Satar"
+],
+[
+"Solok lada",
+"Solok lada"
+]
+],
+"a": 3,
+"xe": "Solok lada.",
+"xm": "Solok lada."
+},
+{
+"k": "myf-189",
+"t": "MC",
+"d": "H",
+"en": "Which noodle dish has yellow noodles in a sweet potato-based gravy?",
+"ms": "Hidangan mi manakah mi kuning dalam kuah berasaskan keledek?",
+"o": [
+[
+"Mee goreng",
+"Mee goreng"
+],
+[
+"Mee rebus",
+"Mee rebus"
+],
+[
+"Mee bandung",
+"Mee bandung"
+],
+[
+"Mee kari",
+"Mee kari"
+]
+],
+"a": 1,
+"xe": "Mee rebus.",
+"xm": "Mee rebus."
+},
+{
+"k": "myf-190",
+"t": "MC",
+"d": "H",
+"en": "What is 'ulam'?",
+"ms": "Apakah 'ulam'?",
+"o": [
+[
+"Raw herbs and vegetables eaten with sambal",
+"Herba dan sayur mentah dimakan dengan sambal"
+],
+[
+"A dessert",
+"Pencuci mulut"
+],
+[
+"A soup",
+"Sup"
+],
+[
+"A drink",
+"Minuman"
+]
+],
+"a": 0,
+"xe": "Ulam like pegaga and ulam raja.",
+"xm": "Ulam seperti pegaga dan ulam raja."
+},
+{
+"k": "myf-191",
+"t": "MC",
+"d": "H",
+"en": "Which Chinese New Year cookie is a small tart topped with pineapple jam?",
+"ms": "Biskut TBC manakah tart kecil berisi jem nanas?",
+"o": [
+[
+"Kuih bangkit",
+"Kuih bangkit"
+],
+[
+"Kuih loyang",
+"Kuih loyang"
+],
+[
+"Pineapple tart",
+"Tart nanas"
+],
+[
+"Kuih kapit",
+"Kuih kapit"
+]
+],
+"a": 2,
+"xe": "Pineapple tart.",
+"xm": "Tart nanas."
+},
+{
+"k": "myf-192",
+"t": "MC",
+"d": "H",
+"en": "Which flower-shaped crispy cookie is made with a hot iron mould?",
+"ms": "Biskut rangup berbentuk bunga manakah dibuat dengan acuan besi panas?",
+"o": [
+[
+"Kuih bahulu",
+"Kuih bahulu"
+],
+[
+"Kuih loyang (kuih ros)",
+"Kuih loyang (kuih ros)"
+],
+[
+"Kuih kapit",
+"Kuih kapit"
+],
+[
+"Kuih bangkit",
+"Kuih bangkit"
+]
+],
+"a": 1,
+"xe": "Kuih loyang.",
+"xm": "Kuih loyang."
+},
+{
+"k": "myf-193",
+"t": "MC",
+"d": "H",
+"en": "Which Chinese dessert is a soft soybean pudding with syrup?",
+"ms": "Pencuci mulut Cina manakah puding kacang soya lembut dengan sirap?",
+"o": [
+[
+"Bubur cha cha",
+"Bubur cha cha"
+],
+[
+"Cendol",
+"Cendol"
+],
+[
+"Kuih seri muka",
+"Kuih seri muka"
+],
+[
+"Tau fu fa",
+"Tau fu fa"
+]
+],
+"a": 3,
+"xe": "Tau fu fa.",
+"xm": "Tau fu fa."
+},
+{
+"k": "myf-194",
+"t": "MC",
+"d": "H",
+"en": "Which dish is glutinous rice with chicken steamed in a bowl?",
+"ms": "Hidangan manakah pulut dengan ayam dikukus dalam mangkuk?",
+"o": [
+[
+"Nasi ayam",
+"Nasi ayam"
+],
+[
+"Claypot rice",
+"Nasi claypot"
+],
+[
+"Lo mai kai",
+"Lo mai kai"
+],
+[
+"Bak chang",
+"Bak chang"
+]
+],
+"a": 2,
+"xe": "Lo mai kai.",
+"xm": "Lo mai kai."
+},
+{
+"k": "myf-195",
+"t": "MC",
+"d": "H",
+"en": "Which fresh spring roll is filled with turnip and wrapped in a thin skin?",
+"ms": "Popia basah manakah berinti sengkuang dan dibalut kulit nipis?",
+"o": [
+[
+"Pie tee",
+"Pie tee"
+],
+[
+"Chee cheong fun",
+"Chee cheong fun"
+],
+[
+"Lo mai kai",
+"Lo mai kai"
+],
+[
+"Popiah",
+"Popiah"
+]
+],
+"a": 3,
+"xe": "Popiah.",
+"xm": "Popiah."
+},
+{
+"k": "myf-196",
+"t": "MC",
+"d": "H",
+"en": "Which Indian rice-and-lentil crepe is eaten with chutney?",
+"ms": "Lempeng beras dan kacang dal India manakah dimakan dengan chutney?",
+"o": [
+[
+"Thosai",
+"Thosai"
+],
+[
+"Chapati",
+"Chapati"
+],
+[
+"Naan",
+"Naan"
+],
+[
+"Roti canai",
+"Roti canai"
+]
+],
+"a": 0,
+"xe": "Thosai (dosa).",
+"xm": "Thosai."
+},
+{
+"k": "myf-197",
+"t": "MC",
+"d": "H",
+"en": "Which South Indian steamed rice cake is soft and round?",
+"ms": "Kuih beras kukus India Selatan manakah lembut dan bulat?",
+"o": [
+[
+"Idli",
+"Idli"
+],
+[
+"Vadai",
+"Vadai"
+],
+[
+"Thosai",
+"Thosai"
+],
+[
+"Appam",
+"Appam"
+]
+],
+"a": 0,
+"xe": "Idli.",
+"xm": "Idli."
+},
+{
+"k": "myf-198",
+"t": "TF",
+"d": "H",
+"en": "Ulam raja is eaten raw.",
+"ms": "Ulam raja dimakan mentah.",
+"a": true,
+"xe": "As ulam with sambal.",
+"xm": "Sebagai ulam dengan sambal."
+},
+{
+"k": "myf-199",
+"t": "MC",
+"d": "X",
+"en": "Which Sabah Kadazan-Dusun dish is fermented meat or fish with rice?",
+"ms": "Hidangan Kadazan-Dusun Sabah manakah daging atau ikan diperam dengan nasi?",
+"o": [
+[
+"Ambuyat",
+"Ambuyat"
+],
+[
+"Bosou",
+"Bosou"
+],
+[
+"Hinava",
+"Hinava"
+],
+[
+"Tuhau",
+"Tuhau"
+]
+],
+"a": 1,
+"xe": "Bosou (also noonsom).",
+"xm": "Bosou (juga noonsom)."
+},
+{
+"k": "myf-200",
+"t": "MC",
+"d": "X",
+"en": "Which Sarawak Dayak eggplant is round, yellow and sour?",
+"ms": "Terung Dayak Sarawak manakah bulat, kuning dan masam?",
+"o": [
+[
+"Terung ungu",
+"Terung ungu"
+],
+[
+"Terung pipit",
+"Terung pipit"
+],
+[
+"Terung belanda",
+"Terung belanda"
+],
+[
+"Terung asam (terung Dayak)",
+"Terung asam (terung Dayak)"
+]
+],
+"a": 3,
+"xe": "Used in sour fish soups.",
+"xm": "Digunakan dalam sup ikan masam."
+},
+{
+"k": "myf-201",
+"t": "MC",
+"d": "X",
+"en": "What is 'pengat'?",
+"ms": "Apakah 'pengat'?",
+"o": [
+[
+"A curry",
+"Kari"
+],
+[
+"A rice cake",
+"Kuih beras"
+],
+[
+"Fruit in sweet coconut milk",
+"Buah dalam santan manis"
+],
+[
+"Fried fish",
+"Ikan goreng"
+]
+],
+"a": 2,
+"xe": "Often made with banana or durian.",
+"xm": "Selalunya dengan pisang atau durian."
+},
+{
+"k": "myf-202",
+"t": "MC",
+"d": "X",
+"en": "What is 'gulai kawah'?",
+"ms": "Apakah 'gulai kawah'?",
+"o": [
+[
+"A dessert",
+"Pencuci mulut"
+],
+[
+"A grilled fish",
+"Ikan bakar"
+],
+[
+"Curry cooked in a huge wok for feasts",
+"Gulai dimasak dalam kawah besar untuk kenduri"
+],
+[
+"A noodle soup",
+"Sup mi"
+]
+],
+"a": 2,
+"xe": "Cooked in a kawah at kenduri.",
+"xm": "Dimasak dalam kawah semasa kenduri."
+},
+{
+"k": "myf-203",
+"t": "MC",
+"d": "X",
+"en": "What is 'cucur udang'?",
+"ms": "Apakah 'cucur udang'?",
+"o": [
+[
+"Prawn soup",
+"Sup udang"
+],
+[
+"Prawn crackers",
+"Keropok udang"
+],
+[
+"Prawn curry",
+"Kari udang"
+],
+[
+"Prawn fritters",
+"Cucur dengan udang"
+]
+],
+"a": 3,
+"xe": "Fritters with whole prawns.",
+"xm": "Cucur dengan udang."
+},
+{
+"k": "myf-204",
+"t": "MC",
+"d": "X",
+"en": "What is 'kuih ketayap'?",
+"ms": "Apakah 'kuih ketayap'?",
+"o": [
+[
+"A fried doughnut",
+"Donat goreng"
+],
+[
+"A jelly",
+"Jeli"
+],
+[
+"A pandan crepe rolled with sweet coconut",
+"Lempeng pandan digulung inti kelapa"
+],
+[
+"A rice dumpling",
+"Ladu nasi"
+]
+],
+"a": 2,
+"xe": "Also called kuih dadar.",
+"xm": "Juga dipanggil kuih dadar."
+},
+{
+"k": "myf-205",
+"t": "MC",
+"d": "X",
+"en": "What is 'kuih cara'?",
+"ms": "Apakah 'kuih cara'?",
+"o": [
+[
+"Rice crackers",
+"Keropok beras"
+],
+[
+"Coconut candy",
+"Gula-gula kelapa"
+],
+[
+"Layered jelly",
+"Jeli berlapis"
+],
+[
+"Small cakes baked in fish-shaped moulds",
+"Kuih kecil dibakar dalam acuan bentuk ikan"
+]
+],
+"a": 3,
+"xe": "Sweet or savoury versions exist.",
+"xm": "Ada versi manis dan masin."
+},
+{
+"k": "myf-206",
+"t": "TF",
+"d": "X",
+"en": "Ambuyat is made from sago starch.",
+"ms": "Ambuyat dibuat daripada kanji sagu.",
+"a": true,
+"xe": "Eaten with a bamboo fork (candas).",
+"xm": "Dimakan dengan garpu buluh (candas)."
 }
 ]
 }
