@@ -1,0 +1,132 @@
+// BrainLah database schema (SQLite via Prisma).
+// Enumerations are stored as strings and validated in the application layer
+// (see shared/constants.ts) so the schema stays portable to other databases.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Category {
+  id        Int        @id @default(autoincrement())
+  slug      String     @unique
+  nameEn    String
+  nameMs    String
+  /// MALAYSIA | INTERNATIONAL
+  group     String     @default("INTERNATIONAL")
+  icon      String?
+  isActive  Boolean    @default(true)
+  sortOrder Int        @default(0)
+  questions Question[]
+  createdAt DateTime   @default(now())
+  updatedAt DateTime   @updatedAt
+}
+
+model Question {
+  id                 Int      @id @default(autoincrement())
+  /// Stable key for built-in questions so re-seeding never duplicates or overwrites admin edits.
+  seedKey            String?  @unique
+  categoryId         Int
+  category           Category @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  /// MULTIPLE_CHOICE | TEXT_INPUT | NUMERIC_INPUT | TRUE_FALSE
+  questionType       String
+  /// EASY | NORMAL | HARD | EXPERT
+  difficulty         String   @default("NORMAL")
+  questionTextEn     String
+  questionTextMs     String?
+  /// JSON array: [{ "id": "a", "en": "...", "ms": "..." }] (multiple choice only)
+  options            String   @default("[]")
+  /// MC: option id | TF: "true"/"false" | NUMERIC: number | TEXT: canonical English answer
+  correctAnswer      String
+  /// JSON object: { "en": ["..."], "ms": ["..."] } (text input only)
+  acceptedAnswers    String   @default("{\"en\":[],\"ms\":[]}")
+  /// Absolute tolerance for numeric answers (0 = exact)
+  numericTolerance   Float    @default(0)
+  explanationEn      String   @default("")
+  explanationMs      String?
+  /// Seconds
+  timeLimit          Int      @default(20)
+  imageReference     String?
+  sourceReference    String?
+  /// PENDING | APPROVED | NEEDS_REVIEW | REJECTED
+  verificationStatus String   @default("PENDING")
+  verificationNote   String?
+  isActive           Boolean  @default(false)
+  timesAsked         Int      @default(0)
+  timesCorrect       Int      @default(0)
+  answers            GameAnswer[]
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+
+  @@index([categoryId])
+  @@index([verificationStatus, isActive])
+}
+
+model Admin {
+  id           Int       @id @default(autoincrement())
+  username     String    @unique
+  passwordHash String
+  lastLoginAt  DateTime?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+}
+
+/// Key/value game configuration editable at runtime.
+model AppSetting {
+  key       String   @id
+  value     String
+  updatedAt DateTime @updatedAt
+}
+
+/// One played game (room records are kept here once a game starts).
+model GameSession {
+  id          String             @id
+  roomCode    String
+  mode        String
+  language    String
+  settings    String             @default("{}")
+  playerCount Int                @default(0)
+  status      String             @default("IN_PROGRESS")
+  startedAt   DateTime           @default(now())
+  endedAt     DateTime?
+  results     GamePlayerResult[]
+  answers     GameAnswer[]
+
+  @@index([startedAt])
+}
+
+model GamePlayerResult {
+  id           Int         @id @default(autoincrement())
+  gameId       String
+  game         GameSession @relation(fields: [gameId], references: [id], onDelete: Cascade)
+  nickname     String
+  finalScore   Int
+  rank         Int
+  correctCount Int
+  answerCount  Int
+
+  @@index([gameId])
+}
+
+/// Score history: one row per player per question.
+model GameAnswer {
+  id            Int         @id @default(autoincrement())
+  gameId        String
+  game          GameSession @relation(fields: [gameId], references: [id], onDelete: Cascade)
+  questionId    Int?
+  question      Question?   @relation(fields: [questionId], references: [id], onDelete: SetNull)
+  questionIndex Int
+  nickname      String
+  answer        String?
+  isCorrect     Boolean
+  points        Int
+  responseMs    Int?
+  createdAt     DateTime    @default(now())
+
+  @@index([gameId])
+  @@index([questionId])
+}

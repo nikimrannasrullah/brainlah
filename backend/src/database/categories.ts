@@ -1,0 +1,23 @@
+// Built-in categories (slugs are stable identifiers referenced by seed files).
+export const BUILT_IN_CATEGORIES = [
+  { slug: 'malaysia-geography', nameEn: 'Malaysia & Geography', nameMs: 'Malaysia & Geografi', group: 'MALAYSIA', icon: 'map' },
+  { slug: 'malaysian-history', nameEn: 'Malaysian History', nameMs: 'Sejarah Malaysia', group: 'MALAYSIA', icon: 'landmark' },
+  { slug: 'malaysian-culture', nameEn: 'Malaysian Culture & Traditions', nameMs: 'Budaya & Tradisi Malaysia', group: 'MALAYSIA', icon: 'drama' },
+  { slug: 'malaysian-food', nameEn: 'Malaysian Food', nameMs: 'Makanan Malaysia', group: 'MALAYSIA', icon: 'utensils' },
+  { slug: 'malaysian-lifestyle', nameEn: 'Malaysian Lifestyle', nameMs: 'Gaya Hidup Malaysia', group: 'MALAYSIA', icon: 'coffee' },
+  { slug: 'malaysian-brands', nameEn: 'Malaysian Brands', nameMs: 'Jenama Malaysia', group: 'MALAYSIA', icon: 'tag' },
+  { slug: 'malaysian-entertainment', nameEn: 'Malaysian Entertainment', nameMs: 'Hiburan Malaysia', group: 'MALAYSIA', icon: 'tv' },
+  { slug: 'malaysian-sports', nameEn: 'Malaysian Sports', nameMs: 'Sukan Malaysia', group: 'MALAYSIA', icon: 'trophy' },
+  { slug: 'world-geography', nameEn: 'World Geography', nameMs: 'Geografi Dunia', group: 'INTERNATIONAL', icon: 'globe' },
+  { slug: 'world-history', nameEn: 'World History', nameMs: 'Sejarah Dunia', group: 'INTERNATIONAL', icon: 'scroll' },
+  { slug: 'science-nature', nameEn: 'Science & Nature', nameMs: 'Sains & Alam', group: 'INTERNATIONAL', icon: 'flask-conical' },
+  { slug: 'technology', nameEn: 'Technology & Computing', nameMs: 'Teknologi & Pengkomputeran', group: 'INTERNATIONAL', icon: 'cpu' },
+  { slug: 'mathematics', nameEn: 'Mathematics', nameMs: 'Matematik', group: 'INTERNATIONAL', icon: 'calculator' },
+  { slug: 'logic-riddles', nameEn: 'Logic & Riddles', nameMs: 'Logik & Teka-teki', group: 'INTERNATIONAL', icon: 'puzzle' },
+  { slug: 'movies-entertainment', nameEn: 'Movies & Entertainment', nameMs: 'Filem & Hiburan', group: 'INTERNATIONAL', icon: 'clapperboard' },
+  { slug: 'music-pop-culture', nameEn: 'Music & Pop Culture', nameMs: 'Muzik & Budaya Pop', group: 'INTERNATIONAL', icon: 'music' },
+  { slug: 'sports-gaming', nameEn: 'Sports & Gaming', nameMs: 'Sukan & Permainan', group: 'INTERNATIONAL', icon: 'gamepad-2' },
+  { slug: 'animals-wildlife', nameEn: 'Animals & Wildlife', nameMs: 'Haiwan & Hidupan Liar', group: 'INTERNATIONAL', icon: 'paw-print' },
+  { slug: 'world-food', nameEn: 'Food Around the World', nameMs: 'Makanan Seluruh Dunia', group: 'INTERNATIONAL', icon: 'pizza' },
+  { slug: 'general-knowledge', nameEn: 'General Knowledge', nameMs: 'Pengetahuan Am', group: 'INTERNATIONAL', icon: 'lightbulb' },
+] as const;
