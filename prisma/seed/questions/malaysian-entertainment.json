@@ -905,6 +905,3882 @@
 "a": 1929,
 "xe": "22 March 1929.",
 "xm": "22 Mac 1929."
+},
+{
+"k": "mye-040",
+"t": "MC",
+"d": "E",
+"en": "Which Upin & Ipin character is the boy who sells things and says 'Dua seringgit'?",
+"ms": "Watak Upin & Ipin manakah budak yang berniaga dan berkata 'Dua seringgit'?",
+"o": [
+[
+"Jarjit",
+"Jarjit"
+],
+[
+"Mail",
+"Mail"
+],
+[
+"Ehsan",
+"Ehsan"
+],
+[
+"Fizi",
+"Fizi"
+]
+],
+"a": 1,
+"xe": "Mail is the young trader.",
+"xm": "Mail peniaga cilik."
+},
+{
+"k": "mye-041",
+"t": "MC",
+"d": "E",
+"en": "Which Upin & Ipin character loves making pantun?",
+"ms": "Watak Upin & Ipin manakah gemar berpantun?",
+"o": [
+[
+"Fizi",
+"Fizi"
+],
+[
+"Jarjit Singh",
+"Jarjit Singh"
+],
+[
+"Mail",
+"Mail"
+],
+[
+"Ehsan",
+"Ehsan"
+]
+],
+"a": 1,
+"xe": "Jarjit Singh.",
+"xm": "Jarjit Singh."
+},
+{
+"k": "mye-042",
+"t": "MC",
+"d": "E",
+"en": "Which Upin & Ipin character is the rich, chubby boy?",
+"ms": "Watak Upin & Ipin manakah budak gemuk yang kaya?",
+"o": [
+[
+"Jarjit",
+"Jarjit"
+],
+[
+"Upin",
+"Upin"
+],
+[
+"Ehsan",
+"Ehsan"
+],
+[
+"Mail",
+"Mail"
+]
+],
+"a": 2,
+"xe": "Ehsan.",
+"xm": "Ehsan."
+},
+{
+"k": "mye-043",
+"t": "MC",
+"d": "E",
+"en": "What is BoBoiBoy's robot friend called?",
+"ms": "Apakah nama robot kawan BoBoiBoy?",
+"o": [
+[
+"Ochobot",
+"Ochobot"
+],
+[
+"Probe",
+"Probe"
+],
+[
+"Adu Du",
+"Adu Du"
+],
+[
+"Gopal",
+"Gopal"
+]
+],
+"a": 0,
+"xe": "Ochobot gave BoBoiBoy his powers.",
+"xm": "Ochobot memberi kuasa kepada BoBoiBoy."
+},
+{
+"k": "mye-044",
+"t": "MC",
+"d": "E",
+"en": "Who is BoBoiBoy's grandfather who runs a cocoa shop?",
+"ms": "Siapakah datuk BoBoiBoy yang mengusahakan kedai koko?",
+"o": [
+[
+"Atuk Adu",
+"Atuk Adu"
+],
+[
+"Tok Aba",
+"Tok Aba"
+],
+[
+"Tok Dalang",
+"Tok Dalang"
+],
+[
+"Opah",
+"Opah"
+]
+],
+"a": 1,
+"xe": "Tok Aba's Kokotiam.",
+"xm": "Kedai koko Tok Aba."
+},
+{
+"k": "mye-045",
+"t": "MC",
+"d": "E",
+"en": "Who is the alien villain in BoBoiBoy who wants cocoa?",
+"ms": "Siapakah penjahat makhluk asing dalam BoBoiBoy yang mahukan koko?",
+"o": [
+[
+"Ochobot",
+"Ochobot"
+],
+[
+"Fang",
+"Fang"
+],
+[
+"Gopal",
+"Gopal"
+],
+[
+"Adu Du",
+"Adu Du"
+]
+],
+"a": 3,
+"xe": "Adu Du, with his robot Probe.",
+"xm": "Adu Du, bersama robotnya Probe."
+},
+{
+"k": "mye-046",
+"t": "MC",
+"d": "E",
+"en": "Which Malaysian actress starred in 'Crouching Tiger, Hidden Dragon'?",
+"ms": "Pelakon Malaysia manakah membintangi 'Crouching Tiger, Hidden Dragon'?",
+"o": [
+[
+"Michelle Yeoh",
+"Michelle Yeoh"
+],
+[
+"Maya Karin",
+"Maya Karin"
+],
+[
+"Neelofa",
+"Neelofa"
+],
+[
+"Lisa Surihani",
+"Lisa Surihani"
+]
+],
+"a": 0,
+"xe": "Michelle Yeoh played Yu Shu Lien.",
+"xm": "Michelle Yeoh memegang watak Yu Shu Lien."
+},
+{
+"k": "mye-047",
+"t": "MC",
+"d": "E",
+"en": "What is P. Ramlee famous for?",
+"ms": "P. Ramlee terkenal sebagai apa?",
+"o": [
+[
+"Football",
+"Bola sepak"
+],
+[
+"Politics",
+"Politik"
+],
+[
+"Painting",
+"Lukisan"
+],
+[
+"Films and music",
+"Filem dan muzik"
+]
+],
+"a": 3,
+"xe": "Actor, director, singer and composer.",
+"xm": "Pelakon, pengarah, penyanyi dan komposer."
+},
+{
+"k": "mye-048",
+"t": "MC",
+"d": "E",
+"en": "Which singer is known as 'Datuk Seri Siti'?",
+"ms": "Penyanyi manakah dikenali sebagai 'Datuk Seri Siti'?",
+"o": [
+[
+"Siti Saleha",
+"Siti Saleha"
+],
+[
+"Siti Nordiana",
+"Siti Nordiana"
+],
+[
+"Siti Nurhaliza",
+"Siti Nurhaliza"
+],
+[
+"Siti Sarah",
+"Siti Sarah"
+]
+],
+"a": 2,
+"xe": "Siti Nurhaliza.",
+"xm": "Siti Nurhaliza."
+},
+{
+"k": "mye-049",
+"t": "MC",
+"d": "E",
+"en": "Which Malaysian animated series is about a secret agent boy named Ali?",
+"ms": "Siri animasi Malaysia manakah mengisahkan budak ejen rahsia bernama Ali?",
+"o": [
+[
+"Upin & Ipin",
+"Upin & Ipin"
+],
+[
+"Didi & Friends",
+"Didi & Friends"
+],
+[
+"Ejen Ali",
+"Ejen Ali"
+],
+[
+"BoBoiBoy",
+"BoBoiBoy"
+]
+],
+"a": 2,
+"xe": "Ejen Ali.",
+"xm": "Ejen Ali."
+},
+{
+"k": "mye-050",
+"t": "MC",
+"d": "E",
+"en": "Who is the boy hero with powers like Lightning and Fire?",
+"ms": "Siapakah wira budak dengan kuasa Halilintar dan Api?",
+"o": [
+[
+"Keluang Man",
+"Keluang Man"
+],
+[
+"BoBoiBoy",
+"BoBoiBoy"
+],
+[
+"Ejen Ali",
+"Ejen Ali"
+],
+[
+"Upin",
+"Upin"
+]
+],
+"a": 1,
+"xe": "BoBoiBoy.",
+"xm": "BoBoiBoy."
+},
+{
+"k": "mye-051",
+"t": "MC",
+"d": "E",
+"en": "What is 'Akademi Fantasia'?",
+"ms": "Apakah 'Akademi Fantasia'?",
+"o": [
+[
+"A singing reality show",
+"Rancangan realiti nyanyian"
+],
+[
+"A school",
+"Sekolah"
+],
+[
+"A film",
+"Filem"
+],
+[
+"A cartoon",
+"Kartun"
+]
+],
+"a": 0,
+"xe": "It began on Astro in 2003.",
+"xm": "Ia bermula di Astro pada 2003."
+},
+{
+"k": "mye-052",
+"t": "MC",
+"d": "E",
+"en": "Which TV channel is Malaysia's government broadcaster?",
+"ms": "Saluran TV manakah penyiar kerajaan Malaysia?",
+"o": [
+[
+"8TV",
+"8TV"
+],
+[
+"RTM (TV1)",
+"RTM (TV1)"
+],
+[
+"TV3",
+"TV3"
+],
+[
+"Astro",
+"Astro"
+]
+],
+"a": 1,
+"xe": "Radio Televisyen Malaysia.",
+"xm": "Radio Televisyen Malaysia."
+},
+{
+"k": "mye-053",
+"t": "MC",
+"d": "E",
+"en": "Which Upin & Ipin character is the gentle Chinese girl?",
+"ms": "Watak Upin & Ipin manakah gadis Cina yang lembut?",
+"o": [
+[
+"Mei Mei",
+"Mei Mei"
+],
+[
+"Susanti",
+"Susanti"
+],
+[
+"Kak Ros",
+"Kak Ros"
+],
+[
+"Cikgu Jasmin",
+"Cikgu Jasmin"
+]
+],
+"a": 0,
+"xe": "Mei Mei.",
+"xm": "Mei Mei."
+},
+{
+"k": "mye-054",
+"t": "MC",
+"d": "E",
+"en": "Who is the teacher of Upin and Ipin's class?",
+"ms": "Siapakah guru kelas Upin dan Ipin?",
+"o": [
+[
+"Opah",
+"Opah"
+],
+[
+"Mei Mei",
+"Mei Mei"
+],
+[
+"Cikgu Jasmin",
+"Cikgu Jasmin"
+],
+[
+"Kak Ros",
+"Kak Ros"
+]
+],
+"a": 2,
+"xe": "Cikgu Jasmin.",
+"xm": "Cikgu Jasmin."
+},
+{
+"k": "mye-055",
+"t": "MC",
+"d": "E",
+"en": "Which Malaysian animated characters have bald heads with one tuft of hair?",
+"ms": "Watak animasi Malaysia manakah berkepala botak dengan sejemput rambut?",
+"o": [
+[
+"Upin and Ipin",
+"Upin dan Ipin"
+],
+[
+"BoBoiBoy",
+"BoBoiBoy"
+],
+[
+"Ejen Ali",
+"Ejen Ali"
+],
+[
+"Didi",
+"Didi"
+]
+],
+"a": 0,
+"xe": "Upin has one tuft; Ipin is fully bald.",
+"xm": "Upin ada sejemput rambut; Ipin botak."
+},
+{
+"k": "mye-056",
+"t": "MC",
+"d": "E",
+"en": "Which famous Malaysian actor directed and starred in the Bujang Lapok films?",
+"ms": "Pelakon terkenal Malaysia manakah mengarah dan membintangi filem Bujang Lapok?",
+"o": [
+[
+"S. Shamsuddin",
+"S. Shamsuddin"
+],
+[
+"Saiful Apek",
+"Saiful Apek"
+],
+[
+"P. Ramlee",
+"P. Ramlee"
+],
+[
+"Aziz Satar",
+"Aziz Satar"
+]
+],
+"a": 2,
+"xe": "P. Ramlee.",
+"xm": "P. Ramlee."
+},
+{
+"k": "mye-057",
+"t": "MC",
+"d": "E",
+"en": "Which Malaysian TV channel shows the 'Buletin Utama' news?",
+"ms": "Saluran TV manakah menyiarkan berita 'Buletin Utama'?",
+"o": [
+[
+"8TV",
+"8TV"
+],
+[
+"Astro Awani",
+"Astro Awani"
+],
+[
+"TV3",
+"TV3"
+],
+[
+"TV1",
+"TV1"
+]
+],
+"a": 2,
+"xe": "TV3.",
+"xm": "TV3."
+},
+{
+"k": "mye-058",
+"t": "MC",
+"d": "E",
+"en": "Which children's animated series features a cute little rabbit named Didi?",
+"ms": "Siri animasi kanak-kanak manakah menampilkan Didi?",
+"o": [
+[
+"BoBoiBoy",
+"BoBoiBoy"
+],
+[
+"Ejen Ali",
+"Ejen Ali"
+],
+[
+"Didi & Friends",
+"Didi & Friends"
+],
+[
+"Upin & Ipin",
+"Upin & Ipin"
+]
+],
+"a": 2,
+"xe": "Didi & Friends, a sing-along series.",
+"xm": "Didi & Friends, siri nyanyian."
+},
+{
+"k": "mye-059",
+"t": "MC",
+"d": "E",
+"en": "Which Malaysian-born director made 'Aquaman' and 'The Conjuring'?",
+"ms": "Pengarah kelahiran Malaysia manakah mengarah 'Aquaman' dan 'The Conjuring'?",
+"o": [
+[
+"Chiu Keng Guan",
+"Chiu Keng Guan"
+],
+[
+"Syamsul Yusof",
+"Syamsul Yusof"
+],
+[
+"James Wan",
+"James Wan"
+],
+[
+"Yasmin Ahmad",
+"Yasmin Ahmad"
+]
+],
+"a": 2,
+"xe": "James Wan was born in Kuching.",
+"xm": "James Wan dilahirkan di Kuching."
+},
+{
+"k": "mye-060",
+"t": "MC",
+"d": "E",
+"en": "Which Malaysian actor starred as Nick Young in 'Crazy Rich Asians'?",
+"ms": "Pelakon Malaysia manakah memegang watak Nick Young dalam 'Crazy Rich Asians'?",
+"o": [
+[
+"Fattah Amin",
+"Fattah Amin"
+],
+[
+"Henry Golding",
+"Henry Golding"
+],
+[
+"Remy Ishak",
+"Remy Ishak"
+],
+[
+"Aaron Aziz",
+"Aaron Aziz"
+]
+],
+"a": 1,
+"xe": "Henry Golding was born in Sarawak.",
+"xm": "Henry Golding dilahirkan di Sarawak."
+},
+{
+"k": "mye-061",
+"t": "MC",
+"d": "E",
+"en": "Which film won Michelle Yeoh her Oscar?",
+"ms": "Filem manakah memenangi Oscar untuk Michelle Yeoh?",
+"o": [
+[
+"Everything Everywhere All at Once",
+"Everything Everywhere All at Once"
+],
+[
+"Crazy Rich Asians",
+"Crazy Rich Asians"
+],
+[
+"Crouching Tiger, Hidden Dragon",
+"Crouching Tiger, Hidden Dragon"
+],
+[
+"Wicked",
+"Wicked"
+]
+],
+"a": 0,
+"xe": "Best Actress in 2023.",
+"xm": "Pelakon Wanita Terbaik pada 2023."
+},
+{
+"k": "mye-062",
+"t": "TF",
+"d": "E",
+"en": "Upin & Ipin is a Malaysian cartoon.",
+"ms": "Upin & Ipin ialah kartun Malaysia.",
+"a": true,
+"xe": "Made by Les' Copaque.",
+"xm": "Dihasilkan oleh Les' Copaque."
+},
+{
+"k": "mye-063",
+"t": "TF",
+"d": "E",
+"en": "BoBoiBoy is a Japanese cartoon.",
+"ms": "BoBoiBoy ialah kartun Jepun.",
+"a": false,
+"xe": "It is Malaysian, by Animonsta Studios.",
+"xm": "Ia kartun Malaysia, oleh Animonsta Studios."
+},
+{
+"k": "mye-064",
+"t": "TF",
+"d": "E",
+"en": "P. Ramlee was a singer as well as an actor.",
+"ms": "P. Ramlee seorang penyanyi dan juga pelakon.",
+"a": true,
+"xe": "He sang hundreds of songs.",
+"xm": "Beliau menyanyikan ratusan lagu."
+},
+{
+"k": "mye-065",
+"t": "TF",
+"d": "E",
+"en": "Siti Nurhaliza is a famous Malaysian singer.",
+"ms": "Siti Nurhaliza penyanyi terkenal Malaysia.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "mye-066",
+"t": "TF",
+"d": "E",
+"en": "Kak Ros is Upin and Ipin's mother.",
+"ms": "Kak Ros ialah ibu Upin dan Ipin.",
+"a": false,
+"xe": "She is their older sister.",
+"xm": "Beliau kakak mereka."
+},
+{
+"k": "mye-067",
+"t": "TF",
+"d": "E",
+"en": "Michelle Yeoh is from Malaysia.",
+"ms": "Michelle Yeoh berasal dari Malaysia.",
+"a": true,
+"xe": "Born in Ipoh.",
+"xm": "Dilahirkan di Ipoh."
+},
+{
+"k": "mye-068",
+"t": "TF",
+"d": "E",
+"en": "Ejen Ali is a Malaysian animated series.",
+"ms": "Ejen Ali ialah siri animasi Malaysia.",
+"a": true,
+"xe": "By WAU Animation.",
+"xm": "Oleh WAU Animation."
+},
+{
+"k": "mye-069",
+"t": "TX",
+"d": "E",
+"en": "Which famous Malaysian singer comes from Kuala Lipis and is known as 'Tok Ti'?",
+"ms": "Penyanyi terkenal Malaysia manakah berasal dari Kuala Lipis dan digelar 'Tok Ti'?",
+"a": "Siti Nurhaliza",
+"ae": [
+"Siti"
+],
+"am": [
+"Siti Nurhaliza",
+"Siti"
+],
+"xe": "Siti Nurhaliza.",
+"xm": "Siti Nurhaliza."
+},
+{
+"k": "mye-071",
+"t": "MC",
+"d": "N",
+"en": "Who is P. Ramlee's famous singer wife?",
+"ms": "Siapakah isteri P. Ramlee yang juga penyanyi terkenal?",
+"o": [
+[
+"Rafeah Buang",
+"Rafeah Buang"
+],
+[
+"Saloma",
+"Saloma"
+],
+[
+"Siti Nurhaliza",
+"Siti Nurhaliza"
+],
+[
+"Sharifah Aini",
+"Sharifah Aini"
+]
+],
+"a": 1,
+"xe": "Saloma.",
+"xm": "Saloma."
+},
+{
+"k": "mye-072",
+"t": "MC",
+"d": "N",
+"en": "Which P. Ramlee film tells of a saxophonist, Kassim Selamat, who goes blind?",
+"ms": "Filem P. Ramlee manakah mengisahkan pemain saksofon Kassim Selamat yang menjadi buta?",
+"o": [
+[
+"Penarik Beca",
+"Penarik Beca"
+],
+[
+"Madu Tiga",
+"Madu Tiga"
+],
+[
+"Ibu Mertuaku",
+"Ibu Mertuaku"
+],
+[
+"Antara Dua Darjat",
+"Antara Dua Darjat"
+]
+],
+"a": 2,
+"xe": "Ibu Mertuaku (1962).",
+"xm": "Ibu Mertuaku (1962)."
+},
+{
+"k": "mye-073",
+"t": "MC",
+"d": "N",
+"en": "Which P. Ramlee comedy is about a man secretly married to three wives?",
+"ms": "Komedi P. Ramlee manakah mengisahkan lelaki yang berkahwin tiga secara rahsia?",
+"o": [
+[
+"Labu dan Labi",
+"Labu dan Labi"
+],
+[
+"Madu Tiga",
+"Madu Tiga"
+],
+[
+"Tiga Abdul",
+"Tiga Abdul"
+],
+[
+"Do Re Mi",
+"Do Re Mi"
+]
+],
+"a": 1,
+"xe": "Madu Tiga (1964).",
+"xm": "Madu Tiga (1964)."
+},
+{
+"k": "mye-074",
+"t": "MC",
+"d": "N",
+"en": "Which Bujang Lapok film has the trio learning silat?",
+"ms": "Filem Bujang Lapok manakah memaparkan trio belajar silat?",
+"o": [
+[
+"Ali Baba Bujang Lapok",
+"Ali Baba Bujang Lapok"
+],
+[
+"Bujang Lapok",
+"Bujang Lapok"
+],
+[
+"Pendekar Bujang Lapok",
+"Pendekar Bujang Lapok"
+],
+[
+"Seniman Bujang Lapok",
+"Seniman Bujang Lapok"
+]
+],
+"a": 2,
+"xe": "Pendekar Bujang Lapok (1959).",
+"xm": "Pendekar Bujang Lapok (1959)."
+},
+{
+"k": "mye-075",
+"t": "MC",
+"d": "N",
+"en": "Which Sudirman song is a patriotic Merdeka favourite?",
+"ms": "Lagu Sudirman manakah lagu patriotik kegemaran Merdeka?",
+"o": [
+[
+"Getaran Jiwa",
+"Getaran Jiwa"
+],
+[
+"Isabella",
+"Isabella"
+],
+[
+"Tanggal 31",
+"Tanggal 31"
+],
+[
+"Balik Kampung",
+"Balik Kampung"
+]
+],
+"a": 2,
+"xe": "'Tanggal 31'.",
+"xm": "'Tanggal 31'."
+},
+{
+"k": "mye-076",
+"t": "MC",
+"d": "N",
+"en": "Which rock band sang the hit 'Isabella'?",
+"ms": "Kumpulan rock manakah menyanyikan lagu 'Isabella'?",
+"o": [
+[
+"Slam",
+"Slam"
+],
+[
+"Search",
+"Search"
+],
+[
+"Wings",
+"Wings"
+],
+[
+"Iklim",
+"Iklim"
+]
+],
+"a": 1,
+"xe": "Search, with Amy Search.",
+"xm": "Search, bersama Amy Search."
+},
+{
+"k": "mye-077",
+"t": "MC",
+"d": "N",
+"en": "Which band sang 'Suci Dalam Debu'?",
+"ms": "Kumpulan manakah menyanyikan 'Suci Dalam Debu'?",
+"o": [
+[
+"Iklim",
+"Iklim"
+],
+[
+"Search",
+"Search"
+],
+[
+"Wings",
+"Wings"
+],
+[
+"XPDC",
+"XPDC"
+]
+],
+"a": 0,
+"xe": "Iklim, with Saleem.",
+"xm": "Iklim, bersama Saleem."
+},
+{
+"k": "mye-078",
+"t": "MC",
+"d": "N",
+"en": "Which band sang 'Gerimis Mengundang'?",
+"ms": "Kumpulan manakah menyanyikan 'Gerimis Mengundang'?",
+"o": [
+[
+"Spider",
+"Spider"
+],
+[
+"Slam",
+"Slam"
+],
+[
+"Search",
+"Search"
+],
+[
+"Iklim",
+"Iklim"
+]
+],
+"a": 1,
+"xe": "Slam.",
+"xm": "Slam."
+},
+{
+"k": "mye-079",
+"t": "MC",
+"d": "N",
+"en": "Who won the first season of Malaysian Idol in 2004?",
+"ms": "Siapakah pemenang musim pertama Malaysian Idol pada 2004?",
+"o": [
+[
+"Siti Nurhaliza",
+"Siti Nurhaliza"
+],
+[
+"Jaclyn Victor",
+"Jaclyn Victor"
+],
+[
+"Mawi",
+"Mawi"
+],
+[
+"Vince Chong",
+"Vince Chong"
+]
+],
+"a": 1,
+"xe": "Jaclyn Victor.",
+"xm": "Jaclyn Victor."
+},
+{
+"k": "mye-080",
+"t": "MC",
+"d": "N",
+"en": "Which Akademi Fantasia winner (AF3, 2005) caused a nationwide fan craze?",
+"ms": "Pemenang Akademi Fantasia manakah (AF3, 2005) mencetuskan kegilaan peminat seluruh negara?",
+"o": [
+[
+"Hafiz Suip",
+"Hafiz Suip"
+],
+[
+"Mawi",
+"Mawi"
+],
+[
+"Vince Chong",
+"Vince Chong"
+],
+[
+"Stacy",
+"Stacy"
+]
+],
+"a": 1,
+"xe": "Mawi (Asmawi Ani).",
+"xm": "Mawi (Asmawi Ani)."
+},
+{
+"k": "mye-081",
+"t": "MC",
+"d": "N",
+"en": "Which 2015 action-comedy paired Shaheizy Sam and Zizan Razak as cops?",
+"ms": "Filem aksi-komedi 2015 manakah menggandingkan Shaheizy Sam dan Zizan Razak sebagai polis?",
+"o": [
+[
+"KL Gangster",
+"KL Gangster"
+],
+[
+"Paskal",
+"Paskal"
+],
+[
+"Munafik",
+"Munafik"
+],
+[
+"Polis Evo",
+"Polis Evo"
+]
+],
+"a": 3,
+"xe": "Polis Evo.",
+"xm": "Polis Evo."
+},
+{
+"k": "mye-082",
+"t": "MC",
+"d": "N",
+"en": "Which director made 'Sepet' and 'Talentime'?",
+"ms": "Pengarah manakah menghasilkan 'Sepet' dan 'Talentime'?",
+"o": [
+[
+"Syamsul Yusof",
+"Syamsul Yusof"
+],
+[
+"U-Wei Haji Saari",
+"U-Wei Haji Saari"
+],
+[
+"Yasmin Ahmad",
+"Yasmin Ahmad"
+],
+[
+"Mamat Khalid",
+"Mamat Khalid"
+]
+],
+"a": 2,
+"xe": "Yasmin Ahmad.",
+"xm": "Yasmin Ahmad."
+},
+{
+"k": "mye-083",
+"t": "MC",
+"d": "N",
+"en": "Which 2011 romance starring Aaron Aziz and Maya Karin was a box-office hit?",
+"ms": "Filem cinta 2011 lakonan Aaron Aziz dan Maya Karin manakah pecah panggung?",
+"o": [
+[
+"Ombak Rindu",
+"Ombak Rindu"
+],
+[
+"Sepet",
+"Sepet"
+],
+[
+"Ola Bola",
+"Ola Bola"
+],
+[
+"Munafik",
+"Munafik"
+]
+],
+"a": 0,
+"xe": "Ombak Rindu.",
+"xm": "Ombak Rindu."
+},
+{
+"k": "mye-084",
+"t": "MC",
+"d": "N",
+"en": "Which BoBoiBoy friend is a boy who loves eating and can turn things into food?",
+"ms": "Kawan BoBoiBoy manakah budak yang suka makan dan boleh menukar benda menjadi makanan?",
+"o": [
+[
+"Gopal",
+"Gopal"
+],
+[
+"Fang",
+"Fang"
+],
+[
+"Ying",
+"Ying"
+],
+[
+"Yaya",
+"Yaya"
+]
+],
+"a": 0,
+"xe": "Gopal.",
+"xm": "Gopal."
+},
+{
+"k": "mye-085",
+"t": "MC",
+"d": "N",
+"en": "Which studio created BoBoiBoy?",
+"ms": "Studio manakah mencipta BoBoiBoy?",
+"o": [
+[
+"Digital Durian",
+"Digital Durian"
+],
+[
+"Animonsta Studios",
+"Animonsta Studios"
+],
+[
+"Les' Copaque",
+"Les' Copaque"
+],
+[
+"WAU Animation",
+"WAU Animation"
+]
+],
+"a": 1,
+"xe": "Animonsta, in 2011.",
+"xm": "Animonsta, pada 2011."
+},
+{
+"k": "mye-086",
+"t": "MC",
+"d": "N",
+"en": "Which studio created Ejen Ali?",
+"ms": "Studio manakah mencipta Ejen Ali?",
+"o": [
+[
+"WAU Animation",
+"WAU Animation"
+],
+[
+"Animonsta Studios",
+"Animonsta Studios"
+],
+[
+"Les' Copaque",
+"Les' Copaque"
+],
+[
+"Pixar",
+"Pixar"
+]
+],
+"a": 0,
+"xe": "WAU Animation.",
+"xm": "WAU Animation."
+},
+{
+"k": "mye-087",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian TV show is a comedy competition known as 'Maharaja Lawak'?",
+"ms": "Rancangan TV Malaysia manakah pertandingan komedi dikenali sebagai 'Maharaja Lawak'?",
+"o": [
+[
+"A quiz show",
+"Rancangan kuiz"
+],
+[
+"A stand-up comedy contest",
+"Pertandingan lawak"
+],
+[
+"A cooking show",
+"Rancangan masakan"
+],
+[
+"A news show",
+"Rancangan berita"
+]
+],
+"a": 1,
+"xe": "Maharaja Lawak Mega on Astro.",
+"xm": "Maharaja Lawak Mega di Astro."
+},
+{
+"k": "mye-088",
+"t": "MC",
+"d": "N",
+"en": "Which TV3 awards show crowns the best Malay song of the year?",
+"ms": "Rancangan anugerah TV3 manakah menobatkan lagu Melayu terbaik tahunan?",
+"o": [
+[
+"Anugerah Juara Lagu",
+"Anugerah Juara Lagu"
+],
+[
+"Anugerah Bintang Popular",
+"Anugerah Bintang Popular"
+],
+[
+"Festival Filem Malaysia",
+"Festival Filem Malaysia"
+],
+[
+"Anugerah Skrin",
+"Anugerah Skrin"
+]
+],
+"a": 0,
+"xe": "Anugerah Juara Lagu (AJL).",
+"xm": "Anugerah Juara Lagu (AJL)."
+},
+{
+"k": "mye-089",
+"t": "TF",
+"d": "N",
+"en": "Upin & Ipin's characters include an Indonesian girl named Susanti.",
+"ms": "Watak Upin & Ipin termasuk gadis Indonesia bernama Susanti.",
+"a": true,
+"xe": "Susanti is from Jakarta.",
+"xm": "Susanti berasal dari Jakarta."
+},
+{
+"k": "mye-090",
+"t": "TF",
+"d": "N",
+"en": "Henry Golding was born in Sarawak.",
+"ms": "Henry Golding dilahirkan di Sarawak.",
+"a": true,
+"xe": "In Betong, Sarawak.",
+"xm": "Di Betong, Sarawak."
+},
+{
+"k": "mye-091",
+"t": "TF",
+"d": "N",
+"en": "James Wan was born in Malaysia.",
+"ms": "James Wan dilahirkan di Malaysia.",
+"a": true,
+"xe": "In Kuching, Sarawak.",
+"xm": "Di Kuching, Sarawak."
+},
+{
+"k": "mye-092",
+"t": "MC",
+"d": "H",
+"en": "Which was P. Ramlee's first film as director, released in 1955?",
+"ms": "Apakah filem pertama arahan P. Ramlee, ditayangkan pada 1955?",
+"o": [
+[
+"Semerah Padi",
+"Semerah Padi"
+],
+[
+"Penarik Beca",
+"Penarik Beca"
+],
+[
+"Bujang Lapok",
+"Bujang Lapok"
+],
+[
+"Hang Tuah",
+"Hang Tuah"
+]
+],
+"a": 1,
+"xe": "Penarik Beca.",
+"xm": "Penarik Beca."
+},
+{
+"k": "mye-093",
+"t": "MC",
+"d": "H",
+"en": "Which P. Ramlee film is about class differences between an aristocrat's daughter and a poor musician?",
+"ms": "Filem P. Ramlee manakah tentang perbezaan darjat antara anak bangsawan dan pemuzik miskin?",
+"o": [
+[
+"Do Re Mi",
+"Do Re Mi"
+],
+[
+"Antara Dua Darjat",
+"Antara Dua Darjat"
+],
+[
+"Ibu Mertuaku",
+"Ibu Mertuaku"
+],
+[
+"Madu Tiga",
+"Madu Tiga"
+]
+],
+"a": 1,
+"xe": "Antara Dua Darjat (1960).",
+"xm": "Antara Dua Darjat (1960)."
+},
+{
+"k": "mye-094",
+"t": "MC",
+"d": "H",
+"en": "Which P. Ramlee film features the fable of a clever man outwitting the king's court, Musang…?",
+"ms": "Filem P. Ramlee manakah memaparkan lelaki bijak memperdaya istana, Musang…?",
+"o": [
+[
+"Musang Berjanggut",
+"Musang Berjanggut"
+],
+[
+"Musang Berkaki",
+"Musang Berkaki"
+],
+[
+"Musang Bertuah",
+"Musang Bertuah"
+],
+[
+"Musang Bermisai",
+"Musang Bermisai"
+]
+],
+"a": 0,
+"xe": "Musang Berjanggut (1959).",
+"xm": "Musang Berjanggut (1959)."
+},
+{
+"k": "mye-095",
+"t": "MC",
+"d": "H",
+"en": "Which studio in Singapore produced most of P. Ramlee's classic films?",
+"ms": "Studio manakah di Singapura menerbitkan kebanyakan filem klasik P. Ramlee?",
+"o": [
+[
+"Finas",
+"Finas"
+],
+[
+"Malay Film Productions (Shaw Brothers)",
+"Malay Film Productions (Shaw Brothers)"
+],
+[
+"Cathay-Keris",
+"Cathay-Keris"
+],
+[
+"Merdeka Studio",
+"Merdeka Studio"
+]
+],
+"a": 1,
+"xe": "At Jalan Ampas.",
+"xm": "Di Jalan Ampas."
+},
+{
+"k": "mye-096",
+"t": "MC",
+"d": "H",
+"en": "Which singer is known as Malaysia's 'Papa Rock'?",
+"ms": "Penyanyi manakah dikenali sebagai 'Papa Rock' Malaysia?",
+"o": [
+[
+"Ramli Sarip",
+"Ramli Sarip"
+],
+[
+"Amy Search",
+"Amy Search"
+],
+[
+"Awie",
+"Awie"
+],
+[
+"M. Nasir",
+"M. Nasir"
+]
+],
+"a": 0,
+"xe": "Ramli Sarip of Sweet Charity.",
+"xm": "Ramli Sarip dari Sweet Charity."
+},
+{
+"k": "mye-097",
+"t": "MC",
+"d": "H",
+"en": "Which singer is known as Malaysia's 'Raja Pop'?",
+"ms": "Penyanyi manakah dikenali sebagai 'Raja Pop' Malaysia?",
+"o": [
+[
+"Jamal Abdillah",
+"Jamal Abdillah"
+],
+[
+"Anuar Zain",
+"Anuar Zain"
+],
+[
+"Mawi",
+"Mawi"
+],
+[
+"Sudirman",
+"Sudirman"
+]
+],
+"a": 0,
+"xe": "Jamal Abdillah.",
+"xm": "Jamal Abdillah."
+},
+{
+"k": "mye-098",
+"t": "MC",
+"d": "H",
+"en": "Which singer-composer was a member of the band Kembara and starred in 'Puteri Gunung Ledang'?",
+"ms": "Penyanyi-komposer manakah ahli kumpulan Kembara dan berlakon dalam 'Puteri Gunung Ledang'?",
+"o": [
+[
+"M. Nasir",
+"M. Nasir"
+],
+[
+"Ramli Sarip",
+"Ramli Sarip"
+],
+[
+"Awie",
+"Awie"
+],
+[
+"Amy Search",
+"Amy Search"
+]
+],
+"a": 0,
+"xe": "M. Nasir played Hang Tuah.",
+"xm": "M. Nasir memegang watak Hang Tuah."
+},
+{
+"k": "mye-099",
+"t": "MC",
+"d": "H",
+"en": "Which band was fronted by Awie?",
+"ms": "Kumpulan manakah dipimpin oleh vokalis Awie?",
+"o": [
+[
+"Slam",
+"Slam"
+],
+[
+"Wings",
+"Wings"
+],
+[
+"Search",
+"Search"
+],
+[
+"Iklim",
+"Iklim"
+]
+],
+"a": 1,
+"xe": "Wings.",
+"xm": "Wings."
+},
+{
+"k": "mye-100",
+"t": "MC",
+"d": "H",
+"en": "Which Penang band was formed by brothers David and Loga Arumugam?",
+"ms": "Kumpulan Pulau Pinang manakah ditubuhkan oleh adik-beradik David dan Loga Arumugam?",
+"o": [
+[
+"Exists",
+"Exists"
+],
+[
+"Alleycats",
+"Alleycats"
+],
+[
+"Search",
+"Search"
+],
+[
+"Wings",
+"Wings"
+]
+],
+"a": 1,
+"xe": "Alleycats.",
+"xm": "Alleycats."
+},
+{
+"k": "mye-101",
+"t": "MC",
+"d": "H",
+"en": "Which singer is Anuar Zain's sister, also a famous singer?",
+"ms": "Penyanyi manakah kakak/adik Anuar Zain, juga penyanyi terkenal?",
+"o": [
+[
+"Siti Nurhaliza",
+"Siti Nurhaliza"
+],
+[
+"Dayang Nurfaizah",
+"Dayang Nurfaizah"
+],
+[
+"Ella",
+"Ella"
+],
+[
+"Ziana Zain",
+"Ziana Zain"
+]
+],
+"a": 3,
+"xe": "Ziana Zain.",
+"xm": "Ziana Zain."
+},
+{
+"k": "mye-102",
+"t": "MC",
+"d": "H",
+"en": "Which Malaysian hip-hop duo included Joe Flizzow and Malique?",
+"ms": "Duo hip-hop Malaysia manakah dianggotai Joe Flizzow dan Malique?",
+"o": [
+[
+"Poetic Ammo",
+"Poetic Ammo"
+],
+[
+"Ruffedge",
+"Ruffedge"
+],
+[
+"Kru",
+"Kru"
+],
+[
+"Too Phat",
+"Too Phat"
+]
+],
+"a": 3,
+"xe": "Too Phat.",
+"xm": "Too Phat."
+},
+{
+"k": "mye-103",
+"t": "MC",
+"d": "H",
+"en": "Which Sarawak singer released 'Bitter Heart' on Jack Johnson's label?",
+"ms": "Penyanyi Sarawak manakah mengeluarkan 'Bitter Heart' di bawah label Jack Johnson?",
+"o": [
+[
+"Zee Avi",
+"Zee Avi"
+],
+[
+"Yuna",
+"Yuna"
+],
+[
+"Jaclyn Victor",
+"Jaclyn Victor"
+],
+[
+"Noryn Aziz",
+"Noryn Aziz"
+]
+],
+"a": 0,
+"xe": "Zee Avi, from Miri.",
+"xm": "Zee Avi, dari Miri."
+},
+{
+"k": "mye-104",
+"t": "MC",
+"d": "H",
+"en": "Which 2016 Malaysian horror film directed by Syamsul Yusof was a huge hit?",
+"ms": "Filem seram Malaysia 2016 arahan Syamsul Yusof manakah pecah panggung?",
+"o": [
+[
+"Hantu Kak Limah",
+"Hantu Kak Limah"
+],
+[
+"Jangan Pandang Belakang",
+"Jangan Pandang Belakang"
+],
+[
+"Pontianak Harum Sundal Malam",
+"Pontianak Harum Sundal Malam"
+],
+[
+"Munafik",
+"Munafik"
+]
+],
+"a": 3,
+"xe": "Munafik.",
+"xm": "Munafik."
+},
+{
+"k": "mye-105",
+"t": "MC",
+"d": "H",
+"en": "Which director made the comedy 'Hantu Kak Limah' (2018)?",
+"ms": "Pengarah manakah menghasilkan komedi 'Hantu Kak Limah' (2018)?",
+"o": [
+[
+"Ahmad Idham",
+"Ahmad Idham"
+],
+[
+"Mamat Khalid",
+"Mamat Khalid"
+],
+[
+"Yasmin Ahmad",
+"Yasmin Ahmad"
+],
+[
+"Syamsul Yusof",
+"Syamsul Yusof"
+]
+],
+"a": 1,
+"xe": "Mamat Khalid.",
+"xm": "Mamat Khalid."
+},
+{
+"k": "mye-106",
+"t": "MC",
+"d": "H",
+"en": "Which 2004 epic starred Tiara Jacquelina as the princess of a mountain?",
+"ms": "Filem epik 2004 manakah dibintangi Tiara Jacquelina sebagai puteri gunung?",
+"o": [
+[
+"Puteri Gunung Ledang",
+"Puteri Gunung Ledang"
+],
+[
+"Hang Tuah",
+"Hang Tuah"
+],
+[
+"Mat Kilau",
+"Mat Kilau"
+],
+[
+"Tun Mahmud",
+"Tun Mahmud"
+]
+],
+"a": 0,
+"xe": "Puteri Gunung Ledang.",
+"xm": "Puteri Gunung Ledang."
+},
+{
+"k": "mye-107",
+"t": "MC",
+"d": "H",
+"en": "Which Malaysian director made 'The Journey' and 'Ola Bola'?",
+"ms": "Pengarah Malaysia manakah menghasilkan 'The Journey' dan 'Ola Bola'?",
+"o": [
+[
+"Adrian Teh",
+"Adrian Teh"
+],
+[
+"Chiu Keng Guan",
+"Chiu Keng Guan"
+],
+[
+"Yasmin Ahmad",
+"Yasmin Ahmad"
+],
+[
+"James Wan",
+"James Wan"
+]
+],
+"a": 1,
+"xe": "Chiu Keng Guan.",
+"xm": "Chiu Keng Guan."
+},
+{
+"k": "mye-108",
+"t": "MC",
+"d": "H",
+"en": "Which 2018 action film is about Malaysia's navy special forces?",
+"ms": "Filem aksi 2018 manakah tentang pasukan khas tentera laut Malaysia?",
+"o": [
+[
+"Polis Evo",
+"Polis Evo"
+],
+[
+"Ola Bola",
+"Ola Bola"
+],
+[
+"Air Force",
+"Air Force"
+],
+[
+"Paskal",
+"Paskal"
+]
+],
+"a": 3,
+"xe": "Paskal.",
+"xm": "Paskal."
+},
+{
+"k": "mye-109",
+"t": "MC",
+"d": "H",
+"en": "In the Bond film 'Tomorrow Never Dies', which character did Michelle Yeoh play?",
+"ms": "Dalam filem Bond 'Tomorrow Never Dies', watak apakah dilakonkan Michelle Yeoh?",
+"o": [
+[
+"Yu Shu Lien",
+"Yu Shu Lien"
+],
+[
+"Eleanor Young",
+"Eleanor Young"
+],
+[
+"Evelyn Wang",
+"Evelyn Wang"
+],
+[
+"Wai Lin",
+"Wai Lin"
+]
+],
+"a": 3,
+"xe": "Wai Lin, a Chinese agent.",
+"xm": "Wai Lin, ejen China."
+},
+{
+"k": "mye-110",
+"t": "MC",
+"d": "H",
+"en": "In 'Crazy Rich Asians', which character did Michelle Yeoh play?",
+"ms": "Dalam 'Crazy Rich Asians', watak apakah dilakonkan Michelle Yeoh?",
+"o": [
+[
+"Philippa Georgiou",
+"Philippa Georgiou"
+],
+[
+"Eleanor Young",
+"Eleanor Young"
+],
+[
+"Wai Lin",
+"Wai Lin"
+],
+[
+"Evelyn Wang",
+"Evelyn Wang"
+]
+],
+"a": 1,
+"xe": "Nick's mother, Eleanor.",
+"xm": "Ibu Nick, Eleanor."
+},
+{
+"k": "mye-111",
+"t": "MC",
+"d": "H",
+"en": "Which 1990s Malaysian cartoon was about a family of badminton-playing brothers?",
+"ms": "Kartun Malaysia 1990-an manakah tentang keluarga adik-beradik pemain badminton?",
+"o": [
+[
+"Kampung Boy",
+"Kampung Boy"
+],
+[
+"Anak-Anak Sidek",
+"Anak-Anak Sidek"
+],
+[
+"Usop Sontorian",
+"Usop Sontorian"
+],
+[
+"Keluang Man",
+"Keluang Man"
+]
+],
+"a": 1,
+"xe": "Inspired by the Sidek brothers.",
+"xm": "Diinspirasikan oleh adik-beradik Sidek."
+},
+{
+"k": "mye-112",
+"t": "MC",
+"d": "H",
+"en": "Which 1990s cartoon featured a mischievous boy named Usop?",
+"ms": "Kartun 1990-an manakah menampilkan budak nakal bernama Usop?",
+"o": [
+[
+"Keluang Man",
+"Keluang Man"
+],
+[
+"Silat Lagenda",
+"Silat Lagenda"
+],
+[
+"Usop Sontorian",
+"Usop Sontorian"
+],
+[
+"Anak-Anak Sidek",
+"Anak-Anak Sidek"
+]
+],
+"a": 2,
+"xe": "Usop Sontorian.",
+"xm": "Usop Sontorian."
+},
+{
+"k": "mye-113",
+"t": "MC",
+"d": "H",
+"en": "Which long-running Malaysian police drama first aired in 1999?",
+"ms": "Drama polis Malaysia manakah yang lama bersiaran bermula 1999?",
+"o": [
+[
+"Gerak Khas",
+"Gerak Khas"
+],
+[
+"Polis Evo",
+"Polis Evo"
+],
+[
+"Roda-Roda Kuala Lumpur",
+"Roda-Roda Kuala Lumpur"
+],
+[
+"Spanar Jaya",
+"Spanar Jaya"
+]
+],
+"a": 0,
+"xe": "Gerak Khas.",
+"xm": "Gerak Khas."
+},
+{
+"k": "mye-114",
+"t": "MC",
+"d": "H",
+"en": "Which TV3 documentary magazine show has run since 1986?",
+"ms": "Rancangan dokumentari TV3 manakah bersiaran sejak 1986?",
+"o": [
+[
+"Buletin Utama",
+"Buletin Utama"
+],
+[
+"Nona",
+"Nona"
+],
+[
+"Majalah 3",
+"Majalah 3"
+],
+[
+"Melodi",
+"Melodi"
+]
+],
+"a": 2,
+"xe": "Majalah 3.",
+"xm": "Majalah 3."
+},
+{
+"k": "mye-115",
+"t": "MC",
+"d": "H",
+"en": "Which Astro show brings back veteran singers to compete?",
+"ms": "Rancangan Astro manakah membawa kembali penyanyi veteran untuk bertanding?",
+"o": [
+[
+"Gegar Vaganza",
+"Gegar Vaganza"
+],
+[
+"Akademi Fantasia",
+"Akademi Fantasia"
+],
+[
+"Maharaja Lawak",
+"Maharaja Lawak"
+],
+[
+"Big Stage",
+"Big Stage"
+]
+],
+"a": 0,
+"xe": "Gegar Vaganza.",
+"xm": "Gegar Vaganza."
+},
+{
+"k": "mye-116",
+"t": "MC",
+"d": "H",
+"en": "Which Malaysian rapper caused controversy with a 2007 remix of the national anthem called 'Negarakuku'?",
+"ms": "Penyanyi rap Malaysia manakah mencetuskan kontroversi dengan remix lagu kebangsaan 'Negarakuku' pada 2007?",
+"o": [
+[
+"Joe Flizzow",
+"Joe Flizzow"
+],
+[
+"Altimet",
+"Altimet"
+],
+[
+"Caprice",
+"Caprice"
+],
+[
+"Namewee",
+"Namewee"
+]
+],
+"a": 3,
+"xe": "Namewee (Wee Meng Chee).",
+"xm": "Namewee (Wee Meng Chee)."
+},
+{
+"k": "mye-117",
+"t": "MC",
+"d": "H",
+"en": "Which Malaysian humour magazine began in 1978?",
+"ms": "Majalah humor Malaysia manakah bermula pada 1978?",
+"o": [
+[
+"Mangga",
+"Mangga"
+],
+[
+"Gila-Gila",
+"Gila-Gila"
+],
+[
+"Ujang",
+"Ujang"
+],
+[
+"Gempak",
+"Gempak"
+]
+],
+"a": 1,
+"xe": "Gila-Gila.",
+"xm": "Gila-Gila."
+},
+{
+"k": "mye-118",
+"t": "TF",
+"d": "H",
+"en": "Siti Nurhaliza performed at London's Royal Albert Hall in 2005.",
+"ms": "Siti Nurhaliza membuat persembahan di Royal Albert Hall, London pada 2005.",
+"a": true,
+"xe": "She was the first Malaysian to headline there.",
+"xm": "Beliau rakyat Malaysia pertama tampil di sana."
+},
+{
+"k": "mye-119",
+"t": "TF",
+"d": "H",
+"en": "Ola Bola is about Malaysia's football team qualifying for the 1980 Moscow Olympics.",
+"ms": "Ola Bola mengisahkan pasukan bola sepak Malaysia layak ke Olimpik Moscow 1980.",
+"a": true,
+"xe": "Malaysia then joined the boycott.",
+"xm": "Malaysia kemudian menyertai pemulauan."
+},
+{
+"k": "mye-120",
+"t": "TF",
+"d": "H",
+"en": "Yasmin Ahmad was famous for festive Petronas TV ads.",
+"ms": "Yasmin Ahmad terkenal dengan iklan perayaan Petronas.",
+"a": true,
+"xe": "Her ads were much loved.",
+"xm": "Iklannya sangat digemari."
+},
+{
+"k": "mye-121",
+"t": "TF",
+"d": "H",
+"en": "Akademi Fantasia first aired on TV3.",
+"ms": "Akademi Fantasia mula bersiaran di TV3.",
+"a": false,
+"xe": "It aired on Astro Ria.",
+"xm": "Ia bersiaran di Astro Ria."
+},
+{
+"k": "mye-122",
+"t": "TX",
+"d": "H",
+"en": "What is the name of the cartoon BoBoiBoy's grandfather?",
+"ms": "Siapakah nama datuk BoBoiBoy?",
+"a": "Tok Aba",
+"am": [
+"Tok Aba"
+],
+"xe": "Tok Aba.",
+"xm": "Tok Aba."
+},
+{
+"k": "mye-123",
+"t": "TX",
+"d": "H",
+"en": "Which Malaysian director made 'Sepet' (2004)?",
+"ms": "Pengarah Malaysia manakah menghasilkan 'Sepet' (2004)?",
+"a": "Yasmin Ahmad",
+"am": [
+"Yasmin Ahmad"
+],
+"xe": "Yasmin Ahmad.",
+"xm": "Yasmin Ahmad."
+},
+{
+"k": "mye-124",
+"t": "NUM",
+"d": "H",
+"en": "In what year did Akademi Fantasia first air?",
+"ms": "Pada tahun berapakah Akademi Fantasia mula bersiaran?",
+"a": 2003,
+"xe": "June 2003.",
+"xm": "Jun 2003."
+},
+{
+"k": "mye-125",
+"t": "NUM",
+"d": "H",
+"en": "In what year was the first BoBoiBoy series launched?",
+"ms": "Pada tahun berapakah siri BoBoiBoy pertama dilancarkan?",
+"a": 2011,
+"xe": "March 2011.",
+"xm": "Mac 2011."
+},
+{
+"k": "mye-126",
+"t": "NUM",
+"d": "H",
+"en": "In what year did Sudirman die?",
+"ms": "Pada tahun berapakah Sudirman meninggal dunia?",
+"a": 1992,
+"xe": "22 February 1992.",
+"xm": "22 Februari 1992."
+},
+{
+"k": "mye-127",
+"t": "MC",
+"d": "X",
+"en": "What was the first Malay-language feature film, released in 1933?",
+"ms": "Apakah filem cereka bahasa Melayu pertama, ditayangkan pada 1933?",
+"o": [
+[
+"Hang Tuah",
+"Hang Tuah"
+],
+[
+"Penarik Beca",
+"Penarik Beca"
+],
+[
+"Bawang Putih Bawang Merah",
+"Bawang Putih Bawang Merah"
+],
+[
+"Laila Majnun",
+"Laila Majnun"
+]
+],
+"a": 3,
+"xe": "Laila Majnun (1933).",
+"xm": "Laila Majnun (1933)."
+},
+{
+"k": "mye-128",
+"t": "MC",
+"d": "X",
+"en": "What was P. Ramlee's last film, released in 1972?",
+"ms": "Apakah filem terakhir P. Ramlee, ditayangkan pada 1972?",
+"o": [
+[
+"Gerimis",
+"Gerimis"
+],
+[
+"Laksamana Do Re Mi",
+"Laksamana Do Re Mi"
+],
+[
+"Do Re Mi",
+"Do Re Mi"
+],
+[
+"Ahmad Albab",
+"Ahmad Albab"
+]
+],
+"a": 1,
+"xe": "Laksamana Do Re Mi.",
+"xm": "Laksamana Do Re Mi."
+},
+{
+"k": "mye-129",
+"t": "MC",
+"d": "X",
+"en": "In which year did P. Ramlee move from Singapore to Merdeka Studio in Kuala Lumpur?",
+"ms": "Pada tahun berapakah P. Ramlee berpindah dari Singapura ke Studio Merdeka, Kuala Lumpur?",
+"o": [
+[
+"1957",
+"1957"
+],
+[
+"1970",
+"1970"
+],
+[
+"1960",
+"1960"
+],
+[
+"1964",
+"1964"
+]
+],
+"a": 3,
+"xe": "1964.",
+"xm": "1964."
+},
+{
+"k": "mye-130",
+"t": "MC",
+"d": "X",
+"en": "Who played Sudin in the Bujang Lapok films?",
+"ms": "Siapakah memegang watak Sudin dalam filem Bujang Lapok?",
+"o": [
+[
+"Aziz Satar",
+"Aziz Satar"
+],
+[
+"Ibrahim Pendek",
+"Ibrahim Pendek"
+],
+[
+"Mustarjo",
+"Mustarjo"
+],
+[
+"S. Shamsuddin",
+"S. Shamsuddin"
+]
+],
+"a": 3,
+"xe": "S. Shamsuddin.",
+"xm": "S. Shamsuddin."
+},
+{
+"k": "mye-131",
+"t": "MC",
+"d": "X",
+"en": "Who played Aziz in the Bujang Lapok films?",
+"ms": "Siapakah memegang watak Aziz dalam filem Bujang Lapok?",
+"o": [
+[
+"S. Shamsuddin",
+"S. Shamsuddin"
+],
+[
+"AR Tompel",
+"AR Tompel"
+],
+[
+"Ahmad Nisfu",
+"Ahmad Nisfu"
+],
+[
+"Aziz Satar",
+"Aziz Satar"
+]
+],
+"a": 3,
+"xe": "Aziz Satar.",
+"xm": "Aziz Satar."
+},
+{
+"k": "mye-132",
+"t": "MC",
+"d": "X",
+"en": "Which was Siti Nurhaliza's 1996 debut hit that won Anugerah Juara Lagu?",
+"ms": "Apakah lagu sulung Siti Nurhaliza 1996 yang memenangi Anugerah Juara Lagu?",
+"o": [
+[
+"Aku Cinta Padamu",
+"Aku Cinta Padamu"
+],
+[
+"Jerat Percintaan",
+"Jerat Percintaan"
+],
+[
+"Cindai",
+"Cindai"
+],
+[
+"Bukan Cinta Biasa",
+"Bukan Cinta Biasa"
+]
+],
+"a": 1,
+"xe": "'Jerat Percintaan'.",
+"xm": "'Jerat Percintaan'."
+},
+{
+"k": "mye-133",
+"t": "MC",
+"d": "X",
+"en": "Which Siti Nurhaliza song from 1997 is named after a traditional silk cloth?",
+"ms": "Lagu Siti Nurhaliza 1997 manakah dinamakan sempena kain sutera tradisional?",
+"o": [
+[
+"Purnama Merindu",
+"Purnama Merindu"
+],
+[
+"Cindai",
+"Cindai"
+],
+[
+"Jerat Percintaan",
+"Jerat Percintaan"
+],
+[
+"Nirmala",
+"Nirmala"
+]
+],
+"a": 1,
+"xe": "'Cindai'.",
+"xm": "'Cindai'."
+},
+{
+"k": "mye-134",
+"t": "MC",
+"d": "X",
+"en": "In which Pahang town was Sudirman born?",
+"ms": "Di pekan Pahang manakah Sudirman dilahirkan?",
+"o": [
+[
+"Kuantan",
+"Kuantan"
+],
+[
+"Raub",
+"Raub"
+],
+[
+"Bentong",
+"Bentong"
+],
+[
+"Temerloh",
+"Temerloh"
+]
+],
+"a": 3,
+"xe": "Temerloh.",
+"xm": "Temerloh."
+},
+{
+"k": "mye-135",
+"t": "MC",
+"d": "X",
+"en": "At which London venue did Sudirman win Asia's Best Performer in 1989?",
+"ms": "Di manakah Sudirman memenangi Asia's Best Performer pada 1989?",
+"o": [
+[
+"Hammersmith Apollo",
+"Hammersmith Apollo"
+],
+[
+"Royal Albert Hall",
+"Royal Albert Hall"
+],
+[
+"Wembley Stadium",
+"Wembley Stadium"
+],
+[
+"O2 Arena",
+"O2 Arena"
+]
+],
+"a": 1,
+"xe": "Royal Albert Hall.",
+"xm": "Royal Albert Hall."
+},
+{
+"k": "mye-136",
+"t": "MC",
+"d": "X",
+"en": "Who won the first season of Akademi Fantasia in 2003?",
+"ms": "Siapakah pemenang musim pertama Akademi Fantasia pada 2003?",
+"o": [
+[
+"Vince Chong",
+"Vince Chong"
+],
+[
+"Mawi",
+"Mawi"
+],
+[
+"Zahid",
+"Zahid"
+],
+[
+"Stacy",
+"Stacy"
+]
+],
+"a": 0,
+"xe": "Vince Chong.",
+"xm": "Vince Chong."
+},
+{
+"k": "mye-137",
+"t": "MC",
+"d": "X",
+"en": "Who created BoBoiBoy?",
+"ms": "Siapakah pencipta BoBoiBoy?",
+"o": [
+[
+"Usamah Zaid",
+"Usamah Zaid"
+],
+[
+"Lat",
+"Lat"
+],
+[
+"Nizam Razak",
+"Nizam Razak"
+],
+[
+"Burhanuddin Md Radzi",
+"Burhanuddin Md Radzi"
+]
+],
+"a": 2,
+"xe": "Nizam Razak.",
+"xm": "Nizam Razak."
+},
+{
+"k": "mye-138",
+"t": "MC",
+"d": "X",
+"en": "Who founded Les' Copaque with his wife Haslizah?",
+"ms": "Siapakah mengasaskan Les' Copaque bersama isterinya Haslizah?",
+"o": [
+[
+"Burhanuddin Md Radzi",
+"Burhanuddin Md Radzi"
+],
+[
+"Nizam Razak",
+"Nizam Razak"
+],
+[
+"Usamah Zaid",
+"Usamah Zaid"
+],
+[
+"Mamat Khalid",
+"Mamat Khalid"
+]
+],
+"a": 0,
+"xe": "Burhanuddin Md Radzi.",
+"xm": "Burhanuddin Md Radzi."
+},
+{
+"k": "mye-139",
+"t": "MC",
+"d": "X",
+"en": "Who created Ejen Ali?",
+"ms": "Siapakah pencipta Ejen Ali?",
+"o": [
+[
+"Burhanuddin Md Radzi",
+"Burhanuddin Md Radzi"
+],
+[
+"Yasmin Ahmad",
+"Yasmin Ahmad"
+],
+[
+"Usamah Zaid",
+"Usamah Zaid"
+],
+[
+"Nizam Razak",
+"Nizam Razak"
+]
+],
+"a": 2,
+"xe": "Usamah Zaid Yasin.",
+"xm": "Usamah Zaid Yasin."
+},
+{
+"k": "mye-140",
+"t": "MC",
+"d": "X",
+"en": "What is the name of Ejen Ali's high-tech device that gives him abilities?",
+"ms": "Apakah nama peranti canggih Ejen Ali yang memberinya kebolehan?",
+"o": [
+[
+"Ochobot",
+"Ochobot"
+],
+[
+"Probe",
+"Probe"
+],
+[
+"MATA",
+"MATA"
+],
+[
+"IRIS",
+"IRIS"
+]
+],
+"a": 3,
+"xe": "IRIS.",
+"xm": "IRIS."
+},
+{
+"k": "mye-141",
+"t": "MC",
+"d": "X",
+"en": "What is the name of Adu Du's robot sidekick in BoBoiBoy?",
+"ms": "Apakah nama robot pembantu Adu Du dalam BoBoiBoy?",
+"o": [
+[
+"Comel",
+"Comel"
+],
+[
+"Probe",
+"Probe"
+],
+[
+"Ochobot",
+"Ochobot"
+],
+[
+"IRIS",
+"IRIS"
+]
+],
+"a": 1,
+"xe": "Probe.",
+"xm": "Probe."
+},
+{
+"k": "mye-143",
+"t": "MC",
+"d": "X",
+"en": "Which Animonsta series, launched in 2021, features a robot named Mechamato?",
+"ms": "Siri Animonsta manakah, dilancarkan pada 2021, menampilkan robot Mechamato?",
+"o": [
+[
+"Mechamato",
+"Mechamato"
+],
+[
+"BoBoiBoy Galaxy",
+"BoBoiBoy Galaxy"
+],
+[
+"Ejen Ali",
+"Ejen Ali"
+],
+[
+"Papa Pipi",
+"Papa Pipi"
+]
+],
+"a": 0,
+"xe": "Mechamato.",
+"xm": "Mechamato."
+},
+{
+"k": "mye-144",
+"t": "MC",
+"d": "X",
+"en": "Which Malaysian film by Amanda Nell Eu won the Grand Prix of Cannes Critics' Week in 2023?",
+"ms": "Filem Malaysia arahan Amanda Nell Eu manakah memenangi Grand Prix Minggu Pengkritik Cannes 2023?",
+"o": [
+[
+"Tiger Stripes",
+"Tiger Stripes"
+],
+[
+"Abang Adik",
+"Abang Adik"
+],
+[
+"Mentega Terbang",
+"Mentega Terbang"
+],
+[
+"Rain Town",
+"Rain Town"
+]
+],
+"a": 0,
+"xe": "Tiger Stripes.",
+"xm": "Tiger Stripes."
+},
+{
+"k": "mye-145",
+"t": "MC",
+"d": "X",
+"en": "Which Malaysian novel by Tan Twan Eng was adapted into a 2019 film?",
+"ms": "Novel Malaysia karya Tan Twan Eng manakah diadaptasi menjadi filem 2019?",
+"o": [
+[
+"The Garden of Evening Mists",
+"The Garden of Evening Mists"
+],
+[
+"The Gift of Rain",
+"The Gift of Rain"
+],
+[
+"The House of Doors",
+"The House of Doors"
+],
+[
+"Kampung Boy",
+"Kampung Boy"
+]
+],
+"a": 0,
+"xe": "Directed by Tom Lin.",
+"xm": "Diarahkan oleh Tom Lin."
+},
+{
+"k": "mye-146",
+"t": "MC",
+"d": "X",
+"en": "In which year did Michelle Yeoh win Miss Malaysia?",
+"ms": "Pada tahun berapakah Michelle Yeoh memenangi Ratu Malaysia?",
+"o": [
+[
+"1990",
+"1990"
+],
+[
+"1987",
+"1987"
+],
+[
+"1983",
+"1983"
+],
+[
+"1979",
+"1979"
+]
+],
+"a": 2,
+"xe": "1983.",
+"xm": "1983."
+},
+{
+"k": "mye-147",
+"t": "MC",
+"d": "X",
+"en": "In which year did Malaysia's first TV channel (now TV1) start broadcasting?",
+"ms": "Pada tahun berapakah saluran TV pertama Malaysia (kini TV1) mula bersiaran?",
+"o": [
+[
+"1957",
+"1957"
+],
+[
+"1969",
+"1969"
+],
+[
+"1974",
+"1974"
+],
+[
+"1963",
+"1963"
+]
+],
+"a": 3,
+"xe": "28 December 1963.",
+"xm": "28 Disember 1963."
+},
+{
+"k": "mye-148",
+"t": "MC",
+"d": "X",
+"en": "In which year did TV2 begin broadcasting?",
+"ms": "Pada tahun berapakah TV2 mula bersiaran?",
+"o": [
+[
+"1969",
+"1969"
+],
+[
+"1963",
+"1963"
+],
+[
+"1984",
+"1984"
+],
+[
+"1978",
+"1978"
+]
+],
+"a": 0,
+"xe": "1969.",
+"xm": "1969."
+},
+{
+"k": "mye-149",
+"t": "MC",
+"d": "X",
+"en": "In which year was ntv7 launched?",
+"ms": "Pada tahun berapakah ntv7 dilancarkan?",
+"o": [
+[
+"1984",
+"1984"
+],
+[
+"2004",
+"2004"
+],
+[
+"1994",
+"1994"
+],
+[
+"1998",
+"1998"
+]
+],
+"a": 3,
+"xe": "1998.",
+"xm": "1998."
+},
+{
+"k": "mye-150",
+"t": "MC",
+"d": "X",
+"en": "In which year did Anugerah Industri Muzik (AIM) begin?",
+"ms": "Pada tahun berapakah Anugerah Industri Muzik (AIM) bermula?",
+"o": [
+[
+"1994",
+"1994"
+],
+[
+"1986",
+"1986"
+],
+[
+"2000",
+"2000"
+],
+[
+"1980",
+"1980"
+]
+],
+"a": 0,
+"xe": "1994.",
+"xm": "1994."
+},
+{
+"k": "mye-151",
+"t": "MC",
+"d": "X",
+"en": "In which year was Finas, the national film body, set up?",
+"ms": "Pada tahun berapakah Finas ditubuhkan?",
+"o": [
+[
+"1995",
+"1995"
+],
+[
+"1981",
+"1981"
+],
+[
+"1957",
+"1957"
+],
+[
+"1970",
+"1970"
+]
+],
+"a": 1,
+"xe": "1981.",
+"xm": "1981."
+},
+{
+"k": "mye-152",
+"t": "MC",
+"d": "X",
+"en": "Which Singapore studio was the rival of Shaw Brothers' Malay Film Productions in the 1950s?",
+"ms": "Studio Singapura manakah saingan Malay Film Productions milik Shaw Brothers pada 1950-an?",
+"o": [
+[
+"Golden Harvest",
+"Golden Harvest"
+],
+[
+"Finas",
+"Finas"
+],
+[
+"Cathay-Keris",
+"Cathay-Keris"
+],
+[
+"Merdeka Studio",
+"Merdeka Studio"
+]
+],
+"a": 2,
+"xe": "Cathay-Keris.",
+"xm": "Cathay-Keris."
+},
+{
+"k": "mye-153",
+"t": "MC",
+"d": "X",
+"en": "In which 2024 musical film did Michelle Yeoh play Madame Morrible?",
+"ms": "Dalam filem muzikal 2024 manakah Michelle Yeoh memegang watak Madame Morrible?",
+"o": [
+[
+"The Little Mermaid",
+"The Little Mermaid"
+],
+[
+"Matilda",
+"Matilda"
+],
+[
+"Wicked",
+"Wicked"
+],
+[
+"Mulan",
+"Mulan"
+]
+],
+"a": 2,
+"xe": "Wicked.",
+"xm": "Wicked."
+},
+{
+"k": "mye-154",
+"t": "MC",
+"d": "X",
+"en": "In which Star Trek series did Michelle Yeoh play Philippa Georgiou?",
+"ms": "Dalam siri Star Trek manakah Michelle Yeoh memegang watak Philippa Georgiou?",
+"o": [
+[
+"Strange New Worlds",
+"Strange New Worlds"
+],
+[
+"Star Trek: Voyager",
+"Star Trek: Voyager"
+],
+[
+"Star Trek: Discovery",
+"Star Trek: Discovery"
+],
+[
+"Star Trek: Picard",
+"Star Trek: Picard"
+]
+],
+"a": 2,
+"xe": "Discovery.",
+"xm": "Discovery."
+},
+{
+"k": "mye-155",
+"t": "MC",
+"d": "X",
+"en": "Which Malaysian band from the 1980s was led by vocalist Amy?",
+"ms": "Kumpulan Malaysia 1980-an manakah dipimpin vokalis Amy?",
+"o": [
+[
+"Search",
+"Search"
+],
+[
+"Wings",
+"Wings"
+],
+[
+"Lefthanded",
+"Lefthanded"
+],
+[
+"XPDC",
+"XPDC"
+]
+],
+"a": 0,
+"xe": "Search.",
+"xm": "Search."
+},
+{
+"k": "mye-156",
+"t": "MC",
+"d": "X",
+"en": "Which Yasmin Ahmad film is about a schoolboy who falls for a Chinese girl selling pirated VCDs?",
+"ms": "Filem Yasmin Ahmad manakah tentang pelajar yang jatuh cinta dengan gadis Cina penjual VCD cetak rompak?",
+"o": [
+[
+"Gubra",
+"Gubra"
+],
+[
+"Mukhsin",
+"Mukhsin"
+],
+[
+"Talentime",
+"Talentime"
+],
+[
+"Sepet",
+"Sepet"
+]
+],
+"a": 3,
+"xe": "Sepet.",
+"xm": "Sepet."
+},
+{
+"k": "mye-157",
+"t": "MC",
+"d": "X",
+"en": "In which year did Yasmin Ahmad pass away?",
+"ms": "Pada tahun berapakah Yasmin Ahmad meninggal dunia?",
+"o": [
+[
+"2015",
+"2015"
+],
+[
+"2009",
+"2009"
+],
+[
+"2005",
+"2005"
+],
+[
+"2012",
+"2012"
+]
+],
+"a": 1,
+"xe": "July 2009.",
+"xm": "Julai 2009."
+},
+{
+"k": "mye-158",
+"t": "MC",
+"d": "X",
+"en": "What was P. Ramlee's honorific title, awarded posthumously in 1990?",
+"ms": "Apakah gelaran yang dianugerahkan kepada P. Ramlee secara anumerta pada 1990?",
+"o": [
+[
+"Dato' Seri",
+"Dato' Seri"
+],
+[
+"Tan Sri",
+"Tan Sri"
+],
+[
+"Tun",
+"Tun"
+],
+[
+"Datuk",
+"Datuk"
+]
+],
+"a": 1,
+"xe": "Tan Sri.",
+"xm": "Tan Sri."
+},
+{
+"k": "mye-159",
+"t": "TF",
+"d": "X",
+"en": "Saloma was born in Singapore.",
+"ms": "Saloma dilahirkan di Singapura.",
+"a": true,
+"xe": "Born in 1935 in Singapore.",
+"xm": "Dilahirkan pada 1935 di Singapura."
+},
+{
+"k": "mye-160",
+"t": "TF",
+"d": "X",
+"en": "P. Ramlee directed 'Ibu Mertuaku'.",
+"ms": "P. Ramlee mengarah 'Ibu Mertuaku'.",
+"a": true,
+"xe": "He directed and starred in it.",
+"xm": "Beliau mengarah dan membintanginya."
+},
+{
+"k": "mye-161",
+"t": "TF",
+"d": "X",
+"en": "'The Journey' (2014) is mainly in Mandarin and Cantonese.",
+"ms": "'The Journey' (2014) kebanyakannya dalam bahasa Mandarin dan Kantonis.",
+"a": true,
+"xe": "It was a big Chinese New Year hit.",
+"xm": "Ia filem Tahun Baru Cina yang popular."
+},
+{
+"k": "mye-162",
+"t": "TF",
+"d": "X",
+"en": "The animated series 'Kampung Boy' was based on Lat's work.",
+"ms": "Siri animasi 'Kampung Boy' berdasarkan karya Lat.",
+"a": true,
+"xe": "It aired from 1997.",
+"xm": "Ia bersiaran dari 1997."
+},
+{
+"k": "mye-163",
+"t": "TF",
+"d": "X",
+"en": "Henry Golding was a TV travel presenter before acting.",
+"ms": "Henry Golding pernah menjadi pengacara rancangan pengembaraan sebelum berlakon.",
+"a": true,
+"xe": "He presented the BBC's The Travel Show.",
+"xm": "Beliau pengacara The Travel Show BBC."
+},
+{
+"k": "mye-164",
+"t": "TX",
+"d": "X",
+"en": "What was the name of P. Ramlee's first directed film, about a trishaw rider?",
+"ms": "Apakah nama filem pertama arahan P. Ramlee, tentang penarik beca?",
+"a": "Penarik Beca",
+"am": [
+"Penarik Beca"
+],
+"xe": "Penarik Beca (1955).",
+"xm": "Penarik Beca (1955)."
+},
+{
+"k": "mye-165",
+"t": "NUM",
+"d": "X",
+"en": "In what year was Siti Nurhaliza born?",
+"ms": "Pada tahun berapakah Siti Nurhaliza dilahirkan?",
+"a": 1979,
+"xe": "11 January 1979.",
+"xm": "11 Januari 1979."
+},
+{
+"k": "mye-166",
+"t": "NUM",
+"d": "X",
+"en": "In what year was Les' Copaque founded?",
+"ms": "Pada tahun berapakah Les' Copaque diasaskan?",
+"a": 2005,
+"xe": "2005.",
+"xm": "2005."
+},
+{
+"k": "mye-167",
+"t": "MC",
+"d": "E",
+"en": "Which Upin & Ipin character is the shopkeeper?",
+"ms": "Watak Upin & Ipin manakah pemilik kedai runcit?",
+"o": [
+[
+"Tok Dalang",
+"Tok Dalang"
+],
+[
+"Ah Tong",
+"Ah Tong"
+],
+[
+"Jarjit",
+"Jarjit"
+],
+[
+"Uncle Muthu",
+"Uncle Muthu"
+]
+],
+"a": 3,
+"xe": "Uncle Muthu runs the stall.",
+"xm": "Uncle Muthu mengusahakan gerai."
+},
+{
+"k": "mye-168",
+"t": "MC",
+"d": "E",
+"en": "Which Upin & Ipin character is the village elder who keeps a rooster?",
+"ms": "Watak Upin & Ipin manakah orang tua kampung yang memelihara ayam jantan?",
+"o": [
+[
+"Uncle Muthu",
+"Uncle Muthu"
+],
+[
+"Opah",
+"Opah"
+],
+[
+"Mail",
+"Mail"
+],
+[
+"Tok Dalang",
+"Tok Dalang"
+]
+],
+"a": 3,
+"xe": "Tok Dalang.",
+"xm": "Tok Dalang."
+},
+{
+"k": "mye-169",
+"t": "MC",
+"d": "E",
+"en": "Which girl in BoBoiBoy's team wears a pink headscarf and can control gravity?",
+"ms": "Gadis manakah dalam pasukan BoBoiBoy memakai tudung merah jambu dan boleh mengawal graviti?",
+"o": [
+[
+"Mei Mei",
+"Mei Mei"
+],
+[
+"Susanti",
+"Susanti"
+],
+[
+"Yaya",
+"Yaya"
+],
+[
+"Ying",
+"Ying"
+]
+],
+"a": 2,
+"xe": "Yaya.",
+"xm": "Yaya."
+},
+{
+"k": "mye-170",
+"t": "MC",
+"d": "E",
+"en": "Which girl in BoBoiBoy's team has super speed?",
+"ms": "Gadis manakah dalam pasukan BoBoiBoy mempunyai kelajuan super?",
+"o": [
+[
+"Yaya",
+"Yaya"
+],
+[
+"Mei Mei",
+"Mei Mei"
+],
+[
+"Ros",
+"Ros"
+],
+[
+"Ying",
+"Ying"
+]
+],
+"a": 3,
+"xe": "Ying controls time and speed.",
+"xm": "Ying mengawal masa dan kelajuan."
+},
+{
+"k": "mye-171",
+"t": "MC",
+"d": "E",
+"en": "Which Malaysian cartoonist drew 'Kampung Boy'?",
+"ms": "Kartunis Malaysia manakah melukis 'Kampung Boy'?",
+"o": [
+[
+"Nizam Razak",
+"Nizam Razak"
+],
+[
+"Lat",
+"Lat"
+],
+[
+"Rejabhad",
+"Rejabhad"
+],
+[
+"Ujang",
+"Ujang"
+]
+],
+"a": 1,
+"xe": "Lat (Mohammad Nor Khalid).",
+"xm": "Lat (Mohammad Nor Khalid)."
+},
+{
+"k": "mye-172",
+"t": "MC",
+"d": "E",
+"en": "Upin & Ipin was made in which country?",
+"ms": "Upin & Ipin dihasilkan di negara mana?",
+"o": [
+[
+"Singapore",
+"Singapura"
+],
+[
+"Malaysia",
+"Malaysia"
+],
+[
+"Indonesia",
+"Indonesia"
+],
+[
+"Japan",
+"Jepun"
+]
+],
+"a": 1,
+"xe": "Made in Malaysia.",
+"xm": "Dihasilkan di Malaysia."
+},
+{
+"k": "mye-173",
+"t": "MC",
+"d": "E",
+"en": "What colour is BoBoiBoy's signature cap?",
+"ms": "Apakah warna topi ikonik BoBoiBoy?",
+"o": [
+[
+"Purple",
+"Ungu"
+],
+[
+"Orange and black",
+"Oren dan hitam"
+],
+[
+"Blue and white",
+"Biru dan putih"
+],
+[
+"Green",
+"Hijau"
+]
+],
+"a": 1,
+"xe": "His dinosaur cap is orange and black.",
+"xm": "Topi dinosaurnya oren dan hitam."
+},
+{
+"k": "mye-174",
+"t": "TF",
+"d": "E",
+"en": "Upin and Ipin live with their grandmother and older sister.",
+"ms": "Upin dan Ipin tinggal bersama nenek dan kakak mereka.",
+"a": true,
+"xe": "Opah and Kak Ros.",
+"xm": "Opah dan Kak Ros."
+},
+{
+"k": "mye-175",
+"t": "TF",
+"d": "E",
+"en": "P. Ramlee is still alive today.",
+"ms": "P. Ramlee masih hidup hari ini.",
+"a": false,
+"xe": "He died in 1973.",
+"xm": "Beliau meninggal dunia pada 1973."
+},
+{
+"k": "mye-176",
+"t": "TF",
+"d": "E",
+"en": "Michelle Yeoh has won an Oscar.",
+"ms": "Michelle Yeoh pernah memenangi Oscar.",
+"a": true,
+"xe": "Best Actress, 2023.",
+"xm": "Pelakon Wanita Terbaik, 2023."
+},
+{
+"k": "mye-177",
+"t": "TF",
+"d": "E",
+"en": "BoBoiBoy can split into several elemental forms.",
+"ms": "BoBoiBoy boleh berpecah kepada beberapa bentuk elemen.",
+"a": true,
+"xe": "Like Lightning, Wind and Earth.",
+"xm": "Seperti Halilintar, Taufan dan Gempa."
+},
+{
+"k": "mye-178",
+"t": "MC",
+"d": "N",
+"en": "Which Upin & Ipin character is Ehsan's cousin?",
+"ms": "Watak Upin & Ipin manakah sepupu Ehsan?",
+"o": [
+[
+"Dzul",
+"Dzul"
+],
+[
+"Fizi",
+"Fizi"
+],
+[
+"Mail",
+"Mail"
+],
+[
+"Jarjit",
+"Jarjit"
+]
+],
+"a": 1,
+"xe": "Fizi.",
+"xm": "Fizi."
+},
+{
+"k": "mye-179",
+"t": "MC",
+"d": "N",
+"en": "Which BoBoiBoy character is an alien boy who uses shadow powers?",
+"ms": "Watak BoBoiBoy manakah budak makhluk asing yang menggunakan kuasa bayang?",
+"o": [
+[
+"Gopal",
+"Gopal"
+],
+[
+"Adu Du",
+"Adu Du"
+],
+[
+"Probe",
+"Probe"
+],
+[
+"Fang",
+"Fang"
+]
+],
+"a": 3,
+"xe": "Fang.",
+"xm": "Fang."
+},
+{
+"k": "mye-180",
+"t": "MC",
+"d": "N",
+"en": "Which TV channel launched Upin & Ipin in 2007?",
+"ms": "Saluran TV manakah melancarkan Upin & Ipin pada 2007?",
+"o": [
+[
+"Astro Ceria",
+"Astro Ceria"
+],
+[
+"8TV",
+"8TV"
+],
+[
+"TV9",
+"TV9"
+],
+[
+"TV1",
+"TV1"
+]
+],
+"a": 2,
+"xe": "It premiered on TV9.",
+"xm": "Ia ditayangkan di TV9."
+},
+{
+"k": "mye-181",
+"t": "MC",
+"d": "H",
+"en": "Which P. Ramlee comedy is about three brothers named Abdul?",
+"ms": "Komedi P. Ramlee manakah tentang tiga beradik bernama Abdul?",
+"o": [
+[
+"Tiga Abdul",
+"Tiga Abdul"
+],
+[
+"Madu Tiga",
+"Madu Tiga"
+],
+[
+"Labu dan Labi",
+"Labu dan Labi"
+],
+[
+"Do Re Mi",
+"Do Re Mi"
+]
+],
+"a": 0,
+"xe": "Tiga Abdul (1964).",
+"xm": "Tiga Abdul (1964)."
+},
+{
+"k": "mye-182",
+"t": "MC",
+"d": "H",
+"en": "Which P. Ramlee film is about a master and his servant, Labu and Labi?",
+"ms": "Filem P. Ramlee manakah tentang tuan dan orang suruhan, Labu dan Labi?",
+"o": [
+[
+"Labu dan Labi",
+"Labu dan Labi"
+],
+[
+"Tiga Abdul",
+"Tiga Abdul"
+],
+[
+"Ahmad Albab",
+"Ahmad Albab"
+],
+[
+"Sarjan Hassan",
+"Sarjan Hassan"
+]
+],
+"a": 0,
+"xe": "Labu dan Labi (1962).",
+"xm": "Labu dan Labi (1962)."
+},
+{
+"k": "mye-183",
+"t": "MC",
+"d": "H",
+"en": "Which P. Ramlee film is a war drama about a soldier against the Japanese occupation?",
+"ms": "Filem P. Ramlee manakah drama perang tentang askar menentang Jepun?",
+"o": [
+[
+"Antara Dua Darjat",
+"Antara Dua Darjat"
+],
+[
+"Sarjan Hassan",
+"Sarjan Hassan"
+],
+[
+"Hang Tuah",
+"Hang Tuah"
+],
+[
+"Semerah Padi",
+"Semerah Padi"
+]
+],
+"a": 1,
+"xe": "Sarjan Hassan (1958).",
+"xm": "Sarjan Hassan (1958)."
+},
+{
+"k": "mye-184",
+"t": "MC",
+"d": "H",
+"en": "Which P. Ramlee song begins 'Getaran jiwa melanda hatiku'?",
+"ms": "Lagu P. Ramlee manakah bermula 'Getaran jiwa melanda hatiku'?",
+"o": [
+[
+"Bunyi Gitar",
+"Bunyi Gitar"
+],
+[
+"Getaran Jiwa",
+"Getaran Jiwa"
+],
+[
+"Engkau Laksana Bulan",
+"Engkau Laksana Bulan"
+],
+[
+"Azizah",
+"Azizah"
+]
+],
+"a": 1,
+"xe": "'Getaran Jiwa'.",
+"xm": "'Getaran Jiwa'."
+},
+{
+"k": "mye-185",
+"t": "MC",
+"d": "H",
+"en": "Which channel was launched by Media Prima in 2004 with a youth focus?",
+"ms": "Saluran manakah dilancarkan Media Prima pada 2004 untuk golongan muda?",
+"o": [
+[
+"8TV",
+"8TV"
+],
+[
+"TV9",
+"TV9"
+],
+[
+"ntv7",
+"ntv7"
+],
+[
+"TV3",
+"TV3"
+]
+],
+"a": 0,
+"xe": "8TV.",
+"xm": "8TV."
+},
+{
+"k": "mye-186",
+"t": "MC",
+"d": "H",
+"en": "Which Malaysian 2022 film about a Pahang warrior became a record-breaking box-office hit?",
+"ms": "Filem Malaysia 2022 manakah tentang pahlawan Pahang menjadi filem pecah rekod?",
+"o": [
+[
+"Mat Kilau",
+"Mat Kilau"
+],
+[
+"Paskal",
+"Paskal"
+],
+[
+"Polis Evo 3",
+"Polis Evo 3"
+],
+[
+"Air Force",
+"Air Force"
+]
+],
+"a": 0,
+"xe": "Mat Kilau earned about RM97 million.",
+"xm": "Mat Kilau mengutip kira-kira RM97 juta."
+},
+{
+"k": "mye-187",
+"t": "MC",
+"d": "H",
+"en": "Which 2009 Yasmin Ahmad film is about a school talent contest?",
+"ms": "Filem Yasmin Ahmad 2009 manakah tentang pertandingan bakat sekolah?",
+"o": [
+[
+"Gubra",
+"Gubra"
+],
+[
+"Mukhsin",
+"Mukhsin"
+],
+[
+"Talentime",
+"Talentime"
+],
+[
+"Sepet",
+"Sepet"
+]
+],
+"a": 2,
+"xe": "Talentime.",
+"xm": "Talentime."
+},
+{
+"k": "mye-188",
+"t": "MC",
+"d": "H",
+"en": "Which Malaysian sitcom features characters speaking in the northern Kedah-Penang dialect?",
+"ms": "Sitkom Malaysia manakah menampilkan watak bertutur loghat utara?",
+"o": [
+[
+"Opah",
+"Opah"
+],
+[
+"Pi Mai Pi Mai Tang Tu",
+"Pi Mai Pi Mai Tang Tu"
+],
+[
+"Spanar Jaya",
+"Spanar Jaya"
+],
+[
+"Senario",
+"Senario"
+]
+],
+"a": 1,
+"xe": "Pi Mai Pi Mai Tang Tu.",
+"xm": "Pi Mai Pi Mai Tang Tu."
+},
+{
+"k": "mye-189",
+"t": "MC",
+"d": "H",
+"en": "Which comedy group had a TV show and films from the late 1990s?",
+"ms": "Kumpulan komedi manakah mempunyai rancangan TV dan filem sejak akhir 1990-an?",
+"o": [
+[
+"Raja Lawak",
+"Raja Lawak"
+],
+[
+"Senario",
+"Senario"
+],
+[
+"Too Phat",
+"Too Phat"
+],
+[
+"Search",
+"Search"
+]
+],
+"a": 1,
+"xe": "Senario.",
+"xm": "Senario."
+},
+{
+"k": "mye-190",
+"t": "TF",
+"d": "H",
+"en": "James Wan co-created the 'Saw' horror franchise.",
+"ms": "James Wan mencipta bersama francais seram 'Saw'.",
+"a": true,
+"xe": "With Leigh Whannell.",
+"xm": "Bersama Leigh Whannell."
+},
+{
+"k": "mye-191",
+"t": "TF",
+"d": "H",
+"en": "Lat's real name is Mohammad Nor Khalid.",
+"ms": "Nama sebenar Lat ialah Mohammad Nor Khalid.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "mye-192",
+"t": "MC",
+"d": "X",
+"en": "Which BoBoiBoy film released in 2019 broke Malaysian animation box-office records?",
+"ms": "Filem BoBoiBoy manakah yang ditayangkan pada 2019 memecah rekod kutipan animasi Malaysia?",
+"o": [
+[
+"Mechamato Movie",
+"Mechamato Movie"
+],
+[
+"Ejen Ali The Movie",
+"Ejen Ali The Movie"
+],
+[
+"BoBoiBoy Movie 2",
+"BoBoiBoy Movie 2"
+],
+[
+"BoBoiBoy: The Movie",
+"BoBoiBoy: The Movie"
+]
+],
+"a": 2,
+"xe": "BoBoiBoy Movie 2.",
+"xm": "BoBoiBoy Movie 2."
+},
+{
+"k": "mye-193",
+"t": "MC",
+"d": "X",
+"en": "Which 2023 Malaysian film won Wu Kang-ren the Golden Horse Award for Best Actor?",
+"ms": "Filem Malaysia 2023 manakah memenangi Anugerah Golden Horse Pelakon Terbaik untuk Wu Kang-ren?",
+"o": [
+[
+"Abang Adik",
+"Abang Adik"
+],
+[
+"Tiger Stripes",
+"Tiger Stripes"
+],
+[
+"The Journey",
+"The Journey"
+],
+[
+"Ola Bola",
+"Ola Bola"
+]
+],
+"a": 0,
+"xe": "Abang Adik.",
+"xm": "Abang Adik."
+},
+{
+"k": "mye-194",
+"t": "MC",
+"d": "X",
+"en": "In which year did P. Ramlee star in 'Hang Tuah', the first Malay colour film?",
+"ms": "Pada tahun berapakah P. Ramlee membintangi 'Hang Tuah', filem warna Melayu pertama?",
+"o": [
+[
+"1966",
+"1966"
+],
+[
+"1956",
+"1956"
+],
+[
+"1950",
+"1950"
+],
+[
+"1962",
+"1962"
+]
+],
+"a": 1,
+"xe": "1956.",
+"xm": "1956."
+},
+{
+"k": "mye-195",
+"t": "MC",
+"d": "X",
+"en": "Who directed the 1956 film 'Hang Tuah' starring P. Ramlee?",
+"ms": "Siapakah pengarah filem 'Hang Tuah' 1956 lakonan P. Ramlee?",
+"o": [
+[
+"L. Krishnan",
+"L. Krishnan"
+],
+[
+"Hussain Haniff",
+"Hussain Haniff"
+],
+[
+"Phani Majumdar",
+"Phani Majumdar"
+],
+[
+"P. Ramlee",
+"P. Ramlee"
+]
+],
+"a": 2,
+"xe": "Indian director Phani Majumdar.",
+"xm": "Pengarah India Phani Majumdar."
+},
+{
+"k": "mye-196",
+"t": "MC",
+"d": "X",
+"en": "Which Akademi Fantasia season did Stacy win?",
+"ms": "Musim Akademi Fantasia manakah dimenangi Stacy?",
+"o": [
+[
+"AF1 (2003)",
+"AF1 (2003)"
+],
+[
+"AF8 (2010)",
+"AF8 (2010)"
+],
+[
+"AF6 (2008)",
+"AF6 (2008)"
+],
+[
+"AF3 (2005)",
+"AF3 (2005)"
+]
+],
+"a": 2,
+"xe": "Stacy won AF6.",
+"xm": "Stacy memenangi AF6."
+},
+{
+"k": "mye-197",
+"t": "MC",
+"d": "X",
+"en": "In which year did Siti Nurhaliza marry Datuk Khalid Mohamad Jiwa?",
+"ms": "Pada tahun berapakah Siti Nurhaliza berkahwin dengan Datuk Khalid Mohamad Jiwa?",
+"o": [
+[
+"2010",
+"2010"
+],
+[
+"2014",
+"2014"
+],
+[
+"2006",
+"2006"
+],
+[
+"2001",
+"2001"
+]
+],
+"a": 2,
+"xe": "August 2006.",
+"xm": "Ogos 2006."
+},
+{
+"k": "mye-198",
+"t": "MC",
+"d": "X",
+"en": "In which year was BoBoiBoy: The Movie released?",
+"ms": "Pada tahun berapakah BoBoiBoy: The Movie ditayangkan?",
+"o": [
+[
+"2012",
+"2012"
+],
+[
+"2019",
+"2019"
+],
+[
+"2021",
+"2021"
+],
+[
+"2016",
+"2016"
+]
+],
+"a": 3,
+"xe": "2016.",
+"xm": "2016."
+},
+{
+"k": "mye-199",
+"t": "MC",
+"d": "X",
+"en": "In which year was Ejen Ali: The Movie released?",
+"ms": "Pada tahun berapakah Ejen Ali: The Movie ditayangkan?",
+"o": [
+[
+"2014",
+"2014"
+],
+[
+"2019",
+"2019"
+],
+[
+"2016",
+"2016"
+],
+[
+"2022",
+"2022"
+]
+],
+"a": 1,
+"xe": "November 2019.",
+"xm": "November 2019."
+},
+{
+"k": "mye-200",
+"t": "TF",
+"d": "X",
+"en": "Saloma's real name was Salmah Ismail.",
+"ms": "Nama sebenar Saloma ialah Salmah Ismail.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "mye-201",
+"t": "TF",
+"d": "X",
+"en": "Tiara Jacquelina also produced 'Puteri Gunung Ledang'.",
+"ms": "Tiara Jacquelina juga menerbitkan 'Puteri Gunung Ledang'.",
+"a": true,
+"xe": "Through her company Enfiniti.",
+"xm": "Melalui syarikatnya Enfiniti."
+},
+{
+"k": "mye-202",
+"t": "MC",
+"d": "X",
+"en": "Which Yasmin Ahmad film is about 10-year-old Orked's first love in a village?",
+"ms": "Filem Yasmin Ahmad manakah tentang cinta pertama Orked yang berusia 10 tahun di kampung?",
+"o": [
+[
+"Sepet",
+"Sepet"
+],
+[
+"Gubra",
+"Gubra"
+],
+[
+"Talentime",
+"Talentime"
+],
+[
+"Mukhsin",
+"Mukhsin"
+]
+],
+"a": 3,
+"xe": "Mukhsin (2006).",
+"xm": "Mukhsin (2006)."
 }
 ]
 }
