@@ -938,6 +938,3851 @@
 "a": 101,
 "xe": "101 Dalmatians.",
 "xm": "101 Dalmatians."
+},
+{
+"k": "me-043",
+"t": "MC",
+"d": "E",
+"en": "What is the name of the snowman's sister-princess who has ice powers in 'Frozen'?",
+"ms": "Siapakah puteri yang mempunyai kuasa ais dalam 'Frozen'?",
+"o": [
+[
+"Anna",
+"Anna"
+],
+[
+"Moana",
+"Moana"
+],
+[
+"Rapunzel",
+"Rapunzel"
+],
+[
+"Elsa",
+"Elsa"
+]
+],
+"a": 3,
+"xe": "Elsa.",
+"xm": "Elsa."
+},
+{
+"k": "me-044",
+"t": "MC",
+"d": "E",
+"en": "What is the name of the lion cub hero of 'The Lion King'?",
+"ms": "Siapakah nama anak singa dalam 'The Lion King'?",
+"o": [
+[
+"Simba",
+"Simba"
+],
+[
+"Nala",
+"Nala"
+],
+[
+"Scar",
+"Scar"
+],
+[
+"Timon",
+"Timon"
+]
+],
+"a": 0,
+"xe": "Simba.",
+"xm": "Simba."
+},
+{
+"k": "me-045",
+"t": "MC",
+"d": "E",
+"en": "What kind of animal is Dumbo?",
+"ms": "Apakah jenis haiwan Dumbo?",
+"o": [
+[
+"Elephant",
+"Gajah"
+],
+[
+"Mouse",
+"Tikus"
+],
+[
+"Dog",
+"Anjing"
+],
+[
+"Horse",
+"Kuda"
+]
+],
+"a": 0,
+"xe": "A flying elephant.",
+"xm": "Gajah yang boleh terbang."
+},
+{
+"k": "me-046",
+"t": "MC",
+"d": "E",
+"en": "Which superhero is known as the 'Man of Steel'?",
+"ms": "Wira super manakah dikenali sebagai 'Man of Steel'?",
+"o": [
+[
+"Iron Man",
+"Iron Man"
+],
+[
+"Spider-Man",
+"Spider-Man"
+],
+[
+"Superman",
+"Superman"
+],
+[
+"Batman",
+"Batman"
+]
+],
+"a": 2,
+"xe": "Superman.",
+"xm": "Superman."
+},
+{
+"k": "me-047",
+"t": "MC",
+"d": "E",
+"en": "What colour is the Hulk?",
+"ms": "Apakah warna Hulk?",
+"o": [
+[
+"Purple",
+"Ungu"
+],
+[
+"Green",
+"Hijau"
+],
+[
+"Blue",
+"Biru"
+],
+[
+"Red",
+"Merah"
+]
+],
+"a": 1,
+"xe": "The Hulk is green.",
+"xm": "Hulk berwarna hijau."
+},
+{
+"k": "me-048",
+"t": "MC",
+"d": "E",
+"en": "Which hero wears a suit of armour and is called Tony Stark?",
+"ms": "Wira manakah memakai sut perisai dan bernama Tony Stark?",
+"o": [
+[
+"Captain America",
+"Captain America"
+],
+[
+"Thor",
+"Thor"
+],
+[
+"Black Panther",
+"Black Panther"
+],
+[
+"Iron Man",
+"Iron Man"
+]
+],
+"a": 3,
+"xe": "Iron Man.",
+"xm": "Iron Man."
+},
+{
+"k": "me-049",
+"t": "MC",
+"d": "E",
+"en": "What is the name of the space ranger toy in 'Toy Story'?",
+"ms": "Siapakah nama mainan angkasawan dalam 'Toy Story'?",
+"o": [
+[
+"Rex",
+"Rex"
+],
+[
+"Hamm",
+"Hamm"
+],
+[
+"Buzz Lightyear",
+"Buzz Lightyear"
+],
+[
+"Woody",
+"Woody"
+]
+],
+"a": 2,
+"xe": "Buzz Lightyear.",
+"xm": "Buzz Lightyear."
+},
+{
+"k": "me-050",
+"t": "MC",
+"d": "E",
+"en": "In 'Aladdin', what grants three wishes?",
+"ms": "Dalam 'Aladdin', apakah yang memberi tiga permintaan?",
+"o": [
+[
+"A fairy",
+"Pari-pari"
+],
+[
+"A dragon",
+"Naga"
+],
+[
+"A cat",
+"Kucing"
+],
+[
+"A genie",
+"Jin"
+]
+],
+"a": 3,
+"xe": "The Genie in the lamp.",
+"xm": "Jin dalam lampu."
+},
+{
+"k": "me-051",
+"t": "MC",
+"d": "E",
+"en": "What kind of animal is Mickey Mouse?",
+"ms": "Apakah jenis haiwan Mickey Mouse?",
+"o": [
+[
+"Mouse",
+"Tikus"
+],
+[
+"Duck",
+"Itik"
+],
+[
+"Dog",
+"Anjing"
+],
+[
+"Cat",
+"Kucing"
+]
+],
+"a": 0,
+"xe": "A mouse.",
+"xm": "Tikus."
+},
+{
+"k": "me-052",
+"t": "MC",
+"d": "E",
+"en": "What kind of animal is Donald?",
+"ms": "Apakah jenis haiwan Donald?",
+"o": [
+[
+"Mouse",
+"Tikus"
+],
+[
+"Dog",
+"Anjing"
+],
+[
+"Goose",
+"Angsa"
+],
+[
+"Duck",
+"Itik"
+]
+],
+"a": 3,
+"xe": "Donald Duck.",
+"xm": "Donald Duck."
+},
+{
+"k": "me-053",
+"t": "MC",
+"d": "E",
+"en": "Which princess lost a glass slipper at the ball?",
+"ms": "Puteri manakah kehilangan kasut kaca di majlis tari-menari?",
+"o": [
+[
+"Aurora",
+"Aurora"
+],
+[
+"Cinderella",
+"Cinderella"
+],
+[
+"Snow White",
+"Snow White"
+],
+[
+"Belle",
+"Belle"
+]
+],
+"a": 1,
+"xe": "Cinderella.",
+"xm": "Cinderella."
+},
+{
+"k": "me-054",
+"t": "MC",
+"d": "E",
+"en": "Which princess has very long magical hair?",
+"ms": "Puteri manakah mempunyai rambut ajaib yang sangat panjang?",
+"o": [
+[
+"Rapunzel",
+"Rapunzel"
+],
+[
+"Ariel",
+"Ariel"
+],
+[
+"Jasmine",
+"Jasmine"
+],
+[
+"Mulan",
+"Mulan"
+]
+],
+"a": 0,
+"xe": "Rapunzel in 'Tangled'.",
+"xm": "Rapunzel dalam 'Tangled'."
+},
+{
+"k": "me-055",
+"t": "MC",
+"d": "E",
+"en": "What is the name of the boy wizard in a famous film series?",
+"ms": "Apakah nama budak ahli sihir dalam siri filem terkenal?",
+"o": [
+[
+"Frodo Baggins",
+"Frodo Baggins"
+],
+[
+"Peter Pan",
+"Peter Pan"
+],
+[
+"Harry Potter",
+"Harry Potter"
+],
+[
+"Percy Jackson",
+"Percy Jackson"
+]
+],
+"a": 2,
+"xe": "Harry Potter.",
+"xm": "Harry Potter."
+},
+{
+"k": "me-056",
+"t": "MC",
+"d": "E",
+"en": "In 'Shrek', what kind of animal is Shrek's talkative friend?",
+"ms": "Dalam 'Shrek', apakah jenis haiwan kawan Shrek yang banyak cakap?",
+"o": [
+[
+"Cat",
+"Kucing"
+],
+[
+"Dragon",
+"Naga"
+],
+[
+"Donkey",
+"Keldai"
+],
+[
+"Horse",
+"Kuda"
+]
+],
+"a": 2,
+"xe": "Donkey.",
+"xm": "Keldai."
+},
+{
+"k": "me-057",
+"t": "MC",
+"d": "E",
+"en": "What is Spider-Man's main power, apart from strength?",
+"ms": "Apakah kuasa utama Spider-Man, selain kekuatan?",
+"o": [
+[
+"Breathing underwater",
+"Bernafas dalam air"
+],
+[
+"Climbing walls and shooting webs",
+"Memanjat dinding dan menembak sarang"
+],
+[
+"Flying",
+"Terbang"
+],
+[
+"Invisibility",
+"Halimunan"
+]
+],
+"a": 1,
+"xe": "Spider-like abilities.",
+"xm": "Kebolehan seperti labah-labah."
+},
+{
+"k": "me-058",
+"t": "MC",
+"d": "E",
+"en": "Which wooden puppet's nose grows when he lies?",
+"ms": "Patung kayu manakah hidungnya memanjang apabila menipu?",
+"o": [
+[
+"Peter Pan",
+"Peter Pan"
+],
+[
+"Geppetto",
+"Geppetto"
+],
+[
+"Pinocchio",
+"Pinocchio"
+],
+[
+"Woody",
+"Woody"
+]
+],
+"a": 2,
+"xe": "Pinocchio.",
+"xm": "Pinocchio."
+},
+{
+"k": "me-059",
+"t": "MC",
+"d": "E",
+"en": "In 'Toy Story', which dinosaur toy is nervous and green?",
+"ms": "Dalam 'Toy Story', mainan dinosaur manakah yang gugup dan hijau?",
+"o": [
+[
+"Bullseye",
+"Bullseye"
+],
+[
+"Rex",
+"Rex"
+],
+[
+"Hamm",
+"Hamm"
+],
+[
+"Slinky",
+"Slinky"
+]
+],
+"a": 1,
+"xe": "Rex.",
+"xm": "Rex."
+},
+{
+"k": "me-060",
+"t": "MC",
+"d": "E",
+"en": "What is the name of the yellow sponge who lives in a pineapple under the sea?",
+"ms": "Apakah nama span kuning yang tinggal dalam nanas di dasar laut?",
+"o": [
+[
+"Mr Krabs",
+"Mr Krabs"
+],
+[
+"SpongeBob SquarePants",
+"SpongeBob SquarePants"
+],
+[
+"Patrick Star",
+"Patrick Star"
+],
+[
+"Squidward",
+"Squidward"
+]
+],
+"a": 1,
+"xe": "SpongeBob.",
+"xm": "SpongeBob."
+},
+{
+"k": "me-061",
+"t": "MC",
+"d": "E",
+"en": "What colour is Patrick Star in 'SpongeBob'?",
+"ms": "Apakah warna Patrick Star dalam 'SpongeBob'?",
+"o": [
+[
+"Yellow",
+"Kuning"
+],
+[
+"Blue",
+"Biru"
+],
+[
+"Green",
+"Hijau"
+],
+[
+"Pink",
+"Merah jambu"
+]
+],
+"a": 3,
+"xe": "A pink starfish.",
+"xm": "Bintang laut merah jambu."
+},
+{
+"k": "me-062",
+"t": "MC",
+"d": "E",
+"en": "Which cartoon cat always chases Jerry the mouse?",
+"ms": "Kucing kartun manakah sentiasa mengejar Jerry si tikus?",
+"o": [
+[
+"Felix",
+"Felix"
+],
+[
+"Tom",
+"Tom"
+],
+[
+"Garfield",
+"Garfield"
+],
+[
+"Sylvester",
+"Sylvester"
+]
+],
+"a": 1,
+"xe": "Tom and Jerry.",
+"xm": "Tom and Jerry."
+},
+{
+"k": "me-063",
+"t": "MC",
+"d": "E",
+"en": "Which lasagne-loving orange cat hates Mondays?",
+"ms": "Kucing oren pencinta lasagna manakah benci hari Isnin?",
+"o": [
+[
+"Tom",
+"Tom"
+],
+[
+"Sylvester",
+"Sylvester"
+],
+[
+"Puss in Boots",
+"Puss in Boots"
+],
+[
+"Garfield",
+"Garfield"
+]
+],
+"a": 3,
+"xe": "Garfield.",
+"xm": "Garfield."
+},
+{
+"k": "me-064",
+"t": "MC",
+"d": "E",
+"en": "In 'The Lion King', what does 'Hakuna Matata' mean?",
+"ms": "Dalam 'The Lion King', apakah maksud 'Hakuna Matata'?",
+"o": [
+[
+"Hello friend",
+"Hai kawan"
+],
+[
+"Long live the king",
+"Daulat tuanku"
+],
+[
+"Let's eat",
+"Jom makan"
+],
+[
+"No worries",
+"Jangan risau"
+]
+],
+"a": 3,
+"xe": "Swahili for 'no worries'.",
+"xm": "Bahasa Swahili 'jangan risau'."
+},
+{
+"k": "me-065",
+"t": "MC",
+"d": "E",
+"en": "Which film has a robot who cleans up a deserted Earth?",
+"ms": "Filem manakah mengisahkan robot yang membersihkan Bumi yang ditinggalkan?",
+"o": [
+[
+"WALL-E",
+"WALL-E"
+],
+[
+"Big Hero 6",
+"Big Hero 6"
+],
+[
+"Robots",
+"Robots"
+],
+[
+"The Iron Giant",
+"The Iron Giant"
+]
+],
+"a": 0,
+"xe": "WALL-E (2008).",
+"xm": "WALL-E (2008)."
+},
+{
+"k": "me-066",
+"t": "MC",
+"d": "E",
+"en": "What is the name of the inflatable healthcare robot in 'Big Hero 6'?",
+"ms": "Apakah nama robot penjagaan kesihatan kembung dalam 'Big Hero 6'?",
+"o": [
+[
+"EVE",
+"EVE"
+],
+[
+"Bumblebee",
+"Bumblebee"
+],
+[
+"Baymax",
+"Baymax"
+],
+[
+"WALL-E",
+"WALL-E"
+]
+],
+"a": 2,
+"xe": "Baymax.",
+"xm": "Baymax."
+},
+{
+"k": "me-067",
+"t": "MC",
+"d": "E",
+"en": "Which famous villain in 'Star Wars' wears a black helmet and breathes loudly?",
+"ms": "Penjahat terkenal 'Star Wars' manakah memakai topi keledar hitam dan bernafas kuat?",
+"o": [
+[
+"Chewbacca",
+"Chewbacca"
+],
+[
+"Darth Vader",
+"Darth Vader"
+],
+[
+"Yoda",
+"Yoda"
+],
+[
+"Han Solo",
+"Han Solo"
+]
+],
+"a": 1,
+"xe": "Darth Vader.",
+"xm": "Darth Vader."
+},
+{
+"k": "me-068",
+"t": "MC",
+"d": "E",
+"en": "Which young girl falls down a rabbit hole into Wonderland?",
+"ms": "Gadis manakah jatuh ke lubang arnab ke Wonderland?",
+"o": [
+[
+"Wendy",
+"Wendy"
+],
+[
+"Belle",
+"Belle"
+],
+[
+"Alice",
+"Alice"
+],
+[
+"Dorothy",
+"Dorothy"
+]
+],
+"a": 2,
+"xe": "Alice in Wonderland.",
+"xm": "Alice in Wonderland."
+},
+{
+"k": "me-069",
+"t": "TF",
+"d": "E",
+"en": "Elsa has ice powers in 'Frozen'.",
+"ms": "Elsa mempunyai kuasa ais dalam 'Frozen'.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "me-070",
+"t": "TF",
+"d": "E",
+"en": "Batman has superpowers like flying.",
+"ms": "Batman mempunyai kuasa super seperti terbang.",
+"a": false,
+"xe": "Batman has no superpowers.",
+"xm": "Batman tiada kuasa super."
+},
+{
+"k": "me-071",
+"t": "TF",
+"d": "E",
+"en": "Woody is a cowboy in 'Toy Story'.",
+"ms": "Woody ialah koboi dalam 'Toy Story'.",
+"a": true,
+"xe": "Sheriff Woody.",
+"xm": "Sheriff Woody."
+},
+{
+"k": "me-072",
+"t": "TF",
+"d": "E",
+"en": "Nemo is a shark.",
+"ms": "Nemo ialah jerung.",
+"a": false,
+"xe": "Nemo is a clownfish.",
+"xm": "Nemo ialah ikan badut."
+},
+{
+"k": "me-073",
+"t": "TF",
+"d": "E",
+"en": "Shrek is an ogre.",
+"ms": "Shrek ialah raksasa ogre.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "me-074",
+"t": "TF",
+"d": "E",
+"en": "Captain America carries a round shield.",
+"ms": "Captain America membawa perisai bulat.",
+"a": true,
+"xe": "Red, white and blue.",
+"xm": "Merah, putih dan biru."
+},
+{
+"k": "me-075",
+"t": "TF",
+"d": "E",
+"en": "SpongeBob lives in a pineapple under the sea.",
+"ms": "SpongeBob tinggal dalam nanas di dasar laut.",
+"a": true,
+"xe": "In Bikini Bottom.",
+"xm": "Di Bikini Bottom."
+},
+{
+"k": "me-076",
+"t": "TF",
+"d": "E",
+"en": "Harry Potter has a scar shaped like a lightning bolt.",
+"ms": "Harry Potter mempunyai parut berbentuk kilat.",
+"a": true,
+"xe": "On his forehead.",
+"xm": "Di dahinya."
+},
+{
+"k": "me-077",
+"t": "TX",
+"d": "E",
+"en": "What is the name of Mickey Mouse's girlfriend?",
+"ms": "Siapakah nama teman wanita Mickey Mouse?",
+"a": "Minnie",
+"ae": [
+"Minnie Mouse"
+],
+"am": [
+"Minnie",
+"Minnie Mouse"
+],
+"xe": "Minnie Mouse.",
+"xm": "Minnie Mouse."
+},
+{
+"k": "me-078",
+"t": "TX",
+"d": "E",
+"en": "Which green ogre stars in a DreamWorks film series?",
+"ms": "Raksasa ogre hijau manakah membintangi siri filem DreamWorks?",
+"a": "Shrek",
+"am": [
+"Shrek"
+],
+"xe": "Shrek.",
+"xm": "Shrek."
+},
+{
+"k": "me-079",
+"t": "TX",
+"d": "E",
+"en": "What is the name of Batman's city?",
+"ms": "Apakah nama bandar Batman?",
+"a": "Gotham",
+"ae": [
+"Gotham City"
+],
+"am": [
+"Gotham",
+"Gotham City"
+],
+"xe": "Gotham City.",
+"xm": "Gotham City."
+},
+{
+"k": "me-080",
+"t": "TX",
+"d": "E",
+"en": "Which superhero is Clark Kent?",
+"ms": "Wira super manakah ialah Clark Kent?",
+"a": "Superman",
+"am": [
+"Superman"
+],
+"xe": "Superman.",
+"xm": "Superman."
+},
+{
+"k": "me-081",
+"t": "NUM",
+"d": "E",
+"en": "How many wishes does the Genie grant in 'Aladdin'?",
+"ms": "Berapakah permintaan diberi oleh Jin dalam 'Aladdin'?",
+"a": 3,
+"xe": "Three wishes.",
+"xm": "Tiga permintaan."
+},
+{
+"k": "me-082",
+"t": "NUM",
+"d": "E",
+"en": "How many Infinity Stones are there in the Marvel films?",
+"ms": "Berapakah Batu Infiniti dalam filem Marvel?",
+"a": 6,
+"xe": "Space, Mind, Reality, Power, Time and Soul.",
+"xm": "Ruang, Minda, Realiti, Kuasa, Masa dan Jiwa."
+},
+{
+"k": "me-083",
+"t": "MC",
+"d": "N",
+"en": "Which villain collects the Infinity Stones in 'Avengers: Infinity War'?",
+"ms": "Penjahat manakah mengumpul Batu Infiniti dalam 'Avengers: Infinity War'?",
+"o": [
+[
+"Red Skull",
+"Red Skull"
+],
+[
+"Thanos",
+"Thanos"
+],
+[
+"Loki",
+"Loki"
+],
+[
+"Ultron",
+"Ultron"
+]
+],
+"a": 1,
+"xe": "Thanos.",
+"xm": "Thanos."
+},
+{
+"k": "me-084",
+"t": "MC",
+"d": "N",
+"en": "What is the name of Thor's mischievous brother?",
+"ms": "Siapakah nama adik Thor yang nakal?",
+"o": [
+[
+"Loki",
+"Loki"
+],
+[
+"Odin",
+"Odin"
+],
+[
+"Heimdall",
+"Heimdall"
+],
+[
+"Hela",
+"Hela"
+]
+],
+"a": 0,
+"xe": "Loki.",
+"xm": "Loki."
+},
+{
+"k": "me-085",
+"t": "MC",
+"d": "N",
+"en": "What is Wakanda's hero called?",
+"ms": "Apakah gelaran wira Wakanda?",
+"o": [
+[
+"Black Panther",
+"Black Panther"
+],
+[
+"Black Widow",
+"Black Widow"
+],
+[
+"Falcon",
+"Falcon"
+],
+[
+"War Machine",
+"War Machine"
+]
+],
+"a": 0,
+"xe": "Black Panther.",
+"xm": "Black Panther."
+},
+{
+"k": "me-086",
+"t": "MC",
+"d": "N",
+"en": "Which wizarding sport is played on broomsticks?",
+"ms": "Sukan ahli sihir manakah dimainkan atas penyapu?",
+"o": [
+[
+"Gobstones",
+"Gobstones"
+],
+[
+"Pod racing",
+"Pod racing"
+],
+[
+"Quidditch",
+"Quidditch"
+],
+[
+"Wizard chess",
+"Wizard chess"
+]
+],
+"a": 2,
+"xe": "Quidditch.",
+"xm": "Quidditch."
+},
+{
+"k": "me-087",
+"t": "MC",
+"d": "N",
+"en": "In 'Harry Potter', which house is Harry sorted into?",
+"ms": "Dalam 'Harry Potter', Harry dimasukkan ke rumah mana?",
+"o": [
+[
+"Slytherin",
+"Slytherin"
+],
+[
+"Hufflepuff",
+"Hufflepuff"
+],
+[
+"Ravenclaw",
+"Ravenclaw"
+],
+[
+"Gryffindor",
+"Gryffindor"
+]
+],
+"a": 3,
+"xe": "Gryffindor.",
+"xm": "Gryffindor."
+},
+{
+"k": "me-088",
+"t": "MC",
+"d": "N",
+"en": "In 'The Lord of the Rings', who must destroy the One Ring?",
+"ms": "Dalam 'The Lord of the Rings', siapakah perlu memusnahkan Cincin Tunggal?",
+"o": [
+[
+"Aragorn",
+"Aragorn"
+],
+[
+"Legolas",
+"Legolas"
+],
+[
+"Frodo Baggins",
+"Frodo Baggins"
+],
+[
+"Gandalf",
+"Gandalf"
+]
+],
+"a": 2,
+"xe": "Frodo.",
+"xm": "Frodo."
+},
+{
+"k": "me-089",
+"t": "MC",
+"d": "N",
+"en": "Who directed 'The Lord of the Rings' film trilogy?",
+"ms": "Siapakah pengarah trilogi filem 'The Lord of the Rings'?",
+"o": [
+[
+"George Lucas",
+"George Lucas"
+],
+[
+"Christopher Nolan",
+"Christopher Nolan"
+],
+[
+"Peter Jackson",
+"Peter Jackson"
+],
+[
+"Steven Spielberg",
+"Steven Spielberg"
+]
+],
+"a": 2,
+"xe": "Peter Jackson.",
+"xm": "Peter Jackson."
+},
+{
+"k": "me-090",
+"t": "MC",
+"d": "N",
+"en": "Who created 'Star Wars'?",
+"ms": "Siapakah pencipta 'Star Wars'?",
+"o": [
+[
+"James Cameron",
+"James Cameron"
+],
+[
+"Ridley Scott",
+"Ridley Scott"
+],
+[
+"George Lucas",
+"George Lucas"
+],
+[
+"Steven Spielberg",
+"Steven Spielberg"
+]
+],
+"a": 2,
+"xe": "George Lucas.",
+"xm": "George Lucas."
+},
+{
+"k": "me-091",
+"t": "MC",
+"d": "N",
+"en": "Which Pixar film is about a rat who wants to be a chef in Paris?",
+"ms": "Filem Pixar manakah tentang tikus yang mahu menjadi cef di Paris?",
+"o": [
+[
+"Ratatouille",
+"Ratatouille"
+],
+[
+"Flushed Away",
+"Flushed Away"
+],
+[
+"Chef",
+"Chef"
+],
+[
+"Bolt",
+"Bolt"
+]
+],
+"a": 0,
+"xe": "Ratatouille (2007).",
+"xm": "Ratatouille (2007)."
+},
+{
+"k": "me-092",
+"t": "MC",
+"d": "N",
+"en": "Which Pixar film is about a family of superheroes?",
+"ms": "Filem Pixar manakah tentang keluarga wira super?",
+"o": [
+[
+"Sky High",
+"Sky High"
+],
+[
+"The Incredibles",
+"The Incredibles"
+],
+[
+"Big Hero 6",
+"Big Hero 6"
+],
+[
+"Megamind",
+"Megamind"
+]
+],
+"a": 1,
+"xe": "The Incredibles.",
+"xm": "The Incredibles."
+},
+{
+"k": "me-093",
+"t": "MC",
+"d": "N",
+"en": "Which Pixar film is set in the Land of the Dead during Día de Muertos?",
+"ms": "Filem Pixar manakah berlatarkan Tanah Kematian semasa Día de Muertos?",
+"o": [
+[
+"Encanto",
+"Encanto"
+],
+[
+"Soul",
+"Soul"
+],
+[
+"Onward",
+"Onward"
+],
+[
+"Coco",
+"Coco"
+]
+],
+"a": 3,
+"xe": "Coco (2017).",
+"xm": "Coco (2017)."
+},
+{
+"k": "me-094",
+"t": "MC",
+"d": "N",
+"en": "Which Disney film is about a family with magical gifts living in Colombia?",
+"ms": "Filem Disney manakah tentang keluarga dengan anugerah ajaib di Colombia?",
+"o": [
+[
+"Wish",
+"Wish"
+],
+[
+"Encanto",
+"Encanto"
+],
+[
+"Coco",
+"Coco"
+],
+[
+"Luca",
+"Luca"
+]
+],
+"a": 1,
+"xe": "Encanto (2021).",
+"xm": "Encanto (2021)."
+},
+{
+"k": "me-095",
+"t": "MC",
+"d": "N",
+"en": "Which actor played Iron Man in the Marvel films?",
+"ms": "Pelakon manakah memegang watak Iron Man dalam filem Marvel?",
+"o": [
+[
+"Chris Evans",
+"Chris Evans"
+],
+[
+"Chris Hemsworth",
+"Chris Hemsworth"
+],
+[
+"Mark Ruffalo",
+"Mark Ruffalo"
+],
+[
+"Robert Downey Jr.",
+"Robert Downey Jr."
+]
+],
+"a": 3,
+"xe": "Robert Downey Jr.",
+"xm": "Robert Downey Jr."
+},
+{
+"k": "me-096",
+"t": "MC",
+"d": "N",
+"en": "Which film is about a shark terrorising Amity Island?",
+"ms": "Filem manakah tentang jerung yang mengganas di Pulau Amity?",
+"o": [
+[
+"The Meg",
+"The Meg"
+],
+[
+"Deep Blue Sea",
+"Deep Blue Sea"
+],
+[
+"Sharknado",
+"Sharknado"
+],
+[
+"Jaws",
+"Jaws"
+]
+],
+"a": 3,
+"xe": "Jaws (1975).",
+"xm": "Jaws (1975)."
+},
+{
+"k": "me-097",
+"t": "MC",
+"d": "N",
+"en": "In 'The Matrix', which pill does Neo take?",
+"ms": "Dalam 'The Matrix', pil manakah yang diambil Neo?",
+"o": [
+[
+"Yellow pill",
+"Pil kuning"
+],
+[
+"Red pill",
+"Pil merah"
+],
+[
+"Blue pill",
+"Pil biru"
+],
+[
+"Green pill",
+"Pil hijau"
+]
+],
+"a": 1,
+"xe": "The red pill.",
+"xm": "Pil merah."
+},
+{
+"k": "me-098",
+"t": "MC",
+"d": "N",
+"en": "Which film features a boy who sees dead people?",
+"ms": "Filem manakah menampilkan budak yang melihat orang mati?",
+"o": [
+[
+"Ghost",
+"Ghost"
+],
+[
+"The Others",
+"The Others"
+],
+[
+"Poltergeist",
+"Poltergeist"
+],
+[
+"The Sixth Sense",
+"The Sixth Sense"
+]
+],
+"a": 3,
+"xe": "The Sixth Sense (1999).",
+"xm": "The Sixth Sense (1999)."
+},
+{
+"k": "me-099",
+"t": "TF",
+"d": "N",
+"en": "'Spirited Away' won the Oscar for Best Animated Feature.",
+"ms": "'Spirited Away' memenangi Oscar Filem Animasi Terbaik.",
+"a": true,
+"xe": "In 2003.",
+"xm": "Pada 2003."
+},
+{
+"k": "me-100",
+"t": "TF",
+"d": "N",
+"en": "Gandalf is a hobbit.",
+"ms": "Gandalf ialah hobbit.",
+"a": false,
+"xe": "He is a wizard.",
+"xm": "Beliau ahli sihir."
+},
+{
+"k": "me-101",
+"t": "TF",
+"d": "N",
+"en": "Darth Vader's real name is Anakin Skywalker.",
+"ms": "Nama sebenar Darth Vader ialah Anakin Skywalker.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "me-102",
+"t": "MC",
+"d": "H",
+"en": "Who directed 'Inception' and 'Oppenheimer'?",
+"ms": "Siapakah pengarah 'Inception' dan 'Oppenheimer'?",
+"o": [
+[
+"Ridley Scott",
+"Ridley Scott"
+],
+[
+"David Fincher",
+"David Fincher"
+],
+[
+"Christopher Nolan",
+"Christopher Nolan"
+],
+[
+"Denis Villeneuve",
+"Denis Villeneuve"
+]
+],
+"a": 2,
+"xe": "Christopher Nolan.",
+"xm": "Christopher Nolan."
+},
+{
+"k": "me-103",
+"t": "MC",
+"d": "H",
+"en": "Who directed 'Pulp Fiction'?",
+"ms": "Siapakah pengarah 'Pulp Fiction'?",
+"o": [
+[
+"Martin Scorsese",
+"Martin Scorsese"
+],
+[
+"Guy Ritchie",
+"Guy Ritchie"
+],
+[
+"Coen brothers",
+"Coen brothers"
+],
+[
+"Quentin Tarantino",
+"Quentin Tarantino"
+]
+],
+"a": 3,
+"xe": "Quentin Tarantino.",
+"xm": "Quentin Tarantino."
+},
+{
+"k": "me-104",
+"t": "MC",
+"d": "H",
+"en": "Who directed 'Psycho' (1960)?",
+"ms": "Siapakah pengarah 'Psycho' (1960)?",
+"o": [
+[
+"Stanley Kubrick",
+"Stanley Kubrick"
+],
+[
+"Orson Welles",
+"Orson Welles"
+],
+[
+"Billy Wilder",
+"Billy Wilder"
+],
+[
+"Alfred Hitchcock",
+"Alfred Hitchcock"
+]
+],
+"a": 3,
+"xe": "Alfred Hitchcock.",
+"xm": "Alfred Hitchcock."
+},
+{
+"k": "me-105",
+"t": "MC",
+"d": "H",
+"en": "Who directed 'Spirited Away'?",
+"ms": "Siapakah pengarah 'Spirited Away'?",
+"o": [
+[
+"Mamoru Hosoda",
+"Mamoru Hosoda"
+],
+[
+"Hayao Miyazaki",
+"Hayao Miyazaki"
+],
+[
+"Makoto Shinkai",
+"Makoto Shinkai"
+],
+[
+"Isao Takahata",
+"Isao Takahata"
+]
+],
+"a": 1,
+"xe": "Hayao Miyazaki.",
+"xm": "Hayao Miyazaki."
+},
+{
+"k": "me-106",
+"t": "MC",
+"d": "H",
+"en": "Which film is the highest-grossing of all time (not adjusted for inflation, as of 2025)?",
+"ms": "Filem manakah berpendapatan tertinggi sepanjang zaman (tanpa pelarasan inflasi, setakat 2025)?",
+"o": [
+[
+"Star Wars: The Force Awakens",
+"Star Wars: The Force Awakens"
+],
+[
+"Avatar",
+"Avatar"
+],
+[
+"Avengers: Endgame",
+"Avengers: Endgame"
+],
+[
+"Titanic",
+"Titanic"
+]
+],
+"a": 1,
+"xe": "Avatar (2009), about US$2.9 billion.",
+"xm": "Avatar (2009), kira-kira US$2.9 bilion."
+},
+{
+"k": "me-107",
+"t": "MC",
+"d": "H",
+"en": "Which actor played the Joker in 'The Dark Knight' (2008)?",
+"ms": "Pelakon manakah memegang watak Joker dalam 'The Dark Knight' (2008)?",
+"o": [
+[
+"Jack Nicholson",
+"Jack Nicholson"
+],
+[
+"Jared Leto",
+"Jared Leto"
+],
+[
+"Heath Ledger",
+"Heath Ledger"
+],
+[
+"Joaquin Phoenix",
+"Joaquin Phoenix"
+]
+],
+"a": 2,
+"xe": "Heath Ledger, posthumous Oscar.",
+"xm": "Heath Ledger, Oscar selepas kematian."
+},
+{
+"k": "me-108",
+"t": "MC",
+"d": "H",
+"en": "Which actor won an Oscar for playing the Joker in 'Joker' (2019)?",
+"ms": "Pelakon manakah memenangi Oscar memegang watak Joker dalam 'Joker' (2019)?",
+"o": [
+[
+"Heath Ledger",
+"Heath Ledger"
+],
+[
+"Jared Leto",
+"Jared Leto"
+],
+[
+"Jack Nicholson",
+"Jack Nicholson"
+],
+[
+"Joaquin Phoenix",
+"Joaquin Phoenix"
+]
+],
+"a": 3,
+"xe": "Joaquin Phoenix.",
+"xm": "Joaquin Phoenix."
+},
+{
+"k": "me-109",
+"t": "MC",
+"d": "H",
+"en": "Which film won the Oscar for Best Picture in 1998, about a sinking ship?",
+"ms": "Filem manakah memenangi Oscar Filem Terbaik 1998, tentang kapal karam?",
+"o": [
+[
+"Poseidon",
+"Poseidon"
+],
+[
+"The Abyss",
+"The Abyss"
+],
+[
+"Master and Commander",
+"Master and Commander"
+],
+[
+"Titanic",
+"Titanic"
+]
+],
+"a": 3,
+"xe": "Titanic won 11 Oscars.",
+"xm": "Titanic memenangi 11 Oscar."
+},
+{
+"k": "me-110",
+"t": "MC",
+"d": "H",
+"en": "Which film features the quote 'Here's looking at you, kid'?",
+"ms": "Filem manakah memaparkan petikan 'Here's looking at you, kid'?",
+"o": [
+[
+"Casablanca",
+"Casablanca"
+],
+[
+"Gone with the Wind",
+"Gone with the Wind"
+],
+[
+"Citizen Kane",
+"Citizen Kane"
+],
+[
+"The Maltese Falcon",
+"The Maltese Falcon"
+]
+],
+"a": 0,
+"xe": "Casablanca (1942).",
+"xm": "Casablanca (1942)."
+},
+{
+"k": "me-111",
+"t": "MC",
+"d": "H",
+"en": "What is the name of the hotel in 'The Shining'?",
+"ms": "Apakah nama hotel dalam 'The Shining'?",
+"o": [
+[
+"The Grand Budapest",
+"The Grand Budapest"
+],
+[
+"The Stanley",
+"The Stanley"
+],
+[
+"The Overlook Hotel",
+"The Overlook Hotel"
+],
+[
+"The Bates Motel",
+"The Bates Motel"
+]
+],
+"a": 2,
+"xe": "The Overlook Hotel.",
+"xm": "Hotel Overlook."
+},
+{
+"k": "me-112",
+"t": "MC",
+"d": "H",
+"en": "Which film features the line 'You're gonna need a bigger boat'?",
+"ms": "Filem manakah memaparkan dialog 'You're gonna need a bigger boat'?",
+"o": [
+[
+"Jaws",
+"Jaws"
+],
+[
+"Titanic",
+"Titanic"
+],
+[
+"Life of Pi",
+"Life of Pi"
+],
+[
+"The Perfect Storm",
+"The Perfect Storm"
+]
+],
+"a": 0,
+"xe": "Jaws (1975).",
+"xm": "Jaws (1975)."
+},
+{
+"k": "me-113",
+"t": "MC",
+"d": "H",
+"en": "Which film features a DeLorean time machine?",
+"ms": "Filem manakah menampilkan mesin masa DeLorean?",
+"o": [
+[
+"Interstellar",
+"Interstellar"
+],
+[
+"Looper",
+"Looper"
+],
+[
+"Back to the Future",
+"Back to the Future"
+],
+[
+"The Terminator",
+"The Terminator"
+]
+],
+"a": 2,
+"xe": "Back to the Future (1985).",
+"xm": "Back to the Future (1985)."
+},
+{
+"k": "me-114",
+"t": "MC",
+"d": "H",
+"en": "Which film series stars Keanu Reeves as a retired hitman avenging his dog?",
+"ms": "Siri filem manakah dibintangi Keanu Reeves sebagai pembunuh upahan bersara membalas dendam anjingnya?",
+"o": [
+[
+"John Wick",
+"John Wick"
+],
+[
+"The Matrix",
+"The Matrix"
+],
+[
+"Speed",
+"Speed"
+],
+[
+"Constantine",
+"Constantine"
+]
+],
+"a": 0,
+"xe": "John Wick.",
+"xm": "John Wick."
+},
+{
+"k": "me-115",
+"t": "MC",
+"d": "H",
+"en": "Which Marvel film was the first in the Marvel Cinematic Universe, in 2008?",
+"ms": "Filem Marvel manakah pertama dalam Marvel Cinematic Universe, pada 2008?",
+"o": [
+[
+"The Incredible Hulk",
+"The Incredible Hulk"
+],
+[
+"Captain America",
+"Captain America"
+],
+[
+"Thor",
+"Thor"
+],
+[
+"Iron Man",
+"Iron Man"
+]
+],
+"a": 3,
+"xe": "Iron Man (2008).",
+"xm": "Iron Man (2008)."
+},
+{
+"k": "me-116",
+"t": "MC",
+"d": "H",
+"en": "Which Studio Ghibli film features a giant furry forest spirit at a bus stop?",
+"ms": "Filem Studio Ghibli manakah menampilkan semangat hutan berbulu gergasi di perhentian bas?",
+"o": [
+[
+"Ponyo",
+"Ponyo"
+],
+[
+"Kiki's Delivery Service",
+"Kiki's Delivery Service"
+],
+[
+"Princess Mononoke",
+"Princess Mononoke"
+],
+[
+"My Neighbor Totoro",
+"My Neighbor Totoro"
+]
+],
+"a": 3,
+"xe": "Totoro (1988).",
+"xm": "Totoro (1988)."
+},
+{
+"k": "me-117",
+"t": "MC",
+"d": "H",
+"en": "Which Bollywood actor is nicknamed 'King Khan'?",
+"ms": "Pelakon Bollywood manakah digelar 'King Khan'?",
+"o": [
+[
+"Aamir Khan",
+"Aamir Khan"
+],
+[
+"Amitabh Bachchan",
+"Amitabh Bachchan"
+],
+[
+"Shah Rukh Khan",
+"Shah Rukh Khan"
+],
+[
+"Salman Khan",
+"Salman Khan"
+]
+],
+"a": 2,
+"xe": "Shah Rukh Khan.",
+"xm": "Shah Rukh Khan."
+},
+{
+"k": "me-118",
+"t": "MC",
+"d": "H",
+"en": "Which 2009 Indian comedy-drama about engineering students starred Aamir Khan?",
+"ms": "Filem komedi-drama India 2009 manakah tentang pelajar kejuruteraan lakonan Aamir Khan?",
+"o": [
+[
+"PK",
+"PK"
+],
+[
+"3 Idiots",
+"3 Idiots"
+],
+[
+"Dangal",
+"Dangal"
+],
+[
+"Lagaan",
+"Lagaan"
+]
+],
+"a": 1,
+"xe": "3 Idiots.",
+"xm": "3 Idiots."
+},
+{
+"k": "me-119",
+"t": "MC",
+"d": "H",
+"en": "Which Korean film won the Palme d'Or and Best Picture?",
+"ms": "Filem Korea manakah memenangi Palme d'Or dan Filem Terbaik?",
+"o": [
+[
+"Parasite",
+"Parasite"
+],
+[
+"Oldboy",
+"Oldboy"
+],
+[
+"Train to Busan",
+"Train to Busan"
+],
+[
+"Burning",
+"Burning"
+]
+],
+"a": 0,
+"xe": "Parasite (2019).",
+"xm": "Parasite (2019)."
+},
+{
+"k": "me-120",
+"t": "MC",
+"d": "H",
+"en": "Which Korean zombie film is set on a high-speed train?",
+"ms": "Filem zombi Korea manakah berlatarkan kereta api laju?",
+"o": [
+[
+"Peninsula Express",
+"Peninsula Express"
+],
+[
+"Train to Busan",
+"Train to Busan"
+],
+[
+"Parasite",
+"Parasite"
+],
+[
+"The Host",
+"The Host"
+]
+],
+"a": 1,
+"xe": "Train to Busan (2016).",
+"xm": "Train to Busan (2016)."
+},
+{
+"k": "me-121",
+"t": "MC",
+"d": "H",
+"en": "Which film festival awards the Palme d'Or?",
+"ms": "Festival filem manakah menganugerahkan Palme d'Or?",
+"o": [
+[
+"Venice",
+"Venice"
+],
+[
+"Berlin",
+"Berlin"
+],
+[
+"Sundance",
+"Sundance"
+],
+[
+"Cannes",
+"Cannes"
+]
+],
+"a": 3,
+"xe": "Cannes.",
+"xm": "Cannes."
+},
+{
+"k": "me-122",
+"t": "MC",
+"d": "H",
+"en": "Which film festival awards the Golden Bear?",
+"ms": "Festival filem manakah menganugerahkan Golden Bear?",
+"o": [
+[
+"Berlin",
+"Berlin"
+],
+[
+"Cannes",
+"Cannes"
+],
+[
+"Venice",
+"Venice"
+],
+[
+"Toronto",
+"Toronto"
+]
+],
+"a": 0,
+"xe": "Berlinale.",
+"xm": "Berlinale."
+},
+{
+"k": "me-123",
+"t": "MC",
+"d": "H",
+"en": "Which film festival awards the Golden Lion?",
+"ms": "Festival filem manakah menganugerahkan Golden Lion?",
+"o": [
+[
+"Berlin",
+"Berlin"
+],
+[
+"Busan",
+"Busan"
+],
+[
+"Venice",
+"Venice"
+],
+[
+"Cannes",
+"Cannes"
+]
+],
+"a": 2,
+"xe": "Venice.",
+"xm": "Venice."
+},
+{
+"k": "me-124",
+"t": "TF",
+"d": "H",
+"en": "'Barbie' and 'Oppenheimer' were released on the same day in 2023.",
+"ms": "'Barbie' dan 'Oppenheimer' ditayangkan pada hari yang sama pada 2023.",
+"a": true,
+"xe": "'Barbenheimer', 21 July 2023.",
+"xm": "'Barbenheimer', 21 Julai 2023."
+},
+{
+"k": "me-125",
+"t": "TF",
+"d": "H",
+"en": "Pixar's first feature film was 'A Bug's Life'.",
+"ms": "Filem cereka pertama Pixar ialah 'A Bug's Life'.",
+"a": false,
+"xe": "It was 'Toy Story' (1995).",
+"xm": "Ia 'Toy Story' (1995)."
+},
+{
+"k": "me-126",
+"t": "TF",
+"d": "H",
+"en": "Leonardo DiCaprio won his first Oscar for 'The Revenant'.",
+"ms": "Leonardo DiCaprio memenangi Oscar pertamanya untuk 'The Revenant'.",
+"a": true,
+"xe": "In 2016.",
+"xm": "Pada 2016."
+},
+{
+"k": "me-127",
+"t": "TF",
+"d": "H",
+"en": "'Avengers: Endgame' was released in 2019.",
+"ms": "'Avengers: Endgame' ditayangkan pada 2019.",
+"a": true,
+"xe": "April 2019.",
+"xm": "April 2019."
+},
+{
+"k": "me-128",
+"t": "TX",
+"d": "H",
+"en": "Which director made 'E.T.' and 'Jaws'?",
+"ms": "Pengarah manakah menghasilkan 'E.T.' dan 'Jaws'?",
+"a": "Steven Spielberg",
+"ae": [
+"Spielberg"
+],
+"am": [
+"Steven Spielberg",
+"Spielberg"
+],
+"xe": "Steven Spielberg.",
+"xm": "Steven Spielberg."
+},
+{
+"k": "me-129",
+"t": "TX",
+"d": "H",
+"en": "What is the name of the hobbit played by Elijah Wood?",
+"ms": "Apakah nama hobbit lakonan Elijah Wood?",
+"a": "Frodo",
+"ae": [
+"Frodo Baggins"
+],
+"am": [
+"Frodo",
+"Frodo Baggins"
+],
+"xe": "Frodo Baggins.",
+"xm": "Frodo Baggins."
+},
+{
+"k": "me-130",
+"t": "NUM",
+"d": "H",
+"en": "How many Oscars did 'Titanic' win?",
+"ms": "Berapakah Oscar dimenangi 'Titanic'?",
+"a": 11,
+"xe": "11, a joint record.",
+"xm": "11, rekod bersama."
+},
+{
+"k": "me-131",
+"t": "NUM",
+"d": "H",
+"en": "In which year was the first Harry Potter film released?",
+"ms": "Pada tahun berapakah filem Harry Potter pertama ditayangkan?",
+"a": 2001,
+"xe": "'Philosopher's Stone', 2001.",
+"xm": "'Philosopher's Stone', 2001."
+},
+{
+"k": "me-132",
+"t": "NUM",
+"d": "H",
+"en": "How many films are in the main 'Harry Potter' series?",
+"ms": "Berapakah filem dalam siri utama 'Harry Potter'?",
+"a": 8,
+"xe": "The last book was split into two films.",
+"xm": "Buku terakhir dibahagi kepada dua filem."
+},
+{
+"k": "me-133",
+"t": "MC",
+"d": "X",
+"en": "Which film shares the record of 11 Oscars with 'Titanic' and 'Ben-Hur'?",
+"ms": "Filem manakah berkongsi rekod 11 Oscar dengan 'Titanic' dan 'Ben-Hur'?",
+"o": [
+[
+"Avatar",
+"Avatar"
+],
+[
+"Gone with the Wind",
+"Gone with the Wind"
+],
+[
+"The Godfather",
+"The Godfather"
+],
+[
+"The Lord of the Rings: The Return of the King",
+"The Lord of the Rings: The Return of the King"
+]
+],
+"a": 3,
+"xe": "'Return of the King' (2003).",
+"xm": "'Return of the King' (2003)."
+},
+{
+"k": "me-134",
+"t": "MC",
+"d": "X",
+"en": "Which film won the very first Academy Award for Best Picture?",
+"ms": "Filem manakah memenangi Anugerah Akademi Filem Terbaik yang pertama?",
+"o": [
+[
+"The Jazz Singer",
+"The Jazz Singer"
+],
+[
+"Metropolis",
+"Metropolis"
+],
+[
+"Wings",
+"Wings"
+],
+[
+"Sunrise",
+"Sunrise"
+]
+],
+"a": 2,
+"xe": "'Wings' (1927), awarded in 1929.",
+"xm": "'Wings' (1927), dianugerahkan pada 1929."
+},
+{
+"k": "me-135",
+"t": "MC",
+"d": "X",
+"en": "Which was the first feature-length film with synchronised talking?",
+"ms": "Filem cereka manakah pertama dengan dialog bersuara?",
+"o": [
+[
+"The Jazz Singer",
+"The Jazz Singer"
+],
+[
+"Wings",
+"Wings"
+],
+[
+"Metropolis",
+"Metropolis"
+],
+[
+"Steamboat Willie",
+"Steamboat Willie"
+]
+],
+"a": 0,
+"xe": "'The Jazz Singer' (1927).",
+"xm": "'The Jazz Singer' (1927)."
+},
+{
+"k": "me-136",
+"t": "MC",
+"d": "X",
+"en": "In which cartoon did Mickey Mouse make his famous 1928 debut with sound?",
+"ms": "Dalam kartun manakah Mickey Mouse membuat penampilan sulung terkenal dengan bunyi pada 1928?",
+"o": [
+[
+"Steamboat Willie",
+"Steamboat Willie"
+],
+[
+"Plane Crazy",
+"Plane Crazy"
+],
+[
+"Fantasia",
+"Fantasia"
+],
+[
+"The Skeleton Dance",
+"The Skeleton Dance"
+]
+],
+"a": 0,
+"xe": "'Steamboat Willie'.",
+"xm": "'Steamboat Willie'."
+},
+{
+"k": "me-137",
+"t": "MC",
+"d": "X",
+"en": "Who holds the record for most Oscars won by an individual?",
+"ms": "Siapakah memegang rekod Oscar terbanyak dimenangi individu?",
+"o": [
+[
+"Meryl Streep",
+"Meryl Streep"
+],
+[
+"John Williams",
+"John Williams"
+],
+[
+"Walt Disney",
+"Walt Disney"
+],
+[
+"Katharine Hepburn",
+"Katharine Hepburn"
+]
+],
+"a": 2,
+"xe": "Walt Disney won 22 competitive Oscars.",
+"xm": "Walt Disney memenangi 22 Oscar kompetitif."
+},
+{
+"k": "me-138",
+"t": "MC",
+"d": "X",
+"en": "Which actress has won the most acting Oscars?",
+"ms": "Pelakon wanita manakah memenangi Oscar lakonan terbanyak?",
+"o": [
+[
+"Meryl Streep",
+"Meryl Streep"
+],
+[
+"Frances McDormand",
+"Frances McDormand"
+],
+[
+"Ingrid Bergman",
+"Ingrid Bergman"
+],
+[
+"Katharine Hepburn",
+"Katharine Hepburn"
+]
+],
+"a": 3,
+"xe": "Four Best Actress Oscars.",
+"xm": "Empat Oscar Pelakon Wanita Terbaik."
+},
+{
+"k": "me-139",
+"t": "MC",
+"d": "X",
+"en": "Which composer scored 'Star Wars', 'Jaws' and 'Jurassic Park'?",
+"ms": "Komposer manakah menggubah muzik 'Star Wars', 'Jaws' dan 'Jurassic Park'?",
+"o": [
+[
+"Ennio Morricone",
+"Ennio Morricone"
+],
+[
+"John Williams",
+"John Williams"
+],
+[
+"Hans Zimmer",
+"Hans Zimmer"
+],
+[
+"Howard Shore",
+"Howard Shore"
+]
+],
+"a": 1,
+"xe": "John Williams.",
+"xm": "John Williams."
+},
+{
+"k": "me-140",
+"t": "MC",
+"d": "X",
+"en": "Which composer scored 'The Lion King' (1994), 'Gladiator' and 'Inception'?",
+"ms": "Komposer manakah menggubah muzik 'The Lion King' (1994), 'Gladiator' dan 'Inception'?",
+"o": [
+[
+"James Horner",
+"James Horner"
+],
+[
+"Hans Zimmer",
+"Hans Zimmer"
+],
+[
+"John Williams",
+"John Williams"
+],
+[
+"Alan Menken",
+"Alan Menken"
+]
+],
+"a": 1,
+"xe": "Hans Zimmer.",
+"xm": "Hans Zimmer."
+},
+{
+"k": "me-141",
+"t": "MC",
+"d": "X",
+"en": "Which Orson Welles film centres on the word 'Rosebud'?",
+"ms": "Filem Orson Welles manakah berkisar perkataan 'Rosebud'?",
+"o": [
+[
+"Citizen Kane",
+"Citizen Kane"
+],
+[
+"The Third Man",
+"The Third Man"
+],
+[
+"Touch of Evil",
+"Touch of Evil"
+],
+[
+"Casablanca",
+"Casablanca"
+]
+],
+"a": 0,
+"xe": "Citizen Kane (1941).",
+"xm": "Citizen Kane (1941)."
+},
+{
+"k": "me-142",
+"t": "MC",
+"d": "X",
+"en": "What is the name of the computer in '2001: A Space Odyssey'?",
+"ms": "Apakah nama komputer dalam '2001: A Space Odyssey'?",
+"o": [
+[
+"Skynet",
+"Skynet"
+],
+[
+"Mother",
+"Mother"
+],
+[
+"JARVIS",
+"JARVIS"
+],
+[
+"HAL 9000",
+"HAL 9000"
+]
+],
+"a": 3,
+"xe": "HAL 9000.",
+"xm": "HAL 9000."
+},
+{
+"k": "me-143",
+"t": "MC",
+"d": "X",
+"en": "Who directed '2001: A Space Odyssey'?",
+"ms": "Siapakah pengarah '2001: A Space Odyssey'?",
+"o": [
+[
+"Ridley Scott",
+"Ridley Scott"
+],
+[
+"Steven Spielberg",
+"Steven Spielberg"
+],
+[
+"Andrei Tarkovsky",
+"Andrei Tarkovsky"
+],
+[
+"Stanley Kubrick",
+"Stanley Kubrick"
+]
+],
+"a": 3,
+"xe": "Stanley Kubrick.",
+"xm": "Stanley Kubrick."
+},
+{
+"k": "me-144",
+"t": "MC",
+"d": "X",
+"en": "Which Akira Kurosawa film inspired 'The Magnificent Seven'?",
+"ms": "Filem Akira Kurosawa manakah mengilhamkan 'The Magnificent Seven'?",
+"o": [
+[
+"Rashomon",
+"Rashomon"
+],
+[
+"Yojimbo",
+"Yojimbo"
+],
+[
+"Ran",
+"Ran"
+],
+[
+"Seven Samurai",
+"Seven Samurai"
+]
+],
+"a": 3,
+"xe": "'Seven Samurai' (1954).",
+"xm": "'Seven Samurai' (1954)."
+},
+{
+"k": "me-145",
+"t": "MC",
+"d": "X",
+"en": "What is the name of the fictional AI company in 'The Terminator'?",
+"ms": "Apakah nama sistem AI fiksyen dalam 'The Terminator'?",
+"o": [
+[
+"Skynet",
+"Skynet"
+],
+[
+"HAL",
+"HAL"
+],
+[
+"Cyberdyne Prime",
+"Cyberdyne Prime"
+],
+[
+"Matrix",
+"Matrix"
+]
+],
+"a": 0,
+"xe": "Skynet.",
+"xm": "Skynet."
+},
+{
+"k": "me-146",
+"t": "MC",
+"d": "X",
+"en": "Who was the first actor to play James Bond in the official film series?",
+"ms": "Siapakah pelakon pertama memegang watak James Bond dalam siri filem rasmi?",
+"o": [
+[
+"Sean Connery",
+"Sean Connery"
+],
+[
+"Roger Moore",
+"Roger Moore"
+],
+[
+"George Lazenby",
+"George Lazenby"
+],
+[
+"David Niven",
+"David Niven"
+]
+],
+"a": 0,
+"xe": "'Dr. No' (1962).",
+"xm": "'Dr. No' (1962)."
+},
+{
+"k": "me-147",
+"t": "MC",
+"d": "X",
+"en": "Which actor played James Bond in 'Casino Royale' (2006)?",
+"ms": "Pelakon manakah memegang watak James Bond dalam 'Casino Royale' (2006)?",
+"o": [
+[
+"Pierce Brosnan",
+"Pierce Brosnan"
+],
+[
+"Roger Moore",
+"Roger Moore"
+],
+[
+"Timothy Dalton",
+"Timothy Dalton"
+],
+[
+"Daniel Craig",
+"Daniel Craig"
+]
+],
+"a": 3,
+"xe": "Daniel Craig.",
+"xm": "Daniel Craig."
+},
+{
+"k": "me-148",
+"t": "MC",
+"d": "X",
+"en": "Which film was the first Pixar film to be nominated for Best Picture?",
+"ms": "Filem Pixar manakah pertama dicalonkan untuk Filem Terbaik?",
+"o": [
+[
+"Toy Story 3",
+"Toy Story 3"
+],
+[
+"Inside Out",
+"Inside Out"
+],
+[
+"WALL-E",
+"WALL-E"
+],
+[
+"Up",
+"Up"
+]
+],
+"a": 3,
+"xe": "'Up' (2009).",
+"xm": "'Up' (2009)."
+},
+{
+"k": "me-149",
+"t": "MC",
+"d": "X",
+"en": "Which animated film was the first nominated for Best Picture at the Oscars?",
+"ms": "Filem animasi manakah pertama dicalonkan untuk Filem Terbaik di Oscar?",
+"o": [
+[
+"Toy Story",
+"Toy Story"
+],
+[
+"Snow White",
+"Snow White"
+],
+[
+"Beauty and the Beast",
+"Beauty and the Beast"
+],
+[
+"The Lion King",
+"The Lion King"
+]
+],
+"a": 2,
+"xe": "'Beauty and the Beast' (1991).",
+"xm": "'Beauty and the Beast' (1991)."
+},
+{
+"k": "me-150",
+"t": "MC",
+"d": "X",
+"en": "Which film won Best Picture at the 2024 Oscars?",
+"ms": "Filem manakah memenangi Filem Terbaik di Oscar 2024?",
+"o": [
+[
+"Oppenheimer",
+"Oppenheimer"
+],
+[
+"Barbie",
+"Barbie"
+],
+[
+"Poor Things",
+"Poor Things"
+],
+[
+"Killers of the Flower Moon",
+"Killers of the Flower Moon"
+]
+],
+"a": 0,
+"xe": "Oppenheimer won 7 Oscars.",
+"xm": "Oppenheimer memenangi 7 Oscar."
+},
+{
+"k": "me-151",
+"t": "MC",
+"d": "X",
+"en": "Who was the first woman to win the Oscar for Best Director?",
+"ms": "Siapakah wanita pertama memenangi Oscar Pengarah Terbaik?",
+"o": [
+[
+"Jane Campion",
+"Jane Campion"
+],
+[
+"Greta Gerwig",
+"Greta Gerwig"
+],
+[
+"Kathryn Bigelow",
+"Kathryn Bigelow"
+],
+[
+"Chloé Zhao",
+"Chloé Zhao"
+]
+],
+"a": 2,
+"xe": "For 'The Hurt Locker' (2010).",
+"xm": "Untuk 'The Hurt Locker' (2010)."
+},
+{
+"k": "me-152",
+"t": "MC",
+"d": "X",
+"en": "Which Danish director is behind the 'Dogme 95' movement with Thomas Vinterberg?",
+"ms": "Pengarah Denmark manakah di sebalik gerakan 'Dogme 95' bersama Thomas Vinterberg?",
+"o": [
+[
+"Mads Mikkelsen",
+"Mads Mikkelsen"
+],
+[
+"Lars von Trier",
+"Lars von Trier"
+],
+[
+"Nicolas Winding Refn",
+"Nicolas Winding Refn"
+],
+[
+"Susanne Bier",
+"Susanne Bier"
+]
+],
+"a": 1,
+"xe": "Lars von Trier.",
+"xm": "Lars von Trier."
+},
+{
+"k": "me-153",
+"t": "MC",
+"d": "X",
+"en": "Which film is set aboard the spaceship Nostromo?",
+"ms": "Filem manakah berlatarkan kapal angkasa Nostromo?",
+"o": [
+[
+"Alien",
+"Alien"
+],
+[
+"Event Horizon",
+"Event Horizon"
+],
+[
+"Interstellar",
+"Interstellar"
+],
+[
+"Sunshine",
+"Sunshine"
+]
+],
+"a": 0,
+"xe": "'Alien' (1979).",
+"xm": "'Alien' (1979)."
+},
+{
+"k": "me-154",
+"t": "MC",
+"d": "X",
+"en": "Which film's famous last line is 'After all, tomorrow is another day!'?",
+"ms": "Dialog terakhir terkenal filem manakah 'After all, tomorrow is another day!'?",
+"o": [
+[
+"Breakfast at Tiffany's",
+"Breakfast at Tiffany's"
+],
+[
+"Some Like It Hot",
+"Some Like It Hot"
+],
+[
+"Gone with the Wind",
+"Gone with the Wind"
+],
+[
+"Casablanca",
+"Casablanca"
+]
+],
+"a": 2,
+"xe": "Scarlett O'Hara's final line.",
+"xm": "Dialog akhir Scarlett O'Hara."
+},
+{
+"k": "me-155",
+"t": "MC",
+"d": "X",
+"en": "In 'The Godfather', what is the family surname?",
+"ms": "Dalam 'The Godfather', apakah nama keluarganya?",
+"o": [
+[
+"Gambino",
+"Gambino"
+],
+[
+"Montana",
+"Montana"
+],
+[
+"Corleone",
+"Corleone"
+],
+[
+"Soprano",
+"Soprano"
+]
+],
+"a": 2,
+"xe": "The Corleone family.",
+"xm": "Keluarga Corleone."
+},
+{
+"k": "me-156",
+"t": "MC",
+"d": "X",
+"en": "Which film features the replicant Roy Batty?",
+"ms": "Filem manakah menampilkan replikan Roy Batty?",
+"o": [
+[
+"Blade Runner",
+"Blade Runner"
+],
+[
+"Total Recall",
+"Total Recall"
+],
+[
+"The Matrix",
+"The Matrix"
+],
+[
+"Minority Report",
+"Minority Report"
+]
+],
+"a": 0,
+"xe": "'Blade Runner' (1982).",
+"xm": "'Blade Runner' (1982)."
+},
+{
+"k": "me-157",
+"t": "MC",
+"d": "X",
+"en": "What is the fictional language spoken by the Na'vi in 'Avatar'?",
+"ms": "Apakah bahasa fiksyen yang dituturkan oleh Na'vi dalam 'Avatar'?",
+"o": [
+[
+"Klingon",
+"Klingon"
+],
+[
+"Dothraki",
+"Dothraki"
+],
+[
+"Elvish",
+"Elvish"
+],
+[
+"Na'vi",
+"Na'vi"
+]
+],
+"a": 3,
+"xe": "Na'vi, created by linguist Paul Frommer.",
+"xm": "Na'vi, dicipta oleh ahli bahasa Paul Frommer."
+},
+{
+"k": "me-158",
+"t": "MC",
+"d": "X",
+"en": "Which 1977 film introduced Luke Skywalker?",
+"ms": "Filem 1977 manakah memperkenalkan Luke Skywalker?",
+"o": [
+[
+"The Empire Strikes Back",
+"The Empire Strikes Back"
+],
+[
+"Return of the Jedi",
+"Return of the Jedi"
+],
+[
+"The Phantom Menace",
+"The Phantom Menace"
+],
+[
+"Star Wars (A New Hope)",
+"Star Wars (A New Hope)"
+]
+],
+"a": 3,
+"xe": "'Star Wars', later 'Episode IV – A New Hope'.",
+"xm": "'Star Wars', kemudian 'Episode IV – A New Hope'."
+},
+{
+"k": "me-159",
+"t": "MC",
+"d": "X",
+"en": "Which Studio Ghibli co-founder directed 'Grave of the Fireflies'?",
+"ms": "Pengasas bersama Studio Ghibli manakah mengarah 'Grave of the Fireflies'?",
+"o": [
+[
+"Goro Miyazaki",
+"Goro Miyazaki"
+],
+[
+"Mamoru Oshii",
+"Mamoru Oshii"
+],
+[
+"Isao Takahata",
+"Isao Takahata"
+],
+[
+"Hayao Miyazaki",
+"Hayao Miyazaki"
+]
+],
+"a": 2,
+"xe": "Isao Takahata.",
+"xm": "Isao Takahata."
+},
+{
+"k": "me-160",
+"t": "MC",
+"d": "X",
+"en": "Which Hayao Miyazaki film won the 2024 Oscar for Best Animated Feature?",
+"ms": "Filem Hayao Miyazaki manakah memenangi Oscar Filem Animasi Terbaik 2024?",
+"o": [
+[
+"Spirited Away",
+"Spirited Away"
+],
+[
+"The Wind Rises",
+"The Wind Rises"
+],
+[
+"Howl's Moving Castle",
+"Howl's Moving Castle"
+],
+[
+"The Boy and the Heron",
+"The Boy and the Heron"
+]
+],
+"a": 3,
+"xe": "'The Boy and the Heron'.",
+"xm": "'The Boy and the Heron'."
+},
+{
+"k": "me-161",
+"t": "MC",
+"d": "X",
+"en": "Which film's poster famously says 'In space no one can hear you scream'?",
+"ms": "Poster filem manakah terkenal dengan 'In space no one can hear you scream'?",
+"o": [
+[
+"2001: A Space Odyssey",
+"2001: A Space Odyssey"
+],
+[
+"Alien",
+"Alien"
+],
+[
+"Gravity",
+"Gravity"
+],
+[
+"Event Horizon",
+"Event Horizon"
+]
+],
+"a": 1,
+"xe": "'Alien' (1979).",
+"xm": "'Alien' (1979)."
+},
+{
+"k": "me-162",
+"t": "TF",
+"d": "X",
+"en": "Walt Disney won more competitive Oscars than anyone else.",
+"ms": "Walt Disney memenangi lebih banyak Oscar kompetitif daripada sesiapa.",
+"a": true,
+"xe": "22 competitive Oscars.",
+"xm": "22 Oscar kompetitif."
+},
+{
+"k": "me-163",
+"t": "TF",
+"d": "X",
+"en": "'Parasite' was directed by Park Chan-wook.",
+"ms": "'Parasite' diarahkan oleh Park Chan-wook.",
+"a": false,
+"xe": "It was directed by Bong Joon-ho.",
+"xm": "Ia diarahkan oleh Bong Joon-ho."
+},
+{
+"k": "me-164",
+"t": "TF",
+"d": "X",
+"en": "'Ben-Hur' (1959) won 11 Oscars.",
+"ms": "'Ben-Hur' (1959) memenangi 11 Oscar.",
+"a": true,
+"xe": "A record later tied twice.",
+"xm": "Rekod yang kemudian disamai dua kali."
+},
+{
+"k": "me-165",
+"t": "TF",
+"d": "X",
+"en": "The first Oscars ceremony was held in 1929.",
+"ms": "Majlis Oscar pertama diadakan pada 1929.",
+"a": true,
+"xe": "16 May 1929.",
+"xm": "16 Mei 1929."
+},
+{
+"k": "me-166",
+"t": "TF",
+"d": "X",
+"en": "Meryl Streep holds the record for most acting Oscar nominations.",
+"ms": "Meryl Streep memegang rekod pencalonan Oscar lakonan terbanyak.",
+"a": true,
+"xe": "21 nominations.",
+"xm": "21 pencalonan."
+},
+{
+"k": "me-167",
+"t": "TX",
+"d": "X",
+"en": "Who directed 'Parasite' (2019)?",
+"ms": "Siapakah pengarah 'Parasite' (2019)?",
+"a": "Bong Joon-ho",
+"ae": [
+"Bong Joon Ho"
+],
+"am": [
+"Bong Joon-ho",
+"Bong Joon Ho"
+],
+"xe": "Bong Joon-ho.",
+"xm": "Bong Joon-ho."
+},
+{
+"k": "me-168",
+"t": "TX",
+"d": "X",
+"en": "What is the name of Luke Skywalker's twin sister?",
+"ms": "Siapakah nama kembar perempuan Luke Skywalker?",
+"a": "Leia",
+"ae": [
+"Princess Leia",
+"Leia Organa"
+],
+"am": [
+"Leia",
+"Puteri Leia"
+],
+"xe": "Princess Leia.",
+"xm": "Puteri Leia."
+},
+{
+"k": "me-169",
+"t": "NUM",
+"d": "X",
+"en": "How many competitive Oscars did Walt Disney win?",
+"ms": "Berapakah Oscar kompetitif dimenangi Walt Disney?",
+"a": 22,
+"xe": "22, plus 4 honorary.",
+"xm": "22, serta 4 kehormat."
+},
+{
+"k": "me-171",
+"t": "NUM",
+"d": "X",
+"en": "How many Oscars did 'Oppenheimer' win?",
+"ms": "Berapakah Oscar dimenangi 'Oppenheimer'?",
+"a": 7,
+"xe": "Seven, including Best Picture.",
+"xm": "Tujuh, termasuk Filem Terbaik."
+},
+{
+"k": "me-172",
+"t": "MC",
+"d": "N",
+"en": "Which Disney film features a girl who disguises herself as a man to fight in the army?",
+"ms": "Filem Disney manakah menampilkan gadis yang menyamar sebagai lelaki untuk berperang?",
+"o": [
+[
+"Mulan",
+"Mulan"
+],
+[
+"Pocahontas",
+"Pocahontas"
+],
+[
+"Brave",
+"Brave"
+],
+[
+"Tangled",
+"Tangled"
+]
+],
+"a": 0,
+"xe": "Mulan (1998).",
+"xm": "Mulan (1998)."
+},
+{
+"k": "me-173",
+"t": "MC",
+"d": "N",
+"en": "Which Pixar film features talking cars, including Lightning McQueen?",
+"ms": "Filem Pixar manakah menampilkan kereta bercakap, termasuk Lightning McQueen?",
+"o": [
+[
+"Speed Racer",
+"Speed Racer"
+],
+[
+"Cars",
+"Cars"
+],
+[
+"Planes",
+"Planes"
+],
+[
+"Turbo",
+"Turbo"
+]
+],
+"a": 1,
+"xe": "Cars (2006).",
+"xm": "Cars (2006)."
+},
+{
+"k": "me-174",
+"t": "MC",
+"d": "N",
+"en": "Which Pixar film features monsters who scare children to power their city?",
+"ms": "Filem Pixar manakah menampilkan raksasa yang menakutkan kanak-kanak untuk menjana kuasa bandar?",
+"o": [
+[
+"Hotel Transylvania",
+"Hotel Transylvania"
+],
+[
+"Coco",
+"Coco"
+],
+[
+"Onward",
+"Onward"
+],
+[
+"Monsters, Inc.",
+"Monsters, Inc."
+]
+],
+"a": 3,
+"xe": "Monsters, Inc. (2001).",
+"xm": "Monsters, Inc. (2001)."
+},
+{
+"k": "me-175",
+"t": "MC",
+"d": "N",
+"en": "In 'Monsters, Inc.', what is the name of the big blue furry monster?",
+"ms": "Dalam 'Monsters, Inc.', siapakah raksasa biru berbulu besar itu?",
+"o": [
+[
+"Boo",
+"Boo"
+],
+[
+"Sulley",
+"Sulley"
+],
+[
+"Mike",
+"Mike"
+],
+[
+"Randall",
+"Randall"
+]
+],
+"a": 1,
+"xe": "James P. 'Sulley' Sullivan.",
+"xm": "James P. 'Sulley' Sullivan."
+},
+{
+"k": "me-176",
+"t": "MC",
+"d": "N",
+"en": "Which actor played Jack in 'Titanic'?",
+"ms": "Pelakon manakah memegang watak Jack dalam 'Titanic'?",
+"o": [
+[
+"Matt Damon",
+"Matt Damon"
+],
+[
+"Leonardo DiCaprio",
+"Leonardo DiCaprio"
+],
+[
+"Brad Pitt",
+"Brad Pitt"
+],
+[
+"Tom Cruise",
+"Tom Cruise"
+]
+],
+"a": 1,
+"xe": "Leonardo DiCaprio.",
+"xm": "Leonardo DiCaprio."
+},
+{
+"k": "me-177",
+"t": "MC",
+"d": "H",
+"en": "Which film features the character Hannibal Lecter?",
+"ms": "Filem manakah menampilkan watak Hannibal Lecter?",
+"o": [
+[
+"The Silence of the Lambs",
+"The Silence of the Lambs"
+],
+[
+"Se7en",
+"Se7en"
+],
+[
+"Psycho",
+"Psycho"
+],
+[
+"Zodiac",
+"Zodiac"
+]
+],
+"a": 0,
+"xe": "'The Silence of the Lambs' (1991).",
+"xm": "'The Silence of the Lambs' (1991)."
+},
+{
+"k": "me-178",
+"t": "MC",
+"d": "H",
+"en": "Which film about a thief who enters dreams stars Leonardo DiCaprio?",
+"ms": "Filem manakah tentang pencuri yang memasuki mimpi dibintangi Leonardo DiCaprio?",
+"o": [
+[
+"Inception",
+"Inception"
+],
+[
+"Interstellar",
+"Interstellar"
+],
+[
+"Shutter Island",
+"Shutter Island"
+],
+[
+"Memento",
+"Memento"
+]
+],
+"a": 0,
+"xe": "'Inception' (2010).",
+"xm": "'Inception' (2010)."
+},
+{
+"k": "me-179",
+"t": "MC",
+"d": "H",
+"en": "Which film features astronauts travelling through a wormhole to save humanity?",
+"ms": "Filem manakah menampilkan angkasawan merentasi lubang cacing untuk menyelamatkan manusia?",
+"o": [
+[
+"The Martian",
+"The Martian"
+],
+[
+"Arrival",
+"Arrival"
+],
+[
+"Interstellar",
+"Interstellar"
+],
+[
+"Gravity",
+"Gravity"
+]
+],
+"a": 2,
+"xe": "'Interstellar' (2014).",
+"xm": "'Interstellar' (2014)."
+},
+{
+"k": "me-180",
+"t": "MC",
+"d": "H",
+"en": "Which film stars Matt Damon as an astronaut stranded on Mars?",
+"ms": "Filem manakah dibintangi Matt Damon sebagai angkasawan terkandas di Marikh?",
+"o": [
+[
+"Interstellar",
+"Interstellar"
+],
+[
+"Moon",
+"Moon"
+],
+[
+"The Martian",
+"The Martian"
+],
+[
+"Gravity",
+"Gravity"
+]
+],
+"a": 2,
+"xe": "'The Martian' (2015).",
+"xm": "'The Martian' (2015)."
+},
+{
+"k": "me-181",
+"t": "MC",
+"d": "H",
+"en": "Which film is about a boy and a Bengal tiger stranded on a lifeboat?",
+"ms": "Filem manakah tentang budak dan harimau Bengal terkandas di bot penyelamat?",
+"o": [
+[
+"Life of Pi",
+"Life of Pi"
+],
+[
+"Cast Away",
+"Cast Away"
+],
+[
+"The Jungle Book",
+"The Jungle Book"
+],
+[
+"Slumdog Millionaire",
+"Slumdog Millionaire"
+]
+],
+"a": 0,
+"xe": "'Life of Pi' (2012).",
+"xm": "'Life of Pi' (2012)."
+},
+{
+"k": "me-182",
+"t": "MC",
+"d": "H",
+"en": "Which film stars Tom Hanks stranded on an island with a volleyball named Wilson?",
+"ms": "Filem manakah dibintangi Tom Hanks terkandas di pulau dengan bola tampar bernama Wilson?",
+"o": [
+[
+"The Terminal",
+"The Terminal"
+],
+[
+"Big",
+"Big"
+],
+[
+"Forrest Gump",
+"Forrest Gump"
+],
+[
+"Cast Away",
+"Cast Away"
+]
+],
+"a": 3,
+"xe": "'Cast Away' (2000).",
+"xm": "'Cast Away' (2000)."
+},
+{
+"k": "me-183",
+"t": "MC",
+"d": "H",
+"en": "Which film features the line 'Life is like a box of chocolates'?",
+"ms": "Filem manakah memaparkan dialog 'Life is like a box of chocolates'?",
+"o": [
+[
+"Forrest Gump",
+"Forrest Gump"
+],
+[
+"Big",
+"Big"
+],
+[
+"Cast Away",
+"Cast Away"
+],
+[
+"Philadelphia",
+"Philadelphia"
+]
+],
+"a": 0,
+"xe": "'Forrest Gump' (1994).",
+"xm": "'Forrest Gump' (1994)."
+},
+{
+"k": "me-184",
+"t": "MC",
+"d": "H",
+"en": "Which film won Best Picture at the 2009 Oscars, set in Mumbai?",
+"ms": "Filem manakah memenangi Filem Terbaik di Oscar 2009, berlatarkan Mumbai?",
+"o": [
+[
+"Life of Pi",
+"Life of Pi"
+],
+[
+"Lion",
+"Lion"
+],
+[
+"The Namesake",
+"The Namesake"
+],
+[
+"Slumdog Millionaire",
+"Slumdog Millionaire"
+]
+],
+"a": 3,
+"xe": "'Slumdog Millionaire'.",
+"xm": "'Slumdog Millionaire'."
+},
+{
+"k": "me-185",
+"t": "MC",
+"d": "H",
+"en": "Which film is about a group of friends going on a gold-hunting adventure with a pirate map in 1985?",
+"ms": "Filem manakah tentang sekumpulan kawan memburu harta dengan peta lanun pada 1985?",
+"o": [
+[
+"Stand by Me",
+"Stand by Me"
+],
+[
+"E.T.",
+"E.T."
+],
+[
+"Gremlins",
+"Gremlins"
+],
+[
+"The Goonies",
+"The Goonies"
+]
+],
+"a": 3,
+"xe": "'The Goonies' (1985).",
+"xm": "'The Goonies' (1985)."
+},
+{
+"k": "me-186",
+"t": "MC",
+"d": "H",
+"en": "Which film features the Ghostbusters' slogan 'Who you gonna call?'",
+"ms": "Filem manakah memaparkan slogan 'Who you gonna call?'",
+"o": [
+[
+"Gremlins",
+"Gremlins"
+],
+[
+"Ghostbusters",
+"Ghostbusters"
+],
+[
+"Beetlejuice",
+"Beetlejuice"
+],
+[
+"Casper",
+"Casper"
+]
+],
+"a": 1,
+"xe": "'Ghostbusters' (1984).",
+"xm": "'Ghostbusters' (1984)."
+},
+{
+"k": "me-187",
+"t": "MC",
+"d": "H",
+"en": "Which film features the Na'vi on the moon Pandora?",
+"ms": "Filem manakah menampilkan Na'vi di bulan Pandora?",
+"o": [
+[
+"Star Wars",
+"Star Wars"
+],
+[
+"Elysium",
+"Elysium"
+],
+[
+"Avatar",
+"Avatar"
+],
+[
+"Dune",
+"Dune"
+]
+],
+"a": 2,
+"xe": "'Avatar' (2009).",
+"xm": "'Avatar' (2009)."
+},
+{
+"k": "me-188",
+"t": "MC",
+"d": "H",
+"en": "Which desert planet is the setting of 'Dune'?",
+"ms": "Planet gurun manakah latar 'Dune'?",
+"o": [
+[
+"Arrakis",
+"Arrakis"
+],
+[
+"Tatooine",
+"Tatooine"
+],
+[
+"Jakku",
+"Jakku"
+],
+[
+"Pandora",
+"Pandora"
+]
+],
+"a": 0,
+"xe": "Arrakis.",
+"xm": "Arrakis."
+},
+{
+"k": "me-189",
+"t": "MC",
+"d": "H",
+"en": "Which desert planet is Luke Skywalker's home in 'Star Wars'?",
+"ms": "Planet gurun manakah rumah Luke Skywalker dalam 'Star Wars'?",
+"o": [
+[
+"Tatooine",
+"Tatooine"
+],
+[
+"Arrakis",
+"Arrakis"
+],
+[
+"Hoth",
+"Hoth"
+],
+[
+"Endor",
+"Endor"
+]
+],
+"a": 0,
+"xe": "Tatooine.",
+"xm": "Tatooine."
+},
+{
+"k": "me-190",
+"t": "TF",
+"d": "H",
+"en": "'The Lion King' (2019) is a computer-animated remake.",
+"ms": "'The Lion King' (2019) ialah pembikinan semula animasi komputer.",
+"a": true,
+"xe": "Photorealistic CGI.",
+"xm": "CGI fotorealistik."
+},
+{
+"k": "me-191",
+"t": "TF",
+"d": "H",
+"en": "Chris Hemsworth plays Thor in the Marvel films.",
+"ms": "Chris Hemsworth memegang watak Thor dalam filem Marvel.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "me-192",
+"t": "MC",
+"d": "X",
+"en": "Which actor played James Bond in seven Eon films, from 1973 to 1985?",
+"ms": "Pelakon manakah memegang watak James Bond dalam tujuh filem Eon, dari 1973 hingga 1985?",
+"o": [
+[
+"Pierce Brosnan",
+"Pierce Brosnan"
+],
+[
+"Timothy Dalton",
+"Timothy Dalton"
+],
+[
+"Roger Moore",
+"Roger Moore"
+],
+[
+"Sean Connery",
+"Sean Connery"
+]
+],
+"a": 2,
+"xe": "Roger Moore.",
+"xm": "Roger Moore."
+},
+{
+"k": "me-193",
+"t": "MC",
+"d": "X",
+"en": "Which Fritz Lang silent film features the robot Maria?",
+"ms": "Filem bisu Fritz Lang manakah menampilkan robot Maria?",
+"o": [
+[
+"Metropolis",
+"Metropolis"
+],
+[
+"Nosferatu",
+"Nosferatu"
+],
+[
+"The Cabinet of Dr Caligari",
+"The Cabinet of Dr Caligari"
+],
+[
+"Sunrise",
+"Sunrise"
+]
+],
+"a": 0,
+"xe": "'Metropolis' (1927).",
+"xm": "'Metropolis' (1927)."
+},
+{
+"k": "me-194",
+"t": "MC",
+"d": "X",
+"en": "Which film won Best Picture at the 2023 Oscars?",
+"ms": "Filem manakah memenangi Filem Terbaik di Oscar 2023?",
+"o": [
+[
+"All Quiet on the Western Front",
+"All Quiet on the Western Front"
+],
+[
+"Everything Everywhere All at Once",
+"Everything Everywhere All at Once"
+],
+[
+"Top Gun: Maverick",
+"Top Gun: Maverick"
+],
+[
+"The Banshees of Inisherin",
+"The Banshees of Inisherin"
+]
+],
+"a": 1,
+"xe": "It won 7 Oscars.",
+"xm": "Ia memenangi 7 Oscar."
+},
+{
+"k": "me-195",
+"t": "MC",
+"d": "X",
+"en": "Which 1994 film won Best Picture over 'Pulp Fiction' and 'The Shawshank Redemption'?",
+"ms": "Filem 1994 manakah memenangi Filem Terbaik mengatasi 'Pulp Fiction' dan 'The Shawshank Redemption'?",
+"o": [
+[
+"Speed",
+"Speed"
+],
+[
+"Forrest Gump",
+"Forrest Gump"
+],
+[
+"Quiz Show",
+"Quiz Show"
+],
+[
+"Four Weddings and a Funeral",
+"Four Weddings and a Funeral"
+]
+],
+"a": 1,
+"xe": "'Forrest Gump'.",
+"xm": "'Forrest Gump'."
+},
+{
+"k": "me-196",
+"t": "MC",
+"d": "X",
+"en": "Which prison is the setting of 'The Shawshank Redemption'?",
+"ms": "Penjara manakah latar 'The Shawshank Redemption'?",
+"o": [
+[
+"Alcatraz",
+"Alcatraz"
+],
+[
+"Sing Sing",
+"Sing Sing"
+],
+[
+"Folsom",
+"Folsom"
+],
+[
+"Shawshank State Penitentiary",
+"Penjara Shawshank"
+]
+],
+"a": 3,
+"xe": "Shawshank, in Maine.",
+"xm": "Shawshank, di Maine."
+},
+{
+"k": "me-197",
+"t": "MC",
+"d": "X",
+"en": "Which author wrote the novella behind 'The Shawshank Redemption'?",
+"ms": "Penulis manakah menulis novella asas 'The Shawshank Redemption'?",
+"o": [
+[
+"Stephen King",
+"Stephen King"
+],
+[
+"John Grisham",
+"John Grisham"
+],
+[
+"Michael Crichton",
+"Michael Crichton"
+],
+[
+"Dean Koontz",
+"Dean Koontz"
+]
+],
+"a": 0,
+"xe": "Stephen King.",
+"xm": "Stephen King."
+},
+{
+"k": "me-198",
+"t": "MC",
+"d": "X",
+"en": "Which author wrote the novel 'Jurassic Park'?",
+"ms": "Penulis manakah menulis novel 'Jurassic Park'?",
+"o": [
+[
+"Arthur C. Clarke",
+"Arthur C. Clarke"
+],
+[
+"Tom Clancy",
+"Tom Clancy"
+],
+[
+"Michael Crichton",
+"Michael Crichton"
+],
+[
+"Stephen King",
+"Stephen King"
+]
+],
+"a": 2,
+"xe": "Michael Crichton.",
+"xm": "Michael Crichton."
+},
+{
+"k": "me-199",
+"t": "MC",
+"d": "X",
+"en": "Which actor voiced Woody in 'Toy Story'?",
+"ms": "Pelakon manakah menyuarakan Woody dalam 'Toy Story'?",
+"o": [
+[
+"Robin Williams",
+"Robin Williams"
+],
+[
+"Tom Hanks",
+"Tom Hanks"
+],
+[
+"Tim Allen",
+"Tim Allen"
+],
+[
+"Billy Crystal",
+"Billy Crystal"
+]
+],
+"a": 1,
+"xe": "Tom Hanks.",
+"xm": "Tom Hanks."
+},
+{
+"k": "me-200",
+"t": "MC",
+"d": "X",
+"en": "Which actor voiced the Genie in 'Aladdin' (1992)?",
+"ms": "Pelakon manakah menyuarakan Jin dalam 'Aladdin' (1992)?",
+"o": [
+[
+"Jim Carrey",
+"Jim Carrey"
+],
+[
+"Robin Williams",
+"Robin Williams"
+],
+[
+"Will Smith",
+"Will Smith"
+],
+[
+"Eddie Murphy",
+"Eddie Murphy"
+]
+],
+"a": 1,
+"xe": "Robin Williams.",
+"xm": "Robin Williams."
+},
+{
+"k": "me-201",
+"t": "MC",
+"d": "X",
+"en": "Which actor voiced Donkey in 'Shrek'?",
+"ms": "Pelakon manakah menyuarakan Donkey dalam 'Shrek'?",
+"o": [
+[
+"Will Smith",
+"Will Smith"
+],
+[
+"Eddie Murphy",
+"Eddie Murphy"
+],
+[
+"Mike Myers",
+"Mike Myers"
+],
+[
+"Chris Rock",
+"Chris Rock"
+]
+],
+"a": 1,
+"xe": "Eddie Murphy.",
+"xm": "Eddie Murphy."
+},
+{
+"k": "me-202",
+"t": "TF",
+"d": "X",
+"en": "Mike Myers voiced Shrek.",
+"ms": "Mike Myers menyuarakan Shrek.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "me-203",
+"t": "MC",
+"d": "X",
+"en": "Which film won Best Picture at the 2025 Oscars?",
+"ms": "Filem manakah memenangi Filem Terbaik di Oscar 2025?",
+"o": [
+[
+"Conclave",
+"Conclave"
+],
+[
+"Emilia Pérez",
+"Emilia Pérez"
+],
+[
+"Anora",
+"Anora"
+],
+[
+"The Brutalist",
+"The Brutalist"
+]
+],
+"a": 2,
+"xe": "'Anora' won five Oscars.",
+"xm": "'Anora' memenangi lima Oscar."
 }
 ]
 }
