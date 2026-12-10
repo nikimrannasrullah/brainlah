@@ -47,7 +47,7 @@ BrainLah is a game-show style quiz for parties, family nights and classrooms.
 | 🎮 **Two game modes** | **Classic Quiz** (mixed formats, many categories) and **True / False Challenge** |
 | 🔤 **Four answer formats, mixed in one game** | Multiple choice (2–4 options), typed text, numeric input (decimals, negatives, fractions, %), true/false |
 | 🇲🇾 **Bilingual** | Every screen, question and explanation in English or Bahasa Melayu |
-| 📚 **Built-in question bank** | 20 categories (8 Malaysian, 12 international), four difficulty levels, stored locally |
+| 📚 **Built-in question bank** | 1,003 bilingual questions in 20 categories (8 Malaysian, 12 international), four difficulty levels, stored locally |
 | 🔒 **Server-authoritative** | The server owns timers, answer checking and scoring. Answers are never sent to phones before the reveal |
 | 🔁 **Reconnection** | Players and the host can refresh or drop off Wi-Fi and pick up where they left off |
 | 🛠️ **Admin dashboard** | Create/edit questions, translations, categories, verification status, import/export, statistics |
@@ -298,7 +298,7 @@ Minimal import example:
 
 ### About the built-in question bank
 
-The built-in questions are original, written for BrainLah, and stored in `prisma/seed/questions/`. Questions on stable facts (and all arithmetic, which is checked by code) are marked **Approved**. Questions on facts that can change over time (brands, entertainment, sports records and similar) are marked **Needs review** and stay out of games until someone checks and approves them in the dashboard. A quick human review of the bank is recommended before playing with a wide audience.
+The 1,003 built-in questions (608 multiple choice, 212 true/false, 118 numeric, 65 typed answer) are original, written for BrainLah, and stored in `prisma/seed/questions/`. Questions on stable facts (and all arithmetic, which is checked by code) are marked **Approved**. Questions on facts that can change over time (brands, entertainment, sports records and similar) are marked **Needs review** and stay out of games until someone checks and approves them in the dashboard. 16 questions start out as Needs review: filter by that status under **Questions** in the admin dashboard to see them. A quick human review of the bank is recommended before playing with a wide audience.
 
 ---
 
