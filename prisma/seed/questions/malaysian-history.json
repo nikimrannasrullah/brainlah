@@ -1143,6 +1143,3655 @@
 "a": 1786,
 "xe": "Francis Light landed in Penang in 1786.",
 "xm": "Francis Light mendarat di Pulau Pinang pada 1786."
+},
+{
+"k": "myh-051",
+"t": "MC",
+"d": "E",
+"en": "Which European country built the A Famosa fortress in Melaka?",
+"ms": "Negara Eropah manakah membina kubu A Famosa di Melaka?",
+"o": [
+[
+"Britain",
+"Britain"
+],
+[
+"Netherlands",
+"Belanda"
+],
+[
+"Spain",
+"Sepanyol"
+],
+[
+"Portugal",
+"Portugal"
+]
+],
+"a": 3,
+"xe": "Built after the 1511 conquest.",
+"xm": "Dibina selepas penaklukan 1511."
+},
+{
+"k": "myh-052",
+"t": "MC",
+"d": "E",
+"en": "Who is known as 'Bapa Kemerdekaan' (Father of Independence)?",
+"ms": "Siapakah dikenali sebagai 'Bapa Kemerdekaan'?",
+"o": [
+[
+"Tun Hussein Onn",
+"Tun Hussein Onn"
+],
+[
+"Tun Dr Mahathir",
+"Tun Dr Mahathir"
+],
+[
+"Tunku Abdul Rahman",
+"Tunku Abdul Rahman"
+],
+[
+"Tun Abdul Razak",
+"Tun Abdul Razak"
+]
+],
+"a": 2,
+"xe": "Tunku Abdul Rahman.",
+"xm": "Tunku Abdul Rahman."
+},
+{
+"k": "myh-053",
+"t": "MC",
+"d": "E",
+"en": "What does 'Merdeka' mean?",
+"ms": "Apakah maksud 'Merdeka' dalam bahasa Inggeris?",
+"o": [
+[
+"Peace",
+"Peace"
+],
+[
+"Victory",
+"Victory"
+],
+[
+"Independence",
+"Independence"
+],
+[
+"Unity",
+"Unity"
+]
+],
+"a": 2,
+"xe": "Merdeka means independence or freedom.",
+"xm": "Merdeka bermaksud bebas."
+},
+{
+"k": "myh-054",
+"t": "MC",
+"d": "E",
+"en": "Which metal mined in Perak and Selangor made Malaya rich in the 1800s?",
+"ms": "Logam manakah dilombong di Perak dan Selangor menjadikan Tanah Melayu kaya pada 1800-an?",
+"o": [
+[
+"Gold",
+"Emas"
+],
+[
+"Iron",
+"Besi"
+],
+[
+"Copper",
+"Tembaga"
+],
+[
+"Tin",
+"Bijih timah"
+]
+],
+"a": 3,
+"xe": "Tin mining boomed.",
+"xm": "Perlombongan bijih timah berkembang pesat."
+},
+{
+"k": "myh-055",
+"t": "MC",
+"d": "E",
+"en": "Which crop, brought from Brazil, became a huge Malayan industry?",
+"ms": "Tanaman manakah, dibawa dari Brazil, menjadi industri besar Tanah Melayu?",
+"o": [
+[
+"Sugar",
+"Tebu"
+],
+[
+"Cocoa",
+"Koko"
+],
+[
+"Rubber",
+"Getah"
+],
+[
+"Coffee",
+"Kopi"
+]
+],
+"a": 2,
+"xe": "Rubber.",
+"xm": "Getah."
+},
+{
+"k": "myh-056",
+"t": "MC",
+"d": "E",
+"en": "Which state left Malaysia in 1965?",
+"ms": "Negeri manakah keluar dari Malaysia pada 1965?",
+"o": [
+[
+"Brunei",
+"Brunei"
+],
+[
+"Sabah",
+"Sabah"
+],
+[
+"Penang",
+"Pulau Pinang"
+],
+[
+"Singapore",
+"Singapura"
+]
+],
+"a": 3,
+"xe": "Singapore became independent.",
+"xm": "Singapura menjadi negara merdeka."
+},
+{
+"k": "myh-057",
+"t": "MC",
+"d": "E",
+"en": "What was the country called before Malaysia was formed in 1963?",
+"ms": "Apakah nama negara sebelum Malaysia dibentuk pada 1963?",
+"o": [
+[
+"Straits Settlements",
+"Negeri-Negeri Selat"
+],
+[
+"Malacca",
+"Melaka"
+],
+[
+"Federation of Malaya",
+"Persekutuan Tanah Melayu"
+],
+[
+"Borneo",
+"Borneo"
+]
+],
+"a": 2,
+"xe": "The Federation of Malaya.",
+"xm": "Persekutuan Tanah Melayu."
+},
+{
+"k": "myh-058",
+"t": "MC",
+"d": "E",
+"en": "Who was Malaysia's fourth Prime Minister?",
+"ms": "Siapakah Perdana Menteri Malaysia keempat?",
+"o": [
+[
+"Mahathir Mohamad",
+"Mahathir Mohamad"
+],
+[
+"Abdullah Ahmad Badawi",
+"Abdullah Ahmad Badawi"
+],
+[
+"Hussein Onn",
+"Hussein Onn"
+],
+[
+"Najib Razak",
+"Najib Razak"
+]
+],
+"a": 0,
+"xe": "Dr Mahathir, from 1981.",
+"xm": "Dr Mahathir, mulai 1981."
+},
+{
+"k": "myh-059",
+"t": "MC",
+"d": "E",
+"en": "Which Prime Minister served the longest in total?",
+"ms": "Perdana Menteri manakah berkhidmat paling lama secara keseluruhan?",
+"o": [
+[
+"Tunku Abdul Rahman",
+"Tunku Abdul Rahman"
+],
+[
+"Najib Razak",
+"Najib Razak"
+],
+[
+"Abdul Razak",
+"Abdul Razak"
+],
+[
+"Mahathir Mohamad",
+"Mahathir Mohamad"
+]
+],
+"a": 3,
+"xe": "About 24 years over two terms.",
+"xm": "Kira-kira 24 tahun dalam dua penggal."
+},
+{
+"k": "myh-060",
+"t": "MC",
+"d": "E",
+"en": "Which Malaysia Airlines flight disappeared in March 2014?",
+"ms": "Penerbangan Malaysia Airlines manakah hilang pada Mac 2014?",
+"o": [
+[
+"MH370",
+"MH370"
+],
+[
+"MH17",
+"MH17"
+],
+[
+"MH1",
+"MH1"
+],
+[
+"MH777",
+"MH777"
+]
+],
+"a": 0,
+"xe": "MH370, en route to Beijing.",
+"xm": "MH370, dalam perjalanan ke Beijing."
+},
+{
+"k": "myh-061",
+"t": "MC",
+"d": "E",
+"en": "Who was the first Malaysian in space, in 2007?",
+"ms": "Siapakah rakyat Malaysia pertama ke angkasa lepas pada 2007?",
+"o": [
+[
+"Mahathir Mohamad",
+"Mahathir Mohamad"
+],
+[
+"Lee Chong Wei",
+"Lee Chong Wei"
+],
+[
+"Sheikh Muszaphar Shukor",
+"Sheikh Muszaphar Shukor"
+],
+[
+"Azhar Mansor",
+"Azhar Mansor"
+]
+],
+"a": 2,
+"xe": "He flew to the International Space Station.",
+"xm": "Beliau terbang ke Stesen Angkasa Antarabangsa."
+},
+{
+"k": "myh-062",
+"t": "MC",
+"d": "E",
+"en": "Who led Malaya when Malaysia was formed in 1963?",
+"ms": "Siapakah memimpin ketika Malaysia dibentuk pada 1963?",
+"o": [
+[
+"Hussein Onn",
+"Hussein Onn"
+],
+[
+"Tunku Abdul Rahman",
+"Tunku Abdul Rahman"
+],
+[
+"Abdul Razak",
+"Abdul Razak"
+],
+[
+"Mahathir",
+"Mahathir"
+]
+],
+"a": 1,
+"xe": "Tunku Abdul Rahman.",
+"xm": "Tunku Abdul Rahman."
+},
+{
+"k": "myh-063",
+"t": "MC",
+"d": "E",
+"en": "Which famous sultanate was based in Melaka?",
+"ms": "Kesultanan terkenal manakah berpusat di Melaka?",
+"o": [
+[
+"Aceh Sultanate",
+"Kesultanan Aceh"
+],
+[
+"Malacca Sultanate",
+"Kesultanan Melayu Melaka"
+],
+[
+"Johor Sultanate",
+"Kesultanan Johor"
+],
+[
+"Brunei Sultanate",
+"Kesultanan Brunei"
+]
+],
+"a": 1,
+"xe": "Founded around 1400.",
+"xm": "Diasaskan sekitar 1400."
+},
+{
+"k": "myh-064",
+"t": "MC",
+"d": "E",
+"en": "Which country ruled Malaya for the longest time before independence?",
+"ms": "Negara manakah memerintah Tanah Melayu paling lama sebelum merdeka?",
+"o": [
+[
+"China",
+"China"
+],
+[
+"Britain",
+"Britain"
+],
+[
+"Japan",
+"Jepun"
+],
+[
+"Thailand",
+"Thailand"
+]
+],
+"a": 1,
+"xe": "British rule lasted well over a century.",
+"xm": "Pemerintahan British lebih seabad."
+},
+{
+"k": "myh-065",
+"t": "MC",
+"d": "E",
+"en": "Which states joined Malaya and Singapore to form Malaysia in 1963?",
+"ms": "Negeri manakah menyertai Tanah Melayu dan Singapura membentuk Malaysia pada 1963?",
+"o": [
+[
+"Brunei and Sabah",
+"Brunei dan Sabah"
+],
+[
+"Sarawak and Brunei",
+"Sarawak dan Brunei"
+],
+[
+"Johor and Penang",
+"Johor dan Pulau Pinang"
+],
+[
+"Sabah and Sarawak",
+"Sabah dan Sarawak"
+]
+],
+"a": 3,
+"xe": "Sabah and Sarawak.",
+"xm": "Sabah dan Sarawak."
+},
+{
+"k": "myh-066",
+"t": "MC",
+"d": "E",
+"en": "Who was Malaysia's fifth Prime Minister, known as 'Pak Lah'?",
+"ms": "Siapakah Perdana Menteri kelima, dikenali sebagai 'Pak Lah'?",
+"o": [
+[
+"Abdullah Ahmad Badawi",
+"Abdullah Ahmad Badawi"
+],
+[
+"Najib Razak",
+"Najib Razak"
+],
+[
+"Muhyiddin Yassin",
+"Muhyiddin Yassin"
+],
+[
+"Hussein Onn",
+"Hussein Onn"
+]
+],
+"a": 0,
+"xe": "Pak Lah, 2003–2009.",
+"xm": "Pak Lah, 2003–2009."
+},
+{
+"k": "myh-067",
+"t": "MC",
+"d": "E",
+"en": "Who was Malaysia's sixth Prime Minister?",
+"ms": "Siapakah Perdana Menteri Malaysia keenam?",
+"o": [
+[
+"Abdullah Ahmad Badawi",
+"Abdullah Ahmad Badawi"
+],
+[
+"Ismail Sabri",
+"Ismail Sabri"
+],
+[
+"Muhyiddin Yassin",
+"Muhyiddin Yassin"
+],
+[
+"Najib Razak",
+"Najib Razak"
+]
+],
+"a": 3,
+"xe": "Najib Razak, 2009–2018.",
+"xm": "Najib Razak, 2009–2018."
+},
+{
+"k": "myh-068",
+"t": "MC",
+"d": "E",
+"en": "What was Sabah called before 1963?",
+"ms": "Apakah nama Sabah sebelum 1963?",
+"o": [
+[
+"Labuan",
+"Labuan"
+],
+[
+"Brunei",
+"Brunei"
+],
+[
+"North Borneo",
+"Borneo Utara"
+],
+[
+"Sarawak",
+"Sarawak"
+]
+],
+"a": 2,
+"xe": "North Borneo.",
+"xm": "Borneo Utara."
+},
+{
+"k": "myh-069",
+"t": "MC",
+"d": "E",
+"en": "Which empire was Japan fighting against when it invaded Malaya in 1941?",
+"ms": "Empayar manakah dilawan Jepun ketika menyerang Tanah Melayu pada 1941?",
+"o": [
+[
+"British Empire",
+"Empayar British"
+],
+[
+"French Empire",
+"Empayar Perancis"
+],
+[
+"Dutch Empire",
+"Empayar Belanda"
+],
+[
+"Portuguese Empire",
+"Empayar Portugis"
+]
+],
+"a": 0,
+"xe": "Malaya was British.",
+"xm": "Tanah Melayu milik British."
+},
+{
+"k": "myh-070",
+"t": "MC",
+"d": "E",
+"en": "Which famous Melaka stone gateway is all that remains of A Famosa?",
+"ms": "Pintu gerbang batu terkenal manakah satu-satunya baki A Famosa?",
+"o": [
+[
+"Porta de Santiago",
+"Porta de Santiago"
+],
+[
+"Stadthuys",
+"Stadthuys"
+],
+[
+"Christ Church",
+"Christ Church"
+],
+[
+"St Paul's Church",
+"St Paul's Church"
+]
+],
+"a": 0,
+"xe": "Porta de Santiago.",
+"xm": "Porta de Santiago."
+},
+{
+"k": "myh-071",
+"t": "TF",
+"d": "E",
+"en": "Singapore was once part of Malaysia.",
+"ms": "Singapura pernah menjadi sebahagian Malaysia.",
+"a": true,
+"xe": "From 1963 to 1965.",
+"xm": "Dari 1963 hingga 1965."
+},
+{
+"k": "myh-072",
+"t": "TF",
+"d": "E",
+"en": "Brunei is part of Malaysia.",
+"ms": "Brunei ialah sebahagian Malaysia.",
+"a": false,
+"xe": "Brunei chose not to join.",
+"xm": "Brunei memilih untuk tidak menyertai."
+},
+{
+"k": "myh-073",
+"t": "TF",
+"d": "E",
+"en": "Mahathir Mohamad served as Prime Minister twice.",
+"ms": "Mahathir Mohamad pernah menjadi Perdana Menteri dua kali.",
+"a": true,
+"xe": "1981–2003 and 2018–2020.",
+"xm": "1981–2003 dan 2018–2020."
+},
+{
+"k": "myh-074",
+"t": "TF",
+"d": "E",
+"en": "Tunku Abdul Rahman was a prince of Kedah.",
+"ms": "Tunku Abdul Rahman ialah putera Kedah.",
+"a": true,
+"xe": "Son of Sultan Abdul Hamid of Kedah.",
+"xm": "Putera Sultan Abdul Hamid dari Kedah."
+},
+{
+"k": "myh-075",
+"t": "TF",
+"d": "E",
+"en": "The Japanese occupied Malaya during World War I.",
+"ms": "Jepun menduduki Tanah Melayu semasa Perang Dunia Pertama.",
+"a": false,
+"xe": "It was during World War II.",
+"xm": "Semasa Perang Dunia Kedua."
+},
+{
+"k": "myh-076",
+"t": "TF",
+"d": "E",
+"en": "Melaka was once ruled by the Dutch.",
+"ms": "Melaka pernah diperintah oleh Belanda.",
+"a": true,
+"xe": "From 1641 to 1824.",
+"xm": "Dari 1641 hingga 1824."
+},
+{
+"k": "myh-077",
+"t": "TF",
+"d": "E",
+"en": "Tun Abdul Razak was Malaysia's second Prime Minister.",
+"ms": "Tun Abdul Razak ialah Perdana Menteri kedua.",
+"a": true,
+"xe": "1970–1976.",
+"xm": "1970–1976."
+},
+{
+"k": "myh-078",
+"t": "TF",
+"d": "E",
+"en": "Tin mining helped Kuala Lumpur grow.",
+"ms": "Perlombongan bijih timah membantu Kuala Lumpur berkembang.",
+"a": true,
+"xe": "KL began as a tin-mining town.",
+"xm": "KL bermula sebagai pekan lombong bijih timah."
+},
+{
+"k": "myh-079",
+"t": "TF",
+"d": "E",
+"en": "The Malacca Sultanate was founded after independence in 1957.",
+"ms": "Kesultanan Melaka diasaskan selepas merdeka 1957.",
+"a": false,
+"xe": "It began around 1400.",
+"xm": "Ia bermula sekitar 1400."
+},
+{
+"k": "myh-080",
+"t": "TF",
+"d": "E",
+"en": "Kuala Lumpur hosted the Commonwealth Games in 1998.",
+"ms": "Kuala Lumpur menjadi tuan rumah Sukan Komanwel 1998.",
+"a": true,
+"xe": "The first in Asia.",
+"xm": "Yang pertama di Asia."
+},
+{
+"k": "myh-081",
+"t": "TX",
+"d": "E",
+"en": "Which Malaysian flight number vanished in 2014?",
+"ms": "Nombor penerbangan Malaysia manakah hilang pada 2014?",
+"a": "MH370",
+"am": [
+"MH370"
+],
+"xe": "MH370.",
+"xm": "MH370."
+},
+{
+"k": "myh-082",
+"t": "NUM",
+"d": "E",
+"en": "How many Prime Ministers did Malaysia have before Mahathir's first term in 1981?",
+"ms": "Berapakah Perdana Menteri sebelum penggal pertama Mahathir pada 1981?",
+"a": 3,
+"xe": "Tunku, Razak and Hussein Onn.",
+"xm": "Tunku, Razak dan Hussein Onn."
+},
+{
+"k": "myh-083",
+"t": "MC",
+"d": "N",
+"en": "Which Chinese admiral visited Melaka several times in the early 1400s?",
+"ms": "Laksamana China manakah melawat Melaka beberapa kali pada awal 1400-an?",
+"o": [
+[
+"Kublai Khan",
+"Kublai Khan"
+],
+[
+"Marco Polo",
+"Marco Polo"
+],
+[
+"Ibn Battuta",
+"Ibn Battuta"
+],
+[
+"Cheng Ho (Zheng He)",
+"Cheng Ho (Zheng He)"
+]
+],
+"a": 3,
+"xe": "Admiral Zheng He.",
+"xm": "Laksamana Cheng Ho."
+},
+{
+"k": "myh-084",
+"t": "MC",
+"d": "N",
+"en": "Which Chinese princess, according to the Malay Annals, married Sultan Mansur Shah?",
+"ms": "Puteri China manakah, menurut Sejarah Melayu, berkahwin dengan Sultan Mansur Shah?",
+"o": [
+[
+"Puteri Saadong",
+"Puteri Saadong"
+],
+[
+"Hang Li Po",
+"Hang Li Po"
+],
+[
+"Puteri Gunung Ledang",
+"Puteri Gunung Ledang"
+],
+[
+"Tun Fatimah",
+"Tun Fatimah"
+]
+],
+"a": 1,
+"xe": "Hang Li Po.",
+"xm": "Hang Li Po."
+},
+{
+"k": "myh-085",
+"t": "MC",
+"d": "N",
+"en": "Who led the Portuguese conquest of Melaka in 1511?",
+"ms": "Siapakah memimpin penaklukan Portugis ke atas Melaka pada 1511?",
+"o": [
+[
+"Francis Light",
+"Francis Light"
+],
+[
+"Afonso de Albuquerque",
+"Afonso de Albuquerque"
+],
+[
+"Vasco da Gama",
+"Vasco da Gama"
+],
+[
+"Ferdinand Magellan",
+"Ferdinand Magellan"
+]
+],
+"a": 1,
+"xe": "Afonso de Albuquerque.",
+"xm": "Afonso de Albuquerque."
+},
+{
+"k": "myh-086",
+"t": "MC",
+"d": "N",
+"en": "Which British Resident of Perak was killed at Pasir Salak in 1875?",
+"ms": "Residen British Perak manakah dibunuh di Pasir Salak pada 1875?",
+"o": [
+[
+"Francis Light",
+"Francis Light"
+],
+[
+"J. W. W. Birch",
+"J. W. W. Birch"
+],
+[
+"Frank Swettenham",
+"Frank Swettenham"
+],
+[
+"Hugh Low",
+"Hugh Low"
+]
+],
+"a": 1,
+"xe": "James W. W. Birch.",
+"xm": "James W. W. Birch."
+},
+{
+"k": "myh-087",
+"t": "MC",
+"d": "N",
+"en": "Who led the Malayan Communist Party during the Emergency?",
+"ms": "Siapakah memimpin Parti Komunis Malaya semasa Darurat?",
+"o": [
+[
+"Lai Teck",
+"Lai Teck"
+],
+[
+"Rashid Maidin",
+"Rashid Maidin"
+],
+[
+"Abdullah CD",
+"Abdullah CD"
+],
+[
+"Chin Peng",
+"Chin Peng"
+]
+],
+"a": 3,
+"xe": "Chin Peng.",
+"xm": "Chin Peng."
+},
+{
+"k": "myh-088",
+"t": "MC",
+"d": "N",
+"en": "When did Singapore fall to the Japanese?",
+"ms": "Bilakah Singapura jatuh ke tangan Jepun?",
+"o": [
+[
+"February 1942",
+"Februari 1942"
+],
+[
+"December 1941",
+"Disember 1941"
+],
+[
+"August 1945",
+"Ogos 1945"
+],
+[
+"March 1943",
+"Mac 1943"
+]
+],
+"a": 0,
+"xe": "15 February 1942.",
+"xm": "15 Februari 1942."
+},
+{
+"k": "myh-089",
+"t": "MC",
+"d": "N",
+"en": "Which Pahang warrior fought the British in the 1890s and is the subject of a 2022 film?",
+"ms": "Pahlawan Pahang manakah menentang British pada 1890-an dan menjadi subjek filem 2022?",
+"o": [
+[
+"Mat Kilau",
+"Mat Kilau"
+],
+[
+"Tok Janggut",
+"Tok Janggut"
+],
+[
+"Mat Salleh",
+"Mat Salleh"
+],
+[
+"Rosli Dhobi",
+"Rosli Dhobi"
+]
+],
+"a": 0,
+"xe": "Mat Kilau.",
+"xm": "Mat Kilau."
+},
+{
+"k": "myh-090",
+"t": "MC",
+"d": "N",
+"en": "Which Kapitan Cina is credited with developing early Kuala Lumpur?",
+"ms": "Kapitan Cina manakah dikreditkan membangunkan Kuala Lumpur awal?",
+"o": [
+[
+"Loke Yew",
+"Loke Yew"
+],
+[
+"Chung Keng Quee",
+"Chung Keng Quee"
+],
+[
+"Tan Cheng Lock",
+"Tan Cheng Lock"
+],
+[
+"Yap Ah Loy",
+"Yap Ah Loy"
+]
+],
+"a": 3,
+"xe": "Yap Ah Loy.",
+"xm": "Yap Ah Loy."
+},
+{
+"k": "myh-091",
+"t": "MC",
+"d": "N",
+"en": "Who founded UMNO in 1946?",
+"ms": "Siapakah mengasaskan UMNO pada 1946?",
+"o": [
+[
+"Tunku Abdul Rahman",
+"Tunku Abdul Rahman"
+],
+[
+"Abdul Razak",
+"Abdul Razak"
+],
+[
+"Burhanuddin al-Helmy",
+"Burhanuddin al-Helmy"
+],
+[
+"Onn Jaafar",
+"Onn Jaafar"
+]
+],
+"a": 3,
+"xe": "Dato' Onn Jaafar.",
+"xm": "Dato' Onn Jaafar."
+},
+{
+"k": "myh-092",
+"t": "MC",
+"d": "N",
+"en": "Which regional organisation did Malaysia co-found in 1967?",
+"ms": "Pertubuhan serantau manakah diasaskan bersama oleh Malaysia pada 1967?",
+"o": [
+[
+"APEC",
+"APEC"
+],
+[
+"Commonwealth",
+"Komanwel"
+],
+[
+"OIC",
+"OIC"
+],
+[
+"ASEAN",
+"ASEAN"
+]
+],
+"a": 3,
+"xe": "ASEAN, founded in Bangkok.",
+"xm": "ASEAN, diasaskan di Bangkok."
+},
+{
+"k": "myh-093",
+"t": "MC",
+"d": "N",
+"en": "Which Prime Minister is Najib Razak's father?",
+"ms": "Perdana Menteri manakah bapa Najib Razak?",
+"o": [
+[
+"Tunku Abdul Rahman",
+"Tunku Abdul Rahman"
+],
+[
+"Abdullah Badawi",
+"Abdullah Badawi"
+],
+[
+"Abdul Razak Hussein",
+"Abdul Razak Hussein"
+],
+[
+"Hussein Onn",
+"Hussein Onn"
+]
+],
+"a": 2,
+"xe": "Tun Abdul Razak.",
+"xm": "Tun Abdul Razak."
+},
+{
+"k": "myh-094",
+"t": "MC",
+"d": "N",
+"en": "Which Prime Minister was the son of UMNO founder Onn Jaafar?",
+"ms": "Perdana Menteri manakah anak pengasas UMNO Onn Jaafar?",
+"o": [
+[
+"Najib Razak",
+"Najib Razak"
+],
+[
+"Muhyiddin Yassin",
+"Muhyiddin Yassin"
+],
+[
+"Hussein Onn",
+"Hussein Onn"
+],
+[
+"Abdul Razak",
+"Abdul Razak"
+]
+],
+"a": 2,
+"xe": "Tun Hussein Onn.",
+"xm": "Tun Hussein Onn."
+},
+{
+"k": "myh-095",
+"t": "MC",
+"d": "N",
+"en": "Who founded Singapore as a British trading post in 1819?",
+"ms": "Siapakah mengasaskan Singapura sebagai pelabuhan British pada 1819?",
+"o": [
+[
+"Francis Light",
+"Francis Light"
+],
+[
+"James Brooke",
+"James Brooke"
+],
+[
+"Frank Swettenham",
+"Frank Swettenham"
+],
+[
+"Stamford Raffles",
+"Stamford Raffles"
+]
+],
+"a": 3,
+"xe": "Sir Stamford Raffles.",
+"xm": "Sir Stamford Raffles."
+},
+{
+"k": "myh-096",
+"t": "MC",
+"d": "N",
+"en": "Which Sabah warrior led a rebellion against the North Borneo Company from 1894?",
+"ms": "Pahlawan Sabah manakah memimpin pemberontakan menentang Syarikat Borneo Utara mulai 1894?",
+"o": [
+[
+"Rentap",
+"Rentap"
+],
+[
+"Mat Kilau",
+"Mat Kilau"
+],
+[
+"Tok Janggut",
+"Tok Janggut"
+],
+[
+"Mat Salleh",
+"Mat Salleh"
+]
+],
+"a": 3,
+"xe": "Mat Salleh.",
+"xm": "Mat Salleh."
+},
+{
+"k": "myh-097",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysia Airlines flight was shot down over Ukraine in July 2014?",
+"ms": "Penerbangan Malaysia Airlines manakah ditembak jatuh di Ukraine pada Julai 2014?",
+"o": [
+[
+"MH653",
+"MH653"
+],
+[
+"MH1",
+"MH1"
+],
+[
+"MH17",
+"MH17"
+],
+[
+"MH370",
+"MH370"
+]
+],
+"a": 2,
+"xe": "MH17.",
+"xm": "MH17."
+},
+{
+"k": "myh-098",
+"t": "TF",
+"d": "N",
+"en": "Malaysia's first general election (for Malaya) was held in 1955.",
+"ms": "Pilihan raya umum pertama (Tanah Melayu) diadakan pada 1955.",
+"a": true,
+"xe": "The Alliance won 51 of 52 seats.",
+"xm": "Perikatan memenangi 51 daripada 52 kerusi."
+},
+{
+"k": "myh-099",
+"t": "TF",
+"d": "N",
+"en": "The 13 May 1969 incident happened after a general election.",
+"ms": "Peristiwa 13 Mei 1969 berlaku selepas pilihan raya umum.",
+"a": true,
+"xe": "It followed the May 1969 election.",
+"xm": "Ia berlaku selepas pilihan raya Mei 1969."
+},
+{
+"k": "myh-100",
+"t": "TF",
+"d": "N",
+"en": "The A Famosa fortress was built by the British.",
+"ms": "Kubu A Famosa dibina oleh British.",
+"a": false,
+"xe": "The Portuguese built it in 1511.",
+"xm": "Portugis membinanya pada 1511."
+},
+{
+"k": "myh-101",
+"t": "NUM",
+"d": "N",
+"en": "In what year did the Japanese invade Malaya?",
+"ms": "Pada tahun berapakah Jepun menyerang Tanah Melayu?",
+"a": 1941,
+"xe": "8 December 1941.",
+"xm": "8 Disember 1941."
+},
+{
+"k": "myh-102",
+"t": "MC",
+"d": "H",
+"en": "Who killed J. W. W. Birch, according to history?",
+"ms": "Siapakah membunuh J. W. W. Birch menurut sejarah?",
+"o": [
+[
+"Mat Kilau",
+"Mat Kilau"
+],
+[
+"Tok Janggut",
+"Tok Janggut"
+],
+[
+"Dol Said",
+"Dol Said"
+],
+[
+"Followers of Maharaja Lela",
+"Pengikut Maharaja Lela"
+]
+],
+"a": 3,
+"xe": "Led by Maharaja Lela at Pasir Salak.",
+"xm": "Diketuai Maharaja Lela di Pasir Salak."
+},
+{
+"k": "myh-103",
+"t": "MC",
+"d": "H",
+"en": "Which Kelantan figure led an uprising against British tax rules in 1915?",
+"ms": "Tokoh Kelantan manakah memimpin pemberontakan menentang cukai British pada 1915?",
+"o": [
+[
+"Abdul Rahman Limbong",
+"Abdul Rahman Limbong"
+],
+[
+"Tok Janggut",
+"Tok Janggut"
+],
+[
+"Mat Kilau",
+"Mat Kilau"
+],
+[
+"Dato' Bahaman",
+"Dato' Bahaman"
+]
+],
+"a": 1,
+"xe": "Tok Janggut ('Grandpa Beard').",
+"xm": "Tok Janggut."
+},
+{
+"k": "myh-104",
+"t": "MC",
+"d": "H",
+"en": "Which Pahang chief led the 1891–95 uprising with Mat Kilau?",
+"ms": "Pembesar Pahang manakah memimpin kebangkitan 1891–95 bersama Mat Kilau?",
+"o": [
+[
+"Dato' Bahaman",
+"Dato' Bahaman"
+],
+[
+"Tok Janggut",
+"Tok Janggut"
+],
+[
+"Maharaja Lela",
+"Maharaja Lela"
+],
+[
+"Dol Said",
+"Dol Said"
+]
+],
+"a": 0,
+"xe": "Dato' Bahaman (Orang Kaya Semantan).",
+"xm": "Dato' Bahaman (Orang Kaya Semantan)."
+},
+{
+"k": "myh-105",
+"t": "MC",
+"d": "H",
+"en": "What was the British plan to resettle rural Chinese into 'New Villages' called?",
+"ms": "Apakah nama rancangan British untuk menempatkan semula orang Cina luar bandar ke 'Kampung Baru'?",
+"o": [
+[
+"Marshall Plan",
+"Rancangan Marshall"
+],
+[
+"Reid Plan",
+"Rancangan Reid"
+],
+[
+"Briggs Plan",
+"Rancangan Briggs"
+],
+[
+"Templer Plan",
+"Rancangan Templer"
+]
+],
+"a": 2,
+"xe": "Named after Sir Harold Briggs.",
+"xm": "Dinamakan sempena Sir Harold Briggs."
+},
+{
+"k": "myh-106",
+"t": "MC",
+"d": "H",
+"en": "Which British High Commissioner promoted 'winning hearts and minds' during the Emergency?",
+"ms": "Pesuruhjaya Tinggi British manakah mempromosikan 'memenangi hati dan minda' semasa Darurat?",
+"o": [
+[
+"Gerald Templer",
+"Gerald Templer"
+],
+[
+"Henry Gurney",
+"Henry Gurney"
+],
+[
+"Harold Briggs",
+"Harold Briggs"
+],
+[
+"Edward Gent",
+"Edward Gent"
+]
+],
+"a": 0,
+"xe": "General Sir Gerald Templer.",
+"xm": "Jeneral Sir Gerald Templer."
+},
+{
+"k": "myh-107",
+"t": "MC",
+"d": "H",
+"en": "Which police station in Johor was attacked by communists on 23 February 1950?",
+"ms": "Balai polis manakah di Johor diserang komunis pada 23 Februari 1950?",
+"o": [
+[
+"Pasir Salak",
+"Pasir Salak"
+],
+[
+"Sungai Siput",
+"Sungai Siput"
+],
+[
+"Bukit Kepong",
+"Bukit Kepong"
+],
+[
+"Bukit Chandu",
+"Bukit Chandu"
+]
+],
+"a": 2,
+"xe": "Bukit Kepong.",
+"xm": "Bukit Kepong."
+},
+{
+"k": "myh-108",
+"t": "MC",
+"d": "H",
+"en": "Where did the killing of three planters in June 1948 lead to the Emergency being declared?",
+"ms": "Di manakah pembunuhan tiga pengurus ladang pada Jun 1948 membawa kepada pengisytiharan Darurat?",
+"o": [
+[
+"Sungai Siput, Perak",
+"Sungai Siput, Perak"
+],
+[
+"Bukit Kepong, Johor",
+"Bukit Kepong, Johor"
+],
+[
+"Baling, Kedah",
+"Baling, Kedah"
+],
+[
+"Fraser's Hill, Pahang",
+"Fraser's Hill, Pahang"
+]
+],
+"a": 0,
+"xe": "Sungai Siput.",
+"xm": "Sungai Siput."
+},
+{
+"k": "myh-109",
+"t": "MC",
+"d": "H",
+"en": "Which 1955 talks between Tunku and Chin Peng failed to end the Emergency?",
+"ms": "Rundingan 1955 manakah antara Tunku dan Chin Peng gagal menamatkan Darurat?",
+"o": [
+[
+"Baling Talks",
+"Rundingan Baling"
+],
+[
+"London Talks",
+"Rundingan London"
+],
+[
+"Hat Yai Talks",
+"Rundingan Hat Yai"
+],
+[
+"Pangkor Talks",
+"Rundingan Pangkor"
+]
+],
+"a": 0,
+"xe": "Baling, Kedah, December 1955.",
+"xm": "Baling, Kedah, Disember 1955."
+},
+{
+"k": "myh-110",
+"t": "MC",
+"d": "H",
+"en": "Which Malay Regiment officer died defending Bukit Chandu in 1942?",
+"ms": "Pegawai Rejimen Melayu manakah gugur mempertahankan Bukit Chandu pada 1942?",
+"o": [
+[
+"Mat Kilau",
+"Mat Kilau"
+],
+[
+"Tok Janggut",
+"Tok Janggut"
+],
+[
+"Lt Adnan Saidi",
+"Leftenan Adnan Saidi"
+],
+[
+"Rosli Dhobi",
+"Rosli Dhobi"
+]
+],
+"a": 2,
+"xe": "Leftenan Adnan.",
+"xm": "Leftenan Adnan."
+},
+{
+"k": "myh-111",
+"t": "MC",
+"d": "H",
+"en": "Which nurse in Perak secretly helped the resistance during the Japanese occupation?",
+"ms": "Jururawat manakah di Perak membantu gerakan penentangan secara rahsia semasa pendudukan Jepun?",
+"o": [
+[
+"Ibu Zain",
+"Ibu Zain"
+],
+[
+"Aishah Ghani",
+"Aishah Ghani"
+],
+[
+"Sybil Kathigasu",
+"Sybil Kathigasu"
+],
+[
+"Tun Fatimah",
+"Tun Fatimah"
+]
+],
+"a": 2,
+"xe": "Sybil Kathigasu.",
+"xm": "Sybil Kathigasu."
+},
+{
+"k": "myh-112",
+"t": "MC",
+"d": "H",
+"en": "What tragic event happened to Allied prisoners in Sabah in 1945?",
+"ms": "Apakah tragedi yang menimpa tawanan Bersekutu di Sabah pada 1945?",
+"o": [
+[
+"Siege of Labuan",
+"Pengepungan Labuan"
+],
+[
+"Sandakan Death Marches",
+"Perarakan Maut Sandakan"
+],
+[
+"Bataan March",
+"Perarakan Bataan"
+],
+[
+"Burma Railway",
+"Landasan Maut Burma"
+]
+],
+"a": 1,
+"xe": "Very few survived.",
+"xm": "Sangat sedikit yang terselamat."
+},
+{
+"k": "myh-113",
+"t": "MC",
+"d": "H",
+"en": "Which commission in 1962 surveyed people in Sabah and Sarawak about joining Malaysia?",
+"ms": "Suruhanjaya manakah pada 1962 meninjau rakyat Sabah dan Sarawak tentang penyertaan Malaysia?",
+"o": [
+[
+"Cobbold Commission",
+"Suruhanjaya Cobbold"
+],
+[
+"Reid Commission",
+"Suruhanjaya Reid"
+],
+[
+"Lansdowne Committee",
+"Jawatankuasa Lansdowne"
+],
+[
+"Michelmore Mission",
+"Misi Michelmore"
+]
+],
+"a": 0,
+"xe": "Led by Lord Cobbold.",
+"xm": "Diketuai Lord Cobbold."
+},
+{
+"k": "myh-114",
+"t": "MC",
+"d": "H",
+"en": "How many points were in Sabah's list of conditions for joining Malaysia?",
+"ms": "Berapakah perkara dalam senarai syarat Sabah untuk menyertai Malaysia?",
+"o": [
+[
+"14",
+"14"
+],
+[
+"20",
+"20"
+],
+[
+"18",
+"18"
+],
+[
+"12",
+"12"
+]
+],
+"a": 1,
+"xe": "The 20-point agreement.",
+"xm": "Perjanjian 20 perkara."
+},
+{
+"k": "myh-115",
+"t": "MC",
+"d": "H",
+"en": "How many points were in Sarawak's list of conditions for joining Malaysia?",
+"ms": "Berapakah perkara dalam senarai syarat Sarawak untuk menyertai Malaysia?",
+"o": [
+[
+"20",
+"20"
+],
+[
+"12",
+"12"
+],
+[
+"14",
+"14"
+],
+[
+"18",
+"18"
+]
+],
+"a": 3,
+"xe": "The 18-point agreement.",
+"xm": "Perjanjian 18 perkara."
+},
+{
+"k": "myh-116",
+"t": "MC",
+"d": "H",
+"en": "Which country claimed Sabah around the time Malaysia was formed?",
+"ms": "Negara manakah menuntut Sabah ketika Malaysia dibentuk?",
+"o": [
+[
+"Philippines",
+"Filipina"
+],
+[
+"Indonesia",
+"Indonesia"
+],
+[
+"Brunei",
+"Brunei"
+],
+[
+"Thailand",
+"Thailand"
+]
+],
+"a": 0,
+"xe": "Based on the Sulu Sultanate's claim.",
+"xm": "Berdasarkan tuntutan Kesultanan Sulu."
+},
+{
+"k": "myh-117",
+"t": "MC",
+"d": "H",
+"en": "Who was the second White Rajah of Sarawak?",
+"ms": "Siapakah Rajah Putih kedua Sarawak?",
+"o": [
+[
+"Vyner Brooke",
+"Vyner Brooke"
+],
+[
+"Anthony Brooke",
+"Anthony Brooke"
+],
+[
+"Charles Brooke",
+"Charles Brooke"
+],
+[
+"James Brooke",
+"James Brooke"
+]
+],
+"a": 2,
+"xe": "Charles Brooke (1868–1917).",
+"xm": "Charles Brooke (1868–1917)."
+},
+{
+"k": "myh-118",
+"t": "MC",
+"d": "H",
+"en": "Which Rajah ceded Sarawak to Britain in 1946?",
+"ms": "Rajah manakah menyerahkan Sarawak kepada British pada 1946?",
+"o": [
+[
+"Vyner Brooke",
+"Vyner Brooke"
+],
+[
+"Charles Brooke",
+"Charles Brooke"
+],
+[
+"James Brooke",
+"James Brooke"
+],
+[
+"Anthony Brooke",
+"Anthony Brooke"
+]
+],
+"a": 0,
+"xe": "Charles Vyner Brooke.",
+"xm": "Charles Vyner Brooke."
+},
+{
+"k": "myh-119",
+"t": "MC",
+"d": "H",
+"en": "Which company administered North Borneo from 1881?",
+"ms": "Syarikat manakah mentadbir Borneo Utara mulai 1881?",
+"o": [
+[
+"British North Borneo Company",
+"Syarikat Borneo Utara British"
+],
+[
+"East India Company",
+"Syarikat Hindia Timur"
+],
+[
+"Dutch East India Company",
+"VOC"
+],
+[
+"Straits Trading Company",
+"Straits Trading Company"
+]
+],
+"a": 0,
+"xe": "The Chartered Company.",
+"xm": "Syarikat Berpiagam."
+},
+{
+"k": "myh-120",
+"t": "MC",
+"d": "H",
+"en": "Which 1909 treaty transferred Kedah, Perlis, Kelantan and Terengganu from Siam to Britain?",
+"ms": "Perjanjian 1909 manakah memindahkan Kedah, Perlis, Kelantan dan Terengganu dari Siam kepada British?",
+"o": [
+[
+"Anglo-Siamese Treaty",
+"Perjanjian Bangkok"
+],
+[
+"Anglo-Dutch Treaty",
+"Perjanjian Inggeris-Belanda"
+],
+[
+"Pangkor Treaty",
+"Perjanjian Pangkor"
+],
+[
+"Burney Treaty",
+"Perjanjian Burney"
+]
+],
+"a": 0,
+"xe": "The Anglo-Siamese (Bangkok) Treaty.",
+"xm": "Perjanjian Bangkok."
+},
+{
+"k": "myh-121",
+"t": "MC",
+"d": "H",
+"en": "What was the capital of the Federated Malay States?",
+"ms": "Apakah ibu kota Negeri-Negeri Melayu Bersekutu?",
+"o": [
+[
+"Kuala Lumpur",
+"Kuala Lumpur"
+],
+[
+"Ipoh",
+"Ipoh"
+],
+[
+"Melaka",
+"Melaka"
+],
+[
+"Taiping",
+"Taiping"
+]
+],
+"a": 0,
+"xe": "Kuala Lumpur.",
+"xm": "Kuala Lumpur."
+},
+{
+"k": "myh-122",
+"t": "MC",
+"d": "H",
+"en": "What was Penang first named by the British?",
+"ms": "Apakah nama pertama Pulau Pinang oleh British?",
+"o": [
+[
+"Georgetown Island",
+"Georgetown Island"
+],
+[
+"Prince of Wales Island",
+"Prince of Wales Island"
+],
+[
+"Light Island",
+"Light Island"
+],
+[
+"Victoria Island",
+"Victoria Island"
+]
+],
+"a": 1,
+"xe": "Prince of Wales Island.",
+"xm": "Pulau Prince of Wales."
+},
+{
+"k": "myh-123",
+"t": "MC",
+"d": "H",
+"en": "Which botanist, nicknamed 'Mad' for his rubber campaign, promoted rubber planting in Malaya?",
+"ms": "Ahli botani manakah, digelar 'Mad' kerana kempen getahnya, mempromosikan penanaman getah di Tanah Melayu?",
+"o": [
+[
+"Henry Ridley",
+"Henry Ridley"
+],
+[
+"Hugh Low",
+"Hugh Low"
+],
+[
+"Frank Swettenham",
+"Frank Swettenham"
+],
+[
+"Henry Wickham",
+"Henry Wickham"
+]
+],
+"a": 0,
+"xe": "Henry Nicholas Ridley promoted rubber planting.",
+"xm": "Henry Nicholas Ridley mempromosikan penanaman getah."
+},
+{
+"k": "myh-124",
+"t": "MC",
+"d": "H",
+"en": "Which Johor sultan is called the 'Father of Modern Johor'?",
+"ms": "Sultan Johor manakah digelar 'Bapa Johor Moden'?",
+"o": [
+[
+"Sultan Iskandar",
+"Sultan Iskandar"
+],
+[
+"Sultan Ismail",
+"Sultan Ismail"
+],
+[
+"Sultan Abu Bakar",
+"Sultan Abu Bakar"
+],
+[
+"Sultan Ibrahim",
+"Sultan Ibrahim"
+]
+],
+"a": 2,
+"xe": "Sultan Abu Bakar.",
+"xm": "Sultan Abu Bakar."
+},
+{
+"k": "myh-125",
+"t": "MC",
+"d": "H",
+"en": "Who was the Bendahara of Melaka famed for strengthening the sultanate in the 1400s?",
+"ms": "Siapakah Bendahara Melaka yang terkenal mengukuhkan kesultanan pada 1400-an?",
+"o": [
+[
+"Tun Sri Lanang",
+"Tun Sri Lanang"
+],
+[
+"Hang Tuah",
+"Hang Tuah"
+],
+[
+"Tun Perak",
+"Tun Perak"
+],
+[
+"Tun Mutahir",
+"Tun Mutahir"
+]
+],
+"a": 2,
+"xe": "Tun Perak.",
+"xm": "Tun Perak."
+},
+{
+"k": "myh-126",
+"t": "MC",
+"d": "H",
+"en": "Who was the sultan of Melaka when it fell in 1511?",
+"ms": "Siapakah sultan Melaka ketika ia jatuh pada 1511?",
+"o": [
+[
+"Sultan Muzaffar Shah",
+"Sultan Muzaffar Shah"
+],
+[
+"Parameswara",
+"Parameswara"
+],
+[
+"Sultan Mahmud Shah",
+"Sultan Mahmud Shah"
+],
+[
+"Sultan Mansur Shah",
+"Sultan Mansur Shah"
+]
+],
+"a": 2,
+"xe": "Sultan Mahmud Shah.",
+"xm": "Sultan Mahmud Shah."
+},
+{
+"k": "myh-127",
+"t": "MC",
+"d": "H",
+"en": "Which ancient Sumatra-based empire influenced the Malay Peninsula before Melaka?",
+"ms": "Empayar purba berpusat di Sumatera manakah mempengaruhi Semenanjung sebelum Melaka?",
+"o": [
+[
+"Srivijaya",
+"Srivijaya"
+],
+[
+"Majapahit",
+"Majapahit"
+],
+[
+"Ayutthaya",
+"Ayutthaya"
+],
+[
+"Khmer",
+"Khmer"
+]
+],
+"a": 0,
+"xe": "Srivijaya.",
+"xm": "Srivijaya."
+},
+{
+"k": "myh-128",
+"t": "MC",
+"d": "H",
+"en": "Which Dutch building in Melaka, painted red, dates from about 1650?",
+"ms": "Bangunan Belanda manakah di Melaka, bercat merah, bertarikh sekitar 1650?",
+"o": [
+[
+"Stadthuys",
+"Stadthuys"
+],
+[
+"A Famosa",
+"A Famosa"
+],
+[
+"St Paul's Church",
+"St Paul's Church"
+],
+[
+"Porta de Santiago",
+"Porta de Santiago"
+]
+],
+"a": 0,
+"xe": "The Stadthuys.",
+"xm": "Stadthuys."
+},
+{
+"k": "myh-129",
+"t": "MC",
+"d": "H",
+"en": "Which stone found in Terengganu is the oldest known Jawi inscription?",
+"ms": "Batu manakah di Terengganu merupakan prasasti Jawi tertua yang diketahui?",
+"o": [
+[
+"Batu Bersurat Kedukan Bukit",
+"Batu Bersurat Kedukan Bukit"
+],
+[
+"Batu Hampar",
+"Batu Hampar"
+],
+[
+"Batu Bersurat Terengganu",
+"Batu Bersurat Terengganu"
+],
+[
+"Batu Bersurat Pengkalan Kempas",
+"Batu Bersurat Pengkalan Kempas"
+]
+],
+"a": 2,
+"xe": "Dated around 1303.",
+"xm": "Bertarikh sekitar 1303."
+},
+{
+"k": "myh-130",
+"t": "MC",
+"d": "H",
+"en": "Who was Malaysia's first female Deputy Prime Minister?",
+"ms": "Siapakah Timbalan Perdana Menteri wanita pertama Malaysia?",
+"o": [
+[
+"Shahrizat Abdul Jalil",
+"Shahrizat Abdul Jalil"
+],
+[
+"Zeti Akhtar Aziz",
+"Zeti Akhtar Aziz"
+],
+[
+"Wan Azizah Wan Ismail",
+"Wan Azizah Wan Ismail"
+],
+[
+"Rafidah Aziz",
+"Rafidah Aziz"
+]
+],
+"a": 2,
+"xe": "Appointed in 2018.",
+"xm": "Dilantik pada 2018."
+},
+{
+"k": "myh-131",
+"t": "MC",
+"d": "H",
+"en": "When did Malaysia's administrative centre start moving to Putrajaya?",
+"ms": "Bilakah pusat pentadbiran Malaysia mula berpindah ke Putrajaya?",
+"o": [
+[
+"1999",
+"1999"
+],
+[
+"1990",
+"1990"
+],
+[
+"2005",
+"2005"
+],
+[
+"2010",
+"2010"
+]
+],
+"a": 0,
+"xe": "The Prime Minister's office moved in 1999.",
+"xm": "Pejabat Perdana Menteri berpindah pada 1999."
+},
+{
+"k": "myh-132",
+"t": "MC",
+"d": "H",
+"en": "When did Malaysia's first Movement Control Order (MCO) for COVID-19 begin?",
+"ms": "Bilakah Perintah Kawalan Pergerakan (PKP) pertama bermula?",
+"o": [
+[
+"1 June 2021",
+"1 Jun 2021"
+],
+[
+"18 March 2020",
+"18 Mac 2020"
+],
+[
+"1 January 2020",
+"1 Januari 2020"
+],
+[
+"31 August 2020",
+"31 Ogos 2020"
+]
+],
+"a": 1,
+"xe": "18 March 2020.",
+"xm": "18 Mac 2020."
+},
+{
+"k": "myh-133",
+"t": "TF",
+"d": "H",
+"en": "Kuala Lumpur International Airport (KLIA) opened in 1998.",
+"ms": "KLIA dibuka pada 1998.",
+"a": true,
+"xe": "June 1998.",
+"xm": "Jun 1998."
+},
+{
+"k": "myh-134",
+"t": "TF",
+"d": "H",
+"en": "The Union Jack was lowered at the Selangor Club padang at midnight on 31 August 1957.",
+"ms": "Bendera Union Jack diturunkan di padang Kelab Selangor pada tengah malam 31 Ogos 1957.",
+"a": true,
+"xe": "Now Dataran Merdeka.",
+"xm": "Kini Dataran Merdeka."
+},
+{
+"k": "myh-135",
+"t": "TF",
+"d": "H",
+"en": "Tunku announced the date of independence at Padang Pahlawan, Melaka in 1956.",
+"ms": "Tunku mengumumkan tarikh kemerdekaan di Padang Pahlawan, Melaka pada 1956.",
+"a": true,
+"xe": "On 20 February 1956.",
+"xm": "Pada 20 Februari 1956."
+},
+{
+"k": "myh-136",
+"t": "TF",
+"d": "H",
+"en": "The Emergency officially ended in 1960.",
+"ms": "Darurat tamat secara rasmi pada 1960.",
+"a": true,
+"xe": "On 31 July 1960.",
+"xm": "Pada 31 Julai 1960."
+},
+{
+"k": "myh-137",
+"t": "NUM",
+"d": "H",
+"en": "In what year was UMNO founded?",
+"ms": "Pada tahun berapakah UMNO ditubuhkan?",
+"a": 1946,
+"xe": "11 May 1946.",
+"xm": "11 Mei 1946."
+},
+{
+"k": "myh-138",
+"t": "NUM",
+"d": "H",
+"en": "In what year was ASEAN founded?",
+"ms": "Pada tahun berapakah ASEAN ditubuhkan?",
+"a": 1967,
+"xe": "8 August 1967.",
+"xm": "8 Ogos 1967."
+},
+{
+"k": "myh-139",
+"t": "MC",
+"d": "X",
+"en": "Who assassinated Sarawak's governor Duncan Stewart in 1949?",
+"ms": "Siapakah membunuh Gabenor Sarawak Duncan Stewart pada 1949?",
+"o": [
+[
+"Rentap",
+"Rentap"
+],
+[
+"Mat Salleh",
+"Mat Salleh"
+],
+[
+"Sharif Masahor",
+"Sharif Masahor"
+],
+[
+"Rosli Dhobi",
+"Rosli Dhobi"
+]
+],
+"a": 3,
+"xe": "Rosli Dhobi, in Sibu.",
+"xm": "Rosli Dhobi, di Sibu."
+},
+{
+"k": "myh-140",
+"t": "MC",
+"d": "X",
+"en": "Which Iban warrior resisted Brooke rule from his fort on Bukit Sadok?",
+"ms": "Pahlawan Iban manakah menentang Brooke dari kubunya di Bukit Sadok?",
+"o": [
+[
+"Mat Salleh",
+"Mat Salleh"
+],
+[
+"Libau",
+"Libau"
+],
+[
+"Rentap",
+"Rentap"
+],
+[
+"Rosli Dhobi",
+"Rosli Dhobi"
+]
+],
+"a": 2,
+"xe": "Rentap.",
+"xm": "Rentap."
+},
+{
+"k": "myh-141",
+"t": "MC",
+"d": "X",
+"en": "Which British High Commissioner was killed in a communist ambush near Fraser's Hill in 1951?",
+"ms": "Pesuruhjaya Tinggi British manakah terbunuh dalam serangan hendap komunis dekat Bukit Fraser pada 1951?",
+"o": [
+[
+"Edward Gent",
+"Edward Gent"
+],
+[
+"Donald MacGillivray",
+"Donald MacGillivray"
+],
+[
+"Henry Gurney",
+"Henry Gurney"
+],
+[
+"Gerald Templer",
+"Gerald Templer"
+]
+],
+"a": 2,
+"xe": "Sir Henry Gurney.",
+"xm": "Sir Henry Gurney."
+},
+{
+"k": "myh-142",
+"t": "MC",
+"d": "X",
+"en": "Which Naning chief fought the British in 1831–32?",
+"ms": "Pembesar Naning manakah menentang British pada 1831–32?",
+"o": [
+[
+"Dato' Bahaman",
+"Dato' Bahaman"
+],
+[
+"Tok Janggut",
+"Tok Janggut"
+],
+[
+"Dol Said",
+"Dol Said"
+],
+[
+"Maharaja Lela",
+"Maharaja Lela"
+]
+],
+"a": 2,
+"xe": "Dato' Dol Said.",
+"xm": "Dato' Dol Said."
+},
+{
+"k": "myh-143",
+"t": "MC",
+"d": "X",
+"en": "Which Terengganu religious leader is linked to the 1928 peasant uprising?",
+"ms": "Ulama Terengganu manakah dikaitkan dengan kebangkitan petani 1928?",
+"o": [
+[
+"Tok Kenali",
+"Tok Kenali"
+],
+[
+"Dato' Bahaman",
+"Dato' Bahaman"
+],
+[
+"Haji Abdul Rahman Limbong",
+"Haji Abdul Rahman Limbong"
+],
+[
+"Tok Janggut",
+"Tok Janggut"
+]
+],
+"a": 2,
+"xe": "Haji Abdul Rahman Limbong.",
+"xm": "Haji Abdul Rahman Limbong."
+},
+{
+"k": "myh-144",
+"t": "MC",
+"d": "X",
+"en": "Which two British warships were sunk off Kuantan on 10 December 1941?",
+"ms": "Dua kapal perang British manakah ditenggelamkan di luar Kuantan pada 10 Disember 1941?",
+"o": [
+[
+"Prince of Wales and Repulse",
+"Prince of Wales and Repulse"
+],
+[
+"Hood and Ark Royal",
+"Hood and Ark Royal"
+],
+[
+"Exeter and Ajax",
+"Exeter and Ajax"
+],
+[
+"Renown and Warspite",
+"Renown and Warspite"
+]
+],
+"a": 0,
+"xe": "HMS Prince of Wales and HMS Repulse.",
+"xm": "HMS Prince of Wales dan HMS Repulse."
+},
+{
+"k": "myh-145",
+"t": "MC",
+"d": "X",
+"en": "Which resistance army fought the Japanese in the Malayan jungle?",
+"ms": "Tentera penentang manakah melawan Jepun di hutan Tanah Melayu?",
+"o": [
+[
+"MPAJA",
+"MPAJA"
+],
+[
+"INA",
+"INA"
+],
+[
+"MCP Police",
+"MCP Police"
+],
+[
+"Askar Melayu Setia",
+"Askar Melayu Setia"
+]
+],
+"a": 0,
+"xe": "Malayan Peoples' Anti-Japanese Army.",
+"xm": "Tentera Anti-Jepun Rakyat Malaya."
+},
+{
+"k": "myh-146",
+"t": "MC",
+"d": "X",
+"en": "Which British special unit worked with the Malayan resistance in WWII?",
+"ms": "Unit khas British manakah bekerjasama dengan gerakan penentangan Malaya semasa Perang Dunia Kedua?",
+"o": [
+[
+"Chindits",
+"Chindits"
+],
+[
+"Z Special Unit only",
+"Z Special sahaja"
+],
+[
+"Force 136",
+"Force 136"
+],
+[
+"SAS",
+"SAS"
+]
+],
+"a": 2,
+"xe": "Force 136.",
+"xm": "Force 136."
+},
+{
+"k": "myh-147",
+"t": "MC",
+"d": "X",
+"en": "Under Japanese rule, which four northern Malay states were handed to Thailand in 1943?",
+"ms": "Di bawah Jepun, empat negeri utara manakah diserahkan kepada Thailand pada 1943?",
+"o": [
+[
+"Kedah, Perlis, Kelantan, Terengganu",
+"Kedah, Perlis, Kelantan, Terengganu"
+],
+[
+"Kedah, Penang, Perak, Perlis",
+"Kedah, Pulau Pinang, Perak, Perlis"
+],
+[
+"Kelantan, Pahang, Terengganu, Johor",
+"Kelantan, Pahang, Terengganu, Johor"
+],
+[
+"Perlis, Perak, Kedah, Pahang",
+"Perlis, Perak, Kedah, Pahang"
+]
+],
+"a": 0,
+"xe": "Returned after the war.",
+"xm": "Dikembalikan selepas perang."
+},
+{
+"k": "myh-148",
+"t": "MC",
+"d": "X",
+"en": "In which year did the Straits Settlements become a British Crown Colony?",
+"ms": "Pada tahun berapakah Negeri-Negeri Selat menjadi Tanah Jajahan Mahkota British?",
+"o": [
+[
+"1867",
+"1867"
+],
+[
+"1826",
+"1826"
+],
+[
+"1824",
+"1824"
+],
+[
+"1895",
+"1895"
+]
+],
+"a": 0,
+"xe": "1 April 1867.",
+"xm": "1 April 1867."
+},
+{
+"k": "myh-149",
+"t": "MC",
+"d": "X",
+"en": "In which year were the Straits Settlements formed?",
+"ms": "Pada tahun berapakah Negeri-Negeri Selat dibentuk?",
+"o": [
+[
+"1867",
+"1867"
+],
+[
+"1819",
+"1819"
+],
+[
+"1826",
+"1826"
+],
+[
+"1786",
+"1786"
+]
+],
+"a": 2,
+"xe": "1826.",
+"xm": "1826."
+},
+{
+"k": "myh-150",
+"t": "MC",
+"d": "X",
+"en": "Which mainland area was added to Penang in 1800?",
+"ms": "Kawasan tanah besar manakah ditambah kepada Pulau Pinang pada 1800?",
+"o": [
+[
+"Dindings",
+"Dindings"
+],
+[
+"Butterworth only",
+"Butterworth sahaja"
+],
+[
+"Kuala Muda",
+"Kuala Muda"
+],
+[
+"Province Wellesley (Seberang Perai)",
+"Province Wellesley (Seberang Perai)"
+]
+],
+"a": 3,
+"xe": "Province Wellesley.",
+"xm": "Province Wellesley."
+},
+{
+"k": "myh-151",
+"t": "MC",
+"d": "X",
+"en": "Who was the first Resident-General of the Federated Malay States?",
+"ms": "Siapakah Residen Jeneral pertama Negeri-Negeri Melayu Bersekutu?",
+"o": [
+[
+"J. W. W. Birch",
+"J. W. W. Birch"
+],
+[
+"Cecil Clementi",
+"Cecil Clementi"
+],
+[
+"Frank Swettenham",
+"Frank Swettenham"
+],
+[
+"Hugh Low",
+"Hugh Low"
+]
+],
+"a": 2,
+"xe": "Sir Frank Swettenham.",
+"xm": "Sir Frank Swettenham."
+},
+{
+"k": "myh-152",
+"t": "MC",
+"d": "X",
+"en": "In which year were the Federated Malay States formed?",
+"ms": "Pada tahun berapakah Negeri-Negeri Melayu Bersekutu dibentuk?",
+"o": [
+[
+"1895",
+"1895"
+],
+[
+"1874",
+"1874"
+],
+[
+"1909",
+"1909"
+],
+[
+"1919",
+"1919"
+]
+],
+"a": 0,
+"xe": "1895 (in force 1896).",
+"xm": "1895 (berkuat kuasa 1896)."
+},
+{
+"k": "myh-153",
+"t": "MC",
+"d": "X",
+"en": "Which tin wars in Perak between Chinese secret societies led to the Pangkor Treaty?",
+"ms": "Perang bijih timah manakah di Perak antara kongsi gelap Cina membawa kepada Perjanjian Pangkor?",
+"o": [
+[
+"Naning War",
+"Perang Naning"
+],
+[
+"Perak War",
+"Perang Perak"
+],
+[
+"Larut Wars",
+"Perang Larut"
+],
+[
+"Klang War",
+"Perang Klang"
+]
+],
+"a": 2,
+"xe": "The Larut Wars (Ghee Hin vs Hai San).",
+"xm": "Perang Larut (Ghee Hin lawan Hai San)."
+},
+{
+"k": "myh-154",
+"t": "MC",
+"d": "X",
+"en": "Which ancient kingdom on the northern Malay Peninsula appears in Chinese records from the 2nd century?",
+"ms": "Kerajaan purba manakah di utara Semenanjung disebut dalam catatan China sejak abad ke-2?",
+"o": [
+[
+"Srivijaya",
+"Srivijaya"
+],
+[
+"Majapahit",
+"Majapahit"
+],
+[
+"Melaka",
+"Melaka"
+],
+[
+"Langkasuka",
+"Langkasuka"
+]
+],
+"a": 3,
+"xe": "Langkasuka.",
+"xm": "Langkasuka."
+},
+{
+"k": "myh-155",
+"t": "MC",
+"d": "X",
+"en": "Which ruler founded the Johor Sultanate after Melaka fell?",
+"ms": "Pemerintah manakah mengasaskan Kesultanan Johor selepas Melaka jatuh?",
+"o": [
+[
+"Sultan Abu Bakar",
+"Sultan Abu Bakar"
+],
+[
+"Sultan Mansur Shah",
+"Sultan Mansur Shah"
+],
+[
+"Sultan Alauddin Riayat Shah II",
+"Sultan Alauddin Riayat Shah II"
+],
+[
+"Sultan Mahmud Shah",
+"Sultan Mahmud Shah"
+]
+],
+"a": 2,
+"xe": "Son of Sultan Mahmud Shah.",
+"xm": "Putera Sultan Mahmud Shah."
+},
+{
+"k": "myh-156",
+"t": "MC",
+"d": "X",
+"en": "Which 1963 UN team confirmed support for Malaysia in Sabah and Sarawak?",
+"ms": "Pasukan PBB 1963 manakah mengesahkan sokongan terhadap Malaysia di Sabah dan Sarawak?",
+"o": [
+[
+"Reid Commission",
+"Suruhanjaya Reid"
+],
+[
+"Lansdowne Committee",
+"Jawatankuasa Lansdowne"
+],
+[
+"Michelmore Mission",
+"Misi Michelmore"
+],
+[
+"Cobbold Commission",
+"Suruhanjaya Cobbold"
+]
+],
+"a": 2,
+"xe": "Led by Laurence Michelmore.",
+"xm": "Diketuai Laurence Michelmore."
+},
+{
+"k": "myh-157",
+"t": "MC",
+"d": "X",
+"en": "Where was the Malaysia Agreement signed on 9 July 1963?",
+"ms": "Di manakah Perjanjian Malaysia ditandatangani pada 9 Julai 1963?",
+"o": [
+[
+"Singapore",
+"Singapura"
+],
+[
+"Manila",
+"Manila"
+],
+[
+"London",
+"London"
+],
+[
+"Kuala Lumpur",
+"Kuala Lumpur"
+]
+],
+"a": 2,
+"xe": "In London.",
+"xm": "Di London."
+},
+{
+"k": "myh-158",
+"t": "MC",
+"d": "X",
+"en": "Why was Malaysia Day moved from 31 August to 16 September 1963?",
+"ms": "Mengapa Hari Malaysia dipindahkan dari 31 Ogos ke 16 September 1963?",
+"o": [
+[
+"Because of floods",
+"Kerana banjir"
+],
+[
+"A royal birthday",
+"Hari keputeraan raja"
+],
+[
+"An election",
+"Pilihan raya"
+],
+[
+"To await a UN survey",
+"Menunggu tinjauan PBB"
+]
+],
+"a": 3,
+"xe": "The UN mission needed time.",
+"xm": "Misi PBB memerlukan masa."
+},
+{
+"k": "myh-159",
+"t": "MC",
+"d": "X",
+"en": "Where did Tunku first propose the idea of Malaysia on 27 May 1961?",
+"ms": "Di manakah Tunku pertama kali mencadangkan idea Malaysia pada 27 Mei 1961?",
+"o": [
+[
+"Kuala Lumpur",
+"Kuala Lumpur"
+],
+[
+"London",
+"London"
+],
+[
+"Kuching",
+"Kuching"
+],
+[
+"Singapore",
+"Singapura"
+]
+],
+"a": 3,
+"xe": "At a press lunch in Singapore.",
+"xm": "Di majlis makan tengah hari wartawan di Singapura."
+},
+{
+"k": "myh-160",
+"t": "MC",
+"d": "X",
+"en": "Which body governed Malaysia after the 13 May 1969 incident?",
+"ms": "Badan manakah memerintah Malaysia selepas peristiwa 13 Mei 1969?",
+"o": [
+[
+"National Operations Council (MAGERAN)",
+"Majlis Gerakan Negara (MAGERAN)"
+],
+[
+"Conference of Rulers",
+"Majlis Raja-Raja"
+],
+[
+"Federal Court",
+"Mahkamah Persekutuan"
+],
+[
+"Election Commission",
+"SPR"
+]
+],
+"a": 0,
+"xe": "Led by Tun Abdul Razak.",
+"xm": "Diketuai Tun Abdul Razak."
+},
+{
+"k": "myh-161",
+"t": "MC",
+"d": "X",
+"en": "Which accord in 1989 ended the communist insurgency?",
+"ms": "Perjanjian manakah pada 1989 menamatkan pemberontakan komunis?",
+"o": [
+[
+"Hat Yai Peace Accord",
+"Perjanjian Damai Hat Yai"
+],
+[
+"Baling Accord",
+"Perjanjian Baling"
+],
+[
+"Bangkok Accord",
+"Perjanjian Bangkok"
+],
+[
+"Kuala Lumpur Accord",
+"Perjanjian Kuala Lumpur"
+]
+],
+"a": 0,
+"xe": "Signed on 2 December 1989.",
+"xm": "Ditandatangani pada 2 Disember 1989."
+},
+{
+"k": "myh-162",
+"t": "MC",
+"d": "X",
+"en": "Who was the first Malaysian to reach the summit of Mount Everest, in 1997?",
+"ms": "Siapakah rakyat Malaysia pertama tiba di puncak Gunung Everest pada 1997?",
+"o": [
+[
+"Sheikh Muszaphar",
+"Sheikh Muszaphar"
+],
+[
+"M. Magendran",
+"M. Magendran"
+],
+[
+"N. Mohanadas",
+"N. Mohanadas"
+],
+[
+"Azhar Mansor",
+"Azhar Mansor"
+]
+],
+"a": 1,
+"xe": "M. Magendran, 23 May 1997.",
+"xm": "M. Magendran, 23 Mei 1997."
+},
+{
+"k": "myh-163",
+"t": "MC",
+"d": "X",
+"en": "Who became the first Malaysian to sail solo around the world in 1999?",
+"ms": "Siapakah rakyat Malaysia pertama belayar solo mengelilingi dunia pada 1999?",
+"o": [
+[
+"M. Magendran",
+"M. Magendran"
+],
+[
+"Sheikh Muszaphar",
+"Sheikh Muszaphar"
+],
+[
+"Nicol David",
+"Nicol David"
+],
+[
+"Azhar Mansor",
+"Azhar Mansor"
+]
+],
+"a": 3,
+"xe": "Azhar Mansor.",
+"xm": "Azhar Mansor."
+},
+{
+"k": "myh-164",
+"t": "MC",
+"d": "X",
+"en": "When did the Lahad Datu standoff with armed Sulu intruders take place?",
+"ms": "Bilakah pencerobohan bersenjata Sulu di Lahad Datu berlaku?",
+"o": [
+[
+"2018",
+"2018"
+],
+[
+"2013",
+"2013"
+],
+[
+"2000",
+"2000"
+],
+[
+"2008",
+"2008"
+]
+],
+"a": 1,
+"xe": "February–March 2013.",
+"xm": "Februari–Mac 2013."
+},
+{
+"k": "myh-165",
+"t": "MC",
+"d": "X",
+"en": "Which act of 1967 confirmed Malay as the sole official language?",
+"ms": "Akta 1967 manakah mengesahkan bahasa Melayu sebagai satu-satunya bahasa rasmi?",
+"o": [
+[
+"National Language Act",
+"Akta Bahasa Kebangsaan"
+],
+[
+"Education Act",
+"Akta Pendidikan"
+],
+[
+"Rukun Negara Act",
+"Akta Rukun Negara"
+],
+[
+"Official Secrets Act",
+"Akta Rahsia Rasmi"
+]
+],
+"a": 0,
+"xe": "The National Language Act 1967.",
+"xm": "Akta Bahasa Kebangsaan 1967."
+},
+{
+"k": "myh-166",
+"t": "MC",
+"d": "X",
+"en": "Kuala Lumpur was granted city status in which year?",
+"ms": "Kuala Lumpur diberi taraf bandar raya pada tahun berapa?",
+"o": [
+[
+"1974",
+"1974"
+],
+[
+"1963",
+"1963"
+],
+[
+"1972",
+"1972"
+],
+[
+"1957",
+"1957"
+]
+],
+"a": 2,
+"xe": "1 February 1972.",
+"xm": "1 Februari 1972."
+},
+{
+"k": "myh-167",
+"t": "MC",
+"d": "X",
+"en": "When did the 'Perak Man' skeleton found in Lenggong live?",
+"ms": "Bilakah 'Perak Man' yang ditemui di Lenggong hidup?",
+"o": [
+[
+"About 1 million years ago",
+"Kira-kira 1 juta tahun lalu"
+],
+[
+"About 2,000 years ago",
+"Kira-kira 2,000 tahun lalu"
+],
+[
+"About 11,000 years ago",
+"Kira-kira 11,000 tahun lalu"
+],
+[
+"About 500 years ago",
+"Kira-kira 500 tahun lalu"
+]
+],
+"a": 2,
+"xe": "Malaysia's oldest complete skeleton.",
+"xm": "Rangka lengkap tertua Malaysia."
+},
+{
+"k": "myh-168",
+"t": "MC",
+"d": "X",
+"en": "Which Melaka church, built by the Dutch in 1753, is the oldest functioning Protestant church in Malaysia?",
+"ms": "Gereja Melaka manakah, dibina Belanda pada 1753, gereja Protestan tertua yang masih berfungsi di Malaysia?",
+"o": [
+[
+"St Paul's Church",
+"St Paul's Church"
+],
+[
+"St Peter's Church",
+"St Peter's Church"
+],
+[
+"St Francis Xavier's Church",
+"St Francis Xavier's Church"
+],
+[
+"Christ Church",
+"Christ Church"
+]
+],
+"a": 3,
+"xe": "Christ Church Melaka.",
+"xm": "Christ Church Melaka."
+},
+{
+"k": "myh-169",
+"t": "MC",
+"d": "X",
+"en": "When did the British Military Administration govern Malaya after WWII?",
+"ms": "Bilakah Pentadbiran Tentera British memerintah Tanah Melayu selepas Perang Dunia Kedua?",
+"o": [
+[
+"1946–1948",
+"1946–1948"
+],
+[
+"1957–1963",
+"1957–1963"
+],
+[
+"1945–1946",
+"1945–1946"
+],
+[
+"1942–1945",
+"1942–1945"
+]
+],
+"a": 2,
+"xe": "September 1945 to April 1946.",
+"xm": "September 1945 hingga April 1946."
+},
+{
+"k": "myh-170",
+"t": "MC",
+"d": "X",
+"en": "Who signed the ASEAN Declaration for Malaysia in 1967?",
+"ms": "Siapakah menandatangani Deklarasi ASEAN bagi pihak Malaysia pada 1967?",
+"o": [
+[
+"Tunku Abdul Rahman",
+"Tunku Abdul Rahman"
+],
+[
+"Hussein Onn",
+"Hussein Onn"
+],
+[
+"Ghazali Shafie",
+"Ghazali Shafie"
+],
+[
+"Tun Abdul Razak",
+"Tun Abdul Razak"
+]
+],
+"a": 3,
+"xe": "Then Deputy Prime Minister Abdul Razak.",
+"xm": "Timbalan Perdana Menteri ketika itu, Abdul Razak."
+},
+{
+"k": "myh-171",
+"t": "TF",
+"d": "X",
+"en": "The Briggs Plan created more than 400 'New Villages'.",
+"ms": "Rancangan Briggs mewujudkan lebih 400 'Kampung Baru'.",
+"a": true,
+"xe": "About 450 New Villages.",
+"xm": "Kira-kira 450 Kampung Baru."
+},
+{
+"k": "myh-172",
+"t": "TF",
+"d": "X",
+"en": "Malaysia and Singapore shared a single currency until 1967.",
+"ms": "Malaysia dan Singapura berkongsi mata wang sehingga 1967.",
+"a": true,
+"xe": "Separate currencies were issued in June 1967.",
+"xm": "Mata wang berasingan dikeluarkan pada Jun 1967."
+},
+{
+"k": "myh-173",
+"t": "TF",
+"d": "X",
+"en": "Parliament was suspended from 1969 to 1971.",
+"ms": "Parlimen digantung dari 1969 hingga 1971.",
+"a": true,
+"xe": "It reconvened in February 1971.",
+"xm": "Ia bersidang semula pada Februari 1971."
+},
+{
+"k": "myh-174",
+"t": "TF",
+"d": "X",
+"en": "The Japanese invasion of Kota Bharu began before the attack on Pearl Harbor.",
+"ms": "Serangan Jepun di Kota Bharu bermula sebelum serangan Pearl Harbor.",
+"a": true,
+"xe": "By about an hour, in real time.",
+"xm": "Kira-kira sejam lebih awal, mengikut masa sebenar."
+},
+{
+"k": "myh-175",
+"t": "TF",
+"d": "X",
+"en": "Charles Brooke ruled Sarawak for about 49 years.",
+"ms": "Charles Brooke memerintah Sarawak kira-kira 49 tahun.",
+"a": true,
+"xe": "From 1868 to 1917.",
+"xm": "Dari 1868 hingga 1917."
+},
+{
+"k": "myh-176",
+"t": "NUM",
+"d": "X",
+"en": "In what year did the Emergency begin?",
+"ms": "Pada tahun berapakah Darurat bermula?",
+"a": 1948,
+"xe": "June 1948.",
+"xm": "Jun 1948."
+},
+{
+"k": "myh-177",
+"t": "NUM",
+"d": "X",
+"en": "How many seats did the Alliance win out of 52 in the 1955 election?",
+"ms": "Berapakah kerusi dimenangi Perikatan daripada 52 dalam pilihan raya 1955?",
+"a": 51,
+"xe": "51 of 52.",
+"xm": "51 daripada 52."
+},
+{
+"k": "myh-178",
+"t": "MC",
+"d": "E",
+"en": "Which Prime Minister is known as 'Bapa Pembangunan Modal Insan' (Father of Human Capital Development)?",
+"ms": "Perdana Menteri manakah dikenali sebagai 'Bapa Pembangunan Modal Insan'?",
+"o": [
+[
+"Najib Razak",
+"Najib Razak"
+],
+[
+"Hussein Onn",
+"Hussein Onn"
+],
+[
+"Mahathir Mohamad",
+"Mahathir Mohamad"
+],
+[
+"Abdullah Ahmad Badawi",
+"Abdullah Ahmad Badawi"
+]
+],
+"a": 3,
+"xe": "Pak Lah.",
+"xm": "Pak Lah."
+},
+{
+"k": "myh-179",
+"t": "MC",
+"d": "E",
+"en": "What is the name of the Malaysian national day holiday on 31 August?",
+"ms": "Apakah nama cuti umum kebangsaan pada 31 Ogos?",
+"o": [
+[
+"Hari Wilayah",
+"Hari Wilayah"
+],
+[
+"Hari Kebangsaan (Merdeka Day)",
+"Hari Kebangsaan (Merdeka Day)"
+],
+[
+"Hari Malaysia",
+"Hari Malaysia"
+],
+[
+"Hari Pahlawan",
+"Hari Pahlawan"
+]
+],
+"a": 1,
+"xe": "National Day.",
+"xm": "Hari Kebangsaan."
+},
+{
+"k": "myh-180",
+"t": "MC",
+"d": "E",
+"en": "Who was Malaysia's third Prime Minister?",
+"ms": "Siapakah Perdana Menteri Malaysia ketiga?",
+"o": [
+[
+"Abdullah Badawi",
+"Abdullah Badawi"
+],
+[
+"Hussein Onn",
+"Hussein Onn"
+],
+[
+"Abdul Razak",
+"Abdul Razak"
+],
+[
+"Mahathir Mohamad",
+"Mahathir Mohamad"
+]
+],
+"a": 1,
+"xe": "Tun Hussein Onn, 1976–1981.",
+"xm": "Tun Hussein Onn, 1976–1981."
+},
+{
+"k": "myh-181",
+"t": "MC",
+"d": "E",
+"en": "Which city was the capital of the Malacca Sultanate?",
+"ms": "Bandar manakah ibu kota Kesultanan Melaka?",
+"o": [
+[
+"Kuala Lumpur",
+"Kuala Lumpur"
+],
+[
+"Kota Bharu",
+"Kota Bharu"
+],
+[
+"Melaka",
+"Melaka"
+],
+[
+"Johor Bahru",
+"Johor Bahru"
+]
+],
+"a": 2,
+"xe": "Melaka.",
+"xm": "Melaka."
+},
+{
+"k": "myh-182",
+"t": "TF",
+"d": "E",
+"en": "Sarawak was once ruled by a British family called the Brookes.",
+"ms": "Sarawak pernah diperintah oleh keluarga British bernama Brooke.",
+"a": true,
+"xe": "The 'White Rajahs'.",
+"xm": "'Rajah Putih'."
+},
+{
+"k": "myh-183",
+"t": "TF",
+"d": "E",
+"en": "Malaysia became independent before Singapore.",
+"ms": "Malaysia (Tanah Melayu) merdeka sebelum Singapura.",
+"a": true,
+"xe": "1957 versus 1965.",
+"xm": "1957 berbanding 1965."
+},
+{
+"k": "myh-184",
+"t": "TF",
+"d": "E",
+"en": "The Petronas Twin Towers were built before independence.",
+"ms": "Menara Berkembar Petronas dibina sebelum merdeka.",
+"a": false,
+"xe": "They were completed in the late 1990s.",
+"xm": "Ia siap pada akhir 1990-an."
+},
+{
+"k": "myh-185",
+"t": "TF",
+"d": "E",
+"en": "Melaka was an important trading port in the 1400s.",
+"ms": "Melaka ialah pelabuhan perdagangan penting pada 1400-an.",
+"a": true,
+"xe": "Traders came from China, India and Arabia.",
+"xm": "Pedagang datang dari China, India dan Arab."
+},
+{
+"k": "myh-186",
+"t": "TF",
+"d": "E",
+"en": "Malaysia was formed in 1957.",
+"ms": "Malaysia dibentuk pada 1957.",
+"a": false,
+"xe": "Malaya became independent in 1957; Malaysia formed in 1963.",
+"xm": "Tanah Melayu merdeka 1957; Malaysia dibentuk 1963."
+},
+{
+"k": "myh-187",
+"t": "MC",
+"d": "N",
+"en": "Who led the Malaysian Chinese Association (MCA) when it was founded in 1949?",
+"ms": "Siapakah memimpin MCA ketika ditubuhkan pada 1949?",
+"o": [
+[
+"Loke Yew",
+"Loke Yew"
+],
+[
+"Tan Cheng Lock",
+"Tan Cheng Lock"
+],
+[
+"Lee Kuan Yew",
+"Lee Kuan Yew"
+],
+[
+"Yap Ah Loy",
+"Yap Ah Loy"
+]
+],
+"a": 1,
+"xe": "Tan Cheng Lock.",
+"xm": "Tan Cheng Lock."
+},
+{
+"k": "myh-188",
+"t": "MC",
+"d": "N",
+"en": "Which three parties formed the Alliance (Perikatan) that led Malaya to independence?",
+"ms": "Tiga parti manakah membentuk Perikatan yang membawa Tanah Melayu ke kemerdekaan?",
+"o": [
+[
+"MCA, DAP, MIC",
+"MCA, DAP, MIC"
+],
+[
+"UMNO, MCA, MIC",
+"UMNO, MCA, MIC"
+],
+[
+"UMNO, PAS, MCA",
+"UMNO, PAS, MCA"
+],
+[
+"UMNO, Gerakan, MIC",
+"UMNO, Gerakan, MIC"
+]
+],
+"a": 1,
+"xe": "UMNO, MCA and MIC.",
+"xm": "UMNO, MCA dan MIC."
+},
+{
+"k": "myh-189",
+"t": "MC",
+"d": "N",
+"en": "Who was Singapore's Prime Minister when it left Malaysia?",
+"ms": "Siapakah Perdana Menteri Singapura ketika ia keluar dari Malaysia?",
+"o": [
+[
+"Lee Kuan Yew",
+"Lee Kuan Yew"
+],
+[
+"Goh Chok Tong",
+"Goh Chok Tong"
+],
+[
+"David Marshall",
+"David Marshall"
+],
+[
+"Tunku Abdul Rahman",
+"Tunku Abdul Rahman"
+]
+],
+"a": 0,
+"xe": "Lee Kuan Yew.",
+"xm": "Lee Kuan Yew."
+},
+{
+"k": "myh-190",
+"t": "MC",
+"d": "N",
+"en": "Which Indonesian president led Konfrontasi against Malaysia?",
+"ms": "Presiden Indonesia manakah memimpin Konfrontasi terhadap Malaysia?",
+"o": [
+[
+"Habibie",
+"Habibie"
+],
+[
+"Megawati",
+"Megawati"
+],
+[
+"Sukarno",
+"Sukarno"
+],
+[
+"Suharto",
+"Suharto"
+]
+],
+"a": 2,
+"xe": "Sukarno.",
+"xm": "Sukarno."
+},
+{
+"k": "myh-191",
+"t": "MC",
+"d": "N",
+"en": "What is the name of the memorial in Melaka where independence was first announced?",
+"ms": "Apakah nama memorial di Melaka tempat kemerdekaan pertama diumumkan?",
+"o": [
+[
+"Tugu Negara",
+"Tugu Negara"
+],
+[
+"Stadthuys",
+"Stadthuys"
+],
+[
+"A Famosa",
+"A Famosa"
+],
+[
+"Memorial Pengisytiharan Kemerdekaan",
+"Memorial Pengisytiharan Kemerdekaan"
+]
+],
+"a": 3,
+"xe": "The Proclamation of Independence Memorial.",
+"xm": "Memorial Pengisytiharan Kemerdekaan."
+},
+{
+"k": "myh-192",
+"t": "MC",
+"d": "N",
+"en": "Which year did Mahathir Mohamad return as Prime Minister?",
+"ms": "Pada tahun berapakah Mahathir Mohamad kembali sebagai Perdana Menteri?",
+"o": [
+[
+"2008",
+"2008"
+],
+[
+"2020",
+"2020"
+],
+[
+"2018",
+"2018"
+],
+[
+"2013",
+"2013"
+]
+],
+"a": 2,
+"xe": "After the May 2018 election.",
+"xm": "Selepas pilihan raya Mei 2018."
+},
+{
+"k": "myh-193",
+"t": "TF",
+"d": "N",
+"en": "Hussein Onn's father founded UMNO.",
+"ms": "Bapa Hussein Onn mengasaskan UMNO.",
+"a": true,
+"xe": "Onn Jaafar.",
+"xm": "Onn Jaafar."
+},
+{
+"k": "myh-194",
+"t": "MC",
+"d": "X",
+"en": "Who founded the Malayan Indian Congress (MIC) in 1946?",
+"ms": "Siapakah mengasaskan MIC pada 1946?",
+"o": [
+[
+"Samy Vellu",
+"Samy Vellu"
+],
+[
+"Tan Cheng Lock",
+"Tan Cheng Lock"
+],
+[
+"John Thivy",
+"John Thivy"
+],
+[
+"V. T. Sambanthan",
+"V. T. Sambanthan"
+]
+],
+"a": 2,
+"xe": "John Thivy was the first president.",
+"xm": "John Thivy presiden pertama."
+},
+{
+"k": "myh-195",
+"t": "MC",
+"d": "X",
+"en": "Where in Johor Bahru was UMNO founded in 1946?",
+"ms": "Di manakah di Johor Bahru UMNO ditubuhkan pada 1946?",
+"o": [
+[
+"Bukit Timbalan",
+"Bukit Timbalan"
+],
+[
+"Stadium Merdeka",
+"Stadium Merdeka"
+],
+[
+"Istana Bukit Serene",
+"Istana Bukit Serene"
+],
+[
+"Istana Besar",
+"Istana Besar"
+]
+],
+"a": 3,
+"xe": "At the Istana Besar, Johor Bahru.",
+"xm": "Di Istana Besar, Johor Bahru."
+},
+{
+"k": "myh-196",
+"t": "MC",
+"d": "X",
+"en": "When was the London agreement on Malayan independence signed?",
+"ms": "Bilakah perjanjian London tentang kemerdekaan Tanah Melayu ditandatangani?",
+"o": [
+[
+"1 February 1948",
+"1 Februari 1948"
+],
+[
+"20 February 1956",
+"20 Februari 1956"
+],
+[
+"8 February 1956",
+"8 Februari 1956"
+],
+[
+"31 August 1957",
+"31 Ogos 1957"
+]
+],
+"a": 2,
+"xe": "8 February 1956.",
+"xm": "8 Februari 1956."
+},
+{
+"k": "myh-197",
+"t": "MC",
+"d": "X",
+"en": "Who was the British Governor of the Malayan Union in 1946?",
+"ms": "Siapakah Gabenor British Malayan Union pada 1946?",
+"o": [
+[
+"Gerald Templer",
+"Gerald Templer"
+],
+[
+"Henry Gurney",
+"Henry Gurney"
+],
+[
+"Harold MacMichael",
+"Harold MacMichael"
+],
+[
+"Edward Gent",
+"Edward Gent"
+]
+],
+"a": 3,
+"xe": "Sir Edward Gent.",
+"xm": "Sir Edward Gent."
+},
+{
+"k": "myh-198",
+"t": "MC",
+"d": "X",
+"en": "Which British envoy got the Malay rulers to sign the Malayan Union treaties in 1945?",
+"ms": "Utusan British manakah mendapatkan tandatangan raja-raja Melayu bagi perjanjian Malayan Union pada 1945?",
+"o": [
+[
+"Edward Gent",
+"Edward Gent"
+],
+[
+"Frank Swettenham",
+"Frank Swettenham"
+],
+[
+"Gerald Templer",
+"Gerald Templer"
+],
+[
+"Harold MacMichael",
+"Harold MacMichael"
+]
+],
+"a": 3,
+"xe": "Sir Harold MacMichael.",
+"xm": "Sir Harold MacMichael."
+},
+{
+"k": "myh-199",
+"t": "MC",
+"d": "X",
+"en": "In which year did the first Malaysian Plan (RMK-1) begin?",
+"ms": "Pada tahun berapakah Rancangan Malaysia Pertama bermula?",
+"o": [
+[
+"1971",
+"1971"
+],
+[
+"1963",
+"1963"
+],
+[
+"1966",
+"1966"
+],
+[
+"1957",
+"1957"
+]
+],
+"a": 2,
+"xe": "1966–1970.",
+"xm": "1966–1970."
+},
+{
+"k": "myh-200",
+"t": "MC",
+"d": "X",
+"en": "Which Sabah town became the capital after Sandakan was destroyed in WWII?",
+"ms": "Pekan Sabah manakah menjadi ibu kota selepas Sandakan musnah dalam Perang Dunia Kedua?",
+"o": [
+[
+"Kudat",
+"Kudat"
+],
+[
+"Labuan",
+"Labuan"
+],
+[
+"Jesselton (Kota Kinabalu)",
+"Jesselton (Kota Kinabalu)"
+],
+[
+"Tawau",
+"Tawau"
+]
+],
+"a": 2,
+"xe": "Jesselton became the capital in 1946.",
+"xm": "Jesselton menjadi ibu kota pada 1946."
+},
+{
+"k": "myh-201",
+"t": "MC",
+"d": "X",
+"en": "Which town was the first capital of British North Borneo in 1881?",
+"ms": "Pekan manakah ibu kota pertama Borneo Utara British pada 1881?",
+"o": [
+[
+"Kudat",
+"Kudat"
+],
+[
+"Sandakan",
+"Sandakan"
+],
+[
+"Jesselton",
+"Jesselton"
+],
+[
+"Labuan",
+"Labuan"
+]
+],
+"a": 0,
+"xe": "Kudat, before Sandakan in 1883.",
+"xm": "Kudat, sebelum Sandakan pada 1883."
+},
+{
+"k": "myh-202",
+"t": "MC",
+"d": "X",
+"en": "Who was the British Resident of Perak after Birch, known for successful indirect rule?",
+"ms": "Siapakah Residen British Perak selepas Birch, terkenal dengan pemerintahan tidak langsung yang berjaya?",
+"o": [
+[
+"Gerald Templer",
+"Gerald Templer"
+],
+[
+"Hugh Low",
+"Hugh Low"
+],
+[
+"Frank Swettenham",
+"Frank Swettenham"
+],
+[
+"Francis Light",
+"Francis Light"
+]
+],
+"a": 1,
+"xe": "Sir Hugh Low (1877–1889).",
+"xm": "Sir Hugh Low (1877–1889)."
+},
+{
+"k": "myh-203",
+"t": "TF",
+"d": "X",
+"en": "Lt Adnan Saidi fought at the Battle of Pasir Panjang in Singapore.",
+"ms": "Leftenan Adnan Saidi berjuang dalam Pertempuran Pasir Panjang di Singapura.",
+"a": true,
+"xe": "Bukit Chandu, February 1942.",
+"xm": "Bukit Chandu, Februari 1942."
+},
+{
+"k": "myh-204",
+"t": "TF",
+"d": "X",
+"en": "Sir Hugh Low planted early rubber seedlings in Kuala Kangsar in 1877.",
+"ms": "Sir Hugh Low menanam benih getah awal di Kuala Kangsar pada 1877.",
+"a": true,
+"xe": "Some of the first rubber trees in Malaya.",
+"xm": "Antara pokok getah pertama di Tanah Melayu."
 }
 ]
 }
