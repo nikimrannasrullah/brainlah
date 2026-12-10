@@ -1,44 +1,943 @@
-{"category":"movies-entertainment","status":"A","questions":[
-{"k":"me-001","t":"MC","d":"E","en":"In 'The Lion King' (1994), what is the name of Simba's father?","ms":"Dalam 'The Lion King' (1994), siapakah nama bapa Simba?","o":[["Mufasa","Mufasa"],["Scar","Scar"],["Rafiki","Rafiki"],["Zazu","Zazu"]],"a":0,"xe":"Mufasa is killed by his brother Scar.","xm":"Mufasa dibunuh oleh saudaranya, Scar."},
-{"k":"me-002","t":"MC","d":"E","en":"Which film features a snowman named Olaf?","ms":"Filem manakah menampilkan manusia salji bernama Olaf?","o":[["Frozen","Frozen"],["Moana","Moana"],["Tangled","Tangled"],["Brave","Brave"]],"a":0,"xe":"Olaf appears in Disney's Frozen (2013).","xm":"Olaf muncul dalam Frozen (2013) terbitan Disney."},
-{"k":"me-003","t":"MC","d":"E","en":"Which studio made 'Toy Story', the first fully computer-animated feature film?","ms":"Studio manakah menghasilkan 'Toy Story', filem cereka animasi komputer sepenuhnya yang pertama?","o":[["Pixar","Pixar"],["DreamWorks","DreamWorks"],["Studio Ghibli","Studio Ghibli"],["Illumination","Illumination"]],"a":0,"xe":"Toy Story was released in 1995.","xm":"Toy Story ditayangkan pada 1995."},
-{"k":"me-004","t":"MC","d":"N","en":"Who directed 'Jurassic Park' (1993)?","ms":"Siapakah pengarah 'Jurassic Park' (1993)?","o":[["Steven Spielberg","Steven Spielberg"],["James Cameron","James Cameron"],["George Lucas","George Lucas"],["Christopher Nolan","Christopher Nolan"]],"a":0,"xe":"Spielberg also directed E.T. and Jaws.","xm":"Spielberg juga mengarahkan E.T. dan Jaws."},
-{"k":"me-005","t":"MC","d":"N","en":"Who directed 'Titanic' (1997) and 'Avatar' (2009)?","ms":"Siapakah pengarah 'Titanic' (1997) dan 'Avatar' (2009)?","o":[["James Cameron","James Cameron"],["Steven Spielberg","Steven Spielberg"],["Peter Jackson","Peter Jackson"],["Ridley Scott","Ridley Scott"]],"a":0,"xe":"Both are among the highest-grossing films ever.","xm":"Kedua-duanya antara filem dengan kutipan tertinggi."},
-{"k":"me-006","t":"MC","d":"N","en":"In 'Harry Potter', what is the name of the school of witchcraft and wizardry?","ms":"Dalam 'Harry Potter', apakah nama sekolah sihir?","o":[["Hogwarts","Hogwarts"],["Durmstrang","Durmstrang"],["Beauxbatons","Beauxbatons"],["Ilvermorny","Ilvermorny"]],"a":0,"xe":"Hogwarts School of Witchcraft and Wizardry.","xm":"Sekolah Sihir Hogwarts."},
-{"k":"me-007","t":"MC","d":"N","en":"Which 'Star Wars' character says 'I am your father'?","ms":"Watak 'Star Wars' manakah berkata 'I am your father'?","o":[["Darth Vader","Darth Vader"],["Obi-Wan Kenobi","Obi-Wan Kenobi"],["Yoda","Yoda"],["Han Solo","Han Solo"]],"a":0,"xe":"In 'The Empire Strikes Back' (1980). The actual line is 'No, I am your father.'","xm":"Dalam 'The Empire Strikes Back' (1980). Dialog sebenar ialah 'No, I am your father.'"},
-{"k":"me-008","t":"MC","d":"N","en":"Which superhero is also known as Peter Parker?","ms":"Adiwira manakah juga dikenali sebagai Peter Parker?","o":[["Spider-Man","Spider-Man"],["Batman","Batman"],["Superman","Superman"],["Iron Man","Iron Man"]],"a":0,"xe":"Peter Parker is Spider-Man.","xm":"Peter Parker ialah Spider-Man."},
-{"k":"me-009","t":"MC","d":"N","en":"What is Batman's secret identity?","ms":"Apakah identiti rahsia Batman?","o":[["Bruce Wayne","Bruce Wayne"],["Clark Kent","Clark Kent"],["Tony Stark","Tony Stark"],["Steve Rogers","Steve Rogers"]],"a":0,"xe":"Bruce Wayne of Gotham City.","xm":"Bruce Wayne dari Gotham City."},
-{"k":"me-010","t":"MC","d":"N","en":"Which Marvel hero wields a hammer called Mjölnir?","ms":"Wira Marvel manakah menggunakan tukul bernama Mjölnir?","o":[["Thor","Thor"],["Hulk","Hulk"],["Captain America","Captain America"],["Black Panther","Black Panther"]],"a":0,"xe":"Thor is the Norse god of thunder.","xm":"Thor ialah dewa guruh Norse."},
-{"k":"me-011","t":"MC","d":"N","en":"Which Japanese animation studio made 'Spirited Away'?","ms":"Studio animasi Jepun manakah menghasilkan 'Spirited Away'?","o":[["Studio Ghibli","Studio Ghibli"],["Toei Animation","Toei Animation"],["Sunrise","Sunrise"],["Madhouse","Madhouse"]],"a":0,"xe":"Directed by Hayao Miyazaki, it won the Oscar for Best Animated Feature.","xm":"Diarahkan oleh Hayao Miyazaki, ia memenangi Oscar Filem Animasi Terbaik."},
-{"k":"me-012","t":"MC","d":"N","en":"In 'Finding Nemo', what kind of fish is Nemo?","ms":"Dalam 'Finding Nemo', Nemo ialah ikan jenis apa?","o":[["Clownfish","Ikan badut"],["Goldfish","Ikan emas"],["Tuna","Tuna"],["Angelfish","Ikan bidadari"]],"a":0,"xe":"Nemo is a clownfish.","xm":"Nemo ialah ikan badut."},
-{"k":"me-013","t":"MC","d":"N","en":"In 'Finding Nemo', which character has short-term memory loss?","ms":"Dalam 'Finding Nemo', watak manakah mengalami hilang ingatan jangka pendek?","o":[["Dory","Dory"],["Marlin","Marlin"],["Crush","Crush"],["Bruce","Bruce"]],"a":0,"xe":"Dory is a blue tang.","xm":"Dory ialah ikan biru tang."},
-{"k":"me-014","t":"MC","d":"N","en":"What is the name of the cowboy toy in 'Toy Story'?","ms":"Apakah nama mainan koboi dalam 'Toy Story'?","o":[["Woody","Woody"],["Buzz","Buzz"],["Rex","Rex"],["Slinky","Slinky"]],"a":0,"xe":"Woody is voiced by Tom Hanks.","xm":"Woody disuarakan oleh Tom Hanks."},
-{"k":"me-015","t":"MC","d":"N","en":"Which award is given annually by the Academy of Motion Picture Arts and Sciences?","ms":"Anugerah manakah diberikan setiap tahun oleh Akademi Seni dan Sains Gambar Bergerak?","o":[["Oscar","Oscar"],["Emmy","Emmy"],["Grammy","Grammy"],["Tony","Tony"]],"a":0,"xe":"The Academy Awards are nicknamed the Oscars.","xm":"Anugerah Akademi digelar Oscar."},
-{"k":"me-016","t":"MC","d":"N","en":"Emmy Awards honour excellence in which field?","ms":"Anugerah Emmy menghargai kecemerlangan dalam bidang apa?","o":[["Television","Televisyen"],["Music","Muzik"],["Theatre","Teater"],["Books","Buku"]],"a":0,"xe":"Emmys are for television.","xm":"Emmy untuk televisyen."},
-{"k":"me-017","t":"MC","d":"N","en":"Which green ogre lives in a swamp and marries Princess Fiona?","ms":"Raksasa hijau manakah tinggal di paya dan berkahwin dengan Puteri Fiona?","o":[["Shrek","Shrek"],["Hulk","Hulk"],["Grinch","Grinch"],["Yoda","Yoda"]],"a":0,"xe":"Shrek (2001) by DreamWorks.","xm":"Shrek (2001) terbitan DreamWorks."},
-{"k":"me-018","t":"MC","d":"N","en":"In 'The Wizard of Oz', what colour is the road Dorothy follows?","ms":"Dalam 'The Wizard of Oz', apakah warna jalan yang diikuti Dorothy?","o":[["Yellow","Kuning"],["Red","Merah"],["Green","Hijau"],["Blue","Biru"]],"a":0,"xe":"The Yellow Brick Road.","xm":"Jalan Bata Kuning."},
-{"k":"me-019","t":"MC","d":"N","en":"What are the small yellow helpers in 'Despicable Me' called?","ms":"Apakah nama pembantu kecil berwarna kuning dalam 'Despicable Me'?","o":[["Minions","Minion"],["Smurfs","Smurf"],["Oompa Loompas","Oompa Loompa"],["Ewoks","Ewok"]],"a":0,"xe":"The Minions work for Gru.","xm":"Minion bekerja untuk Gru."},
-{"k":"me-020","t":"MC","d":"N","en":"Which film features the line 'To infinity and beyond!'?","ms":"Filem manakah menampilkan dialog 'To infinity and beyond!'?","o":[["Toy Story","Toy Story"],["WALL-E","WALL-E"],["The Incredibles","The Incredibles"],["Cars","Cars"]],"a":0,"xe":"It's Buzz Lightyear's catchphrase.","xm":"Ia ungkapan Buzz Lightyear."},
-{"k":"me-021","t":"MC","d":"N","en":"Who plays Jack Sparrow in 'Pirates of the Caribbean'?","ms":"Siapakah yang melakonkan Jack Sparrow dalam 'Pirates of the Caribbean'?","o":[["Johnny Depp","Johnny Depp"],["Orlando Bloom","Orlando Bloom"],["Brad Pitt","Brad Pitt"],["Keanu Reeves","Keanu Reeves"]],"a":0,"xe":"Depp first played him in 2003.","xm":"Depp pertama kali melakonkannya pada 2003."},
-{"k":"me-022","t":"MC","d":"N","en":"Which fictional British spy has the code number 007?","ms":"Perisik British rekaan manakah mempunyai nombor kod 007?","o":[["James Bond","James Bond"],["Jason Bourne","Jason Bourne"],["Ethan Hunt","Ethan Hunt"],["Johnny English","Johnny English"]],"a":0,"xe":"Created by Ian Fleming.","xm":"Dicipta oleh Ian Fleming."},
-{"k":"me-023","t":"MC","d":"H","en":"Which was the first feature-length animated film from Walt Disney (1937)?","ms":"Apakah filem animasi cereka pertama Walt Disney (1937)?","o":[["Snow White and the Seven Dwarfs","Snow White and the Seven Dwarfs"],["Pinocchio","Pinocchio"],["Cinderella","Cinderella"],["Bambi","Bambi"]],"a":0,"xe":"Snow White premiered in December 1937.","xm":"Snow White ditayangkan pada Disember 1937."},
-{"k":"me-024","t":"MC","d":"H","en":"Which film won the first Oscar for Best Picture awarded to a non-English-language film?","ms":"Filem manakah memenangi Oscar Filem Terbaik pertama untuk filem bukan bahasa Inggeris?","o":[["Parasite","Parasite"],["Roma","Roma"],["Crouching Tiger, Hidden Dragon","Crouching Tiger, Hidden Dragon"],["Life Is Beautiful","Life Is Beautiful"]],"a":0,"xe":"South Korea's Parasite won in 2020.","xm":"Parasite dari Korea Selatan menang pada 2020."},
-{"k":"me-025","t":"MC","d":"N","en":"Which Disney princess has a pet tiger named Rajah?","ms":"Puteri Disney manakah mempunyai harimau peliharaan bernama Rajah?","o":[["Jasmine","Jasmine"],["Mulan","Mulan"],["Ariel","Ariel"],["Belle","Belle"]],"a":0,"xe":"Jasmine from Aladdin.","xm":"Jasmine daripada Aladdin."},
-{"k":"me-026","t":"MC","d":"N","en":"In 'Moana', which demigod helps Moana on her journey?","ms":"Dalam 'Moana', separa dewa manakah membantu Moana dalam pengembaraannya?","o":[["Maui","Maui"],["Hercules","Hercules"],["Kronk","Kronk"],["Tamatoa","Tamatoa"]],"a":0,"xe":"Maui is voiced by Dwayne Johnson.","xm":"Maui disuarakan oleh Dwayne Johnson."},
-{"k":"me-027","t":"MC","d":"N","en":"Which animated film is about emotions inside a girl named Riley's mind?","ms":"Filem animasi manakah mengisahkan emosi dalam minda seorang gadis bernama Riley?","o":[["Inside Out","Inside Out"],["Soul","Soul"],["Coco","Coco"],["Up","Up"]],"a":0,"xe":"Pixar's Inside Out (2015).","xm":"Inside Out (2015) terbitan Pixar."},
-{"k":"me-028","t":"MC","d":"N","en":"In 'Up', what lifts Carl's house into the sky?","ms":"Dalam 'Up', apakah yang menerbangkan rumah Carl ke langit?","o":[["Balloons","Belon"],["A rocket","Roket"],["A tornado","Puting beliung"],["Birds","Burung"]],"a":0,"xe":"Thousands of helium balloons.","xm":"Beribu-ribu belon helium."},
-{"k":"me-029","t":"TF","d":"E","en":"Mickey Mouse was created by Walt Disney and Ub Iwerks.","ms":"Mickey Mouse dicipta oleh Walt Disney dan Ub Iwerks.","a":true,"xe":"Mickey debuted in 'Steamboat Willie' (1928).","xm":"Mickey mula muncul dalam 'Steamboat Willie' (1928)."},
-{"k":"me-030","t":"TF","d":"N","en":"'Frozen' is loosely based on Hans Christian Andersen's 'The Snow Queen'.","ms":"'Frozen' diinspirasikan secara longgar daripada 'The Snow Queen' karya Hans Christian Andersen.","a":true,"xe":"Disney adapted the fairy tale loosely.","xm":"Disney mengadaptasi cerita dongeng itu secara longgar."},
-{"k":"me-031","t":"TF","d":"N","en":"Superman comes from the planet Krypton.","ms":"Superman berasal dari planet Krypton.","a":true,"xe":"He was sent to Earth as a baby.","xm":"Beliau dihantar ke Bumi semasa bayi."},
-{"k":"me-032","t":"TF","d":"N","en":"Hollywood is in New York.","ms":"Hollywood terletak di New York.","a":false,"xe":"Hollywood is in Los Angeles, California.","xm":"Hollywood terletak di Los Angeles, California."},
-{"k":"me-033","t":"TF","d":"N","en":"Bollywood refers to the Hindi film industry based in Mumbai.","ms":"Bollywood merujuk kepada industri filem Hindi yang berpangkalan di Mumbai.","a":true,"xe":"The name blends Bombay (Mumbai) and Hollywood.","xm":"Nama itu gabungan Bombay (Mumbai) dan Hollywood."},
-{"k":"me-034","t":"TF","d":"H","en":"Kung Fu Panda's main character is named Po.","ms":"Watak utama Kung Fu Panda bernama Po.","a":true,"xe":"Po is voiced by Jack Black.","xm":"Po disuarakan oleh Jack Black."},
-{"k":"me-035","t":"TF","d":"N","en":"In 'Beauty and the Beast', Belle's father is named Gaston.","ms":"Dalam 'Beauty and the Beast', bapa Belle bernama Gaston.","a":false,"xe":"Her father is Maurice; Gaston is the villain.","xm":"Bapanya Maurice; Gaston ialah penjahat."},
-{"k":"me-036","t":"TX","d":"E","en":"What is the name of the mermaid in Disney's 'The Little Mermaid'?","ms":"Siapakah nama puteri duyung dalam 'The Little Mermaid' terbitan Disney?","a":"Ariel","am":["Ariel"],"xe":"Ariel.","xm":"Ariel."},
-{"k":"me-037","t":"TX","d":"N","en":"Which wizard is Harry Potter's headmaster with a long white beard?","ms":"Ahli sihir manakah guru besar Harry Potter yang berjanggut putih panjang?","a":"Dumbledore","ae":["Albus Dumbledore"],"am":["Dumbledore","Albus Dumbledore"],"xe":"Albus Dumbledore.","xm":"Albus Dumbledore."},
-{"k":"me-038","t":"TX","d":"N","en":"What is the name of the green Jedi Master in 'Star Wars'?","ms":"Apakah nama Mahaguru Jedi berwarna hijau dalam 'Star Wars'?","a":"Yoda","am":["Yoda"],"xe":"Yoda.","xm":"Yoda."},
-{"k":"me-039","t":"NUM","d":"N","en":"How many dwarfs are in 'Snow White and the Seven Dwarfs'?","ms":"Berapakah bilangan orang kerdil dalam 'Snow White and the Seven Dwarfs'?","a":7,"xe":"Seven.","xm":"Tujuh."},
-{"k":"me-040","t":"NUM","d":"N","en":"How many Harry Potter novels did J.K. Rowling write in the main series?","ms":"Berapakah novel Harry Potter dalam siri utama yang ditulis J.K. Rowling?","a":7,"xe":"Seven, from 1997 to 2007.","xm":"Tujuh, dari 1997 hingga 2007."},
-{"k":"me-041","t":"NUM","d":"H","en":"In which year was the first 'Toy Story' film released?","ms":"Pada tahun berapakah filem 'Toy Story' pertama ditayangkan?","a":1995,"xe":"1995.","xm":"1995."},
-{"k":"me-042","t":"NUM","d":"H","en":"How many Dalmatian puppies are in the title of the classic Disney film?","ms":"Berapakah bilangan anak anjing Dalmatian dalam tajuk filem klasik Disney?","a":101,"xe":"101 Dalmatians.","xm":"101 Dalmatians."}
-]}
+{
+"category": "movies-entertainment",
+"status": "A",
+"questions": [
+{
+"k": "me-001",
+"t": "MC",
+"d": "E",
+"en": "In 'The Lion King' (1994), what is the name of Simba's father?",
+"ms": "Dalam 'The Lion King' (1994), siapakah nama bapa Simba?",
+"o": [
+[
+"Mufasa",
+"Mufasa"
+],
+[
+"Scar",
+"Scar"
+],
+[
+"Rafiki",
+"Rafiki"
+],
+[
+"Zazu",
+"Zazu"
+]
+],
+"a": 0,
+"xe": "Mufasa is killed by his brother Scar.",
+"xm": "Mufasa dibunuh oleh saudaranya, Scar."
+},
+{
+"k": "me-002",
+"t": "MC",
+"d": "E",
+"en": "Which film features a snowman named Olaf?",
+"ms": "Filem manakah menampilkan manusia salji bernama Olaf?",
+"o": [
+[
+"Frozen",
+"Frozen"
+],
+[
+"Moana",
+"Moana"
+],
+[
+"Tangled",
+"Tangled"
+],
+[
+"Brave",
+"Brave"
+]
+],
+"a": 0,
+"xe": "Olaf appears in Disney's Frozen (2013).",
+"xm": "Olaf muncul dalam Frozen (2013) terbitan Disney."
+},
+{
+"k": "me-003",
+"t": "MC",
+"d": "N",
+"en": "Which studio made 'Toy Story', the first fully computer-animated feature film?",
+"ms": "Studio manakah menghasilkan 'Toy Story', filem cereka animasi komputer sepenuhnya yang pertama?",
+"o": [
+[
+"Pixar",
+"Pixar"
+],
+[
+"DreamWorks",
+"DreamWorks"
+],
+[
+"Studio Ghibli",
+"Studio Ghibli"
+],
+[
+"Illumination",
+"Illumination"
+]
+],
+"a": 0,
+"xe": "Toy Story was released in 1995.",
+"xm": "Toy Story ditayangkan pada 1995."
+},
+{
+"k": "me-004",
+"t": "MC",
+"d": "N",
+"en": "Who directed 'Jurassic Park' (1993)?",
+"ms": "Siapakah pengarah 'Jurassic Park' (1993)?",
+"o": [
+[
+"Steven Spielberg",
+"Steven Spielberg"
+],
+[
+"James Cameron",
+"James Cameron"
+],
+[
+"George Lucas",
+"George Lucas"
+],
+[
+"Christopher Nolan",
+"Christopher Nolan"
+]
+],
+"a": 0,
+"xe": "Spielberg also directed E.T. and Jaws.",
+"xm": "Spielberg juga mengarahkan E.T. dan Jaws."
+},
+{
+"k": "me-005",
+"t": "MC",
+"d": "N",
+"en": "Who directed 'Titanic' (1997) and 'Avatar' (2009)?",
+"ms": "Siapakah pengarah 'Titanic' (1997) dan 'Avatar' (2009)?",
+"o": [
+[
+"James Cameron",
+"James Cameron"
+],
+[
+"Steven Spielberg",
+"Steven Spielberg"
+],
+[
+"Peter Jackson",
+"Peter Jackson"
+],
+[
+"Ridley Scott",
+"Ridley Scott"
+]
+],
+"a": 0,
+"xe": "Both are among the highest-grossing films ever.",
+"xm": "Kedua-duanya antara filem dengan kutipan tertinggi."
+},
+{
+"k": "me-006",
+"t": "MC",
+"d": "N",
+"en": "In 'Harry Potter', what is the name of the school of witchcraft and wizardry?",
+"ms": "Dalam 'Harry Potter', apakah nama sekolah sihir?",
+"o": [
+[
+"Hogwarts",
+"Hogwarts"
+],
+[
+"Durmstrang",
+"Durmstrang"
+],
+[
+"Beauxbatons",
+"Beauxbatons"
+],
+[
+"Ilvermorny",
+"Ilvermorny"
+]
+],
+"a": 0,
+"xe": "Hogwarts School of Witchcraft and Wizardry.",
+"xm": "Sekolah Sihir Hogwarts."
+},
+{
+"k": "me-007",
+"t": "MC",
+"d": "N",
+"en": "Which 'Star Wars' character says 'I am your father'?",
+"ms": "Watak 'Star Wars' manakah berkata 'I am your father'?",
+"o": [
+[
+"Darth Vader",
+"Darth Vader"
+],
+[
+"Obi-Wan Kenobi",
+"Obi-Wan Kenobi"
+],
+[
+"Yoda",
+"Yoda"
+],
+[
+"Han Solo",
+"Han Solo"
+]
+],
+"a": 0,
+"xe": "In 'The Empire Strikes Back' (1980). The actual line is 'No, I am your father.'",
+"xm": "Dalam 'The Empire Strikes Back' (1980). Dialog sebenar ialah 'No, I am your father.'"
+},
+{
+"k": "me-008",
+"t": "MC",
+"d": "E",
+"en": "Which superhero is also known as Peter Parker?",
+"ms": "Adiwira manakah juga dikenali sebagai Peter Parker?",
+"o": [
+[
+"Spider-Man",
+"Spider-Man"
+],
+[
+"Batman",
+"Batman"
+],
+[
+"Superman",
+"Superman"
+],
+[
+"Iron Man",
+"Iron Man"
+]
+],
+"a": 0,
+"xe": "Peter Parker is Spider-Man.",
+"xm": "Peter Parker ialah Spider-Man."
+},
+{
+"k": "me-009",
+"t": "MC",
+"d": "E",
+"en": "What is Batman's secret identity?",
+"ms": "Apakah identiti rahsia Batman?",
+"o": [
+[
+"Bruce Wayne",
+"Bruce Wayne"
+],
+[
+"Clark Kent",
+"Clark Kent"
+],
+[
+"Tony Stark",
+"Tony Stark"
+],
+[
+"Steve Rogers",
+"Steve Rogers"
+]
+],
+"a": 0,
+"xe": "Bruce Wayne of Gotham City.",
+"xm": "Bruce Wayne dari Gotham City."
+},
+{
+"k": "me-010",
+"t": "MC",
+"d": "N",
+"en": "Which Marvel hero wields a hammer called Mjölnir?",
+"ms": "Wira Marvel manakah menggunakan tukul bernama Mjölnir?",
+"o": [
+[
+"Thor",
+"Thor"
+],
+[
+"Hulk",
+"Hulk"
+],
+[
+"Captain America",
+"Captain America"
+],
+[
+"Black Panther",
+"Black Panther"
+]
+],
+"a": 0,
+"xe": "Thor is the Norse god of thunder.",
+"xm": "Thor ialah dewa guruh Norse."
+},
+{
+"k": "me-011",
+"t": "MC",
+"d": "N",
+"en": "Which Japanese animation studio made 'Spirited Away'?",
+"ms": "Studio animasi Jepun manakah menghasilkan 'Spirited Away'?",
+"o": [
+[
+"Studio Ghibli",
+"Studio Ghibli"
+],
+[
+"Toei Animation",
+"Toei Animation"
+],
+[
+"Sunrise",
+"Sunrise"
+],
+[
+"Madhouse",
+"Madhouse"
+]
+],
+"a": 0,
+"xe": "Directed by Hayao Miyazaki, it won the Oscar for Best Animated Feature.",
+"xm": "Diarahkan oleh Hayao Miyazaki, ia memenangi Oscar Filem Animasi Terbaik."
+},
+{
+"k": "me-012",
+"t": "MC",
+"d": "E",
+"en": "In 'Finding Nemo', what kind of fish is Nemo?",
+"ms": "Dalam 'Finding Nemo', Nemo ialah ikan jenis apa?",
+"o": [
+[
+"Clownfish",
+"Ikan badut"
+],
+[
+"Goldfish",
+"Ikan emas"
+],
+[
+"Tuna",
+"Tuna"
+],
+[
+"Angelfish",
+"Ikan bidadari"
+]
+],
+"a": 0,
+"xe": "Nemo is a clownfish.",
+"xm": "Nemo ialah ikan badut."
+},
+{
+"k": "me-013",
+"t": "MC",
+"d": "N",
+"en": "In 'Finding Nemo', which character has short-term memory loss?",
+"ms": "Dalam 'Finding Nemo', watak manakah mengalami hilang ingatan jangka pendek?",
+"o": [
+[
+"Dory",
+"Dory"
+],
+[
+"Marlin",
+"Marlin"
+],
+[
+"Crush",
+"Crush"
+],
+[
+"Bruce",
+"Bruce"
+]
+],
+"a": 0,
+"xe": "Dory is a blue tang.",
+"xm": "Dory ialah ikan biru tang."
+},
+{
+"k": "me-014",
+"t": "MC",
+"d": "E",
+"en": "What is the name of the cowboy toy in 'Toy Story'?",
+"ms": "Apakah nama mainan koboi dalam 'Toy Story'?",
+"o": [
+[
+"Woody",
+"Woody"
+],
+[
+"Buzz",
+"Buzz"
+],
+[
+"Rex",
+"Rex"
+],
+[
+"Slinky",
+"Slinky"
+]
+],
+"a": 0,
+"xe": "Woody is voiced by Tom Hanks.",
+"xm": "Woody disuarakan oleh Tom Hanks."
+},
+{
+"k": "me-015",
+"t": "MC",
+"d": "N",
+"en": "Which award is given annually by the Academy of Motion Picture Arts and Sciences?",
+"ms": "Anugerah manakah diberikan setiap tahun oleh Akademi Seni dan Sains Gambar Bergerak?",
+"o": [
+[
+"Oscar",
+"Oscar"
+],
+[
+"Emmy",
+"Emmy"
+],
+[
+"Grammy",
+"Grammy"
+],
+[
+"Tony",
+"Tony"
+]
+],
+"a": 0,
+"xe": "The Academy Awards are nicknamed the Oscars.",
+"xm": "Anugerah Akademi digelar Oscar."
+},
+{
+"k": "me-016",
+"t": "MC",
+"d": "N",
+"en": "Emmy Awards honour excellence in which field?",
+"ms": "Anugerah Emmy menghargai kecemerlangan dalam bidang apa?",
+"o": [
+[
+"Television",
+"Televisyen"
+],
+[
+"Music",
+"Muzik"
+],
+[
+"Theatre",
+"Teater"
+],
+[
+"Books",
+"Buku"
+]
+],
+"a": 0,
+"xe": "Emmys are for television.",
+"xm": "Emmy untuk televisyen."
+},
+{
+"k": "me-017",
+"t": "MC",
+"d": "E",
+"en": "Which green ogre lives in a swamp and marries Princess Fiona?",
+"ms": "Raksasa hijau manakah tinggal di paya dan berkahwin dengan Puteri Fiona?",
+"o": [
+[
+"Shrek",
+"Shrek"
+],
+[
+"Hulk",
+"Hulk"
+],
+[
+"Grinch",
+"Grinch"
+],
+[
+"Yoda",
+"Yoda"
+]
+],
+"a": 0,
+"xe": "Shrek (2001) by DreamWorks.",
+"xm": "Shrek (2001) terbitan DreamWorks."
+},
+{
+"k": "me-018",
+"t": "MC",
+"d": "N",
+"en": "In 'The Wizard of Oz', what colour is the road Dorothy follows?",
+"ms": "Dalam 'The Wizard of Oz', apakah warna jalan yang diikuti Dorothy?",
+"o": [
+[
+"Yellow",
+"Kuning"
+],
+[
+"Red",
+"Merah"
+],
+[
+"Green",
+"Hijau"
+],
+[
+"Blue",
+"Biru"
+]
+],
+"a": 0,
+"xe": "The Yellow Brick Road.",
+"xm": "Jalan Bata Kuning."
+},
+{
+"k": "me-019",
+"t": "MC",
+"d": "E",
+"en": "What are the small yellow helpers in 'Despicable Me' called?",
+"ms": "Apakah nama pembantu kecil berwarna kuning dalam 'Despicable Me'?",
+"o": [
+[
+"Minions",
+"Minion"
+],
+[
+"Smurfs",
+"Smurf"
+],
+[
+"Oompa Loompas",
+"Oompa Loompa"
+],
+[
+"Ewoks",
+"Ewok"
+]
+],
+"a": 0,
+"xe": "The Minions work for Gru.",
+"xm": "Minion bekerja untuk Gru."
+},
+{
+"k": "me-020",
+"t": "MC",
+"d": "E",
+"en": "Which film features the line 'To infinity and beyond!'?",
+"ms": "Filem manakah menampilkan dialog 'To infinity and beyond!'?",
+"o": [
+[
+"Toy Story",
+"Toy Story"
+],
+[
+"WALL-E",
+"WALL-E"
+],
+[
+"The Incredibles",
+"The Incredibles"
+],
+[
+"Cars",
+"Cars"
+]
+],
+"a": 0,
+"xe": "It's Buzz Lightyear's catchphrase.",
+"xm": "Ia ungkapan Buzz Lightyear."
+},
+{
+"k": "me-021",
+"t": "MC",
+"d": "N",
+"en": "Who plays Jack Sparrow in 'Pirates of the Caribbean'?",
+"ms": "Siapakah yang melakonkan Jack Sparrow dalam 'Pirates of the Caribbean'?",
+"o": [
+[
+"Johnny Depp",
+"Johnny Depp"
+],
+[
+"Orlando Bloom",
+"Orlando Bloom"
+],
+[
+"Brad Pitt",
+"Brad Pitt"
+],
+[
+"Keanu Reeves",
+"Keanu Reeves"
+]
+],
+"a": 0,
+"xe": "Depp first played him in 2003.",
+"xm": "Depp pertama kali melakonkannya pada 2003."
+},
+{
+"k": "me-022",
+"t": "MC",
+"d": "N",
+"en": "Which fictional British spy has the code number 007?",
+"ms": "Perisik British rekaan manakah mempunyai nombor kod 007?",
+"o": [
+[
+"James Bond",
+"James Bond"
+],
+[
+"Jason Bourne",
+"Jason Bourne"
+],
+[
+"Ethan Hunt",
+"Ethan Hunt"
+],
+[
+"Johnny English",
+"Johnny English"
+]
+],
+"a": 0,
+"xe": "Created by Ian Fleming.",
+"xm": "Dicipta oleh Ian Fleming."
+},
+{
+"k": "me-023",
+"t": "MC",
+"d": "H",
+"en": "Which was the first feature-length animated film from Walt Disney (1937)?",
+"ms": "Apakah filem animasi cereka pertama Walt Disney (1937)?",
+"o": [
+[
+"Snow White and the Seven Dwarfs",
+"Snow White and the Seven Dwarfs"
+],
+[
+"Pinocchio",
+"Pinocchio"
+],
+[
+"Cinderella",
+"Cinderella"
+],
+[
+"Bambi",
+"Bambi"
+]
+],
+"a": 0,
+"xe": "Snow White premiered in December 1937.",
+"xm": "Snow White ditayangkan pada Disember 1937."
+},
+{
+"k": "me-024",
+"t": "MC",
+"d": "H",
+"en": "Which film won the first Oscar for Best Picture awarded to a non-English-language film?",
+"ms": "Filem manakah memenangi Oscar Filem Terbaik pertama untuk filem bukan bahasa Inggeris?",
+"o": [
+[
+"Parasite",
+"Parasite"
+],
+[
+"Roma",
+"Roma"
+],
+[
+"Crouching Tiger, Hidden Dragon",
+"Crouching Tiger, Hidden Dragon"
+],
+[
+"Life Is Beautiful",
+"Life Is Beautiful"
+]
+],
+"a": 0,
+"xe": "South Korea's Parasite won in 2020.",
+"xm": "Parasite dari Korea Selatan menang pada 2020."
+},
+{
+"k": "me-025",
+"t": "MC",
+"d": "N",
+"en": "Which Disney princess has a pet tiger named Rajah?",
+"ms": "Puteri Disney manakah mempunyai harimau peliharaan bernama Rajah?",
+"o": [
+[
+"Jasmine",
+"Jasmine"
+],
+[
+"Mulan",
+"Mulan"
+],
+[
+"Ariel",
+"Ariel"
+],
+[
+"Belle",
+"Belle"
+]
+],
+"a": 0,
+"xe": "Jasmine from Aladdin.",
+"xm": "Jasmine daripada Aladdin."
+},
+{
+"k": "me-026",
+"t": "MC",
+"d": "N",
+"en": "In 'Moana', which demigod helps Moana on her journey?",
+"ms": "Dalam 'Moana', separa dewa manakah membantu Moana dalam pengembaraannya?",
+"o": [
+[
+"Maui",
+"Maui"
+],
+[
+"Hercules",
+"Hercules"
+],
+[
+"Kronk",
+"Kronk"
+],
+[
+"Tamatoa",
+"Tamatoa"
+]
+],
+"a": 0,
+"xe": "Maui is voiced by Dwayne Johnson.",
+"xm": "Maui disuarakan oleh Dwayne Johnson."
+},
+{
+"k": "me-027",
+"t": "MC",
+"d": "N",
+"en": "Which animated film is about emotions inside a girl named Riley's mind?",
+"ms": "Filem animasi manakah mengisahkan emosi dalam minda seorang gadis bernama Riley?",
+"o": [
+[
+"Inside Out",
+"Inside Out"
+],
+[
+"Soul",
+"Soul"
+],
+[
+"Coco",
+"Coco"
+],
+[
+"Up",
+"Up"
+]
+],
+"a": 0,
+"xe": "Pixar's Inside Out (2015).",
+"xm": "Inside Out (2015) terbitan Pixar."
+},
+{
+"k": "me-028",
+"t": "MC",
+"d": "N",
+"en": "In 'Up', what lifts Carl's house into the sky?",
+"ms": "Dalam 'Up', apakah yang menerbangkan rumah Carl ke langit?",
+"o": [
+[
+"Balloons",
+"Belon"
+],
+[
+"A rocket",
+"Roket"
+],
+[
+"A tornado",
+"Puting beliung"
+],
+[
+"Birds",
+"Burung"
+]
+],
+"a": 0,
+"xe": "Thousands of helium balloons.",
+"xm": "Beribu-ribu belon helium."
+},
+{
+"k": "me-029",
+"t": "TF",
+"d": "N",
+"en": "Mickey Mouse was created by Walt Disney and Ub Iwerks.",
+"ms": "Mickey Mouse dicipta oleh Walt Disney dan Ub Iwerks.",
+"a": true,
+"xe": "Mickey debuted in 'Steamboat Willie' (1928).",
+"xm": "Mickey mula muncul dalam 'Steamboat Willie' (1928)."
+},
+{
+"k": "me-030",
+"t": "TF",
+"d": "N",
+"en": "'Frozen' is loosely based on Hans Christian Andersen's 'The Snow Queen'.",
+"ms": "'Frozen' diinspirasikan secara longgar daripada 'The Snow Queen' karya Hans Christian Andersen.",
+"a": true,
+"xe": "Disney adapted the fairy tale loosely.",
+"xm": "Disney mengadaptasi cerita dongeng itu secara longgar."
+},
+{
+"k": "me-031",
+"t": "TF",
+"d": "N",
+"en": "Superman comes from the planet Krypton.",
+"ms": "Superman berasal dari planet Krypton.",
+"a": true,
+"xe": "He was sent to Earth as a baby.",
+"xm": "Beliau dihantar ke Bumi semasa bayi."
+},
+{
+"k": "me-032",
+"t": "TF",
+"d": "N",
+"en": "Hollywood is in New York.",
+"ms": "Hollywood terletak di New York.",
+"a": false,
+"xe": "Hollywood is in Los Angeles, California.",
+"xm": "Hollywood terletak di Los Angeles, California."
+},
+{
+"k": "me-033",
+"t": "TF",
+"d": "N",
+"en": "Bollywood refers to the Hindi film industry based in Mumbai.",
+"ms": "Bollywood merujuk kepada industri filem Hindi yang berpangkalan di Mumbai.",
+"a": true,
+"xe": "The name blends Bombay (Mumbai) and Hollywood.",
+"xm": "Nama itu gabungan Bombay (Mumbai) dan Hollywood."
+},
+{
+"k": "me-034",
+"t": "TF",
+"d": "H",
+"en": "Kung Fu Panda's main character is named Po.",
+"ms": "Watak utama Kung Fu Panda bernama Po.",
+"a": true,
+"xe": "Po is voiced by Jack Black.",
+"xm": "Po disuarakan oleh Jack Black."
+},
+{
+"k": "me-035",
+"t": "TF",
+"d": "N",
+"en": "In 'Beauty and the Beast', Belle's father is named Gaston.",
+"ms": "Dalam 'Beauty and the Beast', bapa Belle bernama Gaston.",
+"a": false,
+"xe": "Her father is Maurice; Gaston is the villain.",
+"xm": "Bapanya Maurice; Gaston ialah penjahat."
+},
+{
+"k": "me-036",
+"t": "TX",
+"d": "E",
+"en": "What is the name of the mermaid in Disney's 'The Little Mermaid'?",
+"ms": "Siapakah nama puteri duyung dalam 'The Little Mermaid' terbitan Disney?",
+"a": "Ariel",
+"am": [
+"Ariel"
+],
+"xe": "Ariel.",
+"xm": "Ariel."
+},
+{
+"k": "me-037",
+"t": "TX",
+"d": "N",
+"en": "Which wizard is Harry Potter's headmaster with a long white beard?",
+"ms": "Ahli sihir manakah guru besar Harry Potter yang berjanggut putih panjang?",
+"a": "Dumbledore",
+"ae": [
+"Albus Dumbledore"
+],
+"am": [
+"Dumbledore",
+"Albus Dumbledore"
+],
+"xe": "Albus Dumbledore.",
+"xm": "Albus Dumbledore."
+},
+{
+"k": "me-038",
+"t": "TX",
+"d": "N",
+"en": "What is the name of the green Jedi Master in 'Star Wars'?",
+"ms": "Apakah nama Mahaguru Jedi berwarna hijau dalam 'Star Wars'?",
+"a": "Yoda",
+"am": [
+"Yoda"
+],
+"xe": "Yoda.",
+"xm": "Yoda."
+},
+{
+"k": "me-039",
+"t": "NUM",
+"d": "N",
+"en": "How many dwarfs are in 'Snow White and the Seven Dwarfs'?",
+"ms": "Berapakah bilangan orang kerdil dalam 'Snow White and the Seven Dwarfs'?",
+"a": 7,
+"xe": "Seven.",
+"xm": "Tujuh."
+},
+{
+"k": "me-040",
+"t": "NUM",
+"d": "N",
+"en": "How many Harry Potter novels did J.K. Rowling write in the main series?",
+"ms": "Berapakah novel Harry Potter dalam siri utama yang ditulis J.K. Rowling?",
+"a": 7,
+"xe": "Seven, from 1997 to 2007.",
+"xm": "Tujuh, dari 1997 hingga 2007."
+},
+{
+"k": "me-041",
+"t": "NUM",
+"d": "H",
+"en": "In which year was the first 'Toy Story' film released?",
+"ms": "Pada tahun berapakah filem 'Toy Story' pertama ditayangkan?",
+"a": 1995,
+"xe": "1995.",
+"xm": "1995."
+},
+{
+"k": "me-042",
+"t": "NUM",
+"d": "H",
+"en": "How many Dalmatian puppies are in the title of the classic Disney film?",
+"ms": "Berapakah bilangan anak anjing Dalmatian dalam tajuk filem klasik Disney?",
+"a": 101,
+"xe": "101 Dalmatians.",
+"xm": "101 Dalmatians."
+}
+]
+}

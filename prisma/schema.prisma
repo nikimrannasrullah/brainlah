@@ -30,6 +30,8 @@ model Question {
   id                 Int      @id @default(autoincrement())
   /// Stable key for built-in questions so re-seeding never duplicates or overwrites admin edits.
   seedKey            String?  @unique
+  /// Hash of the built-in content the seed last wrote; lets the seed update built-ins an admin has not edited.
+  seedHash           String?
   categoryId         Int
   category           Category @relation(fields: [categoryId], references: [id], onDelete: Restrict)
   /// MULTIPLE_CHOICE | TEXT_INPUT | NUMERIC_INPUT | TRUE_FALSE

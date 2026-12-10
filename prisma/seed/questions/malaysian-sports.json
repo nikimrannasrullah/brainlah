@@ -89,7 +89,7 @@
 {
 "k": "mys-004",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "Which traditional sport played with a rattan ball and feet is popular in Malaysia?",
 "ms": "Sukan tradisional manakah yang dimainkan dengan bola rotan dan kaki popular di Malaysia?",
 "o": [
@@ -313,7 +313,7 @@
 {
 "k": "mys-014",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "What is the nickname of Malaysia's national football team?",
 "ms": "Apakah gelaran pasukan bola sepak kebangsaan Malaysia?",
 "o": [
@@ -595,7 +595,7 @@
 {
 "k": "mys-026",
 "t": "TF",
-"d": "E",
+"d": "N",
 "en": "Lee Chong Wei won an Olympic gold medal.",
 "ms": "Lee Chong Wei memenangi pingat emas Olimpik.",
 "a": false,
@@ -615,7 +615,7 @@
 {
 "k": "mys-028",
 "t": "TF",
-"d": "N",
+"d": "E",
 "en": "Sepak takraw is played mainly with the hands.",
 "ms": "Sepak takraw dimainkan terutamanya dengan tangan.",
 "a": false,
@@ -686,7 +686,7 @@
 {
 "k": "mys-034",
 "t": "TX",
-"d": "N",
+"d": "E",
 "en": "Name the sport played with a woven rattan ball over a net using the feet.",
 "ms": "Namakan sukan yang dimainkan dengan bola rotan di atas jaring menggunakan kaki.",
 "a": "Sepak takraw",

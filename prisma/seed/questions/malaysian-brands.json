@@ -33,7 +33,7 @@
 {
 "k": "myb-002",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "What was Proton's first car model, launched in 1985?",
 "ms": "Apakah model kereta pertama Proton yang dilancarkan pada 1985?",
 "o": [
@@ -257,7 +257,7 @@
 {
 "k": "myb-010",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "What is Malaysia's long-running tourism slogan?",
 "ms": "Apakah slogan pelancongan Malaysia yang telah lama digunakan?",
 "o": [
@@ -285,7 +285,7 @@
 {
 "k": "myb-011",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "What is Malaysia's national airline?",
 "ms": "Apakah syarikat penerbangan nasional Malaysia?",
 "o": [
@@ -914,7 +914,7 @@
 {
 "k": "myb-040",
 "t": "TX",
-"d": "N",
+"d": "E",
 "en": "Name the Malaysian low-cost airline whose slogan was 'Now Everyone Can Fly'.",
 "ms": "Namakan syarikat penerbangan tambang murah Malaysia yang berslogan 'Now Everyone Can Fly'.",
 "a": "AirAsia",
@@ -931,7 +931,7 @@
 {
 "k": "myb-041",
 "t": "TX",
-"d": "N",
+"d": "E",
 "en": "Which national car company makes the Myvi and Axia?",
 "ms": "Syarikat kereta nasional manakah yang menghasilkan Myvi dan Axia?",
 "a": "Perodua",

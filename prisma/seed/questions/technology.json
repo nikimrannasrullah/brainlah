@@ -5,7 +5,7 @@
 {
 "k": "te-001",
 "t": "MC",
-"d": "E",
+"d": "N",
 "en": "What does 'CPU' stand for?",
 "ms": "Apakah maksud 'CPU'?",
 "o": [
@@ -397,7 +397,7 @@
 {
 "k": "te-015",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "Which company created the Windows operating system?",
 "ms": "Syarikat manakah mencipta sistem pengendalian Windows?",
 "o": [
@@ -425,7 +425,7 @@
 {
 "k": "te-016",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "What does 'Wi-Fi' let devices do?",
 "ms": "Apakah fungsi 'Wi-Fi' kepada peranti?",
 "o": [
@@ -453,7 +453,7 @@
 {
 "k": "te-017",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "Which keyboard shortcut usually copies selected text on Windows?",
 "ms": "Pintasan papan kekunci manakah biasanya menyalin teks yang dipilih di Windows?",
 "o": [
@@ -593,7 +593,7 @@
 {
 "k": "te-022",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "Which company owns YouTube?",
 "ms": "Syarikat manakah memiliki YouTube?",
 "o": [

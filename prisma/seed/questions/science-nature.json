@@ -229,7 +229,7 @@
 {
 "k": "sn-009",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "Which organ pumps blood around the human body?",
 "ms": "Organ manakah mengepam darah ke seluruh badan manusia?",
 "o": [
@@ -425,7 +425,7 @@
 {
 "k": "sn-016",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "Which planet is famous for its prominent rings?",
 "ms": "Planet manakah terkenal dengan gelangnya yang jelas?",
 "o": [
@@ -817,7 +817,7 @@
 {
 "k": "sn-030",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "At sea level, at what temperature does water boil in Celsius?",
 "ms": "Pada aras laut, pada suhu berapakah air mendidih dalam Celsius?",
 "o": [
@@ -1112,7 +1112,7 @@
 {
 "k": "sn-051",
 "t": "NUM",
-"d": "N",
+"d": "E",
 "en": "At what temperature in °C does water freeze at sea level?",
 "ms": "Pada suhu berapakah (°C) air membeku pada aras laut?",
 "a": 0,

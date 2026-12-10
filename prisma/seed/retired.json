@@ -1,0 +1,5 @@
+{
+  "_comment": "Built-in questions removed from the bank. The seed deletes these from existing databases on start-up. Game history keeps its rows (the question link is cleared).",
+  "prefixes": ["mat-"],
+  "keys": ["myb-024", "myb-031", "mys-008", "mys-011", "mys-016", "mys-025"]
+}

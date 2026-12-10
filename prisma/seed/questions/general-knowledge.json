@@ -313,7 +313,7 @@
 {
 "k": "gk-012",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "Which shape has three sides?",
 "ms": "Bentuk manakah mempunyai tiga sisi?",
 "o": [
@@ -341,7 +341,7 @@
 {
 "k": "gk-013",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "Which day comes after Friday?",
 "ms": "Hari apakah selepas Jumaat?",
 "o": [
@@ -425,7 +425,7 @@
 {
 "k": "gk-016",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "Which organ do humans use to think?",
 "ms": "Organ manakah digunakan manusia untuk berfikir?",
 "o": [
@@ -649,7 +649,7 @@
 {
 "k": "gk-024",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "How many years are in a century?",
 "ms": "Berapakah tahun dalam satu abad?",
 "o": [
@@ -705,7 +705,7 @@
 {
 "k": "gk-026",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "What does a thermometer measure?",
 "ms": "Apakah yang diukur oleh termometer?",
 "o": [
@@ -733,7 +733,7 @@
 {
 "k": "gk-027",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "Which direction does a compass needle point?",
 "ms": "Ke arah manakah jarum kompas menunjuk?",
 "o": [
@@ -920,7 +920,7 @@
 {
 "k": "gk-040",
 "t": "TX",
-"d": "N",
+"d": "E",
 "en": "What do we call a baby dog?",
 "ms": "Apakah panggilan bagi anak anjing dalam bahasa Inggeris?",
 "a": "Puppy",
@@ -937,7 +937,7 @@
 {
 "k": "gk-041",
 "t": "TX",
-"d": "N",
+"d": "E",
 "en": "Which day of the week is named after the Sun in English?",
 "ms": "Hari manakah dalam bahasa Inggeris dinamakan sempena Matahari?",
 "a": "Sunday",
@@ -981,7 +981,7 @@
 {
 "k": "gk-045",
 "t": "NUM",
-"d": "N",
+"d": "E",
 "en": "How many letters are in the English alphabet?",
 "ms": "Berapakah huruf dalam abjad bahasa Inggeris?",
 "a": 26,

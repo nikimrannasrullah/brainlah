@@ -1,42 +1,926 @@
-{"category":"music-pop-culture","status":"A","questions":[
-{"k":"mp-001","t":"MC","d":"E","en":"Which band was made up of John, Paul, George and Ringo?","ms":"Kumpulan manakah dianggotai John, Paul, George dan Ringo?","o":[["The Beatles","The Beatles"],["The Rolling Stones","The Rolling Stones"],["Queen","Queen"],["ABBA","ABBA"]],"a":0,"xe":"The Beatles formed in Liverpool in 1960.","xm":"The Beatles ditubuhkan di Liverpool pada 1960."},
-{"k":"mp-002","t":"MC","d":"E","en":"Who is known as the 'King of Pop'?","ms":"Siapakah yang dikenali sebagai 'Raja Pop'?","o":[["Michael Jackson","Michael Jackson"],["Elvis Presley","Elvis Presley"],["Prince","Prince"],["Freddie Mercury","Freddie Mercury"]],"a":0,"xe":"Michael Jackson's 'Thriller' is the best-selling album of all time.","xm":"Album 'Thriller' Michael Jackson ialah album terlaris sepanjang zaman."},
-{"k":"mp-003","t":"MC","d":"N","en":"Who is known as the 'King of Rock and Roll'?","ms":"Siapakah yang dikenali sebagai 'Raja Rock and Roll'?","o":[["Elvis Presley","Elvis Presley"],["Chuck Berry","Chuck Berry"],["Little Richard","Little Richard"],["Buddy Holly","Buddy Holly"]],"a":0,"xe":"Elvis Presley.","xm":"Elvis Presley."},
-{"k":"mp-004","t":"MC","d":"N","en":"Which band's lead singer was Freddie Mercury?","ms":"Freddie Mercury ialah penyanyi utama kumpulan mana?","o":[["Queen","Queen"],["Led Zeppelin","Led Zeppelin"],["The Who","The Who"],["Pink Floyd","Pink Floyd"]],"a":0,"xe":"Queen recorded 'Bohemian Rhapsody' (1975).","xm":"Queen merakamkan 'Bohemian Rhapsody' (1975)."},
-{"k":"mp-005","t":"MC","d":"N","en":"Which Swedish group sang 'Dancing Queen' and 'Mamma Mia'?","ms":"Kumpulan Sweden manakah menyanyikan 'Dancing Queen' dan 'Mamma Mia'?","o":[["ABBA","ABBA"],["Roxette","Roxette"],["Ace of Base","Ace of Base"],["The Cardigans","The Cardigans"]],"a":0,"xe":"ABBA won Eurovision in 1974.","xm":"ABBA memenangi Eurovision pada 1974."},
-{"k":"mp-006","t":"MC","d":"N","en":"Which South Korean group released 'Dynamite' and 'Butter'?","ms":"Kumpulan Korea Selatan manakah merakamkan 'Dynamite' dan 'Butter'?","o":[["BTS","BTS"],["BLACKPINK","BLACKPINK"],["EXO","EXO"],["TWICE","TWICE"]],"a":0,"xe":"Both topped the US Billboard Hot 100.","xm":"Kedua-duanya menduduki tangga teratas Billboard Hot 100 AS."},
-{"k":"mp-007","t":"MC","d":"N","en":"Which K-pop girl group has members Jisoo, Jennie, Rosé and Lisa?","ms":"Kumpulan K-pop wanita manakah dianggotai Jisoo, Jennie, Rosé dan Lisa?","o":[["BLACKPINK","BLACKPINK"],["TWICE","TWICE"],["Red Velvet","Red Velvet"],["aespa","aespa"]],"a":0,"xe":"BLACKPINK debuted in 2016.","xm":"BLACKPINK memulakan kerjaya pada 2016."},
-{"k":"mp-008","t":"MC","d":"N","en":"Which South Korean singer had a viral hit with 'Gangnam Style' in 2012?","ms":"Penyanyi Korea Selatan manakah popular dengan 'Gangnam Style' pada 2012?","o":[["PSY","PSY"],["Rain","Rain"],["G-Dragon","G-Dragon"],["IU","IU"]],"a":0,"xe":"It was the first YouTube video to reach one billion views.","xm":"Ia video YouTube pertama mencapai satu bilion tontonan."},
-{"k":"mp-009","t":"MC","d":"N","en":"How many strings does a standard guitar have?","ms":"Berapakah tali pada gitar biasa?","o":[["6","6"],["4","4"],["5","5"],["8","8"]],"a":0,"xe":"Six strings; a standard bass has four.","xm":"Enam tali; gitar bes biasa mempunyai empat."},
-{"k":"mp-010","t":"MC","d":"N","en":"How many keys does a standard piano have?","ms":"Berapakah kekunci pada piano biasa?","o":[["88","88"],["76","76"],["61","61"],["100","100"]],"a":0,"xe":"52 white and 36 black keys.","xm":"52 kekunci putih dan 36 hitam."},
-{"k":"mp-011","t":"MC","d":"N","en":"Which composer wrote the 'Moonlight Sonata' and kept composing after losing his hearing?","ms":"Komposer manakah mencipta 'Moonlight Sonata' dan terus mencipta muzik selepas pekak?","o":[["Ludwig van Beethoven","Ludwig van Beethoven"],["Wolfgang Amadeus Mozart","Wolfgang Amadeus Mozart"],["Johann Sebastian Bach","Johann Sebastian Bach"],["Frédéric Chopin","Frédéric Chopin"]],"a":0,"xe":"Beethoven grew progressively deaf.","xm":"Beethoven semakin pekak secara beransur-ansur."},
-{"k":"mp-012","t":"MC","d":"N","en":"Which instrument has 'black and white keys' and pedals?","ms":"Alat muzik manakah mempunyai 'kekunci hitam dan putih' serta pedal?","o":[["Piano","Piano"],["Violin","Biola"],["Drum","Dram"],["Flute","Seruling"]],"a":0,"xe":"The piano.","xm":"Piano."},
-{"k":"mp-013","t":"MC","d":"N","en":"Which singer is known for the albums '1989' and 'Folklore'?","ms":"Penyanyi manakah terkenal dengan album '1989' dan 'Folklore'?","o":[["Taylor Swift","Taylor Swift"],["Adele","Adele"],["Katy Perry","Katy Perry"],["Ariana Grande","Ariana Grande"]],"a":0,"xe":"Taylor Swift released them in 2014 and 2020.","xm":"Taylor Swift melancarkannya pada 2014 dan 2020."},
-{"k":"mp-014","t":"MC","d":"N","en":"Which British singer is known for the albums '21' and '25'?","ms":"Penyanyi British manakah terkenal dengan album '21' dan '25'?","o":[["Adele","Adele"],["Dua Lipa","Dua Lipa"],["Amy Winehouse","Amy Winehouse"],["Ed Sheeran","Ed Sheeran"]],"a":0,"xe":"Adele names albums after her age.","xm":"Adele menamakan album sempena usianya."},
-{"k":"mp-015","t":"MC","d":"N","en":"Who sang 'Shape of You' (2017)?","ms":"Siapakah yang menyanyikan 'Shape of You' (2017)?","o":[["Ed Sheeran","Ed Sheeran"],["Justin Bieber","Justin Bieber"],["Bruno Mars","Bruno Mars"],["Shawn Mendes","Shawn Mendes"]],"a":0,"xe":"Ed Sheeran.","xm":"Ed Sheeran."},
-{"k":"mp-016","t":"MC","d":"N","en":"Which singer had a global hit with 'Despacito' alongside Daddy Yankee?","ms":"Penyanyi manakah popular dengan 'Despacito' bersama Daddy Yankee?","o":[["Luis Fonsi","Luis Fonsi"],["Ricky Martin","Ricky Martin"],["Enrique Iglesias","Enrique Iglesias"],["J Balvin","J Balvin"]],"a":0,"xe":"Released in 2017.","xm":"Dilancarkan pada 2017."},
-{"k":"mp-017","t":"MC","d":"N","en":"Which music genre originated in Jamaica and is associated with Bob Marley?","ms":"Genre muzik manakah berasal dari Jamaica dan dikaitkan dengan Bob Marley?","o":[["Reggae","Reggae"],["Jazz","Jazz"],["Salsa","Salsa"],["Blues","Blues"]],"a":0,"xe":"Reggae developed in the late 1960s.","xm":"Reggae berkembang pada akhir 1960-an."},
-{"k":"mp-018","t":"MC","d":"H","en":"Which city is considered the birthplace of jazz?","ms":"Bandar manakah dianggap tempat lahir jazz?","o":[["New Orleans","New Orleans"],["Chicago","Chicago"],["New York","New York"],["Memphis","Memphis"]],"a":0,"xe":"Jazz emerged in New Orleans in the early 20th century.","xm":"Jazz muncul di New Orleans pada awal abad ke-20."},
-{"k":"mp-019","t":"MC","d":"N","en":"Which instrument does a drummer play with sticks?","ms":"Alat muzik manakah dimainkan pemain dram dengan kayu?","o":[["Drums","Dram"],["Trumpet","Trompet"],["Harp","Harpa"],["Cello","Selo"]],"a":0,"xe":"Drums.","xm":"Dram."},
-{"k":"mp-020","t":"MC","d":"N","en":"Which brass instrument is the largest and lowest-pitched?","ms":"Alat muzik tembaga manakah paling besar dan paling rendah nadanya?","o":[["Tuba","Tuba"],["Trumpet","Trompet"],["Trombone","Trombon"],["French horn","Hon Perancis"]],"a":0,"xe":"The tuba.","xm":"Tuba."},
-{"k":"mp-021","t":"MC","d":"N","en":"How many musicians are in a quartet?","ms":"Berapakah pemuzik dalam kuartet?","o":[["4","4"],["3","3"],["5","5"],["8","8"]],"a":0,"xe":"Quartet = 4; trio = 3; quintet = 5.","xm":"Kuartet = 4; trio = 3; kuintet = 5."},
-{"k":"mp-022","t":"MC","d":"H","en":"Which composer wrote 'The Four Seasons'?","ms":"Komposer manakah mencipta 'The Four Seasons'?","o":[["Antonio Vivaldi","Antonio Vivaldi"],["Johann Sebastian Bach","Johann Sebastian Bach"],["George Frideric Handel","George Frideric Handel"],["Joseph Haydn","Joseph Haydn"]],"a":0,"xe":"Vivaldi published it in 1725.","xm":"Vivaldi menerbitkannya pada 1725."},
-{"k":"mp-023","t":"MC","d":"N","en":"Which social media app is known for short vertical videos and was launched internationally by ByteDance?","ms":"Aplikasi media sosial manakah terkenal dengan video menegak pendek dan dilancarkan di peringkat antarabangsa oleh ByteDance?","o":[["TikTok","TikTok"],["Instagram","Instagram"],["Snapchat","Snapchat"],["Pinterest","Pinterest"]],"a":0,"xe":"TikTok launched internationally in 2017.","xm":"TikTok dilancarkan di peringkat antarabangsa pada 2017."},
-{"k":"mp-024","t":"MC","d":"N","en":"What does the emoji 😂 usually express?","ms":"Apakah yang biasanya dinyatakan oleh emoji 😂?","o":[["Laughing so hard you cry","Ketawa sampai menangis"],["Sadness","Kesedihan"],["Anger","Kemarahan"],["Surprise","Terkejut"]],"a":0,"xe":"'Face with Tears of Joy'.","xm":"'Muka dengan Air Mata Kegembiraan'."},
-{"k":"mp-025","t":"MC","d":"N","en":"Which singer is known as the 'Queen of Pop'?","ms":"Penyanyi manakah dikenali sebagai 'Ratu Pop'?","o":[["Madonna","Madonna"],["Beyoncé","Beyoncé"],["Britney Spears","Britney Spears"],["Lady Gaga","Lady Gaga"]],"a":0,"xe":"Madonna is widely called the Queen of Pop.","xm":"Madonna secara meluas digelar Ratu Pop."},
-{"k":"mp-026","t":"MC","d":"H","en":"Which band released the album 'The Dark Side of the Moon' (1973)?","ms":"Kumpulan manakah melancarkan album 'The Dark Side of the Moon' (1973)?","o":[["Pink Floyd","Pink Floyd"],["Led Zeppelin","Led Zeppelin"],["The Beatles","The Beatles"],["Queen","Queen"]],"a":0,"xe":"Pink Floyd.","xm":"Pink Floyd."},
-{"k":"mp-027","t":"MC","d":"N","en":"Which Disney film features the song 'Let It Go'?","ms":"Filem Disney manakah menampilkan lagu 'Let It Go'?","o":[["Frozen","Frozen"],["Tangled","Tangled"],["Encanto","Encanto"],["Moana","Moana"]],"a":0,"xe":"Sung by Idina Menzel as Elsa.","xm":"Dinyanyikan oleh Idina Menzel sebagai Elsa."},
-{"k":"mp-028","t":"MC","d":"N","en":"Which 'Encanto' song says 'We don't talk about…' whom?","ms":"Lagu 'Encanto' berkata 'We don't talk about…' siapa?","o":[["Bruno","Bruno"],["Mirabel","Mirabel"],["Luisa","Luisa"],["Isabela","Isabela"]],"a":0,"xe":"'We Don't Talk About Bruno'.","xm":"'We Don't Talk About Bruno'."},
-{"k":"mp-029","t":"TF","d":"E","en":"A violin is played with a bow.","ms":"Biola dimainkan dengan penggesek.","a":true,"xe":"It can also be plucked (pizzicato).","xm":"Ia juga boleh dipetik (pizzicato)."},
-{"k":"mp-030","t":"TF","d":"N","en":"Mozart was born in Austria.","ms":"Mozart dilahirkan di Austria.","a":true,"xe":"Born in Salzburg in 1756.","xm":"Dilahirkan di Salzburg pada 1756."},
-{"k":"mp-031","t":"TF","d":"N","en":"The Beatles came from Manchester.","ms":"The Beatles berasal dari Manchester.","a":false,"xe":"They came from Liverpool.","xm":"Mereka berasal dari Liverpool."},
-{"k":"mp-032","t":"TF","d":"N","en":"A saxophone is a woodwind instrument even though it's made of metal.","ms":"Saksofon ialah alat muzik tiupan kayu walaupun diperbuat daripada logam.","a":true,"xe":"It uses a reed, which makes it a woodwind.","xm":"Ia menggunakan buluh (reed), menjadikannya alat tiupan kayu."},
-{"k":"mp-033","t":"TF","d":"N","en":"BTS stands for 'Bangtan Sonyeondan'.","ms":"BTS bermaksud 'Bangtan Sonyeondan'.","a":true,"xe":"Meaning 'Bulletproof Boy Scouts'.","xm":"Bermaksud 'Pengakap Lelaki Kalis Peluru'."},
-{"k":"mp-034","t":"TF","d":"H","en":"A standard orchestra's conductor usually stands at the back.","ms":"Konduktor orkestra biasanya berdiri di belakang.","a":false,"xe":"The conductor stands at the front, facing the musicians.","xm":"Konduktor berdiri di hadapan, menghadap pemuzik."},
-{"k":"mp-035","t":"TF","d":"N","en":"Bob Marley was from Jamaica.","ms":"Bob Marley berasal dari Jamaica.","a":true,"xe":"Born in Nine Mile, Jamaica, in 1945.","xm":"Dilahirkan di Nine Mile, Jamaica, pada 1945."},
-{"k":"mp-036","t":"TX","d":"N","en":"Which instrument has 47 strings and is often associated with angels?","ms":"Alat muzik manakah mempunyai 47 tali dan sering dikaitkan dengan malaikat?","a":"Harp","ae":["Concert harp","Pedal harp"],"am":["Harpa","Harp"],"xe":"A concert (pedal) harp has 47 strings.","xm":"Harpa konsert (pedal) mempunyai 47 tali."},
-{"k":"mp-037","t":"TX","d":"N","en":"What is the name for a group of singers performing together, often in a church or school?","ms":"Apakah nama kumpulan penyanyi yang membuat persembahan bersama, sering di gereja atau sekolah?","a":"Choir","ae":["Chorus"],"am":["Koir","Paduan suara","Choir"],"xe":"A choir.","xm":"Koir."},
-{"k":"mp-038","t":"NUM","d":"N","en":"How many members are in BTS?","ms":"Berapakah bilangan ahli BTS?","a":7,"xe":"RM, Jin, Suga, J-Hope, Jimin, V and Jungkook.","xm":"RM, Jin, Suga, J-Hope, Jimin, V dan Jungkook."},
-{"k":"mp-039","t":"NUM","d":"N","en":"How many lines are in a musical staff (stave)?","ms":"Berapakah garisan dalam baluk (staf) muzik?","a":5,"xe":"Five lines.","xm":"Lima garisan."},
-{"k":"mp-040","t":"NUM","d":"H","en":"How many symphonies did Beethoven complete?","ms":"Berapakah simfoni yang disiapkan Beethoven?","a":9,"xe":"Nine; the Ninth includes 'Ode to Joy'.","xm":"Sembilan; Simfoni Kesembilan termasuk 'Ode to Joy'."}
-]}
+{
+"category": "music-pop-culture",
+"status": "A",
+"questions": [
+{
+"k": "mp-001",
+"t": "MC",
+"d": "E",
+"en": "Which band was made up of John, Paul, George and Ringo?",
+"ms": "Kumpulan manakah dianggotai John, Paul, George dan Ringo?",
+"o": [
+[
+"The Beatles",
+"The Beatles"
+],
+[
+"The Rolling Stones",
+"The Rolling Stones"
+],
+[
+"Queen",
+"Queen"
+],
+[
+"ABBA",
+"ABBA"
+]
+],
+"a": 0,
+"xe": "The Beatles formed in Liverpool in 1960.",
+"xm": "The Beatles ditubuhkan di Liverpool pada 1960."
+},
+{
+"k": "mp-002",
+"t": "MC",
+"d": "E",
+"en": "Who is known as the 'King of Pop'?",
+"ms": "Siapakah yang dikenali sebagai 'Raja Pop'?",
+"o": [
+[
+"Michael Jackson",
+"Michael Jackson"
+],
+[
+"Elvis Presley",
+"Elvis Presley"
+],
+[
+"Prince",
+"Prince"
+],
+[
+"Freddie Mercury",
+"Freddie Mercury"
+]
+],
+"a": 0,
+"xe": "Michael Jackson's 'Thriller' is the best-selling album of all time.",
+"xm": "Album 'Thriller' Michael Jackson ialah album terlaris sepanjang zaman."
+},
+{
+"k": "mp-003",
+"t": "MC",
+"d": "N",
+"en": "Who is known as the 'King of Rock and Roll'?",
+"ms": "Siapakah yang dikenali sebagai 'Raja Rock and Roll'?",
+"o": [
+[
+"Elvis Presley",
+"Elvis Presley"
+],
+[
+"Chuck Berry",
+"Chuck Berry"
+],
+[
+"Little Richard",
+"Little Richard"
+],
+[
+"Buddy Holly",
+"Buddy Holly"
+]
+],
+"a": 0,
+"xe": "Elvis Presley.",
+"xm": "Elvis Presley."
+},
+{
+"k": "mp-004",
+"t": "MC",
+"d": "N",
+"en": "Which band's lead singer was Freddie Mercury?",
+"ms": "Freddie Mercury ialah penyanyi utama kumpulan mana?",
+"o": [
+[
+"Queen",
+"Queen"
+],
+[
+"Led Zeppelin",
+"Led Zeppelin"
+],
+[
+"The Who",
+"The Who"
+],
+[
+"Pink Floyd",
+"Pink Floyd"
+]
+],
+"a": 0,
+"xe": "Queen recorded 'Bohemian Rhapsody' (1975).",
+"xm": "Queen merakamkan 'Bohemian Rhapsody' (1975)."
+},
+{
+"k": "mp-005",
+"t": "MC",
+"d": "N",
+"en": "Which Swedish group sang 'Dancing Queen' and 'Mamma Mia'?",
+"ms": "Kumpulan Sweden manakah menyanyikan 'Dancing Queen' dan 'Mamma Mia'?",
+"o": [
+[
+"ABBA",
+"ABBA"
+],
+[
+"Roxette",
+"Roxette"
+],
+[
+"Ace of Base",
+"Ace of Base"
+],
+[
+"The Cardigans",
+"The Cardigans"
+]
+],
+"a": 0,
+"xe": "ABBA won Eurovision in 1974.",
+"xm": "ABBA memenangi Eurovision pada 1974."
+},
+{
+"k": "mp-006",
+"t": "MC",
+"d": "E",
+"en": "Which South Korean group released 'Dynamite' and 'Butter'?",
+"ms": "Kumpulan Korea Selatan manakah merakamkan 'Dynamite' dan 'Butter'?",
+"o": [
+[
+"BTS",
+"BTS"
+],
+[
+"BLACKPINK",
+"BLACKPINK"
+],
+[
+"EXO",
+"EXO"
+],
+[
+"TWICE",
+"TWICE"
+]
+],
+"a": 0,
+"xe": "Both topped the US Billboard Hot 100.",
+"xm": "Kedua-duanya menduduki tangga teratas Billboard Hot 100 AS."
+},
+{
+"k": "mp-007",
+"t": "MC",
+"d": "N",
+"en": "Which K-pop girl group has members Jisoo, Jennie, Rosé and Lisa?",
+"ms": "Kumpulan K-pop wanita manakah dianggotai Jisoo, Jennie, Rosé dan Lisa?",
+"o": [
+[
+"BLACKPINK",
+"BLACKPINK"
+],
+[
+"TWICE",
+"TWICE"
+],
+[
+"Red Velvet",
+"Red Velvet"
+],
+[
+"aespa",
+"aespa"
+]
+],
+"a": 0,
+"xe": "BLACKPINK debuted in 2016.",
+"xm": "BLACKPINK memulakan kerjaya pada 2016."
+},
+{
+"k": "mp-008",
+"t": "MC",
+"d": "E",
+"en": "Which South Korean singer had a viral hit with 'Gangnam Style' in 2012?",
+"ms": "Penyanyi Korea Selatan manakah popular dengan 'Gangnam Style' pada 2012?",
+"o": [
+[
+"PSY",
+"PSY"
+],
+[
+"Rain",
+"Rain"
+],
+[
+"G-Dragon",
+"G-Dragon"
+],
+[
+"IU",
+"IU"
+]
+],
+"a": 0,
+"xe": "It was the first YouTube video to reach one billion views.",
+"xm": "Ia video YouTube pertama mencapai satu bilion tontonan."
+},
+{
+"k": "mp-009",
+"t": "MC",
+"d": "E",
+"en": "How many strings does a standard guitar have?",
+"ms": "Berapakah tali pada gitar biasa?",
+"o": [
+[
+"6",
+"6"
+],
+[
+"4",
+"4"
+],
+[
+"5",
+"5"
+],
+[
+"8",
+"8"
+]
+],
+"a": 0,
+"xe": "Six strings; a standard bass has four.",
+"xm": "Enam tali; gitar bes biasa mempunyai empat."
+},
+{
+"k": "mp-010",
+"t": "MC",
+"d": "N",
+"en": "How many keys does a standard piano have?",
+"ms": "Berapakah kekunci pada piano biasa?",
+"o": [
+[
+"88",
+"88"
+],
+[
+"76",
+"76"
+],
+[
+"61",
+"61"
+],
+[
+"100",
+"100"
+]
+],
+"a": 0,
+"xe": "52 white and 36 black keys.",
+"xm": "52 kekunci putih dan 36 hitam."
+},
+{
+"k": "mp-011",
+"t": "MC",
+"d": "N",
+"en": "Which composer wrote the 'Moonlight Sonata' and kept composing after losing his hearing?",
+"ms": "Komposer manakah mencipta 'Moonlight Sonata' dan terus mencipta muzik selepas pekak?",
+"o": [
+[
+"Ludwig van Beethoven",
+"Ludwig van Beethoven"
+],
+[
+"Wolfgang Amadeus Mozart",
+"Wolfgang Amadeus Mozart"
+],
+[
+"Johann Sebastian Bach",
+"Johann Sebastian Bach"
+],
+[
+"Frédéric Chopin",
+"Frédéric Chopin"
+]
+],
+"a": 0,
+"xe": "Beethoven grew progressively deaf.",
+"xm": "Beethoven semakin pekak secara beransur-ansur."
+},
+{
+"k": "mp-012",
+"t": "MC",
+"d": "E",
+"en": "Which instrument has 'black and white keys' and pedals?",
+"ms": "Alat muzik manakah mempunyai 'kekunci hitam dan putih' serta pedal?",
+"o": [
+[
+"Piano",
+"Piano"
+],
+[
+"Violin",
+"Biola"
+],
+[
+"Drum",
+"Dram"
+],
+[
+"Flute",
+"Seruling"
+]
+],
+"a": 0,
+"xe": "The piano.",
+"xm": "Piano."
+},
+{
+"k": "mp-013",
+"t": "MC",
+"d": "E",
+"en": "Which singer is known for the albums '1989' and 'Folklore'?",
+"ms": "Penyanyi manakah terkenal dengan album '1989' dan 'Folklore'?",
+"o": [
+[
+"Taylor Swift",
+"Taylor Swift"
+],
+[
+"Adele",
+"Adele"
+],
+[
+"Katy Perry",
+"Katy Perry"
+],
+[
+"Ariana Grande",
+"Ariana Grande"
+]
+],
+"a": 0,
+"xe": "Taylor Swift released them in 2014 and 2020.",
+"xm": "Taylor Swift melancarkannya pada 2014 dan 2020."
+},
+{
+"k": "mp-014",
+"t": "MC",
+"d": "N",
+"en": "Which British singer is known for the albums '21' and '25'?",
+"ms": "Penyanyi British manakah terkenal dengan album '21' dan '25'?",
+"o": [
+[
+"Adele",
+"Adele"
+],
+[
+"Dua Lipa",
+"Dua Lipa"
+],
+[
+"Amy Winehouse",
+"Amy Winehouse"
+],
+[
+"Ed Sheeran",
+"Ed Sheeran"
+]
+],
+"a": 0,
+"xe": "Adele names albums after her age.",
+"xm": "Adele menamakan album sempena usianya."
+},
+{
+"k": "mp-015",
+"t": "MC",
+"d": "N",
+"en": "Who sang 'Shape of You' (2017)?",
+"ms": "Siapakah yang menyanyikan 'Shape of You' (2017)?",
+"o": [
+[
+"Ed Sheeran",
+"Ed Sheeran"
+],
+[
+"Justin Bieber",
+"Justin Bieber"
+],
+[
+"Bruno Mars",
+"Bruno Mars"
+],
+[
+"Shawn Mendes",
+"Shawn Mendes"
+]
+],
+"a": 0,
+"xe": "Ed Sheeran.",
+"xm": "Ed Sheeran."
+},
+{
+"k": "mp-016",
+"t": "MC",
+"d": "N",
+"en": "Which singer had a global hit with 'Despacito' alongside Daddy Yankee?",
+"ms": "Penyanyi manakah popular dengan 'Despacito' bersama Daddy Yankee?",
+"o": [
+[
+"Luis Fonsi",
+"Luis Fonsi"
+],
+[
+"Ricky Martin",
+"Ricky Martin"
+],
+[
+"Enrique Iglesias",
+"Enrique Iglesias"
+],
+[
+"J Balvin",
+"J Balvin"
+]
+],
+"a": 0,
+"xe": "Released in 2017.",
+"xm": "Dilancarkan pada 2017."
+},
+{
+"k": "mp-017",
+"t": "MC",
+"d": "N",
+"en": "Which music genre originated in Jamaica and is associated with Bob Marley?",
+"ms": "Genre muzik manakah berasal dari Jamaica dan dikaitkan dengan Bob Marley?",
+"o": [
+[
+"Reggae",
+"Reggae"
+],
+[
+"Jazz",
+"Jazz"
+],
+[
+"Salsa",
+"Salsa"
+],
+[
+"Blues",
+"Blues"
+]
+],
+"a": 0,
+"xe": "Reggae developed in the late 1960s.",
+"xm": "Reggae berkembang pada akhir 1960-an."
+},
+{
+"k": "mp-018",
+"t": "MC",
+"d": "H",
+"en": "Which city is considered the birthplace of jazz?",
+"ms": "Bandar manakah dianggap tempat lahir jazz?",
+"o": [
+[
+"New Orleans",
+"New Orleans"
+],
+[
+"Chicago",
+"Chicago"
+],
+[
+"New York",
+"New York"
+],
+[
+"Memphis",
+"Memphis"
+]
+],
+"a": 0,
+"xe": "Jazz emerged in New Orleans in the early 20th century.",
+"xm": "Jazz muncul di New Orleans pada awal abad ke-20."
+},
+{
+"k": "mp-019",
+"t": "MC",
+"d": "E",
+"en": "Which instrument does a drummer play with sticks?",
+"ms": "Alat muzik manakah dimainkan pemain dram dengan kayu?",
+"o": [
+[
+"Drums",
+"Dram"
+],
+[
+"Trumpet",
+"Trompet"
+],
+[
+"Harp",
+"Harpa"
+],
+[
+"Cello",
+"Selo"
+]
+],
+"a": 0,
+"xe": "Drums.",
+"xm": "Dram."
+},
+{
+"k": "mp-020",
+"t": "MC",
+"d": "N",
+"en": "Which brass instrument is the largest and lowest-pitched?",
+"ms": "Alat muzik tembaga manakah paling besar dan paling rendah nadanya?",
+"o": [
+[
+"Tuba",
+"Tuba"
+],
+[
+"Trumpet",
+"Trompet"
+],
+[
+"Trombone",
+"Trombon"
+],
+[
+"French horn",
+"Hon Perancis"
+]
+],
+"a": 0,
+"xe": "The tuba.",
+"xm": "Tuba."
+},
+{
+"k": "mp-021",
+"t": "MC",
+"d": "N",
+"en": "How many musicians are in a quartet?",
+"ms": "Berapakah pemuzik dalam kuartet?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"3",
+"3"
+],
+[
+"5",
+"5"
+],
+[
+"8",
+"8"
+]
+],
+"a": 0,
+"xe": "Quartet = 4; trio = 3; quintet = 5.",
+"xm": "Kuartet = 4; trio = 3; kuintet = 5."
+},
+{
+"k": "mp-022",
+"t": "MC",
+"d": "H",
+"en": "Which composer wrote 'The Four Seasons'?",
+"ms": "Komposer manakah mencipta 'The Four Seasons'?",
+"o": [
+[
+"Antonio Vivaldi",
+"Antonio Vivaldi"
+],
+[
+"Johann Sebastian Bach",
+"Johann Sebastian Bach"
+],
+[
+"George Frideric Handel",
+"George Frideric Handel"
+],
+[
+"Joseph Haydn",
+"Joseph Haydn"
+]
+],
+"a": 0,
+"xe": "Vivaldi published it in 1725.",
+"xm": "Vivaldi menerbitkannya pada 1725."
+},
+{
+"k": "mp-023",
+"t": "MC",
+"d": "N",
+"en": "Which social media app is known for short vertical videos and was launched internationally by ByteDance?",
+"ms": "Aplikasi media sosial manakah terkenal dengan video menegak pendek dan dilancarkan di peringkat antarabangsa oleh ByteDance?",
+"o": [
+[
+"TikTok",
+"TikTok"
+],
+[
+"Instagram",
+"Instagram"
+],
+[
+"Snapchat",
+"Snapchat"
+],
+[
+"Pinterest",
+"Pinterest"
+]
+],
+"a": 0,
+"xe": "TikTok launched internationally in 2017.",
+"xm": "TikTok dilancarkan di peringkat antarabangsa pada 2017."
+},
+{
+"k": "mp-024",
+"t": "MC",
+"d": "N",
+"en": "What does the emoji 😂 usually express?",
+"ms": "Apakah yang biasanya dinyatakan oleh emoji 😂?",
+"o": [
+[
+"Laughing so hard you cry",
+"Ketawa sampai menangis"
+],
+[
+"Sadness",
+"Kesedihan"
+],
+[
+"Anger",
+"Kemarahan"
+],
+[
+"Surprise",
+"Terkejut"
+]
+],
+"a": 0,
+"xe": "'Face with Tears of Joy'.",
+"xm": "'Muka dengan Air Mata Kegembiraan'."
+},
+{
+"k": "mp-025",
+"t": "MC",
+"d": "N",
+"en": "Which singer is known as the 'Queen of Pop'?",
+"ms": "Penyanyi manakah dikenali sebagai 'Ratu Pop'?",
+"o": [
+[
+"Madonna",
+"Madonna"
+],
+[
+"Beyoncé",
+"Beyoncé"
+],
+[
+"Britney Spears",
+"Britney Spears"
+],
+[
+"Lady Gaga",
+"Lady Gaga"
+]
+],
+"a": 0,
+"xe": "Madonna is widely called the Queen of Pop.",
+"xm": "Madonna secara meluas digelar Ratu Pop."
+},
+{
+"k": "mp-026",
+"t": "MC",
+"d": "H",
+"en": "Which band released the album 'The Dark Side of the Moon' (1973)?",
+"ms": "Kumpulan manakah melancarkan album 'The Dark Side of the Moon' (1973)?",
+"o": [
+[
+"Pink Floyd",
+"Pink Floyd"
+],
+[
+"Led Zeppelin",
+"Led Zeppelin"
+],
+[
+"The Beatles",
+"The Beatles"
+],
+[
+"Queen",
+"Queen"
+]
+],
+"a": 0,
+"xe": "Pink Floyd.",
+"xm": "Pink Floyd."
+},
+{
+"k": "mp-027",
+"t": "MC",
+"d": "E",
+"en": "Which Disney film features the song 'Let It Go'?",
+"ms": "Filem Disney manakah menampilkan lagu 'Let It Go'?",
+"o": [
+[
+"Frozen",
+"Frozen"
+],
+[
+"Tangled",
+"Tangled"
+],
+[
+"Encanto",
+"Encanto"
+],
+[
+"Moana",
+"Moana"
+]
+],
+"a": 0,
+"xe": "Sung by Idina Menzel as Elsa.",
+"xm": "Dinyanyikan oleh Idina Menzel sebagai Elsa."
+},
+{
+"k": "mp-028",
+"t": "MC",
+"d": "N",
+"en": "Which 'Encanto' song says 'We don't talk about…' whom?",
+"ms": "Lagu 'Encanto' berkata 'We don't talk about…' siapa?",
+"o": [
+[
+"Bruno",
+"Bruno"
+],
+[
+"Mirabel",
+"Mirabel"
+],
+[
+"Luisa",
+"Luisa"
+],
+[
+"Isabela",
+"Isabela"
+]
+],
+"a": 0,
+"xe": "'We Don't Talk About Bruno'.",
+"xm": "'We Don't Talk About Bruno'."
+},
+{
+"k": "mp-029",
+"t": "TF",
+"d": "E",
+"en": "A violin is played with a bow.",
+"ms": "Biola dimainkan dengan penggesek.",
+"a": true,
+"xe": "It can also be plucked (pizzicato).",
+"xm": "Ia juga boleh dipetik (pizzicato)."
+},
+{
+"k": "mp-030",
+"t": "TF",
+"d": "N",
+"en": "Mozart was born in Austria.",
+"ms": "Mozart dilahirkan di Austria.",
+"a": true,
+"xe": "Born in Salzburg in 1756.",
+"xm": "Dilahirkan di Salzburg pada 1756."
+},
+{
+"k": "mp-031",
+"t": "TF",
+"d": "N",
+"en": "The Beatles came from Manchester.",
+"ms": "The Beatles berasal dari Manchester.",
+"a": false,
+"xe": "They came from Liverpool.",
+"xm": "Mereka berasal dari Liverpool."
+},
+{
+"k": "mp-032",
+"t": "TF",
+"d": "N",
+"en": "A saxophone is a woodwind instrument even though it's made of metal.",
+"ms": "Saksofon ialah alat muzik tiupan kayu walaupun diperbuat daripada logam.",
+"a": true,
+"xe": "It uses a reed, which makes it a woodwind.",
+"xm": "Ia menggunakan buluh (reed), menjadikannya alat tiupan kayu."
+},
+{
+"k": "mp-033",
+"t": "TF",
+"d": "N",
+"en": "BTS stands for 'Bangtan Sonyeondan'.",
+"ms": "BTS bermaksud 'Bangtan Sonyeondan'.",
+"a": true,
+"xe": "Meaning 'Bulletproof Boy Scouts'.",
+"xm": "Bermaksud 'Pengakap Lelaki Kalis Peluru'."
+},
+{
+"k": "mp-034",
+"t": "TF",
+"d": "H",
+"en": "A standard orchestra's conductor usually stands at the back.",
+"ms": "Konduktor orkestra biasanya berdiri di belakang.",
+"a": false,
+"xe": "The conductor stands at the front, facing the musicians.",
+"xm": "Konduktor berdiri di hadapan, menghadap pemuzik."
+},
+{
+"k": "mp-035",
+"t": "TF",
+"d": "N",
+"en": "Bob Marley was from Jamaica.",
+"ms": "Bob Marley berasal dari Jamaica.",
+"a": true,
+"xe": "Born in Nine Mile, Jamaica, in 1945.",
+"xm": "Dilahirkan di Nine Mile, Jamaica, pada 1945."
+},
+{
+"k": "mp-036",
+"t": "TX",
+"d": "N",
+"en": "Which instrument has 47 strings and is often associated with angels?",
+"ms": "Alat muzik manakah mempunyai 47 tali dan sering dikaitkan dengan malaikat?",
+"a": "Harp",
+"ae": [
+"Concert harp",
+"Pedal harp"
+],
+"am": [
+"Harpa",
+"Harp"
+],
+"xe": "A concert (pedal) harp has 47 strings.",
+"xm": "Harpa konsert (pedal) mempunyai 47 tali."
+},
+{
+"k": "mp-037",
+"t": "TX",
+"d": "N",
+"en": "What is the name for a group of singers performing together, often in a church or school?",
+"ms": "Apakah nama kumpulan penyanyi yang membuat persembahan bersama, sering di gereja atau sekolah?",
+"a": "Choir",
+"ae": [
+"Chorus"
+],
+"am": [
+"Koir",
+"Paduan suara",
+"Choir"
+],
+"xe": "A choir.",
+"xm": "Koir."
+},
+{
+"k": "mp-038",
+"t": "NUM",
+"d": "N",
+"en": "How many members are in BTS?",
+"ms": "Berapakah bilangan ahli BTS?",
+"a": 7,
+"xe": "RM, Jin, Suga, J-Hope, Jimin, V and Jungkook.",
+"xm": "RM, Jin, Suga, J-Hope, Jimin, V dan Jungkook."
+},
+{
+"k": "mp-039",
+"t": "NUM",
+"d": "N",
+"en": "How many lines are in a musical staff (stave)?",
+"ms": "Berapakah garisan dalam baluk (staf) muzik?",
+"a": 5,
+"xe": "Five lines.",
+"xm": "Lima garisan."
+},
+{
+"k": "mp-040",
+"t": "NUM",
+"d": "H",
+"en": "How many symphonies did Beethoven complete?",
+"ms": "Berapakah simfoni yang disiapkan Beethoven?",
+"a": 9,
+"xe": "Nine; the Ninth includes 'Ode to Joy'.",
+"xm": "Sembilan; Simfoni Kesembilan termasuk 'Ode to Joy'."
+}
+]
+}

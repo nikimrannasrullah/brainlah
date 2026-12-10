@@ -229,7 +229,7 @@
 {
 "k": "lr-009",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "What has a neck but no head?",
 "ms": "Apakah yang mempunyai leher tetapi tiada kepala?",
 "o": [
@@ -313,7 +313,7 @@
 {
 "k": "lr-012",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "What has hands but cannot clap?",
 "ms": "Apakah yang mempunyai tangan (jarum) tetapi tidak boleh bertepuk?",
 "o": [
@@ -369,7 +369,7 @@
 {
 "k": "lr-014",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "Ali is taller than Ben. Ben is taller than Chong. Who is shortest?",
 "ms": "Ali lebih tinggi daripada Ben. Ben lebih tinggi daripada Chong. Siapakah paling rendah?",
 "o": [
@@ -509,7 +509,7 @@
 {
 "k": "lr-019",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "Which word does not belong: apple, banana, carrot, mango?",
 "ms": "Perkataan manakah tidak sepadan: epal, pisang, lobak merah, mangga?",
 "o": [
@@ -761,7 +761,7 @@
 {
 "k": "lr-028",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "Which shape has the most sides?",
 "ms": "Bentuk manakah mempunyai sisi paling banyak?",
 "o": [

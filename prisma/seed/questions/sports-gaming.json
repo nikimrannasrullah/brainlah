@@ -1,44 +1,929 @@
-{"category":"sports-gaming","status":"A","questions":[
-{"k":"sg-001","t":"MC","d":"E","en":"How many players does a football (soccer) team have on the pitch?","ms":"Berapakah pemain bola sepak satu pasukan di padang?","o":[["11","11"],["10","10"],["9","9"],["12","12"]],"a":0,"xe":"Eleven, including the goalkeeper.","xm":"Sebelas, termasuk penjaga gol."},
-{"k":"sg-002","t":"MC","d":"E","en":"How often are the Summer Olympic Games normally held?","ms":"Berapa kerapkah Sukan Olimpik Musim Panas biasanya diadakan?","o":[["Every 4 years","Setiap 4 tahun"],["Every 2 years","Setiap 2 tahun"],["Every year","Setiap tahun"],["Every 5 years","Setiap 5 tahun"]],"a":0,"xe":"Every four years (Tokyo 2020 was delayed to 2021).","xm":"Setiap empat tahun (Tokyo 2020 ditangguhkan ke 2021)."},
-{"k":"sg-003","t":"MC","d":"N","en":"How many rings are on the Olympic flag?","ms":"Berapakah gelang pada bendera Olimpik?","o":[["5","5"],["4","4"],["6","6"],["7","7"]],"a":0,"xe":"Five interlocking rings.","xm":"Lima gelang bertaut."},
-{"k":"sg-004","t":"MC","d":"N","en":"In which sport would you perform a slam dunk?","ms":"Dalam sukan manakah anda melakukan 'slam dunk'?","o":[["Basketball","Bola keranjang"],["Volleyball","Bola tampar"],["Tennis","Tenis"],["Netball","Bola jaring"]],"a":0,"xe":"Basketball.","xm":"Bola keranjang."},
-{"k":"sg-005","t":"MC","d":"N","en":"In tennis, what is a score of zero called?","ms":"Dalam tenis, apakah panggilan bagi mata kosong?","o":[["Love","Love"],["Nil","Nil"],["Duck","Duck"],["Blank","Blank"]],"a":0,"xe":"Zero is 'love' in tennis.","xm":"Kosong dipanggil 'love' dalam tenis."},
-{"k":"sg-006","t":"MC","d":"N","en":"Which country won the first FIFA World Cup in 1930?","ms":"Negara manakah memenangi Piala Dunia FIFA pertama pada 1930?","o":[["Uruguay","Uruguay"],["Brazil","Brazil"],["Argentina","Argentina"],["Italy","Itali"]],"a":0,"xe":"Uruguay hosted and won in 1930.","xm":"Uruguay menjadi tuan rumah dan menang pada 1930."},
-{"k":"sg-007","t":"MC","d":"N","en":"Which country has won the most FIFA men's World Cups?","ms":"Negara manakah paling banyak memenangi Piala Dunia FIFA lelaki?","o":[["Brazil","Brazil"],["Germany","Jerman"],["Italy","Itali"],["Argentina","Argentina"]],"a":0,"xe":"Brazil has five titles.","xm":"Brazil mempunyai lima kejuaraan.","s":"R","note":"Check after the 2026 World Cup."},
-{"k":"sg-008","t":"MC","d":"N","en":"In golf, what is one stroke under par called?","ms":"Dalam golf, apakah panggilan bagi satu pukulan di bawah par?","o":[["Birdie","Birdie"],["Eagle","Eagle"],["Bogey","Bogey"],["Albatross","Albatross"]],"a":0,"xe":"Birdie = −1, eagle = −2, bogey = +1.","xm":"Birdie = −1, eagle = −2, bogey = +1."},
-{"k":"sg-009","t":"MC","d":"N","en":"How long is a marathon, approximately?","ms":"Berapakah anggaran jarak maraton?","o":[["42.2 km","42.2 km"],["21.1 km","21.1 km"],["50 km","50 km"],["26.2 km","26.2 km"]],"a":0,"xe":"42.195 km (26.2 miles).","xm":"42.195 km (26.2 batu)."},
-{"k":"sg-010","t":"MC","d":"N","en":"Which sport uses a shuttlecock?","ms":"Sukan manakah menggunakan bulu tangkis?","o":[["Badminton","Badminton"],["Squash","Skuasy"],["Table tennis","Ping pong"],["Tennis","Tenis"]],"a":0,"xe":"Badminton.","xm":"Badminton."},
-{"k":"sg-011","t":"MC","d":"N","en":"In chess, which piece can only move diagonally?","ms":"Dalam catur, buah manakah hanya boleh bergerak secara menyerong?","o":[["Bishop","Gajah (bishop)"],["Rook","Tir (rook)"],["Knight","Kuda"],["King","Raja"]],"a":0,"xe":"Bishops move diagonally.","xm":"Gajah bergerak menyerong."},
-{"k":"sg-012","t":"MC","d":"N","en":"In chess, which piece moves in an L-shape?","ms":"Dalam catur, buah manakah bergerak berbentuk L?","o":[["Knight","Kuda"],["Bishop","Gajah"],["Queen","Menteri (queen)"],["Pawn","Bidak"]],"a":0,"xe":"The knight moves two squares then one at a right angle.","xm":"Kuda bergerak dua petak kemudian satu petak bersudut tegak."},
-{"k":"sg-013","t":"MC","d":"N","en":"Which video game character is a plumber who wears a red cap with an 'M'?","ms":"Watak permainan video manakah seorang tukang paip yang memakai topi merah berhuruf 'M'?","o":[["Mario","Mario"],["Luigi","Luigi"],["Sonic","Sonic"],["Link","Link"]],"a":0,"xe":"Mario is Nintendo's mascot.","xm":"Mario ialah maskot Nintendo."},
-{"k":"sg-014","t":"MC","d":"N","en":"Which company created Sonic the Hedgehog?","ms":"Syarikat manakah mencipta Sonic the Hedgehog?","o":[["Sega","Sega"],["Nintendo","Nintendo"],["Sony","Sony"],["Capcom","Capcom"]],"a":0,"xe":"Sonic debuted in 1991.","xm":"Sonic diperkenalkan pada 1991."},
-{"k":"sg-015","t":"MC","d":"N","en":"In which game do players build with blocks and fight Creepers?","ms":"Dalam permainan manakah pemain membina dengan blok dan melawan Creeper?","o":[["Minecraft","Minecraft"],["Roblox","Roblox"],["Fortnite","Fortnite"],["Terraria","Terraria"]],"a":0,"xe":"Minecraft is one of the best-selling games ever.","xm":"Minecraft antara permainan terlaris sepanjang zaman."},
-{"k":"sg-016","t":"MC","d":"N","en":"What is the name of the yellow electric Pokémon that is the franchise's mascot?","ms":"Apakah nama Pokémon elektrik kuning yang menjadi maskot francais itu?","o":[["Pikachu","Pikachu"],["Charmander","Charmander"],["Bulbasaur","Bulbasaur"],["Jigglypuff","Jigglypuff"]],"a":0,"xe":"Pikachu.","xm":"Pikachu."},
-{"k":"sg-017","t":"MC","d":"N","en":"Which classic arcade game features a yellow character eating dots and avoiding ghosts?","ms":"Permainan arked klasik manakah menampilkan watak kuning memakan titik dan mengelak hantu?","o":[["Pac-Man","Pac-Man"],["Space Invaders","Space Invaders"],["Tetris","Tetris"],["Donkey Kong","Donkey Kong"]],"a":0,"xe":"Pac-Man was released in 1980.","xm":"Pac-Man dilancarkan pada 1980."},
-{"k":"sg-018","t":"MC","d":"N","en":"Which puzzle game involves falling blocks called tetrominoes?","ms":"Permainan teka-teki manakah melibatkan blok jatuh yang dipanggil tetromino?","o":[["Tetris","Tetris"],["Candy Crush","Candy Crush"],["Bejeweled","Bejeweled"],["Snake","Snake"]],"a":0,"xe":"Created by Alexey Pajitnov in 1984.","xm":"Dicipta oleh Alexey Pajitnov pada 1984."},
-{"k":"sg-019","t":"MC","d":"N","en":"Which sport has positions called 'wicketkeeper' and 'bowler'?","ms":"Sukan manakah mempunyai posisi 'penjaga wiket' dan 'pembaling'?","o":[["Cricket","Kriket"],["Baseball","Besbol"],["Hockey","Hoki"],["Rugby","Ragbi"]],"a":0,"xe":"Cricket.","xm":"Kriket."},
-{"k":"sg-020","t":"MC","d":"N","en":"In which sport is the Tour de France?","ms":"Tour de France ialah pertandingan sukan apa?","o":[["Cycling","Berbasikal"],["Motor racing","Lumba kereta"],["Running","Larian"],["Sailing","Pelayaran"]],"a":0,"xe":"A multi-stage cycling race held every July.","xm":"Perlumbaan basikal berperingkat yang diadakan setiap Julai."},
-{"k":"sg-021","t":"MC","d":"H","en":"Which country invented the sport of judo?","ms":"Negara manakah mencipta sukan judo?","o":[["Japan","Jepun"],["China","China"],["South Korea","Korea Selatan"],["Thailand","Thailand"]],"a":0,"xe":"Kanō Jigorō founded judo in 1882.","xm":"Kanō Jigorō mengasaskan judo pada 1882."},
-{"k":"sg-022","t":"MC","d":"H","en":"Taekwondo originated in which country?","ms":"Taekwondo berasal dari negara mana?","o":[["South Korea","Korea Selatan"],["Japan","Jepun"],["China","China"],["Vietnam","Vietnam"]],"a":0,"xe":"Taekwondo is a Korean martial art.","xm":"Taekwondo ialah seni mempertahankan diri Korea."},
-{"k":"sg-023","t":"MC","d":"N","en":"Which sprinter holds the 100 m world record of 9.58 seconds?","ms":"Pelari pecut manakah memegang rekod dunia 100 m dengan 9.58 saat?","o":[["Usain Bolt","Usain Bolt"],["Carl Lewis","Carl Lewis"],["Tyson Gay","Tyson Gay"],["Yohan Blake","Yohan Blake"]],"a":0,"xe":"Bolt set it in Berlin in 2009.","xm":"Bolt mencatatnya di Berlin pada 2009.","s":"R","note":"Records can be broken."},
-{"k":"sg-024","t":"MC","d":"N","en":"In bowling, what is knocking down all ten pins with the first ball called?","ms":"Dalam boling, apakah panggilan apabila menjatuhkan kesemua sepuluh pin dengan bola pertama?","o":[["Strike","Strike"],["Spare","Spare"],["Split","Split"],["Gutter","Gutter"]],"a":0,"xe":"A strike; all ten with two balls is a spare.","xm":"Strike; sepuluh pin dengan dua bola ialah spare."},
-{"k":"sg-025","t":"MC","d":"N","en":"What colour is the centre of a standard archery target?","ms":"Apakah warna bahagian tengah sasaran memanah standard?","o":[["Yellow (gold)","Kuning (emas)"],["Red","Merah"],["Blue","Biru"],["Black","Hitam"]],"a":0,"xe":"The inner rings are gold.","xm":"Gelang dalam berwarna emas."},
-{"k":"sg-026","t":"MC","d":"N","en":"Which Nintendo game series features Link and Princess Zelda?","ms":"Siri permainan Nintendo manakah menampilkan Link dan Puteri Zelda?","o":[["The Legend of Zelda","The Legend of Zelda"],["Metroid","Metroid"],["Final Fantasy","Final Fantasy"],["Kirby","Kirby"]],"a":0,"xe":"The series began in 1986.","xm":"Siri ini bermula pada 1986."},
-{"k":"sg-027","t":"MC","d":"H","en":"In football, what is it called when one player scores three goals in a match?","ms":"Dalam bola sepak, apakah panggilan apabila seorang pemain menjaringkan tiga gol dalam satu perlawanan?","o":[["Hat-trick","Hatrik"],["Treble","Treble"],["Triple","Triple"],["Clean sheet","Clean sheet"]],"a":0,"xe":"A hat-trick.","xm":"Hatrik."},
-{"k":"sg-028","t":"TF","d":"E","en":"A basketball team has five players on the court at a time.","ms":"Satu pasukan bola keranjang mempunyai lima pemain di gelanggang pada satu masa.","a":true,"xe":"Five per side.","xm":"Lima setiap pasukan."},
-{"k":"sg-029","t":"TF","d":"N","en":"The Olympic Games originated in ancient Greece.","ms":"Sukan Olimpik berasal dari Yunani purba.","a":true,"xe":"The ancient Games were held at Olympia from 776 BCE.","xm":"Sukan purba diadakan di Olympia sejak 776 SM."},
-{"k":"sg-030","t":"TF","d":"N","en":"In volleyball, a team may hit the ball up to five times before it goes over the net.","ms":"Dalam bola tampar, satu pasukan boleh memukul bola sehingga lima kali sebelum melepasi jaring.","a":false,"xe":"Three touches are allowed (block touches excepted).","xm":"Tiga sentuhan dibenarkan (kecuali sentuhan sekatan)."},
-{"k":"sg-031","t":"TF","d":"N","en":"Wimbledon is played on grass courts.","ms":"Wimbledon dimainkan di gelanggang rumput.","a":true,"xe":"It's the only grass-court Grand Slam.","xm":"Ia satu-satunya Grand Slam gelanggang rumput."},
-{"k":"sg-032","t":"TF","d":"N","en":"In chess, the queen is the most powerful piece.","ms":"Dalam catur, menteri (queen) ialah buah paling berkuasa.","a":true,"xe":"It can move any distance in any straight or diagonal line.","xm":"Ia boleh bergerak sebarang jarak dalam garis lurus atau menyerong."},
-{"k":"sg-033","t":"TF","d":"H","en":"A rugby union team has 11 players on the field.","ms":"Satu pasukan ragbi union mempunyai 11 pemain di padang.","a":false,"xe":"Rugby union has 15 players per side.","xm":"Ragbi union mempunyai 15 pemain setiap pasukan."},
-{"k":"sg-034","t":"TF","d":"N","en":"Mario's brother is named Luigi.","ms":"Adik Mario bernama Luigi.","a":true,"xe":"Luigi wears green.","xm":"Luigi memakai hijau."},
-{"k":"sg-035","t":"TX","d":"E","en":"What sport is played at Wimbledon?","ms":"Sukan apakah dimainkan di Wimbledon?","a":"Tennis","am":["Tenis"],"xe":"Tennis.","xm":"Tenis."},
-{"k":"sg-036","t":"TX","d":"N","en":"In chess, which piece must be protected because capturing it ends the game?","ms":"Dalam catur, buah manakah mesti dilindungi kerana menawannya menamatkan permainan?","a":"King","am":["Raja","King"],"xe":"The king; checkmate ends the game.","xm":"Raja; 'checkmate' menamatkan permainan."},
-{"k":"sg-037","t":"TX","d":"N","en":"What is the name of the professional US basketball league?","ms":"Apakah nama liga bola keranjang profesional Amerika Syarikat?","a":"NBA","ae":["National Basketball Association"],"am":["NBA"],"xe":"The NBA.","xm":"NBA."},
-{"k":"sg-038","t":"NUM","d":"N","en":"How many squares are on a chessboard?","ms":"Berapakah petak pada papan catur?","a":64,"xe":"8 × 8 = 64.","xm":"8 × 8 = 64."},
-{"k":"sg-039","t":"NUM","d":"N","en":"How many pins are used in ten-pin bowling?","ms":"Berapakah pin digunakan dalam boling sepuluh pin?","a":10,"xe":"Ten.","xm":"Sepuluh."},
-{"k":"sg-040","t":"NUM","d":"N","en":"How many points is a touchdown worth in American football (before the extra point)?","ms":"Berapakah mata bagi 'touchdown' dalam bola sepak Amerika (sebelum mata tambahan)?","a":6,"xe":"Six points.","xm":"Enam mata."},
-{"k":"sg-041","t":"NUM","d":"H","en":"How many minutes are in a regulation football (soccer) match, excluding stoppage time?","ms":"Berapakah minit dalam perlawanan bola sepak biasa, tidak termasuk masa kecederaan?","a":90,"xe":"Two halves of 45 minutes.","xm":"Dua separuh masa 45 minit."},
-{"k":"sg-042","t":"NUM","d":"N","en":"How many pieces does each player start with in chess?","ms":"Berapakah buah catur yang dimiliki setiap pemain pada permulaan?","a":16,"xe":"8 pawns and 8 other pieces.","xm":"8 bidak dan 8 buah lain."}
-]}
+{
+"category": "sports-gaming",
+"status": "A",
+"questions": [
+{
+"k": "sg-001",
+"t": "MC",
+"d": "E",
+"en": "How many players does a football (soccer) team have on the pitch?",
+"ms": "Berapakah pemain bola sepak satu pasukan di padang?",
+"o": [
+[
+"11",
+"11"
+],
+[
+"10",
+"10"
+],
+[
+"9",
+"9"
+],
+[
+"12",
+"12"
+]
+],
+"a": 0,
+"xe": "Eleven, including the goalkeeper.",
+"xm": "Sebelas, termasuk penjaga gol."
+},
+{
+"k": "sg-002",
+"t": "MC",
+"d": "E",
+"en": "How often are the Summer Olympic Games normally held?",
+"ms": "Berapa kerapkah Sukan Olimpik Musim Panas biasanya diadakan?",
+"o": [
+[
+"Every 4 years",
+"Setiap 4 tahun"
+],
+[
+"Every 2 years",
+"Setiap 2 tahun"
+],
+[
+"Every year",
+"Setiap tahun"
+],
+[
+"Every 5 years",
+"Setiap 5 tahun"
+]
+],
+"a": 0,
+"xe": "Every four years (Tokyo 2020 was delayed to 2021).",
+"xm": "Setiap empat tahun (Tokyo 2020 ditangguhkan ke 2021)."
+},
+{
+"k": "sg-003",
+"t": "MC",
+"d": "N",
+"en": "How many rings are on the Olympic flag?",
+"ms": "Berapakah gelang pada bendera Olimpik?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"4",
+"4"
+],
+[
+"6",
+"6"
+],
+[
+"7",
+"7"
+]
+],
+"a": 0,
+"xe": "Five interlocking rings.",
+"xm": "Lima gelang bertaut."
+},
+{
+"k": "sg-004",
+"t": "MC",
+"d": "E",
+"en": "In which sport would you perform a slam dunk?",
+"ms": "Dalam sukan manakah anda melakukan 'slam dunk'?",
+"o": [
+[
+"Basketball",
+"Bola keranjang"
+],
+[
+"Volleyball",
+"Bola tampar"
+],
+[
+"Tennis",
+"Tenis"
+],
+[
+"Netball",
+"Bola jaring"
+]
+],
+"a": 0,
+"xe": "Basketball.",
+"xm": "Bola keranjang."
+},
+{
+"k": "sg-005",
+"t": "MC",
+"d": "N",
+"en": "In tennis, what is a score of zero called?",
+"ms": "Dalam tenis, apakah panggilan bagi mata kosong?",
+"o": [
+[
+"Love",
+"Love"
+],
+[
+"Nil",
+"Nil"
+],
+[
+"Duck",
+"Duck"
+],
+[
+"Blank",
+"Blank"
+]
+],
+"a": 0,
+"xe": "Zero is 'love' in tennis.",
+"xm": "Kosong dipanggil 'love' dalam tenis."
+},
+{
+"k": "sg-006",
+"t": "MC",
+"d": "N",
+"en": "Which country won the first FIFA World Cup in 1930?",
+"ms": "Negara manakah memenangi Piala Dunia FIFA pertama pada 1930?",
+"o": [
+[
+"Uruguay",
+"Uruguay"
+],
+[
+"Brazil",
+"Brazil"
+],
+[
+"Argentina",
+"Argentina"
+],
+[
+"Italy",
+"Itali"
+]
+],
+"a": 0,
+"xe": "Uruguay hosted and won in 1930.",
+"xm": "Uruguay menjadi tuan rumah dan menang pada 1930."
+},
+{
+"k": "sg-007",
+"t": "MC",
+"d": "N",
+"en": "Which country has won the most FIFA men's World Cups?",
+"ms": "Negara manakah paling banyak memenangi Piala Dunia FIFA lelaki?",
+"o": [
+[
+"Brazil",
+"Brazil"
+],
+[
+"Germany",
+"Jerman"
+],
+[
+"Italy",
+"Itali"
+],
+[
+"Argentina",
+"Argentina"
+]
+],
+"a": 0,
+"xe": "Brazil has five titles.",
+"xm": "Brazil mempunyai lima kejuaraan.",
+"s": "R",
+"note": "Check after the 2026 World Cup."
+},
+{
+"k": "sg-008",
+"t": "MC",
+"d": "N",
+"en": "In golf, what is one stroke under par called?",
+"ms": "Dalam golf, apakah panggilan bagi satu pukulan di bawah par?",
+"o": [
+[
+"Birdie",
+"Birdie"
+],
+[
+"Eagle",
+"Eagle"
+],
+[
+"Bogey",
+"Bogey"
+],
+[
+"Albatross",
+"Albatross"
+]
+],
+"a": 0,
+"xe": "Birdie = −1, eagle = −2, bogey = +1.",
+"xm": "Birdie = −1, eagle = −2, bogey = +1."
+},
+{
+"k": "sg-009",
+"t": "MC",
+"d": "N",
+"en": "How long is a marathon, approximately?",
+"ms": "Berapakah anggaran jarak maraton?",
+"o": [
+[
+"42.2 km",
+"42.2 km"
+],
+[
+"21.1 km",
+"21.1 km"
+],
+[
+"50 km",
+"50 km"
+],
+[
+"26.2 km",
+"26.2 km"
+]
+],
+"a": 0,
+"xe": "42.195 km (26.2 miles).",
+"xm": "42.195 km (26.2 batu)."
+},
+{
+"k": "sg-010",
+"t": "MC",
+"d": "E",
+"en": "Which sport uses a shuttlecock?",
+"ms": "Sukan manakah menggunakan bulu tangkis?",
+"o": [
+[
+"Badminton",
+"Badminton"
+],
+[
+"Squash",
+"Skuasy"
+],
+[
+"Table tennis",
+"Ping pong"
+],
+[
+"Tennis",
+"Tenis"
+]
+],
+"a": 0,
+"xe": "Badminton.",
+"xm": "Badminton."
+},
+{
+"k": "sg-011",
+"t": "MC",
+"d": "N",
+"en": "In chess, which piece can only move diagonally?",
+"ms": "Dalam catur, buah manakah hanya boleh bergerak secara menyerong?",
+"o": [
+[
+"Bishop",
+"Gajah (bishop)"
+],
+[
+"Rook",
+"Tir (rook)"
+],
+[
+"Knight",
+"Kuda"
+],
+[
+"King",
+"Raja"
+]
+],
+"a": 0,
+"xe": "Bishops move diagonally.",
+"xm": "Gajah bergerak menyerong."
+},
+{
+"k": "sg-012",
+"t": "MC",
+"d": "N",
+"en": "In chess, which piece moves in an L-shape?",
+"ms": "Dalam catur, buah manakah bergerak berbentuk L?",
+"o": [
+[
+"Knight",
+"Kuda"
+],
+[
+"Bishop",
+"Gajah"
+],
+[
+"Queen",
+"Menteri (queen)"
+],
+[
+"Pawn",
+"Bidak"
+]
+],
+"a": 0,
+"xe": "The knight moves two squares then one at a right angle.",
+"xm": "Kuda bergerak dua petak kemudian satu petak bersudut tegak."
+},
+{
+"k": "sg-013",
+"t": "MC",
+"d": "E",
+"en": "Which video game character is a plumber who wears a red cap with an 'M'?",
+"ms": "Watak permainan video manakah seorang tukang paip yang memakai topi merah berhuruf 'M'?",
+"o": [
+[
+"Mario",
+"Mario"
+],
+[
+"Luigi",
+"Luigi"
+],
+[
+"Sonic",
+"Sonic"
+],
+[
+"Link",
+"Link"
+]
+],
+"a": 0,
+"xe": "Mario is Nintendo's mascot.",
+"xm": "Mario ialah maskot Nintendo."
+},
+{
+"k": "sg-014",
+"t": "MC",
+"d": "N",
+"en": "Which company created Sonic the Hedgehog?",
+"ms": "Syarikat manakah mencipta Sonic the Hedgehog?",
+"o": [
+[
+"Sega",
+"Sega"
+],
+[
+"Nintendo",
+"Nintendo"
+],
+[
+"Sony",
+"Sony"
+],
+[
+"Capcom",
+"Capcom"
+]
+],
+"a": 0,
+"xe": "Sonic debuted in 1991.",
+"xm": "Sonic diperkenalkan pada 1991."
+},
+{
+"k": "sg-015",
+"t": "MC",
+"d": "N",
+"en": "In which game do players build with blocks and fight Creepers?",
+"ms": "Dalam permainan manakah pemain membina dengan blok dan melawan Creeper?",
+"o": [
+[
+"Minecraft",
+"Minecraft"
+],
+[
+"Roblox",
+"Roblox"
+],
+[
+"Fortnite",
+"Fortnite"
+],
+[
+"Terraria",
+"Terraria"
+]
+],
+"a": 0,
+"xe": "Minecraft is one of the best-selling games ever.",
+"xm": "Minecraft antara permainan terlaris sepanjang zaman."
+},
+{
+"k": "sg-016",
+"t": "MC",
+"d": "E",
+"en": "What is the name of the yellow electric Pokémon that is the franchise's mascot?",
+"ms": "Apakah nama Pokémon elektrik kuning yang menjadi maskot francais itu?",
+"o": [
+[
+"Pikachu",
+"Pikachu"
+],
+[
+"Charmander",
+"Charmander"
+],
+[
+"Bulbasaur",
+"Bulbasaur"
+],
+[
+"Jigglypuff",
+"Jigglypuff"
+]
+],
+"a": 0,
+"xe": "Pikachu.",
+"xm": "Pikachu."
+},
+{
+"k": "sg-017",
+"t": "MC",
+"d": "N",
+"en": "Which classic arcade game features a yellow character eating dots and avoiding ghosts?",
+"ms": "Permainan arked klasik manakah menampilkan watak kuning memakan titik dan mengelak hantu?",
+"o": [
+[
+"Pac-Man",
+"Pac-Man"
+],
+[
+"Space Invaders",
+"Space Invaders"
+],
+[
+"Tetris",
+"Tetris"
+],
+[
+"Donkey Kong",
+"Donkey Kong"
+]
+],
+"a": 0,
+"xe": "Pac-Man was released in 1980.",
+"xm": "Pac-Man dilancarkan pada 1980."
+},
+{
+"k": "sg-018",
+"t": "MC",
+"d": "N",
+"en": "Which puzzle game involves falling blocks called tetrominoes?",
+"ms": "Permainan teka-teki manakah melibatkan blok jatuh yang dipanggil tetromino?",
+"o": [
+[
+"Tetris",
+"Tetris"
+],
+[
+"Candy Crush",
+"Candy Crush"
+],
+[
+"Bejeweled",
+"Bejeweled"
+],
+[
+"Snake",
+"Snake"
+]
+],
+"a": 0,
+"xe": "Created by Alexey Pajitnov in 1984.",
+"xm": "Dicipta oleh Alexey Pajitnov pada 1984."
+},
+{
+"k": "sg-019",
+"t": "MC",
+"d": "N",
+"en": "Which sport has positions called 'wicketkeeper' and 'bowler'?",
+"ms": "Sukan manakah mempunyai posisi 'penjaga wiket' dan 'pembaling'?",
+"o": [
+[
+"Cricket",
+"Kriket"
+],
+[
+"Baseball",
+"Besbol"
+],
+[
+"Hockey",
+"Hoki"
+],
+[
+"Rugby",
+"Ragbi"
+]
+],
+"a": 0,
+"xe": "Cricket.",
+"xm": "Kriket."
+},
+{
+"k": "sg-020",
+"t": "MC",
+"d": "N",
+"en": "In which sport is the Tour de France?",
+"ms": "Tour de France ialah pertandingan sukan apa?",
+"o": [
+[
+"Cycling",
+"Berbasikal"
+],
+[
+"Motor racing",
+"Lumba kereta"
+],
+[
+"Running",
+"Larian"
+],
+[
+"Sailing",
+"Pelayaran"
+]
+],
+"a": 0,
+"xe": "A multi-stage cycling race held every July.",
+"xm": "Perlumbaan basikal berperingkat yang diadakan setiap Julai."
+},
+{
+"k": "sg-021",
+"t": "MC",
+"d": "H",
+"en": "Which country invented the sport of judo?",
+"ms": "Negara manakah mencipta sukan judo?",
+"o": [
+[
+"Japan",
+"Jepun"
+],
+[
+"China",
+"China"
+],
+[
+"South Korea",
+"Korea Selatan"
+],
+[
+"Thailand",
+"Thailand"
+]
+],
+"a": 0,
+"xe": "Kanō Jigorō founded judo in 1882.",
+"xm": "Kanō Jigorō mengasaskan judo pada 1882."
+},
+{
+"k": "sg-022",
+"t": "MC",
+"d": "H",
+"en": "Taekwondo originated in which country?",
+"ms": "Taekwondo berasal dari negara mana?",
+"o": [
+[
+"South Korea",
+"Korea Selatan"
+],
+[
+"Japan",
+"Jepun"
+],
+[
+"China",
+"China"
+],
+[
+"Vietnam",
+"Vietnam"
+]
+],
+"a": 0,
+"xe": "Taekwondo is a Korean martial art.",
+"xm": "Taekwondo ialah seni mempertahankan diri Korea."
+},
+{
+"k": "sg-023",
+"t": "MC",
+"d": "N",
+"en": "Which sprinter holds the 100 m world record of 9.58 seconds?",
+"ms": "Pelari pecut manakah memegang rekod dunia 100 m dengan 9.58 saat?",
+"o": [
+[
+"Usain Bolt",
+"Usain Bolt"
+],
+[
+"Carl Lewis",
+"Carl Lewis"
+],
+[
+"Tyson Gay",
+"Tyson Gay"
+],
+[
+"Yohan Blake",
+"Yohan Blake"
+]
+],
+"a": 0,
+"xe": "Bolt set it in Berlin in 2009.",
+"xm": "Bolt mencatatnya di Berlin pada 2009.",
+"s": "R",
+"note": "Records can be broken."
+},
+{
+"k": "sg-024",
+"t": "MC",
+"d": "N",
+"en": "In bowling, what is knocking down all ten pins with the first ball called?",
+"ms": "Dalam boling, apakah panggilan apabila menjatuhkan kesemua sepuluh pin dengan bola pertama?",
+"o": [
+[
+"Strike",
+"Strike"
+],
+[
+"Spare",
+"Spare"
+],
+[
+"Split",
+"Split"
+],
+[
+"Gutter",
+"Gutter"
+]
+],
+"a": 0,
+"xe": "A strike; all ten with two balls is a spare.",
+"xm": "Strike; sepuluh pin dengan dua bola ialah spare."
+},
+{
+"k": "sg-025",
+"t": "MC",
+"d": "N",
+"en": "What colour is the centre of a standard archery target?",
+"ms": "Apakah warna bahagian tengah sasaran memanah standard?",
+"o": [
+[
+"Yellow (gold)",
+"Kuning (emas)"
+],
+[
+"Red",
+"Merah"
+],
+[
+"Blue",
+"Biru"
+],
+[
+"Black",
+"Hitam"
+]
+],
+"a": 0,
+"xe": "The inner rings are gold.",
+"xm": "Gelang dalam berwarna emas."
+},
+{
+"k": "sg-026",
+"t": "MC",
+"d": "N",
+"en": "Which Nintendo game series features Link and Princess Zelda?",
+"ms": "Siri permainan Nintendo manakah menampilkan Link dan Puteri Zelda?",
+"o": [
+[
+"The Legend of Zelda",
+"The Legend of Zelda"
+],
+[
+"Metroid",
+"Metroid"
+],
+[
+"Final Fantasy",
+"Final Fantasy"
+],
+[
+"Kirby",
+"Kirby"
+]
+],
+"a": 0,
+"xe": "The series began in 1986.",
+"xm": "Siri ini bermula pada 1986."
+},
+{
+"k": "sg-027",
+"t": "MC",
+"d": "H",
+"en": "In football, what is it called when one player scores three goals in a match?",
+"ms": "Dalam bola sepak, apakah panggilan apabila seorang pemain menjaringkan tiga gol dalam satu perlawanan?",
+"o": [
+[
+"Hat-trick",
+"Hatrik"
+],
+[
+"Treble",
+"Treble"
+],
+[
+"Triple",
+"Triple"
+],
+[
+"Clean sheet",
+"Clean sheet"
+]
+],
+"a": 0,
+"xe": "A hat-trick.",
+"xm": "Hatrik."
+},
+{
+"k": "sg-028",
+"t": "TF",
+"d": "E",
+"en": "A basketball team has five players on the court at a time.",
+"ms": "Satu pasukan bola keranjang mempunyai lima pemain di gelanggang pada satu masa.",
+"a": true,
+"xe": "Five per side.",
+"xm": "Lima setiap pasukan."
+},
+{
+"k": "sg-029",
+"t": "TF",
+"d": "N",
+"en": "The Olympic Games originated in ancient Greece.",
+"ms": "Sukan Olimpik berasal dari Yunani purba.",
+"a": true,
+"xe": "The ancient Games were held at Olympia from 776 BCE.",
+"xm": "Sukan purba diadakan di Olympia sejak 776 SM."
+},
+{
+"k": "sg-030",
+"t": "TF",
+"d": "N",
+"en": "In volleyball, a team may hit the ball up to five times before it goes over the net.",
+"ms": "Dalam bola tampar, satu pasukan boleh memukul bola sehingga lima kali sebelum melepasi jaring.",
+"a": false,
+"xe": "Three touches are allowed (block touches excepted).",
+"xm": "Tiga sentuhan dibenarkan (kecuali sentuhan sekatan)."
+},
+{
+"k": "sg-031",
+"t": "TF",
+"d": "N",
+"en": "Wimbledon is played on grass courts.",
+"ms": "Wimbledon dimainkan di gelanggang rumput.",
+"a": true,
+"xe": "It's the only grass-court Grand Slam.",
+"xm": "Ia satu-satunya Grand Slam gelanggang rumput."
+},
+{
+"k": "sg-032",
+"t": "TF",
+"d": "N",
+"en": "In chess, the queen is the most powerful piece.",
+"ms": "Dalam catur, menteri (queen) ialah buah paling berkuasa.",
+"a": true,
+"xe": "It can move any distance in any straight or diagonal line.",
+"xm": "Ia boleh bergerak sebarang jarak dalam garis lurus atau menyerong."
+},
+{
+"k": "sg-033",
+"t": "TF",
+"d": "H",
+"en": "A rugby union team has 11 players on the field.",
+"ms": "Satu pasukan ragbi union mempunyai 11 pemain di padang.",
+"a": false,
+"xe": "Rugby union has 15 players per side.",
+"xm": "Ragbi union mempunyai 15 pemain setiap pasukan."
+},
+{
+"k": "sg-034",
+"t": "TF",
+"d": "N",
+"en": "Mario's brother is named Luigi.",
+"ms": "Adik Mario bernama Luigi.",
+"a": true,
+"xe": "Luigi wears green.",
+"xm": "Luigi memakai hijau."
+},
+{
+"k": "sg-035",
+"t": "TX",
+"d": "E",
+"en": "What sport is played at Wimbledon?",
+"ms": "Sukan apakah dimainkan di Wimbledon?",
+"a": "Tennis",
+"am": [
+"Tenis"
+],
+"xe": "Tennis.",
+"xm": "Tenis."
+},
+{
+"k": "sg-036",
+"t": "TX",
+"d": "N",
+"en": "In chess, which piece must be protected because capturing it ends the game?",
+"ms": "Dalam catur, buah manakah mesti dilindungi kerana menawannya menamatkan permainan?",
+"a": "King",
+"am": [
+"Raja",
+"King"
+],
+"xe": "The king; checkmate ends the game.",
+"xm": "Raja; 'checkmate' menamatkan permainan."
+},
+{
+"k": "sg-037",
+"t": "TX",
+"d": "N",
+"en": "What is the name of the professional US basketball league?",
+"ms": "Apakah nama liga bola keranjang profesional Amerika Syarikat?",
+"a": "NBA",
+"ae": [
+"National Basketball Association"
+],
+"am": [
+"NBA"
+],
+"xe": "The NBA.",
+"xm": "NBA."
+},
+{
+"k": "sg-038",
+"t": "NUM",
+"d": "N",
+"en": "How many squares are on a chessboard?",
+"ms": "Berapakah petak pada papan catur?",
+"a": 64,
+"xe": "8 × 8 = 64.",
+"xm": "8 × 8 = 64."
+},
+{
+"k": "sg-039",
+"t": "NUM",
+"d": "E",
+"en": "How many pins are used in ten-pin bowling?",
+"ms": "Berapakah pin digunakan dalam boling sepuluh pin?",
+"a": 10,
+"xe": "Ten.",
+"xm": "Sepuluh."
+},
+{
+"k": "sg-040",
+"t": "NUM",
+"d": "N",
+"en": "How many points is a touchdown worth in American football (before the extra point)?",
+"ms": "Berapakah mata bagi 'touchdown' dalam bola sepak Amerika (sebelum mata tambahan)?",
+"a": 6,
+"xe": "Six points.",
+"xm": "Enam mata."
+},
+{
+"k": "sg-041",
+"t": "NUM",
+"d": "H",
+"en": "How many minutes are in a regulation football (soccer) match, excluding stoppage time?",
+"ms": "Berapakah minit dalam perlawanan bola sepak biasa, tidak termasuk masa kecederaan?",
+"a": 90,
+"xe": "Two halves of 45 minutes.",
+"xm": "Dua separuh masa 45 minit."
+},
+{
+"k": "sg-042",
+"t": "NUM",
+"d": "N",
+"en": "How many pieces does each player start with in chess?",
+"ms": "Berapakah buah catur yang dimiliki setiap pemain pada permulaan?",
+"a": 16,
+"xe": "8 pawns and 8 other pieces.",
+"xm": "8 bidak dan 8 buah lain."
+}
+]
+}

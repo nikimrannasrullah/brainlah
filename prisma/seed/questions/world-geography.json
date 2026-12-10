@@ -567,7 +567,7 @@
 {
 "k": "wg-021",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "On which continent is Egypt?",
 "ms": "Mesir terletak di benua mana?",
 "o": [
@@ -1043,7 +1043,7 @@
 {
 "k": "wg-038",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "Which country is shaped like a boot?",
 "ms": "Negara manakah berbentuk seperti but?",
 "o": [
@@ -1141,7 +1141,7 @@
 {
 "k": "wg-044",
 "t": "TF",
-"d": "E",
+"d": "N",
 "en": "The equator passes through Malaysia.",
 "ms": "Garisan khatulistiwa melalui Malaysia.",
 "a": false,
@@ -1171,7 +1171,7 @@
 {
 "k": "wg-047",
 "t": "TF",
-"d": "N",
+"d": "E",
 "en": "Antarctica is the coldest continent.",
 "ms": "Antartika ialah benua paling sejuk.",
 "a": true,

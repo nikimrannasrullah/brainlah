@@ -1,50 +1,1110 @@
-{"category":"world-history","status":"A","questions":[
-{"k":"wh-001","t":"MC","d":"E","en":"Which ancient civilisation built the pyramids of Giza?","ms":"Tamadun purba manakah membina piramid Giza?","o":[["Ancient Egyptians","Mesir Purba"],["Romans","Rom"],["Greeks","Yunani"],["Mayans","Maya"]],"a":0,"xe":"The Giza pyramids were built around 2600–2500 BCE.","xm":"Piramid Giza dibina sekitar 2600–2500 SM."},
-{"k":"wh-002","t":"MC","d":"E","en":"In which year did World War II end?","ms":"Pada tahun berapakah Perang Dunia Kedua tamat?","o":[["1945","1945"],["1939","1939"],["1918","1918"],["1950","1950"]],"a":0,"xe":"WWII ended in 1945.","xm":"Perang Dunia Kedua tamat pada 1945."},
-{"k":"wh-003","t":"MC","d":"E","en":"In which year did World War I begin?","ms":"Pada tahun berapakah Perang Dunia Pertama bermula?","o":[["1914","1914"],["1918","1918"],["1905","1905"],["1939","1939"]],"a":0,"xe":"WWI began in 1914.","xm":"Perang Dunia Pertama bermula pada 1914."},
-{"k":"wh-004","t":"MC","d":"N","en":"Who was the first person to walk on the Moon?","ms":"Siapakah orang pertama berjalan di Bulan?","o":[["Neil Armstrong","Neil Armstrong"],["Buzz Aldrin","Buzz Aldrin"],["Yuri Gagarin","Yuri Gagarin"],["John Glenn","John Glenn"]],"a":0,"xe":"Armstrong stepped onto the Moon on 20 July 1969.","xm":"Armstrong menjejak Bulan pada 20 Julai 1969."},
-{"k":"wh-005","t":"MC","d":"N","en":"Who was the first human to travel into space?","ms":"Siapakah manusia pertama ke angkasa lepas?","o":[["Yuri Gagarin","Yuri Gagarin"],["Neil Armstrong","Neil Armstrong"],["Alan Shepard","Alan Shepard"],["Valentina Tereshkova","Valentina Tereshkova"]],"a":0,"xe":"Gagarin orbited Earth on 12 April 1961.","xm":"Gagarin mengorbit Bumi pada 12 April 1961."},
-{"k":"wh-006","t":"MC","d":"N","en":"In which year did the Berlin Wall fall?","ms":"Pada tahun berapakah Tembok Berlin runtuh?","o":[["1989","1989"],["1991","1991"],["1961","1961"],["1975","1975"]],"a":0,"xe":"The wall was opened on 9 November 1989.","xm":"Tembok itu dibuka pada 9 November 1989."},
-{"k":"wh-007","t":"MC","d":"N","en":"Which ship sank on its maiden voyage in 1912?","ms":"Kapal manakah tenggelam dalam pelayaran sulungnya pada 1912?","o":[["Titanic","Titanic"],["Lusitania","Lusitania"],["Britannic","Britannic"],["Queen Mary","Queen Mary"]],"a":0,"xe":"RMS Titanic struck an iceberg in April 1912.","xm":"RMS Titanic melanggar bongkah ais pada April 1912."},
-{"k":"wh-008","t":"MC","d":"N","en":"Who was the first President of the United States?","ms":"Siapakah Presiden pertama Amerika Syarikat?","o":[["George Washington","George Washington"],["Abraham Lincoln","Abraham Lincoln"],["Thomas Jefferson","Thomas Jefferson"],["John Adams","John Adams"]],"a":0,"xe":"Washington served from 1789 to 1797.","xm":"Washington berkhidmat dari 1789 hingga 1797."},
-{"k":"wh-009","t":"MC","d":"N","en":"Which empire was ruled by Julius Caesar's successors, the emperors?","ms":"Empayar manakah diperintah oleh maharaja pengganti Julius Caesar?","o":[["Roman Empire","Empayar Rom"],["Ottoman Empire","Empayar Uthmaniyah"],["Persian Empire","Empayar Parsi"],["Mongol Empire","Empayar Mongol"]],"a":0,"xe":"Augustus, Caesar's heir, became the first Roman emperor.","xm":"Augustus, waris Caesar, menjadi maharaja Rom pertama."},
-{"k":"wh-010","t":"MC","d":"N","en":"Who founded the Mongol Empire?","ms":"Siapakah pengasas Empayar Mongol?","o":[["Genghis Khan","Genghis Khan"],["Kublai Khan","Kublai Khan"],["Attila","Attila"],["Tamerlane","Timur Lenk"]],"a":0,"xe":"Genghis Khan united the Mongol tribes in 1206.","xm":"Genghis Khan menyatukan suku Mongol pada 1206."},
-{"k":"wh-011","t":"MC","d":"N","en":"Which explorer led the first expedition to sail around the world (completed in 1522)?","ms":"Penjelajah manakah mengetuai ekspedisi pertama belayar mengelilingi dunia (selesai pada 1522)?","o":[["Ferdinand Magellan","Ferdinand Magellan"],["Christopher Columbus","Christopher Columbus"],["Vasco da Gama","Vasco da Gama"],["James Cook","James Cook"]],"a":0,"xe":"Magellan died in 1521; Juan Sebastián Elcano completed the voyage.","xm":"Magellan terbunuh pada 1521; Juan Sebastián Elcano menamatkan pelayaran itu."},
-{"k":"wh-012","t":"MC","d":"N","en":"In 1492, Christopher Columbus sailed on behalf of which country?","ms":"Pada 1492, Christopher Columbus belayar bagi pihak negara mana?","o":[["Spain","Sepanyol"],["Portugal","Portugal"],["Italy","Itali"],["England","England"]],"a":0,"xe":"He was sponsored by Ferdinand and Isabella of Spain.","xm":"Beliau ditaja oleh Ferdinand dan Isabella dari Sepanyol."},
-{"k":"wh-013","t":"MC","d":"N","en":"Which Portuguese explorer first reached India by sea in 1498?","ms":"Penjelajah Portugis manakah yang pertama sampai ke India melalui laut pada 1498?","o":[["Vasco da Gama","Vasco da Gama"],["Bartolomeu Dias","Bartolomeu Dias"],["Afonso de Albuquerque","Afonso de Albuquerque"],["Pedro Cabral","Pedro Cabral"]],"a":0,"xe":"Da Gama reached Calicut in 1498.","xm":"Da Gama tiba di Calicut pada 1498."},
-{"k":"wh-014","t":"MC","d":"N","en":"Which wall was built to protect Chinese states from northern invaders?","ms":"Tembok manakah dibina untuk melindungi negeri-negeri China daripada penceroboh dari utara?","o":[["Great Wall of China","Tembok Besar China"],["Hadrian's Wall","Tembok Hadrian"],["Berlin Wall","Tembok Berlin"],["Western Wall","Tembok Barat"]],"a":0,"xe":"It was built and rebuilt over many dynasties, notably the Ming.","xm":"Ia dibina dan dibina semula oleh banyak dinasti, terutama Ming."},
-{"k":"wh-015","t":"MC","d":"N","en":"Who was the leader of India's non-violent independence movement?","ms":"Siapakah pemimpin gerakan kemerdekaan tanpa keganasan di India?","o":[["Mahatma Gandhi","Mahatma Gandhi"],["Jawaharlal Nehru","Jawaharlal Nehru"],["Subhas Chandra Bose","Subhas Chandra Bose"],["Indira Gandhi","Indira Gandhi"]],"a":0,"xe":"Gandhi led campaigns of non-violent resistance.","xm":"Gandhi memimpin kempen penentangan tanpa keganasan."},
-{"k":"wh-016","t":"MC","d":"N","en":"In which year did India gain independence?","ms":"Pada tahun berapakah India mencapai kemerdekaan?","o":[["1947","1947"],["1957","1957"],["1945","1945"],["1950","1950"]],"a":0,"xe":"India became independent on 15 August 1947.","xm":"India merdeka pada 15 Ogos 1947."},
-{"k":"wh-017","t":"MC","d":"N","en":"Who was the South African leader who became president in 1994 after 27 years in prison?","ms":"Siapakah pemimpin Afrika Selatan yang menjadi presiden pada 1994 selepas 27 tahun dipenjarakan?","o":[["Nelson Mandela","Nelson Mandela"],["Desmond Tutu","Desmond Tutu"],["F. W. de Klerk","F. W. de Klerk"],["Thabo Mbeki","Thabo Mbeki"]],"a":0,"xe":"Mandela was South Africa's first Black president.","xm":"Mandela ialah presiden kulit hitam pertama Afrika Selatan."},
-{"k":"wh-018","t":"MC","d":"N","en":"Which revolution began in 1789 with the storming of the Bastille?","ms":"Revolusi manakah bermula pada 1789 dengan serbuan ke atas Bastille?","o":[["French Revolution","Revolusi Perancis"],["American Revolution","Revolusi Amerika"],["Russian Revolution","Revolusi Rusia"],["Industrial Revolution","Revolusi Perindustrian"]],"a":0,"xe":"The Bastille was stormed on 14 July 1789.","xm":"Bastille diserbu pada 14 Julai 1789."},
-{"k":"wh-019","t":"MC","d":"N","en":"Which French military leader crowned himself emperor in 1804?","ms":"Pemimpin tentera Perancis manakah menabalkan dirinya maharaja pada 1804?","o":[["Napoleon Bonaparte","Napoleon Bonaparte"],["Louis XIV","Louis XIV"],["Charles de Gaulle","Charles de Gaulle"],["Joan of Arc","Joan of Arc"]],"a":0,"xe":"Napoleon became Emperor of the French in 1804.","xm":"Napoleon menjadi Maharaja Perancis pada 1804."},
-{"k":"wh-020","t":"MC","d":"N","en":"The Industrial Revolution began in which country?","ms":"Revolusi Perindustrian bermula di negara mana?","o":[["Great Britain","Great Britain"],["United States","Amerika Syarikat"],["Germany","Jerman"],["France","Perancis"]],"a":0,"xe":"It began in Britain in the late 18th century.","xm":"Ia bermula di Britain pada akhir abad ke-18."},
-{"k":"wh-021","t":"MC","d":"N","en":"Which city was destroyed by the eruption of Mount Vesuvius in 79 CE?","ms":"Bandar manakah musnah akibat letusan Gunung Vesuvius pada 79 M?","o":[["Pompeii","Pompeii"],["Athens","Athens"],["Carthage","Carthage"],["Troy","Troy"]],"a":0,"xe":"Pompeii was buried under volcanic ash.","xm":"Pompeii tertimbus di bawah abu gunung berapi."},
-{"k":"wh-022","t":"MC","d":"N","en":"Which Ottoman sultan conquered Constantinople in 1453?","ms":"Sultan Uthmaniyah manakah menakluk Konstantinopel pada 1453?","o":[["Mehmed II","Mehmed II"],["Suleiman the Magnificent","Sulaiman Al-Qanuni"],["Osman I","Osman I"],["Selim I","Selim I"]],"a":0,"xe":"Mehmed II, 'the Conqueror', took the city in 1453.","xm":"Mehmed II, 'Al-Fatih', menawan kota itu pada 1453."},
-{"k":"wh-023","t":"MC","d":"H","en":"Which document, signed in 1215, limited the power of the English king?","ms":"Dokumen manakah, ditandatangani pada 1215, mengehadkan kuasa raja England?","o":[["Magna Carta","Magna Carta"],["Bill of Rights","Bill of Rights"],["Domesday Book","Domesday Book"],["Treaty of Paris","Perjanjian Paris"]],"a":0,"xe":"King John agreed to Magna Carta in 1215.","xm":"Raja John bersetuju dengan Magna Carta pada 1215."},
-{"k":"wh-024","t":"MC","d":"N","en":"Which city was hit by the first atomic bomb used in war?","ms":"Bandar manakah dibedil bom atom pertama yang digunakan dalam peperangan?","o":[["Hiroshima","Hiroshima"],["Nagasaki","Nagasaki"],["Tokyo","Tokyo"],["Osaka","Osaka"]],"a":0,"xe":"Hiroshima was bombed on 6 August 1945, Nagasaki three days later.","xm":"Hiroshima dibom pada 6 Ogos 1945, Nagasaki tiga hari kemudian."},
-{"k":"wh-025","t":"MC","d":"N","en":"Which international organisation was founded in 1945 to keep world peace?","ms":"Pertubuhan antarabangsa manakah ditubuhkan pada 1945 untuk menjaga keamanan dunia?","o":[["United Nations","Pertubuhan Bangsa-Bangsa Bersatu"],["League of Nations","Liga Bangsa-Bangsa"],["NATO","NATO"],["ASEAN","ASEAN"]],"a":0,"xe":"The UN was founded in October 1945.","xm":"PBB ditubuhkan pada Oktober 1945."},
-{"k":"wh-026","t":"MC","d":"N","en":"In which year was ASEAN founded?","ms":"Pada tahun berapakah ASEAN ditubuhkan?","o":[["1967","1967"],["1957","1957"],["1975","1975"],["1984","1984"]],"a":0,"xe":"ASEAN was founded with the Bangkok Declaration on 8 August 1967.","xm":"ASEAN ditubuhkan melalui Deklarasi Bangkok pada 8 Ogos 1967."},
-{"k":"wh-027","t":"MC","d":"H","en":"Which empire built Machu Picchu?","ms":"Empayar manakah membina Machu Picchu?","o":[["Inca","Inca"],["Aztec","Aztec"],["Maya","Maya"],["Olmec","Olmec"]],"a":0,"xe":"The Inca built it in the 15th century.","xm":"Inca membinanya pada abad ke-15."},
-{"k":"wh-028","t":"MC","d":"N","en":"Which civilisation founded the city of Tenochtitlan, now Mexico City?","ms":"Tamadun manakah mengasaskan kota Tenochtitlan, kini Mexico City?","o":[["Aztec","Aztec"],["Inca","Inca"],["Maya","Maya"],["Toltec","Toltec"]],"a":0,"xe":"The Aztecs (Mexica) founded Tenochtitlan around 1325.","xm":"Aztec (Mexica) mengasaskan Tenochtitlan sekitar 1325."},
-{"k":"wh-029","t":"MC","d":"N","en":"Who wrote the 'I Have a Dream' speech delivered in 1963?","ms":"Siapakah yang menyampaikan ucapan 'I Have a Dream' pada 1963?","o":[["Martin Luther King Jr.","Martin Luther King Jr."],["Malcolm X","Malcolm X"],["John F. Kennedy","John F. Kennedy"],["Barack Obama","Barack Obama"]],"a":0,"xe":"King gave the speech in Washington, D.C.","xm":"King menyampaikan ucapan itu di Washington, D.C."},
-{"k":"wh-030","t":"MC","d":"H","en":"Which dynasty ruled China when the Forbidden City was built?","ms":"Dinasti manakah memerintah China ketika Kota Larangan dibina?","o":[["Ming","Ming"],["Qing","Qing"],["Tang","Tang"],["Han","Han"]],"a":0,"xe":"It was built between 1406 and 1420 under the Ming.","xm":"Ia dibina antara 1406 dan 1420 semasa Dinasti Ming."},
-{"k":"wh-031","t":"MC","d":"H","en":"Which Chinese admiral led great treasure voyages and visited Melaka in the 15th century?","ms":"Laksamana China manakah mengetuai pelayaran besar dan melawat Melaka pada abad ke-15?","o":[["Zheng He","Cheng Ho"],["Sun Tzu","Sun Tzu"],["Kublai Khan","Kublai Khan"],["Confucius","Konfusius"]],"a":0,"xe":"Zheng He's fleets visited Melaka several times between 1405 and 1433.","xm":"Armada Cheng Ho melawat Melaka beberapa kali antara 1405 dan 1433."},
-{"k":"wh-032","t":"MC","d":"H","en":"The Cold War was mainly a rivalry between the USA and which country?","ms":"Perang Dingin terutamanya persaingan antara Amerika Syarikat dan negara mana?","o":[["Soviet Union","Kesatuan Soviet"],["China","China"],["Germany","Jerman"],["Japan","Jepun"]],"a":0,"xe":"The USSR dissolved in 1991.","xm":"Kesatuan Soviet bubar pada 1991."},
-{"k":"wh-033","t":"MC","d":"N","en":"Who painted the Mona Lisa?","ms":"Siapakah pelukis Mona Lisa?","o":[["Leonardo da Vinci","Leonardo da Vinci"],["Michelangelo","Michelangelo"],["Raphael","Raphael"],["Vincent van Gogh","Vincent van Gogh"]],"a":0,"xe":"Leonardo painted it in the early 16th century.","xm":"Leonardo melukisnya pada awal abad ke-16."},
-{"k":"wh-034","t":"MC","d":"H","en":"Which ancient wonder was located in Alexandria, Egypt?","ms":"Keajaiban purba manakah terletak di Iskandariah, Mesir?","o":[["The Lighthouse (Pharos)","Rumah Api (Pharos)"],["The Hanging Gardens","Taman Tergantung"],["The Colossus","Colossus"],["The Temple of Artemis","Kuil Artemis"]],"a":0,"xe":"The Pharos of Alexandria was one of the Seven Wonders.","xm":"Pharos Iskandariah ialah salah satu Tujuh Keajaiban."},
-{"k":"wh-035","t":"TF","d":"E","en":"The Great Pyramid of Giza is the only one of the Seven Wonders of the Ancient World still standing.","ms":"Piramid Besar Giza ialah satu-satunya Tujuh Keajaiban Dunia Purba yang masih berdiri.","a":true,"xe":"The other six have been destroyed.","xm":"Enam yang lain telah musnah."},
-{"k":"wh-036","t":"TF","d":"N","en":"The Titanic sank in the Pacific Ocean.","ms":"Titanic tenggelam di Lautan Pasifik.","a":false,"xe":"It sank in the North Atlantic.","xm":"Ia tenggelam di Atlantik Utara."},
-{"k":"wh-037","t":"TF","d":"N","en":"The Soviet Union dissolved in 1991.","ms":"Kesatuan Soviet bubar pada 1991.","a":true,"xe":"It formally dissolved in December 1991.","xm":"Ia bubar secara rasmi pada Disember 1991."},
-{"k":"wh-038","t":"TF","d":"N","en":"Cleopatra was the last active ruler of Ptolemaic Egypt.","ms":"Cleopatra ialah pemerintah terakhir Mesir Ptolemaik.","a":true,"xe":"Egypt became a Roman province after her death in 30 BCE.","xm":"Mesir menjadi wilayah Rom selepas kematiannya pada 30 SM."},
-{"k":"wh-039","t":"TF","d":"H","en":"The Hundred Years' War lasted exactly 100 years.","ms":"Perang Seratus Tahun berlangsung tepat 100 tahun.","a":false,"xe":"It lasted 116 years, from 1337 to 1453.","xm":"Ia berlangsung 116 tahun, dari 1337 hingga 1453."},
-{"k":"wh-040","t":"TF","d":"N","en":"The printing press with movable type was developed in Europe by Johannes Gutenberg.","ms":"Mesin cetak dengan huruf boleh alih dibangunkan di Eropah oleh Johannes Gutenberg.","a":true,"xe":"Gutenberg developed it around 1440.","xm":"Gutenberg membangunkannya sekitar 1440."},
-{"k":"wh-041","t":"TF","d":"N","en":"The Vikings came mainly from Scandinavia.","ms":"Orang Viking kebanyakannya berasal dari Scandinavia.","a":true,"xe":"They came from present-day Norway, Sweden and Denmark.","xm":"Mereka berasal dari Norway, Sweden dan Denmark kini."},
-{"k":"wh-042","t":"TF","d":"H","en":"Napoleon was defeated at the Battle of Waterloo in 1815.","ms":"Napoleon dikalahkan dalam Pertempuran Waterloo pada 1815.","a":true,"xe":"Waterloo, in present-day Belgium, ended his rule.","xm":"Waterloo, di Belgium kini, menamatkan pemerintahannya."},
-{"k":"wh-043","t":"TX","d":"N","en":"Which ancient city-state was famous for its warriors and fought Athens in the Peloponnesian War?","ms":"Negara kota purba manakah terkenal dengan pahlawannya dan berperang dengan Athens dalam Perang Peloponnesia?","a":"Sparta","am":["Sparta"],"xe":"Sparta defeated Athens in 404 BCE.","xm":"Sparta mengalahkan Athens pada 404 SM."},
-{"k":"wh-044","t":"TX","d":"N","en":"What was the name of the boy king of Egypt whose tomb was found in 1922?","ms":"Apakah nama raja muda Mesir yang makamnya ditemui pada 1922?","a":"Tutankhamun","ae":["Tutankhamen","King Tut","Tut"],"am":["Tutankhamun","Tutankhamen"],"xe":"Howard Carter discovered the tomb.","xm":"Howard Carter menemui makam itu."},
-{"k":"wh-045","t":"NUM","d":"N","en":"In which year did humans first land on the Moon?","ms":"Pada tahun berapakah manusia pertama kali mendarat di Bulan?","a":1969,"xe":"Apollo 11 landed in July 1969.","xm":"Apollo 11 mendarat pada Julai 1969."},
-{"k":"wh-046","t":"NUM","d":"H","en":"In which year did the Ottomans capture Constantinople?","ms":"Pada tahun berapakah Uthmaniyah menawan Konstantinopel?","a":1453,"xe":"1453.","xm":"1453."},
-{"k":"wh-047","t":"NUM","d":"N","en":"In which year did the American Declaration of Independence get adopted?","ms":"Pada tahun berapakah Pengisytiharan Kemerdekaan Amerika diterima pakai?","a":1776,"xe":"Adopted on 4 July 1776.","xm":"Diterima pakai pada 4 Julai 1776."},
-{"k":"wh-048","t":"NUM","d":"H","en":"How many years did Nelson Mandela spend in prison?","ms":"Berapa tahunkah Nelson Mandela dipenjarakan?","a":27,"xe":"From 1962 to 1990.","xm":"Dari 1962 hingga 1990."}
-]}
+{
+"category": "world-history",
+"status": "A",
+"questions": [
+{
+"k": "wh-001",
+"t": "MC",
+"d": "E",
+"en": "Which ancient civilisation built the pyramids of Giza?",
+"ms": "Tamadun purba manakah membina piramid Giza?",
+"o": [
+[
+"Ancient Egyptians",
+"Mesir Purba"
+],
+[
+"Romans",
+"Rom"
+],
+[
+"Greeks",
+"Yunani"
+],
+[
+"Mayans",
+"Maya"
+]
+],
+"a": 0,
+"xe": "The Giza pyramids were built around 2600–2500 BCE.",
+"xm": "Piramid Giza dibina sekitar 2600–2500 SM."
+},
+{
+"k": "wh-002",
+"t": "MC",
+"d": "E",
+"en": "In which year did World War II end?",
+"ms": "Pada tahun berapakah Perang Dunia Kedua tamat?",
+"o": [
+[
+"1945",
+"1945"
+],
+[
+"1939",
+"1939"
+],
+[
+"1918",
+"1918"
+],
+[
+"1950",
+"1950"
+]
+],
+"a": 0,
+"xe": "WWII ended in 1945.",
+"xm": "Perang Dunia Kedua tamat pada 1945."
+},
+{
+"k": "wh-003",
+"t": "MC",
+"d": "N",
+"en": "In which year did World War I begin?",
+"ms": "Pada tahun berapakah Perang Dunia Pertama bermula?",
+"o": [
+[
+"1914",
+"1914"
+],
+[
+"1918",
+"1918"
+],
+[
+"1905",
+"1905"
+],
+[
+"1939",
+"1939"
+]
+],
+"a": 0,
+"xe": "WWI began in 1914.",
+"xm": "Perang Dunia Pertama bermula pada 1914."
+},
+{
+"k": "wh-004",
+"t": "MC",
+"d": "E",
+"en": "Who was the first person to walk on the Moon?",
+"ms": "Siapakah orang pertama berjalan di Bulan?",
+"o": [
+[
+"Neil Armstrong",
+"Neil Armstrong"
+],
+[
+"Buzz Aldrin",
+"Buzz Aldrin"
+],
+[
+"Yuri Gagarin",
+"Yuri Gagarin"
+],
+[
+"John Glenn",
+"John Glenn"
+]
+],
+"a": 0,
+"xe": "Armstrong stepped onto the Moon on 20 July 1969.",
+"xm": "Armstrong menjejak Bulan pada 20 Julai 1969."
+},
+{
+"k": "wh-005",
+"t": "MC",
+"d": "N",
+"en": "Who was the first human to travel into space?",
+"ms": "Siapakah manusia pertama ke angkasa lepas?",
+"o": [
+[
+"Yuri Gagarin",
+"Yuri Gagarin"
+],
+[
+"Neil Armstrong",
+"Neil Armstrong"
+],
+[
+"Alan Shepard",
+"Alan Shepard"
+],
+[
+"Valentina Tereshkova",
+"Valentina Tereshkova"
+]
+],
+"a": 0,
+"xe": "Gagarin orbited Earth on 12 April 1961.",
+"xm": "Gagarin mengorbit Bumi pada 12 April 1961."
+},
+{
+"k": "wh-006",
+"t": "MC",
+"d": "N",
+"en": "In which year did the Berlin Wall fall?",
+"ms": "Pada tahun berapakah Tembok Berlin runtuh?",
+"o": [
+[
+"1989",
+"1989"
+],
+[
+"1991",
+"1991"
+],
+[
+"1961",
+"1961"
+],
+[
+"1975",
+"1975"
+]
+],
+"a": 0,
+"xe": "The wall was opened on 9 November 1989.",
+"xm": "Tembok itu dibuka pada 9 November 1989."
+},
+{
+"k": "wh-007",
+"t": "MC",
+"d": "E",
+"en": "Which ship sank on its maiden voyage in 1912?",
+"ms": "Kapal manakah tenggelam dalam pelayaran sulungnya pada 1912?",
+"o": [
+[
+"Titanic",
+"Titanic"
+],
+[
+"Lusitania",
+"Lusitania"
+],
+[
+"Britannic",
+"Britannic"
+],
+[
+"Queen Mary",
+"Queen Mary"
+]
+],
+"a": 0,
+"xe": "RMS Titanic struck an iceberg in April 1912.",
+"xm": "RMS Titanic melanggar bongkah ais pada April 1912."
+},
+{
+"k": "wh-008",
+"t": "MC",
+"d": "E",
+"en": "Who was the first President of the United States?",
+"ms": "Siapakah Presiden pertama Amerika Syarikat?",
+"o": [
+[
+"George Washington",
+"George Washington"
+],
+[
+"Abraham Lincoln",
+"Abraham Lincoln"
+],
+[
+"Thomas Jefferson",
+"Thomas Jefferson"
+],
+[
+"John Adams",
+"John Adams"
+]
+],
+"a": 0,
+"xe": "Washington served from 1789 to 1797.",
+"xm": "Washington berkhidmat dari 1789 hingga 1797."
+},
+{
+"k": "wh-009",
+"t": "MC",
+"d": "N",
+"en": "Which empire was ruled by Julius Caesar's successors, the emperors?",
+"ms": "Empayar manakah diperintah oleh maharaja pengganti Julius Caesar?",
+"o": [
+[
+"Roman Empire",
+"Empayar Rom"
+],
+[
+"Ottoman Empire",
+"Empayar Uthmaniyah"
+],
+[
+"Persian Empire",
+"Empayar Parsi"
+],
+[
+"Mongol Empire",
+"Empayar Mongol"
+]
+],
+"a": 0,
+"xe": "Augustus, Caesar's heir, became the first Roman emperor.",
+"xm": "Augustus, waris Caesar, menjadi maharaja Rom pertama."
+},
+{
+"k": "wh-010",
+"t": "MC",
+"d": "N",
+"en": "Who founded the Mongol Empire?",
+"ms": "Siapakah pengasas Empayar Mongol?",
+"o": [
+[
+"Genghis Khan",
+"Genghis Khan"
+],
+[
+"Kublai Khan",
+"Kublai Khan"
+],
+[
+"Attila",
+"Attila"
+],
+[
+"Tamerlane",
+"Timur Lenk"
+]
+],
+"a": 0,
+"xe": "Genghis Khan united the Mongol tribes in 1206.",
+"xm": "Genghis Khan menyatukan suku Mongol pada 1206."
+},
+{
+"k": "wh-011",
+"t": "MC",
+"d": "N",
+"en": "Which explorer led the first expedition to sail around the world (completed in 1522)?",
+"ms": "Penjelajah manakah mengetuai ekspedisi pertama belayar mengelilingi dunia (selesai pada 1522)?",
+"o": [
+[
+"Ferdinand Magellan",
+"Ferdinand Magellan"
+],
+[
+"Christopher Columbus",
+"Christopher Columbus"
+],
+[
+"Vasco da Gama",
+"Vasco da Gama"
+],
+[
+"James Cook",
+"James Cook"
+]
+],
+"a": 0,
+"xe": "Magellan died in 1521; Juan Sebastián Elcano completed the voyage.",
+"xm": "Magellan terbunuh pada 1521; Juan Sebastián Elcano menamatkan pelayaran itu."
+},
+{
+"k": "wh-012",
+"t": "MC",
+"d": "N",
+"en": "In 1492, Christopher Columbus sailed on behalf of which country?",
+"ms": "Pada 1492, Christopher Columbus belayar bagi pihak negara mana?",
+"o": [
+[
+"Spain",
+"Sepanyol"
+],
+[
+"Portugal",
+"Portugal"
+],
+[
+"Italy",
+"Itali"
+],
+[
+"England",
+"England"
+]
+],
+"a": 0,
+"xe": "He was sponsored by Ferdinand and Isabella of Spain.",
+"xm": "Beliau ditaja oleh Ferdinand dan Isabella dari Sepanyol."
+},
+{
+"k": "wh-013",
+"t": "MC",
+"d": "N",
+"en": "Which Portuguese explorer first reached India by sea in 1498?",
+"ms": "Penjelajah Portugis manakah yang pertama sampai ke India melalui laut pada 1498?",
+"o": [
+[
+"Vasco da Gama",
+"Vasco da Gama"
+],
+[
+"Bartolomeu Dias",
+"Bartolomeu Dias"
+],
+[
+"Afonso de Albuquerque",
+"Afonso de Albuquerque"
+],
+[
+"Pedro Cabral",
+"Pedro Cabral"
+]
+],
+"a": 0,
+"xe": "Da Gama reached Calicut in 1498.",
+"xm": "Da Gama tiba di Calicut pada 1498."
+},
+{
+"k": "wh-014",
+"t": "MC",
+"d": "E",
+"en": "Which wall was built to protect Chinese states from northern invaders?",
+"ms": "Tembok manakah dibina untuk melindungi negeri-negeri China daripada penceroboh dari utara?",
+"o": [
+[
+"Great Wall of China",
+"Tembok Besar China"
+],
+[
+"Hadrian's Wall",
+"Tembok Hadrian"
+],
+[
+"Berlin Wall",
+"Tembok Berlin"
+],
+[
+"Western Wall",
+"Tembok Barat"
+]
+],
+"a": 0,
+"xe": "It was built and rebuilt over many dynasties, notably the Ming.",
+"xm": "Ia dibina dan dibina semula oleh banyak dinasti, terutama Ming."
+},
+{
+"k": "wh-015",
+"t": "MC",
+"d": "N",
+"en": "Who was the leader of India's non-violent independence movement?",
+"ms": "Siapakah pemimpin gerakan kemerdekaan tanpa keganasan di India?",
+"o": [
+[
+"Mahatma Gandhi",
+"Mahatma Gandhi"
+],
+[
+"Jawaharlal Nehru",
+"Jawaharlal Nehru"
+],
+[
+"Subhas Chandra Bose",
+"Subhas Chandra Bose"
+],
+[
+"Indira Gandhi",
+"Indira Gandhi"
+]
+],
+"a": 0,
+"xe": "Gandhi led campaigns of non-violent resistance.",
+"xm": "Gandhi memimpin kempen penentangan tanpa keganasan."
+},
+{
+"k": "wh-016",
+"t": "MC",
+"d": "N",
+"en": "In which year did India gain independence?",
+"ms": "Pada tahun berapakah India mencapai kemerdekaan?",
+"o": [
+[
+"1947",
+"1947"
+],
+[
+"1957",
+"1957"
+],
+[
+"1945",
+"1945"
+],
+[
+"1950",
+"1950"
+]
+],
+"a": 0,
+"xe": "India became independent on 15 August 1947.",
+"xm": "India merdeka pada 15 Ogos 1947."
+},
+{
+"k": "wh-017",
+"t": "MC",
+"d": "N",
+"en": "Who was the South African leader who became president in 1994 after 27 years in prison?",
+"ms": "Siapakah pemimpin Afrika Selatan yang menjadi presiden pada 1994 selepas 27 tahun dipenjarakan?",
+"o": [
+[
+"Nelson Mandela",
+"Nelson Mandela"
+],
+[
+"Desmond Tutu",
+"Desmond Tutu"
+],
+[
+"F. W. de Klerk",
+"F. W. de Klerk"
+],
+[
+"Thabo Mbeki",
+"Thabo Mbeki"
+]
+],
+"a": 0,
+"xe": "Mandela was South Africa's first Black president.",
+"xm": "Mandela ialah presiden kulit hitam pertama Afrika Selatan."
+},
+{
+"k": "wh-018",
+"t": "MC",
+"d": "N",
+"en": "Which revolution began in 1789 with the storming of the Bastille?",
+"ms": "Revolusi manakah bermula pada 1789 dengan serbuan ke atas Bastille?",
+"o": [
+[
+"French Revolution",
+"Revolusi Perancis"
+],
+[
+"American Revolution",
+"Revolusi Amerika"
+],
+[
+"Russian Revolution",
+"Revolusi Rusia"
+],
+[
+"Industrial Revolution",
+"Revolusi Perindustrian"
+]
+],
+"a": 0,
+"xe": "The Bastille was stormed on 14 July 1789.",
+"xm": "Bastille diserbu pada 14 Julai 1789."
+},
+{
+"k": "wh-019",
+"t": "MC",
+"d": "N",
+"en": "Which French military leader crowned himself emperor in 1804?",
+"ms": "Pemimpin tentera Perancis manakah menabalkan dirinya maharaja pada 1804?",
+"o": [
+[
+"Napoleon Bonaparte",
+"Napoleon Bonaparte"
+],
+[
+"Louis XIV",
+"Louis XIV"
+],
+[
+"Charles de Gaulle",
+"Charles de Gaulle"
+],
+[
+"Joan of Arc",
+"Joan of Arc"
+]
+],
+"a": 0,
+"xe": "Napoleon became Emperor of the French in 1804.",
+"xm": "Napoleon menjadi Maharaja Perancis pada 1804."
+},
+{
+"k": "wh-020",
+"t": "MC",
+"d": "N",
+"en": "The Industrial Revolution began in which country?",
+"ms": "Revolusi Perindustrian bermula di negara mana?",
+"o": [
+[
+"Great Britain",
+"Great Britain"
+],
+[
+"United States",
+"Amerika Syarikat"
+],
+[
+"Germany",
+"Jerman"
+],
+[
+"France",
+"Perancis"
+]
+],
+"a": 0,
+"xe": "It began in Britain in the late 18th century.",
+"xm": "Ia bermula di Britain pada akhir abad ke-18."
+},
+{
+"k": "wh-021",
+"t": "MC",
+"d": "N",
+"en": "Which city was destroyed by the eruption of Mount Vesuvius in 79 CE?",
+"ms": "Bandar manakah musnah akibat letusan Gunung Vesuvius pada 79 M?",
+"o": [
+[
+"Pompeii",
+"Pompeii"
+],
+[
+"Athens",
+"Athens"
+],
+[
+"Carthage",
+"Carthage"
+],
+[
+"Troy",
+"Troy"
+]
+],
+"a": 0,
+"xe": "Pompeii was buried under volcanic ash.",
+"xm": "Pompeii tertimbus di bawah abu gunung berapi."
+},
+{
+"k": "wh-022",
+"t": "MC",
+"d": "N",
+"en": "Which Ottoman sultan conquered Constantinople in 1453?",
+"ms": "Sultan Uthmaniyah manakah menakluk Konstantinopel pada 1453?",
+"o": [
+[
+"Mehmed II",
+"Mehmed II"
+],
+[
+"Suleiman the Magnificent",
+"Sulaiman Al-Qanuni"
+],
+[
+"Osman I",
+"Osman I"
+],
+[
+"Selim I",
+"Selim I"
+]
+],
+"a": 0,
+"xe": "Mehmed II, 'the Conqueror', took the city in 1453.",
+"xm": "Mehmed II, 'Al-Fatih', menawan kota itu pada 1453."
+},
+{
+"k": "wh-023",
+"t": "MC",
+"d": "H",
+"en": "Which document, signed in 1215, limited the power of the English king?",
+"ms": "Dokumen manakah, ditandatangani pada 1215, mengehadkan kuasa raja England?",
+"o": [
+[
+"Magna Carta",
+"Magna Carta"
+],
+[
+"Bill of Rights",
+"Bill of Rights"
+],
+[
+"Domesday Book",
+"Domesday Book"
+],
+[
+"Treaty of Paris",
+"Perjanjian Paris"
+]
+],
+"a": 0,
+"xe": "King John agreed to Magna Carta in 1215.",
+"xm": "Raja John bersetuju dengan Magna Carta pada 1215."
+},
+{
+"k": "wh-024",
+"t": "MC",
+"d": "N",
+"en": "Which city was hit by the first atomic bomb used in war?",
+"ms": "Bandar manakah dibedil bom atom pertama yang digunakan dalam peperangan?",
+"o": [
+[
+"Hiroshima",
+"Hiroshima"
+],
+[
+"Nagasaki",
+"Nagasaki"
+],
+[
+"Tokyo",
+"Tokyo"
+],
+[
+"Osaka",
+"Osaka"
+]
+],
+"a": 0,
+"xe": "Hiroshima was bombed on 6 August 1945, Nagasaki three days later.",
+"xm": "Hiroshima dibom pada 6 Ogos 1945, Nagasaki tiga hari kemudian."
+},
+{
+"k": "wh-025",
+"t": "MC",
+"d": "N",
+"en": "Which international organisation was founded in 1945 to keep world peace?",
+"ms": "Pertubuhan antarabangsa manakah ditubuhkan pada 1945 untuk menjaga keamanan dunia?",
+"o": [
+[
+"United Nations",
+"Pertubuhan Bangsa-Bangsa Bersatu"
+],
+[
+"League of Nations",
+"Liga Bangsa-Bangsa"
+],
+[
+"NATO",
+"NATO"
+],
+[
+"ASEAN",
+"ASEAN"
+]
+],
+"a": 0,
+"xe": "The UN was founded in October 1945.",
+"xm": "PBB ditubuhkan pada Oktober 1945."
+},
+{
+"k": "wh-026",
+"t": "MC",
+"d": "N",
+"en": "In which year was ASEAN founded?",
+"ms": "Pada tahun berapakah ASEAN ditubuhkan?",
+"o": [
+[
+"1967",
+"1967"
+],
+[
+"1957",
+"1957"
+],
+[
+"1975",
+"1975"
+],
+[
+"1984",
+"1984"
+]
+],
+"a": 0,
+"xe": "ASEAN was founded with the Bangkok Declaration on 8 August 1967.",
+"xm": "ASEAN ditubuhkan melalui Deklarasi Bangkok pada 8 Ogos 1967."
+},
+{
+"k": "wh-027",
+"t": "MC",
+"d": "H",
+"en": "Which empire built Machu Picchu?",
+"ms": "Empayar manakah membina Machu Picchu?",
+"o": [
+[
+"Inca",
+"Inca"
+],
+[
+"Aztec",
+"Aztec"
+],
+[
+"Maya",
+"Maya"
+],
+[
+"Olmec",
+"Olmec"
+]
+],
+"a": 0,
+"xe": "The Inca built it in the 15th century.",
+"xm": "Inca membinanya pada abad ke-15."
+},
+{
+"k": "wh-028",
+"t": "MC",
+"d": "N",
+"en": "Which civilisation founded the city of Tenochtitlan, now Mexico City?",
+"ms": "Tamadun manakah mengasaskan kota Tenochtitlan, kini Mexico City?",
+"o": [
+[
+"Aztec",
+"Aztec"
+],
+[
+"Inca",
+"Inca"
+],
+[
+"Maya",
+"Maya"
+],
+[
+"Toltec",
+"Toltec"
+]
+],
+"a": 0,
+"xe": "The Aztecs (Mexica) founded Tenochtitlan around 1325.",
+"xm": "Aztec (Mexica) mengasaskan Tenochtitlan sekitar 1325."
+},
+{
+"k": "wh-029",
+"t": "MC",
+"d": "N",
+"en": "Who wrote the 'I Have a Dream' speech delivered in 1963?",
+"ms": "Siapakah yang menyampaikan ucapan 'I Have a Dream' pada 1963?",
+"o": [
+[
+"Martin Luther King Jr.",
+"Martin Luther King Jr."
+],
+[
+"Malcolm X",
+"Malcolm X"
+],
+[
+"John F. Kennedy",
+"John F. Kennedy"
+],
+[
+"Barack Obama",
+"Barack Obama"
+]
+],
+"a": 0,
+"xe": "King gave the speech in Washington, D.C.",
+"xm": "King menyampaikan ucapan itu di Washington, D.C."
+},
+{
+"k": "wh-030",
+"t": "MC",
+"d": "H",
+"en": "Which dynasty ruled China when the Forbidden City was built?",
+"ms": "Dinasti manakah memerintah China ketika Kota Larangan dibina?",
+"o": [
+[
+"Ming",
+"Ming"
+],
+[
+"Qing",
+"Qing"
+],
+[
+"Tang",
+"Tang"
+],
+[
+"Han",
+"Han"
+]
+],
+"a": 0,
+"xe": "It was built between 1406 and 1420 under the Ming.",
+"xm": "Ia dibina antara 1406 dan 1420 semasa Dinasti Ming."
+},
+{
+"k": "wh-031",
+"t": "MC",
+"d": "H",
+"en": "Which Chinese admiral led great treasure voyages and visited Melaka in the 15th century?",
+"ms": "Laksamana China manakah mengetuai pelayaran besar dan melawat Melaka pada abad ke-15?",
+"o": [
+[
+"Zheng He",
+"Cheng Ho"
+],
+[
+"Sun Tzu",
+"Sun Tzu"
+],
+[
+"Kublai Khan",
+"Kublai Khan"
+],
+[
+"Confucius",
+"Konfusius"
+]
+],
+"a": 0,
+"xe": "Zheng He's fleets visited Melaka several times between 1405 and 1433.",
+"xm": "Armada Cheng Ho melawat Melaka beberapa kali antara 1405 dan 1433."
+},
+{
+"k": "wh-032",
+"t": "MC",
+"d": "H",
+"en": "The Cold War was mainly a rivalry between the USA and which country?",
+"ms": "Perang Dingin terutamanya persaingan antara Amerika Syarikat dan negara mana?",
+"o": [
+[
+"Soviet Union",
+"Kesatuan Soviet"
+],
+[
+"China",
+"China"
+],
+[
+"Germany",
+"Jerman"
+],
+[
+"Japan",
+"Jepun"
+]
+],
+"a": 0,
+"xe": "The USSR dissolved in 1991.",
+"xm": "Kesatuan Soviet bubar pada 1991."
+},
+{
+"k": "wh-033",
+"t": "MC",
+"d": "E",
+"en": "Who painted the Mona Lisa?",
+"ms": "Siapakah pelukis Mona Lisa?",
+"o": [
+[
+"Leonardo da Vinci",
+"Leonardo da Vinci"
+],
+[
+"Michelangelo",
+"Michelangelo"
+],
+[
+"Raphael",
+"Raphael"
+],
+[
+"Vincent van Gogh",
+"Vincent van Gogh"
+]
+],
+"a": 0,
+"xe": "Leonardo painted it in the early 16th century.",
+"xm": "Leonardo melukisnya pada awal abad ke-16."
+},
+{
+"k": "wh-034",
+"t": "MC",
+"d": "H",
+"en": "Which ancient wonder was located in Alexandria, Egypt?",
+"ms": "Keajaiban purba manakah terletak di Iskandariah, Mesir?",
+"o": [
+[
+"The Lighthouse (Pharos)",
+"Rumah Api (Pharos)"
+],
+[
+"The Hanging Gardens",
+"Taman Tergantung"
+],
+[
+"The Colossus",
+"Colossus"
+],
+[
+"The Temple of Artemis",
+"Kuil Artemis"
+]
+],
+"a": 0,
+"xe": "The Pharos of Alexandria was one of the Seven Wonders.",
+"xm": "Pharos Iskandariah ialah salah satu Tujuh Keajaiban."
+},
+{
+"k": "wh-035",
+"t": "TF",
+"d": "N",
+"en": "The Great Pyramid of Giza is the only one of the Seven Wonders of the Ancient World still standing.",
+"ms": "Piramid Besar Giza ialah satu-satunya Tujuh Keajaiban Dunia Purba yang masih berdiri.",
+"a": true,
+"xe": "The other six have been destroyed.",
+"xm": "Enam yang lain telah musnah."
+},
+{
+"k": "wh-036",
+"t": "TF",
+"d": "N",
+"en": "The Titanic sank in the Pacific Ocean.",
+"ms": "Titanic tenggelam di Lautan Pasifik.",
+"a": false,
+"xe": "It sank in the North Atlantic.",
+"xm": "Ia tenggelam di Atlantik Utara."
+},
+{
+"k": "wh-037",
+"t": "TF",
+"d": "N",
+"en": "The Soviet Union dissolved in 1991.",
+"ms": "Kesatuan Soviet bubar pada 1991.",
+"a": true,
+"xe": "It formally dissolved in December 1991.",
+"xm": "Ia bubar secara rasmi pada Disember 1991."
+},
+{
+"k": "wh-038",
+"t": "TF",
+"d": "N",
+"en": "Cleopatra was the last active ruler of Ptolemaic Egypt.",
+"ms": "Cleopatra ialah pemerintah terakhir Mesir Ptolemaik.",
+"a": true,
+"xe": "Egypt became a Roman province after her death in 30 BCE.",
+"xm": "Mesir menjadi wilayah Rom selepas kematiannya pada 30 SM."
+},
+{
+"k": "wh-039",
+"t": "TF",
+"d": "H",
+"en": "The Hundred Years' War lasted exactly 100 years.",
+"ms": "Perang Seratus Tahun berlangsung tepat 100 tahun.",
+"a": false,
+"xe": "It lasted 116 years, from 1337 to 1453.",
+"xm": "Ia berlangsung 116 tahun, dari 1337 hingga 1453."
+},
+{
+"k": "wh-040",
+"t": "TF",
+"d": "N",
+"en": "The printing press with movable type was developed in Europe by Johannes Gutenberg.",
+"ms": "Mesin cetak dengan huruf boleh alih dibangunkan di Eropah oleh Johannes Gutenberg.",
+"a": true,
+"xe": "Gutenberg developed it around 1440.",
+"xm": "Gutenberg membangunkannya sekitar 1440."
+},
+{
+"k": "wh-041",
+"t": "TF",
+"d": "N",
+"en": "The Vikings came mainly from Scandinavia.",
+"ms": "Orang Viking kebanyakannya berasal dari Scandinavia.",
+"a": true,
+"xe": "They came from present-day Norway, Sweden and Denmark.",
+"xm": "Mereka berasal dari Norway, Sweden dan Denmark kini."
+},
+{
+"k": "wh-042",
+"t": "TF",
+"d": "H",
+"en": "Napoleon was defeated at the Battle of Waterloo in 1815.",
+"ms": "Napoleon dikalahkan dalam Pertempuran Waterloo pada 1815.",
+"a": true,
+"xe": "Waterloo, in present-day Belgium, ended his rule.",
+"xm": "Waterloo, di Belgium kini, menamatkan pemerintahannya."
+},
+{
+"k": "wh-043",
+"t": "TX",
+"d": "N",
+"en": "Which ancient city-state was famous for its warriors and fought Athens in the Peloponnesian War?",
+"ms": "Negara kota purba manakah terkenal dengan pahlawannya dan berperang dengan Athens dalam Perang Peloponnesia?",
+"a": "Sparta",
+"am": [
+"Sparta"
+],
+"xe": "Sparta defeated Athens in 404 BCE.",
+"xm": "Sparta mengalahkan Athens pada 404 SM."
+},
+{
+"k": "wh-044",
+"t": "TX",
+"d": "N",
+"en": "What was the name of the boy king of Egypt whose tomb was found in 1922?",
+"ms": "Apakah nama raja muda Mesir yang makamnya ditemui pada 1922?",
+"a": "Tutankhamun",
+"ae": [
+"Tutankhamen",
+"King Tut",
+"Tut"
+],
+"am": [
+"Tutankhamun",
+"Tutankhamen"
+],
+"xe": "Howard Carter discovered the tomb.",
+"xm": "Howard Carter menemui makam itu."
+},
+{
+"k": "wh-045",
+"t": "NUM",
+"d": "N",
+"en": "In which year did humans first land on the Moon?",
+"ms": "Pada tahun berapakah manusia pertama kali mendarat di Bulan?",
+"a": 1969,
+"xe": "Apollo 11 landed in July 1969.",
+"xm": "Apollo 11 mendarat pada Julai 1969."
+},
+{
+"k": "wh-046",
+"t": "NUM",
+"d": "H",
+"en": "In which year did the Ottomans capture Constantinople?",
+"ms": "Pada tahun berapakah Uthmaniyah menawan Konstantinopel?",
+"a": 1453,
+"xe": "1453.",
+"xm": "1453."
+},
+{
+"k": "wh-047",
+"t": "NUM",
+"d": "N",
+"en": "In which year did the American Declaration of Independence get adopted?",
+"ms": "Pada tahun berapakah Pengisytiharan Kemerdekaan Amerika diterima pakai?",
+"a": 1776,
+"xe": "Adopted on 4 July 1776.",
+"xm": "Diterima pakai pada 4 Julai 1776."
+},
+{
+"k": "wh-048",
+"t": "NUM",
+"d": "H",
+"en": "How many years did Nelson Mandela spend in prison?",
+"ms": "Berapa tahunkah Nelson Mandela dipenjarakan?",
+"a": 27,
+"xe": "From 1962 to 1990.",
+"xm": "Dari 1962 hingga 1990."
+}
+]
+}

@@ -1,54 +1,1181 @@
-{"category":"malaysia-geography","status":"A","questions":[
-{"k":"myg-001","t":"MC","d":"E","en":"What is the capital city of Malaysia?","ms":"Apakah ibu negara Malaysia?","o":[["Kuala Lumpur","Kuala Lumpur"],["Putrajaya","Putrajaya"],["Johor Bahru","Johor Bahru"],["George Town","George Town"]],"a":0,"xe":"Kuala Lumpur is the national capital. Putrajaya is the federal administrative centre.","xm":"Kuala Lumpur ialah ibu negara. Putrajaya ialah pusat pentadbiran persekutuan."},
-{"k":"myg-002","t":"MC","d":"E","en":"How many states does Malaysia have?","ms":"Berapakah bilangan negeri di Malaysia?","o":[["11","11"],["13","13"],["14","14"],["16","16"]],"a":1,"xe":"Malaysia has 13 states and 3 federal territories.","xm":"Malaysia mempunyai 13 negeri dan 3 wilayah persekutuan."},
-{"k":"myg-003","t":"MC","d":"E","en":"What is the highest mountain in Malaysia?","ms":"Apakah gunung tertinggi di Malaysia?","o":[["Mount Tahan","Gunung Tahan"],["Mount Kinabalu","Gunung Kinabalu"],["Mount Mulu","Gunung Mulu"],["Mount Ophir","Gunung Ledang"]],"a":1,"xe":"Mount Kinabalu in Sabah stands about 4,095 m tall.","xm":"Gunung Kinabalu di Sabah setinggi kira-kira 4,095 m."},
-{"k":"myg-004","t":"MC","d":"N","en":"What is the highest mountain in Peninsular Malaysia?","ms":"Apakah gunung tertinggi di Semenanjung Malaysia?","o":[["Mount Tahan","Gunung Tahan"],["Mount Korbu","Gunung Korbu"],["Mount Jerai","Gunung Jerai"],["Mount Ledang","Gunung Ledang"]],"a":0,"xe":"Gunung Tahan in Pahang, at about 2,187 m, is the peninsula's highest peak.","xm":"Gunung Tahan di Pahang, kira-kira 2,187 m, ialah puncak tertinggi di semenanjung."},
-{"k":"myg-005","t":"MC","d":"N","en":"Which is the longest river in Malaysia?","ms":"Sungai manakah yang paling panjang di Malaysia?","o":[["Pahang River","Sungai Pahang"],["Kinabatangan River","Sungai Kinabatangan"],["Rajang River","Sungai Rajang"],["Perak River","Sungai Perak"]],"a":2,"xe":"The Rajang River in Sarawak is Malaysia's longest, at about 560 km.","xm":"Sungai Rajang di Sarawak ialah sungai terpanjang di Malaysia, kira-kira 560 km."},
-{"k":"myg-006","t":"MC","d":"N","en":"Which is the longest river in Peninsular Malaysia?","ms":"Sungai manakah yang paling panjang di Semenanjung Malaysia?","o":[["Pahang River","Sungai Pahang"],["Perak River","Sungai Perak"],["Kelantan River","Sungai Kelantan"],["Muar River","Sungai Muar"]],"a":0,"xe":"The Pahang River, about 459 km long, is the longest on the peninsula.","xm":"Sungai Pahang, kira-kira 459 km panjang, ialah sungai terpanjang di semenanjung."},
-{"k":"myg-007","t":"MC","d":"E","en":"Which is the largest state in Malaysia by area?","ms":"Negeri manakah yang terbesar di Malaysia dari segi keluasan?","o":[["Sabah","Sabah"],["Pahang","Pahang"],["Sarawak","Sarawak"],["Perak","Perak"]],"a":2,"xe":"Sarawak covers about 124,000 km², roughly 38% of Malaysia's land area.","xm":"Sarawak meliputi kira-kira 124,000 km², lebih kurang 38% daripada keluasan Malaysia."},
-{"k":"myg-008","t":"MC","d":"E","en":"Which is the smallest state in Malaysia by area?","ms":"Negeri manakah yang terkecil di Malaysia dari segi keluasan?","o":[["Melaka","Melaka"],["Perlis","Perlis"],["Penang","Pulau Pinang"],["Negeri Sembilan","Negeri Sembilan"]],"a":1,"xe":"Perlis, at about 820 km², is the smallest state.","xm":"Perlis, kira-kira 820 km², ialah negeri terkecil."},
-{"k":"myg-009","t":"MC","d":"E","en":"What is the capital of Sabah?","ms":"Apakah ibu negeri Sabah?","o":[["Sandakan","Sandakan"],["Tawau","Tawau"],["Kota Kinabalu","Kota Kinabalu"],["Kudat","Kudat"]],"a":2,"xe":"Kota Kinabalu is the capital of Sabah.","xm":"Kota Kinabalu ialah ibu negeri Sabah."},
-{"k":"myg-010","t":"MC","d":"E","en":"What is the capital of Sarawak?","ms":"Apakah ibu negeri Sarawak?","o":[["Miri","Miri"],["Kuching","Kuching"],["Sibu","Sibu"],["Bintulu","Bintulu"]],"a":1,"xe":"Kuching is the capital of Sarawak.","xm":"Kuching ialah ibu negeri Sarawak."},
-{"k":"myg-011","t":"MC","d":"N","en":"What is the capital of Pahang?","ms":"Apakah ibu negeri Pahang?","o":[["Kuantan","Kuantan"],["Temerloh","Temerloh"],["Pekan","Pekan"],["Raub","Raub"]],"a":0,"xe":"Kuantan is Pahang's capital; Pekan is its royal town.","xm":"Kuantan ialah ibu negeri Pahang; Pekan ialah bandar diraja."},
-{"k":"myg-012","t":"MC","d":"N","en":"What is the capital of Kelantan?","ms":"Apakah ibu negeri Kelantan?","o":[["Kuala Terengganu","Kuala Terengganu"],["Kota Bharu","Kota Bharu"],["Kuala Krai","Kuala Krai"],["Pasir Mas","Pasir Mas"]],"a":1,"xe":"Kota Bharu is the capital of Kelantan.","xm":"Kota Bharu ialah ibu negeri Kelantan."},
-{"k":"myg-013","t":"MC","d":"N","en":"What is the capital of Perak?","ms":"Apakah ibu negeri Perak?","o":[["Taiping","Taiping"],["Kuala Kangsar","Kuala Kangsar"],["Ipoh","Ipoh"],["Teluk Intan","Teluk Intan"]],"a":2,"xe":"Ipoh is the capital of Perak; Kuala Kangsar is the royal town.","xm":"Ipoh ialah ibu negeri Perak; Kuala Kangsar ialah bandar diraja."},
-{"k":"myg-014","t":"MC","d":"N","en":"What is the capital of Negeri Sembilan?","ms":"Apakah ibu negeri Negeri Sembilan?","o":[["Seremban","Seremban"],["Port Dickson","Port Dickson"],["Nilai","Nilai"],["Kuala Pilah","Kuala Pilah"]],"a":0,"xe":"Seremban is the capital of Negeri Sembilan.","xm":"Seremban ialah ibu negeri Negeri Sembilan."},
-{"k":"myg-015","t":"MC","d":"N","en":"What is the capital of Kedah?","ms":"Apakah ibu negeri Kedah?","o":[["Sungai Petani","Sungai Petani"],["Alor Setar","Alor Setar"],["Kulim","Kulim"],["Langkawi","Langkawi"]],"a":1,"xe":"Alor Setar is the capital of Kedah.","xm":"Alor Setar ialah ibu negeri Kedah."},
-{"k":"myg-016","t":"MC","d":"N","en":"What is the capital of Selangor?","ms":"Apakah ibu negeri Selangor?","o":[["Petaling Jaya","Petaling Jaya"],["Klang","Klang"],["Shah Alam","Shah Alam"],["Kajang","Kajang"]],"a":2,"xe":"Shah Alam has been Selangor's state capital since 1978.","xm":"Shah Alam menjadi ibu negeri Selangor sejak 1978."},
-{"k":"myg-017","t":"MC","d":"H","en":"What is the capital of Perlis?","ms":"Apakah ibu negeri Perlis?","o":[["Arau","Arau"],["Kangar","Kangar"],["Padang Besar","Padang Besar"],["Kuala Perlis","Kuala Perlis"]],"a":1,"xe":"Kangar is the capital of Perlis; Arau is the royal town.","xm":"Kangar ialah ibu negeri Perlis; Arau ialah bandar diraja."},
-{"k":"myg-018","t":"MC","d":"N","en":"What is the capital of Terengganu?","ms":"Apakah ibu negeri Terengganu?","o":[["Kuala Terengganu","Kuala Terengganu"],["Kemaman","Kemaman"],["Dungun","Dungun"],["Marang","Marang"]],"a":0,"xe":"Kuala Terengganu is the capital of Terengganu.","xm":"Kuala Terengganu ialah ibu negeri Terengganu."},
-{"k":"myg-019","t":"MC","d":"E","en":"Which sea separates Peninsular Malaysia from Sabah and Sarawak?","ms":"Laut manakah yang memisahkan Semenanjung Malaysia dengan Sabah dan Sarawak?","o":[["Andaman Sea","Laut Andaman"],["Java Sea","Laut Jawa"],["South China Sea","Laut China Selatan"],["Sulu Sea","Laut Sulu"]],"a":2,"xe":"The South China Sea lies between the peninsula and Borneo.","xm":"Laut China Selatan terletak antara semenanjung dan Borneo."},
-{"k":"myg-020","t":"MC","d":"E","en":"Which strait lies between Peninsular Malaysia and Sumatra?","ms":"Selat manakah yang terletak antara Semenanjung Malaysia dan Sumatera?","o":[["Strait of Malacca","Selat Melaka"],["Johor Strait","Selat Tebrau"],["Sunda Strait","Selat Sunda"],["Karimata Strait","Selat Karimata"]],"a":0,"xe":"The Strait of Malacca is one of the world's busiest shipping lanes.","xm":"Selat Melaka ialah salah satu laluan perkapalan paling sibuk di dunia."},
-{"k":"myg-021","t":"MC","d":"N","en":"Which country shares a land border with Sarawak?","ms":"Negara manakah yang berkongsi sempadan darat dengan Sarawak?","o":[["Philippines","Filipina"],["Brunei","Brunei"],["Singapore","Singapura"],["Thailand","Thailand"]],"a":1,"xe":"Sarawak borders Brunei and Indonesia's Kalimantan.","xm":"Sarawak bersempadan dengan Brunei dan Kalimantan, Indonesia."},
-{"k":"myg-022","t":"MC","d":"E","en":"Which country borders Peninsular Malaysia to the north?","ms":"Negara manakah yang bersempadan dengan Semenanjung Malaysia di sebelah utara?","o":[["Thailand","Thailand"],["Myanmar","Myanmar"],["Cambodia","Kemboja"],["Vietnam","Vietnam"]],"a":0,"xe":"Kedah, Perlis, Perak and Kelantan border southern Thailand.","xm":"Kedah, Perlis, Perak dan Kelantan bersempadan dengan selatan Thailand."},
-{"k":"myg-023","t":"MC","d":"N","en":"Which island is known as the 'Pearl of the Orient'?","ms":"Pulau manakah yang dikenali sebagai 'Mutiara Timur'?","o":[["Langkawi","Langkawi"],["Penang","Pulau Pinang"],["Tioman","Tioman"],["Pangkor","Pangkor"]],"a":1,"xe":"Penang has long been nicknamed the Pearl of the Orient.","xm":"Pulau Pinang sejak lama digelar Mutiara Timur."},
-{"k":"myg-024","t":"MC","d":"N","en":"In which state is Langkawi?","ms":"Langkawi terletak di negeri mana?","o":[["Perlis","Perlis"],["Penang","Pulau Pinang"],["Kedah","Kedah"],["Perak","Perak"]],"a":2,"xe":"The Langkawi archipelago belongs to Kedah.","xm":"Kepulauan Langkawi terletak di negeri Kedah."},
-{"k":"myg-025","t":"MC","d":"N","en":"In which state is Cameron Highlands?","ms":"Tanah Tinggi Cameron terletak di negeri mana?","o":[["Perak","Perak"],["Pahang","Pahang"],["Kelantan","Kelantan"],["Selangor","Selangor"]],"a":1,"xe":"Cameron Highlands is in Pahang, famous for tea plantations.","xm":"Tanah Tinggi Cameron terletak di Pahang, terkenal dengan ladang teh."},
-{"k":"myg-026","t":"MC","d":"N","en":"In which state is Taman Negara's main entrance at Kuala Tahan?","ms":"Pintu masuk utama Taman Negara di Kuala Tahan terletak di negeri mana?","o":[["Terengganu","Terengganu"],["Kelantan","Kelantan"],["Pahang","Pahang"],["Johor","Johor"]],"a":2,"xe":"Kuala Tahan in Pahang is the main gateway to Taman Negara.","xm":"Kuala Tahan di Pahang ialah pintu masuk utama Taman Negara."},
-{"k":"myg-027","t":"MC","d":"H","en":"Which Malaysian national park is a UNESCO World Heritage Site famous for its caves?","ms":"Taman negara Malaysia manakah yang merupakan Tapak Warisan Dunia UNESCO terkenal dengan guanya?","o":[["Gunung Mulu National Park","Taman Negara Gunung Mulu"],["Bako National Park","Taman Negara Bako"],["Endau-Rompin","Endau-Rompin"],["Penang National Park","Taman Negara Pulau Pinang"]],"a":0,"xe":"Gunung Mulu in Sarawak, listed in 2000, includes the vast Sarawak Chamber.","xm":"Gunung Mulu di Sarawak, disenaraikan pada 2000, termasuk Sarawak Chamber yang sangat besar."},
-{"k":"myg-028","t":"MC","d":"N","en":"Which Malaysian site was listed as a UNESCO World Heritage Site together with George Town in 2008?","ms":"Tapak Malaysia manakah yang disenaraikan sebagai Tapak Warisan Dunia UNESCO bersama George Town pada 2008?","o":[["Melaka","Melaka"],["Lenggong Valley","Lembah Lenggong"],["Kinabalu Park","Taman Kinabalu"],["Ipoh","Ipoh"]],"a":0,"xe":"'Melaka and George Town, Historic Cities of the Straits of Malacca' was inscribed in 2008.","xm":"'Melaka dan George Town, Bandar Bersejarah Selat Melaka' disenaraikan pada 2008."},
-{"k":"myg-029","t":"MC","d":"H","en":"Which archaeological site in Perak is a UNESCO World Heritage Site?","ms":"Tapak arkeologi manakah di Perak yang merupakan Tapak Warisan Dunia UNESCO?","o":[["Lenggong Valley","Lembah Lenggong"],["Bujang Valley","Lembah Bujang"],["Gua Niah","Gua Niah"],["Kellie's Castle","Istana Kellie"]],"a":0,"xe":"The Lenggong Valley was inscribed in 2012; Perak Man was found there.","xm":"Lembah Lenggong disenaraikan pada 2012; Manusia Perak ditemui di situ."},
-{"k":"myg-030","t":"MC","d":"N","en":"What is the federal administrative centre of Malaysia?","ms":"Apakah pusat pentadbiran persekutuan Malaysia?","o":[["Cyberjaya","Cyberjaya"],["Putrajaya","Putrajaya"],["Shah Alam","Shah Alam"],["Kuala Lumpur","Kuala Lumpur"]],"a":1,"xe":"Government ministries moved to Putrajaya from 1999.","xm":"Kementerian kerajaan berpindah ke Putrajaya mulai 1999."},
-{"k":"myg-031","t":"MC","d":"N","en":"Which of these is NOT a federal territory of Malaysia?","ms":"Antara berikut, yang manakah BUKAN wilayah persekutuan Malaysia?","o":[["Labuan","Labuan"],["Putrajaya","Putrajaya"],["Kuala Lumpur","Kuala Lumpur"],["Melaka","Melaka"]],"a":3,"xe":"The three federal territories are Kuala Lumpur, Putrajaya and Labuan. Melaka is a state.","xm":"Tiga wilayah persekutuan ialah Kuala Lumpur, Putrajaya dan Labuan. Melaka ialah sebuah negeri."},
-{"k":"myg-032","t":"MC","d":"N","en":"Which bridge connects Penang Island to the mainland and opened in 2014 as the longest in Southeast Asia at the time?","ms":"Jambatan manakah yang menghubungkan Pulau Pinang dengan tanah besar dan dibuka pada 2014 sebagai yang terpanjang di Asia Tenggara ketika itu?","o":[["Penang Bridge","Jambatan Pulau Pinang"],["Sultan Abdul Halim Muadzam Shah Bridge","Jambatan Sultan Abdul Halim Muadzam Shah"],["Second Link","Laluan Kedua"],["Batang Sadong Bridge","Jambatan Batang Sadong"]],"a":1,"xe":"The Sultan Abdul Halim Muadzam Shah Bridge (Second Penang Bridge) is about 24 km long.","xm":"Jambatan Sultan Abdul Halim Muadzam Shah (Jambatan Kedua Pulau Pinang) sepanjang kira-kira 24 km."},
-{"k":"myg-033","t":"MC","d":"H","en":"Which is the largest natural freshwater lake in Peninsular Malaysia?","ms":"Apakah tasik air tawar semula jadi terbesar di Semenanjung Malaysia?","o":[["Tasik Kenyir","Tasik Kenyir"],["Tasik Bera","Tasik Bera"],["Tasik Chini","Tasik Chini"],["Tasik Temenggor","Tasik Temenggor"]],"a":1,"xe":"Tasik Bera in Pahang is the largest natural lake; Kenyir and Temenggor are man-made reservoirs.","xm":"Tasik Bera di Pahang ialah tasik semula jadi terbesar; Kenyir dan Temenggor ialah takungan buatan manusia."},
-{"k":"myg-034","t":"MC","d":"N","en":"Tasik Kenyir, one of the largest man-made lakes in Southeast Asia, is in which state?","ms":"Tasik Kenyir, salah satu tasik buatan manusia terbesar di Asia Tenggara, terletak di negeri mana?","o":[["Kelantan","Kelantan"],["Terengganu","Terengganu"],["Pahang","Pahang"],["Perak","Perak"]],"a":1,"xe":"Tasik Kenyir was formed by the Kenyir Dam in Terengganu.","xm":"Tasik Kenyir terbentuk daripada Empangan Kenyir di Terengganu."},
-{"k":"myg-035","t":"MC","d":"E","en":"In which state is Malaysia's southernmost tip of mainland Asia, Tanjung Piai?","ms":"Tanjung Piai, hujung paling selatan tanah besar Asia, terletak di negeri mana?","o":[["Melaka","Melaka"],["Johor","Johor"],["Negeri Sembilan","Negeri Sembilan"],["Pahang","Pahang"]],"a":1,"xe":"Tanjung Piai in Johor is the southernmost point of mainland Asia.","xm":"Tanjung Piai di Johor ialah titik paling selatan tanah besar Asia."},
-{"k":"myg-036","t":"TF","d":"E","en":"Mount Kinabalu is located in Sarawak.","ms":"Gunung Kinabalu terletak di Sarawak.","a":false,"xe":"Mount Kinabalu is in Sabah.","xm":"Gunung Kinabalu terletak di Sabah."},
-{"k":"myg-037","t":"TF","d":"E","en":"Malaysia lies close to the equator.","ms":"Malaysia terletak berhampiran garisan khatulistiwa.","a":true,"xe":"Malaysia lies roughly between 1° and 7° north of the equator.","xm":"Malaysia terletak kira-kira antara 1° dan 7° utara khatulistiwa."},
-{"k":"myg-038","t":"TF","d":"N","en":"Sabah is larger than Sarawak.","ms":"Sabah lebih besar daripada Sarawak.","a":false,"xe":"Sarawak (about 124,000 km²) is larger than Sabah (about 73,600 km²).","xm":"Sarawak (kira-kira 124,000 km²) lebih besar daripada Sabah (kira-kira 73,600 km²)."},
-{"k":"myg-039","t":"TF","d":"E","en":"Putrajaya is a federal territory.","ms":"Putrajaya ialah sebuah wilayah persekutuan.","a":true,"xe":"Putrajaya became a federal territory in 2001.","xm":"Putrajaya menjadi wilayah persekutuan pada 2001."},
-{"k":"myg-040","t":"TF","d":"N","en":"Labuan is an island off the coast of Sabah.","ms":"Labuan ialah sebuah pulau di luar pantai Sabah.","a":true,"xe":"Labuan lies off the west coast of Sabah and is a federal territory.","xm":"Labuan terletak di luar pantai barat Sabah dan merupakan wilayah persekutuan."},
-{"k":"myg-041","t":"TF","d":"N","en":"Malaysia shares a land border with Singapore.","ms":"Malaysia berkongsi sempadan darat dengan Singapura.","a":false,"xe":"Singapore is separated from Johor by the Johor Strait and linked by a causeway and a bridge.","xm":"Singapura dipisahkan dari Johor oleh Selat Tebrau dan dihubungkan oleh tambak dan jambatan."},
-{"k":"myg-042","t":"TF","d":"E","en":"Ipoh is the capital of Perak.","ms":"Ipoh ialah ibu negeri Perak.","a":true,"xe":"Ipoh is Perak's capital.","xm":"Ipoh ialah ibu negeri Perak."},
-{"k":"myg-043","t":"TF","d":"N","en":"Malaysia has two monsoon seasons each year.","ms":"Malaysia mengalami dua musim monsun setiap tahun.","a":true,"xe":"The Southwest Monsoon (about May–September) and the Northeast Monsoon (about November–March).","xm":"Monsun Barat Daya (kira-kira Mei–September) dan Monsun Timur Laut (kira-kira November–Mac)."},
-{"k":"myg-044","t":"TF","d":"H","en":"The Sarawak Chamber in Gunung Mulu is one of the largest known cave chambers in the world.","ms":"Sarawak Chamber di Gunung Mulu ialah salah satu ruang gua terbesar yang diketahui di dunia.","a":true,"xe":"Discovered in 1981, it is among the largest cave chambers known.","xm":"Ditemui pada 1981, ia antara ruang gua terbesar yang diketahui."},
-{"k":"myg-045","t":"TX","d":"E","en":"Name the Malaysian state whose capital is Kuching.","ms":"Namakan negeri di Malaysia yang beribu negerikan Kuching.","a":"Sarawak","am":["Sarawak"],"xe":"Kuching is the capital of Sarawak.","xm":"Kuching ialah ibu negeri Sarawak."},
-{"k":"myg-046","t":"TX","d":"N","en":"Which Malaysian state is known as 'Darul Makmur'?","ms":"Negeri Malaysia manakah yang dikenali sebagai 'Darul Makmur'?","a":"Pahang","am":["Pahang"],"xe":"Pahang Darul Makmur means 'Pahang, Abode of Tranquillity'.","xm":"Pahang Darul Makmur bermaksud 'Pahang, Negeri yang Makmur'."},
-{"k":"myg-047","t":"TX","d":"N","en":"Which Malaysian state's full name includes 'Darul Ta'zim'?","ms":"Nama penuh negeri Malaysia manakah yang mengandungi 'Darul Ta'zim'?","a":"Johor","am":["Johor"],"xe":"The state is officially Johor Darul Ta'zim.","xm":"Nama rasmi negeri itu ialah Johor Darul Ta'zim."},
-{"k":"myg-048","t":"TX","d":"E","en":"What is the capital city of Johor?","ms":"Apakah ibu negeri Johor?","a":"Johor Bahru","ae":["JB","Johor Baru"],"am":["Johor Bahru","JB","Johor Baru"],"xe":"Johor Bahru is the state capital of Johor.","xm":"Johor Bahru ialah ibu negeri Johor."},
-{"k":"myg-049","t":"TX","d":"N","en":"Which state is known as 'Negeri Di Bawah Bayu' (Land Below the Wind)?","ms":"Negeri manakah yang dikenali sebagai 'Negeri Di Bawah Bayu'?","a":"Sabah","am":["Sabah"],"xe":"Sabah lies south of the typhoon belt, hence 'Land Below the Wind'.","xm":"Sabah terletak di selatan jalur taufan, maka digelar 'Negeri Di Bawah Bayu'."},
-{"k":"myg-050","t":"TX","d":"H","en":"Which state is nicknamed 'Land of the Hornbills'?","ms":"Negeri manakah yang digelar 'Bumi Kenyalang'?","a":"Sarawak","am":["Sarawak"],"xe":"The rhinoceros hornbill is Sarawak's state bird.","xm":"Burung kenyalang ialah burung negeri Sarawak."},
-{"k":"myg-051","t":"NUM","d":"N","en":"How many federal territories does Malaysia have?","ms":"Berapakah bilangan wilayah persekutuan di Malaysia?","a":3,"xe":"Kuala Lumpur, Labuan and Putrajaya.","xm":"Kuala Lumpur, Labuan dan Putrajaya."},
-{"k":"myg-052","t":"NUM","d":"X","en":"To the nearest 100 metres, how tall is Mount Kinabalu in metres?","ms":"Hingga 100 meter terdekat, berapakah ketinggian Gunung Kinabalu dalam meter?","a":4100,"tol":100,"xe":"Mount Kinabalu is about 4,095 m tall. Answers from 4,000 to 4,200 are accepted.","xm":"Gunung Kinabalu setinggi kira-kira 4,095 m. Jawapan antara 4,000 hingga 4,200 diterima."}
-]}
+{
+"category": "malaysia-geography",
+"status": "A",
+"questions": [
+{
+"k": "myg-001",
+"t": "MC",
+"d": "E",
+"en": "What is the capital city of Malaysia?",
+"ms": "Apakah ibu negara Malaysia?",
+"o": [
+[
+"Kuala Lumpur",
+"Kuala Lumpur"
+],
+[
+"Putrajaya",
+"Putrajaya"
+],
+[
+"Johor Bahru",
+"Johor Bahru"
+],
+[
+"George Town",
+"George Town"
+]
+],
+"a": 0,
+"xe": "Kuala Lumpur is the national capital. Putrajaya is the federal administrative centre.",
+"xm": "Kuala Lumpur ialah ibu negara. Putrajaya ialah pusat pentadbiran persekutuan."
+},
+{
+"k": "myg-002",
+"t": "MC",
+"d": "E",
+"en": "How many states does Malaysia have?",
+"ms": "Berapakah bilangan negeri di Malaysia?",
+"o": [
+[
+"11",
+"11"
+],
+[
+"13",
+"13"
+],
+[
+"14",
+"14"
+],
+[
+"16",
+"16"
+]
+],
+"a": 1,
+"xe": "Malaysia has 13 states and 3 federal territories.",
+"xm": "Malaysia mempunyai 13 negeri dan 3 wilayah persekutuan."
+},
+{
+"k": "myg-003",
+"t": "MC",
+"d": "E",
+"en": "What is the highest mountain in Malaysia?",
+"ms": "Apakah gunung tertinggi di Malaysia?",
+"o": [
+[
+"Mount Tahan",
+"Gunung Tahan"
+],
+[
+"Mount Kinabalu",
+"Gunung Kinabalu"
+],
+[
+"Mount Mulu",
+"Gunung Mulu"
+],
+[
+"Mount Ophir",
+"Gunung Ledang"
+]
+],
+"a": 1,
+"xe": "Mount Kinabalu in Sabah stands about 4,095 m tall.",
+"xm": "Gunung Kinabalu di Sabah setinggi kira-kira 4,095 m."
+},
+{
+"k": "myg-004",
+"t": "MC",
+"d": "N",
+"en": "What is the highest mountain in Peninsular Malaysia?",
+"ms": "Apakah gunung tertinggi di Semenanjung Malaysia?",
+"o": [
+[
+"Mount Tahan",
+"Gunung Tahan"
+],
+[
+"Mount Korbu",
+"Gunung Korbu"
+],
+[
+"Mount Jerai",
+"Gunung Jerai"
+],
+[
+"Mount Ledang",
+"Gunung Ledang"
+]
+],
+"a": 0,
+"xe": "Gunung Tahan in Pahang, at about 2,187 m, is the peninsula's highest peak.",
+"xm": "Gunung Tahan di Pahang, kira-kira 2,187 m, ialah puncak tertinggi di semenanjung."
+},
+{
+"k": "myg-005",
+"t": "MC",
+"d": "N",
+"en": "Which is the longest river in Malaysia?",
+"ms": "Sungai manakah yang paling panjang di Malaysia?",
+"o": [
+[
+"Pahang River",
+"Sungai Pahang"
+],
+[
+"Kinabatangan River",
+"Sungai Kinabatangan"
+],
+[
+"Rajang River",
+"Sungai Rajang"
+],
+[
+"Perak River",
+"Sungai Perak"
+]
+],
+"a": 2,
+"xe": "The Rajang River in Sarawak is Malaysia's longest, at about 560 km.",
+"xm": "Sungai Rajang di Sarawak ialah sungai terpanjang di Malaysia, kira-kira 560 km."
+},
+{
+"k": "myg-006",
+"t": "MC",
+"d": "N",
+"en": "Which is the longest river in Peninsular Malaysia?",
+"ms": "Sungai manakah yang paling panjang di Semenanjung Malaysia?",
+"o": [
+[
+"Pahang River",
+"Sungai Pahang"
+],
+[
+"Perak River",
+"Sungai Perak"
+],
+[
+"Kelantan River",
+"Sungai Kelantan"
+],
+[
+"Muar River",
+"Sungai Muar"
+]
+],
+"a": 0,
+"xe": "The Pahang River, about 459 km long, is the longest on the peninsula.",
+"xm": "Sungai Pahang, kira-kira 459 km panjang, ialah sungai terpanjang di semenanjung."
+},
+{
+"k": "myg-007",
+"t": "MC",
+"d": "E",
+"en": "Which is the largest state in Malaysia by area?",
+"ms": "Negeri manakah yang terbesar di Malaysia dari segi keluasan?",
+"o": [
+[
+"Sabah",
+"Sabah"
+],
+[
+"Pahang",
+"Pahang"
+],
+[
+"Sarawak",
+"Sarawak"
+],
+[
+"Perak",
+"Perak"
+]
+],
+"a": 2,
+"xe": "Sarawak covers about 124,000 km², roughly 38% of Malaysia's land area.",
+"xm": "Sarawak meliputi kira-kira 124,000 km², lebih kurang 38% daripada keluasan Malaysia."
+},
+{
+"k": "myg-008",
+"t": "MC",
+"d": "E",
+"en": "Which is the smallest state in Malaysia by area?",
+"ms": "Negeri manakah yang terkecil di Malaysia dari segi keluasan?",
+"o": [
+[
+"Melaka",
+"Melaka"
+],
+[
+"Perlis",
+"Perlis"
+],
+[
+"Penang",
+"Pulau Pinang"
+],
+[
+"Negeri Sembilan",
+"Negeri Sembilan"
+]
+],
+"a": 1,
+"xe": "Perlis, at about 820 km², is the smallest state.",
+"xm": "Perlis, kira-kira 820 km², ialah negeri terkecil."
+},
+{
+"k": "myg-009",
+"t": "MC",
+"d": "E",
+"en": "What is the capital of Sabah?",
+"ms": "Apakah ibu negeri Sabah?",
+"o": [
+[
+"Sandakan",
+"Sandakan"
+],
+[
+"Tawau",
+"Tawau"
+],
+[
+"Kota Kinabalu",
+"Kota Kinabalu"
+],
+[
+"Kudat",
+"Kudat"
+]
+],
+"a": 2,
+"xe": "Kota Kinabalu is the capital of Sabah.",
+"xm": "Kota Kinabalu ialah ibu negeri Sabah."
+},
+{
+"k": "myg-010",
+"t": "MC",
+"d": "E",
+"en": "What is the capital of Sarawak?",
+"ms": "Apakah ibu negeri Sarawak?",
+"o": [
+[
+"Miri",
+"Miri"
+],
+[
+"Kuching",
+"Kuching"
+],
+[
+"Sibu",
+"Sibu"
+],
+[
+"Bintulu",
+"Bintulu"
+]
+],
+"a": 1,
+"xe": "Kuching is the capital of Sarawak.",
+"xm": "Kuching ialah ibu negeri Sarawak."
+},
+{
+"k": "myg-011",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Pahang?",
+"ms": "Apakah ibu negeri Pahang?",
+"o": [
+[
+"Kuantan",
+"Kuantan"
+],
+[
+"Temerloh",
+"Temerloh"
+],
+[
+"Pekan",
+"Pekan"
+],
+[
+"Raub",
+"Raub"
+]
+],
+"a": 0,
+"xe": "Kuantan is Pahang's capital; Pekan is its royal town.",
+"xm": "Kuantan ialah ibu negeri Pahang; Pekan ialah bandar diraja."
+},
+{
+"k": "myg-012",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Kelantan?",
+"ms": "Apakah ibu negeri Kelantan?",
+"o": [
+[
+"Kuala Terengganu",
+"Kuala Terengganu"
+],
+[
+"Kota Bharu",
+"Kota Bharu"
+],
+[
+"Kuala Krai",
+"Kuala Krai"
+],
+[
+"Pasir Mas",
+"Pasir Mas"
+]
+],
+"a": 1,
+"xe": "Kota Bharu is the capital of Kelantan.",
+"xm": "Kota Bharu ialah ibu negeri Kelantan."
+},
+{
+"k": "myg-013",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Perak?",
+"ms": "Apakah ibu negeri Perak?",
+"o": [
+[
+"Taiping",
+"Taiping"
+],
+[
+"Kuala Kangsar",
+"Kuala Kangsar"
+],
+[
+"Ipoh",
+"Ipoh"
+],
+[
+"Teluk Intan",
+"Teluk Intan"
+]
+],
+"a": 2,
+"xe": "Ipoh is the capital of Perak; Kuala Kangsar is the royal town.",
+"xm": "Ipoh ialah ibu negeri Perak; Kuala Kangsar ialah bandar diraja."
+},
+{
+"k": "myg-014",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Negeri Sembilan?",
+"ms": "Apakah ibu negeri Negeri Sembilan?",
+"o": [
+[
+"Seremban",
+"Seremban"
+],
+[
+"Port Dickson",
+"Port Dickson"
+],
+[
+"Nilai",
+"Nilai"
+],
+[
+"Kuala Pilah",
+"Kuala Pilah"
+]
+],
+"a": 0,
+"xe": "Seremban is the capital of Negeri Sembilan.",
+"xm": "Seremban ialah ibu negeri Negeri Sembilan."
+},
+{
+"k": "myg-015",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Kedah?",
+"ms": "Apakah ibu negeri Kedah?",
+"o": [
+[
+"Sungai Petani",
+"Sungai Petani"
+],
+[
+"Alor Setar",
+"Alor Setar"
+],
+[
+"Kulim",
+"Kulim"
+],
+[
+"Langkawi",
+"Langkawi"
+]
+],
+"a": 1,
+"xe": "Alor Setar is the capital of Kedah.",
+"xm": "Alor Setar ialah ibu negeri Kedah."
+},
+{
+"k": "myg-016",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Selangor?",
+"ms": "Apakah ibu negeri Selangor?",
+"o": [
+[
+"Petaling Jaya",
+"Petaling Jaya"
+],
+[
+"Klang",
+"Klang"
+],
+[
+"Shah Alam",
+"Shah Alam"
+],
+[
+"Kajang",
+"Kajang"
+]
+],
+"a": 2,
+"xe": "Shah Alam has been Selangor's state capital since 1978.",
+"xm": "Shah Alam menjadi ibu negeri Selangor sejak 1978."
+},
+{
+"k": "myg-017",
+"t": "MC",
+"d": "H",
+"en": "What is the capital of Perlis?",
+"ms": "Apakah ibu negeri Perlis?",
+"o": [
+[
+"Arau",
+"Arau"
+],
+[
+"Kangar",
+"Kangar"
+],
+[
+"Padang Besar",
+"Padang Besar"
+],
+[
+"Kuala Perlis",
+"Kuala Perlis"
+]
+],
+"a": 1,
+"xe": "Kangar is the capital of Perlis; Arau is the royal town.",
+"xm": "Kangar ialah ibu negeri Perlis; Arau ialah bandar diraja."
+},
+{
+"k": "myg-018",
+"t": "MC",
+"d": "N",
+"en": "What is the capital of Terengganu?",
+"ms": "Apakah ibu negeri Terengganu?",
+"o": [
+[
+"Kuala Terengganu",
+"Kuala Terengganu"
+],
+[
+"Kemaman",
+"Kemaman"
+],
+[
+"Dungun",
+"Dungun"
+],
+[
+"Marang",
+"Marang"
+]
+],
+"a": 0,
+"xe": "Kuala Terengganu is the capital of Terengganu.",
+"xm": "Kuala Terengganu ialah ibu negeri Terengganu."
+},
+{
+"k": "myg-019",
+"t": "MC",
+"d": "N",
+"en": "Which sea separates Peninsular Malaysia from Sabah and Sarawak?",
+"ms": "Laut manakah yang memisahkan Semenanjung Malaysia dengan Sabah dan Sarawak?",
+"o": [
+[
+"Andaman Sea",
+"Laut Andaman"
+],
+[
+"Java Sea",
+"Laut Jawa"
+],
+[
+"South China Sea",
+"Laut China Selatan"
+],
+[
+"Sulu Sea",
+"Laut Sulu"
+]
+],
+"a": 2,
+"xe": "The South China Sea lies between the peninsula and Borneo.",
+"xm": "Laut China Selatan terletak antara semenanjung dan Borneo."
+},
+{
+"k": "myg-020",
+"t": "MC",
+"d": "N",
+"en": "Which strait lies between Peninsular Malaysia and Sumatra?",
+"ms": "Selat manakah yang terletak antara Semenanjung Malaysia dan Sumatera?",
+"o": [
+[
+"Strait of Malacca",
+"Selat Melaka"
+],
+[
+"Johor Strait",
+"Selat Tebrau"
+],
+[
+"Sunda Strait",
+"Selat Sunda"
+],
+[
+"Karimata Strait",
+"Selat Karimata"
+]
+],
+"a": 0,
+"xe": "The Strait of Malacca is one of the world's busiest shipping lanes.",
+"xm": "Selat Melaka ialah salah satu laluan perkapalan paling sibuk di dunia."
+},
+{
+"k": "myg-021",
+"t": "MC",
+"d": "N",
+"en": "Which country shares a land border with Sarawak?",
+"ms": "Negara manakah yang berkongsi sempadan darat dengan Sarawak?",
+"o": [
+[
+"Philippines",
+"Filipina"
+],
+[
+"Brunei",
+"Brunei"
+],
+[
+"Singapore",
+"Singapura"
+],
+[
+"Thailand",
+"Thailand"
+]
+],
+"a": 1,
+"xe": "Sarawak borders Brunei and Indonesia's Kalimantan.",
+"xm": "Sarawak bersempadan dengan Brunei dan Kalimantan, Indonesia."
+},
+{
+"k": "myg-022",
+"t": "MC",
+"d": "E",
+"en": "Which country borders Peninsular Malaysia to the north?",
+"ms": "Negara manakah yang bersempadan dengan Semenanjung Malaysia di sebelah utara?",
+"o": [
+[
+"Thailand",
+"Thailand"
+],
+[
+"Myanmar",
+"Myanmar"
+],
+[
+"Cambodia",
+"Kemboja"
+],
+[
+"Vietnam",
+"Vietnam"
+]
+],
+"a": 0,
+"xe": "Kedah, Perlis, Perak and Kelantan border southern Thailand.",
+"xm": "Kedah, Perlis, Perak dan Kelantan bersempadan dengan selatan Thailand."
+},
+{
+"k": "myg-023",
+"t": "MC",
+"d": "N",
+"en": "Which island is known as the 'Pearl of the Orient'?",
+"ms": "Pulau manakah yang dikenali sebagai 'Mutiara Timur'?",
+"o": [
+[
+"Langkawi",
+"Langkawi"
+],
+[
+"Penang",
+"Pulau Pinang"
+],
+[
+"Tioman",
+"Tioman"
+],
+[
+"Pangkor",
+"Pangkor"
+]
+],
+"a": 1,
+"xe": "Penang has long been nicknamed the Pearl of the Orient.",
+"xm": "Pulau Pinang sejak lama digelar Mutiara Timur."
+},
+{
+"k": "myg-024",
+"t": "MC",
+"d": "N",
+"en": "In which state is Langkawi?",
+"ms": "Langkawi terletak di negeri mana?",
+"o": [
+[
+"Perlis",
+"Perlis"
+],
+[
+"Penang",
+"Pulau Pinang"
+],
+[
+"Kedah",
+"Kedah"
+],
+[
+"Perak",
+"Perak"
+]
+],
+"a": 2,
+"xe": "The Langkawi archipelago belongs to Kedah.",
+"xm": "Kepulauan Langkawi terletak di negeri Kedah."
+},
+{
+"k": "myg-025",
+"t": "MC",
+"d": "N",
+"en": "In which state is Cameron Highlands?",
+"ms": "Tanah Tinggi Cameron terletak di negeri mana?",
+"o": [
+[
+"Perak",
+"Perak"
+],
+[
+"Pahang",
+"Pahang"
+],
+[
+"Kelantan",
+"Kelantan"
+],
+[
+"Selangor",
+"Selangor"
+]
+],
+"a": 1,
+"xe": "Cameron Highlands is in Pahang, famous for tea plantations.",
+"xm": "Tanah Tinggi Cameron terletak di Pahang, terkenal dengan ladang teh."
+},
+{
+"k": "myg-026",
+"t": "MC",
+"d": "N",
+"en": "In which state is Taman Negara's main entrance at Kuala Tahan?",
+"ms": "Pintu masuk utama Taman Negara di Kuala Tahan terletak di negeri mana?",
+"o": [
+[
+"Terengganu",
+"Terengganu"
+],
+[
+"Kelantan",
+"Kelantan"
+],
+[
+"Pahang",
+"Pahang"
+],
+[
+"Johor",
+"Johor"
+]
+],
+"a": 2,
+"xe": "Kuala Tahan in Pahang is the main gateway to Taman Negara.",
+"xm": "Kuala Tahan di Pahang ialah pintu masuk utama Taman Negara."
+},
+{
+"k": "myg-027",
+"t": "MC",
+"d": "H",
+"en": "Which Malaysian national park is a UNESCO World Heritage Site famous for its caves?",
+"ms": "Taman negara Malaysia manakah yang merupakan Tapak Warisan Dunia UNESCO terkenal dengan guanya?",
+"o": [
+[
+"Gunung Mulu National Park",
+"Taman Negara Gunung Mulu"
+],
+[
+"Bako National Park",
+"Taman Negara Bako"
+],
+[
+"Endau-Rompin",
+"Endau-Rompin"
+],
+[
+"Penang National Park",
+"Taman Negara Pulau Pinang"
+]
+],
+"a": 0,
+"xe": "Gunung Mulu in Sarawak, listed in 2000, includes the vast Sarawak Chamber.",
+"xm": "Gunung Mulu di Sarawak, disenaraikan pada 2000, termasuk Sarawak Chamber yang sangat besar."
+},
+{
+"k": "myg-028",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian site was listed as a UNESCO World Heritage Site together with George Town in 2008?",
+"ms": "Tapak Malaysia manakah yang disenaraikan sebagai Tapak Warisan Dunia UNESCO bersama George Town pada 2008?",
+"o": [
+[
+"Melaka",
+"Melaka"
+],
+[
+"Lenggong Valley",
+"Lembah Lenggong"
+],
+[
+"Kinabalu Park",
+"Taman Kinabalu"
+],
+[
+"Ipoh",
+"Ipoh"
+]
+],
+"a": 0,
+"xe": "'Melaka and George Town, Historic Cities of the Straits of Malacca' was inscribed in 2008.",
+"xm": "'Melaka dan George Town, Bandar Bersejarah Selat Melaka' disenaraikan pada 2008."
+},
+{
+"k": "myg-029",
+"t": "MC",
+"d": "H",
+"en": "Which archaeological site in Perak is a UNESCO World Heritage Site?",
+"ms": "Tapak arkeologi manakah di Perak yang merupakan Tapak Warisan Dunia UNESCO?",
+"o": [
+[
+"Lenggong Valley",
+"Lembah Lenggong"
+],
+[
+"Bujang Valley",
+"Lembah Bujang"
+],
+[
+"Gua Niah",
+"Gua Niah"
+],
+[
+"Kellie's Castle",
+"Istana Kellie"
+]
+],
+"a": 0,
+"xe": "The Lenggong Valley was inscribed in 2012; Perak Man was found there.",
+"xm": "Lembah Lenggong disenaraikan pada 2012; Manusia Perak ditemui di situ."
+},
+{
+"k": "myg-030",
+"t": "MC",
+"d": "N",
+"en": "What is the federal administrative centre of Malaysia?",
+"ms": "Apakah pusat pentadbiran persekutuan Malaysia?",
+"o": [
+[
+"Cyberjaya",
+"Cyberjaya"
+],
+[
+"Putrajaya",
+"Putrajaya"
+],
+[
+"Shah Alam",
+"Shah Alam"
+],
+[
+"Kuala Lumpur",
+"Kuala Lumpur"
+]
+],
+"a": 1,
+"xe": "Government ministries moved to Putrajaya from 1999.",
+"xm": "Kementerian kerajaan berpindah ke Putrajaya mulai 1999."
+},
+{
+"k": "myg-031",
+"t": "MC",
+"d": "N",
+"en": "Which of these is NOT a federal territory of Malaysia?",
+"ms": "Antara berikut, yang manakah BUKAN wilayah persekutuan Malaysia?",
+"o": [
+[
+"Labuan",
+"Labuan"
+],
+[
+"Putrajaya",
+"Putrajaya"
+],
+[
+"Kuala Lumpur",
+"Kuala Lumpur"
+],
+[
+"Melaka",
+"Melaka"
+]
+],
+"a": 3,
+"xe": "The three federal territories are Kuala Lumpur, Putrajaya and Labuan. Melaka is a state.",
+"xm": "Tiga wilayah persekutuan ialah Kuala Lumpur, Putrajaya dan Labuan. Melaka ialah sebuah negeri."
+},
+{
+"k": "myg-032",
+"t": "MC",
+"d": "N",
+"en": "Which bridge connects Penang Island to the mainland and opened in 2014 as the longest in Southeast Asia at the time?",
+"ms": "Jambatan manakah yang menghubungkan Pulau Pinang dengan tanah besar dan dibuka pada 2014 sebagai yang terpanjang di Asia Tenggara ketika itu?",
+"o": [
+[
+"Penang Bridge",
+"Jambatan Pulau Pinang"
+],
+[
+"Sultan Abdul Halim Muadzam Shah Bridge",
+"Jambatan Sultan Abdul Halim Muadzam Shah"
+],
+[
+"Second Link",
+"Laluan Kedua"
+],
+[
+"Batang Sadong Bridge",
+"Jambatan Batang Sadong"
+]
+],
+"a": 1,
+"xe": "The Sultan Abdul Halim Muadzam Shah Bridge (Second Penang Bridge) is about 24 km long.",
+"xm": "Jambatan Sultan Abdul Halim Muadzam Shah (Jambatan Kedua Pulau Pinang) sepanjang kira-kira 24 km."
+},
+{
+"k": "myg-033",
+"t": "MC",
+"d": "H",
+"en": "Which is the largest natural freshwater lake in Peninsular Malaysia?",
+"ms": "Apakah tasik air tawar semula jadi terbesar di Semenanjung Malaysia?",
+"o": [
+[
+"Tasik Kenyir",
+"Tasik Kenyir"
+],
+[
+"Tasik Bera",
+"Tasik Bera"
+],
+[
+"Tasik Chini",
+"Tasik Chini"
+],
+[
+"Tasik Temenggor",
+"Tasik Temenggor"
+]
+],
+"a": 1,
+"xe": "Tasik Bera in Pahang is the largest natural lake; Kenyir and Temenggor are man-made reservoirs.",
+"xm": "Tasik Bera di Pahang ialah tasik semula jadi terbesar; Kenyir dan Temenggor ialah takungan buatan manusia."
+},
+{
+"k": "myg-034",
+"t": "MC",
+"d": "N",
+"en": "Tasik Kenyir, one of the largest man-made lakes in Southeast Asia, is in which state?",
+"ms": "Tasik Kenyir, salah satu tasik buatan manusia terbesar di Asia Tenggara, terletak di negeri mana?",
+"o": [
+[
+"Kelantan",
+"Kelantan"
+],
+[
+"Terengganu",
+"Terengganu"
+],
+[
+"Pahang",
+"Pahang"
+],
+[
+"Perak",
+"Perak"
+]
+],
+"a": 1,
+"xe": "Tasik Kenyir was formed by the Kenyir Dam in Terengganu.",
+"xm": "Tasik Kenyir terbentuk daripada Empangan Kenyir di Terengganu."
+},
+{
+"k": "myg-035",
+"t": "MC",
+"d": "N",
+"en": "In which state is Malaysia's southernmost tip of mainland Asia, Tanjung Piai?",
+"ms": "Tanjung Piai, hujung paling selatan tanah besar Asia, terletak di negeri mana?",
+"o": [
+[
+"Melaka",
+"Melaka"
+],
+[
+"Johor",
+"Johor"
+],
+[
+"Negeri Sembilan",
+"Negeri Sembilan"
+],
+[
+"Pahang",
+"Pahang"
+]
+],
+"a": 1,
+"xe": "Tanjung Piai in Johor is the southernmost point of mainland Asia.",
+"xm": "Tanjung Piai di Johor ialah titik paling selatan tanah besar Asia."
+},
+{
+"k": "myg-036",
+"t": "TF",
+"d": "E",
+"en": "Mount Kinabalu is located in Sarawak.",
+"ms": "Gunung Kinabalu terletak di Sarawak.",
+"a": false,
+"xe": "Mount Kinabalu is in Sabah.",
+"xm": "Gunung Kinabalu terletak di Sabah."
+},
+{
+"k": "myg-037",
+"t": "TF",
+"d": "E",
+"en": "Malaysia lies close to the equator.",
+"ms": "Malaysia terletak berhampiran garisan khatulistiwa.",
+"a": true,
+"xe": "Malaysia lies roughly between 1° and 7° north of the equator.",
+"xm": "Malaysia terletak kira-kira antara 1° dan 7° utara khatulistiwa."
+},
+{
+"k": "myg-038",
+"t": "TF",
+"d": "N",
+"en": "Sabah is larger than Sarawak.",
+"ms": "Sabah lebih besar daripada Sarawak.",
+"a": false,
+"xe": "Sarawak (about 124,000 km²) is larger than Sabah (about 73,600 km²).",
+"xm": "Sarawak (kira-kira 124,000 km²) lebih besar daripada Sabah (kira-kira 73,600 km²)."
+},
+{
+"k": "myg-039",
+"t": "TF",
+"d": "E",
+"en": "Putrajaya is a federal territory.",
+"ms": "Putrajaya ialah sebuah wilayah persekutuan.",
+"a": true,
+"xe": "Putrajaya became a federal territory in 2001.",
+"xm": "Putrajaya menjadi wilayah persekutuan pada 2001."
+},
+{
+"k": "myg-040",
+"t": "TF",
+"d": "N",
+"en": "Labuan is an island off the coast of Sabah.",
+"ms": "Labuan ialah sebuah pulau di luar pantai Sabah.",
+"a": true,
+"xe": "Labuan lies off the west coast of Sabah and is a federal territory.",
+"xm": "Labuan terletak di luar pantai barat Sabah dan merupakan wilayah persekutuan."
+},
+{
+"k": "myg-041",
+"t": "TF",
+"d": "N",
+"en": "Malaysia shares a land border with Singapore.",
+"ms": "Malaysia berkongsi sempadan darat dengan Singapura.",
+"a": false,
+"xe": "Singapore is separated from Johor by the Johor Strait and linked by a causeway and a bridge.",
+"xm": "Singapura dipisahkan dari Johor oleh Selat Tebrau dan dihubungkan oleh tambak dan jambatan."
+},
+{
+"k": "myg-042",
+"t": "TF",
+"d": "E",
+"en": "Ipoh is the capital of Perak.",
+"ms": "Ipoh ialah ibu negeri Perak.",
+"a": true,
+"xe": "Ipoh is Perak's capital.",
+"xm": "Ipoh ialah ibu negeri Perak."
+},
+{
+"k": "myg-043",
+"t": "TF",
+"d": "N",
+"en": "Malaysia has two monsoon seasons each year.",
+"ms": "Malaysia mengalami dua musim monsun setiap tahun.",
+"a": true,
+"xe": "The Southwest Monsoon (about May–September) and the Northeast Monsoon (about November–March).",
+"xm": "Monsun Barat Daya (kira-kira Mei–September) dan Monsun Timur Laut (kira-kira November–Mac)."
+},
+{
+"k": "myg-044",
+"t": "TF",
+"d": "H",
+"en": "The Sarawak Chamber in Gunung Mulu is one of the largest known cave chambers in the world.",
+"ms": "Sarawak Chamber di Gunung Mulu ialah salah satu ruang gua terbesar yang diketahui di dunia.",
+"a": true,
+"xe": "Discovered in 1981, it is among the largest cave chambers known.",
+"xm": "Ditemui pada 1981, ia antara ruang gua terbesar yang diketahui."
+},
+{
+"k": "myg-045",
+"t": "TX",
+"d": "E",
+"en": "Name the Malaysian state whose capital is Kuching.",
+"ms": "Namakan negeri di Malaysia yang beribu negerikan Kuching.",
+"a": "Sarawak",
+"am": [
+"Sarawak"
+],
+"xe": "Kuching is the capital of Sarawak.",
+"xm": "Kuching ialah ibu negeri Sarawak."
+},
+{
+"k": "myg-046",
+"t": "TX",
+"d": "N",
+"en": "Which Malaysian state is known as 'Darul Makmur'?",
+"ms": "Negeri Malaysia manakah yang dikenali sebagai 'Darul Makmur'?",
+"a": "Pahang",
+"am": [
+"Pahang"
+],
+"xe": "Pahang Darul Makmur means 'Pahang, Abode of Tranquillity'.",
+"xm": "Pahang Darul Makmur bermaksud 'Pahang, Negeri yang Makmur'."
+},
+{
+"k": "myg-047",
+"t": "TX",
+"d": "N",
+"en": "Which Malaysian state's full name includes 'Darul Ta'zim'?",
+"ms": "Nama penuh negeri Malaysia manakah yang mengandungi 'Darul Ta'zim'?",
+"a": "Johor",
+"am": [
+"Johor"
+],
+"xe": "The state is officially Johor Darul Ta'zim.",
+"xm": "Nama rasmi negeri itu ialah Johor Darul Ta'zim."
+},
+{
+"k": "myg-048",
+"t": "TX",
+"d": "E",
+"en": "What is the capital city of Johor?",
+"ms": "Apakah ibu negeri Johor?",
+"a": "Johor Bahru",
+"ae": [
+"JB",
+"Johor Baru"
+],
+"am": [
+"Johor Bahru",
+"JB",
+"Johor Baru"
+],
+"xe": "Johor Bahru is the state capital of Johor.",
+"xm": "Johor Bahru ialah ibu negeri Johor."
+},
+{
+"k": "myg-049",
+"t": "TX",
+"d": "N",
+"en": "Which state is known as 'Negeri Di Bawah Bayu' (Land Below the Wind)?",
+"ms": "Negeri manakah yang dikenali sebagai 'Negeri Di Bawah Bayu'?",
+"a": "Sabah",
+"am": [
+"Sabah"
+],
+"xe": "Sabah lies south of the typhoon belt, hence 'Land Below the Wind'.",
+"xm": "Sabah terletak di selatan jalur taufan, maka digelar 'Negeri Di Bawah Bayu'."
+},
+{
+"k": "myg-050",
+"t": "TX",
+"d": "H",
+"en": "Which state is nicknamed 'Land of the Hornbills'?",
+"ms": "Negeri manakah yang digelar 'Bumi Kenyalang'?",
+"a": "Sarawak",
+"am": [
+"Sarawak"
+],
+"xe": "The rhinoceros hornbill is Sarawak's state bird.",
+"xm": "Burung kenyalang ialah burung negeri Sarawak."
+},
+{
+"k": "myg-051",
+"t": "NUM",
+"d": "N",
+"en": "How many federal territories does Malaysia have?",
+"ms": "Berapakah bilangan wilayah persekutuan di Malaysia?",
+"a": 3,
+"xe": "Kuala Lumpur, Labuan and Putrajaya.",
+"xm": "Kuala Lumpur, Labuan dan Putrajaya."
+},
+{
+"k": "myg-052",
+"t": "NUM",
+"d": "X",
+"en": "To the nearest 100 metres, how tall is Mount Kinabalu in metres?",
+"ms": "Hingga 100 meter terdekat, berapakah ketinggian Gunung Kinabalu dalam meter?",
+"a": 4100,
+"tol": 100,
+"xe": "Mount Kinabalu is about 4,095 m tall. Answers from 4,000 to 4,200 are accepted.",
+"xm": "Gunung Kinabalu setinggi kira-kira 4,095 m. Jawapan antara 4,000 hingga 4,200 diterima."
+}
+]
+}

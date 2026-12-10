@@ -369,7 +369,7 @@
 {
 "k": "myh-014",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "Which country occupied Malaya during World War II?",
 "ms": "Negara manakah yang menduduki Tanah Melayu semasa Perang Dunia Kedua?",
 "o": [
@@ -761,7 +761,7 @@
 {
 "k": "myh-028",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "What is the name of Malaysia's head of state?",
 "ms": "Apakah gelaran ketua negara Malaysia?",
 "o": [
@@ -995,7 +995,7 @@
 {
 "k": "myh-037",
 "t": "TF",
-"d": "E",
+"d": "N",
 "en": "Sabah and Sarawak were part of Malaya at independence in 1957.",
 "ms": "Sabah dan Sarawak sebahagian daripada Tanah Melayu semasa merdeka pada 1957.",
 "a": false,
@@ -1127,7 +1127,7 @@
 {
 "k": "myh-049",
 "t": "NUM",
-"d": "N",
+"d": "E",
 "en": "How many principles make up the Rukun Negara?",
 "ms": "Berapakah bilangan prinsip dalam Rukun Negara?",
 "a": 5,

@@ -145,7 +145,7 @@
 {
 "k": "myc-006",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "What is the traditional Malay dagger with a wavy blade called?",
 "ms": "Apakah nama senjata tradisional Melayu yang bermata berlekuk?",
 "o": [
@@ -173,7 +173,7 @@
 {
 "k": "myc-007",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "What is the traditional Malay martial art called?",
 "ms": "Apakah nama seni mempertahankan diri tradisional Melayu?",
 "o": [
@@ -201,7 +201,7 @@
 {
 "k": "myc-008",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "What is a 'wau'?",
 "ms": "Apakah 'wau'?",
 "o": [
@@ -509,7 +509,7 @@
 {
 "k": "myc-019",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "What are small green packets of money given during Hari Raya called?",
 "ms": "Apakah nama sampul kecil berisi wang yang diberi semasa Hari Raya?",
 "o": [
@@ -537,7 +537,7 @@
 {
 "k": "myc-020",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "What are red packets of money given during Chinese New Year called?",
 "ms": "Apakah nama sampul merah berisi wang yang diberi semasa Tahun Baru Cina?",
 "o": [
@@ -565,7 +565,7 @@
 {
 "k": "myc-021",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "Which festival is known as the Festival of Lights?",
 "ms": "Perayaan manakah yang dikenali sebagai Pesta Cahaya?",
 "o": [
@@ -789,7 +789,7 @@
 {
 "k": "myc-029",
 "t": "MC",
-"d": "E",
+"d": "N",
 "en": "What is the traditional Malay house built on stilts called?",
 "ms": "Apakah nama rumah tradisional Melayu yang dibina di atas tiang?",
 "o": [

@@ -173,7 +173,7 @@
 {
 "k": "wf-007",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "Tacos are a traditional food from which country?",
 "ms": "Taco ialah makanan tradisional dari negara mana?",
 "o": [
@@ -285,7 +285,7 @@
 {
 "k": "wf-011",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "Tofu is made from which bean?",
 "ms": "Tauhu dibuat daripada kacang apa?",
 "o": [
@@ -705,7 +705,7 @@
 {
 "k": "wf-026",
 "t": "MC",
-"d": "N",
+"d": "E",
 "en": "Which fruit is dried to make raisins?",
 "ms": "Buah manakah dikeringkan untuk membuat kismis?",
 "o": [
@@ -789,7 +789,7 @@
 {
 "k": "wf-029",
 "t": "TF",
-"d": "E",
+"d": "N",
 "en": "French fries were invented in France for certain.",
 "ms": "Kentang goreng (french fries) pasti dicipta di Perancis.",
 "a": false,
@@ -886,7 +886,7 @@
 {
 "k": "wf-038",
 "t": "TX",
-"d": "N",
+"d": "E",
 "en": "What drink is made by brewing roasted beans and comes in types like espresso and latte?",
 "ms": "Minuman apakah dibuat dengan membancuh biji yang dipanggang dan ada jenis seperti espresso dan latte?",
 "a": "Coffee",
