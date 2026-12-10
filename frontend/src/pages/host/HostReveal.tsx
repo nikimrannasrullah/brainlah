@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion';
-import { CheckCircle2, Lightbulb, XCircle, MinusCircle } from 'lucide-react';
+import { CheckCircle2, ChevronDown, ChevronUp, Lightbulb, XCircle, MinusCircle, Trophy } from 'lucide-react';
 import type { HostRoomView } from '@shared/types';
-import { Leaderboard } from '../../components/Leaderboard';
 import { OPTION_STYLES } from '../../components/OptionStyles';
 import { useT } from '../../hooks/useLang';
 
@@ -10,20 +9,9 @@ export function HostReveal({ view }: { view: HostRoomView }) {
   const r = view.reveal!;
   const { t } = useT(view.settings.language);
 
-  if (view.state === 'LEADERBOARD') {
-    return (
-      <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="mx-auto flex w-full max-w-6xl flex-1 flex-col gap-6">
-        <div className="flex items-end justify-between">
-          <h1 className="text-5xl font-black">{t('leaderboard')}</h1>
-          <span className="chip text-base">{t('questionOf', { n: q.index + 1, total: q.total })}</span>
-        </div>
-        <Leaderboard entries={view.leaderboard} pointsLabel={t('points')} large />
-      </motion.div>
-    );
-  }
-
   const answerLabel =
     q.type === 'TRUE_FALSE' ? (r.correctAnswerText === 'true' ? t('trueLabel') : t('falseLabel')) : r.correctAnswerText;
+  const byPlayer = new Map(r.results.map((x) => [x.playerId, x]));
   const totalAnswers = Object.values(r.optionCounts).reduce((a, b) => a + b, 0) || 1;
 
   return (
@@ -110,24 +98,40 @@ export function HostReveal({ view }: { view: HostRoomView }) {
           </div>
         </div>
 
-        {/* Individual results */}
-        <div className="card flex max-h-[60vh] flex-col gap-2 overflow-y-auto p-4">
-          {r.results.map((p, i) => (
-            <motion.div
-              key={p.playerId}
-              initial={{ opacity: 0, x: 10 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ delay: Math.min(i, 15) * 0.03 }}
-              className={`flex items-center gap-3 rounded-xl px-3 py-2 ${p.correct ? 'bg-success/15' : p.answered ? 'bg-error/10' : 'bg-white/5'}`}
-            >
-              {p.correct ? <CheckCircle2 size={20} className="text-success" /> : p.answered ? <XCircle size={20} className="text-error" /> : <MinusCircle size={20} className="text-muted" />}
-              <span className="min-w-0 flex-1 truncate text-lg font-semibold">{p.nickname}</span>
-              {(q.type === 'TEXT_INPUT' || q.type === 'NUMERIC_INPUT') && p.answered && (
-                <span className={`max-w-[40%] truncate text-sm ${p.correct ? 'text-success' : 'text-error'}`}>{p.answerText}</span>
-              )}
-              <span className={`tabular font-black ${p.points ? 'text-success' : 'text-muted'}`}>+{p.points}</span>
-            </motion.div>
-          ))}
+        {/* Standings after this question: results and running totals in one list */}
+        <div className="card flex max-h-[68vh] flex-col p-4">
+          <div className="mb-3 flex items-center gap-2 px-1">
+            <Trophy size={20} className="text-warning" />
+            <h3 className="text-xl font-bold">{t('leaderboard')}</h3>
+          </div>
+          <div className="flex flex-col gap-1.5 overflow-y-auto pr-1">
+            {view.leaderboard.map((e, i) => {
+              const res = byPlayer.get(e.playerId);
+              const moved = e.previousRank !== null && e.rank !== null ? e.previousRank - e.rank : 0;
+              const dense = view.leaderboard.length > 12;
+              return (
+                <motion.div
+                  layout
+                  key={e.playerId}
+                  initial={{ opacity: 0, x: 10 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  transition={{ delay: Math.min(i, 15) * 0.03 }}
+                  className={`flex items-center gap-3 rounded-xl px-3 ${dense ? 'py-1' : 'py-2'} ${res?.correct ? 'bg-success/15' : res?.answered ? 'bg-error/10' : 'bg-white/5'}`}
+                >
+                  <span className={`tabular w-7 text-center font-black ${e.rank === 1 ? 'text-warning' : 'text-muted'}`}>{e.rank}</span>
+                  {res?.correct ? <CheckCircle2 size={18} className="shrink-0 text-success" /> : res?.answered ? <XCircle size={18} className="shrink-0 text-error" /> : <MinusCircle size={18} className="shrink-0 text-muted" />}
+                  <span className={`min-w-0 flex-1 truncate font-semibold ${dense ? 'text-base' : 'text-lg'}`}>{e.nickname}</span>
+                  {(q.type === 'TEXT_INPUT' || q.type === 'NUMERIC_INPUT') && res?.answered && (
+                    <span className={`max-w-[30%] truncate text-sm ${res.correct ? 'text-success' : 'text-error'}`}>{res.answerText}</span>
+                  )}
+                  {moved > 0 && <ChevronUp size={18} className="shrink-0 text-success" />}
+                  {moved < 0 && <ChevronDown size={18} className="shrink-0 text-error" />}
+                  <span className={`tabular w-14 text-right text-sm font-bold ${res?.points ? 'text-success' : 'text-muted'}`}>+{res?.points ?? 0}</span>
+                  <span className={`tabular w-20 text-right font-black ${dense ? 'text-lg' : 'text-xl'}`}>{e.score.toLocaleString()}</span>
+                </motion.div>
+              );
+            })}
+          </div>
         </div>
       </div>
     </motion.div>

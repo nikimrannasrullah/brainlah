@@ -77,11 +77,42 @@ describe('rooms and lobby', () => {
     await host.waitFor((v) => v.players.length === 0);
   });
 
-  it('only the host can start and needs 2 players', async () => {
+  it('only the host or the room leader can start, and 2 players are needed', async () => {
     const { host, code } = await hostWithRoom();
-    const { c } = await join(code, 'Solo');
+    const { c: leader } = await join(code, 'Solo');
     expect((await host.emit('start_game')).code).toBe('NOT_ENOUGH_PLAYERS');
-    expect((await c.emit('start_game')).code).toBe('NOT_HOST');
+    expect((await leader.emit('start_game')).code).toBe('NOT_ENOUGH_PLAYERS');
+    const { c: other } = await join(code, 'Second');
+    expect((await other.emit('start_game')).code).toBe('NOT_LEADER');
+    expect((await other.emit('update_settings', { settings: { questionCount: 5 } })).code).toBe('NOT_LEADER');
+  });
+
+  it('makes the first player the room leader, who can change settings and start from their phone', async () => {
+    const { host, code } = await hostWithRoom();
+    const a = await join(code, 'First');
+    const b = await join(code, 'Second');
+    const av = (await a.c.waitFor((v) => v.players.length === 2)) as PlayerRoomView;
+    const bv = (await b.c.waitFor((v) => v.players.length === 2)) as PlayerRoomView;
+    expect(av.me.isLeader).toBe(true);
+    expect(bv.me.isLeader).toBe(false);
+    expect(av.leaderId).toBe(a.res.data!.playerId);
+    expect((await a.c.emit('update_settings', { settings: { mode: 'TRUE_FALSE_CHALLENGE', questionCount: 5 } })).ok).toBe(true);
+    const hv = await host.waitFor((v) => v.settings.mode === 'TRUE_FALSE_CHALLENGE');
+    expect(hv.settings.questionCount).toBe(5);
+    expect((await a.c.emit('start_game')).ok).toBe(true);
+    await host.waitFor((v) => v.state === 'STARTING' || v.state === 'QUESTION_ACTIVE');
+  });
+
+  it('passes leadership to the next player when the leader leaves', async () => {
+    const { host, code } = await hostWithRoom();
+    const a = await join(code, 'First');
+    const b = await join(code, 'Second');
+    await join(code, 'Third');
+    await host.waitFor((v) => v.players.length === 3);
+    expect((await a.c.emit('leave_room')).ok).toBe(true);
+    const v = await host.waitFor((x) => x.players.length === 2);
+    expect(v.leaderId).toBe(b.res.data!.playerId);
+    expect((await b.c.emit('update_settings', { settings: { questionCount: 5 } })).ok).toBe(true);
   });
 
   it('rejects invalid socket events', async () => {
@@ -163,6 +194,8 @@ describe('gameplay', () => {
     }
     expect(seenTypes.size).toBe(4);
     const final = await host.waitFor((x) => x.state === 'FINAL_RESULTS');
+    // No separate leaderboard screen between questions: standings ride along with the reveal.
+    expect(host.views.some((x) => x.state === 'LEADERBOARD')).toBe(false);
     const board = final.leaderboard;
     expect(board.find((e) => e.nickname === 'P1')!.score).toBe(0);
     expect(board[board.length - 1].nickname).toBe('P1');

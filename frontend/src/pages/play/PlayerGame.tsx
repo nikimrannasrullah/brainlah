@@ -1,15 +1,18 @@
 import { AnimatePresence, motion } from 'framer-motion';
-import { CheckCircle2, Clock, Crown, LogOut, MinusCircle, Pause, Send, Tv, XCircle } from 'lucide-react';
+import { CheckCircle2, Clock, Crown, Layers, LogOut, MinusCircle, Pause, Play, Send, Settings, Timer, Trophy, Tv, XCircle } from 'lucide-react';
 import { useEffect, useRef, useState, type MutableRefObject } from 'react';
-import { TEXT_ANSWER_MAX_LENGTH } from '@shared/constants';
+import { MIN_PLAYERS_TO_START, TEXT_ANSWER_MAX_LENGTH, type GameMode } from '@shared/constants';
 import { parseNumericAnswer } from '@shared/numeric';
-import type { PlayerRoomView } from '@shared/types';
+import type { CategoryInfo, PlayerRoomView, RoomSettings } from '@shared/types';
 import { TimerBar } from '../../components/CountdownRing';
 import { ConfirmDialog } from '../../components/Modal';
 import { OPTION_STYLES } from '../../components/OptionStyles';
 import { useCountdown } from '../../hooks/useCountdown';
 import { useT } from '../../hooks/useLang';
 import { emitAck } from '../../sockets/socket';
+import { api } from '../../services/api';
+import { SettingsModal } from '../host/SettingsModal';
+import type { StringKey } from '../../i18n/strings';
 import { NumericKeypad } from './NumericKeypad';
 
 export function PlayerGame({
@@ -105,10 +108,11 @@ function Screen({ view, offsetRef, onLeaveRequest }: { view: PlayerRoomView; off
               <span className="font-bold">{view.players.length} / {view.settings.maxPlayers}</span>
             </div>
           </div>
-          <p className="flex items-center gap-2 text-muted">
-            <motion.span animate={{ opacity: [0.3, 1, 0.3] }} transition={{ repeat: Infinity, duration: 1.6 }} className="h-2 w-2 rounded-full bg-cyan" />
-            {view.gameNumber > 0 ? t('waitingNextGame') : t('waitingForHost')}
-          </p>
+          {view.me.isLeader ? (
+            <LeaderControls view={view} />
+          ) : (
+            <WaitingLine view={view} />
+          )}
           <button className="btn btn-ghost text-sm" onClick={onLeaveRequest}>
             <LogOut size={16} /> {t('leaveRoom')}
           </button>
@@ -363,7 +367,112 @@ function FinalScreen({ view }: { view: PlayerRoomView }) {
           </div>
         ))}
       </div>
-      <p className="text-sm text-muted">{t('waitingNextGame')}</p>
+      {view.me.isLeader ? <LeaderControls view={view} again /> : <WaitingLine view={view} />}
+    </div>
+  );
+}
+
+function WaitingLine({ view }: { view: PlayerRoomView }) {
+  const { t } = useT(view.settings.language);
+  const leader = view.players.find((p) => p.id === view.leaderId);
+  return (
+    <div className="flex flex-col items-center gap-2">
+      {leader && (
+        <p className="flex items-center gap-1.5 text-sm font-semibold text-warning">
+          <Crown size={16} /> {t('leaderIs', { name: leader.nickname })}
+        </p>
+      )}
+      <p className="flex items-center gap-2 text-muted">
+        <motion.span animate={{ opacity: [0.3, 1, 0.3] }} transition={{ repeat: Infinity, duration: 1.6 }} className="h-2 w-2 rounded-full bg-cyan" />
+        {leader ? t('waitingForLeader', { name: leader.nickname }) : view.gameNumber > 0 ? t('waitingNextGame') : t('waitingForHost')}
+      </p>
+    </div>
+  );
+}
+
+/** Shown to the room leader (first player to join): pick mode/categories and start from the phone. */
+function LeaderControls({ view, again = false }: { view: PlayerRoomView; again?: boolean }) {
+  const lang = view.settings.language;
+  const { t, te } = useT(lang);
+  const [open, setOpen] = useState(false);
+  const [categories, setCategories] = useState<CategoryInfo[]>([]);
+  const [error, setError] = useState<string | null>(null);
+  const [starting, setStarting] = useState(false);
+  const s = view.settings;
+
+  useEffect(() => {
+    api<CategoryInfo[]>('/categories').then(setCategories).catch(() => setCategories([]));
+  }, [view.gameNumber]);
+
+  const update = async (patch: Partial<RoomSettings>) => {
+    const res = await emitAck('update_settings', { settings: patch });
+    setError(res.ok ? null : te(res.code, res.error));
+    return res;
+  };
+  const start = async () => {
+    setStarting(true);
+    const res = await emitAck('start_game');
+    setStarting(false);
+    setError(res.ok ? null : te(res.code, res.error));
+  };
+
+  const connected = view.players.filter((p) => p.connected).length;
+  const enough = connected >= MIN_PLAYERS_TO_START;
+  const canStart = enough && (view.availableQuestions ?? 1) > 0;
+  const modes: GameMode[] = ['CLASSIC', 'TRUE_FALSE_CHALLENGE'];
+  const catLabel =
+    s.categoryIds.length === 0
+      ? t('mixedCategories')
+      : s.categoryIds.length <= 2
+        ? s.categoryIds.map((id) => categories.find((c) => c.id === id)?.name[lang]).filter(Boolean).join(', ')
+        : t('categoriesSelected', { n: s.categoryIds.length });
+
+  return (
+    <div className="flex w-full flex-col gap-3 text-left">
+      <div className="flex items-center gap-2 rounded-xl bg-warning/15 px-3 py-2 text-warning">
+        <Crown size={18} className="shrink-0" />
+        <div>
+          <p className="font-bold">{t('youAreLeader')}</p>
+          <p className="text-xs opacity-80">{t('leaderHint')}</p>
+        </div>
+      </div>
+      <div className="grid grid-cols-2 gap-2">
+        {modes.map((m) => (
+          <button
+            key={m}
+            onClick={() => update({ mode: m })}
+            aria-pressed={s.mode === m}
+            className={`rounded-xl border px-3 py-3 text-sm font-bold transition ${s.mode === m ? 'border-violet bg-brand/25 text-ink' : 'border-white/10 bg-surface text-muted'}`}
+          >
+            {t(`mode${m}` as StringKey)}
+          </button>
+        ))}
+      </div>
+      <button className="card flex items-center gap-3 p-3 text-left" onClick={() => setOpen(true)} data-testid="leader-settings">
+        <Settings size={20} className="shrink-0 text-violet" />
+        <div className="min-w-0 flex-1">
+          <p className="flex items-center gap-1.5 truncate text-sm font-semibold"><Layers size={14} className="text-cyan" /> {catLabel}</p>
+          <p className="mt-0.5 flex items-center gap-3 text-xs text-muted">
+            <span className="flex items-center gap-1"><Trophy size={12} /> {s.questionCount} {t('questions').toLowerCase()}</span>
+            <span className="flex items-center gap-1"><Timer size={12} /> {s.timeLimit ? t('seconds', { n: s.timeLimit }) : t('timeDefault')}</span>
+          </p>
+        </div>
+        <span className="text-sm font-semibold text-violet">{t('settings')}</span>
+      </button>
+      <button className="btn btn-primary w-full py-4 text-lg" disabled={!canStart || starting} onClick={start} data-testid="leader-start">
+        <Play size={20} fill="currentColor" /> {again ? t('startAnother') : t('startGame')}
+      </button>
+      <p className={`text-center text-xs ${view.availableQuestions === 0 ? 'text-error' : 'text-muted'}`}>
+        {!enough
+          ? t('needPlayers', { n: MIN_PLAYERS_TO_START })
+          : view.availableQuestions === 0
+            ? t('noQuestionsAvailable')
+            : view.availableQuestions !== null
+              ? t('availableQuestions', { n: view.availableQuestions })
+              : ''}
+      </p>
+      {error && <p className="text-center text-sm font-semibold text-error">{error}</p>}
+      <SettingsModal open={open} onClose={() => setOpen(false)} view={view} categories={categories} update={update} modes={modes} />
     </div>
   );
 }

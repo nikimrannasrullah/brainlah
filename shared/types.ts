@@ -101,14 +101,16 @@ export interface BaseRoomView {
   reveal: RevealInfo | null;
   leaderboard: LeaderboardEntry[];
   gameNumber: number;
+  /** The room leader: the first player to join. They can change settings and start the game from their phone. */
+  leaderId: string | null;
+  /** Number of approved questions matching the current settings. */
+  availableQuestions: number | null;
 }
 
 export interface HostRoomView extends BaseRoomView {
   role: 'host';
   qrSvg: string;
   hostGraceEndsAt: number | null;
-  /** Number of approved questions matching the current settings. */
-  availableQuestions: number | null;
   warning: string | null;
   joinWarning: string | null;
 }
@@ -122,6 +124,7 @@ export interface PlayerRoomView extends BaseRoomView {
     rank: number | null;
     lastPoints: number;
     inRoster: boolean;
+    isLeader: boolean;
   };
   myAnswer: MyAnswerStatus;
 }

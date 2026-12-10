@@ -105,6 +105,14 @@ export function registerSocketHandlers(io: Server, manager: RoomManager) {
     return room;
   }
 
+  /** The host, or the room leader (first player to join) acting from their phone. */
+  function controllerRoom(socket: AppSocket): Room {
+    if (socket.data.role === 'host') return hostRoom(socket);
+    const { room, player } = playerContext(socket);
+    if (!room.isLeader(player.id)) throw new GameError('NOT_LEADER', 'Only the host or the room leader can do that.');
+    return room;
+  }
+
   function playerContext(socket: AppSocket) {
     const { role, roomCode, playerId } = socket.data;
     const room = roomCode ? manager.get(roomCode) : undefined;
@@ -164,7 +172,7 @@ export function registerSocketHandlers(io: Server, manager: RoomManager) {
     });
 
     on(socket, 'update_settings', updateSettingsSchema, async (data, ack) => {
-      const room = hostRoom(socket);
+      const room = controllerRoom(socket);
       const patch = { ...data.settings };
       if (patch.maxPlayers) patch.maxPlayers = Math.min(patch.maxPlayers, config.maxPlayersPerRoom);
       await room.updateSettings(patch);
@@ -188,7 +196,7 @@ export function registerSocketHandlers(io: Server, manager: RoomManager) {
     });
 
     on(socket, 'start_game', emptySchema, async (_data, ack) => {
-      await hostRoom(socket).startGame();
+      await controllerRoom(socket).startGame();
       ack({ ok: true });
     });
 
@@ -203,7 +211,7 @@ export function registerSocketHandlers(io: Server, manager: RoomManager) {
     });
 
     on(socket, 'play_again', emptySchema, (_data, ack) => {
-      hostRoom(socket).playAgain();
+      controllerRoom(socket).playAgain();
       ack({ ok: true });
     });
 

@@ -52,7 +52,6 @@ export class RoomManager {
     this.now = opts.now ?? Date.now;
     this.timings = {
       revealMs: config.revealDuration * 1000,
-      leaderboardMs: config.leaderboardDuration * 1000,
       startCountdownMs: config.startCountdown * 1000,
       lockedMs: 1200,
       hostGraceMs: config.hostReconnectGracePeriod * 1000,

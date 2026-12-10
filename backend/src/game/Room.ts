@@ -65,7 +65,6 @@ interface ActiveQuestion {
 
 export interface RoomTimings {
   revealMs: number;
-  leaderboardMs: number;
   startCountdownMs: number;
   lockedMs: number;
   hostGraceMs: number;
@@ -112,6 +111,8 @@ export class Room {
   /** Set when join links point at localhost (players' phones cannot reach it). */
   joinWarning: string | null = null;
   availableQuestions: number | null = null;
+  /** First player to join; can change settings and start the game from their phone. */
+  leaderId: string | null = null;
   lastActivity: number;
   closed = false;
 
@@ -265,6 +266,7 @@ export class Room {
       lastSeen: now,
     };
     this.players.set(player.id, player);
+    if (!this.leaderId) this.leaderId = player.id;
     this.recomputeRanks(false);
     return player;
   }
@@ -300,6 +302,7 @@ export class Room {
     const p = this.players.get(playerId);
     if (!p) return;
     this.players.delete(playerId);
+    if (this.leaderId === playerId) this.leaderId = this.pickNextLeader();
     if (this.current && this.state === 'QUESTION_ACTIVE') {
       this.current.roster.delete(playerId);
       this.current.answers.delete(playerId);
@@ -307,6 +310,16 @@ export class Room {
     }
     this.recomputeRanks(false);
     this.changed();
+  }
+
+  /** Earliest-joined connected player, or the earliest-joined player if nobody is connected. */
+  private pickNextLeader(): string | null {
+    const byJoin = [...this.players.values()].sort((a, b) => a.joinedAt - b.joinedAt);
+    return (byJoin.find((p) => p.connected) ?? byJoin[0])?.id ?? null;
+  }
+
+  isLeader(playerId: string): boolean {
+    return this.leaderId === playerId;
   }
 
   // ───────────────────────── game flow ─────────────────────────
@@ -377,8 +390,9 @@ export class Room {
         this.reveal();
         break;
       case 'ANSWER_REVEAL':
+        // Standings are shown on the reveal screen, so go straight to the next question.
         if (this.current && this.current.index + 1 >= this.questions.length) this.finish();
-        else this.showLeaderboard();
+        else this.startQuestion(this.current ? this.current.index + 1 : 0);
         break;
       default:
         break;
@@ -532,12 +546,6 @@ export class Room {
     this.changed();
   }
 
-  private showLeaderboard() {
-    this.state = 'LEADERBOARD';
-    this.schedule(this.deps.timings.leaderboardMs, () => this.advance());
-    this.changed();
-  }
-
   private finish() {
     this.clearPhaseTimer();
     this.phaseEndsAt = null;
@@ -650,6 +658,8 @@ export class Room {
       reveal: showReveal && this.current?.reveal ? this.current.reveal : null,
       leaderboard: this.leaderboard(),
       gameNumber: this.gameNumber,
+      leaderId: this.leaderId,
+      availableQuestions: this.availableQuestions,
     };
   }
 
@@ -659,7 +669,6 @@ export class Room {
       role: 'host',
       qrSvg: this.qrSvg,
       hostGraceEndsAt: this.hostGraceEndsAt(),
-      availableQuestions: this.availableQuestions,
       warning: this.warning,
       joinWarning: this.joinWarning,
     };
@@ -682,6 +691,7 @@ export class Room {
         rank: p.rank,
         lastPoints: revealed ? p.lastPoints : 0,
         inRoster: cur ? cur.roster.has(playerId) : true,
+        isLeader: this.leaderId === playerId,
       },
       myAnswer: {
         submitted: !!ans,

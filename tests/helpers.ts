@@ -72,7 +72,7 @@ export async function startServer(timings = {}, history?: GameHistorySink) {
   const ctx = createApp({
     staticDir: null,
     history,
-    timings: { revealMs: 300, leaderboardMs: 300, startCountdownMs: 100, lockedMs: 100, hostGraceMs: 1500, ...timings },
+    timings: { revealMs: 300, startCountdownMs: 100, lockedMs: 100, hostGraceMs: 1500, ...timings },
   });
   await new Promise<void>((r) => ctx.server.listen(0, '127.0.0.1', () => r()));
   const port = (ctx.server.address() as AddressInfo).port;

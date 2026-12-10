@@ -1,6 +1,6 @@
 import { Check } from 'lucide-react';
 import { DIFFICULTIES, QUESTION_COUNT_OPTIONS, TIME_LIMIT_OPTIONS, type Difficulty, type GameMode } from '@shared/constants';
-import type { Ack, CategoryInfo, HostRoomView, RoomSettings } from '@shared/types';
+import type { Ack, BaseRoomView, CategoryInfo, RoomSettings } from '@shared/types';
 import { LangToggle } from '../../components/LangToggle';
 import { Modal } from '../../components/Modal';
 import { useT } from '../../hooks/useLang';
@@ -32,7 +32,7 @@ export function SettingsModal({
 }: {
   open: boolean;
   onClose: () => void;
-  view: HostRoomView;
+  view: Pick<BaseRoomView, 'settings' | 'players' | 'availableQuestions'>;
   categories: CategoryInfo[];
   update: (patch: Partial<RoomSettings>) => Promise<Ack>;
   modes: GameMode[];

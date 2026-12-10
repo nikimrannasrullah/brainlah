@@ -61,7 +61,7 @@ BrainLah is a game-show style quiz for parties, family nights and classrooms.
 3. Players answer. Once submitted, the answer is locked and cannot be changed.
 4. The question closes as soon as **everyone** has answered, or when the timer reaches zero.
 5. The correct answer and a short explanation are revealed to everyone at once, and points are awarded.
-6. The leaderboard shows who moved up or down, then the next question begins.
+6. The same screen shows the updated standings (who moved up or down), then the next question begins automatically. The full podium is shown at the end.
 
 **Scoring:** `score = 500 + round(500 × timeRemaining / timeLimit)` for a correct answer, `0` for a wrong answer or no answer. Timing uses the server's clock only.
 
@@ -172,7 +172,7 @@ Open this on the computer that is connected to the TV.
 2. Click **Game settings** to choose the mode, language, number of questions, time per question, difficulty, categories and player limit.
 3. Wait for players to join. You can remove a player by hovering over their name.
 4. Click **Start game** once at least 2 players are connected.
-5. During the game, **Next** skips the reveal or leaderboard wait, and the flag button ends the game early.
+5. During the game, **Next** skips the wait on the answer screen, and the flag button ends the game early.
 6. At the end, choose **Play again** (same players, new questions) or **Return home**.
 
 > **Important:** open the host screen using your server's **network address** (e.g. `http://192.168.1.50:3000`), not `localhost`. The QR code is built from that address (or from `PUBLIC_URL` if set), and phones cannot reach `localhost`. The lobby shows a warning if this happens.
@@ -189,6 +189,8 @@ If the host screen is refreshed or loses connection, it reconnects to the same r
 - Or open the URL and type the **room code** shown on the TV.
 
 Nicknames must be unique within a room. A room holds up to 30 players; the 31st gets a clear "room is full" message.
+
+**Room leader:** the first player to join becomes the room leader (shown with a crown on the TV). The leader's phone can switch between Classic and True/False Challenge, open the full game settings (categories, difficulty, number of questions, time), and start the game, so nobody needs to touch the TV computer. The host screen keeps the same controls. If the leader leaves, the next player in line takes over.
 
 During the game the phone shows only what is needed: the question, the answer buttons or input box, a timer, and after submitting, **"Answer submitted! Waiting for other players…"**. After each question it shows whether you were right, the points earned, your total and your rank.
 
@@ -505,8 +507,7 @@ All settings go in `.env` (see [`.env.example`](.env.example)).
 | `ROOM_CLEANUP_INTERVAL` | `60` | Seconds between abandoned-room sweeps |
 | `ROOM_IDLE_TIMEOUT` | `1800` | Seconds a room with nobody connected is kept |
 | `HOST_RECONNECT_GRACE_PERIOD` | `120` | Seconds the host may be away before the room closes |
-| `REVEAL_DURATION` | `7` | Seconds the answer reveal is shown |
-| `LEADERBOARD_DURATION` | `6` | Seconds the leaderboard is shown |
+| `REVEAL_DURATION` | `7` | Seconds the answer and standings are shown before the next question |
 | `START_COUNTDOWN` | `3` | "Get ready" countdown before the first question |
 | `LOG_LEVEL` | `info` | `debug`, `info`, `warn` or `error` |
 
@@ -550,7 +551,7 @@ Clients send: `create_room`, `host_reconnect`, `update_settings`, `kick_player`,
 
 The server pushes `room_state` (a role-specific view of the room: the host and each player get only what they are allowed to see), plus `kicked`, `room_closed`, `host_replaced` and `session_replaced`.
 
-Game states: `WAITING_FOR_PLAYERS → STARTING → QUESTION_ACTIVE → QUESTION_LOCKED → ANSWER_REVEAL → LEADERBOARD → … → FINAL_RESULTS`, and `FINISHED` when a room is closed.
+Game states: `WAITING_FOR_PLAYERS → STARTING → QUESTION_ACTIVE → QUESTION_LOCKED → ANSWER_REVEAL → … → FINAL_RESULTS`, and `FINISHED` when a room is closed.
 
 ### Adding a new game mode later
 

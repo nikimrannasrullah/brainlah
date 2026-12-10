@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'framer-motion';
-import { AlertTriangle, Layers, Play, Settings, Timer, Trophy, Users, X, Gauge, Languages, Power } from 'lucide-react';
+import { AlertTriangle, Crown, Layers, Play, Settings, Timer, Trophy, Users, X, Gauge, Languages, Power } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { MIN_PLAYERS_TO_START, type GameMode } from '@shared/constants';
 import type { Ack, CategoryInfo, HostRoomView } from '@shared/types';
@@ -129,6 +129,7 @@ export function HostLobby({
                         {[...p.nickname][0]?.toUpperCase()}
                       </span>
                       <span className={`truncate text-lg font-semibold ${p.connected ? '' : 'text-muted line-through'}`}>{p.nickname}</span>
+                      {p.id === view.leaderId && <Crown size={16} className="shrink-0 text-warning" aria-label={t('roomLeader')} />}
                       <button
                         className="absolute -top-2 -right-2 hidden h-7 w-7 place-items-center rounded-full bg-error text-navy group-hover:grid focus:grid"
                         onClick={() => setKickTarget(p)}

@@ -67,8 +67,6 @@ export const config = {
   hostReconnectGracePeriod: int('HOST_RECONNECT_GRACE_PERIOD', 120, 10),
   /** Seconds the answer reveal is shown before the leaderboard (host can skip). */
   revealDuration: int('REVEAL_DURATION', 7, 2, 60),
-  /** Seconds the leaderboard is shown before the next question (host can skip). */
-  leaderboardDuration: int('LEADERBOARD_DURATION', 6, 2, 60),
   /** Seconds of "get ready" countdown before the first question. */
   startCountdown: int('START_COUNTDOWN', 3, 0, 10),
   trustProxy: str('TRUST_PROXY', '1'),
