@@ -1,0 +1,910 @@
+{
+"category": "malaysian-entertainment",
+"status": "A",
+"questions": [
+{
+"k": "mye-001",
+"t": "MC",
+"d": "E",
+"en": "Who is the legendary Malaysian actor, singer and director known as 'Seniman Agung'?",
+"ms": "Siapakah pelakon, penyanyi dan pengarah lagenda Malaysia yang digelar 'Seniman Agung'?",
+"o": [
+[
+"P. Ramlee",
+"P. Ramlee"
+],
+[
+"Sudirman",
+"Sudirman"
+],
+[
+"M. Nasir",
+"M. Nasir"
+],
+[
+"A. R. Badul",
+"A. R. Badul"
+]
+],
+"a": 0,
+"xe": "Tan Sri P. Ramlee (1929–1973) acted in and directed dozens of classic films.",
+"xm": "Tan Sri P. Ramlee (1929–1973) berlakon dan mengarah berpuluh-puluh filem klasik."
+},
+{
+"k": "mye-002",
+"t": "MC",
+"d": "N",
+"en": "In which state was P. Ramlee born?",
+"ms": "Di negeri manakah P. Ramlee dilahirkan?",
+"o": [
+[
+"Penang",
+"Pulau Pinang"
+],
+[
+"Perak",
+"Perak"
+],
+[
+"Johor",
+"Johor"
+],
+[
+"Melaka",
+"Melaka"
+]
+],
+"a": 0,
+"xe": "P. Ramlee was born in Penang in 1929.",
+"xm": "P. Ramlee dilahirkan di Pulau Pinang pada 1929."
+},
+{
+"k": "mye-003",
+"t": "MC",
+"d": "N",
+"en": "Which P. Ramlee comedy follows three bachelors: Ramli, Sudin and Aziz?",
+"ms": "Filem komedi P. Ramlee manakah mengisahkan tiga orang bujang: Ramli, Sudin dan Aziz?",
+"o": [
+[
+"Bujang Lapok",
+"Bujang Lapok"
+],
+[
+"Ali Baba Bujang Lapok",
+"Ali Baba Bujang Lapok"
+],
+[
+"Labu dan Labi",
+"Labu dan Labi"
+],
+[
+"Do Re Mi",
+"Do Re Mi"
+]
+],
+"a": 0,
+"xe": "Bujang Lapok (1957) began the famous series.",
+"xm": "Bujang Lapok (1957) memulakan siri yang terkenal itu."
+},
+{
+"k": "mye-004",
+"t": "MC",
+"d": "E",
+"en": "Upin and Ipin are what kind of characters?",
+"ms": "Upin dan Ipin ialah watak jenis apa?",
+"o": [
+[
+"Twin boys",
+"Kembar lelaki"
+],
+[
+"Talking cats",
+"Kucing bercakap"
+],
+[
+"Robots",
+"Robot"
+],
+[
+"Superheroes",
+"Adiwira"
+]
+],
+"a": 0,
+"xe": "Upin & Ipin are five-year-old twins in the 3D animated series.",
+"xm": "Upin & Ipin ialah kembar berumur lima tahun dalam siri animasi 3D."
+},
+{
+"k": "mye-005",
+"t": "MC",
+"d": "N",
+"en": "In which village do Upin and Ipin live?",
+"ms": "Di kampung manakah Upin dan Ipin tinggal?",
+"o": [
+[
+"Kampung Durian Runtuh",
+"Kampung Durian Runtuh"
+],
+[
+"Kampung Baru",
+"Kampung Baru"
+],
+[
+"Kampung Pisang",
+"Kampung Pisang"
+],
+[
+"Kampung Bunga",
+"Kampung Bunga"
+]
+],
+"a": 0,
+"xe": "The twins live in Kampung Durian Runtuh with Opah and Kak Ros.",
+"xm": "Kembar itu tinggal di Kampung Durian Runtuh bersama Opah dan Kak Ros."
+},
+{
+"k": "mye-006",
+"t": "MC",
+"d": "N",
+"en": "What is the name of Upin and Ipin's older sister?",
+"ms": "Siapakah nama kakak Upin dan Ipin?",
+"o": [
+[
+"Kak Ros",
+"Kak Ros"
+],
+[
+"Kak Limah",
+"Kak Limah"
+],
+[
+"Kak Ana",
+"Kak Ana"
+],
+[
+"Kak Mei",
+"Kak Mei"
+]
+],
+"a": 0,
+"xe": "Kak Ros looks after the twins with their grandmother, Opah.",
+"xm": "Kak Ros menjaga kembar itu bersama nenek mereka, Opah."
+},
+{
+"k": "mye-007",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian studio created Upin & Ipin?",
+"ms": "Studio Malaysia manakah yang mencipta Upin & Ipin?",
+"o": [
+[
+"Les' Copaque Production",
+"Les' Copaque Production"
+],
+[
+"Animonsta Studios",
+"Animonsta Studios"
+],
+[
+"WAU Animation",
+"WAU Animation"
+],
+[
+"Inspidea",
+"Inspidea"
+]
+],
+"a": 0,
+"xe": "Les' Copaque Production launched Upin & Ipin in 2007.",
+"xm": "Les' Copaque Production melancarkan Upin & Ipin pada 2007."
+},
+{
+"k": "mye-008",
+"t": "MC",
+"d": "N",
+"en": "Which animated hero can split into elemental forms like Lightning, Wind and Earth?",
+"ms": "Wira animasi manakah boleh berpecah kepada kuasa elemen seperti Halilintar, Taufan dan Gempa?",
+"o": [
+[
+"BoBoiBoy",
+"BoBoiBoy"
+],
+[
+"Ejen Ali",
+"Ejen Ali"
+],
+[
+"Upin",
+"Upin"
+],
+[
+"Keluang Man",
+"Keluang Man"
+]
+],
+"a": 0,
+"xe": "BoBoiBoy, by Animonsta Studios, premiered in 2011.",
+"xm": "BoBoiBoy, oleh Animonsta Studios, ditayangkan pada 2011."
+},
+{
+"k": "mye-009",
+"t": "MC",
+"d": "N",
+"en": "Ejen Ali is a secret agent working for which fictional agency?",
+"ms": "Ejen Ali ialah ejen rahsia yang bekerja untuk agensi rekaan mana?",
+"o": [
+[
+"M.A.T.A.",
+"M.A.T.A."
+],
+[
+"S.H.I.E.L.D.",
+"S.H.I.E.L.D."
+],
+[
+"MI6",
+"MI6"
+],
+[
+"T.O.P.",
+"T.O.P."
+]
+],
+"a": 0,
+"xe": "Ali uses the IRIS device as an agent of M.A.T.A. in Cyberaya.",
+"xm": "Ali menggunakan peranti IRIS sebagai ejen M.A.T.A. di Cyberaya."
+},
+{
+"k": "mye-010",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian cartoonist created 'Kampung Boy' (Budak Kampung)?",
+"ms": "Kartunis Malaysia manakah yang mencipta 'Budak Kampung'?",
+"o": [
+[
+"Lat",
+"Lat"
+],
+[
+"Ujang",
+"Ujang"
+],
+[
+"Gayour",
+"Gayour"
+],
+[
+"Rejabhad",
+"Rejabhad"
+]
+],
+"a": 0,
+"xe": "Datuk Lat (Mohammad Nor Khalid) published Kampung Boy in 1979.",
+"xm": "Datuk Lat (Mohammad Nor Khalid) menerbitkan Budak Kampung pada 1979."
+},
+{
+"k": "mye-011",
+"t": "MC",
+"d": "E",
+"en": "Which Malaysian singer is often called the 'Queen of Malaysian Pop' and is known as Dato' Sri Siti?",
+"ms": "Penyanyi Malaysia manakah sering digelar 'Ratu Pop Malaysia' dan dikenali sebagai Dato' Sri Siti?",
+"o": [
+[
+"Siti Nurhaliza",
+"Siti Nurhaliza"
+],
+[
+"Sheila Majid",
+"Sheila Majid"
+],
+[
+"Ziana Zain",
+"Ziana Zain"
+],
+[
+"Yuna",
+"Yuna"
+]
+],
+"a": 0,
+"xe": "Dato' Sri Siti Nurhaliza is one of Malaysia's most awarded singers.",
+"xm": "Dato' Sri Siti Nurhaliza ialah antara penyanyi paling banyak menerima anugerah di Malaysia."
+},
+{
+"k": "mye-012",
+"t": "MC",
+"d": "N",
+"en": "Which singer recorded the festive classic 'Balik Kampung'?",
+"ms": "Penyanyi manakah yang merakamkan lagu perayaan klasik 'Balik Kampung'?",
+"o": [
+[
+"Sudirman",
+"Sudirman"
+],
+[
+"P. Ramlee",
+"P. Ramlee"
+],
+[
+"Siti Nurhaliza",
+"Siti Nurhaliza"
+],
+[
+"Jamal Abdillah",
+"Jamal Abdillah"
+]
+],
+"a": 0,
+"xe": "Sudirman Arshad released 'Balik Kampung' in the 1980s.",
+"xm": "Sudirman Arshad mengeluarkan 'Balik Kampung' pada tahun 1980-an."
+},
+{
+"k": "mye-013",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian-born actress won the Academy Award for Best Actress in 2023?",
+"ms": "Pelakon wanita kelahiran Malaysia manakah memenangi Anugerah Akademi untuk Pelakon Wanita Terbaik pada 2023?",
+"o": [
+[
+"Michelle Yeoh",
+"Michelle Yeoh"
+],
+[
+"Lisa Surihani",
+"Lisa Surihani"
+],
+[
+"Amber Chia",
+"Amber Chia"
+],
+[
+"Fan Bingbing",
+"Fan Bingbing"
+]
+],
+"a": 0,
+"xe": "Tan Sri Michelle Yeoh won for 'Everything Everywhere All at Once'.",
+"xm": "Tan Sri Michelle Yeoh menang untuk 'Everything Everywhere All at Once'."
+},
+{
+"k": "mye-014",
+"t": "MC",
+"d": "N",
+"en": "In which Malaysian city was Michelle Yeoh born?",
+"ms": "Di bandar manakah di Malaysia Michelle Yeoh dilahirkan?",
+"o": [
+[
+"Ipoh",
+"Ipoh"
+],
+[
+"Kuala Lumpur",
+"Kuala Lumpur"
+],
+[
+"Penang",
+"Pulau Pinang"
+],
+[
+"Kuching",
+"Kuching"
+]
+],
+"a": 0,
+"xe": "Michelle Yeoh was born in Ipoh, Perak, in 1962.",
+"xm": "Michelle Yeoh dilahirkan di Ipoh, Perak, pada 1962."
+},
+{
+"k": "mye-015",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian film from 2016 tells the story of a national football team in 1980?",
+"ms": "Filem Malaysia 2016 manakah mengisahkan pasukan bola sepak kebangsaan pada 1980?",
+"o": [
+[
+"Ola Bola",
+"Ola Bola"
+],
+[
+"Mat Kilau",
+"Mat Kilau"
+],
+[
+"Polis Evo",
+"Polis Evo"
+],
+[
+"KL Gangster",
+"KL Gangster"
+]
+],
+"a": 0,
+"xe": "Ola Bola, directed by Chiu Keng Guan, was inspired by the 1980 team.",
+"xm": "Ola Bola, arahan Chiu Keng Guan, diilhamkan oleh pasukan 1980."
+},
+{
+"k": "mye-016",
+"t": "MC",
+"d": "N",
+"en": "The 2022 film 'Mat Kilau' is about a warrior who fought the British in which state?",
+"ms": "Filem 2022 'Mat Kilau' mengisahkan pahlawan yang menentang British di negeri mana?",
+"o": [
+[
+"Pahang",
+"Pahang"
+],
+[
+"Perak",
+"Perak"
+],
+[
+"Kelantan",
+"Kelantan"
+],
+[
+"Johor",
+"Johor"
+]
+],
+"a": 0,
+"xe": "Mat Kilau fought in the Pahang Uprising of the 1890s.",
+"xm": "Mat Kilau berjuang dalam Kebangkitan Pahang pada 1890-an."
+},
+{
+"k": "mye-017",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian singer-songwriter, known for 'Crush' featuring Usher, began by posting music on MySpace?",
+"ms": "Penyanyi-penulis lagu Malaysia manakah, terkenal dengan 'Crush' bersama Usher, bermula dengan memuat naik lagu di MySpace?",
+"o": [
+[
+"Yuna",
+"Yuna"
+],
+[
+"Zee Avi",
+"Zee Avi"
+],
+[
+"Ella",
+"Ella"
+],
+[
+"Elizabeth Tan",
+"Elizabeth Tan"
+]
+],
+"a": 0,
+"xe": "Yuna released 'Crush' with Usher in 2016.",
+"xm": "Yuna mengeluarkan 'Crush' bersama Usher pada 2016."
+},
+{
+"k": "mye-018",
+"t": "MC",
+"d": "N",
+"en": "Which singer is known as Malaysia's 'Queen of Rock' (Ratu Rock)?",
+"ms": "Penyanyi manakah dikenali sebagai 'Ratu Rock' Malaysia?",
+"o": [
+[
+"Ella",
+"Ella"
+],
+[
+"Ziana Zain",
+"Ziana Zain"
+],
+[
+"Fauziah Latiff",
+"Fauziah Latiff"
+],
+[
+"Siti Nurhaliza",
+"Siti Nurhaliza"
+]
+],
+"a": 0,
+"xe": "Ella rose to fame in the early 1990s.",
+"xm": "Ella mula terkenal pada awal 1990-an."
+},
+{
+"k": "mye-019",
+"t": "MC",
+"d": "H",
+"en": "Which Malaysian jazz-pop singer is known as the 'Queen of Malaysian Jazz', famous for 'Sinaran'?",
+"ms": "Penyanyi jazz-pop Malaysia manakah dikenali sebagai 'Ratu Jazz Malaysia', terkenal dengan 'Sinaran'?",
+"o": [
+[
+"Sheila Majid",
+"Sheila Majid"
+],
+[
+"Noraniza Idris",
+"Noraniza Idris"
+],
+[
+"Anita Sarawak",
+"Anita Sarawak"
+],
+[
+"Jaclyn Victor",
+"Jaclyn Victor"
+]
+],
+"a": 0,
+"xe": "Sheila Majid's 'Sinaran' (1985) remains a classic.",
+"xm": "'Sinaran' (1985) nyanyian Sheila Majid kekal sebagai lagu klasik."
+},
+{
+"k": "mye-020",
+"t": "MC",
+"d": "N",
+"en": "What kind of TV show is 'Akademi Fantasia'?",
+"ms": "Akademi Fantasia ialah rancangan realiti jenis apa?",
+"o": [
+[
+"Singing competition",
+"Pertandingan nyanyian"
+],
+[
+"Cooking show",
+"Rancangan masakan"
+],
+[
+"Dance battle",
+"Pertandingan tarian"
+],
+[
+"Quiz show",
+"Rancangan kuiz"
+]
+],
+"a": 0,
+"xe": "Akademi Fantasia, which began in 2003, is a singing reality show.",
+"xm": "Akademi Fantasia, yang bermula pada 2003, ialah rancangan realiti nyanyian."
+},
+{
+"k": "mye-021",
+"t": "MC",
+"d": "N",
+"en": "What is the name of the annual Malaysian music awards show, often abbreviated AIM?",
+"ms": "Apakah nama anugerah muzik tahunan Malaysia yang sering disingkatkan sebagai AIM?",
+"o": [
+[
+"Anugerah Industri Muzik",
+"Anugerah Industri Muzik"
+],
+[
+"Anugerah Juara Lagu",
+"Anugerah Juara Lagu"
+],
+[
+"Anugerah Bintang Popular",
+"Anugerah Bintang Popular"
+],
+[
+"Anugerah Skrin",
+"Anugerah Skrin"
+]
+],
+"a": 0,
+"xe": "Anugerah Industri Muzik began in 1994.",
+"xm": "Anugerah Industri Muzik bermula pada 1994."
+},
+{
+"k": "mye-022",
+"t": "MC",
+"d": "N",
+"en": "Which character from Upin & Ipin is known for saying 'Betul, betul, betul'?",
+"ms": "Watak Upin & Ipin manakah terkenal dengan ungkapan 'Betul, betul, betul'?",
+"o": [
+[
+"Ipin",
+"Ipin"
+],
+[
+"Upin",
+"Upin"
+],
+[
+"Ehsan",
+"Ehsan"
+],
+[
+"Fizi",
+"Fizi"
+]
+],
+"a": 0,
+"xe": "Ipin's catchphrase is 'Betul, betul, betul!'",
+"xm": "Ungkapan Ipin ialah 'Betul, betul, betul!'"
+},
+{
+"k": "mye-023",
+"t": "MC",
+"d": "H",
+"en": "Which 1956 film starring P. Ramlee is set in the Malacca Sultanate and named after its legendary warrior?",
+"ms": "Filem 1956 lakonan P. Ramlee manakah berlatarkan Kesultanan Melaka dan dinamakan sempena pahlawan lagendanya?",
+"o": [
+[
+"Hang Tuah",
+"Hang Tuah"
+],
+[
+"Musang Berjanggut",
+"Musang Berjanggut"
+],
+[
+"Pendekar Bujang Lapok",
+"Pendekar Bujang Lapok"
+],
+[
+"Nujum Pak Belalang",
+"Nujum Pak Belalang"
+]
+],
+"a": 0,
+"xe": "'Hang Tuah' (1956) starred P. Ramlee in the title role.",
+"xm": "'Hang Tuah' (1956) dibintangi P. Ramlee sebagai watak utama.",
+"s": "A"
+},
+{
+"k": "mye-024",
+"t": "MC",
+"d": "N",
+"en": "Which 2009 film was Malaysia's first full-length 3D animated feature, starring Upin & Ipin?",
+"ms": "Filem 2009 manakah filem animasi 3D cereka penuh pertama Malaysia, dibintangi Upin & Ipin?",
+"o": [
+[
+"Geng: Pengembaraan Bermula",
+"Geng: Pengembaraan Bermula"
+],
+[
+"BoBoiBoy: The Movie",
+"BoBoiBoy: The Movie"
+],
+[
+"Ejen Ali: The Movie",
+"Ejen Ali: The Movie"
+],
+[
+"Upin & Ipin: Keris Siamang Tunggal",
+"Upin & Ipin: Keris Siamang Tunggal"
+]
+],
+"a": 0,
+"xe": "Geng: Pengembaraan Bermula (2009) introduced Upin & Ipin.",
+"xm": "Geng: Pengembaraan Bermula (2009) memperkenalkan Upin & Ipin."
+},
+{
+"k": "mye-025",
+"t": "MC",
+"d": "N",
+"en": "Who is the Malaysian actor and comedian known for movies like 'Polis Evo' and 'Abang Long Fadil'?",
+"ms": "Siapakah pelakon dan pelawak Malaysia yang terkenal dengan filem 'Polis Evo' dan 'Abang Long Fadil'?",
+"o": [
+[
+"Zizan Razak",
+"Zizan Razak"
+],
+[
+"Aaron Aziz",
+"Aaron Aziz"
+],
+[
+"Shaheizy Sam",
+"Shaheizy Sam"
+],
+[
+"Remy Ishak",
+"Remy Ishak"
+]
+],
+"a": 0,
+"xe": "Zizan Razak stars in both franchises.",
+"xm": "Zizan Razak membintangi kedua-dua francais.",
+"s": "R",
+"note": "Polis Evo stars Zizan and Shaheizy Sam; both arguably correct. Review."
+},
+{
+"k": "mye-026",
+"t": "MC",
+"d": "N",
+"en": "Which children's superhero cartoon of the 1990s featured a bat-like Malaysian hero?",
+"ms": "Kartun adiwira kanak-kanak tahun 1990-an manakah menampilkan wira Malaysia seperti keluang?",
+"o": [
+[
+"Keluang Man",
+"Keluang Man"
+],
+[
+"Cicak-Man",
+"Cicak-Man"
+],
+[
+"Badang",
+"Badang"
+],
+[
+"Kluang Hitam",
+"Kluang Hitam"
+]
+],
+"a": 0,
+"xe": "Keluang Man first aired in 1998.",
+"xm": "Keluang Man mula ditayangkan pada 1998.",
+"s": "R",
+"note": "Check first air year."
+},
+{
+"k": "mye-027",
+"t": "MC",
+"d": "N",
+"en": "Which 2006 Malaysian superhero film stars Saiful Apek as a gecko-powered hero?",
+"ms": "Filem adiwira Malaysia 2006 manakah dibintangi Saiful Apek sebagai wira berkuasa cicak?",
+"o": [
+[
+"Cicak-Man",
+"Cicak-Man"
+],
+[
+"Keluang Man",
+"Keluang Man"
+],
+[
+"Badang",
+"Badang"
+],
+[
+"Gerak Khas",
+"Gerak Khas"
+]
+],
+"a": 0,
+"xe": "Cicak-Man (2006) was directed by Yusry Abdul Halim.",
+"xm": "Cicak-Man (2006) diarahkan oleh Yusry Abdul Halim."
+},
+{
+"k": "mye-028",
+"t": "TF",
+"d": "E",
+"en": "Upin and Ipin are twins.",
+"ms": "Upin dan Ipin adalah kembar.",
+"a": true,
+"xe": "They are identical twin brothers.",
+"xm": "Mereka kembar seiras."
+},
+{
+"k": "mye-029",
+"t": "TF",
+"d": "N",
+"en": "P. Ramlee died in 1973.",
+"ms": "P. Ramlee meninggal dunia pada 1973.",
+"a": true,
+"xe": "P. Ramlee died on 29 May 1973, aged 44.",
+"xm": "P. Ramlee meninggal dunia pada 29 Mei 1973, ketika berusia 44 tahun."
+},
+{
+"k": "mye-030",
+"t": "TF",
+"d": "N",
+"en": "Michelle Yeoh was the first Asian woman to win the Oscar for Best Actress.",
+"ms": "Michelle Yeoh ialah wanita Asia pertama memenangi Oscar Pelakon Wanita Terbaik.",
+"a": true,
+"xe": "She became the first Asian woman to win the award in 2023.",
+"xm": "Beliau menjadi wanita Asia pertama memenangi anugerah itu pada 2023."
+},
+{
+"k": "mye-031",
+"t": "TF",
+"d": "N",
+"en": "BoBoiBoy was created by Les' Copaque, the studio behind Upin & Ipin.",
+"ms": "BoBoiBoy dicipta oleh Les' Copaque, studio di sebalik Upin & Ipin.",
+"a": false,
+"xe": "BoBoiBoy was created by Animonsta Studios.",
+"xm": "BoBoiBoy dicipta oleh Animonsta Studios."
+},
+{
+"k": "mye-032",
+"t": "TF",
+"d": "N",
+"en": "Lat is a famous Malaysian cartoonist.",
+"ms": "Lat ialah kartunis Malaysia yang terkenal.",
+"a": true,
+"xe": "Datuk Lat is best known for Kampung Boy.",
+"xm": "Datuk Lat terkenal dengan Budak Kampung."
+},
+{
+"k": "mye-033",
+"t": "TF",
+"d": "H",
+"en": "Sudirman was named Asia's Best Performer at a competition in London in 1989.",
+"ms": "Sudirman dinobatkan sebagai Penghibur Terbaik Asia dalam pertandingan di London pada 1989.",
+"a": true,
+"xe": "He won the Asian Popular Music Awards' Best Performer title at the Royal Albert Hall in 1989.",
+"xm": "Beliau memenangi gelaran Penghibur Terbaik di Royal Albert Hall pada 1989."
+},
+{
+"k": "mye-034",
+"t": "TF",
+"d": "N",
+"en": "Ejen Ali is set in a futuristic city called Cyberaya.",
+"ms": "Ejen Ali berlatarkan bandar futuristik bernama Cyberaya.",
+"a": true,
+"xe": "Cyberaya is the high-tech city in the series.",
+"xm": "Cyberaya ialah bandar berteknologi tinggi dalam siri itu."
+},
+{
+"k": "mye-035",
+"t": "TX",
+"d": "E",
+"en": "Name the Malaysian animated twins from Kampung Durian Runtuh. (Give one name)",
+"ms": "Namakan kembar animasi Malaysia dari Kampung Durian Runtuh. (Beri satu nama)",
+"a": "Upin",
+"ae": [
+"Ipin",
+"Upin and Ipin",
+"Upin & Ipin",
+"Upin Ipin"
+],
+"am": [
+"Upin",
+"Ipin",
+"Upin dan Ipin",
+"Upin & Ipin"
+],
+"xe": "Upin and Ipin.",
+"xm": "Upin dan Ipin."
+},
+{
+"k": "mye-036",
+"t": "TX",
+"d": "N",
+"en": "What is the stage name of Malaysian legend Teuku Zakaria Teuku Nyak Puteh?",
+"ms": "Apakah nama pentas lagenda Malaysia Teuku Zakaria Teuku Nyak Puteh?",
+"a": "P. Ramlee",
+"ae": [
+"P Ramlee",
+"PRamlee"
+],
+"am": [
+"P. Ramlee",
+"P Ramlee"
+],
+"xe": "P. Ramlee's birth name was Teuku Zakaria bin Teuku Nyak Puteh.",
+"xm": "Nama sebenar P. Ramlee ialah Teuku Zakaria bin Teuku Nyak Puteh."
+},
+{
+"k": "mye-037",
+"t": "TX",
+"d": "N",
+"en": "What is the name of Upin and Ipin's grandmother, as the twins call her?",
+"ms": "Apakah panggilan Upin dan Ipin kepada nenek mereka?",
+"a": "Opah",
+"am": [
+"Opah"
+],
+"xe": "The twins call her Opah.",
+"xm": "Kembar itu memanggilnya Opah."
+},
+{
+"k": "mye-038",
+"t": "NUM",
+"d": "N",
+"en": "In which year did Upin & Ipin first air on TV?",
+"ms": "Pada tahun berapakah Upin & Ipin mula ditayangkan di TV?",
+"a": 2007,
+"xe": "Upin & Ipin premiered in 2007.",
+"xm": "Upin & Ipin mula ditayangkan pada 2007."
+},
+{
+"k": "mye-039",
+"t": "NUM",
+"d": "H",
+"en": "In which year was P. Ramlee born?",
+"ms": "Pada tahun berapakah P. Ramlee dilahirkan?",
+"a": 1929,
+"xe": "22 March 1929.",
+"xm": "22 Mac 1929."
+}
+]
+}

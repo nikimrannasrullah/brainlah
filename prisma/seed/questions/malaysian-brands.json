@@ -1,0 +1,982 @@
+{
+"category": "malaysian-brands",
+"status": "A",
+"questions": [
+{
+"k": "myb-001",
+"t": "MC",
+"d": "E",
+"en": "Proton is a Malaysian brand of what?",
+"ms": "Proton ialah jenama Malaysia bagi apa?",
+"o": [
+[
+"Cars",
+"Kereta"
+],
+[
+"Phones",
+"Telefon"
+],
+[
+"Shoes",
+"Kasut"
+],
+[
+"Snacks",
+"Snek"
+]
+],
+"a": 0,
+"xe": "Proton was Malaysia's first national car company.",
+"xm": "Proton ialah syarikat kereta nasional pertama Malaysia."
+},
+{
+"k": "myb-002",
+"t": "MC",
+"d": "N",
+"en": "What was Proton's first car model, launched in 1985?",
+"ms": "Apakah model kereta pertama Proton yang dilancarkan pada 1985?",
+"o": [
+[
+"Proton Saga",
+"Proton Saga"
+],
+[
+"Proton Wira",
+"Proton Wira"
+],
+[
+"Proton Iswara",
+"Proton Iswara"
+],
+[
+"Proton Persona",
+"Proton Persona"
+]
+],
+"a": 0,
+"xe": "The Proton Saga was launched in 1985.",
+"xm": "Proton Saga dilancarkan pada 1985."
+},
+{
+"k": "myb-003",
+"t": "MC",
+"d": "E",
+"en": "Which is Malaysia's second national car company?",
+"ms": "Apakah syarikat kereta nasional kedua Malaysia?",
+"o": [
+[
+"Perodua",
+"Perodua"
+],
+[
+"Naza",
+"Naza"
+],
+[
+"Inokom",
+"Inokom"
+],
+[
+"Bufori",
+"Bufori"
+]
+],
+"a": 0,
+"xe": "Perodua was established in 1993.",
+"xm": "Perodua ditubuhkan pada 1993."
+},
+{
+"k": "myb-004",
+"t": "MC",
+"d": "N",
+"en": "What was Perodua's first car model?",
+"ms": "Apakah model kereta pertama Perodua?",
+"o": [
+[
+"Kancil",
+"Kancil"
+],
+[
+"Myvi",
+"Myvi"
+],
+[
+"Kelisa",
+"Kelisa"
+],
+[
+"Axia",
+"Axia"
+]
+],
+"a": 0,
+"xe": "The Perodua Kancil was launched in 1994.",
+"xm": "Perodua Kancil dilancarkan pada 1994."
+},
+{
+"k": "myb-005",
+"t": "MC",
+"d": "N",
+"en": "The Perodua Kancil is named after which animal?",
+"ms": "Perodua Kancil dinamakan sempena haiwan apa?",
+"o": [
+[
+"Mouse deer",
+"Kancil"
+],
+[
+"Tiger",
+"Harimau"
+],
+[
+"Eagle",
+"Helang"
+],
+[
+"Elephant",
+"Gajah"
+]
+],
+"a": 0,
+"xe": "The kancil (mouse deer) is a clever character in Malay folk tales.",
+"xm": "Sang Kancil ialah watak bijak dalam cerita rakyat Melayu."
+},
+{
+"k": "myb-006",
+"t": "MC",
+"d": "E",
+"en": "Petronas is Malaysia's national company in which industry?",
+"ms": "Petronas ialah syarikat nasional Malaysia dalam industri apa?",
+"o": [
+[
+"Oil and gas",
+"Minyak dan gas"
+],
+[
+"Banking",
+"Perbankan"
+],
+[
+"Airlines",
+"Penerbangan"
+],
+[
+"Telecommunications",
+"Telekomunikasi"
+]
+],
+"a": 0,
+"xe": "Petroliam Nasional Berhad was founded in 1974.",
+"xm": "Petroliam Nasional Berhad ditubuhkan pada 1974."
+},
+{
+"k": "myb-007",
+"t": "MC",
+"d": "N",
+"en": "What does 'Petronas' stand for?",
+"ms": "Apakah singkatan 'Petronas'?",
+"o": [
+[
+"Petroliam Nasional",
+"Petroliam Nasional"
+],
+[
+"Petrol Nasional Syarikat",
+"Petrol Nasional Syarikat"
+],
+[
+"Perusahaan Tenaga Nasional",
+"Perusahaan Tenaga Nasional"
+],
+[
+"Petroleum Antarabangsa",
+"Petroleum Antarabangsa"
+]
+],
+"a": 0,
+"xe": "Petronas = Petroliam Nasional Berhad.",
+"xm": "Petronas = Petroliam Nasional Berhad."
+},
+{
+"k": "myb-008",
+"t": "MC",
+"d": "E",
+"en": "AirAsia is a Malaysian company in which industry?",
+"ms": "AirAsia ialah syarikat Malaysia dalam industri apa?",
+"o": [
+[
+"Low-cost airline",
+"Penerbangan tambang murah"
+],
+[
+"Car maker",
+"Pengeluar kereta"
+],
+[
+"Bank",
+"Bank"
+],
+[
+"Fast food",
+"Makanan segera"
+]
+],
+"a": 0,
+"xe": "AirAsia popularised low-cost air travel in Asia.",
+"xm": "AirAsia mempopularkan perjalanan udara tambang murah di Asia."
+},
+{
+"k": "myb-009",
+"t": "MC",
+"d": "N",
+"en": "What is AirAsia's well-known slogan?",
+"ms": "Apakah slogan AirAsia yang terkenal?",
+"o": [
+[
+"Now Everyone Can Fly",
+"Now Everyone Can Fly"
+],
+[
+"Fly the Friendly Skies",
+"Fly the Friendly Skies"
+],
+[
+"Malaysia Truly Asia",
+"Malaysia Truly Asia"
+],
+[
+"Going Places",
+"Going Places"
+]
+],
+"a": 0,
+"xe": "'Now Everyone Can Fly' captured AirAsia's low-fare mission.",
+"xm": "'Now Everyone Can Fly' menggambarkan misi tambang murah AirAsia."
+},
+{
+"k": "myb-010",
+"t": "MC",
+"d": "N",
+"en": "What is Malaysia's long-running tourism slogan?",
+"ms": "Apakah slogan pelancongan Malaysia yang telah lama digunakan?",
+"o": [
+[
+"Malaysia, Truly Asia",
+"Malaysia, Truly Asia"
+],
+[
+"Uniquely Malaysia",
+"Uniquely Malaysia"
+],
+[
+"Amazing Malaysia",
+"Amazing Malaysia"
+],
+[
+"Wonderful Malaysia",
+"Wonderful Malaysia"
+]
+],
+"a": 0,
+"xe": "'Malaysia, Truly Asia' has been used since 1999.",
+"xm": "'Malaysia, Truly Asia' digunakan sejak 1999."
+},
+{
+"k": "myb-011",
+"t": "MC",
+"d": "N",
+"en": "What is Malaysia's national airline?",
+"ms": "Apakah syarikat penerbangan nasional Malaysia?",
+"o": [
+[
+"Malaysia Airlines",
+"Malaysia Airlines"
+],
+[
+"AirAsia",
+"AirAsia"
+],
+[
+"Firefly",
+"Firefly"
+],
+[
+"Batik Air",
+"Batik Air"
+]
+],
+"a": 0,
+"xe": "Malaysia Airlines is the national flag carrier.",
+"xm": "Malaysia Airlines ialah syarikat penerbangan nasional."
+},
+{
+"k": "myb-012",
+"t": "MC",
+"d": "N",
+"en": "Which bank is Malaysia's largest by assets and known by a short name starting with 'May'?",
+"ms": "Bank manakah yang terbesar di Malaysia mengikut aset dan dikenali dengan nama pendek bermula dengan 'May'?",
+"o": [
+[
+"Maybank",
+"Maybank"
+],
+[
+"Mayfair Bank",
+"Mayfair Bank"
+],
+[
+"Mayang Bank",
+"Bank Mayang"
+],
+[
+"MayTrust",
+"MayTrust"
+]
+],
+"a": 0,
+"xe": "Malayan Banking Berhad (Maybank) was founded in 1960.",
+"xm": "Malayan Banking Berhad (Maybank) ditubuhkan pada 1960.",
+"s": "R",
+"note": "Largest-by-assets ranking can change."
+},
+{
+"k": "myb-013",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian national electricity company is known by the initials TNB?",
+"ms": "Syarikat elektrik nasional Malaysia manakah dikenali dengan singkatan TNB?",
+"o": [
+[
+"Tenaga Nasional Berhad",
+"Tenaga Nasional Berhad"
+],
+[
+"Telekom Nasional Berhad",
+"Telekom Nasional Berhad"
+],
+[
+"Tenaga Negara Bersatu",
+"Tenaga Negara Bersatu"
+],
+[
+"Teknologi Nasional Berhad",
+"Teknologi Nasional Berhad"
+]
+],
+"a": 0,
+"xe": "Tenaga Nasional Berhad supplies electricity in Peninsular Malaysia.",
+"xm": "Tenaga Nasional Berhad membekalkan elektrik di Semenanjung Malaysia."
+},
+{
+"k": "myb-014",
+"t": "MC",
+"d": "N",
+"en": "Which pewter company was founded in Kuala Lumpur in 1885?",
+"ms": "Syarikat piuter manakah diasaskan di Kuala Lumpur pada 1885?",
+"o": [
+[
+"Royal Selangor",
+"Royal Selangor"
+],
+[
+"Selangor Silver",
+"Selangor Silver"
+],
+[
+"KL Pewter",
+"KL Pewter"
+],
+[
+"Malaya Metals",
+"Malaya Metals"
+]
+],
+"a": 0,
+"xe": "Royal Selangor was founded by Yong Koon in 1885.",
+"xm": "Royal Selangor diasaskan oleh Yong Koon pada 1885."
+},
+{
+"k": "myb-015",
+"t": "MC",
+"d": "N",
+"en": "Which world-famous shoe designer was born in Penang?",
+"ms": "Pereka kasut terkenal dunia manakah yang dilahirkan di Pulau Pinang?",
+"o": [
+[
+"Jimmy Choo",
+"Jimmy Choo"
+],
+[
+"Manolo Blahnik",
+"Manolo Blahnik"
+],
+[
+"Christian Louboutin",
+"Christian Louboutin"
+],
+[
+"Salvatore Ferragamo",
+"Salvatore Ferragamo"
+]
+],
+"a": 0,
+"xe": "Datuk Jimmy Choo was born in Penang and trained in London.",
+"xm": "Datuk Jimmy Choo dilahirkan di Pulau Pinang dan berlatih di London."
+},
+{
+"k": "myb-016",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian-founded ride-hailing and delivery company is now headquartered in Singapore?",
+"ms": "Syarikat e-hailing dan penghantaran yang diasaskan oleh rakyat Malaysia manakah kini beribu pejabat di Singapura?",
+"o": [
+[
+"Grab",
+"Grab"
+],
+[
+"Gojek",
+"Gojek"
+],
+[
+"Uber",
+"Uber"
+],
+[
+"Lyft",
+"Lyft"
+]
+],
+"a": 0,
+"xe": "Grab began as MyTeksi in Malaysia in 2012.",
+"xm": "Grab bermula sebagai MyTeksi di Malaysia pada 2012."
+},
+{
+"k": "myb-017",
+"t": "MC",
+"d": "H",
+"en": "What was Grab's original name when it launched in Malaysia?",
+"ms": "Apakah nama asal Grab semasa dilancarkan di Malaysia?",
+"o": [
+[
+"MyTeksi",
+"MyTeksi"
+],
+[
+"TeksiKu",
+"TeksiKu"
+],
+[
+"KLCab",
+"KLCab"
+],
+[
+"GoTeksi",
+"GoTeksi"
+]
+],
+"a": 0,
+"xe": "It launched as MyTeksi in 2012.",
+"xm": "Ia dilancarkan sebagai MyTeksi pada 2012."
+},
+{
+"k": "myb-018",
+"t": "MC",
+"d": "N",
+"en": "Which kopitiam-style café chain, famous for its white coffee, originated in Ipoh?",
+"ms": "Rangkaian kafe gaya kopitiam manakah, terkenal dengan kopi putihnya, berasal dari Ipoh?",
+"o": [
+[
+"OldTown White Coffee",
+"OldTown White Coffee"
+],
+[
+"Secret Recipe",
+"Secret Recipe"
+],
+[
+"PappaRich",
+"PappaRich"
+],
+[
+"Marrybrown",
+"Marrybrown"
+]
+],
+"a": 0,
+"xe": "OldTown White Coffee originated in Ipoh.",
+"xm": "OldTown White Coffee berasal dari Ipoh."
+},
+{
+"k": "myb-019",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian fast-food chain, founded in Johor in 1981, sells fried chicken?",
+"ms": "Rangkaian makanan segera Malaysia manakah, diasaskan di Johor pada 1981, menjual ayam goreng?",
+"o": [
+[
+"Marrybrown",
+"Marrybrown"
+],
+[
+"KFC",
+"KFC"
+],
+[
+"Texas Chicken",
+"Texas Chicken"
+],
+[
+"Popeyes",
+"Popeyes"
+]
+],
+"a": 0,
+"xe": "Marrybrown is a homegrown Malaysian fast-food brand.",
+"xm": "Marrybrown ialah jenama makanan segera tempatan Malaysia."
+},
+{
+"k": "myb-020",
+"t": "MC",
+"d": "N",
+"en": "Which cake-and-café chain known for its cheesecakes was founded in Malaysia in 1997?",
+"ms": "Rangkaian kek dan kafe yang terkenal dengan kek kejunya manakah diasaskan di Malaysia pada 1997?",
+"o": [
+[
+"Secret Recipe",
+"Secret Recipe"
+],
+[
+"Starbucks",
+"Starbucks"
+],
+[
+"Dome",
+"Dome"
+],
+[
+"Coffee Bean",
+"Coffee Bean"
+]
+],
+"a": 0,
+"xe": "Secret Recipe opened its first outlet in Malaysia in 1997.",
+"xm": "Secret Recipe membuka cawangan pertamanya di Malaysia pada 1997."
+},
+{
+"k": "myb-021",
+"t": "MC",
+"d": "N",
+"en": "Which brand of tea grown in Cameron Highlands is one of Malaysia's best known?",
+"ms": "Jenama teh yang ditanam di Tanah Tinggi Cameron manakah antara yang paling terkenal di Malaysia?",
+"o": [
+[
+"BOH",
+"BOH"
+],
+[
+"Lipton",
+"Lipton"
+],
+[
+"Twinings",
+"Twinings"
+],
+[
+"Dilmah",
+"Dilmah"
+]
+],
+"a": 0,
+"xe": "BOH Plantations was founded in 1929 by J.A. Russell.",
+"xm": "BOH Plantations diasaskan pada 1929 oleh J.A. Russell."
+},
+{
+"k": "myb-022",
+"t": "MC",
+"d": "N",
+"en": "What does 'KLCC' stand for?",
+"ms": "Apakah singkatan 'KLCC'?",
+"o": [
+[
+"Kuala Lumpur City Centre",
+"Kuala Lumpur City Centre"
+],
+[
+"Kuala Lumpur Convention Centre",
+"Kuala Lumpur Convention Centre"
+],
+[
+"KL Central Complex",
+"KL Central Complex"
+],
+[
+"KL Commercial Centre",
+"KL Commercial Centre"
+]
+],
+"a": 0,
+"xe": "KLCC is the district around the Petronas Twin Towers.",
+"xm": "KLCC ialah kawasan di sekitar Menara Berkembar Petronas."
+},
+{
+"k": "myb-023",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian company makes the instant noodle brand 'Mamee'?",
+"ms": "Syarikat Malaysia manakah yang menghasilkan jenama mi segera 'Mamee'?",
+"o": [
+[
+"Mamee-Double Decker",
+"Mamee-Double Decker"
+],
+[
+"Nestlé",
+"Nestlé"
+],
+[
+"Nissin",
+"Nissin"
+],
+[
+"Indofood",
+"Indofood"
+]
+],
+"a": 0,
+"xe": "Mamee Monster snack noodles are a Malaysian childhood classic.",
+"xm": "Mi snek Mamee Monster ialah klasik zaman kanak-kanak di Malaysia."
+},
+{
+"k": "myb-025",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian national telecommunications company is known as TM?",
+"ms": "Syarikat telekomunikasi nasional Malaysia manakah dikenali sebagai TM?",
+"o": [
+[
+"Telekom Malaysia",
+"Telekom Malaysia"
+],
+[
+"Tenaga Malaysia",
+"Tenaga Malaysia"
+],
+[
+"TechMal",
+"TechMal"
+],
+[
+"TeleMedia",
+"TeleMedia"
+]
+],
+"a": 0,
+"xe": "Telekom Malaysia runs the Unifi broadband service.",
+"xm": "Telekom Malaysia mengendalikan perkhidmatan jalur lebar Unifi."
+},
+{
+"k": "myb-026",
+"t": "MC",
+"d": "H",
+"en": "Which company runs the Genting Highlands resort?",
+"ms": "Syarikat manakah mengendalikan peranginan Genting Highlands?",
+"o": [
+[
+"Genting Group",
+"Kumpulan Genting"
+],
+[
+"Sunway Group",
+"Kumpulan Sunway"
+],
+[
+"Berjaya Group",
+"Kumpulan Berjaya"
+],
+[
+"YTL",
+"YTL"
+]
+],
+"a": 0,
+"xe": "Genting was founded by Tan Sri Lim Goh Tong.",
+"xm": "Genting diasaskan oleh Tan Sri Lim Goh Tong."
+},
+{
+"k": "myb-027",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian group developed the theme park 'Sunway Lagoon'?",
+"ms": "Kumpulan Malaysia manakah yang membangunkan taman tema 'Sunway Lagoon'?",
+"o": [
+[
+"Sunway Group",
+"Kumpulan Sunway"
+],
+[
+"Genting Group",
+"Kumpulan Genting"
+],
+[
+"Sime Darby",
+"Sime Darby"
+],
+[
+"IOI",
+"IOI"
+]
+],
+"a": 0,
+"xe": "Sunway Lagoon is in Bandar Sunway, Selangor.",
+"xm": "Sunway Lagoon terletak di Bandar Sunway, Selangor."
+},
+{
+"k": "myb-028",
+"t": "MC",
+"d": "H",
+"en": "Which Malaysian conglomerate is one of the world's largest palm oil producers?",
+"ms": "Konglomerat Malaysia manakah ialah antara pengeluar minyak sawit terbesar dunia?",
+"o": [
+[
+"Sime Darby",
+"Sime Darby"
+],
+[
+"AirAsia",
+"AirAsia"
+],
+[
+"Maxis",
+"Maxis"
+],
+[
+"Padini",
+"Padini"
+]
+],
+"a": 0,
+"xe": "Sime Darby Plantation (now SD Guthrie) is a major palm oil producer.",
+"xm": "Sime Darby Plantation (kini SD Guthrie) ialah pengeluar minyak sawit utama.",
+"s": "R",
+"note": "Corporate names change; verify current name."
+},
+{
+"k": "myb-029",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian fashion retailer owns brands like Vincci and Seed?",
+"ms": "Peruncit fesyen Malaysia manakah memiliki jenama seperti Vincci dan Seed?",
+"o": [
+[
+"Padini",
+"Padini"
+],
+[
+"Bonia",
+"Bonia"
+],
+[
+"Zara",
+"Zara"
+],
+[
+"Uniqlo",
+"Uniqlo"
+]
+],
+"a": 0,
+"xe": "Padini Holdings owns Padini, Vincci, Seed and Brands Outlet.",
+"xm": "Padini Holdings memiliki Padini, Vincci, Seed dan Brands Outlet.",
+"s": "R",
+"note": "Brand portfolio can change."
+},
+{
+"k": "myb-030",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian leather goods and fashion brand was founded in 1974?",
+"ms": "Jenama barangan kulit dan fesyen Malaysia manakah diasaskan pada 1974?",
+"o": [
+[
+"Bonia",
+"Bonia"
+],
+[
+"Braun Buffel",
+"Braun Buffel"
+],
+[
+"Coach",
+"Coach"
+],
+[
+"Guess",
+"Guess"
+]
+],
+"a": 0,
+"xe": "Bonia is a homegrown leather goods label.",
+"xm": "Bonia ialah jenama barangan kulit tempatan.",
+"s": "R",
+"note": "Logo description and year should be checked."
+},
+{
+"k": "myb-032",
+"t": "TF",
+"d": "E",
+"en": "Proton and Perodua are Malaysian car brands.",
+"ms": "Proton dan Perodua ialah jenama kereta Malaysia.",
+"a": true,
+"xe": "Both are Malaysian national car companies.",
+"xm": "Kedua-duanya syarikat kereta nasional Malaysia."
+},
+{
+"k": "myb-033",
+"t": "TF",
+"d": "N",
+"en": "Petronas was founded in 1974.",
+"ms": "Petronas ditubuhkan pada 1974.",
+"a": true,
+"xe": "Petronas was incorporated on 17 August 1974.",
+"xm": "Petronas diperbadankan pada 17 Ogos 1974."
+},
+{
+"k": "myb-034",
+"t": "TF",
+"d": "N",
+"en": "Grab started in Indonesia.",
+"ms": "Grab bermula di Indonesia.",
+"a": false,
+"xe": "Grab started in Malaysia as MyTeksi.",
+"xm": "Grab bermula di Malaysia sebagai MyTeksi."
+},
+{
+"k": "myb-035",
+"t": "TF",
+"d": "N",
+"en": "The Proton Saga was launched before the Perodua Kancil.",
+"ms": "Proton Saga dilancarkan sebelum Perodua Kancil.",
+"a": true,
+"xe": "Saga came in 1985; Kancil in 1994.",
+"xm": "Saga dilancarkan pada 1985; Kancil pada 1994."
+},
+{
+"k": "myb-036",
+"t": "TF",
+"d": "H",
+"en": "Royal Selangor is famous for making pewter products.",
+"ms": "Royal Selangor terkenal dengan penghasilan produk piuter.",
+"a": true,
+"xe": "Royal Selangor is the world's largest pewter manufacturer.",
+"xm": "Royal Selangor ialah pengeluar piuter terbesar dunia."
+},
+{
+"k": "myb-037",
+"t": "TF",
+"d": "N",
+"en": "Jimmy Choo, the famous shoe designer, was born in Malaysia.",
+"ms": "Jimmy Choo, pereka kasut terkenal, dilahirkan di Malaysia.",
+"a": true,
+"xe": "He was born in Penang.",
+"xm": "Beliau dilahirkan di Pulau Pinang."
+},
+{
+"k": "myb-038",
+"t": "TF",
+"d": "N",
+"en": "AirAsia's headquarters are in Bangkok.",
+"ms": "Ibu pejabat AirAsia terletak di Bangkok.",
+"a": false,
+"xe": "AirAsia is headquartered in Malaysia (RedQ at KLIA, Sepang).",
+"xm": "AirAsia beribu pejabat di Malaysia (RedQ di KLIA, Sepang).",
+"s": "R",
+"note": "Headquarters could move."
+},
+{
+"k": "myb-039",
+"t": "TX",
+"d": "E",
+"en": "Name Malaysia's national oil and gas company.",
+"ms": "Namakan syarikat minyak dan gas nasional Malaysia.",
+"a": "Petronas",
+"ae": [
+"Petroliam Nasional"
+],
+"am": [
+"Petronas",
+"Petroliam Nasional"
+],
+"xe": "Petronas.",
+"xm": "Petronas."
+},
+{
+"k": "myb-040",
+"t": "TX",
+"d": "N",
+"en": "Name the Malaysian low-cost airline whose slogan was 'Now Everyone Can Fly'.",
+"ms": "Namakan syarikat penerbangan tambang murah Malaysia yang berslogan 'Now Everyone Can Fly'.",
+"a": "AirAsia",
+"ae": [
+"Air Asia"
+],
+"am": [
+"AirAsia",
+"Air Asia"
+],
+"xe": "AirAsia.",
+"xm": "AirAsia."
+},
+{
+"k": "myb-041",
+"t": "TX",
+"d": "N",
+"en": "Which national car company makes the Myvi and Axia?",
+"ms": "Syarikat kereta nasional manakah yang menghasilkan Myvi dan Axia?",
+"a": "Perodua",
+"am": [
+"Perodua"
+],
+"xe": "Both are Perodua models.",
+"xm": "Kedua-duanya model Perodua."
+},
+{
+"k": "myb-042",
+"t": "TX",
+"d": "N",
+"en": "What was the name of the first Proton car model?",
+"ms": "Apakah nama model kereta Proton yang pertama?",
+"a": "Saga",
+"ae": [
+"Proton Saga"
+],
+"am": [
+"Saga",
+"Proton Saga"
+],
+"xe": "The Proton Saga (1985).",
+"xm": "Proton Saga (1985)."
+},
+{
+"k": "myb-043",
+"t": "NUM",
+"d": "N",
+"en": "In which year was the Proton Saga launched?",
+"ms": "Pada tahun berapakah Proton Saga dilancarkan?",
+"a": 1985,
+"xe": "1985.",
+"xm": "1985."
+},
+{
+"k": "myb-044",
+"t": "NUM",
+"d": "H",
+"en": "In which year was Perodua established?",
+"ms": "Pada tahun berapakah Perodua ditubuhkan?",
+"a": 1993,
+"xe": "Perodua was founded in 1993.",
+"xm": "Perodua ditubuhkan pada 1993."
+}
+]
+}
