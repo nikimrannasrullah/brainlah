@@ -1176,6 +1176,3478 @@
 "tol": 100,
 "xe": "Mount Kinabalu is about 4,095 m tall. Answers from 4,000 to 4,200 are accepted.",
 "xm": "Gunung Kinabalu setinggi kira-kira 4,095 m. Jawapan antara 4,000 hingga 4,200 diterima."
+},
+{
+"k": "myg-053",
+"t": "MC",
+"d": "E",
+"en": "In which city are the Petronas Twin Towers?",
+"ms": "Di bandar manakah terletaknya Menara Berkembar Petronas?",
+"o": [
+[
+"Putrajaya",
+"Putrajaya"
+],
+[
+"Johor Bahru",
+"Johor Bahru"
+],
+[
+"George Town",
+"George Town"
+],
+[
+"Kuala Lumpur",
+"Kuala Lumpur"
+]
+],
+"a": 3,
+"xe": "They stand in KLCC, Kuala Lumpur.",
+"xm": "Ia terletak di KLCC, Kuala Lumpur."
+},
+{
+"k": "myg-054",
+"t": "MC",
+"d": "E",
+"en": "In which state is George Town?",
+"ms": "Di negeri manakah terletaknya George Town?",
+"o": [
+[
+"Perak",
+"Perak"
+],
+[
+"Kedah",
+"Kedah"
+],
+[
+"Penang",
+"Pulau Pinang"
+],
+[
+"Melaka",
+"Melaka"
+]
+],
+"a": 2,
+"xe": "George Town is Penang's capital.",
+"xm": "George Town ialah ibu negeri Pulau Pinang."
+},
+{
+"k": "myg-055",
+"t": "MC",
+"d": "E",
+"en": "What is the capital of Melaka?",
+"ms": "Apakah ibu negeri Melaka?",
+"o": [
+[
+"Melaka City",
+"Bandaraya Melaka"
+],
+[
+"Alor Gajah",
+"Alor Gajah"
+],
+[
+"Jasin",
+"Jasin"
+],
+[
+"Seremban",
+"Seremban"
+]
+],
+"a": 0,
+"xe": "The state capital is Melaka City.",
+"xm": "Ibu negerinya ialah Bandaraya Melaka."
+},
+{
+"k": "myg-056",
+"t": "MC",
+"d": "E",
+"en": "Which island is Malaysia's famous duty-free holiday island in Kedah?",
+"ms": "Pulau manakah pulau bebas cukai terkenal Malaysia di Kedah?",
+"o": [
+[
+"Redang",
+"Redang"
+],
+[
+"Pangkor",
+"Pangkor"
+],
+[
+"Langkawi",
+"Langkawi"
+],
+[
+"Tioman",
+"Tioman"
+]
+],
+"a": 2,
+"xe": "Langkawi is duty-free.",
+"xm": "Langkawi ialah pulau bebas cukai."
+},
+{
+"k": "myg-057",
+"t": "MC",
+"d": "E",
+"en": "Which sea lies off the east coast of Peninsular Malaysia?",
+"ms": "Laut manakah terletak di pantai timur Semenanjung Malaysia?",
+"o": [
+[
+"Andaman Sea",
+"Laut Andaman"
+],
+[
+"Java Sea",
+"Laut Jawa"
+],
+[
+"Red Sea",
+"Laut Merah"
+],
+[
+"South China Sea",
+"Laut China Selatan"
+]
+],
+"a": 3,
+"xe": "The South China Sea.",
+"xm": "Laut China Selatan."
+},
+{
+"k": "myg-058",
+"t": "MC",
+"d": "E",
+"en": "Which country is connected to Johor by the Causeway?",
+"ms": "Negara manakah dihubungkan dengan Johor melalui Tambak Johor?",
+"o": [
+[
+"Brunei",
+"Brunei"
+],
+[
+"Singapore",
+"Singapura"
+],
+[
+"Thailand",
+"Thailand"
+],
+[
+"Indonesia",
+"Indonesia"
+]
+],
+"a": 1,
+"xe": "The Causeway links Johor Bahru and Singapore.",
+"xm": "Tambak Johor menghubungkan Johor Bahru dan Singapura."
+},
+{
+"k": "myg-059",
+"t": "MC",
+"d": "E",
+"en": "Which small country is surrounded by Sarawak and the sea?",
+"ms": "Negara kecil manakah dikelilingi oleh Sarawak dan laut?",
+"o": [
+[
+"Singapore",
+"Singapura"
+],
+[
+"Timor-Leste",
+"Timor-Leste"
+],
+[
+"Philippines",
+"Filipina"
+],
+[
+"Brunei",
+"Brunei"
+]
+],
+"a": 3,
+"xe": "Brunei sits on Borneo's north coast inside Sarawak.",
+"xm": "Brunei terletak di pantai utara Borneo di dalam Sarawak."
+},
+{
+"k": "myg-060",
+"t": "MC",
+"d": "E",
+"en": "On which large island are Sabah and Sarawak?",
+"ms": "Di pulau besar manakah terletaknya Sabah dan Sarawak?",
+"o": [
+[
+"Sulawesi",
+"Sulawesi"
+],
+[
+"Borneo",
+"Borneo"
+],
+[
+"Sumatra",
+"Sumatra"
+],
+[
+"Java",
+"Jawa"
+]
+],
+"a": 1,
+"xe": "Sabah and Sarawak are on Borneo.",
+"xm": "Sabah dan Sarawak terletak di Borneo."
+},
+{
+"k": "myg-061",
+"t": "MC",
+"d": "E",
+"en": "Which state is famous for the Cameron Highlands tea plantations?",
+"ms": "Negeri manakah terkenal dengan ladang teh Cameron Highlands?",
+"o": [
+[
+"Kelantan",
+"Kelantan"
+],
+[
+"Selangor",
+"Selangor"
+],
+[
+"Pahang",
+"Pahang"
+],
+[
+"Perak",
+"Perak"
+]
+],
+"a": 2,
+"xe": "Cameron Highlands is in Pahang.",
+"xm": "Cameron Highlands terletak di Pahang."
+},
+{
+"k": "myg-062",
+"t": "MC",
+"d": "E",
+"en": "What is the capital of Penang?",
+"ms": "Apakah ibu negeri Pulau Pinang?",
+"o": [
+[
+"Ipoh",
+"Ipoh"
+],
+[
+"George Town",
+"George Town"
+],
+[
+"Butterworth",
+"Butterworth"
+],
+[
+"Bayan Lepas",
+"Bayan Lepas"
+]
+],
+"a": 1,
+"xe": "George Town.",
+"xm": "George Town."
+},
+{
+"k": "myg-063",
+"t": "MC",
+"d": "E",
+"en": "Which is the main international airport serving Kuala Lumpur?",
+"ms": "Apakah lapangan terbang antarabangsa utama bagi Kuala Lumpur?",
+"o": [
+[
+"Changi",
+"Changi"
+],
+[
+"KLIA",
+"KLIA"
+],
+[
+"Senai",
+"Senai"
+],
+[
+"Subang only",
+"Subang sahaja"
+]
+],
+"a": 1,
+"xe": "KL International Airport in Sepang.",
+"xm": "Lapangan Terbang Antarabangsa KL di Sepang."
+},
+{
+"k": "myg-064",
+"t": "MC",
+"d": "E",
+"en": "Which ocean body lies between Peninsular Malaysia and Sumatra?",
+"ms": "Perairan manakah terletak antara Semenanjung Malaysia dan Sumatera?",
+"o": [
+[
+"Gulf of Thailand",
+"Teluk Siam"
+],
+[
+"Strait of Malacca",
+"Selat Melaka"
+],
+[
+"Strait of Johor",
+"Selat Johor"
+],
+[
+"Sulu Sea",
+"Laut Sulu"
+]
+],
+"a": 1,
+"xe": "The Strait of Malacca.",
+"xm": "Selat Melaka."
+},
+{
+"k": "myg-065",
+"t": "MC",
+"d": "E",
+"en": "Which state is in the far north of Peninsular Malaysia and is the smallest state?",
+"ms": "Negeri manakah di utara Semenanjung dan merupakan negeri terkecil?",
+"o": [
+[
+"Perlis",
+"Perlis"
+],
+[
+"Kedah",
+"Kedah"
+],
+[
+"Penang",
+"Pulau Pinang"
+],
+[
+"Melaka",
+"Melaka"
+]
+],
+"a": 0,
+"xe": "Perlis.",
+"xm": "Perlis."
+},
+{
+"k": "myg-066",
+"t": "MC",
+"d": "E",
+"en": "Which of these is a Malaysian state?",
+"ms": "Manakah antara berikut ialah negeri di Malaysia?",
+"o": [
+[
+"Aceh",
+"Aceh"
+],
+[
+"Terengganu",
+"Terengganu"
+],
+[
+"Sumatra",
+"Sumatera"
+],
+[
+"Mindanao",
+"Mindanao"
+]
+],
+"a": 1,
+"xe": "Terengganu is on the east coast.",
+"xm": "Terengganu terletak di pantai timur."
+},
+{
+"k": "myg-067",
+"t": "MC",
+"d": "E",
+"en": "Which famous limestone hill temple with a giant golden statue is near Kuala Lumpur?",
+"ms": "Kuil bukit batu kapur manakah dengan patung emas gergasi berhampiran Kuala Lumpur?",
+"o": [
+[
+"Kek Lok Si",
+"Kek Lok Si"
+],
+[
+"Mulu Caves",
+"Mulu Caves"
+],
+[
+"Gua Tempurung",
+"Gua Tempurung"
+],
+[
+"Batu Caves",
+"Batu Caves"
+]
+],
+"a": 3,
+"xe": "Batu Caves in Selangor.",
+"xm": "Batu Caves di Selangor."
+},
+{
+"k": "myg-068",
+"t": "MC",
+"d": "E",
+"en": "Which state is directly south of Selangor on the west coast?",
+"ms": "Negeri manakah terletak terus di selatan Selangor di pantai barat?",
+"o": [
+[
+"Pahang",
+"Pahang"
+],
+[
+"Kedah",
+"Kedah"
+],
+[
+"Negeri Sembilan",
+"Negeri Sembilan"
+],
+[
+"Perak",
+"Perak"
+]
+],
+"a": 2,
+"xe": "Negeri Sembilan.",
+"xm": "Negeri Sembilan."
+},
+{
+"k": "myg-069",
+"t": "MC",
+"d": "E",
+"en": "Which state is directly north of Johor on the west coast?",
+"ms": "Negeri manakah di utara Johor di pantai barat?",
+"o": [
+[
+"Kedah",
+"Kedah"
+],
+[
+"Penang",
+"Pulau Pinang"
+],
+[
+"Melaka",
+"Melaka"
+],
+[
+"Perak",
+"Perak"
+]
+],
+"a": 2,
+"xe": "Melaka borders Johor.",
+"xm": "Melaka bersempadan dengan Johor."
+},
+{
+"k": "myg-070",
+"t": "MC",
+"d": "E",
+"en": "Malaysia is in which continent?",
+"ms": "Malaysia terletak di benua mana?",
+"o": [
+[
+"Asia",
+"Asia"
+],
+[
+"Africa",
+"Afrika"
+],
+[
+"Europe",
+"Eropah"
+],
+[
+"Australia",
+"Australia"
+]
+],
+"a": 0,
+"xe": "Southeast Asia.",
+"xm": "Asia Tenggara."
+},
+{
+"k": "myg-071",
+"t": "MC",
+"d": "E",
+"en": "Which state is known as the 'rice bowl' of Malaysia?",
+"ms": "Negeri manakah dikenali sebagai 'jelapang padi' Malaysia?",
+"o": [
+[
+"Sabah",
+"Sabah"
+],
+[
+"Melaka",
+"Melaka"
+],
+[
+"Kedah",
+"Kedah"
+],
+[
+"Johor",
+"Johor"
+]
+],
+"a": 2,
+"xe": "Kedah has vast paddy fields.",
+"xm": "Kedah mempunyai sawah padi yang luas."
+},
+{
+"k": "myg-072",
+"t": "MC",
+"d": "E",
+"en": "Which part of Malaysia is Mount Kinabalu in?",
+"ms": "Di bahagian manakah Malaysia terletaknya Gunung Kinabalu?",
+"o": [
+[
+"Pahang",
+"Pahang"
+],
+[
+"Perak",
+"Perak"
+],
+[
+"Sabah",
+"Sabah"
+],
+[
+"Sarawak",
+"Sarawak"
+]
+],
+"a": 2,
+"xe": "Sabah.",
+"xm": "Sabah."
+},
+{
+"k": "myg-073",
+"t": "TF",
+"d": "E",
+"en": "Malaysia is made up of Peninsular Malaysia and part of Borneo.",
+"ms": "Malaysia terdiri daripada Semenanjung Malaysia dan sebahagian Borneo.",
+"a": true,
+"xe": "Yes, East Malaysia is on Borneo.",
+"xm": "Ya, Malaysia Timur di Borneo."
+},
+{
+"k": "myg-074",
+"t": "TF",
+"d": "E",
+"en": "Kuala Lumpur is on the island of Borneo.",
+"ms": "Kuala Lumpur terletak di Pulau Borneo.",
+"a": false,
+"xe": "It is in Peninsular Malaysia.",
+"xm": "Ia terletak di Semenanjung Malaysia."
+},
+{
+"k": "myg-075",
+"t": "TF",
+"d": "E",
+"en": "Penang has both an island and a mainland part.",
+"ms": "Pulau Pinang mempunyai bahagian pulau dan tanah besar.",
+"a": true,
+"xe": "Seberang Perai is on the mainland.",
+"xm": "Seberang Perai terletak di tanah besar."
+},
+{
+"k": "myg-076",
+"t": "TF",
+"d": "E",
+"en": "Malaysia has snowy winters.",
+"ms": "Malaysia mengalami musim sejuk bersalji.",
+"a": false,
+"xe": "Malaysia is tropical and hot all year.",
+"xm": "Malaysia beriklim tropika dan panas sepanjang tahun."
+},
+{
+"k": "myg-077",
+"t": "TF",
+"d": "E",
+"en": "Sarawak is the largest state in Malaysia.",
+"ms": "Sarawak ialah negeri terbesar di Malaysia.",
+"a": true,
+"xe": "Sarawak is about 124,000 km².",
+"xm": "Sarawak kira-kira 124,000 km²."
+},
+{
+"k": "myg-078",
+"t": "TF",
+"d": "E",
+"en": "Langkawi is in Terengganu.",
+"ms": "Langkawi terletak di Terengganu.",
+"a": false,
+"xe": "Langkawi is in Kedah.",
+"xm": "Langkawi terletak di Kedah."
+},
+{
+"k": "myg-079",
+"t": "TF",
+"d": "E",
+"en": "Malaysia shares a land border with Thailand.",
+"ms": "Malaysia berkongsi sempadan darat dengan Thailand.",
+"a": true,
+"xe": "Along the northern peninsula.",
+"xm": "Di sepanjang utara semenanjung."
+},
+{
+"k": "myg-080",
+"t": "TF",
+"d": "E",
+"en": "Kota Kinabalu is in Sabah.",
+"ms": "Kota Kinabalu terletak di Sabah.",
+"a": true,
+"xe": "It is Sabah's capital.",
+"xm": "Ia ibu negeri Sabah."
+},
+{
+"k": "myg-081",
+"t": "TX",
+"d": "E",
+"en": "Which Malaysian state's capital is Shah Alam?",
+"ms": "Ibu negeri manakah ialah Shah Alam?",
+"a": "Selangor",
+"am": [
+"Selangor"
+],
+"xe": "Selangor.",
+"xm": "Selangor."
+},
+{
+"k": "myg-082",
+"t": "TX",
+"d": "E",
+"en": "Which Malaysian state's capital is Seremban?",
+"ms": "Ibu negeri bagi negeri manakah ialah Seremban?",
+"a": "Negeri Sembilan",
+"am": [
+"Negeri Sembilan"
+],
+"xe": "Negeri Sembilan.",
+"xm": "Negeri Sembilan."
+},
+{
+"k": "myg-083",
+"t": "NUM",
+"d": "E",
+"en": "How many federal territories plus states does Malaysia have in total?",
+"ms": "Berapakah jumlah negeri dan wilayah persekutuan di Malaysia?",
+"a": 16,
+"xe": "13 states + 3 federal territories.",
+"xm": "13 negeri + 3 wilayah persekutuan."
+},
+{
+"k": "myg-084",
+"t": "MC",
+"d": "N",
+"en": "What is the second-longest river in Malaysia, found in Sabah?",
+"ms": "Apakah sungai kedua terpanjang di Malaysia, yang terletak di Sabah?",
+"o": [
+[
+"Rajang",
+"Rajang"
+],
+[
+"Kinabatangan",
+"Kinabatangan"
+],
+[
+"Padas",
+"Padas"
+],
+[
+"Baram",
+"Baram"
+]
+],
+"a": 1,
+"xe": "About 560 km long.",
+"xm": "Kira-kira 560 km panjang."
+},
+{
+"k": "myg-085",
+"t": "MC",
+"d": "N",
+"en": "In which state is Tioman Island?",
+"ms": "Di negeri manakah terletaknya Pulau Tioman?",
+"o": [
+[
+"Johor",
+"Johor"
+],
+[
+"Terengganu",
+"Terengganu"
+],
+[
+"Sabah",
+"Sabah"
+],
+[
+"Pahang",
+"Pahang"
+]
+],
+"a": 3,
+"xe": "Tioman belongs to Pahang.",
+"xm": "Tioman milik Pahang."
+},
+{
+"k": "myg-086",
+"t": "MC",
+"d": "N",
+"en": "In which state are Redang and the Perhentian Islands?",
+"ms": "Di negeri manakah terletaknya Pulau Redang dan Pulau Perhentian?",
+"o": [
+[
+"Terengganu",
+"Terengganu"
+],
+[
+"Kelantan",
+"Kelantan"
+],
+[
+"Pahang",
+"Pahang"
+],
+[
+"Johor",
+"Johor"
+]
+],
+"a": 0,
+"xe": "Both are off Terengganu.",
+"xm": "Kedua-duanya di luar pantai Terengganu."
+},
+{
+"k": "myg-087",
+"t": "MC",
+"d": "N",
+"en": "In which state is Pangkor Island?",
+"ms": "Di negeri manakah terletaknya Pulau Pangkor?",
+"o": [
+[
+"Penang",
+"Pulau Pinang"
+],
+[
+"Selangor",
+"Selangor"
+],
+[
+"Kedah",
+"Kedah"
+],
+[
+"Perak",
+"Perak"
+]
+],
+"a": 3,
+"xe": "Pangkor is off Perak.",
+"xm": "Pangkor di luar pantai Perak."
+},
+{
+"k": "myg-088",
+"t": "MC",
+"d": "N",
+"en": "Sipadan, a world-famous diving island, belongs to which state?",
+"ms": "Sipadan, pulau selam terkenal dunia, milik negeri mana?",
+"o": [
+[
+"Terengganu",
+"Terengganu"
+],
+[
+"Johor",
+"Johor"
+],
+[
+"Sabah",
+"Sabah"
+],
+[
+"Sarawak",
+"Sarawak"
+]
+],
+"a": 2,
+"xe": "Off Semporna, Sabah.",
+"xm": "Di luar Semporna, Sabah."
+},
+{
+"k": "myg-089",
+"t": "MC",
+"d": "N",
+"en": "Kuala Lumpur grew at the meeting of which two rivers?",
+"ms": "Kuala Lumpur berkembang di pertemuan dua sungai yang mana?",
+"o": [
+[
+"Selangor and Langat",
+"Selangor dan Langat"
+],
+[
+"Muar and Melaka",
+"Muar dan Melaka"
+],
+[
+"Klang and Gombak",
+"Klang dan Gombak"
+],
+[
+"Pahang and Perak",
+"Pahang dan Perak"
+]
+],
+"a": 2,
+"xe": "'Kuala Lumpur' means 'muddy confluence'.",
+"xm": "'Kuala Lumpur' bermaksud 'kuala berlumpur'."
+},
+{
+"k": "myg-090",
+"t": "MC",
+"d": "N",
+"en": "Which is the largest state in Peninsular Malaysia?",
+"ms": "Negeri manakah yang terbesar di Semenanjung Malaysia?",
+"o": [
+[
+"Perak",
+"Perak"
+],
+[
+"Johor",
+"Johor"
+],
+[
+"Kelantan",
+"Kelantan"
+],
+[
+"Pahang",
+"Pahang"
+]
+],
+"a": 3,
+"xe": "Pahang is about 36,000 km².",
+"xm": "Pahang kira-kira 36,000 km²."
+},
+{
+"k": "myg-091",
+"t": "MC",
+"d": "N",
+"en": "Which state is the most populous in Malaysia?",
+"ms": "Negeri manakah paling ramai penduduk di Malaysia?",
+"o": [
+[
+"Sabah",
+"Sabah"
+],
+[
+"Kuala Lumpur",
+"Kuala Lumpur"
+],
+[
+"Selangor",
+"Selangor"
+],
+[
+"Johor",
+"Johor"
+]
+],
+"a": 2,
+"xe": "Selangor has the largest population.",
+"xm": "Selangor mempunyai penduduk paling ramai."
+},
+{
+"k": "myg-092",
+"t": "MC",
+"d": "N",
+"en": "Genting Highlands lies on the border of Pahang and which state?",
+"ms": "Genting Highlands terletak di sempadan Pahang dan negeri mana?",
+"o": [
+[
+"Selangor",
+"Selangor"
+],
+[
+"Perak",
+"Perak"
+],
+[
+"Negeri Sembilan",
+"Negeri Sembilan"
+],
+[
+"Kelantan",
+"Kelantan"
+]
+],
+"a": 0,
+"xe": "Pahang–Selangor border.",
+"xm": "Sempadan Pahang–Selangor."
+},
+{
+"k": "myg-093",
+"t": "MC",
+"d": "N",
+"en": "Which hill station in Pahang is named after a Scottish trader and is known as Bukit Fraser?",
+"ms": "Tanah tinggi manakah di Pahang dinamakan sempena seorang pedagang Scotland?",
+"o": [
+[
+"Fraser's Hill",
+"Bukit Fraser"
+],
+[
+"Bukit Tinggi",
+"Bukit Tinggi"
+],
+[
+"Cameron Highlands",
+"Cameron Highlands"
+],
+[
+"Genting Highlands",
+"Genting Highlands"
+]
+],
+"a": 0,
+"xe": "Named after Louis James Fraser.",
+"xm": "Dinamakan sempena Louis James Fraser."
+},
+{
+"k": "myg-094",
+"t": "MC",
+"d": "N",
+"en": "Which state capital was once named Jesselton?",
+"ms": "Ibu negeri manakah pernah dinamakan Jesselton?",
+"o": [
+[
+"Sandakan",
+"Sandakan"
+],
+[
+"Miri",
+"Miri"
+],
+[
+"Kota Kinabalu",
+"Kota Kinabalu"
+],
+[
+"Kuching",
+"Kuching"
+]
+],
+"a": 2,
+"xe": "Renamed Kota Kinabalu in 1968.",
+"xm": "Ditukar nama kepada Kota Kinabalu pada 1968."
+},
+{
+"k": "myg-095",
+"t": "MC",
+"d": "N",
+"en": "Which Sarawak town was home to Malaysia's first oil well in 1910?",
+"ms": "Bandar Sarawak manakah menempatkan telaga minyak pertama Malaysia pada 1910?",
+"o": [
+[
+"Kuching",
+"Kuching"
+],
+[
+"Sibu",
+"Sibu"
+],
+[
+"Bintulu",
+"Bintulu"
+],
+[
+"Miri",
+"Miri"
+]
+],
+"a": 3,
+"xe": "The Grand Old Lady on Canada Hill, Miri.",
+"xm": "'Grand Old Lady' di Bukit Kanada, Miri."
+},
+{
+"k": "myg-096",
+"t": "MC",
+"d": "N",
+"en": "Where is the Sepilok Orangutan Rehabilitation Centre?",
+"ms": "Di manakah terletaknya Pusat Pemulihan Orang Utan Sepilok?",
+"o": [
+[
+"Lenggong, Perak",
+"Lenggong, Perak"
+],
+[
+"Sandakan, Sabah",
+"Sandakan, Sabah"
+],
+[
+"Kuching, Sarawak",
+"Kuching, Sarawak"
+],
+[
+"Taman Negara, Pahang",
+"Taman Negara, Pahang"
+]
+],
+"a": 1,
+"xe": "Near Sandakan.",
+"xm": "Berhampiran Sandakan."
+},
+{
+"k": "myg-097",
+"t": "MC",
+"d": "N",
+"en": "Which state's town of Taiping is known as one of the wettest places in Peninsular Malaysia?",
+"ms": "Taiping, salah satu tempat paling basah di Semenanjung, terletak di negeri mana?",
+"o": [
+[
+"Penang",
+"Pulau Pinang"
+],
+[
+"Selangor",
+"Selangor"
+],
+[
+"Perak",
+"Perak"
+],
+[
+"Kedah",
+"Kedah"
+]
+],
+"a": 2,
+"xe": "Taiping, Perak, gets very high rainfall.",
+"xm": "Taiping, Perak, menerima hujan yang sangat tinggi."
+},
+{
+"k": "myg-098",
+"t": "MC",
+"d": "N",
+"en": "Which state's capital is Kota Bharu?",
+"ms": "Ibu negeri bagi negeri manakah ialah Kota Bharu?",
+"o": [
+[
+"Terengganu",
+"Terengganu"
+],
+[
+"Kedah",
+"Kedah"
+],
+[
+"Pahang",
+"Pahang"
+],
+[
+"Kelantan",
+"Kelantan"
+]
+],
+"a": 3,
+"xe": "Kelantan.",
+"xm": "Kelantan."
+},
+{
+"k": "myg-099",
+"t": "MC",
+"d": "N",
+"en": "Which town in Johor is the main ferry jetty to Tioman Island?",
+"ms": "Bandar manakah di Johor merupakan jeti feri utama ke Pulau Tioman?",
+"o": [
+[
+"Mersing",
+"Mersing"
+],
+[
+"Muar",
+"Muar"
+],
+[
+"Batu Pahat",
+"Batu Pahat"
+],
+[
+"Pontian",
+"Pontian"
+]
+],
+"a": 0,
+"xe": "Ferries leave from Mersing.",
+"xm": "Feri bertolak dari Mersing."
+},
+{
+"k": "myg-100",
+"t": "MC",
+"d": "N",
+"en": "Which Kedah town is the main road border crossing with Thailand on the North–South Expressway?",
+"ms": "Pekan Kedah manakah ialah pintu sempadan jalan raya utama dengan Thailand di Lebuhraya Utara–Selatan?",
+"o": [
+[
+"Padang Besar",
+"Padang Besar"
+],
+[
+"Rantau Panjang",
+"Rantau Panjang"
+],
+[
+"Pengkalan Hulu",
+"Pengkalan Hulu"
+],
+[
+"Bukit Kayu Hitam",
+"Bukit Kayu Hitam"
+]
+],
+"a": 3,
+"xe": "The expressway starts at Bukit Kayu Hitam.",
+"xm": "Lebuh raya bermula di Bukit Kayu Hitam."
+},
+{
+"k": "myg-101",
+"t": "TF",
+"d": "N",
+"en": "Tioman Island is in Johor.",
+"ms": "Pulau Tioman terletak di Johor.",
+"a": false,
+"xe": "It is in Pahang, though ferries leave from Johor.",
+"xm": "Ia di Pahang, walaupun feri bertolak dari Johor."
+},
+{
+"k": "myg-102",
+"t": "TF",
+"d": "N",
+"en": "Taman Negara stretches across Pahang, Kelantan and Terengganu.",
+"ms": "Taman Negara merangkumi Pahang, Kelantan dan Terengganu.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "myg-103",
+"t": "TF",
+"d": "N",
+"en": "Pahang is bigger than Johor.",
+"ms": "Pahang lebih besar daripada Johor.",
+"a": true,
+"xe": "Pahang is about 36,000 km²; Johor about 19,000 km².",
+"xm": "Pahang kira-kira 36,000 km²; Johor kira-kira 19,000 km²."
+},
+{
+"k": "myg-104",
+"t": "TF",
+"d": "N",
+"en": "Batu Caves is in Kuala Lumpur's Federal Territory.",
+"ms": "Batu Caves terletak di Wilayah Persekutuan Kuala Lumpur.",
+"a": false,
+"xe": "It is in Gombak, Selangor.",
+"xm": "Ia di Gombak, Selangor."
+},
+{
+"k": "myg-105",
+"t": "TX",
+"d": "N",
+"en": "Which island in Pahang is reached by ferry from Mersing?",
+"ms": "Pulau manakah di Pahang boleh dikunjungi dengan feri dari Mersing?",
+"a": "Tioman",
+"ae": [
+"Pulau Tioman",
+"Tioman Island"
+],
+"am": [
+"Tioman",
+"Pulau Tioman"
+],
+"xe": "Tioman.",
+"xm": "Tioman."
+},
+{
+"k": "myg-106",
+"t": "MC",
+"d": "H",
+"en": "What is the second-highest mountain in Malaysia?",
+"ms": "Apakah gunung kedua tertinggi di Malaysia?",
+"o": [
+[
+"Mount Mulu",
+"Gunung Mulu"
+],
+[
+"Mount Murud",
+"Gunung Murud"
+],
+[
+"Mount Trus Madi",
+"Gunung Trus Madi"
+],
+[
+"Mount Tahan",
+"Gunung Tahan"
+]
+],
+"a": 2,
+"xe": "About 2,642 m, in Sabah.",
+"xm": "Kira-kira 2,642 m, di Sabah."
+},
+{
+"k": "myg-107",
+"t": "MC",
+"d": "H",
+"en": "What is the highest mountain in Sarawak?",
+"ms": "Apakah gunung tertinggi di Sarawak?",
+"o": [
+[
+"Mount Mulu",
+"Gunung Mulu"
+],
+[
+"Mount Santubong",
+"Gunung Santubong"
+],
+[
+"Mount Kinabalu",
+"Gunung Kinabalu"
+],
+[
+"Mount Murud",
+"Gunung Murud"
+]
+],
+"a": 3,
+"xe": "About 2,423 m.",
+"xm": "Kira-kira 2,423 m."
+},
+{
+"k": "myg-108",
+"t": "MC",
+"d": "H",
+"en": "Gunung Ledang (Mount Ophir), linked to the legendary princess, is in which state?",
+"ms": "Gunung Ledang, yang dikaitkan dengan puteri lagenda, terletak di negeri mana?",
+"o": [
+[
+"Negeri Sembilan",
+"Negeri Sembilan"
+],
+[
+"Pahang",
+"Pahang"
+],
+[
+"Johor",
+"Johor"
+],
+[
+"Melaka",
+"Melaka"
+]
+],
+"a": 2,
+"xe": "On the Johor–Melaka border, mostly in Johor.",
+"xm": "Di sempadan Johor–Melaka, kebanyakannya di Johor."
+},
+{
+"k": "myg-109",
+"t": "MC",
+"d": "H",
+"en": "Gunung Jerai is the highest peak in which state?",
+"ms": "Gunung Jerai ialah puncak tertinggi di negeri mana?",
+"o": [
+[
+"Perak",
+"Perak"
+],
+[
+"Penang",
+"Pulau Pinang"
+],
+[
+"Kedah",
+"Kedah"
+],
+[
+"Perlis",
+"Perlis"
+]
+],
+"a": 2,
+"xe": "About 1,217 m.",
+"xm": "Kira-kira 1,217 m."
+},
+{
+"k": "myg-110",
+"t": "MC",
+"d": "H",
+"en": "What is the second-longest river in Peninsular Malaysia?",
+"ms": "Apakah sungai kedua terpanjang di Semenanjung Malaysia?",
+"o": [
+[
+"Perak River",
+"Sungai Perak"
+],
+[
+"Kelantan River",
+"Sungai Kelantan"
+],
+[
+"Klang River",
+"Sungai Klang"
+],
+[
+"Muar River",
+"Sungai Muar"
+]
+],
+"a": 0,
+"xe": "About 400 km.",
+"xm": "Kira-kira 400 km."
+},
+{
+"k": "myg-111",
+"t": "MC",
+"d": "H",
+"en": "Which sea lies to the northeast of Sabah?",
+"ms": "Laut manakah terletak di timur laut Sabah?",
+"o": [
+[
+"Arafura Sea",
+"Laut Arafura"
+],
+[
+"Sulu Sea",
+"Laut Sulu"
+],
+[
+"Andaman Sea",
+"Laut Andaman"
+],
+[
+"Java Sea",
+"Laut Jawa"
+]
+],
+"a": 1,
+"xe": "The Sulu Sea.",
+"xm": "Laut Sulu."
+},
+{
+"k": "myg-112",
+"t": "MC",
+"d": "H",
+"en": "Which sea lies to the southeast of Sabah, near Semporna?",
+"ms": "Laut manakah terletak di tenggara Sabah, berhampiran Semporna?",
+"o": [
+[
+"Banda Sea",
+"Laut Banda"
+],
+[
+"Celebes Sea",
+"Laut Sulawesi"
+],
+[
+"Sulu Sea",
+"Laut Sulu"
+],
+[
+"Andaman Sea",
+"Laut Andaman"
+]
+],
+"a": 1,
+"xe": "The Celebes (Sulawesi) Sea.",
+"xm": "Laut Sulawesi."
+},
+{
+"k": "myg-113",
+"t": "MC",
+"d": "H",
+"en": "Which sea surrounds Langkawi?",
+"ms": "Laut manakah mengelilingi Langkawi?",
+"o": [
+[
+"Andaman Sea",
+"Laut Andaman"
+],
+[
+"South China Sea",
+"Laut China Selatan"
+],
+[
+"Sulu Sea",
+"Laut Sulu"
+],
+[
+"Java Sea",
+"Laut Jawa"
+]
+],
+"a": 0,
+"xe": "Langkawi sits in the Andaman Sea.",
+"xm": "Langkawi terletak di Laut Andaman."
+},
+{
+"k": "myg-114",
+"t": "MC",
+"d": "H",
+"en": "What is the name of the waterway between Johor and Singapore?",
+"ms": "Apakah nama perairan antara Johor dan Singapura?",
+"o": [
+[
+"Karimata Strait",
+"Selat Karimata"
+],
+[
+"Strait of Johor",
+"Selat Tebrau (Selat Johor)"
+],
+[
+"Strait of Malacca",
+"Selat Melaka"
+],
+[
+"Singapore Strait",
+"Selat Singapura"
+]
+],
+"a": 1,
+"xe": "The Johor Strait (Selat Tebrau).",
+"xm": "Selat Tebrau."
+},
+{
+"k": "myg-115",
+"t": "MC",
+"d": "H",
+"en": "Which town in Perlis has a railway border crossing into Thailand?",
+"ms": "Pekan manakah di Perlis mempunyai lintasan sempadan kereta api ke Thailand?",
+"o": [
+[
+"Padang Besar",
+"Padang Besar"
+],
+[
+"Kangar",
+"Kangar"
+],
+[
+"Arau",
+"Arau"
+],
+[
+"Kuala Perlis",
+"Kuala Perlis"
+]
+],
+"a": 0,
+"xe": "Trains cross at Padang Besar.",
+"xm": "Kereta api melintas di Padang Besar."
+},
+{
+"k": "myg-116",
+"t": "MC",
+"d": "H",
+"en": "Which Kelantan town faces Sungai Golok in Thailand across the border?",
+"ms": "Pekan Kelantan manakah bertentangan dengan Sungai Golok, Thailand?",
+"o": [
+[
+"Tumpat",
+"Tumpat"
+],
+[
+"Machang",
+"Machang"
+],
+[
+"Rantau Panjang",
+"Rantau Panjang"
+],
+[
+"Pasir Mas",
+"Pasir Mas"
+]
+],
+"a": 2,
+"xe": "Rantau Panjang.",
+"xm": "Rantau Panjang."
+},
+{
+"k": "myg-117",
+"t": "MC",
+"d": "H",
+"en": "In which state is the Matang Mangrove Forest Reserve?",
+"ms": "Di negeri manakah terletaknya Hutan Simpan Paya Laut Matang?",
+"o": [
+[
+"Johor",
+"Johor"
+],
+[
+"Kedah",
+"Kedah"
+],
+[
+"Perak",
+"Perak"
+],
+[
+"Selangor",
+"Selangor"
+]
+],
+"a": 2,
+"xe": "Near Kuala Sepetang, Perak.",
+"xm": "Berhampiran Kuala Sepetang, Perak."
+},
+{
+"k": "myg-118",
+"t": "MC",
+"d": "H",
+"en": "Where is Malaysia's first railway line, opened in 1885?",
+"ms": "Di manakah landasan kereta api pertama Malaysia, dibuka pada 1885?",
+"o": [
+[
+"Penang to Ipoh",
+"Pulau Pinang ke Ipoh"
+],
+[
+"JB to Gemas",
+"JB ke Gemas"
+],
+[
+"Taiping to Port Weld",
+"Taiping ke Port Weld"
+],
+[
+"KL to Klang",
+"KL ke Klang"
+]
+],
+"a": 2,
+"xe": "Port Weld is now Kuala Sepetang.",
+"xm": "Port Weld kini Kuala Sepetang."
+},
+{
+"k": "myg-119",
+"t": "MC",
+"d": "H",
+"en": "Which is the oldest hill station in Malaysia, near Taiping?",
+"ms": "Apakah tanah tinggi tertua di Malaysia, berhampiran Taiping?",
+"o": [
+[
+"Penang Hill",
+"Bukit Bendera"
+],
+[
+"Bukit Larut (Maxwell Hill)",
+"Bukit Larut (Maxwell Hill)"
+],
+[
+"Fraser's Hill",
+"Bukit Fraser"
+],
+[
+"Cameron Highlands",
+"Cameron Highlands"
+]
+],
+"a": 1,
+"xe": "Bukit Larut.",
+"xm": "Bukit Larut."
+},
+{
+"k": "myg-120",
+"t": "MC",
+"d": "H",
+"en": "Cameron Highlands is named after which kind of person?",
+"ms": "Cameron Highlands dinamakan sempena siapa?",
+"o": [
+[
+"A British surveyor",
+"Juruukur British"
+],
+[
+"A sultan",
+"Seorang sultan"
+],
+[
+"A tea planter",
+"Pengusaha teh"
+],
+[
+"A sea captain",
+"Kapten kapal"
+]
+],
+"a": 0,
+"xe": "William Cameron mapped the area in 1885.",
+"xm": "William Cameron memetakan kawasan itu pada 1885."
+},
+{
+"k": "myg-121",
+"t": "MC",
+"d": "H",
+"en": "Which Pahang town is famous for Musang King durians?",
+"ms": "Pekan Pahang manakah terkenal dengan durian Musang King?",
+"o": [
+[
+"Kuantan",
+"Kuantan"
+],
+[
+"Jerantut",
+"Jerantut"
+],
+[
+"Raub",
+"Raub"
+],
+[
+"Pekan",
+"Pekan"
+]
+],
+"a": 2,
+"xe": "Raub.",
+"xm": "Raub."
+},
+{
+"k": "myg-122",
+"t": "MC",
+"d": "H",
+"en": "Which is the largest man-made lake in Peninsular Malaysia?",
+"ms": "Apakah tasik buatan manusia terbesar di Semenanjung Malaysia?",
+"o": [
+[
+"Tasik Chini",
+"Tasik Chini"
+],
+[
+"Kenyir Lake",
+"Tasik Kenyir"
+],
+[
+"Temenggor Lake",
+"Tasik Temenggor"
+],
+[
+"Tasik Bera",
+"Tasik Bera"
+]
+],
+"a": 1,
+"xe": "Kenyir is about 260 km².",
+"xm": "Kenyir kira-kira 260 km²."
+},
+{
+"k": "myg-123",
+"t": "MC",
+"d": "H",
+"en": "Which large dam on the Balui River in Sarawak is one of Asia's tallest concrete-faced rockfill dams?",
+"ms": "Empangan besar manakah di Sungai Balui, Sarawak?",
+"o": [
+[
+"Murum",
+"Murum"
+],
+[
+"Kenyir",
+"Kenyir"
+],
+[
+"Bakun",
+"Bakun"
+],
+[
+"Batang Ai",
+"Batang Ai"
+]
+],
+"a": 2,
+"xe": "Bakun Dam.",
+"xm": "Empangan Bakun."
+},
+{
+"k": "myg-124",
+"t": "MC",
+"d": "H",
+"en": "Which Sarawak national park is famous for proboscis monkeys and is the state's oldest national park?",
+"ms": "Taman negara Sarawak manakah terkenal dengan monyet belanda dan merupakan yang tertua di negeri itu?",
+"o": [
+[
+"Bako",
+"Bako"
+],
+[
+"Mulu",
+"Mulu"
+],
+[
+"Niah",
+"Niah"
+],
+[
+"Similajau",
+"Similajau"
+]
+],
+"a": 0,
+"xe": "Bako, gazetted in 1957.",
+"xm": "Bako, diwartakan pada 1957."
+},
+{
+"k": "myg-125",
+"t": "MC",
+"d": "H",
+"en": "Which Sabah cave is famous for edible swiftlet nests?",
+"ms": "Gua Sabah manakah terkenal dengan sarang burung walit?",
+"o": [
+[
+"Gomantong Caves",
+"Gua Gomantong"
+],
+[
+"Niah Caves",
+"Gua Niah"
+],
+[
+"Batu Caves",
+"Batu Caves"
+],
+[
+"Gua Tempurung",
+"Gua Tempurung"
+]
+],
+"a": 0,
+"xe": "Near the Kinabatangan.",
+"xm": "Berhampiran Kinabatangan."
+},
+{
+"k": "myg-126",
+"t": "MC",
+"d": "H",
+"en": "In which state is Gua Tempurung?",
+"ms": "Di negeri manakah terletaknya Gua Tempurung?",
+"o": [
+[
+"Perlis",
+"Perlis"
+],
+[
+"Perak",
+"Perak"
+],
+[
+"Pahang",
+"Pahang"
+],
+[
+"Kelantan",
+"Kelantan"
+]
+],
+"a": 1,
+"xe": "Near Gopeng, Perak.",
+"xm": "Berhampiran Gopeng, Perak."
+},
+{
+"k": "myg-127",
+"t": "MC",
+"d": "H",
+"en": "Which Sabah conservation area is called 'Sabah's Lost World'?",
+"ms": "Kawasan pemuliharaan Sabah manakah digelar 'Dunia yang Hilang'?",
+"o": [
+[
+"Danum Valley",
+"Lembah Danum"
+],
+[
+"Tabin",
+"Tabin"
+],
+[
+"Crocker Range",
+"Banjaran Crocker"
+],
+[
+"Maliau Basin",
+"Lembangan Maliau"
+]
+],
+"a": 3,
+"xe": "Maliau Basin.",
+"xm": "Lembangan Maliau."
+},
+{
+"k": "myg-128",
+"t": "MC",
+"d": "H",
+"en": "What is the northern tip of Borneo in Kudat called?",
+"ms": "Apakah nama hujung utara Borneo di Kudat?",
+"o": [
+[
+"Tanjung Datu",
+"Tanjung Datu"
+],
+[
+"Tanjung Aru",
+"Tanjung Aru"
+],
+[
+"Tanjung Simpang Mengayau",
+"Tanjung Simpang Mengayau"
+],
+[
+"Tanjung Piai",
+"Tanjung Piai"
+]
+],
+"a": 2,
+"xe": "The 'Tip of Borneo'.",
+"xm": "'Hujung Borneo'."
+},
+{
+"k": "myg-129",
+"t": "MC",
+"d": "H",
+"en": "Which Selangor town is famous for watching fireflies along the river?",
+"ms": "Pekan Selangor manakah terkenal untuk melihat kelip-kelip di tepi sungai?",
+"o": [
+[
+"Klang",
+"Klang"
+],
+[
+"Sepang",
+"Sepang"
+],
+[
+"Rawang",
+"Rawang"
+],
+[
+"Kuala Selangor",
+"Kuala Selangor"
+]
+],
+"a": 3,
+"xe": "Kampung Kuantan, Kuala Selangor.",
+"xm": "Kampung Kuantan, Kuala Selangor."
+},
+{
+"k": "myg-130",
+"t": "MC",
+"d": "H",
+"en": "Which Selangor town is known for its scenic paddy fields?",
+"ms": "Pekan Selangor manakah terkenal dengan sawah padi yang indah?",
+"o": [
+[
+"Kajang",
+"Kajang"
+],
+[
+"Puchong",
+"Puchong"
+],
+[
+"Sekinchan",
+"Sekinchan"
+],
+[
+"Banting",
+"Banting"
+]
+],
+"a": 2,
+"xe": "Sekinchan.",
+"xm": "Sekinchan."
+},
+{
+"k": "myg-131",
+"t": "MC",
+"d": "H",
+"en": "Which Terengganu beach was historically famous for nesting leatherback turtles?",
+"ms": "Pantai Terengganu manakah terkenal suatu ketika dahulu dengan penyu belimbing bertelur?",
+"o": [
+[
+"Marang",
+"Marang"
+],
+[
+"Rantau Abang",
+"Rantau Abang"
+],
+[
+"Cherating",
+"Cherating"
+],
+[
+"Batu Burok",
+"Batu Burok"
+]
+],
+"a": 1,
+"xe": "Rantau Abang.",
+"xm": "Rantau Abang."
+},
+{
+"k": "myg-132",
+"t": "MC",
+"d": "H",
+"en": "Which Penang hill is also called Bukit Bendera?",
+"ms": "Bukit manakah di Pulau Pinang juga dikenali sebagai Bukit Bendera?",
+"o": [
+[
+"Bukit Mertajam",
+"Bukit Mertajam"
+],
+[
+"Penang Hill",
+"Penang Hill"
+],
+[
+"Mount Erskine",
+"Mount Erskine"
+],
+[
+"Bukit Jambul",
+"Bukit Jambul"
+]
+],
+"a": 1,
+"xe": "Penang Hill.",
+"xm": "Bukit Bendera."
+},
+{
+"k": "myg-133",
+"t": "MC",
+"d": "H",
+"en": "Which famous Buddhist temple is in Air Itam, Penang?",
+"ms": "Kuil Buddha terkenal manakah terletak di Air Itam, Pulau Pinang?",
+"o": [
+[
+"Sam Poh Tong",
+"Sam Poh Tong"
+],
+[
+"Wat Chayamangkalaram",
+"Wat Chayamangkalaram"
+],
+[
+"Kek Lok Si",
+"Kek Lok Si"
+],
+[
+"Thean Hou",
+"Thean Hou"
+]
+],
+"a": 2,
+"xe": "Kek Lok Si.",
+"xm": "Kek Lok Si."
+},
+{
+"k": "myg-134",
+"t": "MC",
+"d": "H",
+"en": "In which Perak town is the leaning clock tower?",
+"ms": "Di pekan manakah di Perak terletaknya menara jam condong?",
+"o": [
+[
+"Teluk Intan",
+"Teluk Intan"
+],
+[
+"Taiping",
+"Taiping"
+],
+[
+"Kuala Kangsar",
+"Kuala Kangsar"
+],
+[
+"Lumut",
+"Lumut"
+]
+],
+"a": 0,
+"xe": "Teluk Intan.",
+"xm": "Teluk Intan."
+},
+{
+"k": "myg-135",
+"t": "MC",
+"d": "H",
+"en": "Which Perak town is the royal town?",
+"ms": "Pekan manakah merupakan bandar diraja Perak?",
+"o": [
+[
+"Lumut",
+"Lumut"
+],
+[
+"Kuala Kangsar",
+"Kuala Kangsar"
+],
+[
+"Ipoh",
+"Ipoh"
+],
+[
+"Taiping",
+"Taiping"
+]
+],
+"a": 1,
+"xe": "Kuala Kangsar.",
+"xm": "Kuala Kangsar."
+},
+{
+"k": "myg-136",
+"t": "MC",
+"d": "H",
+"en": "Which is the royal town of Pahang?",
+"ms": "Apakah bandar diraja Pahang?",
+"o": [
+[
+"Temerloh",
+"Temerloh"
+],
+[
+"Bentong",
+"Bentong"
+],
+[
+"Pekan",
+"Pekan"
+],
+[
+"Kuantan",
+"Kuantan"
+]
+],
+"a": 2,
+"xe": "Pekan.",
+"xm": "Pekan."
+},
+{
+"k": "myg-137",
+"t": "MC",
+"d": "H",
+"en": "Which is the royal town of Selangor?",
+"ms": "Apakah bandar diraja Selangor?",
+"o": [
+[
+"Shah Alam",
+"Shah Alam"
+],
+[
+"Kajang",
+"Kajang"
+],
+[
+"Petaling Jaya",
+"Petaling Jaya"
+],
+[
+"Klang",
+"Klang"
+]
+],
+"a": 3,
+"xe": "Klang.",
+"xm": "Klang."
+},
+{
+"k": "myg-138",
+"t": "TF",
+"d": "H",
+"en": "Gunung Tahan is in Pahang.",
+"ms": "Gunung Tahan terletak di Pahang.",
+"a": true,
+"xe": "Inside Taman Negara.",
+"xm": "Di dalam Taman Negara."
+},
+{
+"k": "myg-139",
+"t": "TF",
+"d": "H",
+"en": "The Kinabatangan River is in Sarawak.",
+"ms": "Sungai Kinabatangan terletak di Sarawak.",
+"a": false,
+"xe": "It is in Sabah.",
+"xm": "Ia di Sabah."
+},
+{
+"k": "myg-140",
+"t": "TF",
+"d": "H",
+"en": "Labuan became a federal territory in 1984.",
+"ms": "Labuan menjadi wilayah persekutuan pada 1984.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "myg-141",
+"t": "TF",
+"d": "H",
+"en": "Putrajaya became a federal territory in 2001.",
+"ms": "Putrajaya menjadi wilayah persekutuan pada 2001.",
+"a": true,
+"xe": "1 February 2001.",
+"xm": "1 Februari 2001."
+},
+{
+"k": "myg-142",
+"t": "TF",
+"d": "H",
+"en": "Langkawi is a UNESCO Global Geopark.",
+"ms": "Langkawi ialah Geopark Global UNESCO.",
+"a": true,
+"xe": "Since 2007.",
+"xm": "Sejak 2007."
+},
+{
+"k": "myg-143",
+"t": "TF",
+"d": "H",
+"en": "Port Klang is Malaysia's busiest port.",
+"ms": "Pelabuhan Klang ialah pelabuhan paling sibuk di Malaysia.",
+"a": true,
+"xe": "By container traffic.",
+"xm": "Mengikut trafik kontena."
+},
+{
+"k": "myg-144",
+"t": "TF",
+"d": "H",
+"en": "The Second Penang Bridge is longer than the first Penang Bridge.",
+"ms": "Jambatan Pulau Pinang Kedua lebih panjang daripada yang pertama.",
+"a": true,
+"xe": "About 24 km versus 13.5 km.",
+"xm": "Kira-kira 24 km berbanding 13.5 km."
+},
+{
+"k": "myg-145",
+"t": "TX",
+"d": "H",
+"en": "Which state is known as 'Darul Aman'?",
+"ms": "Negeri manakah dikenali sebagai 'Darul Aman'?",
+"a": "Kedah",
+"am": [
+"Kedah"
+],
+"xe": "Kedah Darul Aman.",
+"xm": "Kedah Darul Aman."
+},
+{
+"k": "myg-146",
+"t": "TX",
+"d": "H",
+"en": "Which state is known as 'Darul Iman'?",
+"ms": "Negeri manakah dikenali sebagai 'Darul Iman'?",
+"a": "Terengganu",
+"am": [
+"Terengganu"
+],
+"xe": "Terengganu Darul Iman.",
+"xm": "Terengganu Darul Iman."
+},
+{
+"k": "myg-147",
+"t": "TX",
+"d": "H",
+"en": "Which state is known as 'Darul Naim'?",
+"ms": "Negeri manakah dikenali sebagai 'Darul Naim'?",
+"a": "Kelantan",
+"am": [
+"Kelantan"
+],
+"xe": "Kelantan Darul Naim.",
+"xm": "Kelantan Darul Naim."
+},
+{
+"k": "myg-148",
+"t": "NUM",
+"d": "H",
+"en": "In what year did Kuala Lumpur become a federal territory?",
+"ms": "Pada tahun berapakah Kuala Lumpur menjadi wilayah persekutuan?",
+"a": 1974,
+"xe": "1 February 1974.",
+"xm": "1 Februari 1974."
+},
+{
+"k": "myg-149",
+"t": "NUM",
+"d": "H",
+"en": "How many states are in Peninsular Malaysia?",
+"ms": "Berapakah negeri di Semenanjung Malaysia?",
+"a": 11,
+"xe": "11 states.",
+"xm": "11 negeri."
+},
+{
+"k": "myg-150",
+"t": "MC",
+"d": "X",
+"en": "What was Malaysia's first Ramsar wetland site, listed in 1994?",
+"ms": "Apakah tapak tanah lembap Ramsar pertama Malaysia, disenaraikan pada 1994?",
+"o": [
+[
+"Kuching Wetlands",
+"Tanah Lembap Kuching"
+],
+[
+"Kinabatangan",
+"Kinabatangan"
+],
+[
+"Tasik Bera",
+"Tasik Bera"
+],
+[
+"Tanjung Piai",
+"Tanjung Piai"
+]
+],
+"a": 2,
+"xe": "Tasik Bera in Pahang.",
+"xm": "Tasik Bera di Pahang."
+},
+{
+"k": "myg-151",
+"t": "MC",
+"d": "X",
+"en": "Which Pahang lake is the second-largest natural freshwater lake in Malaysia, known for lotus flowers?",
+"ms": "Tasik Pahang manakah tasik semula jadi kedua terbesar di Malaysia, terkenal dengan bunga teratai?",
+"o": [
+[
+"Tasik Chini",
+"Tasik Chini"
+],
+[
+"Tasik Bera",
+"Tasik Bera"
+],
+[
+"Tasik Kenyir",
+"Tasik Kenyir"
+],
+[
+"Tasik Temenggor",
+"Tasik Temenggor"
+]
+],
+"a": 0,
+"xe": "Tasik Chini.",
+"xm": "Tasik Chini."
+},
+{
+"k": "myg-152",
+"t": "MC",
+"d": "X",
+"en": "Which large lake in northern Perak lies within the Belum-Temengor forest?",
+"ms": "Tasik besar manakah di utara Perak terletak dalam hutan Belum-Temengor?",
+"o": [
+[
+"Kenyir Lake",
+"Tasik Kenyir"
+],
+[
+"Tasik Chini",
+"Tasik Chini"
+],
+[
+"Tasik Bera",
+"Tasik Bera"
+],
+[
+"Temenggor Lake",
+"Tasik Temenggor"
+]
+],
+"a": 3,
+"xe": "Tasik Temenggor.",
+"xm": "Tasik Temenggor."
+},
+{
+"k": "myg-153",
+"t": "MC",
+"d": "X",
+"en": "Which peak on Mount Kinabalu is its summit?",
+"ms": "Puncak manakah di Gunung Kinabalu merupakan puncak tertingginya?",
+"o": [
+[
+"South Peak",
+"Puncak Selatan"
+],
+[
+"Donkey Ears",
+"Telinga Keldai"
+],
+[
+"Low's Peak",
+"Puncak Low"
+],
+[
+"St John's Peak",
+"Puncak St John"
+]
+],
+"a": 2,
+"xe": "Named after Hugh Low.",
+"xm": "Dinamakan sempena Hugh Low."
+},
+{
+"k": "myg-154",
+"t": "MC",
+"d": "X",
+"en": "In which year did an earthquake strike Mount Kinabalu, killing 18 climbers?",
+"ms": "Pada tahun berapakah gempa bumi melanda Gunung Kinabalu, mengorbankan 18 pendaki?",
+"o": [
+[
+"2004",
+"2004"
+],
+[
+"2018",
+"2018"
+],
+[
+"2015",
+"2015"
+],
+[
+"2010",
+"2010"
+]
+],
+"a": 2,
+"xe": "5 June 2015, magnitude 6.0.",
+"xm": "5 Jun 2015, magnitud 6.0."
+},
+{
+"k": "myg-155",
+"t": "MC",
+"d": "X",
+"en": "What is the highest peak in Langkawi?",
+"ms": "Apakah puncak tertinggi di Langkawi?",
+"o": [
+[
+"Gunung Mat Cincang",
+"Gunung Mat Cincang"
+],
+[
+"Gunung Machinchang",
+"Gunung Machinchang"
+],
+[
+"Bukit Sawak",
+"Bukit Sawak"
+],
+[
+"Gunung Raya",
+"Gunung Raya"
+]
+],
+"a": 3,
+"xe": "Gunung Raya, about 880 m.",
+"xm": "Gunung Raya, kira-kira 880 m."
+},
+{
+"k": "myg-156",
+"t": "MC",
+"d": "X",
+"en": "Which is the second-highest mountain in Peninsular Malaysia?",
+"ms": "Apakah gunung kedua tertinggi di Semenanjung Malaysia?",
+"o": [
+[
+"Gunung Tahan",
+"Gunung Tahan"
+],
+[
+"Gunung Korbu",
+"Gunung Korbu"
+],
+[
+"Gunung Ledang",
+"Gunung Ledang"
+],
+[
+"Gunung Jerai",
+"Gunung Jerai"
+]
+],
+"a": 1,
+"xe": "Gunung Korbu in Perak, about 2,183 m.",
+"xm": "Gunung Korbu di Perak, kira-kira 2,183 m."
+},
+{
+"k": "myg-157",
+"t": "MC",
+"d": "X",
+"en": "Which giant cave passage in Mulu is one of the largest cave passages in the world?",
+"ms": "Laluan gua gergasi manakah di Mulu antara yang terbesar di dunia?",
+"o": [
+[
+"Clearwater Cave",
+"Gua Air Jernih"
+],
+[
+"Wind Cave",
+"Gua Angin"
+],
+[
+"Lang's Cave",
+"Gua Lang"
+],
+[
+"Deer Cave",
+"Gua Rusa"
+]
+],
+"a": 3,
+"xe": "Deer Cave.",
+"xm": "Gua Rusa."
+},
+{
+"k": "myg-158",
+"t": "MC",
+"d": "X",
+"en": "Which Mulu cave system is one of the longest in Asia?",
+"ms": "Sistem gua Mulu manakah antara yang terpanjang di Asia?",
+"o": [
+[
+"Clearwater Cave",
+"Gua Air Jernih"
+],
+[
+"Deer Cave",
+"Gua Rusa"
+],
+[
+"Lang's Cave",
+"Gua Lang"
+],
+[
+"Wind Cave",
+"Gua Angin"
+]
+],
+"a": 0,
+"xe": "Clearwater Cave runs well over 200 km.",
+"xm": "Gua Air Jernih melebihi 200 km."
+},
+{
+"k": "myg-159",
+"t": "MC",
+"d": "X",
+"en": "What are the sharp limestone spikes on Gunung Api in Mulu called?",
+"ms": "Apakah nama puncak batu kapur tajam di Gunung Api, Mulu?",
+"o": [
+[
+"The Teeth",
+"Gigi"
+],
+[
+"The Pinnacles",
+"Pinnacles"
+],
+[
+"The Needles",
+"Jarum"
+],
+[
+"The Spires",
+"Menara"
+]
+],
+"a": 1,
+"xe": "The Mulu Pinnacles.",
+"xm": "Pinnacles Mulu."
+},
+{
+"k": "myg-160",
+"t": "MC",
+"d": "X",
+"en": "Which Sarawak highland is famous for its fragrant hill rice?",
+"ms": "Tanah tinggi Sarawak manakah terkenal dengan beras bukitnya yang wangi?",
+"o": [
+[
+"Ba'kelalan only",
+"Ba'kelalan sahaja"
+],
+[
+"Long Lama",
+"Long Lama"
+],
+[
+"Bario",
+"Bario"
+],
+[
+"Kundasang",
+"Kundasang"
+]
+],
+"a": 2,
+"xe": "Bario rice from the Kelabit Highlands.",
+"xm": "Beras Bario dari Tanah Tinggi Kelabit."
+},
+{
+"k": "myg-161",
+"t": "MC",
+"d": "X",
+"en": "Which Sabah town on Kinabalu's slopes is known for vegetables and a war memorial?",
+"ms": "Pekan Sabah manakah di cerun Kinabalu terkenal dengan sayur-sayuran dan tugu peringatan perang?",
+"o": [
+[
+"Kundasang",
+"Kundasang"
+],
+[
+"Ranau town",
+"Pekan Ranau"
+],
+[
+"Tambunan",
+"Tambunan"
+],
+[
+"Keningau",
+"Keningau"
+]
+],
+"a": 0,
+"xe": "Kundasang.",
+"xm": "Kundasang."
+},
+{
+"k": "myg-162",
+"t": "MC",
+"d": "X",
+"en": "Sandakan was the capital of which territory before 1946?",
+"ms": "Sandakan ialah ibu kota wilayah manakah sebelum 1946?",
+"o": [
+[
+"Labuan",
+"Labuan"
+],
+[
+"Brunei",
+"Brunei"
+],
+[
+"British North Borneo",
+"Borneo Utara British"
+],
+[
+"Sarawak",
+"Sarawak"
+]
+],
+"a": 2,
+"xe": "Capital of British North Borneo until WWII.",
+"xm": "Ibu kota Borneo Utara British sehingga Perang Dunia Kedua."
+},
+{
+"k": "myg-163",
+"t": "MC",
+"d": "X",
+"en": "Which river flows through Kuching?",
+"ms": "Sungai manakah mengalir melalui Kuching?",
+"o": [
+[
+"Sarawak River",
+"Sungai Sarawak"
+],
+[
+"Rajang River",
+"Sungai Rajang"
+],
+[
+"Baram River",
+"Sungai Baram"
+],
+[
+"Lupar River",
+"Sungai Batang Lupar"
+]
+],
+"a": 0,
+"xe": "The Sarawak River.",
+"xm": "Sungai Sarawak."
+},
+{
+"k": "myg-164",
+"t": "MC",
+"d": "X",
+"en": "Which Sarawak river is famous for its tidal bore, the 'benak'?",
+"ms": "Sungai Sarawak manakah terkenal dengan ombak pasang 'benak'?",
+"o": [
+[
+"Limbang",
+"Limbang"
+],
+[
+"Batang Lupar",
+"Batang Lupar"
+],
+[
+"Sarawak River",
+"Sungai Sarawak"
+],
+[
+"Baram",
+"Baram"
+]
+],
+"a": 1,
+"xe": "The benak at Sri Aman.",
+"xm": "Benak di Sri Aman."
+},
+{
+"k": "myg-165",
+"t": "MC",
+"d": "X",
+"en": "Which town sits on the Rajang River and is called the 'Swan City'?",
+"ms": "Bandar manakah terletak di Sungai Rajang dan digelar 'Bandar Angsa'?",
+"o": [
+[
+"Bintulu",
+"Bintulu"
+],
+[
+"Sibu",
+"Sibu"
+],
+[
+"Kapit",
+"Kapit"
+],
+[
+"Miri",
+"Miri"
+]
+],
+"a": 1,
+"xe": "Sibu.",
+"xm": "Sibu."
+},
+{
+"k": "myg-166",
+"t": "MC",
+"d": "X",
+"en": "Which Sarawak town is the hub for liquefied natural gas (LNG)?",
+"ms": "Bandar Sarawak manakah menjadi hab gas asli cecair (LNG)?",
+"o": [
+[
+"Sri Aman",
+"Sri Aman"
+],
+[
+"Mukah",
+"Mukah"
+],
+[
+"Bintulu",
+"Bintulu"
+],
+[
+"Kuching",
+"Kuching"
+]
+],
+"a": 2,
+"xe": "Bintulu hosts the Malaysia LNG complex.",
+"xm": "Bintulu menempatkan kompleks Malaysia LNG."
+},
+{
+"k": "myg-167",
+"t": "MC",
+"d": "X",
+"en": "Taiping Lake Gardens, opened in 1880, are known as Malaysia's oldest what?",
+"ms": "Taman Tasik Taiping, dibuka pada 1880, dikenali sebagai apa yang tertua di Malaysia?",
+"o": [
+[
+"Public garden",
+"Taman awam"
+],
+[
+"Zoo",
+"Zoo"
+],
+[
+"Golf course",
+"Padang golf"
+],
+[
+"Botanical lab",
+"Makmal botani"
+]
+],
+"a": 0,
+"xe": "The country's first public garden.",
+"xm": "Taman awam pertama negara."
+},
+{
+"k": "myg-168",
+"t": "MC",
+"d": "X",
+"en": "Which Johor point is a Ramsar site and the southernmost point of mainland Asia?",
+"ms": "Tempat manakah di Johor ialah tapak Ramsar dan titik paling selatan tanah besar Asia?",
+"o": [
+[
+"Tanjung Pengelih",
+"Tanjung Pengelih"
+],
+[
+"Tanjung Piai",
+"Tanjung Piai"
+],
+[
+"Kukup only",
+"Kukup sahaja"
+],
+[
+"Desaru",
+"Desaru"
+]
+],
+"a": 1,
+"xe": "Tanjung Piai.",
+"xm": "Tanjung Piai."
+},
+{
+"k": "myg-169",
+"t": "MC",
+"d": "X",
+"en": "About how long is the North–South Expressway from Bukit Kayu Hitam to Johor Bahru?",
+"ms": "Berapakah anggaran panjang Lebuhraya Utara–Selatan dari Bukit Kayu Hitam ke Johor Bahru?",
+"o": [
+[
+"About 500 km",
+"Kira-kira 500 km"
+],
+[
+"About 770 km",
+"Kira-kira 770 km"
+],
+[
+"About 300 km",
+"Kira-kira 300 km"
+],
+[
+"About 1,500 km",
+"Kira-kira 1,500 km"
+]
+],
+"a": 1,
+"xe": "Roughly 772 km.",
+"xm": "Kira-kira 772 km."
+},
+{
+"k": "myg-170",
+"t": "MC",
+"d": "X",
+"en": "Which sea area off Sabah has the 'Turtle Islands' park?",
+"ms": "Kawasan laut manakah di luar Sabah menempatkan taman 'Pulau Penyu'?",
+"o": [
+[
+"Off Kudat west coast",
+"Di luar pantai barat Kudat"
+],
+[
+"Sulu Sea off Sandakan",
+"Laut Sulu di luar Sandakan"
+],
+[
+"Off Kota Kinabalu",
+"Di luar Kota Kinabalu"
+],
+[
+"Off Labuan",
+"Di luar Labuan"
+]
+],
+"a": 1,
+"xe": "Turtle Islands Park lies north of Sandakan.",
+"xm": "Taman Pulau Penyu terletak di utara Sandakan."
+},
+{
+"k": "myg-171",
+"t": "MC",
+"d": "X",
+"en": "The Crystal Mosque is on which island in Kuala Terengganu?",
+"ms": "Masjid Kristal terletak di pulau manakah di Kuala Terengganu?",
+"o": [
+[
+"Duyong Island",
+"Pulau Duyong"
+],
+[
+"Kapas Island",
+"Pulau Kapas"
+],
+[
+"Redang Island",
+"Pulau Redang"
+],
+[
+"Wan Man Island",
+"Pulau Wan Man"
+]
+],
+"a": 3,
+"xe": "Taman Tamadun Islam, Pulau Wan Man.",
+"xm": "Taman Tamadun Islam, Pulau Wan Man."
+},
+{
+"k": "myg-172",
+"t": "MC",
+"d": "X",
+"en": "Which national park straddles Johor and Pahang?",
+"ms": "Taman negara manakah merentasi Johor dan Pahang?",
+"o": [
+[
+"Kinabalu",
+"Kinabalu"
+],
+[
+"Penang National Park",
+"Taman Negara Pulau Pinang"
+],
+[
+"Endau-Rompin",
+"Endau-Rompin"
+],
+[
+"Taman Negara",
+"Taman Negara"
+]
+],
+"a": 2,
+"xe": "Endau-Rompin National Park.",
+"xm": "Taman Negara Endau-Rompin."
+},
+{
+"k": "myg-173",
+"t": "MC",
+"d": "X",
+"en": "Which state is home to the Royal Belum State Park?",
+"ms": "Negeri manakah menempatkan Taman Negeri Diraja Belum?",
+"o": [
+[
+"Kelantan",
+"Kelantan"
+],
+[
+"Kedah",
+"Kedah"
+],
+[
+"Pahang",
+"Pahang"
+],
+[
+"Perak",
+"Perak"
+]
+],
+"a": 3,
+"xe": "Northern Perak.",
+"xm": "Utara Perak."
+},
+{
+"k": "myg-174",
+"t": "MC",
+"d": "X",
+"en": "Which Sabah forest area is a famous research site with ancient lowland rainforest?",
+"ms": "Kawasan hutan Sabah manakah tapak penyelidikan terkenal dengan hutan hujan tanah rendah purba?",
+"o": [
+[
+"Crocker Range",
+"Banjaran Crocker"
+],
+[
+"Tawau Hills",
+"Bukit Tawau"
+],
+[
+"Danum Valley",
+"Lembah Danum"
+],
+[
+"Kinabalu Park",
+"Taman Kinabalu"
+]
+],
+"a": 2,
+"xe": "Danum Valley.",
+"xm": "Lembah Danum."
+},
+{
+"k": "myg-175",
+"t": "MC",
+"d": "X",
+"en": "What does the name 'Kuala Lumpur' literally mean?",
+"ms": "Apakah maksud harfiah nama 'Kuala Lumpur'?",
+"o": [
+[
+"Big city",
+"Bandar besar"
+],
+[
+"River mouth town",
+"Pekan muara"
+],
+[
+"Hilly land",
+"Tanah berbukit"
+],
+[
+"Muddy confluence",
+"Kuala berlumpur"
+]
+],
+"a": 3,
+"xe": "Kuala = confluence, lumpur = mud.",
+"xm": "Kuala = pertemuan sungai, lumpur = lumpur."
+},
+{
+"k": "myg-176",
+"t": "MC",
+"d": "X",
+"en": "Penang Island is named after which plant?",
+"ms": "Pulau Pinang dinamakan sempena tumbuhan apa?",
+"o": [
+[
+"Coconut",
+"Kelapa"
+],
+[
+"Banana",
+"Pisang"
+],
+[
+"Nutmeg",
+"Pala"
+],
+[
+"Areca palm (pinang)",
+"Pokok pinang"
+]
+],
+"a": 3,
+"xe": "The areca nut palm.",
+"xm": "Pokok pinang."
+},
+{
+"k": "myg-177",
+"t": "MC",
+"d": "X",
+"en": "According to legend, Melaka was named after what?",
+"ms": "Menurut lagenda, Melaka dinamakan sempena apa?",
+"o": [
+[
+"A king",
+"Seorang raja"
+],
+[
+"A mountain",
+"Gunung"
+],
+[
+"A tree",
+"Sebatang pokok"
+],
+[
+"A river",
+"Sungai"
+]
+],
+"a": 2,
+"xe": "Parameswara rested under a Melaka tree.",
+"xm": "Parameswara berehat di bawah pokok Melaka."
+},
+{
+"k": "myg-178",
+"t": "MC",
+"d": "X",
+"en": "Which mountain range forms much of the spine of Peninsular Malaysia?",
+"ms": "Banjaran gunung manakah membentuk tulang belakang Semenanjung Malaysia?",
+"o": [
+[
+"Titiwangsa Range",
+"Banjaran Titiwangsa"
+],
+[
+"Crocker Range",
+"Banjaran Crocker"
+],
+[
+"Bintang Range",
+"Banjaran Bintang"
+],
+[
+"Iran Mountains",
+"Banjaran Iran"
+]
+],
+"a": 0,
+"xe": "The Titiwangsa (Main) Range.",
+"xm": "Banjaran Titiwangsa (Banjaran Besar)."
+},
+{
+"k": "myg-179",
+"t": "MC",
+"d": "X",
+"en": "Which mountain range runs along western Sabah and contains Mount Kinabalu?",
+"ms": "Banjaran gunung manakah di barat Sabah dan merangkumi Gunung Kinabalu?",
+"o": [
+[
+"Titiwangsa Range",
+"Banjaran Titiwangsa"
+],
+[
+"Iran Mountains",
+"Banjaran Iran"
+],
+[
+"Hose Mountains",
+"Banjaran Hose"
+],
+[
+"Crocker Range",
+"Banjaran Crocker"
+]
+],
+"a": 3,
+"xe": "The Crocker Range.",
+"xm": "Banjaran Crocker."
+},
+{
+"k": "myg-180",
+"t": "MC",
+"d": "X",
+"en": "Which monsoon brings heavy rain to Malaysia's east coast from about November to March?",
+"ms": "Monsun manakah membawa hujan lebat ke pantai timur dari kira-kira November hingga Mac?",
+"o": [
+[
+"Inter-monsoon",
+"Peralihan monsun"
+],
+[
+"Westerly monsoon",
+"Monsun Barat"
+],
+[
+"Northeast monsoon",
+"Monsun Timur Laut"
+],
+[
+"Southwest monsoon",
+"Monsun Barat Daya"
+]
+],
+"a": 2,
+"xe": "The Northeast Monsoon.",
+"xm": "Monsun Timur Laut."
+},
+{
+"k": "myg-181",
+"t": "TF",
+"d": "X",
+"en": "Brunei is split into two separate parts by Sarawak's Limbang district.",
+"ms": "Brunei dibahagi kepada dua bahagian oleh daerah Limbang, Sarawak.",
+"a": true,
+"xe": "Temburong is cut off from the rest of Brunei.",
+"xm": "Temburong terpisah daripada bahagian lain Brunei."
+},
+{
+"k": "myg-182",
+"t": "TF",
+"d": "X",
+"en": "The Niah Caves were added to the UNESCO World Heritage list in 2024.",
+"ms": "Gua Niah dimasukkan ke senarai Warisan Dunia UNESCO pada 2024.",
+"a": true,
+"xe": "Inscribed in July 2024.",
+"xm": "Disenaraikan pada Julai 2024."
+},
+{
+"k": "myg-183",
+"t": "TF",
+"d": "X",
+"en": "Kinabalu Park was Malaysia's first UNESCO World Heritage Site, listed in 2000 with Mulu.",
+"ms": "Taman Kinabalu ialah Tapak Warisan Dunia UNESCO pertama Malaysia, disenaraikan pada 2000 bersama Mulu.",
+"a": true,
+"xe": "Both were listed in 2000.",
+"xm": "Kedua-duanya disenaraikan pada 2000."
+},
+{
+"k": "myg-184",
+"t": "TF",
+"d": "X",
+"en": "The Johor–Singapore Causeway opened in the 1920s.",
+"ms": "Tambak Johor–Singapura dibuka pada 1920-an.",
+"a": true,
+"xe": "It opened in 1924.",
+"xm": "Ia dibuka pada 1924."
+},
+{
+"k": "myg-185",
+"t": "TF",
+"d": "X",
+"en": "Lake Kenyir was created by damming the Terengganu River.",
+"ms": "Tasik Kenyir terbentuk daripada empangan Sungai Terengganu.",
+"a": true,
+"xe": "The Sultan Mahmud dam (1985).",
+"xm": "Empangan Sultan Mahmud (1985)."
+},
+{
+"k": "myg-186",
+"t": "TX",
+"d": "X",
+"en": "Which Sabah river, Malaysia's second-longest, is famous for wildlife cruises?",
+"ms": "Sungai Sabah manakah, kedua terpanjang di Malaysia, terkenal dengan pelayaran hidupan liar?",
+"a": "Kinabatangan",
+"ae": [
+"Kinabatangan River"
+],
+"am": [
+"Kinabatangan",
+"Sungai Kinabatangan"
+],
+"xe": "The Kinabatangan.",
+"xm": "Sungai Kinabatangan."
+},
+{
+"k": "myg-187",
+"t": "TX",
+"d": "X",
+"en": "What is the second-largest city in Sabah, on the east coast?",
+"ms": "Apakah bandar kedua terbesar di Sabah, di pantai timur?",
+"a": "Sandakan",
+"am": [
+"Sandakan"
+],
+"xe": "Sandakan.",
+"xm": "Sandakan."
+},
+{
+"k": "myg-188",
+"t": "NUM",
+"d": "X",
+"en": "To the nearest metre, how tall is Gunung Tahan?",
+"ms": "Berapakah ketinggian Gunung Tahan dalam meter?",
+"tol": 5,
+"a": 2187,
+"xe": "About 2,187 m.",
+"xm": "Kira-kira 2,187 m."
+},
+{
+"k": "myg-189",
+"t": "NUM",
+"d": "X",
+"en": "About how long is the Rajang River in km?",
+"ms": "Berapakah anggaran panjang Sungai Rajang dalam km?",
+"tol": 20,
+"a": 563,
+"xe": "About 563 km.",
+"xm": "Kira-kira 563 km."
+},
+{
+"k": "myg-190",
+"t": "NUM",
+"d": "X",
+"en": "In what year was the first Penang Bridge opened?",
+"ms": "Pada tahun berapakah Jambatan Pulau Pinang pertama dibuka?",
+"a": 1985,
+"xe": "September 1985.",
+"xm": "September 1985."
+},
+{
+"k": "myg-191",
+"t": "MC",
+"d": "E",
+"en": "Which famous tower in Kuala Lumpur is a telecommunications tower on Bukit Nanas?",
+"ms": "Menara terkenal manakah di Kuala Lumpur ialah menara telekomunikasi di Bukit Nanas?",
+"o": [
+[
+"KL Tower",
+"Menara KL"
+],
+[
+"Petronas Towers",
+"Menara Petronas"
+],
+[
+"Merdeka 118",
+"Merdeka 118"
+],
+[
+"Menara TM",
+"Menara TM"
+]
+],
+"a": 0,
+"xe": "Menara Kuala Lumpur.",
+"xm": "Menara Kuala Lumpur."
+},
+{
+"k": "myg-192",
+"t": "MC",
+"d": "E",
+"en": "Which Malaysian state is next to Singapore?",
+"ms": "Negeri Malaysia manakah bersebelahan dengan Singapura?",
+"o": [
+[
+"Selangor",
+"Selangor"
+],
+[
+"Johor",
+"Johor"
+],
+[
+"Melaka",
+"Melaka"
+],
+[
+"Pahang",
+"Pahang"
+]
+],
+"a": 1,
+"xe": "Johor.",
+"xm": "Johor."
+},
+{
+"k": "myg-193",
+"t": "MC",
+"d": "E",
+"en": "Which state is Port Dickson's beach in?",
+"ms": "Pantai Port Dickson terletak di negeri mana?",
+"o": [
+[
+"Perak",
+"Perak"
+],
+[
+"Negeri Sembilan",
+"Negeri Sembilan"
+],
+[
+"Selangor",
+"Selangor"
+],
+[
+"Melaka",
+"Melaka"
+]
+],
+"a": 1,
+"xe": "Port Dickson is in Negeri Sembilan.",
+"xm": "Port Dickson di Negeri Sembilan."
+},
+{
+"k": "myg-194",
+"t": "TF",
+"d": "E",
+"en": "Kuala Lumpur is the capital city of Malaysia.",
+"ms": "Kuala Lumpur ialah ibu negara Malaysia.",
+"a": true,
+"xe": "Yes; Putrajaya is the administrative centre.",
+"xm": "Ya; Putrajaya pusat pentadbiran."
+},
+{
+"k": "myg-195",
+"t": "TF",
+"d": "E",
+"en": "Sabah and Sarawak are in East Malaysia.",
+"ms": "Sabah dan Sarawak terletak di Malaysia Timur.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "myg-196",
+"t": "MC",
+"d": "X",
+"en": "Which river forms the border between Kelantan and Thailand for much of its length?",
+"ms": "Sungai manakah membentuk sempadan Kelantan–Thailand untuk sebahagian besar panjangnya?",
+"o": [
+[
+"Perlis River",
+"Sungai Perlis"
+],
+[
+"Pahang River",
+"Sungai Pahang"
+],
+[
+"Golok River",
+"Sungai Golok"
+],
+[
+"Kelantan River",
+"Sungai Kelantan"
+]
+],
+"a": 2,
+"xe": "Sungai Golok.",
+"xm": "Sungai Golok."
+},
+{
+"k": "myg-197",
+"t": "MC",
+"d": "X",
+"en": "Which island off Sabah lies at the centre of Tunku Abdul Rahman Park?",
+"ms": "Pulau manakah antara yang utama di Taman Tunku Abdul Rahman, Sabah?",
+"o": [
+[
+"Mabul Island",
+"Pulau Mabul"
+],
+[
+"Labuan",
+"Labuan"
+],
+[
+"Gaya Island",
+"Pulau Gaya"
+],
+[
+"Banggi Island",
+"Pulau Banggi"
+]
+],
+"a": 2,
+"xe": "Gaya is the largest island in the park.",
+"xm": "Gaya ialah pulau terbesar dalam taman itu."
+},
+{
+"k": "myg-198",
+"t": "MC",
+"d": "X",
+"en": "Which Perak castle near Batu Gajah was left unfinished by a Scottish planter?",
+"ms": "Istana manakah dekat Batu Gajah ditinggalkan tidak siap oleh pekebun Scotland?",
+"o": [
+[
+"A Famosa",
+"A Famosa"
+],
+[
+"Fort Cornwallis",
+"Kota Cornwallis"
+],
+[
+"Kellie's Castle",
+"Istana Kellie"
+],
+[
+"Istana Iskandariah",
+"Istana Iskandariah"
+]
+],
+"a": 2,
+"xe": "William Kellie Smith died in 1926.",
+"xm": "William Kellie Smith meninggal dunia pada 1926."
+},
+{
+"k": "myg-199",
+"t": "MC",
+"d": "X",
+"en": "Fort Cornwallis stands in which city?",
+"ms": "Kota Cornwallis terletak di bandar mana?",
+"o": [
+[
+"Ipoh",
+"Ipoh"
+],
+[
+"George Town",
+"George Town"
+],
+[
+"Melaka",
+"Melaka"
+],
+[
+"Kuching",
+"Kuching"
+]
+],
+"a": 1,
+"xe": "Built by the British in Penang.",
+"xm": "Dibina oleh British di Pulau Pinang."
+},
+{
+"k": "myg-200",
+"t": "TF",
+"d": "X",
+"en": "Kuching's name is popularly linked with the Malay word for 'cat'.",
+"ms": "Nama Kuching sering dikaitkan dengan perkataan 'kucing'.",
+"a": true,
+"xe": "The city embraces the link with cat statues.",
+"xm": "Bandar ini menerimanya dengan patung kucing."
+},
+{
+"k": "myg-201",
+"t": "TF",
+"d": "X",
+"en": "Sabah's Mount Trus Madi is taller than Gunung Tahan.",
+"ms": "Gunung Trus Madi di Sabah lebih tinggi daripada Gunung Tahan.",
+"a": true,
+"xe": "About 2,642 m versus 2,187 m.",
+"xm": "Kira-kira 2,642 m berbanding 2,187 m."
+},
+{
+"k": "myg-202",
+"t": "TF",
+"d": "X",
+"en": "Gunung Mulu is taller than Mount Kinabalu.",
+"ms": "Gunung Mulu lebih tinggi daripada Gunung Kinabalu.",
+"a": false,
+"xe": "Mulu is about 2,376 m; Kinabalu about 4,095 m.",
+"xm": "Mulu kira-kira 2,376 m; Kinabalu kira-kira 4,095 m."
+},
+{
+"k": "myg-203",
+"t": "NUM",
+"d": "X",
+"en": "About how long is the Second Penang Bridge in km?",
+"ms": "Berapakah panjang Jambatan Pulau Pinang Kedua dalam km (anggaran)?",
+"tol": 2,
+"a": 24,
+"xe": "About 24 km.",
+"xm": "Kira-kira 24 km."
 }
 ]
 }
