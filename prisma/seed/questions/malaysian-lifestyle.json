@@ -1119,6 +1119,3942 @@
 "a": 8,
 "xe": "UTC+8.",
 "xm": "UTC+8."
+},
+{
+"k": "myl-049",
+"t": "MC",
+"d": "E",
+"en": "What does 'alamak' express in Malaysian speech?",
+"ms": "Apakah yang diluahkan dengan 'alamak' dalam pertuturan Malaysia?",
+"o": [
+[
+"Thanks",
+"Terima kasih"
+],
+[
+"Surprise or dismay ('oh no!')",
+"Terkejut atau kecewa"
+],
+[
+"Happiness",
+"Gembira"
+],
+[
+"Hunger",
+"Lapar"
+]
+],
+"a": 1,
+"xe": "'Alamak!' = 'Oh no!'",
+"xm": "'Alamak!' = 'Oh tidak!'"
+},
+{
+"k": "myl-050",
+"t": "MC",
+"d": "E",
+"en": "What does the abbreviation 'RM' stand for on price tags?",
+"ms": "Apakah maksud singkatan 'RM' pada tanda harga?",
+"o": [
+[
+"Rupee Malaysia",
+"Rupee Malaysia"
+],
+[
+"Real Money",
+"Real Money"
+],
+[
+"Ringgit Melayu",
+"Ringgit Melayu"
+],
+[
+"Ringgit Malaysia",
+"Ringgit Malaysia"
+]
+],
+"a": 3,
+"xe": "RM = Ringgit Malaysia.",
+"xm": "RM = Ringgit Malaysia."
+},
+{
+"k": "myl-051",
+"t": "MC",
+"d": "E",
+"en": "Which letter starts car number plates registered in Kuala Lumpur?",
+"ms": "Huruf manakah memulakan nombor plat kereta yang didaftarkan di Kuala Lumpur?",
+"o": [
+[
+"W",
+"W"
+],
+[
+"K",
+"K"
+],
+[
+"L",
+"L"
+],
+[
+"B",
+"B"
+]
+],
+"a": 0,
+"xe": "W (and newer V plates).",
+"xm": "W (dan plat V yang lebih baharu)."
+},
+{
+"k": "myl-052",
+"t": "MC",
+"d": "E",
+"en": "Which letter starts car number plates registered in Selangor?",
+"ms": "Huruf manakah memulakan nombor plat kereta yang didaftarkan di Selangor?",
+"o": [
+[
+"B",
+"B"
+],
+[
+"S",
+"S"
+],
+[
+"W",
+"W"
+],
+[
+"C",
+"C"
+]
+],
+"a": 0,
+"xe": "B.",
+"xm": "B."
+},
+{
+"k": "myl-053",
+"t": "MC",
+"d": "E",
+"en": "Which letter starts car number plates registered in Johor?",
+"ms": "Huruf manakah memulakan nombor plat kereta yang didaftarkan di Johor?",
+"o": [
+[
+"N",
+"N"
+],
+[
+"J",
+"J"
+],
+[
+"B",
+"B"
+],
+[
+"M",
+"M"
+]
+],
+"a": 1,
+"xe": "J.",
+"xm": "J."
+},
+{
+"k": "myl-054",
+"t": "MC",
+"d": "E",
+"en": "Which letter starts car number plates registered in Penang?",
+"ms": "Huruf manakah memulakan nombor plat kereta yang didaftarkan di Pulau Pinang?",
+"o": [
+[
+"R",
+"R"
+],
+[
+"P",
+"P"
+],
+[
+"K",
+"K"
+],
+[
+"A",
+"A"
+]
+],
+"a": 1,
+"xe": "P.",
+"xm": "P."
+},
+{
+"k": "myl-055",
+"t": "MC",
+"d": "E",
+"en": "What is Malaysia's identity card called?",
+"ms": "Apakah nama kad pengenalan Malaysia?",
+"o": [
+[
+"MyKad",
+"MyKad"
+],
+[
+"MyCard",
+"MyCard"
+],
+[
+"IC-One",
+"IC-One"
+],
+[
+"NRIC Plus",
+"NRIC Plus"
+]
+],
+"a": 0,
+"xe": "MyKad.",
+"xm": "MyKad."
+},
+{
+"k": "myl-056",
+"t": "MC",
+"d": "E",
+"en": "What do Malaysians call older men politely, even strangers?",
+"ms": "Apakah panggilan sopan rakyat Malaysia kepada lelaki yang lebih tua, walaupun orang asing?",
+"o": [
+[
+"Boss only",
+"Bos sahaja"
+],
+[
+"Sir only",
+"Tuan sahaja"
+],
+[
+"Bro only",
+"Bro sahaja"
+],
+[
+"Uncle or pakcik",
+"Uncle atau pakcik"
+]
+],
+"a": 3,
+"xe": "'Uncle' or 'pakcik'.",
+"xm": "'Uncle' atau 'pakcik'."
+},
+{
+"k": "myl-057",
+"t": "MC",
+"d": "E",
+"en": "What do Malaysians call older women politely, even strangers?",
+"ms": "Apakah panggilan sopan rakyat Malaysia kepada wanita yang lebih tua, walaupun orang asing?",
+"o": [
+[
+"Sis only",
+"Sis sahaja"
+],
+[
+"Miss only",
+"Cik sahaja"
+],
+[
+"Aunty or makcik",
+"Aunty atau makcik"
+],
+[
+"Madam only",
+"Puan sahaja"
+]
+],
+"a": 2,
+"xe": "'Aunty' or 'makcik'.",
+"xm": "'Aunty' atau 'makcik'."
+},
+{
+"k": "myl-058",
+"t": "MC",
+"d": "E",
+"en": "What does 'abang' mean?",
+"ms": "Apakah maksud 'abang'?",
+"o": [
+[
+"Father",
+"Father"
+],
+[
+"Friend",
+"Friend"
+],
+[
+"Older brother",
+"Older brother"
+],
+[
+"Uncle",
+"Uncle"
+]
+],
+"a": 2,
+"xe": "Also used for young men in general.",
+"xm": "Juga digunakan untuk lelaki muda secara umum."
+},
+{
+"k": "myl-059",
+"t": "MC",
+"d": "E",
+"en": "What does 'makan' mean?",
+"ms": "Apakah maksud 'makan' dalam bahasa Inggeris?",
+"o": [
+[
+"Sleep",
+"Sleep"
+],
+[
+"Drink",
+"Drink"
+],
+[
+"Walk",
+"Walk"
+],
+[
+"Eat",
+"Eat"
+]
+],
+"a": 3,
+"xe": "Makan = eat.",
+"xm": "Makan = eat."
+},
+{
+"k": "myl-060",
+"t": "MC",
+"d": "E",
+"en": "What does 'boleh' mean?",
+"ms": "Apakah maksud 'boleh' dalam bahasa Inggeris?",
+"o": [
+[
+"Can",
+"Can"
+],
+[
+"Cannot",
+"Cannot"
+],
+[
+"Maybe",
+"Maybe"
+],
+[
+"Never",
+"Never"
+]
+],
+"a": 0,
+"xe": "Boleh = can.",
+"xm": "Boleh = can."
+},
+{
+"k": "myl-061",
+"t": "MC",
+"d": "E",
+"en": "Which famous Kuala Lumpur shopping street area is known for nightlife and malls?",
+"ms": "Kawasan beli-belah terkenal di Kuala Lumpur manakah terkenal dengan hiburan malam dan pusat beli-belah?",
+"o": [
+[
+"Shah Alam",
+"Shah Alam"
+],
+[
+"Cyberjaya",
+"Cyberjaya"
+],
+[
+"Bukit Bintang",
+"Bukit Bintang"
+],
+[
+"Putrajaya",
+"Putrajaya"
+]
+],
+"a": 2,
+"xe": "Bukit Bintang.",
+"xm": "Bukit Bintang."
+},
+{
+"k": "myl-062",
+"t": "MC",
+"d": "E",
+"en": "Which Kuala Lumpur area is the city's Chinatown?",
+"ms": "Kawasan manakah ialah Chinatown Kuala Lumpur?",
+"o": [
+[
+"Petaling Street",
+"Jalan Petaling"
+],
+[
+"Brickfields",
+"Brickfields"
+],
+[
+"Kampung Baru",
+"Kampung Baru"
+],
+[
+"Bangsar",
+"Bangsar"
+]
+],
+"a": 0,
+"xe": "Petaling Street.",
+"xm": "Jalan Petaling."
+},
+{
+"k": "myl-063",
+"t": "MC",
+"d": "E",
+"en": "Which Kuala Lumpur area is known as Little India?",
+"ms": "Kawasan Kuala Lumpur manakah dikenali sebagai Little India?",
+"o": [
+[
+"Chow Kit",
+"Chow Kit"
+],
+[
+"Brickfields",
+"Brickfields"
+],
+[
+"Petaling Street",
+"Jalan Petaling"
+],
+[
+"Bangsar",
+"Bangsar"
+]
+],
+"a": 1,
+"xe": "Brickfields.",
+"xm": "Brickfields."
+},
+{
+"k": "myl-064",
+"t": "MC",
+"d": "E",
+"en": "What is the main railway hub in Kuala Lumpur called?",
+"ms": "Apakah nama hab kereta api utama di Kuala Lumpur?",
+"o": [
+[
+"Pudu Sentral",
+"Pudu Sentral"
+],
+[
+"Bukit Bintang",
+"Bukit Bintang"
+],
+[
+"KL Sentral",
+"KL Sentral"
+],
+[
+"KLCC",
+"KLCC"
+]
+],
+"a": 2,
+"xe": "KL Sentral.",
+"xm": "KL Sentral."
+},
+{
+"k": "myl-065",
+"t": "MC",
+"d": "E",
+"en": "What is the weather in Malaysia like most of the year?",
+"ms": "Bagaimanakah cuaca di Malaysia sepanjang tahun?",
+"o": [
+[
+"Snowy",
+"Bersalji"
+],
+[
+"Freezing",
+"Beku"
+],
+[
+"Hot and humid",
+"Panas dan lembap"
+],
+[
+"Cold and dry",
+"Sejuk dan kering"
+]
+],
+"a": 2,
+"xe": "Tropical climate.",
+"xm": "Iklim tropika."
+},
+{
+"k": "myl-066",
+"t": "MC",
+"d": "E",
+"en": "What do students wear to government schools in Malaysia?",
+"ms": "Apakah yang dipakai murid ke sekolah kerajaan di Malaysia?",
+"o": [
+[
+"School uniforms",
+"Pakaian seragam sekolah"
+],
+[
+"Any clothes",
+"Pakaian bebas"
+],
+[
+"Sports kit only",
+"Pakaian sukan sahaja"
+],
+[
+"Pyjamas",
+"Baju tidur"
+]
+],
+"a": 0,
+"xe": "Uniforms are compulsory.",
+"xm": "Pakaian seragam wajib."
+},
+{
+"k": "myl-067",
+"t": "MC",
+"d": "E",
+"en": "How many years of primary school do Malaysian children usually attend?",
+"ms": "Berapa tahun kanak-kanak Malaysia biasanya bersekolah rendah?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"4",
+"4"
+],
+[
+"8",
+"8"
+],
+[
+"6",
+"6"
+]
+],
+"a": 3,
+"xe": "Standard 1 to Standard 6.",
+"xm": "Tahun 1 hingga Tahun 6."
+},
+{
+"k": "myl-068",
+"t": "MC",
+"d": "E",
+"en": "How many years of regular secondary school (Form 1 to 5) do students attend?",
+"ms": "Berapa tahun persekolahan menengah biasa (Tingkatan 1 hingga 5)?",
+"o": [
+[
+"3",
+"3"
+],
+[
+"5",
+"5"
+],
+[
+"4",
+"4"
+],
+[
+"6",
+"6"
+]
+],
+"a": 1,
+"xe": "Form 1 to Form 5.",
+"xm": "Tingkatan 1 hingga 5."
+},
+{
+"k": "myl-069",
+"t": "MC",
+"d": "E",
+"en": "Which zoo is Malaysia's national zoo, in Ampang?",
+"ms": "Zoo manakah zoo kebangsaan Malaysia, di Ampang?",
+"o": [
+[
+"Lok Kawi Zoo",
+"Lok Kawi Zoo"
+],
+[
+"Zoo Negara",
+"Zoo Negara"
+],
+[
+"Zoo Taiping",
+"Zoo Taiping"
+],
+[
+"Zoo Melaka",
+"Zoo Melaka"
+]
+],
+"a": 1,
+"xe": "Zoo Negara.",
+"xm": "Zoo Negara."
+},
+{
+"k": "myl-070",
+"t": "MC",
+"d": "E",
+"en": "Which theme park in Johor is built with toy bricks?",
+"ms": "Taman tema manakah di Johor dibina dengan bata mainan?",
+"o": [
+[
+"Escape",
+"Escape"
+],
+[
+"Legoland Malaysia",
+"Legoland Malaysia"
+],
+[
+"Sunway Lagoon",
+"Sunway Lagoon"
+],
+[
+"Genting SkyWorlds",
+"Genting SkyWorlds"
+]
+],
+"a": 1,
+"xe": "Legoland Malaysia.",
+"xm": "Legoland Malaysia."
+},
+{
+"k": "myl-071",
+"t": "MC",
+"d": "E",
+"en": "What do Malaysians often say to agree to plans, as in 'Jom makan? — …!'?",
+"ms": "Apakah yang sering disebut untuk bersetuju, seperti 'Jom makan? — …!'?",
+"o": [
+[
+"Tak!",
+"Tak!"
+],
+[
+"On!",
+"On!"
+],
+[
+"Off!",
+"Off!"
+],
+[
+"Stop!",
+"Stop!"
+]
+],
+"a": 1,
+"xe": "'On!' means 'I'm in!'.",
+"xm": "'On!' bermaksud setuju."
+},
+{
+"k": "myl-072",
+"t": "MC",
+"d": "E",
+"en": "What does 'cun' mean in Malaysian slang?",
+"ms": "Apakah maksud 'cun' dalam slanga Malaysia?",
+"o": [
+[
+"Angry",
+"Marah"
+],
+[
+"Pretty or cool",
+"Cantik atau hebat"
+],
+[
+"Ugly",
+"Hodoh"
+],
+[
+"Hungry",
+"Lapar"
+]
+],
+"a": 1,
+"xe": "'Cun' = pretty.",
+"xm": "'Cun' = cantik."
+},
+{
+"k": "myl-073",
+"t": "MC",
+"d": "E",
+"en": "Which city is Malaysia's capital and largest city?",
+"ms": "Bandar manakah ibu negara dan bandar terbesar Malaysia?",
+"o": [
+[
+"Johor Bahru",
+"Johor Bahru"
+],
+[
+"George Town",
+"George Town"
+],
+[
+"Kota Kinabalu",
+"Kota Kinabalu"
+],
+[
+"Kuala Lumpur",
+"Kuala Lumpur"
+]
+],
+"a": 3,
+"xe": "Kuala Lumpur.",
+"xm": "Kuala Lumpur."
+},
+{
+"k": "myl-074",
+"t": "TF",
+"d": "E",
+"en": "Malaysian cars have the steering wheel on the right.",
+"ms": "Kereta Malaysia mempunyai stereng di sebelah kanan.",
+"a": true,
+"xe": "Because Malaysia drives on the left.",
+"xm": "Kerana Malaysia memandu di sebelah kiri."
+},
+{
+"k": "myl-075",
+"t": "TF",
+"d": "E",
+"en": "Malaysians often call a waiter 'boss'.",
+"ms": "Rakyat Malaysia sering memanggil pelayan 'bos'.",
+"a": true,
+"xe": "Very common at mamak stalls.",
+"xm": "Sangat biasa di gerai mamak."
+},
+{
+"k": "myl-076",
+"t": "TF",
+"d": "E",
+"en": "Ringgit notes come in RM1, RM5, RM10, RM20, RM50 and RM100.",
+"ms": "Wang kertas ringgit terdiri daripada RM1, RM5, RM10, RM20, RM50 dan RM100.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "myl-077",
+"t": "TF",
+"d": "E",
+"en": "Mamak stalls are often open late at night.",
+"ms": "Gerai mamak sering dibuka hingga lewat malam.",
+"a": true,
+"xe": "Many are open 24 hours.",
+"xm": "Banyak yang dibuka 24 jam."
+},
+{
+"k": "myl-078",
+"t": "TF",
+"d": "E",
+"en": "Malaysia has four seasons.",
+"ms": "Malaysia mempunyai empat musim.",
+"a": false,
+"xe": "It is tropical, with wet and dry periods.",
+"xm": "Iklim tropika, dengan musim hujan dan kering."
+},
+{
+"k": "myl-079",
+"t": "TF",
+"d": "E",
+"en": "MyKad is Malaysia's identity card.",
+"ms": "MyKad ialah kad pengenalan Malaysia.",
+"a": true,
+"xe": "Introduced in 2001.",
+"xm": "Diperkenalkan pada 2001."
+},
+{
+"k": "myl-080",
+"t": "TF",
+"d": "E",
+"en": "'Jalan' means 'road' or 'street' in Malay.",
+"ms": "'Jalan' bermaksud 'road' atau 'street'.",
+"a": true,
+"xe": "As in Jalan Ampang.",
+"xm": "Seperti Jalan Ampang."
+},
+{
+"k": "myl-081",
+"t": "TF",
+"d": "E",
+"en": "Many Malaysians speak more than one language.",
+"ms": "Ramai rakyat Malaysia bertutur lebih daripada satu bahasa.",
+"a": true,
+"xe": "Malay, English, Chinese dialects, Tamil and more.",
+"xm": "Melayu, Inggeris, dialek Cina, Tamil dan lain-lain."
+},
+{
+"k": "myl-082",
+"t": "TX",
+"d": "E",
+"en": "What Malay word means 'road' or 'street'?",
+"ms": "Apakah perkataan Melayu bagi 'road' atau 'street'?",
+"a": "Jalan",
+"am": [
+"Jalan"
+],
+"xe": "Jalan.",
+"xm": "Jalan."
+},
+{
+"k": "myl-083",
+"t": "TX",
+"d": "E",
+"en": "What Malay word means 'can' and is in the slogan 'Malaysia ...!'?",
+"ms": "Apakah perkataan Melayu bagi 'can' dalam slogan 'Malaysia ...!'?",
+"a": "Boleh",
+"am": [
+"Boleh"
+],
+"xe": "'Malaysia Boleh!'",
+"xm": "'Malaysia Boleh!'"
+},
+{
+"k": "myl-084",
+"t": "NUM",
+"d": "E",
+"en": "How many digits are in a Malaysian MyKad number?",
+"ms": "Berapakah digit dalam nombor MyKad?",
+"a": 12,
+"xe": "Format YYMMDD-PB-###G.",
+"xm": "Format YYMMDD-PB-###G."
+},
+{
+"k": "myl-085",
+"t": "MC",
+"d": "N",
+"en": "What does 'gostan' mean when driving?",
+"ms": "Apakah maksud 'gostan' semasa memandu?",
+"o": [
+[
+"Turn left",
+"Belok kiri"
+],
+[
+"Park",
+"Letak kereta"
+],
+[
+"Reverse",
+"Undur"
+],
+[
+"Speed up",
+"Laju"
+]
+],
+"a": 2,
+"xe": "From the sailing term 'go astern'.",
+"xm": "Daripada istilah pelayaran 'go astern'."
+},
+{
+"k": "myl-086",
+"t": "MC",
+"d": "N",
+"en": "What does 'outstation' mean in Malaysian English?",
+"ms": "Apakah maksud 'outstation' dalam bahasa Inggeris Malaysia?",
+"o": [
+[
+"A train station",
+"Stesen kereta api"
+],
+[
+"Unemployed",
+"Menganggur"
+],
+[
+"Outdoors",
+"Di luar"
+],
+[
+"Travelling out of town",
+"Ke luar kawasan"
+]
+],
+"a": 3,
+"xe": "'I'm outstation this week.'",
+"xm": "'Saya outstation minggu ini.'"
+},
+{
+"k": "myl-087",
+"t": "MC",
+"d": "N",
+"en": "What does 'kantoi' mean?",
+"ms": "Apakah maksud 'kantoi'?",
+"o": [
+[
+"Delicious",
+"Sedap"
+],
+[
+"Lucky",
+"Bertuah"
+],
+[
+"Caught out",
+"Tertangkap"
+],
+[
+"Very tired",
+"Sangat penat"
+]
+],
+"a": 2,
+"xe": "Caught doing something you shouldn't.",
+"xm": "Tertangkap melakukan sesuatu."
+},
+{
+"k": "myl-088",
+"t": "MC",
+"d": "N",
+"en": "What does 'potong stim' mean?",
+"ms": "Apakah maksud 'potong stim'?",
+"o": [
+[
+"To cut vegetables",
+"Memotong sayur"
+],
+[
+"To work hard",
+"Bekerja keras"
+],
+[
+"To steam food",
+"Mengukus makanan"
+],
+[
+"To spoil the mood",
+"Merosakkan mood"
+]
+],
+"a": 3,
+"xe": "Literally 'cut the steam'.",
+"xm": "Secara harfiah 'potong stim'."
+},
+{
+"k": "myl-089",
+"t": "MC",
+"d": "N",
+"en": "What does 'makan angin' (literally 'eat wind') mean?",
+"ms": "Apakah maksud 'makan angin'?",
+"o": [
+[
+"To fly a kite",
+"Main layang-layang"
+],
+[
+"To go on a holiday",
+"Bercuti"
+],
+[
+"To be hungry",
+"Lapar"
+],
+[
+"To breathe",
+"Bernafas"
+]
+],
+"a": 1,
+"xe": "Going out for leisure.",
+"xm": "Keluar bersiar-siar."
+},
+{
+"k": "myl-090",
+"t": "MC",
+"d": "N",
+"en": "What does 'yam cha' mean in Malaysian slang?",
+"ms": "Apakah maksud 'yam cha' dalam slanga Malaysia?",
+"o": [
+[
+"Eat breakfast",
+"Bersarapan"
+],
+[
+"Go to work",
+"Pergi kerja"
+],
+[
+"Play football",
+"Main bola"
+],
+[
+"Hang out over drinks",
+"Lepak sambil minum"
+]
+],
+"a": 3,
+"xe": "Cantonese for 'drink tea'.",
+"xm": "Bahasa Kantonis 'minum teh'."
+},
+{
+"k": "myl-091",
+"t": "MC",
+"d": "N",
+"en": "What does 'paiseh' mean?",
+"ms": "Apakah maksud 'paiseh'?",
+"o": [
+[
+"Excited",
+"Teruja"
+],
+[
+"Angry",
+"Marah"
+],
+[
+"Hungry",
+"Lapar"
+],
+[
+"Embarrassed or shy",
+"Malu atau segan"
+]
+],
+"a": 3,
+"xe": "From Hokkien.",
+"xm": "Daripada bahasa Hokkien."
+},
+{
+"k": "myl-092",
+"t": "MC",
+"d": "N",
+"en": "What does 'bojio' complain about?",
+"ms": "Apakah yang dirungut dengan 'bojio'?",
+"o": [
+[
+"Traffic",
+"Kesesakan"
+],
+[
+"Hot weather",
+"Cuaca panas"
+],
+[
+"Not being invited",
+"Tidak dijemput"
+],
+[
+"Bad food",
+"Makanan tidak sedap"
+]
+],
+"a": 2,
+"xe": "Hokkien for 'didn't invite'.",
+"xm": "Hokkien 'tak ajak'."
+},
+{
+"k": "myl-093",
+"t": "MC",
+"d": "N",
+"en": "What does 'tumpang' mean?",
+"ms": "Apakah maksud 'tumpang'?",
+"o": [
+[
+"To shout",
+"Menjerit"
+],
+[
+"To cook",
+"Memasak"
+],
+[
+"To hitch a ride or share",
+"Menumpang"
+],
+[
+"To fall down",
+"Jatuh"
+]
+],
+"a": 2,
+"xe": "'Can I tumpang your car?'",
+"xm": "'Boleh saya tumpang kereta awak?'"
+},
+{
+"k": "myl-094",
+"t": "MC",
+"d": "N",
+"en": "Which letter starts car plates from Perak?",
+"ms": "Huruf manakah memulakan plat kereta dari Perak?",
+"o": [
+[
+"P",
+"P"
+],
+[
+"K",
+"K"
+],
+[
+"R",
+"R"
+],
+[
+"A",
+"A"
+]
+],
+"a": 3,
+"xe": "A.",
+"xm": "A."
+},
+{
+"k": "myl-095",
+"t": "MC",
+"d": "N",
+"en": "Which letter starts car plates from Kedah?",
+"ms": "Huruf manakah memulakan plat kereta dari Kedah?",
+"o": [
+[
+"D",
+"D"
+],
+[
+"R",
+"R"
+],
+[
+"P",
+"P"
+],
+[
+"K",
+"K"
+]
+],
+"a": 3,
+"xe": "K.",
+"xm": "K."
+},
+{
+"k": "myl-096",
+"t": "MC",
+"d": "N",
+"en": "Which letter starts car plates from Pahang?",
+"ms": "Huruf manakah memulakan plat kereta dari Pahang?",
+"o": [
+[
+"T",
+"T"
+],
+[
+"C",
+"C"
+],
+[
+"P",
+"P"
+],
+[
+"H",
+"H"
+]
+],
+"a": 1,
+"xe": "C.",
+"xm": "C."
+},
+{
+"k": "myl-097",
+"t": "MC",
+"d": "N",
+"en": "Which letter starts car plates from Melaka?",
+"ms": "Huruf manakah memulakan plat kereta dari Melaka?",
+"o": [
+[
+"M",
+"M"
+],
+[
+"L",
+"L"
+],
+[
+"J",
+"J"
+],
+[
+"N",
+"N"
+]
+],
+"a": 0,
+"xe": "M.",
+"xm": "M."
+},
+{
+"k": "myl-098",
+"t": "MC",
+"d": "N",
+"en": "At what age do Malaysians get their first MyKad?",
+"ms": "Pada umur berapakah rakyat Malaysia mendapat MyKad pertama?",
+"o": [
+[
+"21",
+"21"
+],
+[
+"12",
+"12"
+],
+[
+"18",
+"18"
+],
+[
+"6",
+"6"
+]
+],
+"a": 1,
+"xe": "Children under 12 use MyKid.",
+"xm": "Kanak-kanak bawah 12 tahun menggunakan MyKid."
+},
+{
+"k": "myl-099",
+"t": "MC",
+"d": "N",
+"en": "Which exam do Form 6 students sit?",
+"ms": "Peperiksaan manakah diduduki pelajar Tingkatan 6?",
+"o": [
+[
+"UPSR",
+"UPSR"
+],
+[
+"PT3",
+"PT3"
+],
+[
+"STPM",
+"STPM"
+],
+[
+"SPM",
+"SPM"
+]
+],
+"a": 2,
+"xe": "Sijil Tinggi Persekolahan Malaysia.",
+"xm": "Sijil Tinggi Persekolahan Malaysia."
+},
+{
+"k": "myl-100",
+"t": "MC",
+"d": "N",
+"en": "What is PTPTN?",
+"ms": "Apakah PTPTN?",
+"o": [
+[
+"A highway",
+"Lebuh raya"
+],
+[
+"A bank",
+"Bank"
+],
+[
+"A TV channel",
+"Saluran TV"
+],
+[
+"A higher-education loan fund",
+"Dana pinjaman pengajian tinggi"
+]
+],
+"a": 3,
+"xe": "National Higher Education Fund.",
+"xm": "Perbadanan Tabung Pendidikan Tinggi Nasional."
+},
+{
+"k": "myl-101",
+"t": "MC",
+"d": "N",
+"en": "Which app was used for COVID-19 check-ins in Malaysia?",
+"ms": "Aplikasi manakah digunakan untuk daftar masuk COVID-19 di Malaysia?",
+"o": [
+[
+"Touch 'n Go",
+"Touch 'n Go"
+],
+[
+"Grab",
+"Grab"
+],
+[
+"MySejahtera",
+"MySejahtera"
+],
+[
+"MyKad",
+"MyKad"
+]
+],
+"a": 2,
+"xe": "MySejahtera.",
+"xm": "MySejahtera."
+},
+{
+"k": "myl-102",
+"t": "MC",
+"d": "N",
+"en": "What do Malaysian mobile numbers usually start with?",
+"ms": "Nombor telefon bimbit Malaysia biasanya bermula dengan apa?",
+"o": [
+[
+"01",
+"01"
+],
+[
+"03",
+"03"
+],
+[
+"09",
+"09"
+],
+[
+"08",
+"08"
+]
+],
+"a": 0,
+"xe": "Such as 012, 013, 019.",
+"xm": "Seperti 012, 013, 019."
+},
+{
+"k": "myl-103",
+"t": "MC",
+"d": "N",
+"en": "What is the most common type of house in Malaysian towns?",
+"ms": "Apakah jenis rumah paling biasa di bandar Malaysia?",
+"o": [
+[
+"Castle",
+"Istana"
+],
+[
+"Houseboat",
+"Rumah bot"
+],
+[
+"Terrace house",
+"Rumah teres"
+],
+[
+"Igloo",
+"Igloo"
+]
+],
+"a": 2,
+"xe": "Rows of link houses.",
+"xm": "Deretan rumah teres."
+},
+{
+"k": "myl-104",
+"t": "MC",
+"d": "N",
+"en": "What is 'nasi campur'?",
+"ms": "Apakah 'nasi campur'?",
+"o": [
+[
+"Coconut rice",
+"Nasi lemak"
+],
+[
+"Rice with dishes you choose",
+"Nasi dengan lauk pilihan"
+],
+[
+"Fried rice",
+"Nasi goreng"
+],
+[
+"Rice porridge",
+"Bubur"
+]
+],
+"a": 1,
+"xe": "Also called economy rice.",
+"xm": "Juga dipanggil nasi ekonomi."
+},
+{
+"k": "myl-105",
+"t": "TF",
+"d": "N",
+"en": "MyKid is the card for Malaysian children under 12.",
+"ms": "MyKid ialah kad untuk kanak-kanak Malaysia bawah 12 tahun.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "myl-106",
+"t": "TF",
+"d": "N",
+"en": "Kuala Lumpur's landline area code is 03.",
+"ms": "Kod kawasan talian tetap Kuala Lumpur ialah 03.",
+"a": true,
+"xe": "Covers the Klang Valley.",
+"xm": "Meliputi Lembah Klang."
+},
+{
+"k": "myl-107",
+"t": "TF",
+"d": "N",
+"en": "Tipping is compulsory at Malaysian restaurants.",
+"ms": "Memberi tip wajib di restoran Malaysia.",
+"a": false,
+"xe": "Tipping is optional.",
+"xm": "Tip adalah pilihan."
+},
+{
+"k": "myl-108",
+"t": "MC",
+"d": "H",
+"en": "Which letter starts car plates from Sabah?",
+"ms": "Huruf manakah memulakan plat kereta dari Sabah?",
+"o": [
+[
+"Q",
+"Q"
+],
+[
+"S",
+"S"
+],
+[
+"B",
+"B"
+],
+[
+"H",
+"H"
+]
+],
+"a": 1,
+"xe": "S.",
+"xm": "S."
+},
+{
+"k": "myl-109",
+"t": "MC",
+"d": "H",
+"en": "Which letter starts car plates from Sarawak?",
+"ms": "Huruf manakah memulakan plat kereta dari Sarawak?",
+"o": [
+[
+"W",
+"W"
+],
+[
+"Q",
+"Q"
+],
+[
+"S",
+"S"
+],
+[
+"K",
+"K"
+]
+],
+"a": 1,
+"xe": "Q, e.g. QA for Kuching.",
+"xm": "Q, contoh QA untuk Kuching."
+},
+{
+"k": "myl-110",
+"t": "MC",
+"d": "H",
+"en": "Which letter starts car plates from Kelantan?",
+"ms": "Huruf manakah memulakan plat kereta dari Kelantan?",
+"o": [
+[
+"K",
+"K"
+],
+[
+"N",
+"N"
+],
+[
+"T",
+"T"
+],
+[
+"D",
+"D"
+]
+],
+"a": 3,
+"xe": "D.",
+"xm": "D."
+},
+{
+"k": "myl-111",
+"t": "MC",
+"d": "H",
+"en": "Which letter starts car plates from Terengganu?",
+"ms": "Huruf manakah memulakan plat kereta dari Terengganu?",
+"o": [
+[
+"C",
+"C"
+],
+[
+"T",
+"T"
+],
+[
+"R",
+"R"
+],
+[
+"E",
+"E"
+]
+],
+"a": 1,
+"xe": "T.",
+"xm": "T."
+},
+{
+"k": "myl-112",
+"t": "MC",
+"d": "H",
+"en": "Which letter starts car plates from Negeri Sembilan?",
+"ms": "Huruf manakah memulakan plat kereta dari Negeri Sembilan?",
+"o": [
+[
+"N",
+"N"
+],
+[
+"S",
+"S"
+],
+[
+"M",
+"M"
+],
+[
+"E",
+"E"
+]
+],
+"a": 0,
+"xe": "N.",
+"xm": "N."
+},
+{
+"k": "myl-113",
+"t": "MC",
+"d": "H",
+"en": "Which letter starts car plates from Perlis?",
+"ms": "Huruf manakah memulakan plat kereta dari Perlis?",
+"o": [
+[
+"L",
+"L"
+],
+[
+"F",
+"F"
+],
+[
+"R",
+"R"
+],
+[
+"P",
+"P"
+]
+],
+"a": 2,
+"xe": "R.",
+"xm": "R."
+},
+{
+"k": "myl-114",
+"t": "MC",
+"d": "H",
+"en": "Which letter starts car plates from Putrajaya?",
+"ms": "Huruf manakah memulakan plat kereta dari Putrajaya?",
+"o": [
+[
+"J",
+"J"
+],
+[
+"U",
+"U"
+],
+[
+"F",
+"F"
+],
+[
+"P",
+"P"
+]
+],
+"a": 2,
+"xe": "F.",
+"xm": "F."
+},
+{
+"k": "myl-115",
+"t": "MC",
+"d": "H",
+"en": "Which government department issues driving licences?",
+"ms": "Jabatan kerajaan manakah mengeluarkan lesen memandu?",
+"o": [
+[
+"JPN",
+"JPN"
+],
+[
+"PDRM",
+"PDRM"
+],
+[
+"LHDN",
+"LHDN"
+],
+[
+"JPJ",
+"JPJ"
+]
+],
+"a": 3,
+"xe": "Jabatan Pengangkutan Jalan.",
+"xm": "Jabatan Pengangkutan Jalan."
+},
+{
+"k": "myl-116",
+"t": "MC",
+"d": "H",
+"en": "Which government department issues MyKad?",
+"ms": "Jabatan kerajaan manakah mengeluarkan MyKad?",
+"o": [
+[
+"JPJ",
+"JPJ"
+],
+[
+"Imigresen only",
+"Imigresen sahaja"
+],
+[
+"SPR",
+"SPR"
+],
+[
+"JPN",
+"JPN"
+]
+],
+"a": 3,
+"xe": "Jabatan Pendaftaran Negara.",
+"xm": "Jabatan Pendaftaran Negara."
+},
+{
+"k": "myl-117",
+"t": "MC",
+"d": "H",
+"en": "What is the speed limit on most Malaysian expressways?",
+"ms": "Apakah had laju di kebanyakan lebuh raya Malaysia?",
+"o": [
+[
+"90 km/h",
+"90 km/h"
+],
+[
+"130 km/h",
+"130 km/h"
+],
+[
+"150 km/h",
+"150 km/h"
+],
+[
+"110 km/h",
+"110 km/h"
+]
+],
+"a": 3,
+"xe": "110 km/h unless signed otherwise.",
+"xm": "110 km/j melainkan dinyatakan."
+},
+{
+"k": "myl-118",
+"t": "MC",
+"d": "H",
+"en": "What does a 'P' plate on a car mean?",
+"ms": "Apakah maksud plat 'P' pada kereta?",
+"o": [
+[
+"A police car",
+"Kereta polis"
+],
+[
+"A private car",
+"Kereta persendirian"
+],
+[
+"Parking permit",
+"Permit letak kereta"
+],
+[
+"A probationary driver",
+"Pemandu percubaan"
+]
+],
+"a": 3,
+"xe": "New drivers display it for two years.",
+"xm": "Pemandu baharu memaparkannya selama dua tahun."
+},
+{
+"k": "myl-119",
+"t": "MC",
+"d": "H",
+"en": "Whose portrait appears on Malaysian banknotes?",
+"ms": "Potret siapakah terdapat pada wang kertas Malaysia?",
+"o": [
+[
+"P. Ramlee",
+"P. Ramlee"
+],
+[
+"Mahathir",
+"Mahathir"
+],
+[
+"Tuanku Abdul Rahman",
+"Tuanku Abdul Rahman"
+],
+[
+"Tunku Abdul Rahman",
+"Tunku Abdul Rahman"
+]
+],
+"a": 2,
+"xe": "The first Yang di-Pertuan Agong.",
+"xm": "Yang di-Pertuan Agong pertama."
+},
+{
+"k": "myl-120",
+"t": "MC",
+"d": "H",
+"en": "What is the ISO currency code for the ringgit?",
+"ms": "Apakah kod mata wang ISO bagi ringgit?",
+"o": [
+[
+"MRG",
+"MRG"
+],
+[
+"MAL",
+"MAL"
+],
+[
+"MYR",
+"MYR"
+],
+[
+"RMY",
+"RMY"
+]
+],
+"a": 2,
+"xe": "MYR.",
+"xm": "MYR."
+},
+{
+"k": "myl-121",
+"t": "MC",
+"d": "H",
+"en": "Since 2008, cash totals in Malaysia are rounded to the nearest what?",
+"ms": "Sejak 2008, jumlah tunai di Malaysia dibundarkan kepada yang terdekat?",
+"o": [
+[
+"50 sen",
+"50 sen"
+],
+[
+"5 sen",
+"5 sen"
+],
+[
+"1 sen",
+"1 sen"
+],
+[
+"10 sen",
+"10 sen"
+]
+],
+"a": 1,
+"xe": "Because 1 sen coins were withdrawn.",
+"xm": "Kerana syiling 1 sen ditarik balik."
+},
+{
+"k": "myl-122",
+"t": "MC",
+"d": "H",
+"en": "What is the name of the KL shopping mall with an Egyptian theme and an ice rink?",
+"ms": "Apakah nama pusat beli-belah dengan tema Mesir dan gelanggang ais?",
+"o": [
+[
+"1 Utama",
+"1 Utama"
+],
+[
+"Sunway Pyramid",
+"Sunway Pyramid"
+],
+[
+"Mid Valley Megamall",
+"Mid Valley Megamall"
+],
+[
+"Pavilion KL",
+"Pavilion KL"
+]
+],
+"a": 1,
+"xe": "Sunway Pyramid.",
+"xm": "Sunway Pyramid."
+},
+{
+"k": "myl-123",
+"t": "MC",
+"d": "H",
+"en": "Which KL bird park is famed as one of the largest free-flight walk-in aviaries?",
+"ms": "Taman burung KL manakah terkenal sebagai antara sangkar burung terbang bebas terbesar?",
+"o": [
+[
+"Zoo Negara",
+"Zoo Negara"
+],
+[
+"Aquaria KLCC",
+"Aquaria KLCC"
+],
+[
+"Bukit Fraser",
+"Bukit Fraser"
+],
+[
+"KL Bird Park",
+"Taman Burung KL"
+]
+],
+"a": 3,
+"xe": "KL Bird Park.",
+"xm": "Taman Burung KL."
+},
+{
+"k": "myl-124",
+"t": "MC",
+"d": "H",
+"en": "Which KL market is an art-deco building selling crafts, also called Pasar Seni?",
+"ms": "Pasar KL manakah bangunan art deco yang menjual kraf, dipanggil Pasar Seni?",
+"o": [
+[
+"Petaling Street",
+"Petaling Street"
+],
+[
+"Central Market",
+"Central Market"
+],
+[
+"Chow Kit Market",
+"Chow Kit Market"
+],
+[
+"Pudu Market",
+"Pudu Market"
+]
+],
+"a": 1,
+"xe": "Central Market.",
+"xm": "Pasar Seni."
+},
+{
+"k": "myl-125",
+"t": "MC",
+"d": "H",
+"en": "Which Melaka street is famous for its weekend night market?",
+"ms": "Jalan Melaka manakah terkenal dengan pasar malam hujung minggu?",
+"o": [
+[
+"Jalan Hang Tuah",
+"Jalan Hang Tuah"
+],
+[
+"Jalan Merdeka",
+"Jalan Merdeka"
+],
+[
+"Jalan Bunga Raya",
+"Jalan Bunga Raya"
+],
+[
+"Jonker Street",
+"Jonker Street"
+]
+],
+"a": 3,
+"xe": "Jonker Street.",
+"xm": "Jonker Street."
+},
+{
+"k": "myl-126",
+"t": "MC",
+"d": "H",
+"en": "Which Penang seafront is famous for hawker food?",
+"ms": "Pinggir laut Pulau Pinang manakah terkenal dengan makanan penjaja?",
+"o": [
+[
+"Batu Ferringhi",
+"Batu Ferringhi"
+],
+[
+"Tanjung Bungah",
+"Tanjung Bungah"
+],
+[
+"Teluk Bahang",
+"Teluk Bahang"
+],
+[
+"Gurney Drive",
+"Gurney Drive"
+]
+],
+"a": 3,
+"xe": "Gurney Drive.",
+"xm": "Gurney Drive."
+},
+{
+"k": "myl-127",
+"t": "MC",
+"d": "H",
+"en": "Which public-housing programme is known as PPR?",
+"ms": "Program perumahan awam manakah dikenali sebagai PPR?",
+"o": [
+[
+"Perumahan Penjawat Rakyat",
+"Perumahan Penjawat Rakyat"
+],
+[
+"Program Perumahan Rakyat",
+"Program Perumahan Rakyat"
+],
+[
+"Projek Perumahan Raya",
+"Projek Perumahan Raya"
+],
+[
+"Pelan Pembangunan Rumah",
+"Pelan Pembangunan Rumah"
+]
+],
+"a": 1,
+"xe": "Program Perumahan Rakyat.",
+"xm": "Program Perumahan Rakyat."
+},
+{
+"k": "myl-128",
+"t": "MC",
+"d": "H",
+"en": "Which body runs Kuala Lumpur's city services?",
+"ms": "Badan manakah mentadbir perkhidmatan bandar Kuala Lumpur?",
+"o": [
+[
+"DBKL",
+"DBKL"
+],
+[
+"MBSA",
+"MBSA"
+],
+[
+"MPAJ",
+"MPAJ"
+],
+[
+"JKR",
+"JKR"
+]
+],
+"a": 0,
+"xe": "Dewan Bandaraya Kuala Lumpur.",
+"xm": "Dewan Bandaraya Kuala Lumpur."
+},
+{
+"k": "myl-129",
+"t": "MC",
+"d": "H",
+"en": "Which shopping mall is connected to the Petronas Twin Towers?",
+"ms": "Pusat beli-belah manakah bersambung dengan Menara Berkembar Petronas?",
+"o": [
+[
+"Lot 10",
+"Lot 10"
+],
+[
+"Suria KLCC",
+"Suria KLCC"
+],
+[
+"Pavilion KL",
+"Pavilion KL"
+],
+[
+"Mid Valley",
+"Mid Valley"
+]
+],
+"a": 1,
+"xe": "Suria KLCC.",
+"xm": "Suria KLCC."
+},
+{
+"k": "myl-130",
+"t": "MC",
+"d": "H",
+"en": "What is the minimum voting age in Malaysia since the Undi18 amendment?",
+"ms": "Apakah umur minimum mengundi di Malaysia sejak pindaan Undi18?",
+"o": [
+[
+"20",
+"20"
+],
+[
+"18",
+"18"
+],
+[
+"21",
+"21"
+],
+[
+"16",
+"16"
+]
+],
+"a": 1,
+"xe": "Lowered from 21 to 18.",
+"xm": "Diturunkan dari 21 ke 18."
+},
+{
+"k": "myl-131",
+"t": "MC",
+"d": "H",
+"en": "Which slang term describes illegal motorcycle street racers?",
+"ms": "Istilah slanga manakah menggambarkan pelumba motosikal haram?",
+"o": [
+[
+"Mat Jenin",
+"Mat Jenin"
+],
+[
+"Mat Despatch",
+"Mat Despatch"
+],
+[
+"Mat Rempit",
+"Mat Rempit"
+],
+[
+"Mat Salleh",
+"Mat Salleh"
+]
+],
+"a": 2,
+"xe": "Mat Rempit.",
+"xm": "Mat Rempit."
+},
+{
+"k": "myl-132",
+"t": "MC",
+"d": "H",
+"en": "What does 'Mat Salleh' refer to in slang?",
+"ms": "Apakah yang dimaksudkan dengan 'Mat Salleh' dalam slanga?",
+"o": [
+[
+"A policeman",
+"Polis"
+],
+[
+"A Westerner",
+"Orang Barat"
+],
+[
+"A clever person",
+"Orang bijak"
+],
+[
+"A rich person",
+"Orang kaya"
+]
+],
+"a": 1,
+"xe": "A white foreigner.",
+"xm": "Orang asing kulit putih."
+},
+{
+"k": "myl-133",
+"t": "MC",
+"d": "H",
+"en": "What does 'cincai' mean?",
+"ms": "Apakah maksud 'cincai'?",
+"o": [
+[
+"Very careful",
+"Sangat berhati-hati"
+],
+[
+"Delicious",
+"Sedap"
+],
+[
+"Expensive",
+"Mahal"
+],
+[
+"Anything goes, done carelessly",
+"Ikut suka, sambil lewa"
+]
+],
+"a": 3,
+"xe": "From Hokkien.",
+"xm": "Daripada bahasa Hokkien."
+},
+{
+"k": "myl-134",
+"t": "MC",
+"d": "H",
+"en": "What does 'slumber' mean in Malaysian slang?",
+"ms": "Apakah maksud 'slumber' dalam slanga Malaysia?",
+"o": [
+[
+"Relaxed, nonchalant",
+"Bersahaja, selamba"
+],
+[
+"Asleep",
+"Tertidur"
+],
+[
+"Very busy",
+"Sangat sibuk"
+],
+[
+"Lazy only",
+"Malas sahaja"
+]
+],
+"a": 0,
+"xe": "From 'selamba'.",
+"xm": "Daripada 'selamba'."
+},
+{
+"k": "myl-135",
+"t": "MC",
+"d": "H",
+"en": "What does 'terror' mean in Malaysian slang?",
+"ms": "Apakah maksud 'terror' dalam slanga Malaysia?",
+"o": [
+[
+"Very good, impressive",
+"Sangat hebat"
+],
+[
+"Scary",
+"Menakutkan"
+],
+[
+"Angry",
+"Marah"
+],
+[
+"Late",
+"Lewat"
+]
+],
+"a": 0,
+"xe": "'Wah, terror lah you!'",
+"xm": "'Wah, terror lah you!'"
+},
+{
+"k": "myl-136",
+"t": "MC",
+"d": "H",
+"en": "What does 'gelabah' mean?",
+"ms": "Apakah maksud 'gelabah'?",
+"o": [
+[
+"Flustered, panicky",
+"Kelam-kabut"
+],
+[
+"Calm",
+"Tenang"
+],
+[
+"Sleepy",
+"Mengantuk"
+],
+[
+"Greedy",
+"Tamak"
+]
+],
+"a": 0,
+"xe": "Gelabah = panicky.",
+"xm": "Gelabah = kelam-kabut."
+},
+{
+"k": "myl-137",
+"t": "TF",
+"d": "H",
+"en": "In Kedah, Kelantan and Terengganu, the weekend is Friday and Saturday.",
+"ms": "Di Kedah, Kelantan dan Terengganu, hujung minggu ialah Jumaat dan Sabtu.",
+"a": true,
+"xe": "Most other states use Saturday and Sunday.",
+"xm": "Kebanyakan negeri lain menggunakan Sabtu dan Ahad."
+},
+{
+"k": "myl-138",
+"t": "TF",
+"d": "H",
+"en": "UPSR, the primary school exam, was abolished in 2021.",
+"ms": "UPSR, peperiksaan sekolah rendah, dimansuhkan pada 2021.",
+"a": true,
+"xe": "Replaced by school-based assessment.",
+"xm": "Digantikan dengan pentaksiran bilik darjah."
+},
+{
+"k": "myl-139",
+"t": "TF",
+"d": "H",
+"en": "Government clinics charge Malaysians a small registration fee of about RM1.",
+"ms": "Klinik kesihatan kerajaan mengenakan bayaran pendaftaran kecil kira-kira RM1.",
+"a": true,
+"xe": "Outpatient care is heavily subsidised.",
+"xm": "Rawatan pesakit luar sangat disubsidi."
+},
+{
+"k": "myl-140",
+"t": "TF",
+"d": "H",
+"en": "Malaysia's highways mostly charge tolls.",
+"ms": "Kebanyakan lebuh raya Malaysia mengenakan tol.",
+"a": true,
+"xe": "Many are run by concessionaires.",
+"xm": "Banyak dikendalikan syarikat konsesi."
+},
+{
+"k": "myl-141",
+"t": "NUM",
+"d": "H",
+"en": "How many years does a new driver keep the probationary 'P' licence?",
+"ms": "Berapa tahun pemandu baharu memegang lesen percubaan 'P'?",
+"a": 2,
+"xe": "Two years.",
+"xm": "Dua tahun."
+},
+{
+"k": "myl-142",
+"t": "MC",
+"d": "X",
+"en": "What does the last digit of a MyKad number tell you?",
+"ms": "Apakah yang ditunjukkan oleh digit terakhir nombor MyKad?",
+"o": [
+[
+"Gender (odd male, even female)",
+"Jantina (ganjil lelaki, genap perempuan)"
+],
+[
+"Religion",
+"Agama"
+],
+[
+"Blood type",
+"Jenis darah"
+],
+[
+"State",
+"Negeri"
+]
+],
+"a": 0,
+"xe": "Odd = male, even = female.",
+"xm": "Ganjil = lelaki, genap = perempuan."
+},
+{
+"k": "myl-143",
+"t": "MC",
+"d": "X",
+"en": "What do the first six digits of a MyKad number show?",
+"ms": "Apakah yang ditunjukkan enam digit pertama nombor MyKad?",
+"o": [
+[
+"Phone number",
+"Nombor telefon"
+],
+[
+"Year of issue",
+"Tahun dikeluarkan"
+],
+[
+"Date of birth",
+"Tarikh lahir"
+],
+[
+"Postcode",
+"Poskod"
+]
+],
+"a": 2,
+"xe": "YYMMDD.",
+"xm": "YYMMDD."
+},
+{
+"k": "myl-144",
+"t": "MC",
+"d": "X",
+"en": "What do the 7th and 8th digits of a MyKad number show?",
+"ms": "Apakah yang ditunjukkan digit ke-7 dan ke-8 nombor MyKad?",
+"o": [
+[
+"Place of birth code",
+"Kod tempat lahir"
+],
+[
+"Gender",
+"Jantina"
+],
+[
+"Religion",
+"Agama"
+],
+[
+"Blood type",
+"Jenis darah"
+]
+],
+"a": 0,
+"xe": "A state or country code.",
+"xm": "Kod negeri atau negara."
+},
+{
+"k": "myl-145",
+"t": "MC",
+"d": "X",
+"en": "Which letter is used on Malaysian military vehicle plates?",
+"ms": "Huruf manakah digunakan pada plat kenderaan tentera Malaysia?",
+"o": [
+[
+"T",
+"T"
+],
+[
+"Z",
+"Z"
+],
+[
+"X",
+"X"
+],
+[
+"M",
+"M"
+]
+],
+"a": 1,
+"xe": "Z.",
+"xm": "Z."
+},
+{
+"k": "myl-146",
+"t": "MC",
+"d": "X",
+"en": "Which letter is used on car plates from Labuan?",
+"ms": "Huruf manakah digunakan pada plat kereta dari Labuan?",
+"o": [
+[
+"L",
+"L"
+],
+[
+"B",
+"B"
+],
+[
+"W",
+"W"
+],
+[
+"S",
+"S"
+]
+],
+"a": 0,
+"xe": "L.",
+"xm": "L."
+},
+{
+"k": "myl-147",
+"t": "MC",
+"d": "X",
+"en": "Which letter series was added for new Kuala Lumpur plates after W ran out?",
+"ms": "Siri huruf manakah ditambah untuk plat baharu Kuala Lumpur selepas W habis?",
+"o": [
+[
+"U",
+"U"
+],
+[
+"K",
+"K"
+],
+[
+"V",
+"V"
+],
+[
+"Y",
+"Y"
+]
+],
+"a": 2,
+"xe": "V.",
+"xm": "V."
+},
+{
+"k": "myl-148",
+"t": "MC",
+"d": "X",
+"en": "How many digits are in a Malaysian postcode?",
+"ms": "Berapakah digit dalam poskod Malaysia?",
+"o": [
+[
+"6",
+"6"
+],
+[
+"3",
+"3"
+],
+[
+"5",
+"5"
+],
+[
+"4",
+"4"
+]
+],
+"a": 2,
+"xe": "Five digits.",
+"xm": "Lima digit."
+},
+{
+"k": "myl-149",
+"t": "MC",
+"d": "X",
+"en": "Kuala Lumpur postcodes start with which digit?",
+"ms": "Poskod Kuala Lumpur bermula dengan digit apa?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"1",
+"1"
+],
+[
+"8",
+"8"
+],
+[
+"9",
+"9"
+]
+],
+"a": 0,
+"xe": "E.g. 50450.",
+"xm": "Contoh 50450."
+},
+{
+"k": "myl-150",
+"t": "MC",
+"d": "X",
+"en": "What is the landline area code for Penang?",
+"ms": "Apakah kod kawasan talian tetap Pulau Pinang?",
+"o": [
+[
+"04",
+"04"
+],
+[
+"05",
+"05"
+],
+[
+"06",
+"06"
+],
+[
+"07",
+"07"
+]
+],
+"a": 0,
+"xe": "04 also covers Kedah and Perlis.",
+"xm": "04 juga meliputi Kedah dan Perlis."
+},
+{
+"k": "myl-151",
+"t": "MC",
+"d": "X",
+"en": "What is the landline area code for Johor?",
+"ms": "Apakah kod kawasan talian tetap Johor?",
+"o": [
+[
+"07",
+"07"
+],
+[
+"06",
+"06"
+],
+[
+"04",
+"04"
+],
+[
+"09",
+"09"
+]
+],
+"a": 0,
+"xe": "07.",
+"xm": "07."
+},
+{
+"k": "myl-152",
+"t": "MC",
+"d": "X",
+"en": "What is the landline area code for Perak?",
+"ms": "Apakah kod kawasan talian tetap Perak?",
+"o": [
+[
+"06",
+"06"
+],
+[
+"03",
+"03"
+],
+[
+"05",
+"05"
+],
+[
+"04",
+"04"
+]
+],
+"a": 2,
+"xe": "05.",
+"xm": "05."
+},
+{
+"k": "myl-153",
+"t": "MC",
+"d": "X",
+"en": "What is the landline area code for Kota Kinabalu?",
+"ms": "Apakah kod kawasan talian tetap Kota Kinabalu?",
+"o": [
+[
+"084",
+"084"
+],
+[
+"088",
+"088"
+],
+[
+"082",
+"082"
+],
+[
+"089",
+"089"
+]
+],
+"a": 1,
+"xe": "088.",
+"xm": "088."
+},
+{
+"k": "myl-154",
+"t": "MC",
+"d": "X",
+"en": "What is the landline area code for Kuching?",
+"ms": "Apakah kod kawasan talian tetap Kuching?",
+"o": [
+[
+"086",
+"086"
+],
+[
+"082",
+"082"
+],
+[
+"088",
+"088"
+],
+[
+"085",
+"085"
+]
+],
+"a": 1,
+"xe": "082.",
+"xm": "082."
+},
+{
+"k": "myl-155",
+"t": "MC",
+"d": "X",
+"en": "When did Peninsular Malaysia adopt the same time zone as Sabah and Sarawak?",
+"ms": "Bilakah Semenanjung Malaysia menggunakan zon waktu yang sama dengan Sabah dan Sarawak?",
+"o": [
+[
+"1 January 2000",
+"1 Januari 2000"
+],
+[
+"1 January 1982",
+"1 Januari 1982"
+],
+[
+"31 August 1957",
+"31 Ogos 1957"
+],
+[
+"16 September 1963",
+"16 September 1963"
+]
+],
+"a": 1,
+"xe": "Clocks moved forward 30 minutes.",
+"xm": "Jam dicepatkan 30 minit."
+},
+{
+"k": "myl-156",
+"t": "MC",
+"d": "X",
+"en": "How many seats does the Dewan Rakyat have?",
+"ms": "Berapakah kerusi dalam Dewan Rakyat?",
+"o": [
+[
+"200",
+"200"
+],
+[
+"192",
+"192"
+],
+[
+"250",
+"250"
+],
+[
+"222",
+"222"
+]
+],
+"a": 3,
+"xe": "222 elected seats.",
+"xm": "222 kerusi."
+},
+{
+"k": "myl-157",
+"t": "MC",
+"d": "X",
+"en": "What is the purple mark put on a voter's finger in Malaysian elections?",
+"ms": "Apakah tanda ungu yang diletakkan pada jari pengundi?",
+"o": [
+[
+"Henna",
+"Inai"
+],
+[
+"Paint",
+"Cat"
+],
+[
+"A stamp",
+"Cop"
+],
+[
+"Indelible ink",
+"Dakwat kekal"
+]
+],
+"a": 3,
+"xe": "To prevent double voting.",
+"xm": "Untuk mengelakkan undi berganda."
+},
+{
+"k": "myl-158",
+"t": "MC",
+"d": "X",
+"en": "Which KL tunnel doubles as a stormwater channel and a road?",
+"ms": "Terowong KL manakah berfungsi sebagai saluran air banjir dan jalan raya?",
+"o": [
+[
+"SMART Tunnel",
+"Terowong SMART"
+],
+[
+"Penchala Link",
+"Penchala Link"
+],
+[
+"Duke Tunnel",
+"Terowong DUKE"
+],
+[
+"Genting Tunnel",
+"Terowong Genting"
+]
+],
+"a": 0,
+"xe": "Opened in 2007.",
+"xm": "Dibuka pada 2007."
+},
+{
+"k": "myl-159",
+"t": "MC",
+"d": "X",
+"en": "Which Penang street art mural shows two children on a bicycle?",
+"ms": "Mural seni jalanan Pulau Pinang manakah menunjukkan dua kanak-kanak menunggang basikal?",
+"o": [
+[
+"Little Children (Ai Weiwei)",
+"Little Children (Ai Weiwei)"
+],
+[
+"Children on a Bicycle (Ernest Zacharevic)",
+"Children on a Bicycle (Ernest Zacharevic)"
+],
+[
+"Boy on a Bike (Banksy)",
+"Boy on a Bike (Banksy)"
+],
+[
+"Kampung Boy (Lat)",
+"Kampung Boy (Lat)"
+]
+],
+"a": 1,
+"xe": "By Lithuanian artist Ernest Zacharevic, 2012.",
+"xm": "Oleh artis Lithuania Ernest Zacharevic, 2012."
+},
+{
+"k": "myl-160",
+"t": "MC",
+"d": "X",
+"en": "What is the late-night meal after tarawih prayers in Ramadan called?",
+"ms": "Apakah nama jamuan selepas solat tarawih pada bulan Ramadan?",
+"o": [
+[
+"Kenduri",
+"Kenduri"
+],
+[
+"Moreh",
+"Moreh"
+],
+[
+"Sahur",
+"Sahur"
+],
+[
+"Iftar",
+"Iftar"
+]
+],
+"a": 1,
+"xe": "Moreh.",
+"xm": "Moreh."
+},
+{
+"k": "myl-161",
+"t": "MC",
+"d": "X",
+"en": "What does 'ang moh' mean in Hokkien slang?",
+"ms": "Apakah maksud 'ang moh' dalam slanga Hokkien?",
+"o": [
+[
+"A friend",
+"Kawan"
+],
+[
+"A Westerner (literally 'red hair')",
+"Orang Barat ('rambut merah')"
+],
+[
+"A rich man",
+"Orang kaya"
+],
+[
+"A boss",
+"Bos"
+]
+],
+"a": 1,
+"xe": "Literally 'red hair'.",
+"xm": "Secara harfiah 'rambut merah'."
+},
+{
+"k": "myl-162",
+"t": "MC",
+"d": "X",
+"en": "What does 'macha' mean among Malaysian friends?",
+"ms": "Apakah maksud 'macha' antara kawan di Malaysia?",
+"o": [
+[
+"Boss",
+"Bos"
+],
+[
+"Enemy",
+"Musuh"
+],
+[
+"Teacher",
+"Cikgu"
+],
+[
+"Buddy (from Tamil)",
+"Kawan (daripada Tamil)"
+]
+],
+"a": 3,
+"xe": "Tamil for brother-in-law, used like 'bro'.",
+"xm": "Bahasa Tamil 'ipar', digunakan seperti 'bro'."
+},
+{
+"k": "myl-163",
+"t": "MC",
+"d": "X",
+"en": "What does 'sui' mean in Cantonese-influenced Malaysian slang?",
+"ms": "Apakah maksud 'sui' dalam slanga Kantonis Malaysia?",
+"o": [
+[
+"Beautiful",
+"Cantik"
+],
+[
+"Ugly",
+"Hodoh"
+],
+[
+"Water",
+"Air"
+],
+[
+"Sour",
+"Masam"
+]
+],
+"a": 0,
+"xe": "'Wah, very sui!'",
+"xm": "'Wah, very sui!'"
+},
+{
+"k": "myl-164",
+"t": "MC",
+"d": "X",
+"en": "Which Malaysian English word means 'show off'?",
+"ms": "Perkataan bahasa Inggeris Malaysia manakah bermaksud 'menunjuk-nunjuk'?",
+"o": [
+[
+"Slumber",
+"Slumber"
+],
+[
+"Outstation",
+"Outstation"
+],
+[
+"Action",
+"Action"
+],
+[
+"Terror",
+"Terror"
+]
+],
+"a": 2,
+"xe": "'Don't be so action lah!'",
+"xm": "'Jangan action sangat lah!'"
+},
+{
+"k": "myl-165",
+"t": "MC",
+"d": "X",
+"en": "When did the first MRT line in the Klang Valley fully open?",
+"ms": "Bilakah laluan MRT pertama di Lembah Klang dibuka sepenuhnya?",
+"o": [
+[
+"2017",
+"2017"
+],
+[
+"2012",
+"2012"
+],
+[
+"2020",
+"2020"
+],
+[
+"2023",
+"2023"
+]
+],
+"a": 0,
+"xe": "Kajang Line, July 2017.",
+"xm": "Laluan Kajang, Julai 2017."
+},
+{
+"k": "myl-166",
+"t": "MC",
+"d": "X",
+"en": "Which year did the KL Monorail begin service?",
+"ms": "Pada tahun berapakah Monorel KL mula beroperasi?",
+"o": [
+[
+"1995",
+"1995"
+],
+[
+"2003",
+"2003"
+],
+[
+"1998",
+"1998"
+],
+[
+"2010",
+"2010"
+]
+],
+"a": 1,
+"xe": "August 2003.",
+"xm": "Ogos 2003."
+},
+{
+"k": "myl-167",
+"t": "MC",
+"d": "X",
+"en": "Which year did Legoland Malaysia open?",
+"ms": "Pada tahun berapakah Legoland Malaysia dibuka?",
+"o": [
+[
+"2005",
+"2005"
+],
+[
+"2016",
+"2016"
+],
+[
+"2009",
+"2009"
+],
+[
+"2012",
+"2012"
+]
+],
+"a": 3,
+"xe": "The first Legoland in Asia.",
+"xm": "Legoland pertama di Asia."
+},
+{
+"k": "myl-168",
+"t": "MC",
+"d": "X",
+"en": "Which year did Zoo Negara open?",
+"ms": "Pada tahun berapakah Zoo Negara dibuka?",
+"o": [
+[
+"1963",
+"1963"
+],
+[
+"1957",
+"1957"
+],
+[
+"1975",
+"1975"
+],
+[
+"1985",
+"1985"
+]
+],
+"a": 0,
+"xe": "November 1963.",
+"xm": "November 1963."
+},
+{
+"k": "myl-169",
+"t": "MC",
+"d": "X",
+"en": "When did the National Service Training Programme (PLKN) first start?",
+"ms": "Bilakah Program Latihan Khidmat Negara (PLKN) mula dilaksanakan?",
+"o": [
+[
+"2015",
+"2015"
+],
+[
+"2004",
+"2004"
+],
+[
+"1998",
+"1998"
+],
+[
+"2010",
+"2010"
+]
+],
+"a": 1,
+"xe": "February 2004.",
+"xm": "Februari 2004."
+},
+{
+"k": "myl-170",
+"t": "MC",
+"d": "X",
+"en": "Which shopping mall in Petaling Jaya is among the largest in Malaysia?",
+"ms": "Pusat beli-belah manakah di Petaling Jaya antara yang terbesar di Malaysia?",
+"o": [
+[
+"Sunway Pyramid",
+"Sunway Pyramid"
+],
+[
+"Pavilion KL",
+"Pavilion KL"
+],
+[
+"Suria KLCC",
+"Suria KLCC"
+],
+[
+"1 Utama",
+"1 Utama"
+]
+],
+"a": 3,
+"xe": "1 Utama in Bandar Utama.",
+"xm": "1 Utama di Bandar Utama."
+},
+{
+"k": "myl-171",
+"t": "MC",
+"d": "X",
+"en": "Which Shah Alam attraction is famous for its LED light displays?",
+"ms": "Tarikan Shah Alam manakah terkenal dengan paparan lampu LED?",
+"o": [
+[
+"Mines Wonderland",
+"Mines Wonderland"
+],
+[
+"Saloma Bridge",
+"Saloma Bridge"
+],
+[
+"i-City",
+"i-City"
+],
+[
+"Sunway Lagoon",
+"Sunway Lagoon"
+]
+],
+"a": 2,
+"xe": "i-City.",
+"xm": "i-City."
+},
+{
+"k": "myl-172",
+"t": "MC",
+"d": "X",
+"en": "Which KL bridge, named after a famous singer, links Kampung Baru with KLCC?",
+"ms": "Jambatan KL manakah, dinamakan sempena penyanyi terkenal, menghubungkan Kampung Baru dengan KLCC?",
+"o": [
+[
+"Sudirman Bridge",
+"Jambatan Sudirman"
+],
+[
+"Siti Bridge",
+"Jambatan Siti"
+],
+[
+"Saloma Link",
+"Jambatan Saloma"
+],
+[
+"P. Ramlee Bridge",
+"Jambatan P. Ramlee"
+]
+],
+"a": 2,
+"xe": "Saloma Link, opened in 2020.",
+"xm": "Jambatan Saloma, dibuka pada 2020."
+},
+{
+"k": "myl-173",
+"t": "TF",
+"d": "X",
+"en": "Malaysia's old 1 sen coins are still legal tender.",
+"ms": "Syiling 1 sen lama masih sah diperlakukan.",
+"a": true,
+"xe": "They were withdrawn from circulation, not demonetised.",
+"xm": "Ia ditarik dari edaran, bukan dibatalkan."
+},
+{
+"k": "myl-174",
+"t": "TF",
+"d": "X",
+"en": "Peninsular Malaysia once used UTC+7:30.",
+"ms": "Semenanjung Malaysia pernah menggunakan UTC+7:30.",
+"a": true,
+"xe": "Until the end of 1981.",
+"xm": "Sehingga akhir 1981."
+},
+{
+"k": "myl-175",
+"t": "TF",
+"d": "X",
+"en": "The KL Bird Park is next to the Perdana Botanical Garden.",
+"ms": "Taman Burung KL bersebelahan Taman Botani Perdana.",
+"a": true,
+"xe": "In the Lake Gardens area.",
+"xm": "Di kawasan Taman Tasik."
+},
+{
+"k": "myl-176",
+"t": "TF",
+"d": "X",
+"en": "Malaysian postcodes for Sabah start with 8 or 9.",
+"ms": "Poskod Sabah bermula dengan 8 atau 9.",
+"a": true,
+"xe": "E.g. 88000 Kota Kinabalu, 90000 Sandakan.",
+"xm": "Contoh 88000 Kota Kinabalu, 90000 Sandakan."
+},
+{
+"k": "myl-177",
+"t": "NUM",
+"d": "X",
+"en": "In what year was MyKad introduced?",
+"ms": "Pada tahun berapakah MyKad diperkenalkan?",
+"a": 2001,
+"xe": "September 2001.",
+"xm": "September 2001."
+},
+{
+"k": "myl-178",
+"t": "MC",
+"d": "E",
+"en": "What is a 'kedai runcit' in English?",
+"ms": "Apakah 'kedai runcit' dalam bahasa Inggeris?",
+"o": [
+[
+"A bakery",
+"A bakery"
+],
+[
+"A bookshop",
+"A bookshop"
+],
+[
+"A pharmacy",
+"A pharmacy"
+],
+[
+"A sundry shop",
+"A sundry shop"
+]
+],
+"a": 3,
+"xe": "A small neighbourhood grocery.",
+"xm": "Kedai barangan harian kecil."
+},
+{
+"k": "myl-179",
+"t": "MC",
+"d": "E",
+"en": "What is 'Bomba' in Malaysia?",
+"ms": "Apakah 'Bomba' di Malaysia?",
+"o": [
+[
+"A bank",
+"Bank"
+],
+[
+"The fire and rescue department",
+"Jabatan bomba dan penyelamat"
+],
+[
+"The police",
+"Polis"
+],
+[
+"The army",
+"Tentera"
+]
+],
+"a": 1,
+"xe": "Bomba.",
+"xm": "Bomba."
+},
+{
+"k": "myl-180",
+"t": "MC",
+"d": "E",
+"en": "What is a 'surau'?",
+"ms": "Apakah 'surau'?",
+"o": [
+[
+"A market",
+"Pasar"
+],
+[
+"A school",
+"Sekolah"
+],
+[
+"A clinic",
+"Klinik"
+],
+[
+"A small Muslim prayer room or hall",
+"Bilik atau dewan solat kecil"
+]
+],
+"a": 3,
+"xe": "Found in malls, offices and villages.",
+"xm": "Terdapat di pusat beli-belah, pejabat dan kampung."
+},
+{
+"k": "myl-181",
+"t": "MC",
+"d": "E",
+"en": "What is a 'balai polis'?",
+"ms": "Apakah 'balai polis'?",
+"o": [
+[
+"A library",
+"Perpustakaan"
+],
+[
+"A police station",
+"Balai polis"
+],
+[
+"A post office",
+"Pejabat pos"
+],
+[
+"A fire station",
+"Balai bomba"
+]
+],
+"a": 1,
+"xe": "Balai polis = police station.",
+"xm": "Balai polis."
+},
+{
+"k": "myl-182",
+"t": "MC",
+"d": "H",
+"en": "What is the minimum age to get a car driving licence in Malaysia?",
+"ms": "Apakah umur minimum untuk mendapatkan lesen memandu kereta di Malaysia?",
+"o": [
+[
+"21",
+"21"
+],
+[
+"17",
+"17"
+],
+[
+"16",
+"16"
+],
+[
+"18",
+"18"
+]
+],
+"a": 1,
+"xe": "17 years old.",
+"xm": "17 tahun."
+},
+{
+"k": "myl-183",
+"t": "MC",
+"d": "H",
+"en": "Which KL market is one of the city's biggest wet markets?",
+"ms": "Pasar KL manakah antara pasar basah terbesar di bandar raya?",
+"o": [
+[
+"Pavilion",
+"Pavilion"
+],
+[
+"Chow Kit",
+"Chow Kit"
+],
+[
+"Central Market",
+"Central Market"
+],
+[
+"Mid Valley",
+"Mid Valley"
+]
+],
+"a": 1,
+"xe": "Chow Kit Market.",
+"xm": "Pasar Chow Kit."
+},
+{
+"k": "myl-184",
+"t": "MC",
+"d": "H",
+"en": "What is a 'pasar tani'?",
+"ms": "Apakah 'pasar tani'?",
+"o": [
+[
+"A car park",
+"Tempat letak kereta"
+],
+[
+"A bus stop",
+"Hentian bas"
+],
+[
+"A farmers' market",
+"Pasar petani"
+],
+[
+"A night club",
+"Kelab malam"
+]
+],
+"a": 2,
+"xe": "Fresh produce sold by farmers.",
+"xm": "Hasil segar dijual oleh petani."
+},
+{
+"k": "myl-185",
+"t": "MC",
+"d": "H",
+"en": "Which department handles Malaysian passports?",
+"ms": "Jabatan manakah menguruskan pasport Malaysia?",
+"o": [
+[
+"JPJ",
+"JPJ"
+],
+[
+"JPN",
+"JPN"
+],
+[
+"LHDN",
+"LHDN"
+],
+[
+"Imigresen (Immigration)",
+"Jabatan Imigresen"
+]
+],
+"a": 3,
+"xe": "The Immigration Department.",
+"xm": "Jabatan Imigresen."
+},
+{
+"k": "myl-186",
+"t": "MC",
+"d": "H",
+"en": "Which agency collects income tax in Malaysia?",
+"ms": "Agensi manakah mengutip cukai pendapatan di Malaysia?",
+"o": [
+[
+"JPJ",
+"JPJ"
+],
+[
+"Bank Negara",
+"Bank Negara"
+],
+[
+"LHDN (Inland Revenue Board)",
+"LHDN"
+],
+[
+"Kastam",
+"Kastam"
+]
+],
+"a": 2,
+"xe": "Lembaga Hasil Dalam Negeri.",
+"xm": "Lembaga Hasil Dalam Negeri."
+},
+{
+"k": "myl-187",
+"t": "MC",
+"d": "H",
+"en": "What is PDRM?",
+"ms": "Apakah PDRM?",
+"o": [
+[
+"The Royal Malaysia Police",
+"Polis Diraja Malaysia"
+],
+[
+"The army",
+"Tentera"
+],
+[
+"The fire brigade",
+"Bomba"
+],
+[
+"A bank",
+"Bank"
+]
+],
+"a": 0,
+"xe": "Polis Diraja Malaysia.",
+"xm": "Polis Diraja Malaysia."
+},
+{
+"k": "myl-188",
+"t": "MC",
+"d": "H",
+"en": "Which KL airport terminal for low-cost flights opened in 2014?",
+"ms": "Terminal lapangan terbang KL manakah untuk penerbangan tambang murah dibuka pada 2014?",
+"o": [
+[
+"Senai",
+"Senai"
+],
+[
+"klia2",
+"klia2"
+],
+[
+"LCCT",
+"LCCT"
+],
+[
+"Subang",
+"Subang"
+]
+],
+"a": 1,
+"xe": "klia2 replaced the old LCCT.",
+"xm": "klia2 menggantikan LCCT lama."
+},
+{
+"k": "myl-189",
+"t": "MC",
+"d": "H",
+"en": "Which tourism campaign year has Malaysia promoted for 2026?",
+"ms": "Tahun kempen pelancongan manakah dipromosikan Malaysia untuk 2026?",
+"o": [
+[
+"Cuti-Cuti 2026",
+"Cuti-Cuti 2026"
+],
+[
+"Malaysia Boleh 2026",
+"Malaysia Boleh 2026"
+],
+[
+"Truly Asia Year",
+"Truly Asia Year"
+],
+[
+"Visit Malaysia 2026",
+"Tahun Melawat Malaysia 2026"
+]
+],
+"a": 3,
+"xe": "Visit Malaysia Year 2026.",
+"xm": "Tahun Melawat Malaysia 2026."
+},
+{
+"k": "myl-190",
+"t": "MC",
+"d": "H",
+"en": "How do Malaysians usually call a motorcycle informally?",
+"ms": "Apakah panggilan tidak rasmi rakyat Malaysia untuk motosikal?",
+"o": [
+[
+"Lori",
+"Lori"
+],
+[
+"Motor",
+"Motor"
+],
+[
+"Kereta",
+"Kereta"
+],
+[
+"Basikal",
+"Basikal"
+]
+],
+"a": 1,
+"xe": "'Motor'.",
+"xm": "'Motor'."
+},
+{
+"k": "myl-191",
+"t": "MC",
+"d": "H",
+"en": "Which railway goes up Penang Hill?",
+"ms": "Kereta api manakah naik ke Bukit Bendera?",
+"o": [
+[
+"KTM ETS",
+"KTM ETS"
+],
+[
+"LRT",
+"LRT"
+],
+[
+"Monorail",
+"Monorel"
+],
+[
+"Penang Hill Railway (funicular)",
+"Keretapi Bukit Bendera"
+]
+],
+"a": 3,
+"xe": "A funicular railway.",
+"xm": "Kereta api funikular."
+},
+{
+"k": "myl-192",
+"t": "TF",
+"d": "H",
+"en": "KL Sentral is a hub for KTM, LRT, MRT, monorail and the KLIA Ekspres.",
+"ms": "KL Sentral hab untuk KTM, LRT, MRT, monorel dan KLIA Ekspres.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "myl-193",
+"t": "TF",
+"d": "H",
+"en": "The RELA corps is made up of volunteers.",
+"ms": "Pasukan RELA terdiri daripada sukarelawan.",
+"a": true,
+"xe": "Ikatan Relawan Rakyat.",
+"xm": "Ikatan Relawan Rakyat."
+},
+{
+"k": "myl-194",
+"t": "MC",
+"d": "X",
+"en": "Which driving licence class is for manual cars?",
+"ms": "Kelas lesen memandu manakah untuk kereta manual?",
+"o": [
+[
+"B2",
+"B2"
+],
+[
+"E",
+"E"
+],
+[
+"D",
+"D"
+],
+[
+"DA",
+"DA"
+]
+],
+"a": 2,
+"xe": "Class D (DA is automatic only).",
+"xm": "Kelas D (DA untuk automatik sahaja)."
+},
+{
+"k": "myl-195",
+"t": "MC",
+"d": "X",
+"en": "Which licence class is for motorcycles up to 250cc?",
+"ms": "Kelas lesen manakah untuk motosikal hingga 250cc?",
+"o": [
+[
+"B",
+"B"
+],
+[
+"D",
+"D"
+],
+[
+"A",
+"A"
+],
+[
+"B2",
+"B2"
+]
+],
+"a": 3,
+"xe": "B2.",
+"xm": "B2."
+},
+{
+"k": "myl-196",
+"t": "MC",
+"d": "X",
+"en": "When did Kuala Lumpur's first LRT line open?",
+"ms": "Bilakah laluan LRT pertama Kuala Lumpur dibuka?",
+"o": [
+[
+"1990",
+"1990"
+],
+[
+"2001",
+"2001"
+],
+[
+"2005",
+"2005"
+],
+[
+"1996",
+"1996"
+]
+],
+"a": 3,
+"xe": "The STAR LRT (now Ampang Line), 1996.",
+"xm": "STAR LRT (kini Laluan Ampang), 1996."
+},
+{
+"k": "myl-197",
+"t": "MC",
+"d": "X",
+"en": "When did KL Sentral station open?",
+"ms": "Bilakah stesen KL Sentral dibuka?",
+"o": [
+[
+"2008",
+"2008"
+],
+[
+"1998",
+"1998"
+],
+[
+"2001",
+"2001"
+],
+[
+"1995",
+"1995"
+]
+],
+"a": 2,
+"xe": "April 2001.",
+"xm": "April 2001."
+},
+{
+"k": "myl-198",
+"t": "MC",
+"d": "X",
+"en": "How tall is KL Tower (Menara Kuala Lumpur), roughly?",
+"ms": "Berapakah anggaran ketinggian Menara Kuala Lumpur?",
+"o": [
+[
+"300 m",
+"300 m"
+],
+[
+"452 m",
+"452 m"
+],
+[
+"518 m",
+"518 m"
+],
+[
+"421 m",
+"421 m"
+]
+],
+"a": 3,
+"xe": "About 421 m.",
+"xm": "Kira-kira 421 m."
+},
+{
+"k": "myl-199",
+"t": "MC",
+"d": "X",
+"en": "When was Kampung Baru set aside as a Malay settlement in Kuala Lumpur?",
+"ms": "Bilakah Kampung Baru dirizabkan sebagai penempatan Melayu di Kuala Lumpur?",
+"o": [
+[
+"1900",
+"1900"
+],
+[
+"1957",
+"1957"
+],
+[
+"1880",
+"1880"
+],
+[
+"1930",
+"1930"
+]
+],
+"a": 0,
+"xe": "Gazetted in 1900.",
+"xm": "Diwartakan pada 1900."
+},
+{
+"k": "myl-200",
+"t": "MC",
+"d": "X",
+"en": "When did the MRT Putrajaya Line fully open?",
+"ms": "Bilakah Laluan MRT Putrajaya dibuka sepenuhnya?",
+"o": [
+[
+"2020",
+"2020"
+],
+[
+"2025",
+"2025"
+],
+[
+"2023",
+"2023"
+],
+[
+"2017",
+"2017"
+]
+],
+"a": 2,
+"xe": "March 2023.",
+"xm": "Mac 2023."
+},
+{
+"k": "myl-201",
+"t": "MC",
+"d": "X",
+"en": "Which Klang Valley LRT line runs driverless trains?",
+"ms": "Laluan LRT Lembah Klang manakah menggunakan tren tanpa pemandu?",
+"o": [
+[
+"Ampang Line",
+"Laluan Ampang"
+],
+[
+"KTM Komuter",
+"KTM Komuter"
+],
+[
+"Monorail",
+"Monorel"
+],
+[
+"Kelana Jaya Line",
+"Laluan Kelana Jaya"
+]
+],
+"a": 3,
+"xe": "The Kelana Jaya Line is automated.",
+"xm": "Laluan Kelana Jaya automatik."
+},
+{
+"k": "myl-202",
+"t": "MC",
+"d": "X",
+"en": "When is National Sports Day (Hari Sukan Negara) held?",
+"ms": "Bilakah Hari Sukan Negara diadakan?",
+"o": [
+[
+"Second Saturday of October",
+"Sabtu kedua Oktober"
+],
+[
+"31 August",
+"31 Ogos"
+],
+[
+"First Monday of June",
+"Isnin pertama Jun"
+],
+[
+"1 May",
+"1 Mei"
+]
+],
+"a": 0,
+"xe": "Since 2015.",
+"xm": "Sejak 2015."
+},
+{
+"k": "myl-203",
+"t": "MC",
+"d": "X",
+"en": "In which year did Sunway Lagoon open?",
+"ms": "Pada tahun berapakah Sunway Lagoon dibuka?",
+"o": [
+[
+"2008",
+"2008"
+],
+[
+"1993",
+"1993"
+],
+[
+"1985",
+"1985"
+],
+[
+"2000",
+"2000"
+]
+],
+"a": 1,
+"xe": "1993, on a former mining site.",
+"xm": "1993, di bekas tapak lombong."
+},
+{
+"k": "myl-204",
+"t": "TF",
+"d": "X",
+"en": "Dialling 112 from a mobile phone in Malaysia connects to emergency services.",
+"ms": "Mendail 112 dari telefon bimbit di Malaysia menyambungkan kepada perkhidmatan kecemasan.",
+"a": true,
+"xe": "It redirects to 999.",
+"xm": "Ia dialihkan ke 999."
+},
+{
+"k": "myl-205",
+"t": "TF",
+"d": "X",
+"en": "Sunway Lagoon was built on a former tin mine.",
+"ms": "Sunway Lagoon dibina di bekas lombong bijih timah.",
+"a": true,
+"xe": "A former tin-mining site in Bandar Sunway.",
+"xm": "Bekas tapak lombong di Bandar Sunway."
+},
+{
+"k": "myl-206",
+"t": "TF",
+"d": "X",
+"en": "Kampung Baru is near the Petronas Twin Towers.",
+"ms": "Kampung Baru berhampiran Menara Berkembar Petronas.",
+"a": true,
+"xe": "Linked by Saloma Link.",
+"xm": "Dihubungkan oleh Jambatan Saloma."
+},
+{
+"k": "myl-207",
+"t": "MC",
+"d": "X",
+"en": "Which international dialling prefix do you dial from Malaysia to call abroad?",
+"ms": "Apakah awalan dail antarabangsa untuk membuat panggilan dari Malaysia ke luar negara?",
+"o": [
+[
+"001",
+"001"
+],
+[
+"99",
+"99"
+],
+[
+"00",
+"00"
+],
+[
+"011",
+"011"
+]
+],
+"a": 2,
+"xe": "Dial 00, then the country code.",
+"xm": "Dail 00, kemudian kod negara."
 }
 ]
 }
