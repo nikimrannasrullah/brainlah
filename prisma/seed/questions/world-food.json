@@ -915,6 +915,4318 @@
 "a": 3,
 "xe": "1 tablespoon = 3 teaspoons (about 15 ml).",
 "xm": "1 sudu besar = 3 sudu teh (kira-kira 15 ml)."
+},
+{
+"k": "wf-041",
+"t": "MC",
+"d": "E",
+"en": "Which country is famous for spaghetti and lasagne?",
+"ms": "Negara manakah terkenal dengan spageti dan lasagna?",
+"o": [
+[
+"France",
+"Perancis"
+],
+[
+"Spain",
+"Sepanyol"
+],
+[
+"Greece",
+"Greece"
+],
+[
+"Italy",
+"Itali"
+]
+],
+"a": 3,
+"xe": "Italy.",
+"xm": "Itali."
+},
+{
+"k": "wf-042",
+"t": "MC",
+"d": "E",
+"en": "Which fast food is a beef patty in a bun?",
+"ms": "Makanan segera manakah ialah patty daging dalam roti?",
+"o": [
+[
+"Hot dog",
+"Hot dog"
+],
+[
+"Taco",
+"Taco"
+],
+[
+"Kebab",
+"Kebab"
+],
+[
+"Burger",
+"Burger"
+]
+],
+"a": 3,
+"xe": "A burger.",
+"xm": "Burger."
+},
+{
+"k": "wf-043",
+"t": "MC",
+"d": "E",
+"en": "What is a sausage in a long bun called?",
+"ms": "Apakah nama sosej dalam roti panjang?",
+"o": [
+[
+"Sandwich",
+"Sandwich"
+],
+[
+"Wrap",
+"Wrap"
+],
+[
+"Hot dog",
+"Hot dog"
+],
+[
+"Burger",
+"Burger"
+]
+],
+"a": 2,
+"xe": "A hot dog.",
+"xm": "Hot dog."
+},
+{
+"k": "wf-044",
+"t": "MC",
+"d": "E",
+"en": "Which fruit is yellow and curved?",
+"ms": "Buah manakah berwarna kuning dan melengkung?",
+"o": [
+[
+"Grape",
+"Anggur"
+],
+[
+"Orange",
+"Oren"
+],
+[
+"Banana",
+"Pisang"
+],
+[
+"Apple",
+"Epal"
+]
+],
+"a": 2,
+"xe": "Banana.",
+"xm": "Pisang."
+},
+{
+"k": "wf-045",
+"t": "MC",
+"d": "E",
+"en": "Which fruit is used to make orange juice?",
+"ms": "Buah manakah digunakan untuk membuat jus oren?",
+"o": [
+[
+"Mango",
+"Mangga"
+],
+[
+"Apple",
+"Epal"
+],
+[
+"Orange",
+"Oren"
+],
+[
+"Lemon",
+"Lemon"
+]
+],
+"a": 2,
+"xe": "Oranges.",
+"xm": "Oren."
+},
+{
+"k": "wf-046",
+"t": "MC",
+"d": "E",
+"en": "Which drink comes from cows?",
+"ms": "Minuman manakah datang daripada lembu?",
+"o": [
+[
+"Milk",
+"Susu"
+],
+[
+"Coffee",
+"Kopi"
+],
+[
+"Tea",
+"Teh"
+],
+[
+"Juice",
+"Jus"
+]
+],
+"a": 0,
+"xe": "Milk.",
+"xm": "Susu."
+},
+{
+"k": "wf-047",
+"t": "MC",
+"d": "E",
+"en": "What is made by bees?",
+"ms": "Apakah yang dihasilkan oleh lebah?",
+"o": [
+[
+"Butter",
+"Mentega"
+],
+[
+"Sugar",
+"Gula"
+],
+[
+"Honey",
+"Madu"
+],
+[
+"Jam",
+"Jam"
+]
+],
+"a": 2,
+"xe": "Honey.",
+"xm": "Madu."
+},
+{
+"k": "wf-048",
+"t": "MC",
+"d": "E",
+"en": "Which food is made from milk and often comes in blocks or slices?",
+"ms": "Makanan manakah dibuat daripada susu dan selalunya dalam bentuk ketulan atau kepingan?",
+"o": [
+[
+"Bread",
+"Roti"
+],
+[
+"Rice",
+"Nasi"
+],
+[
+"Tofu",
+"Tofu"
+],
+[
+"Cheese",
+"Keju"
+]
+],
+"a": 3,
+"xe": "Cheese.",
+"xm": "Keju."
+},
+{
+"k": "wf-049",
+"t": "MC",
+"d": "E",
+"en": "Popcorn is made from which grain?",
+"ms": "Bertih jagung dibuat daripada bijirin apa?",
+"o": [
+[
+"Rice",
+"Beras"
+],
+[
+"Wheat",
+"Gandum"
+],
+[
+"Oats",
+"Oat"
+],
+[
+"Corn",
+"Jagung"
+]
+],
+"a": 3,
+"xe": "Corn (maize).",
+"xm": "Jagung."
+},
+{
+"k": "wf-050",
+"t": "MC",
+"d": "E",
+"en": "Which country is famous for croissants and baguettes?",
+"ms": "Negara manakah terkenal dengan croissant dan baguette?",
+"o": [
+[
+"Germany",
+"Jerman"
+],
+[
+"Italy",
+"Itali"
+],
+[
+"Japan",
+"Jepun"
+],
+[
+"France",
+"Perancis"
+]
+],
+"a": 3,
+"xe": "France.",
+"xm": "Perancis."
+},
+{
+"k": "wf-051",
+"t": "MC",
+"d": "E",
+"en": "Which vegetable makes people cry when they cut it?",
+"ms": "Sayur manakah membuatkan orang menangis apabila dipotong?",
+"o": [
+[
+"Cabbage",
+"Kubis"
+],
+[
+"Onion",
+"Bawang"
+],
+[
+"Carrot",
+"Lobak merah"
+],
+[
+"Potato",
+"Kentang"
+]
+],
+"a": 1,
+"xe": "Onions.",
+"xm": "Bawang."
+},
+{
+"k": "wf-052",
+"t": "MC",
+"d": "E",
+"en": "French fries are made from which vegetable?",
+"ms": "Kentang goreng dibuat daripada sayur apa?",
+"o": [
+[
+"Cassava",
+"Ubi kayu"
+],
+[
+"Potato",
+"Kentang"
+],
+[
+"Carrot",
+"Lobak merah"
+],
+[
+"Sweet corn",
+"Jagung manis"
+]
+],
+"a": 1,
+"xe": "Potatoes.",
+"xm": "Kentang."
+},
+{
+"k": "wf-053",
+"t": "MC",
+"d": "E",
+"en": "Which orange vegetable is said to be good for your eyes?",
+"ms": "Sayur oren manakah dikatakan baik untuk mata?",
+"o": [
+[
+"Chilli",
+"Cili"
+],
+[
+"Carrot",
+"Lobak merah"
+],
+[
+"Tomato",
+"Tomato"
+],
+[
+"Pumpkin",
+"Labu"
+]
+],
+"a": 1,
+"xe": "Carrots (vitamin A).",
+"xm": "Lobak merah (vitamin A)."
+},
+{
+"k": "wf-054",
+"t": "MC",
+"d": "E",
+"en": "Which fruit is green outside and red with black seeds inside?",
+"ms": "Buah manakah hijau di luar dan merah dengan biji hitam di dalam?",
+"o": [
+[
+"Kiwi",
+"Kiwi"
+],
+[
+"Papaya",
+"Betik"
+],
+[
+"Dragon fruit",
+"Buah naga"
+],
+[
+"Watermelon",
+"Tembikai"
+]
+],
+"a": 3,
+"xe": "Watermelon.",
+"xm": "Tembikai."
+},
+{
+"k": "wf-055",
+"t": "MC",
+"d": "E",
+"en": "Which spicy red or green pod adds heat to food?",
+"ms": "Buah merah atau hijau pedas manakah menambah rasa pedas kepada makanan?",
+"o": [
+[
+"Ginger",
+"Halia"
+],
+[
+"Lime",
+"Limau"
+],
+[
+"Chilli",
+"Cili"
+],
+[
+"Garlic",
+"Bawang putih"
+]
+],
+"a": 2,
+"xe": "Chilli.",
+"xm": "Cili."
+},
+{
+"k": "wf-056",
+"t": "MC",
+"d": "E",
+"en": "What is the main ingredient of an omelette?",
+"ms": "Apakah bahan utama telur dadar?",
+"o": [
+[
+"Potato",
+"Kentang"
+],
+[
+"Eggs",
+"Telur"
+],
+[
+"Flour",
+"Tepung"
+],
+[
+"Rice",
+"Nasi"
+]
+],
+"a": 1,
+"xe": "Eggs.",
+"xm": "Telur."
+},
+{
+"k": "wf-057",
+"t": "MC",
+"d": "E",
+"en": "Which country is famous for noodles called 'udon' and 'soba'?",
+"ms": "Negara manakah terkenal dengan mi 'udon' dan 'soba'?",
+"o": [
+[
+"Japan",
+"Jepun"
+],
+[
+"Thailand",
+"Thailand"
+],
+[
+"India",
+"India"
+],
+[
+"Mexico",
+"Mexico"
+]
+],
+"a": 0,
+"xe": "Japan.",
+"xm": "Jepun."
+},
+{
+"k": "wf-058",
+"t": "MC",
+"d": "E",
+"en": "What is the main ingredient in bread?",
+"ms": "Apakah bahan utama dalam roti?",
+"o": [
+[
+"Milk",
+"Susu"
+],
+[
+"Flour",
+"Tepung"
+],
+[
+"Rice",
+"Beras"
+],
+[
+"Sugar",
+"Gula"
+]
+],
+"a": 1,
+"xe": "Wheat flour.",
+"xm": "Tepung gandum."
+},
+{
+"k": "wf-059",
+"t": "MC",
+"d": "E",
+"en": "Which frozen dessert comes in a cone?",
+"ms": "Pencuci mulut beku manakah dihidang dalam kon?",
+"o": [
+[
+"Jelly",
+"Jelly"
+],
+[
+"Ice cream",
+"Aiskrim"
+],
+[
+"Cake",
+"Kek"
+],
+[
+"Pudding",
+"Puding"
+]
+],
+"a": 1,
+"xe": "Ice cream.",
+"xm": "Aiskrim."
+},
+{
+"k": "wf-060",
+"t": "MC",
+"d": "E",
+"en": "Which cooking method uses hot oil to cook food?",
+"ms": "Kaedah memasak manakah menggunakan minyak panas?",
+"o": [
+[
+"Boiling",
+"Merebus"
+],
+[
+"Steaming",
+"Mengukus"
+],
+[
+"Freezing",
+"Membeku"
+],
+[
+"Frying",
+"Menggoreng"
+]
+],
+"a": 3,
+"xe": "Frying.",
+"xm": "Menggoreng."
+},
+{
+"k": "wf-061",
+"t": "MC",
+"d": "E",
+"en": "Which country is famous for curry and naan bread?",
+"ms": "Negara manakah terkenal dengan kari dan roti naan?",
+"o": [
+[
+"Italy",
+"Itali"
+],
+[
+"Brazil",
+"Brazil"
+],
+[
+"India",
+"India"
+],
+[
+"China",
+"China"
+]
+],
+"a": 2,
+"xe": "India.",
+"xm": "India."
+},
+{
+"k": "wf-062",
+"t": "MC",
+"d": "E",
+"en": "Which country does the hamburger chain McDonald's come from?",
+"ms": "Dari negara manakah rangkaian burger McDonald's berasal?",
+"o": [
+[
+"United States",
+"Amerika Syarikat"
+],
+[
+"United Kingdom",
+"United Kingdom"
+],
+[
+"Canada",
+"Kanada"
+],
+[
+"Australia",
+"Australia"
+]
+],
+"a": 0,
+"xe": "The USA.",
+"xm": "Amerika Syarikat."
+},
+{
+"k": "wf-063",
+"t": "MC",
+"d": "E",
+"en": "Which sweet is made from cocoa?",
+"ms": "Gula-gula manakah dibuat daripada koko?",
+"o": [
+[
+"Chocolate",
+"Coklat"
+],
+[
+"Candy floss",
+"Gula-gula kapas"
+],
+[
+"Marshmallow",
+"Marshmallow"
+],
+[
+"Jelly",
+"Jelly"
+]
+],
+"a": 0,
+"xe": "Chocolate.",
+"xm": "Coklat."
+},
+{
+"k": "wf-064",
+"t": "MC",
+"d": "E",
+"en": "What colour is a ripe lime usually sold as?",
+"ms": "Apakah warna limau nipis masak yang biasa dijual?",
+"o": [
+[
+"Black",
+"Hitam"
+],
+[
+"Green",
+"Hijau"
+],
+[
+"Purple",
+"Ungu"
+],
+[
+"Blue",
+"Biru"
+]
+],
+"a": 1,
+"xe": "Green.",
+"xm": "Hijau."
+},
+{
+"k": "wf-065",
+"t": "MC",
+"d": "E",
+"en": "Which hot drink is made from leaves and is popular in Britain?",
+"ms": "Minuman panas manakah dibuat daripada daun dan popular di Britain?",
+"o": [
+[
+"Milo",
+"Milo"
+],
+[
+"Tea",
+"Teh"
+],
+[
+"Coffee",
+"Kopi"
+],
+[
+"Cocoa",
+"Koko"
+]
+],
+"a": 1,
+"xe": "Tea.",
+"xm": "Teh."
+},
+{
+"k": "wf-066",
+"t": "MC",
+"d": "E",
+"en": "Which food comes from the sea and has eight arms?",
+"ms": "Makanan manakah dari laut dan mempunyai lapan lengan?",
+"o": [
+[
+"Squid",
+"Sotong"
+],
+[
+"Octopus",
+"Sotong kurita"
+],
+[
+"Crab",
+"Ketam"
+],
+[
+"Prawn",
+"Udang"
+]
+],
+"a": 1,
+"xe": "Octopus.",
+"xm": "Sotong kurita."
+},
+{
+"k": "wf-067",
+"t": "MC",
+"d": "E",
+"en": "Which nut is used to make peanut butter?",
+"ms": "Kacang manakah digunakan untuk membuat mentega kacang?",
+"o": [
+[
+"Almond",
+"Badam"
+],
+[
+"Cashew",
+"Gajus"
+],
+[
+"Walnut",
+"Walnut"
+],
+[
+"Peanut",
+"Kacang tanah"
+]
+],
+"a": 3,
+"xe": "Peanuts.",
+"xm": "Kacang tanah."
+},
+{
+"k": "wf-068",
+"t": "MC",
+"d": "E",
+"en": "What is the cold, sweet dish made from fruit juice and water frozen on a stick?",
+"ms": "Apakah hidangan sejuk manis daripada jus buah dan air yang dibekukan pada batang?",
+"o": [
+[
+"Sandwich",
+"Sandwich"
+],
+[
+"Ice lolly",
+"Aiskrim batang"
+],
+[
+"Soup",
+"Sup"
+],
+[
+"Salad",
+"Salad"
+]
+],
+"a": 1,
+"xe": "An ice lolly.",
+"xm": "Aiskrim batang."
+},
+{
+"k": "wf-069",
+"t": "MC",
+"d": "E",
+"en": "Which dish is a mix of raw vegetables like lettuce and tomato?",
+"ms": "Hidangan manakah campuran sayur mentah seperti salad dan tomato?",
+"o": [
+[
+"Soup",
+"Sup"
+],
+[
+"Stew",
+"Rebusan"
+],
+[
+"Curry",
+"Kari"
+],
+[
+"Salad",
+"Salad"
+]
+],
+"a": 3,
+"xe": "A salad.",
+"xm": "Salad."
+},
+{
+"k": "wf-070",
+"t": "TF",
+"d": "E",
+"en": "Sushi is from Japan.",
+"ms": "Sushi berasal dari Jepun.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "wf-071",
+"t": "TF",
+"d": "E",
+"en": "Lemons taste sweet.",
+"ms": "Lemon rasanya manis.",
+"a": false,
+"xe": "They're sour.",
+"xm": "Ia masam."
+},
+{
+"k": "wf-072",
+"t": "TF",
+"d": "E",
+"en": "Chocolate is made from cocoa beans.",
+"ms": "Coklat dibuat daripada biji koko.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "wf-073",
+"t": "TF",
+"d": "E",
+"en": "Butter is made from milk.",
+"ms": "Mentega dibuat daripada susu.",
+"a": true,
+"xe": "From cream.",
+"xm": "Daripada krim."
+},
+{
+"k": "wf-074",
+"t": "TF",
+"d": "E",
+"en": "Potatoes grow on trees.",
+"ms": "Kentang tumbuh di atas pokok.",
+"a": false,
+"xe": "They grow underground.",
+"xm": "Ia tumbuh di bawah tanah."
+},
+{
+"k": "wf-075",
+"t": "TF",
+"d": "E",
+"en": "Kimchi is spicy fermented cabbage.",
+"ms": "Kimchi ialah kubis jeruk pedas.",
+"a": true,
+"xe": "Usually napa cabbage.",
+"xm": "Biasanya kubis cina."
+},
+{
+"k": "wf-076",
+"t": "TX",
+"d": "E",
+"en": "What is the yellow fruit that monkeys are famous for eating?",
+"ms": "Apakah buah kuning yang terkenal dimakan monyet?",
+"a": "Banana",
+"am": [
+"Pisang"
+],
+"xe": "Banana.",
+"xm": "Pisang."
+},
+{
+"k": "wf-077",
+"t": "NUM",
+"d": "E",
+"en": "How many legs does a crab normally have, including claws?",
+"ms": "Berapakah kaki ketam biasanya, termasuk sepit?",
+"a": 10,
+"xe": "Ten.",
+"xm": "Sepuluh."
+},
+{
+"k": "wf-078",
+"t": "NUM",
+"d": "E",
+"en": "How many eggs are in a dozen?",
+"ms": "Berapakah biji telur dalam sedozen?",
+"a": 12,
+"xe": "Twelve.",
+"xm": "Dua belas."
+},
+{
+"k": "wf-079",
+"t": "MC",
+"d": "E",
+"en": "Which country is famous for fish and chips?",
+"ms": "Negara manakah terkenal dengan fish and chips?",
+"o": [
+[
+"Italy",
+"Itali"
+],
+[
+"Japan",
+"Jepun"
+],
+[
+"India",
+"India"
+],
+[
+"United Kingdom",
+"United Kingdom"
+]
+],
+"a": 3,
+"xe": "Britain.",
+"xm": "Britain."
+},
+{
+"k": "wf-080",
+"t": "MC",
+"d": "E",
+"en": "Which green fruit is used to make guacamole?",
+"ms": "Buah hijau manakah digunakan untuk membuat guacamole?",
+"o": [
+[
+"Lime",
+"Limau nipis"
+],
+[
+"Kiwi",
+"Kiwi"
+],
+[
+"Pear",
+"Pir"
+],
+[
+"Avocado",
+"Avokado"
+]
+],
+"a": 3,
+"xe": "Avocado.",
+"xm": "Avokado."
+},
+{
+"k": "wf-081",
+"t": "MC",
+"d": "E",
+"en": "Which fruit is known for being red with seeds on the outside?",
+"ms": "Buah manakah terkenal merah dengan biji di luarnya?",
+"o": [
+[
+"Strawberry",
+"Strawberi"
+],
+[
+"Cherry",
+"Ceri"
+],
+[
+"Apple",
+"Epal"
+],
+[
+"Raspberry",
+"Raspberi"
+]
+],
+"a": 0,
+"xe": "The strawberry.",
+"xm": "Strawberi."
+},
+{
+"k": "wf-082",
+"t": "TF",
+"d": "E",
+"en": "Rice is a grain.",
+"ms": "Beras ialah bijirin.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "wf-083",
+"t": "TF",
+"d": "E",
+"en": "Coconut water comes from inside a coconut.",
+"ms": "Air kelapa datang dari dalam buah kelapa.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "wf-084",
+"t": "MC",
+"d": "N",
+"en": "Which country is famous for the dish 'pad thai'?",
+"ms": "Negara manakah terkenal dengan hidangan 'pad thai'?",
+"o": [
+[
+"Cambodia",
+"Kemboja"
+],
+[
+"Thailand",
+"Thailand"
+],
+[
+"Vietnam",
+"Vietnam"
+],
+[
+"Laos",
+"Laos"
+]
+],
+"a": 1,
+"xe": "Thailand.",
+"xm": "Thailand."
+},
+{
+"k": "wf-085",
+"t": "MC",
+"d": "N",
+"en": "Which country is famous for 'bibimbap'?",
+"ms": "Negara manakah terkenal dengan 'bibimbap'?",
+"o": [
+[
+"Vietnam",
+"Vietnam"
+],
+[
+"South Korea",
+"Korea Selatan"
+],
+[
+"Japan",
+"Jepun"
+],
+[
+"China",
+"China"
+]
+],
+"a": 1,
+"xe": "Korea.",
+"xm": "Korea."
+},
+{
+"k": "wf-086",
+"t": "MC",
+"d": "N",
+"en": "Which country is famous for 'goulash'?",
+"ms": "Negara manakah terkenal dengan 'goulash'?",
+"o": [
+[
+"Austria",
+"Austria"
+],
+[
+"Hungary",
+"Hungary"
+],
+[
+"Poland",
+"Poland"
+],
+[
+"Russia",
+"Rusia"
+]
+],
+"a": 1,
+"xe": "Hungary.",
+"xm": "Hungary."
+},
+{
+"k": "wf-087",
+"t": "MC",
+"d": "N",
+"en": "Which country is famous for 'fondue'?",
+"ms": "Negara manakah terkenal dengan 'fondue'?",
+"o": [
+[
+"Denmark",
+"Denmark"
+],
+[
+"Switzerland",
+"Switzerland"
+],
+[
+"Belgium",
+"Belgium"
+],
+[
+"Norway",
+"Norway"
+]
+],
+"a": 1,
+"xe": "Swiss melted cheese.",
+"xm": "Keju cair Swiss."
+},
+{
+"k": "wf-088",
+"t": "MC",
+"d": "N",
+"en": "Which country is famous for 'pierogi' dumplings?",
+"ms": "Negara manakah terkenal dengan ladu 'pierogi'?",
+"o": [
+[
+"Poland",
+"Poland"
+],
+[
+"Italy",
+"Itali"
+],
+[
+"Greece",
+"Greece"
+],
+[
+"Turkey",
+"Turki"
+]
+],
+"a": 0,
+"xe": "Poland.",
+"xm": "Poland."
+},
+{
+"k": "wf-089",
+"t": "MC",
+"d": "N",
+"en": "Which country is 'poutine' (fries, cheese curds and gravy) from?",
+"ms": "Dari negara manakah 'poutine' (kentang goreng, keju dan kuah) berasal?",
+"o": [
+[
+"USA",
+"AS"
+],
+[
+"UK",
+"UK"
+],
+[
+"Australia",
+"Australia"
+],
+[
+"Canada",
+"Kanada"
+]
+],
+"a": 3,
+"xe": "Quebec, Canada.",
+"xm": "Quebec, Kanada."
+},
+{
+"k": "wf-090",
+"t": "MC",
+"d": "N",
+"en": "Which country is famous for 'feijoada', a black bean stew?",
+"ms": "Negara manakah terkenal dengan 'feijoada', rebusan kacang hitam?",
+"o": [
+[
+"Mexico",
+"Mexico"
+],
+[
+"Peru",
+"Peru"
+],
+[
+"Brazil",
+"Brazil"
+],
+[
+"Spain",
+"Sepanyol"
+]
+],
+"a": 2,
+"xe": "Brazil.",
+"xm": "Brazil."
+},
+{
+"k": "wf-091",
+"t": "MC",
+"d": "N",
+"en": "'Ceviche' (raw fish cured in citrus) is most associated with which country?",
+"ms": "'Ceviche' (ikan mentah diperap sitrus) paling dikaitkan dengan negara mana?",
+"o": [
+[
+"Greece",
+"Greece"
+],
+[
+"Peru",
+"Peru"
+],
+[
+"Japan",
+"Jepun"
+],
+[
+"Italy",
+"Itali"
+]
+],
+"a": 1,
+"xe": "Peru.",
+"xm": "Peru."
+},
+{
+"k": "wf-092",
+"t": "MC",
+"d": "N",
+"en": "Which country is famous for 'schnitzel' and 'apfelstrudel'?",
+"ms": "Negara manakah terkenal dengan 'schnitzel' dan 'apfelstrudel'?",
+"o": [
+[
+"Greece",
+"Greece"
+],
+[
+"Portugal",
+"Portugal"
+],
+[
+"Austria",
+"Austria"
+],
+[
+"Spain",
+"Sepanyol"
+]
+],
+"a": 2,
+"xe": "Wiener schnitzel.",
+"xm": "Wiener schnitzel."
+},
+{
+"k": "wf-093",
+"t": "MC",
+"d": "N",
+"en": "'Kebab' and 'Turkish delight' come from which country?",
+"ms": "'Kebab' dan 'Turkish delight' berasal dari negara mana?",
+"o": [
+[
+"India",
+"India"
+],
+[
+"Turkey",
+"Turki"
+],
+[
+"Egypt",
+"Mesir"
+],
+[
+"Iran",
+"Iran"
+]
+],
+"a": 1,
+"xe": "Türkiye.",
+"xm": "Türkiye."
+},
+{
+"k": "wf-094",
+"t": "MC",
+"d": "N",
+"en": "Which country is known for 'tapas'?",
+"ms": "Negara manakah terkenal dengan 'tapas'?",
+"o": [
+[
+"Portugal",
+"Portugal"
+],
+[
+"Spain",
+"Sepanyol"
+],
+[
+"Mexico",
+"Mexico"
+],
+[
+"Italy",
+"Itali"
+]
+],
+"a": 1,
+"xe": "Small Spanish dishes.",
+"xm": "Hidangan kecil Sepanyol."
+},
+{
+"k": "wf-095",
+"t": "MC",
+"d": "N",
+"en": "'Peking duck' is a famous dish from which city?",
+"ms": "'Itik Peking' ialah hidangan terkenal dari bandar mana?",
+"o": [
+[
+"Taipei",
+"Taipei"
+],
+[
+"Beijing",
+"Beijing"
+],
+[
+"Shanghai",
+"Shanghai"
+],
+[
+"Hong Kong",
+"Hong Kong"
+]
+],
+"a": 1,
+"xe": "Beijing (Peking).",
+"xm": "Beijing (Peking)."
+},
+{
+"k": "wf-096",
+"t": "MC",
+"d": "N",
+"en": "'Banh mi' is a sandwich from which country?",
+"ms": "'Banh mi' ialah sandwic dari negara mana?",
+"o": [
+[
+"Vietnam",
+"Vietnam"
+],
+[
+"Thailand",
+"Thailand"
+],
+[
+"France",
+"Perancis"
+],
+[
+"Laos",
+"Laos"
+]
+],
+"a": 0,
+"xe": "Vietnam.",
+"xm": "Vietnam."
+},
+{
+"k": "wf-097",
+"t": "MC",
+"d": "N",
+"en": "What is the main ingredient of 'falafel'?",
+"ms": "Apakah bahan utama 'falafel'?",
+"o": [
+[
+"Potato",
+"Kentang"
+],
+[
+"Rice",
+"Beras"
+],
+[
+"Chickpeas or fava beans",
+"Kacang kuda atau kacang fava"
+],
+[
+"Lentils",
+"Lentil"
+]
+],
+"a": 2,
+"xe": "Ground chickpeas or beans.",
+"xm": "Kacang kuda atau kacang dikisar."
+},
+{
+"k": "wf-098",
+"t": "MC",
+"d": "N",
+"en": "Which Japanese dish is battered and deep-fried seafood or vegetables?",
+"ms": "Hidangan Jepun manakah ialah makanan laut atau sayur bersalut tepung dan digoreng?",
+"o": [
+[
+"Sashimi",
+"Sashimi"
+],
+[
+"Teriyaki",
+"Teriyaki"
+],
+[
+"Miso",
+"Miso"
+],
+[
+"Tempura",
+"Tempura"
+]
+],
+"a": 3,
+"xe": "Tempura.",
+"xm": "Tempura."
+},
+{
+"k": "wf-099",
+"t": "MC",
+"d": "N",
+"en": "'Miso' is a paste made mainly from what?",
+"ms": "'Miso' ialah pes yang dibuat terutamanya daripada apa?",
+"o": [
+[
+"Fermented soybeans",
+"Kacang soya ditapai"
+],
+[
+"Fish",
+"Ikan"
+],
+[
+"Seaweed",
+"Rumpai laut"
+],
+[
+"Rice flour",
+"Tepung beras"
+]
+],
+"a": 0,
+"xe": "Fermented soy.",
+"xm": "Soya ditapai."
+},
+{
+"k": "wf-100",
+"t": "MC",
+"d": "N",
+"en": "What is 'mozzarella'?",
+"ms": "Apakah 'mozzarella'?",
+"o": [
+[
+"A bread",
+"Roti"
+],
+[
+"A cheese",
+"Keju"
+],
+[
+"A pasta",
+"Pasta"
+],
+[
+"A sausage",
+"Sosej"
+]
+],
+"a": 1,
+"xe": "Italian cheese.",
+"xm": "Keju Itali."
+},
+{
+"k": "wf-101",
+"t": "MC",
+"d": "N",
+"en": "Which herb is the main ingredient of pesto?",
+"ms": "Herba manakah bahan utama pesto?",
+"o": [
+[
+"Parsley",
+"Pasli"
+],
+[
+"Mint",
+"Pudina"
+],
+[
+"Coriander",
+"Ketumbar"
+],
+[
+"Basil",
+"Selasih"
+]
+],
+"a": 3,
+"xe": "Basil.",
+"xm": "Selasih."
+},
+{
+"k": "wf-102",
+"t": "MC",
+"d": "N",
+"en": "'Tiramisu' is a dessert from which country?",
+"ms": "'Tiramisu' ialah pencuci mulut dari negara mana?",
+"o": [
+[
+"Italy",
+"Itali"
+],
+[
+"France",
+"Perancis"
+],
+[
+"Spain",
+"Sepanyol"
+],
+[
+"Austria",
+"Austria"
+]
+],
+"a": 0,
+"xe": "Italy.",
+"xm": "Itali."
+},
+{
+"k": "wf-103",
+"t": "MC",
+"d": "N",
+"en": "'Churros' are a fried dough snack from which country?",
+"ms": "'Churros' ialah snek doh goreng dari negara mana?",
+"o": [
+[
+"Germany",
+"Jerman"
+],
+[
+"Greece",
+"Greece"
+],
+[
+"Spain",
+"Sepanyol"
+],
+[
+"Italy",
+"Itali"
+]
+],
+"a": 2,
+"xe": "Spain.",
+"xm": "Sepanyol."
+},
+{
+"k": "wf-104",
+"t": "MC",
+"d": "N",
+"en": "Which drink is made by fermenting grape juice?",
+"ms": "Minuman manakah dibuat dengan menapai jus anggur?",
+"o": [
+[
+"Cider",
+"Sider"
+],
+[
+"Kombucha",
+"Kombucha"
+],
+[
+"Wine",
+"Wain"
+],
+[
+"Beer",
+"Bir"
+]
+],
+"a": 2,
+"xe": "Wine.",
+"xm": "Wain."
+},
+{
+"k": "wf-105",
+"t": "MC",
+"d": "N",
+"en": "'Matcha' is a powdered form of which drink?",
+"ms": "'Matcha' ialah bentuk serbuk minuman apa?",
+"o": [
+[
+"Black tea",
+"Teh hitam"
+],
+[
+"Green tea",
+"Teh hijau"
+],
+[
+"Coffee",
+"Kopi"
+],
+[
+"Cocoa",
+"Koko"
+]
+],
+"a": 1,
+"xe": "Japanese green tea.",
+"xm": "Teh hijau Jepun."
+},
+{
+"k": "wf-106",
+"t": "TF",
+"d": "N",
+"en": "Croissants are made with butter.",
+"ms": "Croissant dibuat dengan mentega.",
+"a": true,
+"xe": "Laminated buttery dough.",
+"xm": "Doh berlapis mentega."
+},
+{
+"k": "wf-107",
+"t": "TF",
+"d": "N",
+"en": "Sashimi is always served on rice.",
+"ms": "Sashimi sentiasa dihidang di atas nasi.",
+"a": false,
+"xe": "That's nigiri sushi.",
+"xm": "Itu sushi nigiri."
+},
+{
+"k": "wf-109",
+"t": "MC",
+"d": "H",
+"en": "Which country is the world's largest exporter of rice?",
+"ms": "Negara manakah pengeksport beras terbesar dunia?",
+"o": [
+[
+"India",
+"India"
+],
+[
+"Thailand",
+"Thailand"
+],
+[
+"Vietnam",
+"Vietnam"
+],
+[
+"China",
+"China"
+]
+],
+"a": 0,
+"xe": "India.",
+"xm": "India.",
+"s": "R"
+},
+{
+"k": "wf-110",
+"t": "MC",
+"d": "H",
+"en": "Which country produces the most cocoa beans?",
+"ms": "Negara manakah mengeluarkan biji koko terbanyak?",
+"o": [
+[
+"Ghana",
+"Ghana"
+],
+[
+"Brazil",
+"Brazil"
+],
+[
+"Indonesia",
+"Indonesia"
+],
+[
+"Côte d'Ivoire",
+"Côte d'Ivoire"
+]
+],
+"a": 3,
+"xe": "Ivory Coast.",
+"xm": "Pantai Gading."
+},
+{
+"k": "wf-111",
+"t": "MC",
+"d": "H",
+"en": "Which country produces the most vanilla?",
+"ms": "Negara manakah mengeluarkan vanila terbanyak?",
+"o": [
+[
+"Mexico",
+"Mexico"
+],
+[
+"Indonesia",
+"Indonesia"
+],
+[
+"India",
+"India"
+],
+[
+"Madagascar",
+"Madagascar"
+]
+],
+"a": 3,
+"xe": "Madagascar.",
+"xm": "Madagascar."
+},
+{
+"k": "wf-112",
+"t": "MC",
+"d": "H",
+"en": "From which plant does vanilla come?",
+"ms": "Dari tumbuhan manakah vanila datang?",
+"o": [
+[
+"An orchid",
+"Orkid"
+],
+[
+"A palm",
+"Palma"
+],
+[
+"A grass",
+"Rumput"
+],
+[
+"A cactus",
+"Kaktus"
+]
+],
+"a": 0,
+"xe": "The vanilla orchid.",
+"xm": "Orkid vanila."
+},
+{
+"k": "wf-113",
+"t": "MC",
+"d": "H",
+"en": "Saffron comes from which flower?",
+"ms": "Safron datang dari bunga apa?",
+"o": [
+[
+"Crocus",
+"Crocus"
+],
+[
+"Rose",
+"Ros"
+],
+[
+"Lily",
+"Lili"
+],
+[
+"Tulip",
+"Tulip"
+]
+],
+"a": 0,
+"xe": "Crocus sativus stigmas.",
+"xm": "Stigma Crocus sativus."
+},
+{
+"k": "wf-114",
+"t": "MC",
+"d": "H",
+"en": "Which spice comes from the bark of a tree?",
+"ms": "Rempah manakah datang dari kulit pokok?",
+"o": [
+[
+"Pepper",
+"Lada"
+],
+[
+"Cinnamon",
+"Kayu manis"
+],
+[
+"Clove",
+"Cengkih"
+],
+[
+"Nutmeg",
+"Buah pala"
+]
+],
+"a": 1,
+"xe": "Cinnamon.",
+"xm": "Kayu manis."
+},
+{
+"k": "wf-115",
+"t": "MC",
+"d": "H",
+"en": "Which spice is the dried flower bud of a tree?",
+"ms": "Rempah manakah ialah putik bunga pokok yang dikeringkan?",
+"o": [
+[
+"Cinnamon",
+"Kayu manis"
+],
+[
+"Cardamom",
+"Buah pelaga"
+],
+[
+"Star anise",
+"Bunga lawang"
+],
+[
+"Clove",
+"Cengkih"
+]
+],
+"a": 3,
+"xe": "Cloves.",
+"xm": "Cengkih."
+},
+{
+"k": "wf-116",
+"t": "MC",
+"d": "H",
+"en": "Mace and nutmeg come from the same what?",
+"ms": "Kulit pala dan buah pala datang dari apa yang sama?",
+"o": [
+[
+"Root",
+"Akar"
+],
+[
+"Leaf",
+"Daun"
+],
+[
+"Flower",
+"Bunga"
+],
+[
+"Fruit/seed",
+"Buah/biji"
+]
+],
+"a": 3,
+"xe": "Nutmeg tree seed and its aril.",
+"xm": "Biji pala dan arilnya."
+},
+{
+"k": "wf-117",
+"t": "MC",
+"d": "H",
+"en": "Which country is the original home of the potato?",
+"ms": "Negara manakah tempat asal kentang?",
+"o": [
+[
+"Peru (Andes)",
+"Peru (Andes)"
+],
+[
+"Ireland",
+"Ireland"
+],
+[
+"Russia",
+"Rusia"
+],
+[
+"India",
+"India"
+]
+],
+"a": 0,
+"xe": "Domesticated in the Andes.",
+"xm": "Dijinakkan di Andes."
+},
+{
+"k": "wf-118",
+"t": "MC",
+"d": "H",
+"en": "Which continent did tomatoes originally come from?",
+"ms": "Dari benua manakah tomato berasal?",
+"o": [
+[
+"Asia",
+"Asia"
+],
+[
+"Africa",
+"Afrika"
+],
+[
+"South America",
+"Amerika Selatan"
+],
+[
+"Europe",
+"Eropah"
+]
+],
+"a": 2,
+"xe": "Western South America.",
+"xm": "Amerika Selatan barat."
+},
+{
+"k": "wf-119",
+"t": "MC",
+"d": "H",
+"en": "Which country invented the croissant's ancestor, the 'kipferl'?",
+"ms": "Negara manakah mencipta nenek moyang croissant, 'kipferl'?",
+"o": [
+[
+"Austria",
+"Austria"
+],
+[
+"France",
+"Perancis"
+],
+[
+"Italy",
+"Itali"
+],
+[
+"Belgium",
+"Belgium"
+]
+],
+"a": 0,
+"xe": "Viennese kipferl.",
+"xm": "Kipferl Vienna."
+},
+{
+"k": "wf-120",
+"t": "MC",
+"d": "H",
+"en": "Which French term means 'everything in its place' in a kitchen?",
+"ms": "Istilah Perancis manakah bermaksud 'semua di tempatnya' di dapur?",
+"o": [
+[
+"À la carte",
+"À la carte"
+],
+[
+"Mise en place",
+"Mise en place"
+],
+[
+"Sous vide",
+"Sous vide"
+],
+[
+"Bon appétit",
+"Bon appétit"
+]
+],
+"a": 1,
+"xe": "Mise en place.",
+"xm": "Mise en place."
+},
+{
+"k": "wf-121",
+"t": "MC",
+"d": "H",
+"en": "Which cooking method seals food in a bag and cooks it in a water bath?",
+"ms": "Kaedah memasak manakah mengedap makanan dalam beg dan memasaknya dalam rendaman air?",
+"o": [
+[
+"Flambé",
+"Flambé"
+],
+[
+"Sous vide",
+"Sous vide"
+],
+[
+"Braising",
+"Braising"
+],
+[
+"Poaching",
+"Poaching"
+]
+],
+"a": 1,
+"xe": "Sous vide.",
+"xm": "Sous vide."
+},
+{
+"k": "wf-122",
+"t": "MC",
+"d": "H",
+"en": "What is 'al dente' pasta?",
+"ms": "Apakah pasta 'al dente'?",
+"o": [
+[
+"Raw",
+"Mentah"
+],
+[
+"Fried",
+"Digoreng"
+],
+[
+"Cooked but still firm to the bite",
+"Masak tetapi masih pejal digigit"
+],
+[
+"Overcooked",
+"Terlebih masak"
+]
+],
+"a": 2,
+"xe": "'To the tooth'.",
+"xm": "'Pada gigi'."
+},
+{
+"k": "wf-123",
+"t": "MC",
+"d": "H",
+"en": "Which Italian rice dish is cooked slowly with broth until creamy?",
+"ms": "Hidangan nasi Itali manakah dimasak perlahan dengan sup hingga berkrim?",
+"o": [
+[
+"Risotto",
+"Risotto"
+],
+[
+"Paella",
+"Paella"
+],
+[
+"Pilaf",
+"Pilaf"
+],
+[
+"Biryani",
+"Biryani"
+]
+],
+"a": 0,
+"xe": "Risotto.",
+"xm": "Risotto."
+},
+{
+"k": "wf-124",
+"t": "MC",
+"d": "H",
+"en": "Which rice variety is typically used for risotto?",
+"ms": "Jenis beras manakah biasanya digunakan untuk risotto?",
+"o": [
+[
+"Basmati",
+"Basmati"
+],
+[
+"Jasmine",
+"Wangi"
+],
+[
+"Sushi rice",
+"Beras sushi"
+],
+[
+"Arborio",
+"Arborio"
+]
+],
+"a": 3,
+"xe": "Arborio.",
+"xm": "Arborio."
+},
+{
+"k": "wf-125",
+"t": "MC",
+"d": "H",
+"en": "Which rice is a long-grain aromatic rice from India and Pakistan?",
+"ms": "Beras manakah beras bijian panjang beraroma dari India dan Pakistan?",
+"o": [
+[
+"Arborio",
+"Arborio"
+],
+[
+"Jasmine",
+"Wangi"
+],
+[
+"Glutinous",
+"Pulut"
+],
+[
+"Basmati",
+"Basmati"
+]
+],
+"a": 3,
+"xe": "Basmati.",
+"xm": "Basmati."
+},
+{
+"k": "wf-126",
+"t": "MC",
+"d": "H",
+"en": "'Prosciutto' is what kind of food?",
+"ms": "'Prosciutto' ialah makanan jenis apa?",
+"o": [
+[
+"Pasta",
+"Pasta"
+],
+[
+"Bread",
+"Roti"
+],
+[
+"Cured ham",
+"Ham awet"
+],
+[
+"Cheese",
+"Keju"
+]
+],
+"a": 2,
+"xe": "Italian dry-cured ham.",
+"xm": "Ham kering Itali."
+},
+{
+"k": "wf-127",
+"t": "MC",
+"d": "H",
+"en": "Which French cheese is soft with a white rind, from Normandy?",
+"ms": "Keju Perancis manakah lembut dengan kulit putih, dari Normandy?",
+"o": [
+[
+"Roquefort",
+"Roquefort"
+],
+[
+"Comté",
+"Comté"
+],
+[
+"Parmesan",
+"Parmesan"
+],
+[
+"Camembert",
+"Camembert"
+]
+],
+"a": 3,
+"xe": "Camembert.",
+"xm": "Camembert."
+},
+{
+"k": "wf-128",
+"t": "MC",
+"d": "H",
+"en": "Roquefort is a blue cheese made from which animal's milk?",
+"ms": "Roquefort ialah keju biru dibuat daripada susu haiwan apa?",
+"o": [
+[
+"Sheep",
+"Biri-biri"
+],
+[
+"Cow",
+"Lembu"
+],
+[
+"Goat",
+"Kambing"
+],
+[
+"Buffalo",
+"Kerbau"
+]
+],
+"a": 0,
+"xe": "Sheep's milk.",
+"xm": "Susu biri-biri."
+},
+{
+"k": "wf-129",
+"t": "MC",
+"d": "H",
+"en": "Traditional mozzarella di bufala is made from which milk?",
+"ms": "Mozzarella di bufala tradisional dibuat daripada susu apa?",
+"o": [
+[
+"Cow",
+"Lembu"
+],
+[
+"Goat",
+"Kambing"
+],
+[
+"Sheep",
+"Biri-biri"
+],
+[
+"Water buffalo",
+"Kerbau"
+]
+],
+"a": 3,
+"xe": "Buffalo milk.",
+"xm": "Susu kerbau."
+},
+{
+"k": "wf-130",
+"t": "MC",
+"d": "H",
+"en": "Which country does Parmigiano-Reggiano come from?",
+"ms": "Dari negara manakah Parmigiano-Reggiano?",
+"o": [
+[
+"Italy",
+"Itali"
+],
+[
+"France",
+"Perancis"
+],
+[
+"Switzerland",
+"Switzerland"
+],
+[
+"Netherlands",
+"Belanda"
+]
+],
+"a": 0,
+"xe": "Italy.",
+"xm": "Itali."
+},
+{
+"k": "wf-131",
+"t": "MC",
+"d": "H",
+"en": "Gouda and Edam cheeses come from which country?",
+"ms": "Keju Gouda dan Edam berasal dari negara mana?",
+"o": [
+[
+"Netherlands",
+"Belanda"
+],
+[
+"Belgium",
+"Belgium"
+],
+[
+"Denmark",
+"Denmark"
+],
+[
+"Germany",
+"Jerman"
+]
+],
+"a": 0,
+"xe": "The Netherlands.",
+"xm": "Belanda."
+},
+{
+"k": "wf-132",
+"t": "MC",
+"d": "H",
+"en": "Which Korean dish is marinated grilled beef?",
+"ms": "Hidangan Korea manakah daging lembu panggang berperap?",
+"o": [
+[
+"Tteokbokki",
+"Tteokbokki"
+],
+[
+"Kimbap",
+"Kimbap"
+],
+[
+"Bulgogi",
+"Bulgogi"
+],
+[
+"Japchae",
+"Japchae"
+]
+],
+"a": 2,
+"xe": "Bulgogi.",
+"xm": "Bulgogi."
+},
+{
+"k": "wf-133",
+"t": "MC",
+"d": "H",
+"en": "'Tteokbokki' is made mainly of what?",
+"ms": "'Tteokbokki' dibuat terutamanya daripada apa?",
+"o": [
+[
+"Tofu",
+"Tofu"
+],
+[
+"Fish",
+"Ikan"
+],
+[
+"Rice cakes",
+"Kek beras"
+],
+[
+"Noodles",
+"Mi"
+]
+],
+"a": 2,
+"xe": "Spicy rice cakes.",
+"xm": "Kek beras pedas."
+},
+{
+"k": "wf-134",
+"t": "MC",
+"d": "H",
+"en": "What is Japanese 'wagyu'?",
+"ms": "Apakah 'wagyu' Jepun?",
+"o": [
+[
+"A noodle",
+"Mi"
+],
+[
+"A breed of beef cattle",
+"Baka lembu daging"
+],
+[
+"A type of fish",
+"Sejenis ikan"
+],
+[
+"A rice wine",
+"Wain beras"
+]
+],
+"a": 1,
+"xe": "Japanese beef.",
+"xm": "Daging lembu Jepun."
+},
+{
+"k": "wf-135",
+"t": "MC",
+"d": "H",
+"en": "Which seaweed is used to wrap sushi rolls?",
+"ms": "Rumpai laut manakah digunakan untuk membalut sushi gulung?",
+"o": [
+[
+"Wakame",
+"Wakame"
+],
+[
+"Hijiki",
+"Hijiki"
+],
+[
+"Nori",
+"Nori"
+],
+[
+"Kombu",
+"Kombu"
+]
+],
+"a": 2,
+"xe": "Nori.",
+"xm": "Nori."
+},
+{
+"k": "wf-136",
+"t": "MC",
+"d": "H",
+"en": "'Dashi', Japanese soup stock, is often made with kombu and what?",
+"ms": "'Dashi', stok sup Jepun, selalunya dibuat dengan kombu dan apa?",
+"o": [
+[
+"Bonito flakes",
+"Kepingan ikan bonito"
+],
+[
+"Chicken",
+"Ayam"
+],
+[
+"Pork",
+"Daging babi"
+],
+[
+"Mushrooms only",
+"Cendawan sahaja"
+]
+],
+"a": 0,
+"xe": "Katsuobushi.",
+"xm": "Katsuobushi."
+},
+{
+"k": "wf-137",
+"t": "MC",
+"d": "H",
+"en": "Which Mexican sauce contains chocolate and chillies?",
+"ms": "Sos Mexico manakah mengandungi coklat dan cili?",
+"o": [
+[
+"Mole",
+"Mole"
+],
+[
+"Salsa verde",
+"Salsa verde"
+],
+[
+"Pico de gallo",
+"Pico de gallo"
+],
+[
+"Guacamole",
+"Guacamole"
+]
+],
+"a": 0,
+"xe": "Mole poblano.",
+"xm": "Mole poblano."
+},
+{
+"k": "wf-138",
+"t": "MC",
+"d": "H",
+"en": "Which Spanish cold soup is made from raw tomatoes?",
+"ms": "Sup sejuk Sepanyol manakah dibuat daripada tomato mentah?",
+"o": [
+[
+"Paella",
+"Paella"
+],
+[
+"Sangria",
+"Sangria"
+],
+[
+"Tortilla",
+"Tortilla"
+],
+[
+"Gazpacho",
+"Gazpacho"
+]
+],
+"a": 3,
+"xe": "Gazpacho.",
+"xm": "Gazpacho."
+},
+{
+"k": "wf-139",
+"t": "MC",
+"d": "H",
+"en": "Which Greek dish has layers of aubergine and minced meat with béchamel?",
+"ms": "Hidangan Greece manakah berlapis terung dan daging cincang dengan béchamel?",
+"o": [
+[
+"Tzatziki",
+"Tzatziki"
+],
+[
+"Spanakopita",
+"Spanakopita"
+],
+[
+"Moussaka",
+"Moussaka"
+],
+[
+"Souvlaki",
+"Souvlaki"
+]
+],
+"a": 2,
+"xe": "Moussaka.",
+"xm": "Moussaka."
+},
+{
+"k": "wf-140",
+"t": "MC",
+"d": "H",
+"en": "Tzatziki is a dip made from yoghurt and which vegetable?",
+"ms": "Tzatziki ialah cicah dibuat daripada yogurt dan sayur apa?",
+"o": [
+[
+"Carrot",
+"Lobak merah"
+],
+[
+"Onion",
+"Bawang"
+],
+[
+"Spinach",
+"Bayam"
+],
+[
+"Cucumber",
+"Timun"
+]
+],
+"a": 3,
+"xe": "Cucumber and garlic.",
+"xm": "Timun dan bawang putih."
+},
+{
+"k": "wf-141",
+"t": "MC",
+"d": "H",
+"en": "'Injera' is a spongy flatbread from which country?",
+"ms": "'Injera' ialah roti leper lembut dari negara mana?",
+"o": [
+[
+"Egypt",
+"Mesir"
+],
+[
+"Morocco",
+"Maghribi"
+],
+[
+"Nigeria",
+"Nigeria"
+],
+[
+"Ethiopia",
+"Ethiopia"
+]
+],
+"a": 3,
+"xe": "Ethiopia, made from teff.",
+"xm": "Ethiopia, daripada teff."
+},
+{
+"k": "wf-142",
+"t": "MC",
+"d": "H",
+"en": "'Couscous' is a staple food in which region?",
+"ms": "'Couscous' ialah makanan ruji di rantau mana?",
+"o": [
+[
+"East Asia",
+"Asia Timur"
+],
+[
+"North Africa",
+"Afrika Utara"
+],
+[
+"Scandinavia",
+"Scandinavia"
+],
+[
+"South America",
+"Amerika Selatan"
+]
+],
+"a": 1,
+"xe": "The Maghreb.",
+"xm": "Maghribi."
+},
+{
+"k": "wf-143",
+"t": "MC",
+"d": "H",
+"en": "A 'tagine' is a cooking pot from which country?",
+"ms": "'Tagine' ialah periuk masak dari negara mana?",
+"o": [
+[
+"Egypt",
+"Mesir"
+],
+[
+"Turkey",
+"Turki"
+],
+[
+"India",
+"India"
+],
+[
+"Morocco",
+"Maghribi"
+]
+],
+"a": 3,
+"xe": "Morocco.",
+"xm": "Maghribi."
+},
+{
+"k": "wf-144",
+"t": "MC",
+"d": "H",
+"en": "'Jollof rice' is popular in which region?",
+"ms": "'Nasi jollof' popular di rantau mana?",
+"o": [
+[
+"South Asia",
+"Asia Selatan"
+],
+[
+"Caribbean",
+"Caribbean"
+],
+[
+"Middle East",
+"Timur Tengah"
+],
+[
+"West Africa",
+"Afrika Barat"
+]
+],
+"a": 3,
+"xe": "Nigeria, Ghana and more.",
+"xm": "Nigeria, Ghana dan lain-lain."
+},
+{
+"k": "wf-145",
+"t": "MC",
+"d": "H",
+"en": "'Borscht' is a beetroot soup from which region?",
+"ms": "'Borscht' ialah sup bit dari rantau mana?",
+"o": [
+[
+"South America",
+"Amerika Selatan"
+],
+[
+"East Asia",
+"Asia Timur"
+],
+[
+"North Africa",
+"Afrika Utara"
+],
+[
+"Eastern Europe",
+"Eropah Timur"
+]
+],
+"a": 3,
+"xe": "Ukraine and neighbours.",
+"xm": "Ukraine dan jirannya."
+},
+{
+"k": "wf-146",
+"t": "MC",
+"d": "H",
+"en": "Which fruit is used to make the Japanese seasoning 'umeboshi'?",
+"ms": "Buah manakah digunakan untuk membuat perasa Jepun 'umeboshi'?",
+"o": [
+[
+"Lemon",
+"Lemon"
+],
+[
+"Persimmon",
+"Kesemak"
+],
+[
+"Ume plum",
+"Plum ume"
+],
+[
+"Cherry",
+"Ceri"
+]
+],
+"a": 2,
+"xe": "Pickled ume.",
+"xm": "Ume jeruk."
+},
+{
+"k": "wf-147",
+"t": "MC",
+"d": "H",
+"en": "Which country is the largest producer of olive oil?",
+"ms": "Negara manakah pengeluar minyak zaitun terbesar?",
+"o": [
+[
+"Spain",
+"Sepanyol"
+],
+[
+"Italy",
+"Itali"
+],
+[
+"Greece",
+"Greece"
+],
+[
+"Turkey",
+"Turki"
+]
+],
+"a": 0,
+"xe": "Spain.",
+"xm": "Sepanyol."
+},
+{
+"k": "wf-148",
+"t": "TF",
+"d": "H",
+"en": "Wasabi is a member of the cabbage family.",
+"ms": "Wasabi ialah ahli keluarga kubis.",
+"a": true,
+"xe": "Brassicaceae.",
+"xm": "Brassicaceae."
+},
+{
+"k": "wf-149",
+"t": "TF",
+"d": "H",
+"en": "Champagne can only be called that if it comes from the Champagne region of France.",
+"ms": "Champagne hanya boleh dinamakan begitu jika dari wilayah Champagne, Perancis.",
+"a": true,
+"xe": "Protected name (EU).",
+"xm": "Nama dilindungi (EU)."
+},
+{
+"k": "wf-150",
+"t": "TF",
+"d": "H",
+"en": "Coffee beans are actually seeds.",
+"ms": "Biji kopi sebenarnya ialah biji benih.",
+"a": true,
+"xe": "Seeds of the coffee cherry.",
+"xm": "Biji benih buah kopi."
+},
+{
+"k": "wf-151",
+"t": "MC",
+"d": "H",
+"en": "Which Indian bread is cooked in a clay tandoor oven?",
+"ms": "Roti India manakah dimasak dalam ketuhar tanah liat tandoor?",
+"o": [
+[
+"Naan",
+"Naan"
+],
+[
+"Chapati",
+"Chapati"
+],
+[
+"Puri",
+"Puri"
+],
+[
+"Dosa",
+"Dosa"
+]
+],
+"a": 0,
+"xe": "Naan.",
+"xm": "Naan."
+},
+{
+"k": "wf-152",
+"t": "MC",
+"d": "H",
+"en": "'Dosa' is a thin crepe from which part of India?",
+"ms": "'Dosa' ialah lempeng nipis dari bahagian India mana?",
+"o": [
+[
+"North India",
+"India Utara"
+],
+[
+"Kashmir",
+"Kashmir"
+],
+[
+"Punjab",
+"Punjab"
+],
+[
+"South India",
+"India Selatan"
+]
+],
+"a": 3,
+"xe": "South India, from rice and lentil batter.",
+"xm": "India Selatan, daripada adunan beras dan lentil."
+},
+{
+"k": "wf-153",
+"t": "MC",
+"d": "H",
+"en": "'Paneer' is a type of what?",
+"ms": "'Paneer' ialah sejenis apa?",
+"o": [
+[
+"Lentil",
+"Lentil"
+],
+[
+"Spice",
+"Rempah"
+],
+[
+"Fresh cheese",
+"Keju segar"
+],
+[
+"Bread",
+"Roti"
+]
+],
+"a": 2,
+"xe": "Indian cottage cheese.",
+"xm": "Keju kotej India."
+},
+{
+"k": "wf-154",
+"t": "MC",
+"d": "X",
+"en": "Which Italian city is the birthplace of the Margherita pizza?",
+"ms": "Bandar Itali manakah tempat lahir piza Margherita?",
+"o": [
+[
+"Florence",
+"Florence"
+],
+[
+"Naples",
+"Naples"
+],
+[
+"Rome",
+"Rome"
+],
+[
+"Milan",
+"Milan"
+]
+],
+"a": 1,
+"xe": "Naples, 1889 (legend).",
+"xm": "Naples, 1889 (legenda)."
+},
+{
+"k": "wf-155",
+"t": "MC",
+"d": "X",
+"en": "Which queen is the Margherita pizza traditionally named after?",
+"ms": "Permaisuri manakah menjadi asal nama piza Margherita?",
+"o": [
+[
+"Elizabeth I",
+"Elizabeth I"
+],
+[
+"Marie Antoinette",
+"Marie Antoinette"
+],
+[
+"Margherita of Savoy",
+"Margherita of Savoy"
+],
+[
+"Victoria",
+"Victoria"
+]
+],
+"a": 2,
+"xe": "Queen Margherita of Italy.",
+"xm": "Permaisuri Margherita dari Itali."
+},
+{
+"k": "wf-156",
+"t": "MC",
+"d": "X",
+"en": "'Kobe beef' comes from cattle raised in which Japanese prefecture?",
+"ms": "'Daging Kobe' datang dari lembu yang diternak di wilayah Jepun mana?",
+"o": [
+[
+"Hyogo",
+"Hyogo"
+],
+[
+"Hokkaido",
+"Hokkaido"
+],
+[
+"Osaka",
+"Osaka"
+],
+[
+"Okinawa",
+"Okinawa"
+]
+],
+"a": 0,
+"xe": "Hyogo (Kobe is its capital).",
+"xm": "Hyogo (Kobe ibu negerinya)."
+},
+{
+"k": "wf-157",
+"t": "MC",
+"d": "X",
+"en": "Which pungent Southeast Asian fruit is banned on Singapore's MRT?",
+"ms": "Buah Asia Tenggara berbau kuat manakah dilarang di MRT Singapura?",
+"o": [
+[
+"Mangosteen",
+"Manggis"
+],
+[
+"Rambutan",
+"Rambutan"
+],
+[
+"Durian",
+"Durian"
+],
+[
+"Jackfruit",
+"Nangka"
+]
+],
+"a": 2,
+"xe": "Durian.",
+"xm": "Durian."
+},
+{
+"k": "wf-158",
+"t": "MC",
+"d": "X",
+"en": "Which fruit is called the 'queen of fruits' in Southeast Asia?",
+"ms": "Buah manakah digelar 'ratu buah-buahan' di Asia Tenggara?",
+"o": [
+[
+"Mango",
+"Mangga"
+],
+[
+"Papaya",
+"Betik"
+],
+[
+"Mangosteen",
+"Manggis"
+],
+[
+"Rambutan",
+"Rambutan"
+]
+],
+"a": 2,
+"xe": "Mangosteen.",
+"xm": "Manggis."
+},
+{
+"k": "wf-159",
+"t": "MC",
+"d": "X",
+"en": "'Kimchi' is most traditionally made with which cabbage?",
+"ms": "'Kimchi' paling tradisional dibuat dengan kubis apa?",
+"o": [
+[
+"Napa cabbage",
+"Kubis cina"
+],
+[
+"Red cabbage",
+"Kubis merah"
+],
+[
+"Kale",
+"Kale"
+],
+[
+"Bok choy",
+"Sawi"
+]
+],
+"a": 0,
+"xe": "Napa (baechu).",
+"xm": "Napa (baechu)."
+},
+{
+"k": "wf-160",
+"t": "MC",
+"d": "X",
+"en": "Which Japanese fish can be deadly if not prepared by a licensed chef?",
+"ms": "Ikan Jepun manakah boleh membawa maut jika tidak disediakan chef berlesen?",
+"o": [
+[
+"Eel",
+"Belut"
+],
+[
+"Mackerel",
+"Tenggiri"
+],
+[
+"Fugu (pufferfish)",
+"Fugu (ikan buntal)"
+],
+[
+"Tuna",
+"Tuna"
+]
+],
+"a": 2,
+"xe": "Tetrodotoxin.",
+"xm": "Tetrodotoksin."
+},
+{
+"k": "wf-161",
+"t": "MC",
+"d": "X",
+"en": "What toxin makes fugu dangerous?",
+"ms": "Toksin apakah menjadikan fugu berbahaya?",
+"o": [
+[
+"Cyanide",
+"Sianida"
+],
+[
+"Botulinum",
+"Botulinum"
+],
+[
+"Arsenic",
+"Arsenik"
+],
+[
+"Tetrodotoxin",
+"Tetrodotoksin"
+]
+],
+"a": 3,
+"xe": "Tetrodotoxin.",
+"xm": "Tetrodotoksin."
+},
+{
+"k": "wf-162",
+"t": "MC",
+"d": "X",
+"en": "'Kopi luwak' coffee is made from beans that have passed through which animal?",
+"ms": "Kopi 'luwak' dibuat daripada biji yang melalui haiwan apa?",
+"o": [
+[
+"Elephant",
+"Gajah"
+],
+[
+"Bat",
+"Kelawar"
+],
+[
+"Civet",
+"Musang"
+],
+[
+"Monkey",
+"Monyet"
+]
+],
+"a": 2,
+"xe": "The Asian palm civet.",
+"xm": "Musang pandan."
+},
+{
+"k": "wf-163",
+"t": "MC",
+"d": "X",
+"en": "'Quinoa' was a staple crop of which ancient civilisation?",
+"ms": "'Kuinoa' ialah tanaman ruji tamadun purba mana?",
+"o": [
+[
+"Egyptian",
+"Mesir"
+],
+[
+"Inca",
+"Inca"
+],
+[
+"Aztec",
+"Aztec"
+],
+[
+"Roman",
+"Roman"
+]
+],
+"a": 1,
+"xe": "The Incas called it the 'mother grain'.",
+"xm": "Inca menggelarnya 'bijirin ibu'."
+},
+{
+"k": "wf-164",
+"t": "MC",
+"d": "X",
+"en": "Which ancient civilisation first made a chocolate drink called 'xocolatl'?",
+"ms": "Tamadun purba manakah mula membuat minuman coklat 'xocolatl'?",
+"o": [
+[
+"Chinese",
+"China"
+],
+[
+"Aztec (and Maya)",
+"Aztec (dan Maya)"
+],
+[
+"Inca",
+"Inca"
+],
+[
+"Egyptian",
+"Mesir"
+]
+],
+"a": 1,
+"xe": "Mesoamerica.",
+"xm": "Mesoamerika."
+},
+{
+"k": "wf-165",
+"t": "MC",
+"d": "X",
+"en": "According to legend, coffee was discovered in which country by a goat herder?",
+"ms": "Menurut legenda, kopi ditemui di negara mana oleh pengembala kambing?",
+"o": [
+[
+"Brazil",
+"Brazil"
+],
+[
+"Colombia",
+"Colombia"
+],
+[
+"Ethiopia",
+"Ethiopia"
+],
+[
+"Yemen",
+"Yemen"
+]
+],
+"a": 2,
+"xe": "Kaldi of Ethiopia.",
+"xm": "Kaldi dari Ethiopia."
+},
+{
+"k": "wf-166",
+"t": "MC",
+"d": "X",
+"en": "Which country produces the most tea?",
+"ms": "Negara manakah mengeluarkan teh terbanyak?",
+"o": [
+[
+"India",
+"India"
+],
+[
+"Kenya",
+"Kenya"
+],
+[
+"Sri Lanka",
+"Sri Lanka"
+],
+[
+"China",
+"China"
+]
+],
+"a": 3,
+"xe": "China, then India.",
+"xm": "China, kemudian India."
+},
+{
+"k": "wf-167",
+"t": "MC",
+"d": "X",
+"en": "Ceylon tea comes from which country?",
+"ms": "Teh Ceylon datang dari negara mana?",
+"o": [
+[
+"Sri Lanka",
+"Sri Lanka"
+],
+[
+"India",
+"India"
+],
+[
+"Kenya",
+"Kenya"
+],
+[
+"China",
+"China"
+]
+],
+"a": 0,
+"xe": "Sri Lanka (formerly Ceylon).",
+"xm": "Sri Lanka (dahulunya Ceylon)."
+},
+{
+"k": "wf-168",
+"t": "MC",
+"d": "X",
+"en": "Darjeeling tea comes from which country?",
+"ms": "Teh Darjeeling datang dari negara mana?",
+"o": [
+[
+"Nepal",
+"Nepal"
+],
+[
+"Sri Lanka",
+"Sri Lanka"
+],
+[
+"China",
+"China"
+],
+[
+"India",
+"India"
+]
+],
+"a": 3,
+"xe": "West Bengal, India.",
+"xm": "Benggala Barat, India."
+},
+{
+"k": "wf-169",
+"t": "MC",
+"d": "X",
+"en": "Which Chinese tea is partially oxidised, between green and black?",
+"ms": "Teh China manakah separa teroksida, antara hijau dan hitam?",
+"o": [
+[
+"Oolong",
+"Oolong"
+],
+[
+"Pu-erh",
+"Pu-erh"
+],
+[
+"Sencha",
+"Sencha"
+],
+[
+"Earl Grey",
+"Earl Grey"
+]
+],
+"a": 0,
+"xe": "Oolong.",
+"xm": "Oolong."
+},
+{
+"k": "wf-170",
+"t": "MC",
+"d": "X",
+"en": "Earl Grey tea is flavoured with oil from which fruit?",
+"ms": "Teh Earl Grey diperisakan dengan minyak dari buah apa?",
+"o": [
+[
+"Grapefruit",
+"Limau gedang"
+],
+[
+"Bergamot orange",
+"Oren bergamot"
+],
+[
+"Lemon",
+"Lemon"
+],
+[
+"Lime",
+"Limau nipis"
+]
+],
+"a": 1,
+"xe": "Bergamot.",
+"xm": "Bergamot."
+},
+{
+"k": "wf-171",
+"t": "MC",
+"d": "X",
+"en": "Which Japanese condiment is fermented soybeans with a sticky texture?",
+"ms": "Perasa Jepun manakah kacang soya ditapai dengan tekstur melekit?",
+"o": [
+[
+"Tempeh",
+"Tempeh"
+],
+[
+"Natto",
+"Natto"
+],
+[
+"Miso",
+"Miso"
+],
+[
+"Tofu",
+"Tofu"
+]
+],
+"a": 1,
+"xe": "Natto.",
+"xm": "Natto."
+},
+{
+"k": "wf-172",
+"t": "MC",
+"d": "X",
+"en": "Tempeh, a fermented soybean cake, originates from which country?",
+"ms": "Tempe, kek kacang soya ditapai, berasal dari negara mana?",
+"o": [
+[
+"Japan",
+"Jepun"
+],
+[
+"China",
+"China"
+],
+[
+"Thailand",
+"Thailand"
+],
+[
+"Indonesia",
+"Indonesia"
+]
+],
+"a": 3,
+"xe": "Java, Indonesia.",
+"xm": "Jawa, Indonesia."
+},
+{
+"k": "wf-173",
+"t": "MC",
+"d": "X",
+"en": "Which Filipino dessert is a mix of shaved ice, evaporated milk and ingredients like ube?",
+"ms": "Pencuci mulut Filipina manakah campuran ais serut, susu cair dan bahan seperti ube?",
+"o": [
+[
+"Turon",
+"Turon"
+],
+[
+"Halo-halo",
+"Halo-halo"
+],
+[
+"Bibingka",
+"Bibingka"
+],
+[
+"Leche flan",
+"Leche flan"
+]
+],
+"a": 1,
+"xe": "Halo-halo.",
+"xm": "Halo-halo."
+},
+{
+"k": "wf-174",
+"t": "MC",
+"d": "X",
+"en": "'Ube' is a purple variety of which food?",
+"ms": "'Ube' ialah varieti ungu bagi makanan apa?",
+"o": [
+[
+"Potato",
+"Kentang"
+],
+[
+"Carrot",
+"Lobak merah"
+],
+[
+"Corn",
+"Jagung"
+],
+[
+"Yam",
+"Keladi/ubi"
+]
+],
+"a": 3,
+"xe": "Purple yam.",
+"xm": "Ubi ungu."
+},
+{
+"k": "wf-175",
+"t": "MC",
+"d": "X",
+"en": "Which Thai curry is typically the mildest and sweetest, with peanuts?",
+"ms": "Kari Thai manakah biasanya paling lembut dan manis, dengan kacang tanah?",
+"o": [
+[
+"Green curry",
+"Kari hijau"
+],
+[
+"Red curry",
+"Kari merah"
+],
+[
+"Jungle curry",
+"Kari hutan"
+],
+[
+"Massaman",
+"Massaman"
+]
+],
+"a": 3,
+"xe": "Massaman.",
+"xm": "Massaman."
+},
+{
+"k": "wf-176",
+"t": "MC",
+"d": "X",
+"en": "Which Thai salad is made from shredded green papaya?",
+"ms": "Salad Thai manakah dibuat daripada betik muda yang dicincang?",
+"o": [
+[
+"Larb",
+"Larb"
+],
+[
+"Yam woon sen",
+"Yam woon sen"
+],
+[
+"Tom kha",
+"Tom kha"
+],
+[
+"Som tam",
+"Som tam"
+]
+],
+"a": 3,
+"xe": "Som tam.",
+"xm": "Som tam."
+},
+{
+"k": "wf-177",
+"t": "MC",
+"d": "X",
+"en": "Which Indian dish is chicken cooked in a creamy tomato sauce, created in Delhi?",
+"ms": "Hidangan India manakah ayam dimasak dalam sos tomato berkrim, dicipta di Delhi?",
+"o": [
+[
+"Tikka masala",
+"Tikka masala"
+],
+[
+"Butter chicken",
+"Ayam mentega"
+],
+[
+"Vindaloo",
+"Vindaloo"
+],
+[
+"Korma",
+"Korma"
+]
+],
+"a": 1,
+"xe": "Murgh makhani.",
+"xm": "Murgh makhani."
+},
+{
+"k": "wf-178",
+"t": "MC",
+"d": "X",
+"en": "'Vindaloo' curry has its roots in which former Portuguese colony in India?",
+"ms": "Kari 'vindaloo' berakar dari bekas tanah jajahan Portugis di India mana?",
+"o": [
+[
+"Punjab",
+"Punjab"
+],
+[
+"Goa",
+"Goa"
+],
+[
+"Kerala",
+"Kerala"
+],
+[
+"Bengal",
+"Bengal"
+]
+],
+"a": 1,
+"xe": "Goa.",
+"xm": "Goa."
+},
+{
+"k": "wf-179",
+"t": "MC",
+"d": "X",
+"en": "Which French pastry is a choux bun filled with cream and topped with icing, long in shape?",
+"ms": "Pastri Perancis manakah ialah roti choux berisi krim dan bersalut aising, berbentuk panjang?",
+"o": [
+[
+"Éclair",
+"Éclair"
+],
+[
+"Macaron",
+"Macaron"
+],
+[
+"Madeleine",
+"Madeleine"
+],
+[
+"Croissant",
+"Croissant"
+]
+],
+"a": 0,
+"xe": "Éclair.",
+"xm": "Éclair."
+},
+{
+"k": "wf-180",
+"t": "MC",
+"d": "X",
+"en": "Macarons are made mainly with which flour?",
+"ms": "Macaron dibuat terutamanya dengan tepung apa?",
+"o": [
+[
+"Corn flour",
+"Tepung jagung"
+],
+[
+"Almond flour",
+"Tepung badam"
+],
+[
+"Rice flour",
+"Tepung beras"
+],
+[
+"Wheat flour",
+"Tepung gandum"
+]
+],
+"a": 1,
+"xe": "Ground almonds.",
+"xm": "Badam kisar."
+},
+{
+"k": "wf-181",
+"t": "MC",
+"d": "X",
+"en": "'Crème brûlée' has a top layer of what?",
+"ms": "'Crème brûlée' mempunyai lapisan atas daripada apa?",
+"o": [
+[
+"Whipped cream",
+"Krim putar"
+],
+[
+"Fruit",
+"Buah"
+],
+[
+"Caramelised sugar",
+"Gula karamel"
+],
+[
+"Chocolate",
+"Coklat"
+]
+],
+"a": 2,
+"xe": "Torched sugar.",
+"xm": "Gula dibakar."
+},
+{
+"k": "wf-182",
+"t": "MC",
+"d": "X",
+"en": "Which French sauce is made from butter, egg yolks and lemon juice?",
+"ms": "Sos Perancis manakah dibuat daripada mentega, kuning telur dan jus lemon?",
+"o": [
+[
+"Espagnole",
+"Espagnole"
+],
+[
+"Hollandaise",
+"Hollandaise"
+],
+[
+"Béchamel",
+"Béchamel"
+],
+[
+"Velouté",
+"Velouté"
+]
+],
+"a": 1,
+"xe": "Hollandaise.",
+"xm": "Hollandaise."
+},
+{
+"k": "wf-183",
+"t": "MC",
+"d": "X",
+"en": "Béchamel sauce is based on butter, flour and what?",
+"ms": "Sos béchamel berasaskan mentega, tepung dan apa?",
+"o": [
+[
+"Wine",
+"Wain"
+],
+[
+"Tomato",
+"Tomato"
+],
+[
+"Milk",
+"Susu"
+],
+[
+"Stock",
+"Stok"
+]
+],
+"a": 2,
+"xe": "Milk.",
+"xm": "Susu."
+},
+{
+"k": "wf-184",
+"t": "MC",
+"d": "X",
+"en": "What is a 'roux'?",
+"ms": "Apakah 'roux'?",
+"o": [
+[
+"Cooked flour and fat",
+"Tepung dan lemak yang dimasak"
+],
+[
+"A soup",
+"Sup"
+],
+[
+"A cheese",
+"Keju"
+],
+[
+"A wine sauce",
+"Sos wain"
+]
+],
+"a": 0,
+"xe": "A thickener.",
+"xm": "Pemekat."
+},
+{
+"k": "wf-185",
+"t": "MC",
+"d": "X",
+"en": "Which Belgian city gives its name to a type of waffle?",
+"ms": "Bandar Belgium manakah memberi nama kepada sejenis wafel?",
+"o": [
+[
+"Ghent",
+"Ghent"
+],
+[
+"Brussels (and Liège)",
+"Brussels (and Liège)"
+],
+[
+"Antwerp",
+"Antwerp"
+],
+[
+"Bruges",
+"Bruges"
+]
+],
+"a": 1,
+"xe": "Brussels and Liège waffles.",
+"xm": "Wafel Brussels dan Liège."
+},
+{
+"k": "wf-186",
+"t": "MC",
+"d": "X",
+"en": "Which German sausage is made from veal and pork, often eaten in Munich?",
+"ms": "Sosej Jerman manakah dibuat daripada daging anak lembu dan babi, sering dimakan di Munich?",
+"o": [
+[
+"Bratwurst",
+"Bratwurst"
+],
+[
+"Currywurst",
+"Currywurst"
+],
+[
+"Frankfurter",
+"Frankfurter"
+],
+[
+"Weisswurst",
+"Weisswurst"
+]
+],
+"a": 3,
+"xe": "Weisswurst.",
+"xm": "Weisswurst."
+},
+{
+"k": "wf-187",
+"t": "MC",
+"d": "X",
+"en": "'Sauerkraut' is fermented what?",
+"ms": "'Sauerkraut' ialah apa yang ditapai?",
+"o": [
+[
+"Cabbage",
+"Kubis"
+],
+[
+"Cucumber",
+"Timun"
+],
+[
+"Carrot",
+"Lobak merah"
+],
+[
+"Turnip",
+"Lobak"
+]
+],
+"a": 0,
+"xe": "Fermented cabbage.",
+"xm": "Kubis ditapai."
+},
+{
+"k": "wf-188",
+"t": "MC",
+"d": "X",
+"en": "Which Swedish dish is famous as fermented herring?",
+"ms": "Hidangan Sweden manakah terkenal sebagai ikan hering ditapai?",
+"o": [
+[
+"Gravlax",
+"Gravlax"
+],
+[
+"Köttbullar",
+"Köttbullar"
+],
+[
+"Smörgåsbord",
+"Smörgåsbord"
+],
+[
+"Surströmming",
+"Surströmming"
+]
+],
+"a": 3,
+"xe": "Surströmming.",
+"xm": "Surströmming."
+},
+{
+"k": "wf-189",
+"t": "MC",
+"d": "X",
+"en": "'Gravlax' is salmon cured with salt, sugar and which herb?",
+"ms": "'Gravlax' ialah salmon diawet dengan garam, gula dan herba apa?",
+"o": [
+[
+"Rosemary",
+"Rosemary"
+],
+[
+"Thyme",
+"Thyme"
+],
+[
+"Dill",
+"Dill"
+],
+[
+"Basil",
+"Selasih"
+]
+],
+"a": 2,
+"xe": "Dill.",
+"xm": "Dill."
+},
+{
+"k": "wf-190",
+"t": "MC",
+"d": "X",
+"en": "Which Icelandic dish is fermented shark?",
+"ms": "Hidangan Iceland manakah jerung ditapai?",
+"o": [
+[
+"Lutefisk",
+"Lutefisk"
+],
+[
+"Pylsur",
+"Pylsur"
+],
+[
+"Hákarl",
+"Hákarl"
+],
+[
+"Skyr",
+"Skyr"
+]
+],
+"a": 2,
+"xe": "Hákarl.",
+"xm": "Hákarl."
+},
+{
+"k": "wf-191",
+"t": "MC",
+"d": "X",
+"en": "Which Scottish dish is made from sheep's heart, liver and lungs?",
+"ms": "Hidangan Scotland manakah dibuat daripada jantung, hati dan paru-paru biri-biri?",
+"o": [
+[
+"Black pudding",
+"Black pudding"
+],
+[
+"Shepherd's pie",
+"Shepherd's pie"
+],
+[
+"Scotch egg",
+"Scotch egg"
+],
+[
+"Haggis",
+"Haggis"
+]
+],
+"a": 3,
+"xe": "Haggis.",
+"xm": "Haggis."
+},
+{
+"k": "wf-192",
+"t": "MC",
+"d": "X",
+"en": "Which Australian spread is made from yeast extract?",
+"ms": "Sapuan Australia manakah dibuat daripada ekstrak yis?",
+"o": [
+[
+"Vegemite",
+"Vegemite"
+],
+[
+"Nutella",
+"Nutella"
+],
+[
+"Marmite",
+"Marmite"
+],
+[
+"Kaya",
+"Kaya"
+]
+],
+"a": 0,
+"xe": "Vegemite.",
+"xm": "Vegemite."
+},
+{
+"k": "wf-193",
+"t": "MC",
+"d": "X",
+"en": "Pavlova, a meringue dessert, was named after a dancer from which country?",
+"ms": "Pavlova, pencuci mulut meringue, dinamakan sempena penari dari negara mana?",
+"o": [
+[
+"Australia",
+"Australia"
+],
+[
+"New Zealand",
+"New Zealand"
+],
+[
+"Russia",
+"Rusia"
+],
+[
+"France",
+"Perancis"
+]
+],
+"a": 2,
+"xe": "Anna Pavlova.",
+"xm": "Anna Pavlova."
+},
+{
+"k": "wf-194",
+"t": "MC",
+"d": "X",
+"en": "'Pastel de nata' is a custard tart from which country?",
+"ms": "'Pastel de nata' ialah tart kastard dari negara mana?",
+"o": [
+[
+"Macau",
+"Macau"
+],
+[
+"Portugal",
+"Portugal"
+],
+[
+"Spain",
+"Sepanyol"
+],
+[
+"Brazil",
+"Brazil"
+]
+],
+"a": 1,
+"xe": "Portugal (Belém).",
+"xm": "Portugal (Belém)."
+},
+{
+"k": "wf-195",
+"t": "MC",
+"d": "X",
+"en": "Which Turkish dish is a thin flatbread topped with minced meat, sometimes called 'Turkish pizza'?",
+"ms": "Hidangan Turki manakah roti leper nipis dengan daging cincang, kadang-kadang digelar 'piza Turki'?",
+"o": [
+[
+"Pide",
+"Pide"
+],
+[
+"Börek",
+"Börek"
+],
+[
+"Döner",
+"Döner"
+],
+[
+"Lahmacun",
+"Lahmacun"
+]
+],
+"a": 3,
+"xe": "Lahmacun.",
+"xm": "Lahmacun."
+},
+{
+"k": "wf-196",
+"t": "MC",
+"d": "X",
+"en": "'Shakshuka' is eggs poached in a sauce of what?",
+"ms": "'Shakshuka' ialah telur direbus dalam sos apa?",
+"o": [
+[
+"Cheese",
+"Keju"
+],
+[
+"Yoghurt",
+"Yogurt"
+],
+[
+"Tomatoes and peppers",
+"Tomato dan lada"
+],
+[
+"Cream",
+"Krim"
+]
+],
+"a": 2,
+"xe": "Tomato and pepper.",
+"xm": "Tomato dan lada."
+},
+{
+"k": "wf-197",
+"t": "MC",
+"d": "X",
+"en": "Which Peruvian dish is grilled skewered beef heart?",
+"ms": "Hidangan Peru manakah jantung lembu dicucuk dan dipanggang?",
+"o": [
+[
+"Causa",
+"Causa"
+],
+[
+"Anticuchos",
+"Anticuchos"
+],
+[
+"Ceviche",
+"Ceviche"
+],
+[
+"Lomo saltado",
+"Lomo saltado"
+]
+],
+"a": 1,
+"xe": "Anticuchos.",
+"xm": "Anticuchos."
+},
+{
+"k": "wf-198",
+"t": "MC",
+"d": "X",
+"en": "'Arepas', corn cakes, are staples of Venezuela and which other country?",
+"ms": "'Arepa', kek jagung, ialah makanan ruji Venezuela dan negara mana lagi?",
+"o": [
+[
+"Chile",
+"Chile"
+],
+[
+"Cuba",
+"Cuba"
+],
+[
+"Colombia",
+"Colombia"
+],
+[
+"Mexico",
+"Mexico"
+]
+],
+"a": 2,
+"xe": "Colombia.",
+"xm": "Colombia."
+},
+{
+"k": "wf-199",
+"t": "MC",
+"d": "X",
+"en": "Which Argentinian sauce of parsley, garlic and vinegar is served with grilled meat?",
+"ms": "Sos Argentina manakah daripada pasli, bawang putih dan cuka dihidang dengan daging panggang?",
+"o": [
+[
+"Pesto",
+"Pesto"
+],
+[
+"Mojo",
+"Mojo"
+],
+[
+"Chimichurri",
+"Chimichurri"
+],
+[
+"Salsa verde",
+"Salsa verde"
+]
+],
+"a": 2,
+"xe": "Chimichurri.",
+"xm": "Chimichurri."
+},
+{
+"k": "wf-200",
+"t": "MC",
+"d": "X",
+"en": "'Mate' is a caffeinated herbal drink popular in which region?",
+"ms": "'Mate' ialah minuman herba berkafein popular di rantau mana?",
+"o": [
+[
+"East Asia",
+"Asia Timur"
+],
+[
+"Scandinavia",
+"Scandinavia"
+],
+[
+"West Africa",
+"Afrika Barat"
+],
+[
+"South America",
+"Amerika Selatan"
+]
+],
+"a": 3,
+"xe": "Argentina, Uruguay, Paraguay.",
+"xm": "Argentina, Uruguay, Paraguay."
+},
+{
+"k": "wf-201",
+"t": "MC",
+"d": "X",
+"en": "Which Japanese dish is a savoury pancake, a speciality of Osaka and Hiroshima?",
+"ms": "Hidangan Jepun manakah lempeng berperisa, keistimewaan Osaka dan Hiroshima?",
+"o": [
+[
+"Dorayaki",
+"Dorayaki"
+],
+[
+"Taiyaki",
+"Taiyaki"
+],
+[
+"Okonomiyaki",
+"Okonomiyaki"
+],
+[
+"Takoyaki",
+"Takoyaki"
+]
+],
+"a": 2,
+"xe": "Okonomiyaki.",
+"xm": "Okonomiyaki."
+},
+{
+"k": "wf-202",
+"t": "MC",
+"d": "X",
+"en": "'Takoyaki' balls contain pieces of what?",
+"ms": "Bebola 'takoyaki' mengandungi kepingan apa?",
+"o": [
+[
+"Octopus",
+"Sotong kurita"
+],
+[
+"Shrimp",
+"Udang"
+],
+[
+"Chicken",
+"Ayam"
+],
+[
+"Cheese",
+"Keju"
+]
+],
+"a": 0,
+"xe": "Tako = octopus.",
+"xm": "Tako = sotong kurita."
+},
+{
+"k": "wf-203",
+"t": "TF",
+"d": "X",
+"en": "Chop suey was largely developed by Chinese immigrants in the USA.",
+"ms": "Chop suey sebahagian besarnya dibangunkan oleh imigran China di AS.",
+"a": true,
+"xe": "An American-Chinese dish.",
+"xm": "Hidangan Cina-Amerika."
+},
+{
+"k": "wf-204",
+"t": "TF",
+"d": "X",
+"en": "Fortune cookies originated in China.",
+"ms": "Kuih fortune berasal dari China.",
+"a": false,
+"xe": "Likely Japanese-American origins in California.",
+"xm": "Kemungkinan asal Jepun-Amerika di California."
+},
+{
+"k": "wf-205",
+"t": "TF",
+"d": "X",
+"en": "Carrots were originally mostly purple or yellow before orange varieties became common.",
+"ms": "Lobak merah asalnya kebanyakan ungu atau kuning sebelum varieti oren menjadi biasa.",
+"a": true,
+"xe": "Orange carrots spread from the Netherlands.",
+"xm": "Lobak oren tersebar dari Belanda."
+},
+{
+"k": "wf-206",
+"t": "TF",
+"d": "X",
+"en": "Pineapples grow on trees.",
+"ms": "Nanas tumbuh di atas pokok.",
+"a": false,
+"xe": "They grow from a low plant.",
+"xm": "Ia tumbuh dari tumbuhan rendah."
+},
+{
+"k": "wf-207",
+"t": "NUM",
+"d": "X",
+"en": "How many Scoville units does pure capsaicin have (in millions)?",
+"ms": "Berapa juta unit Scoville bagi kapsaisin tulen?",
+"a": 16,
+"xe": "About 16 million SHU.",
+"xm": "Kira-kira 16 juta SHU."
+},
+{
+"k": "wf-208",
+"t": "NUM",
+"d": "X",
+"en": "In which year was the Margherita pizza traditionally created?",
+"ms": "Pada tahun berapakah piza Margherita dicipta secara tradisional?",
+"a": 1889,
+"xe": "Naples, 1889 (legend).",
+"xm": "Naples, 1889 (legenda)."
+},
+{
+"k": "wf-209",
+"t": "MC",
+"d": "H",
+"en": "Which Japanese sauce is a sweet soy glaze for grilled meat?",
+"ms": "Sos Jepun manakah sos soya manis untuk daging panggang?",
+"o": [
+[
+"Ponzu",
+"Ponzu"
+],
+[
+"Wasabi",
+"Wasabi"
+],
+[
+"Tonkatsu",
+"Tonkatsu"
+],
+[
+"Teriyaki",
+"Teriyaki"
+]
+],
+"a": 3,
+"xe": "Teriyaki.",
+"xm": "Teriyaki."
 }
 ]
 }
