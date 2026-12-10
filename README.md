@@ -47,7 +47,7 @@ BrainLah is a game-show style quiz for parties, family nights and classrooms.
 | 🎮 **Two game modes** | **Classic Quiz** (mixed formats, many categories) and **True / False Challenge** |
 | 🔤 **Four answer formats, mixed in one game** | Multiple choice (2–4 options), typed text, numeric input (decimals, negatives, fractions, %), true/false |
 | 🇲🇾 **Bilingual** | Every screen, question and explanation in English or Bahasa Melayu |
-| 📚 **Built-in question bank** | 1,014 bilingual questions in 20 categories (8 Malaysian, 12 international), four difficulty levels, stored locally |
+| 📚 **Built-in question bank** | 4,060 bilingual questions in 20 categories (8 Malaysian, 12 international), at least 50 per difficulty level in every category, stored locally |
 | 🔒 **Server-authoritative** | The server owns timers, answer checking and scoring. Answers are never sent to phones before the reveal |
 | 🔁 **Reconnection** | Players and the host can refresh or drop off Wi-Fi and pick up where they left off |
 | 🛠️ **Admin dashboard** | Create/edit questions, translations, categories, verification status, import/export, statistics |
