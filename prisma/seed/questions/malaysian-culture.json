@@ -1,0 +1,1192 @@
+{
+"category": "malaysian-culture",
+"status": "A",
+"questions": [
+{
+"k": "myc-001",
+"t": "MC",
+"d": "E",
+"en": "What is Malaysia's national flower?",
+"ms": "Apakah bunga kebangsaan Malaysia?",
+"o": [
+[
+"Orchid",
+"Orkid"
+],
+[
+"Hibiscus (Bunga Raya)",
+"Bunga Raya"
+],
+[
+"Jasmine",
+"Melur"
+],
+[
+"Lotus",
+"Teratai"
+]
+],
+"a": 1,
+"xe": "The hibiscus (Bunga Raya) was declared the national flower in 1960.",
+"xm": "Bunga Raya diisytiharkan sebagai bunga kebangsaan pada 1960."
+},
+{
+"k": "myc-002",
+"t": "MC",
+"d": "E",
+"en": "What is the name of Malaysia's national flag?",
+"ms": "Apakah nama bendera kebangsaan Malaysia?",
+"o": [
+[
+"Sang Saka Merah Putih",
+"Sang Saka Merah Putih"
+],
+[
+"Jalur Gemilang",
+"Jalur Gemilang"
+],
+[
+"Bintang Persekutuan",
+"Bintang Persekutuan"
+],
+[
+"Panji Negara",
+"Panji Negara"
+]
+],
+"a": 1,
+"xe": "The flag was named Jalur Gemilang ('Stripes of Glory') in 1997.",
+"xm": "Bendera itu dinamakan Jalur Gemilang pada 1997."
+},
+{
+"k": "myc-003",
+"t": "MC",
+"d": "N",
+"en": "How many red and white stripes are on the Jalur Gemilang?",
+"ms": "Berapakah bilangan jalur merah dan putih pada Jalur Gemilang?",
+"o": [
+[
+"11",
+"11"
+],
+[
+"13",
+"13"
+],
+[
+"14",
+"14"
+],
+[
+"15",
+"15"
+]
+],
+"a": 2,
+"xe": "The 14 stripes represent the 13 states and the federal government.",
+"xm": "14 jalur melambangkan 13 negeri dan kerajaan persekutuan."
+},
+{
+"k": "myc-004",
+"t": "MC",
+"d": "N",
+"en": "How many points does the star on the Jalur Gemilang have?",
+"ms": "Berapakah bilangan bucu bintang pada Jalur Gemilang?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"7",
+"7"
+],
+[
+"13",
+"13"
+],
+[
+"14",
+"14"
+]
+],
+"a": 3,
+"xe": "The 14-pointed Federal Star mirrors the 14 stripes.",
+"xm": "Bintang Persekutuan berbucu 14 selaras dengan 14 jalur."
+},
+{
+"k": "myc-005",
+"t": "MC",
+"d": "E",
+"en": "What is the title of Malaysia's national anthem?",
+"ms": "Apakah tajuk lagu kebangsaan Malaysia?",
+"o": [
+[
+"Negaraku",
+"Negaraku"
+],
+[
+"Tanah Pusaka",
+"Tanah Pusaka"
+],
+[
+"Jalur Gemilang",
+"Jalur Gemilang"
+],
+[
+"Malaysia Berjaya",
+"Malaysia Berjaya"
+]
+],
+"a": 0,
+"xe": "Negaraku ('My Country') is the national anthem.",
+"xm": "Negaraku ialah lagu kebangsaan."
+},
+{
+"k": "myc-006",
+"t": "MC",
+"d": "N",
+"en": "What is the traditional Malay dagger with a wavy blade called?",
+"ms": "Apakah nama senjata tradisional Melayu yang bermata berlekuk?",
+"o": [
+[
+"Parang",
+"Parang"
+],
+[
+"Keris",
+"Keris"
+],
+[
+"Tombak",
+"Tombak"
+],
+[
+"Kerambit",
+"Kerambit"
+]
+],
+"a": 1,
+"xe": "The keris is a traditional asymmetrical dagger, often with a wavy blade, and an icon of Malay culture.",
+"xm": "Keris ialah senjata tradisional yang tidak simetri, selalunya bermata berlekuk, dan ikon budaya Melayu."
+},
+{
+"k": "myc-007",
+"t": "MC",
+"d": "N",
+"en": "What is the traditional Malay martial art called?",
+"ms": "Apakah nama seni mempertahankan diri tradisional Melayu?",
+"o": [
+[
+"Silat",
+"Silat"
+],
+[
+"Muay Thai",
+"Muay Thai"
+],
+[
+"Wushu",
+"Wushu"
+],
+[
+"Kali",
+"Kali"
+]
+],
+"a": 0,
+"xe": "Silat was inscribed on UNESCO's intangible heritage list for Malaysia in 2019.",
+"xm": "Silat disenaraikan dalam warisan tidak ketara UNESCO untuk Malaysia pada 2019."
+},
+{
+"k": "myc-008",
+"t": "MC",
+"d": "N",
+"en": "What is a 'wau'?",
+"ms": "Apakah 'wau'?",
+"o": [
+[
+"A traditional kite",
+"Layang-layang tradisional"
+],
+[
+"A drum",
+"Gendang"
+],
+[
+"A spinning top",
+"Gasing"
+],
+[
+"A boat",
+"Perahu"
+]
+],
+"a": 0,
+"xe": "The wau is a traditional kite, especially popular in Kelantan.",
+"xm": "Wau ialah layang-layang tradisional, terutamanya popular di Kelantan."
+},
+{
+"k": "myc-009",
+"t": "MC",
+"d": "N",
+"en": "Which traditional kite appears on the logo of Malaysia Airlines?",
+"ms": "Wau tradisional manakah yang terdapat pada logo Malaysia Airlines?",
+"o": [
+[
+"Wau Bulan",
+"Wau Bulan"
+],
+[
+"Wau Kucing",
+"Wau Kucing"
+],
+[
+"Wau Merak",
+"Wau Merak"
+],
+[
+"Wau Jala Budi",
+"Wau Jala Budi"
+]
+],
+"a": 0,
+"xe": "The airline's logo is a stylised Wau Bulan (moon kite).",
+"xm": "Logo syarikat penerbangan itu ialah Wau Bulan yang digayakan."
+},
+{
+"k": "myc-010",
+"t": "MC",
+"d": "N",
+"en": "What is 'gasing'?",
+"ms": "Apakah 'gasing'?",
+"o": [
+[
+"A traditional spinning top",
+"Permainan gasing tradisional"
+],
+[
+"A rice dish",
+"Hidangan nasi"
+],
+[
+"A musical instrument",
+"Alat muzik"
+],
+[
+"A dance",
+"Tarian"
+]
+],
+"a": 0,
+"xe": "Gasing is a traditional top-spinning game.",
+"xm": "Gasing ialah permainan memutar gasing tradisional."
+},
+{
+"k": "myc-011",
+"t": "MC",
+"d": "N",
+"en": "Which traditional Malay game uses a board with holes and seeds or marbles?",
+"ms": "Permainan tradisional Melayu manakah menggunakan papan berlubang dan biji atau guli?",
+"o": [
+[
+"Congkak",
+"Congkak"
+],
+[
+"Sepak raga",
+"Sepak raga"
+],
+[
+"Batu seremban",
+"Batu seremban"
+],
+[
+"Galah panjang",
+"Galah panjang"
+]
+],
+"a": 0,
+"xe": "Congkak is a mancala-type game played on a wooden board.",
+"xm": "Congkak ialah permainan jenis mancala yang dimainkan di atas papan kayu."
+},
+{
+"k": "myc-012",
+"t": "MC",
+"d": "N",
+"en": "What is the traditional Malay shadow-puppet theatre called?",
+"ms": "Apakah nama teater wayang bayang tradisional Melayu?",
+"o": [
+[
+"Mak Yong",
+"Mak Yong"
+],
+[
+"Wayang Kulit",
+"Wayang Kulit"
+],
+[
+"Bangsawan",
+"Bangsawan"
+],
+[
+"Dikir Barat",
+"Dikir Barat"
+]
+],
+"a": 1,
+"xe": "Wayang Kulit uses leather puppets in front of a lit screen.",
+"xm": "Wayang Kulit menggunakan patung kulit di hadapan layar bercahaya."
+},
+{
+"k": "myc-013",
+"t": "MC",
+"d": "H",
+"en": "Which Kelantanese dance-drama is inscribed on UNESCO's intangible cultural heritage list?",
+"ms": "Teater tari Kelantan manakah yang tersenarai dalam warisan budaya tidak ketara UNESCO?",
+"o": [
+[
+"Mak Yong",
+"Mak Yong"
+],
+[
+"Zapin",
+"Zapin"
+],
+[
+"Joget",
+"Joget"
+],
+[
+"Inang",
+"Inang"
+]
+],
+"a": 0,
+"xe": "Mak Yong was proclaimed a Masterpiece of Intangible Heritage in 2005.",
+"xm": "Mak Yong diisytiharkan sebagai Karya Agung Warisan Tidak Ketara pada 2005."
+},
+{
+"k": "myc-014",
+"t": "MC",
+"d": "N",
+"en": "What is the large traditional drum ensemble from Kelantan and Terengganu, often played in competitions?",
+"ms": "Apakah ensembel gendang besar tradisional dari Kelantan dan Terengganu yang sering dimainkan dalam pertandingan?",
+"o": [
+[
+"Rebana Ubi",
+"Rebana Ubi"
+],
+[
+"Gamelan",
+"Gamelan"
+],
+[
+"Kompang",
+"Kompang"
+],
+[
+"Tabla",
+"Tabla"
+]
+],
+"a": 0,
+"xe": "Rebana Ubi are large drums played in east coast competitions.",
+"xm": "Rebana Ubi ialah gendang besar yang dimainkan dalam pertandingan di pantai timur."
+},
+{
+"k": "myc-015",
+"t": "MC",
+"d": "E",
+"en": "Which hand drum is commonly played at Malay weddings to welcome the groom?",
+"ms": "Gendang tangan manakah yang biasa dimainkan di majlis perkahwinan Melayu untuk menyambut pengantin lelaki?",
+"o": [
+[
+"Kompang",
+"Kompang"
+],
+[
+"Tabla",
+"Tabla"
+],
+[
+"Djembe",
+"Djembe"
+],
+[
+"Bongo",
+"Bongo"
+]
+],
+"a": 0,
+"xe": "A kompang troupe often leads the groom's procession.",
+"xm": "Kumpulan kompang selalunya mengiringi perarakan pengantin lelaki."
+},
+{
+"k": "myc-016",
+"t": "MC",
+"d": "N",
+"en": "What is the ceremony where the bride and groom sit on a dais at a Malay wedding?",
+"ms": "Apakah upacara pengantin duduk di atas pelamin dalam perkahwinan Melayu?",
+"o": [
+[
+"Bersanding",
+"Bersanding"
+],
+[
+"Merisik",
+"Merisik"
+],
+[
+"Akad nikah",
+"Akad nikah"
+],
+[
+"Bertandang",
+"Bertandang"
+]
+],
+"a": 0,
+"xe": "Bersanding is when the couple sit side by side on the pelamin.",
+"xm": "Bersanding ialah apabila pasangan duduk bersebelahan di atas pelamin."
+},
+{
+"k": "myc-017",
+"t": "MC",
+"d": "N",
+"en": "What is the tradition of visiting homes during festivals, open to all, called in Malaysia?",
+"ms": "Apakah tradisi kunjung-mengunjung rumah semasa perayaan yang terbuka kepada semua di Malaysia?",
+"o": [
+[
+"Rumah terbuka (open house)",
+"Rumah terbuka"
+],
+[
+"Gotong-royong",
+"Gotong-royong"
+],
+[
+"Kenduri",
+"Kenduri"
+],
+[
+"Pasar malam",
+"Pasar malam"
+]
+],
+"a": 0,
+"xe": "Open houses welcome guests of all backgrounds during festive seasons.",
+"xm": "Rumah terbuka mengalu-alukan tetamu pelbagai latar belakang semasa musim perayaan."
+},
+{
+"k": "myc-018",
+"t": "MC",
+"d": "E",
+"en": "What is the community tradition of working together to clean or build called?",
+"ms": "Apakah tradisi masyarakat bekerjasama untuk membersihkan atau membina sesuatu?",
+"o": [
+[
+"Gotong-royong",
+"Gotong-royong"
+],
+[
+"Kenduri",
+"Kenduri"
+],
+[
+"Bersanding",
+"Bersanding"
+],
+[
+"Balik kampung",
+"Balik kampung"
+]
+],
+"a": 0,
+"xe": "Gotong-royong means communal cooperation.",
+"xm": "Gotong-royong bermaksud kerjasama bersama."
+},
+{
+"k": "myc-019",
+"t": "MC",
+"d": "N",
+"en": "What are small green packets of money given during Hari Raya called?",
+"ms": "Apakah nama sampul kecil berisi wang yang diberi semasa Hari Raya?",
+"o": [
+[
+"Duit raya",
+"Duit raya"
+],
+[
+"Ang pow",
+"Ang pow"
+],
+[
+"Zakat",
+"Zakat"
+],
+[
+"Sedekah",
+"Sedekah"
+]
+],
+"a": 0,
+"xe": "Duit raya is traditionally given to children in green packets.",
+"xm": "Duit raya biasanya diberi kepada kanak-kanak dalam sampul hijau."
+},
+{
+"k": "myc-020",
+"t": "MC",
+"d": "N",
+"en": "What are red packets of money given during Chinese New Year called?",
+"ms": "Apakah nama sampul merah berisi wang yang diberi semasa Tahun Baru Cina?",
+"o": [
+[
+"Ang pow",
+"Ang pow"
+],
+[
+"Duit raya",
+"Duit raya"
+],
+[
+"Mooncake",
+"Kuih bulan"
+],
+[
+"Yee sang",
+"Yee sang"
+]
+],
+"a": 0,
+"xe": "Ang pow (hongbao) symbolise good luck.",
+"xm": "Ang pow (hongbao) melambangkan tuah."
+},
+{
+"k": "myc-021",
+"t": "MC",
+"d": "N",
+"en": "Which festival is known as the Festival of Lights?",
+"ms": "Perayaan manakah yang dikenali sebagai Pesta Cahaya?",
+"o": [
+[
+"Deepavali",
+"Deepavali"
+],
+[
+"Thaipusam",
+"Thaipusam"
+],
+[
+"Wesak",
+"Wesak"
+],
+[
+"Gawai",
+"Gawai"
+]
+],
+"a": 0,
+"xe": "Deepavali celebrates the triumph of light over darkness.",
+"xm": "Deepavali meraikan kemenangan cahaya ke atas kegelapan."
+},
+{
+"k": "myc-022",
+"t": "MC",
+"d": "N",
+"en": "Thousands of devotees climb the steps of Batu Caves during which festival?",
+"ms": "Ribuan penganut mendaki tangga Batu Caves semasa perayaan apa?",
+"o": [
+[
+"Thaipusam",
+"Thaipusam"
+],
+[
+"Deepavali",
+"Deepavali"
+],
+[
+"Ponggal",
+"Ponggal"
+],
+[
+"Holi",
+"Holi"
+]
+],
+"a": 0,
+"xe": "Thaipusam honours Lord Murugan; Batu Caves hosts one of the largest celebrations.",
+"xm": "Thaipusam memuliakan Dewa Murugan; Batu Caves menjadi tuan rumah sambutan terbesar."
+},
+{
+"k": "myc-023",
+"t": "MC",
+"d": "N",
+"en": "How many steps lead up to the Temple Cave at Batu Caves?",
+"ms": "Berapakah bilangan anak tangga ke Gua Kuil di Batu Caves?",
+"o": [
+[
+"172",
+"172"
+],
+[
+"272",
+"272"
+],
+[
+"372",
+"372"
+],
+[
+"472",
+"472"
+]
+],
+"a": 1,
+"xe": "There are 272 steps, painted in bright colours in 2018.",
+"xm": "Terdapat 272 anak tangga, dicat dengan warna terang pada 2018."
+},
+{
+"k": "myc-024",
+"t": "MC",
+"d": "N",
+"en": "Which harvest festival is celebrated by the Dayak communities of Sarawak on 1 June?",
+"ms": "Perayaan menuai manakah yang disambut oleh masyarakat Dayak di Sarawak pada 1 Jun?",
+"o": [
+[
+"Gawai Dayak",
+"Gawai Dayak"
+],
+[
+"Kaamatan",
+"Kaamatan"
+],
+[
+"Ponggal",
+"Ponggal"
+],
+[
+"Chap Goh Mei",
+"Chap Goh Mei"
+]
+],
+"a": 0,
+"xe": "Hari Gawai is celebrated on 1 June.",
+"xm": "Hari Gawai disambut pada 1 Jun."
+},
+{
+"k": "myc-025",
+"t": "MC",
+"d": "N",
+"en": "Which harvest festival is celebrated by the Kadazan-Dusun of Sabah in May?",
+"ms": "Perayaan menuai manakah yang disambut oleh kaum Kadazan-Dusun di Sabah pada bulan Mei?",
+"o": [
+[
+"Kaamatan",
+"Kaamatan"
+],
+[
+"Gawai",
+"Gawai"
+],
+[
+"Thaipusam",
+"Thaipusam"
+],
+[
+"Mid-Autumn",
+"Pesta Tanglung"
+]
+],
+"a": 0,
+"xe": "Pesta Kaamatan culminates on 30–31 May.",
+"xm": "Pesta Kaamatan memuncak pada 30–31 Mei."
+},
+{
+"k": "myc-026",
+"t": "MC",
+"d": "H",
+"en": "What is the beauty pageant held during Kaamatan called?",
+"ms": "Apakah nama pertandingan ratu cantik semasa Kaamatan?",
+"o": [
+[
+"Unduk Ngadau",
+"Unduk Ngadau"
+],
+[
+"Kumang Gawai",
+"Kumang Gawai"
+],
+[
+"Ratu Kebaya",
+"Ratu Kebaya"
+],
+[
+"Puteri Bunian",
+"Puteri Bunian"
+]
+],
+"a": 0,
+"xe": "Unduk Ngadau honours the legend of Huminodun.",
+"xm": "Unduk Ngadau memperingati lagenda Huminodun."
+},
+{
+"k": "myc-027",
+"t": "MC",
+"d": "N",
+"en": "Which Chinese festival features mooncakes and lanterns?",
+"ms": "Perayaan Cina manakah yang menampilkan kuih bulan dan tanglung?",
+"o": [
+[
+"Mid-Autumn Festival",
+"Pesta Pertengahan Musim Luruh"
+],
+[
+"Qingming",
+"Qingming"
+],
+[
+"Dragon Boat Festival",
+"Pesta Perahu Naga"
+],
+[
+"Hungry Ghost Festival",
+"Pesta Hantu Lapar"
+]
+],
+"a": 0,
+"xe": "The Mid-Autumn (Lantern) Festival falls on the 15th day of the 8th lunar month.",
+"xm": "Pesta Tanglung jatuh pada hari ke-15 bulan ke-8 kalendar lunar."
+},
+{
+"k": "myc-028",
+"t": "MC",
+"d": "N",
+"en": "Which Chinese New Year dish is tossed high by everyone for good luck in Malaysia?",
+"ms": "Hidangan Tahun Baru Cina manakah yang dilambung tinggi beramai-ramai untuk tuah di Malaysia?",
+"o": [
+[
+"Yee sang",
+"Yee sang"
+],
+[
+"Dim sum",
+"Dim sum"
+],
+[
+"Bak kut teh",
+"Bak kut teh"
+],
+[
+"Nian gao",
+"Nian gao"
+]
+],
+"a": 0,
+"xe": "The 'lo hei' tossing of yee sang is a Malaysian and Singaporean tradition.",
+"xm": "Tradisi 'lo hei' melambung yee sang ialah tradisi Malaysia dan Singapura."
+},
+{
+"k": "myc-029",
+"t": "MC",
+"d": "E",
+"en": "What is the traditional Malay house built on stilts called?",
+"ms": "Apakah nama rumah tradisional Melayu yang dibina di atas tiang?",
+"o": [
+[
+"Rumah panjang",
+"Rumah panjang"
+],
+[
+"Rumah kampung",
+"Rumah kampung"
+],
+[
+"Rumah kedai",
+"Rumah kedai"
+],
+[
+"Rumah teres",
+"Rumah teres"
+]
+],
+"a": 1,
+"xe": "Traditional Malay kampung houses are raised on stilts for ventilation and flood protection.",
+"xm": "Rumah kampung tradisional dibina di atas tiang untuk pengudaraan dan perlindungan banjir."
+},
+{
+"k": "myc-030",
+"t": "MC",
+"d": "N",
+"en": "Many indigenous communities in Sarawak traditionally live in what kind of house?",
+"ms": "Banyak masyarakat peribumi di Sarawak secara tradisinya tinggal di rumah jenis apa?",
+"o": [
+[
+"Longhouse",
+"Rumah panjang"
+],
+[
+"Shophouse",
+"Rumah kedai"
+],
+[
+"Igloo",
+"Iglu"
+],
+[
+"Pagoda",
+"Pagoda"
+]
+],
+"a": 0,
+"xe": "A longhouse (rumah panjang) houses many families under one roof.",
+"xm": "Rumah panjang menempatkan banyak keluarga di bawah satu bumbung."
+},
+{
+"k": "myc-031",
+"t": "MC",
+"d": "N",
+"en": "What is the traditional Malay outfit for men, worn with a samping, called?",
+"ms": "Apakah nama pakaian tradisional Melayu lelaki yang dipakai bersama samping?",
+"o": [
+[
+"Baju Melayu",
+"Baju Melayu"
+],
+[
+"Baju Kurung",
+"Baju Kurung"
+],
+[
+"Kebaya",
+"Kebaya"
+],
+[
+"Cheongsam",
+"Cheongsam"
+]
+],
+"a": 0,
+"xe": "Baju Melayu is often worn with a samping and songkok.",
+"xm": "Baju Melayu selalunya dipakai bersama samping dan songkok."
+},
+{
+"k": "myc-032",
+"t": "MC",
+"d": "N",
+"en": "What is the fitted blouse-dress worn by Peranakan (Nyonya) women called?",
+"ms": "Apakah pakaian blaus ketat yang dipakai oleh wanita Peranakan (Nyonya)?",
+"o": [
+[
+"Kebaya Nyonya",
+"Kebaya Nyonya"
+],
+[
+"Sari",
+"Sari"
+],
+[
+"Baju Kurung",
+"Baju Kurung"
+],
+[
+"Hanbok",
+"Hanbok"
+]
+],
+"a": 0,
+"xe": "The kebaya Nyonya is often embroidered and worn with a batik sarong.",
+"xm": "Kebaya Nyonya selalunya bersulam dan dipakai bersama sarung batik."
+},
+{
+"k": "myc-033",
+"t": "MC",
+"d": "H",
+"en": "What is the luxurious Malay hand-woven fabric with gold or silver threads called?",
+"ms": "Apakah nama kain tenunan tangan Melayu mewah yang menggunakan benang emas atau perak?",
+"o": [
+[
+"Songket",
+"Songket"
+],
+[
+"Batik",
+"Batik"
+],
+[
+"Pua kumbu",
+"Pua kumbu"
+],
+[
+"Tenun Pahang",
+"Tenun Pahang"
+]
+],
+"a": 0,
+"xe": "Songket was inscribed by UNESCO for Malaysia in 2021.",
+"xm": "Songket disenaraikan oleh UNESCO untuk Malaysia pada 2021."
+},
+{
+"k": "myc-034",
+"t": "MC",
+"d": "H",
+"en": "What is the Iban ceremonial woven cloth called?",
+"ms": "Apakah nama kain tenunan istiadat kaum Iban?",
+"o": [
+[
+"Pua kumbu",
+"Pua kumbu"
+],
+[
+"Songket",
+"Songket"
+],
+[
+"Kain lepas",
+"Kain lepas"
+],
+[
+"Tekat",
+"Tekat"
+]
+],
+"a": 0,
+"xe": "Pua kumbu is a sacred Iban textile.",
+"xm": "Pua kumbu ialah tekstil suci kaum Iban."
+},
+{
+"k": "myc-035",
+"t": "MC",
+"d": "N",
+"en": "What is the Malay oral poetry of four-line verses with a rhyming pattern called?",
+"ms": "Apakah nama puisi lisan Melayu empat baris dengan rima tertentu?",
+"o": [
+[
+"Pantun",
+"Pantun"
+],
+[
+"Haiku",
+"Haiku"
+],
+[
+"Syair",
+"Syair"
+],
+[
+"Gurindam",
+"Gurindam"
+]
+],
+"a": 0,
+"xe": "A pantun usually rhymes ABAB; pantun was inscribed by UNESCO in 2020.",
+"xm": "Pantun biasanya berima ABAB; pantun disenaraikan oleh UNESCO pada 2020."
+},
+{
+"k": "myc-036",
+"t": "MC",
+"d": "H",
+"en": "Which Sabahan instrument is a set of tuned bamboo pipes, similar to the angklung?",
+"ms": "Alat muzik Sabah manakah yang terdiri daripada set paip buluh yang ditala?",
+"o": [
+[
+"Sompoton",
+"Sompoton"
+],
+[
+"Sape",
+"Sape"
+],
+[
+"Serunai",
+"Serunai"
+],
+[
+"Rebab",
+"Rebab"
+]
+],
+"a": 0,
+"xe": "The sompoton is a mouth organ made of bamboo pipes and a gourd.",
+"xm": "Sompoton ialah alat tiup yang diperbuat daripada paip buluh dan labu."
+},
+{
+"k": "myc-037",
+"t": "MC",
+"d": "N",
+"en": "Which lute-like string instrument is associated with the Orang Ulu of Sarawak?",
+"ms": "Alat muzik bertali seperti lut manakah yang dikaitkan dengan Orang Ulu di Sarawak?",
+"o": [
+[
+"Sape",
+"Sape"
+],
+[
+"Gambus",
+"Gambus"
+],
+[
+"Erhu",
+"Erhu"
+],
+[
+"Sitar",
+"Sitar"
+]
+],
+"a": 0,
+"xe": "The sape is a traditional boat-shaped lute.",
+"xm": "Sape ialah alat muzik bertali berbentuk perahu."
+},
+{
+"k": "myc-038",
+"t": "TF",
+"d": "E",
+"en": "Bahasa Melayu is the national language of Malaysia.",
+"ms": "Bahasa Melayu ialah bahasa kebangsaan Malaysia.",
+"a": true,
+"xe": "Article 152 of the Federal Constitution makes Malay the national language.",
+"xm": "Perkara 152 Perlembagaan Persekutuan menetapkan Bahasa Melayu sebagai bahasa kebangsaan."
+},
+{
+"k": "myc-039",
+"t": "TF",
+"d": "E",
+"en": "The national flower of Malaysia is the orchid.",
+"ms": "Bunga kebangsaan Malaysia ialah orkid.",
+"a": false,
+"xe": "It is the hibiscus (Bunga Raya).",
+"xm": "Bunga kebangsaan ialah Bunga Raya."
+},
+{
+"k": "myc-040",
+"t": "TF",
+"d": "N",
+"en": "Wayang kulit puppets are traditionally made from leather.",
+"ms": "Patung wayang kulit secara tradisinya diperbuat daripada kulit.",
+"a": true,
+"xe": "'Kulit' means skin or leather.",
+"xm": "'Kulit' merujuk kepada kulit binatang."
+},
+{
+"k": "myc-041",
+"t": "TF",
+"d": "N",
+"en": "Gawai Dayak is celebrated mainly in Sabah.",
+"ms": "Gawai Dayak disambut terutamanya di Sabah.",
+"a": false,
+"xe": "Gawai is a Sarawak festival; Sabah celebrates Kaamatan.",
+"xm": "Gawai ialah perayaan Sarawak; Sabah menyambut Kaamatan."
+},
+{
+"k": "myc-042",
+"t": "TF",
+"d": "N",
+"en": "The yellow on the Jalur Gemilang represents the Malay rulers.",
+"ms": "Warna kuning pada Jalur Gemilang melambangkan Raja-Raja Melayu.",
+"a": true,
+"xe": "Yellow is the royal colour of the Malay rulers.",
+"xm": "Kuning ialah warna diraja Raja-Raja Melayu."
+},
+{
+"k": "myc-043",
+"t": "TF",
+"d": "H",
+"en": "Silat has been inscribed on UNESCO's list of intangible cultural heritage.",
+"ms": "Silat telah disenaraikan dalam senarai warisan budaya tidak ketara UNESCO.",
+"a": true,
+"xe": "Silat was inscribed for Malaysia in 2019.",
+"xm": "Silat disenaraikan untuk Malaysia pada 2019."
+},
+{
+"k": "myc-044",
+"t": "TF",
+"d": "N",
+"en": "A pantun traditionally has four lines.",
+"ms": "Pantun secara tradisinya mempunyai empat baris.",
+"a": true,
+"xe": "The classic pantun is a quatrain, though two-line and longer forms exist.",
+"xm": "Pantun klasik mempunyai empat kerat, walaupun bentuk dua kerat dan lebih panjang wujud."
+},
+{
+"k": "myc-045",
+"t": "TX",
+"d": "E",
+"en": "What is the Malay name of Malaysia's national flower, the hibiscus?",
+"ms": "Apakah nama Melayu bagi bunga kebangsaan Malaysia, hibiscus?",
+"a": "Bunga Raya",
+"ae": [
+"Bungaraya"
+],
+"am": [
+"Bunga Raya",
+"Bungaraya"
+],
+"xe": "Bunga Raya means 'great flower'.",
+"xm": "Bunga Raya bermaksud 'bunga besar'."
+},
+{
+"k": "myc-046",
+"t": "TX",
+"d": "N",
+"en": "Name Malaysia's national anthem.",
+"ms": "Namakan lagu kebangsaan Malaysia.",
+"a": "Negaraku",
+"am": [
+"Negaraku"
+],
+"xe": "Negaraku means 'My Country'.",
+"xm": "Negaraku bermaksud 'Tanah Airku'."
+},
+{
+"k": "myc-047",
+"t": "TX",
+"d": "N",
+"en": "What is the Malay word for the dais on which a bride and groom sit?",
+"ms": "Apakah perkataan Melayu bagi pentas tempat pengantin bersanding?",
+"a": "Pelamin",
+"am": [
+"Pelamin"
+],
+"xe": "The pelamin is a decorated dais.",
+"xm": "Pelamin ialah pentas berhias."
+},
+{
+"k": "myc-048",
+"t": "TX",
+"d": "H",
+"en": "What is the Malay word for returning to one's hometown for the festive season?",
+"ms": "Apakah istilah Melayu untuk pulang ke kampung halaman sempena musim perayaan?",
+"a": "Balik kampung",
+"ae": [
+"Pulang kampung"
+],
+"am": [
+"Balik kampung",
+"Pulang kampung"
+],
+"xe": "Balik kampung causes famously busy highways before Hari Raya.",
+"xm": "Balik kampung menyebabkan lebuh raya sangat sesak sebelum Hari Raya."
+},
+{
+"k": "myc-049",
+"t": "NUM",
+"d": "N",
+"en": "How many stripes are on Malaysia's flag?",
+"ms": "Berapakah bilangan jalur pada bendera Malaysia?",
+"a": 14,
+"xe": "14 stripes: 13 states plus the federal government.",
+"xm": "14 jalur: 13 negeri dan kerajaan persekutuan."
+},
+{
+"k": "myc-050",
+"t": "NUM",
+"d": "H",
+"en": "In which year was the hibiscus (Bunga Raya) declared Malaysia's national flower?",
+"ms": "Pada tahun berapakah Bunga Raya diisytiharkan sebagai bunga kebangsaan Malaysia?",
+"a": 1960,
+"xe": "The Bunga Raya was declared the national flower in 1960.",
+"xm": "Bunga Raya diisytiharkan sebagai bunga kebangsaan pada 1960."
+}
+]
+}

@@ -1,0 +1,1148 @@
+{
+"category": "malaysian-history",
+"status": "A",
+"questions": [
+{
+"k": "myh-001",
+"t": "MC",
+"d": "E",
+"en": "In which year did the Federation of Malaya gain independence?",
+"ms": "Pada tahun berapakah Persekutuan Tanah Melayu mencapai kemerdekaan?",
+"o": [
+[
+"1945",
+"1945"
+],
+[
+"1957",
+"1957"
+],
+[
+"1963",
+"1963"
+],
+[
+"1965",
+"1965"
+]
+],
+"a": 1,
+"xe": "Malaya became independent on 31 August 1957.",
+"xm": "Tanah Melayu merdeka pada 31 Ogos 1957."
+},
+{
+"k": "myh-002",
+"t": "MC",
+"d": "E",
+"en": "Who was Malaysia's first Prime Minister?",
+"ms": "Siapakah Perdana Menteri pertama Malaysia?",
+"o": [
+[
+"Tun Abdul Razak",
+"Tun Abdul Razak"
+],
+[
+"Tunku Abdul Rahman",
+"Tunku Abdul Rahman"
+],
+[
+"Tun Hussein Onn",
+"Tun Hussein Onn"
+],
+[
+"Tun Dr Mahathir Mohamad",
+"Tun Dr Mahathir Mohamad"
+]
+],
+"a": 1,
+"xe": "Tunku Abdul Rahman, the 'Father of Independence', served from 1957 to 1970.",
+"xm": "Tunku Abdul Rahman, 'Bapa Kemerdekaan', berkhidmat dari 1957 hingga 1970."
+},
+{
+"k": "myh-003",
+"t": "MC",
+"d": "E",
+"en": "On what date is Malaysia Day celebrated?",
+"ms": "Bilakah Hari Malaysia disambut?",
+"o": [
+[
+"31 August",
+"31 Ogos"
+],
+[
+"16 September",
+"16 September"
+],
+[
+"1 February",
+"1 Februari"
+],
+[
+"9 September",
+"9 September"
+]
+],
+"a": 1,
+"xe": "Malaysia was formed on 16 September 1963.",
+"xm": "Malaysia dibentuk pada 16 September 1963."
+},
+{
+"k": "myh-004",
+"t": "MC",
+"d": "E",
+"en": "In which year was Malaysia formed?",
+"ms": "Pada tahun berapakah Malaysia dibentuk?",
+"o": [
+[
+"1957",
+"1957"
+],
+[
+"1961",
+"1961"
+],
+[
+"1963",
+"1963"
+],
+[
+"1969",
+"1969"
+]
+],
+"a": 2,
+"xe": "Malaya, Singapore, Sabah (North Borneo) and Sarawak formed Malaysia in 1963.",
+"xm": "Tanah Melayu, Singapura, Sabah (Borneo Utara) dan Sarawak membentuk Malaysia pada 1963."
+},
+{
+"k": "myh-005",
+"t": "MC",
+"d": "N",
+"en": "In which year did Singapore leave Malaysia?",
+"ms": "Pada tahun berapakah Singapura keluar dari Malaysia?",
+"o": [
+[
+"1963",
+"1963"
+],
+[
+"1965",
+"1965"
+],
+[
+"1967",
+"1967"
+],
+[
+"1971",
+"1971"
+]
+],
+"a": 1,
+"xe": "Singapore separated from Malaysia on 9 August 1965.",
+"xm": "Singapura berpisah dari Malaysia pada 9 Ogos 1965."
+},
+{
+"k": "myh-006",
+"t": "MC",
+"d": "N",
+"en": "Where was the Proclamation of Independence read on 31 August 1957?",
+"ms": "Di manakah Pemasyhuran Kemerdekaan dibacakan pada 31 Ogos 1957?",
+"o": [
+[
+"Dataran Merdeka",
+"Dataran Merdeka"
+],
+[
+"Stadium Merdeka",
+"Stadium Merdeka"
+],
+[
+"Parliament House",
+"Bangunan Parlimen"
+],
+[
+"Istana Negara",
+"Istana Negara"
+]
+],
+"a": 1,
+"xe": "Tunku Abdul Rahman proclaimed independence at Stadium Merdeka in Kuala Lumpur.",
+"xm": "Tunku Abdul Rahman memasyhurkan kemerdekaan di Stadium Merdeka, Kuala Lumpur."
+},
+{
+"k": "myh-007",
+"t": "MC",
+"d": "N",
+"en": "Who founded the Malacca Sultanate around 1400?",
+"ms": "Siapakah pengasas Kesultanan Melayu Melaka sekitar tahun 1400?",
+"o": [
+[
+"Parameswara",
+"Parameswara"
+],
+[
+"Hang Tuah",
+"Hang Tuah"
+],
+[
+"Sultan Mansur Shah",
+"Sultan Mansur Shah"
+],
+[
+"Tun Perak",
+"Tun Perak"
+]
+],
+"a": 0,
+"xe": "Parameswara, a prince from Palembang, founded Melaka around 1400.",
+"xm": "Parameswara, putera dari Palembang, mengasaskan Melaka sekitar 1400."
+},
+{
+"k": "myh-008",
+"t": "MC",
+"d": "N",
+"en": "Which European power captured Melaka in 1511?",
+"ms": "Kuasa Eropah manakah yang menawan Melaka pada 1511?",
+"o": [
+[
+"The Dutch",
+"Belanda"
+],
+[
+"The British",
+"British"
+],
+[
+"The Portuguese",
+"Portugis"
+],
+[
+"The Spanish",
+"Sepanyol"
+]
+],
+"a": 2,
+"xe": "The Portuguese under Afonso de Albuquerque captured Melaka in 1511.",
+"xm": "Portugis di bawah Afonso de Albuquerque menawan Melaka pada 1511."
+},
+{
+"k": "myh-009",
+"t": "MC",
+"d": "N",
+"en": "Which power took Melaka from the Portuguese in 1641?",
+"ms": "Kuasa manakah yang merampas Melaka daripada Portugis pada 1641?",
+"o": [
+[
+"The Dutch",
+"Belanda"
+],
+[
+"The British",
+"British"
+],
+[
+"Siam",
+"Siam"
+],
+[
+"Aceh",
+"Aceh"
+]
+],
+"a": 0,
+"xe": "The Dutch, allied with Johor, captured Melaka in 1641.",
+"xm": "Belanda, bersekutu dengan Johor, menawan Melaka pada 1641."
+},
+{
+"k": "myh-010",
+"t": "MC",
+"d": "N",
+"en": "Who founded the British settlement of Penang in 1786?",
+"ms": "Siapakah yang membuka penempatan British di Pulau Pinang pada 1786?",
+"o": [
+[
+"Stamford Raffles",
+"Stamford Raffles"
+],
+[
+"Francis Light",
+"Francis Light"
+],
+[
+"James Brooke",
+"James Brooke"
+],
+[
+"Frank Swettenham",
+"Frank Swettenham"
+]
+],
+"a": 1,
+"xe": "Captain Francis Light established Penang for the British East India Company in 1786.",
+"xm": "Kapten Francis Light membuka Pulau Pinang untuk Syarikat Hindia Timur Inggeris pada 1786."
+},
+{
+"k": "myh-011",
+"t": "MC",
+"d": "H",
+"en": "Who was the first 'White Rajah' of Sarawak?",
+"ms": "Siapakah 'Raja Putih' pertama Sarawak?",
+"o": [
+[
+"Charles Brooke",
+"Charles Brooke"
+],
+[
+"Vyner Brooke",
+"Vyner Brooke"
+],
+[
+"James Brooke",
+"James Brooke"
+],
+[
+"Hugh Low",
+"Hugh Low"
+]
+],
+"a": 2,
+"xe": "James Brooke became Rajah of Sarawak in 1841.",
+"xm": "James Brooke menjadi Raja Sarawak pada 1841."
+},
+{
+"k": "myh-012",
+"t": "MC",
+"d": "H",
+"en": "Which 1874 agreement began British intervention in Perak?",
+"ms": "Perjanjian 1874 manakah yang memulakan campur tangan British di Perak?",
+"o": [
+[
+"Treaty of Pangkor",
+"Perjanjian Pangkor"
+],
+[
+"Anglo-Dutch Treaty",
+"Perjanjian Inggeris-Belanda"
+],
+[
+"Bangkok Treaty",
+"Perjanjian Bangkok"
+],
+[
+"Burney Treaty",
+"Perjanjian Burney"
+]
+],
+"a": 0,
+"xe": "The Pangkor Treaty of 1874 introduced a British Resident in Perak.",
+"xm": "Perjanjian Pangkor 1874 memperkenalkan Residen British di Perak."
+},
+{
+"k": "myh-013",
+"t": "MC",
+"d": "H",
+"en": "Which treaty of 1824 divided the Malay world between British and Dutch spheres?",
+"ms": "Perjanjian 1824 manakah yang membahagikan Alam Melayu kepada pengaruh British dan Belanda?",
+"o": [
+[
+"Anglo-Dutch Treaty",
+"Perjanjian Inggeris-Belanda"
+],
+[
+"Treaty of Pangkor",
+"Perjanjian Pangkor"
+],
+[
+"Anglo-Siamese Treaty",
+"Perjanjian Inggeris-Siam"
+],
+[
+"Treaty of Paris",
+"Perjanjian Paris"
+]
+],
+"a": 0,
+"xe": "The Anglo-Dutch Treaty of 1824 placed Malaya under British influence and Sumatra under the Dutch.",
+"xm": "Perjanjian Inggeris-Belanda 1824 meletakkan Tanah Melayu di bawah pengaruh British dan Sumatera di bawah Belanda."
+},
+{
+"k": "myh-014",
+"t": "MC",
+"d": "N",
+"en": "Which country occupied Malaya during World War II?",
+"ms": "Negara manakah yang menduduki Tanah Melayu semasa Perang Dunia Kedua?",
+"o": [
+[
+"Germany",
+"Jerman"
+],
+[
+"Japan",
+"Jepun"
+],
+[
+"China",
+"China"
+],
+[
+"Thailand",
+"Thailand"
+]
+],
+"a": 1,
+"xe": "Japan occupied Malaya from 1942 to 1945.",
+"xm": "Jepun menduduki Tanah Melayu dari 1942 hingga 1945."
+},
+{
+"k": "myh-015",
+"t": "MC",
+"d": "H",
+"en": "Where did Japanese forces first land in Malaya in December 1941?",
+"ms": "Di manakah tentera Jepun mula-mula mendarat di Tanah Melayu pada Disember 1941?",
+"o": [
+[
+"Kota Bharu",
+"Kota Bharu"
+],
+[
+"Penang",
+"Pulau Pinang"
+],
+[
+"Kuantan",
+"Kuantan"
+],
+[
+"Johor Bahru",
+"Johor Bahru"
+]
+],
+"a": 0,
+"xe": "Japanese troops landed at Kota Bharu, Kelantan, on 8 December 1941 (local time).",
+"xm": "Tentera Jepun mendarat di Kota Bharu, Kelantan, pada 8 Disember 1941 (waktu tempatan)."
+},
+{
+"k": "myh-016",
+"t": "MC",
+"d": "N",
+"en": "Which 1946 plan to unite the Malay states under direct British rule was strongly opposed by Malays?",
+"ms": "Rancangan 1946 manakah untuk menyatukan negeri-negeri Melayu di bawah pemerintahan langsung British ditentang hebat oleh orang Melayu?",
+"o": [
+[
+"Malayan Union",
+"Malayan Union"
+],
+[
+"Federation of Malaya",
+"Persekutuan Tanah Melayu"
+],
+[
+"Straits Settlements",
+"Negeri-Negeri Selat"
+],
+[
+"Federated Malay States",
+"Negeri-Negeri Melayu Bersekutu"
+]
+],
+"a": 0,
+"xe": "Opposition to the Malayan Union led to the founding of UMNO and its replacement in 1948.",
+"xm": "Penentangan terhadap Malayan Union membawa kepada penubuhan UMNO dan penggantiannya pada 1948."
+},
+{
+"k": "myh-017",
+"t": "MC",
+"d": "N",
+"en": "In which year was the Federation of Malaya established, replacing the Malayan Union?",
+"ms": "Pada tahun berapakah Persekutuan Tanah Melayu ditubuhkan bagi menggantikan Malayan Union?",
+"o": [
+[
+"1946",
+"1946"
+],
+[
+"1948",
+"1948"
+],
+[
+"1951",
+"1951"
+],
+[
+"1955",
+"1955"
+]
+],
+"a": 1,
+"xe": "The Federation of Malaya was established on 1 February 1948.",
+"xm": "Persekutuan Tanah Melayu ditubuhkan pada 1 Februari 1948."
+},
+{
+"k": "myh-018",
+"t": "MC",
+"d": "N",
+"en": "What was the period of communist insurgency in Malaya from 1948 to 1960 called?",
+"ms": "Apakah nama tempoh pemberontakan komunis di Tanah Melayu dari 1948 hingga 1960?",
+"o": [
+[
+"The Emergency",
+"Darurat"
+],
+[
+"Konfrontasi",
+"Konfrontasi"
+],
+[
+"The Cold War",
+"Perang Dingin"
+],
+[
+"The Reformasi",
+"Reformasi"
+]
+],
+"a": 0,
+"xe": "The Malayan Emergency lasted from 1948 to 1960.",
+"xm": "Darurat di Tanah Melayu berlangsung dari 1948 hingga 1960."
+},
+{
+"k": "myh-019",
+"t": "MC",
+"d": "H",
+"en": "Which country opposed the formation of Malaysia in a conflict known as 'Konfrontasi' (1963–1966)?",
+"ms": "Negara manakah yang menentang pembentukan Malaysia dalam konflik yang dikenali sebagai 'Konfrontasi' (1963–1966)?",
+"o": [
+[
+"Indonesia",
+"Indonesia"
+],
+[
+"Philippines",
+"Filipina"
+],
+[
+"Thailand",
+"Thailand"
+],
+[
+"Brunei",
+"Brunei"
+]
+],
+"a": 0,
+"xe": "Indonesia under Sukarno opposed Malaysia's formation until 1966.",
+"xm": "Indonesia di bawah Sukarno menentang pembentukan Malaysia sehingga 1966."
+},
+{
+"k": "myh-020",
+"t": "MC",
+"d": "N",
+"en": "Who was Malaysia's second Prime Minister?",
+"ms": "Siapakah Perdana Menteri kedua Malaysia?",
+"o": [
+[
+"Tun Hussein Onn",
+"Tun Hussein Onn"
+],
+[
+"Tun Abdul Razak",
+"Tun Abdul Razak"
+],
+[
+"Tunku Abdul Rahman",
+"Tunku Abdul Rahman"
+],
+[
+"Tun Abdullah Ahmad Badawi",
+"Tun Abdullah Ahmad Badawi"
+]
+],
+"a": 1,
+"xe": "Tun Abdul Razak served from 1970 to 1976 and launched the New Economic Policy.",
+"xm": "Tun Abdul Razak berkhidmat dari 1970 hingga 1976 dan melancarkan Dasar Ekonomi Baru."
+},
+{
+"k": "myh-021",
+"t": "MC",
+"d": "N",
+"en": "Which Prime Minister is known as the 'Father of Development' (Bapa Pembangunan)?",
+"ms": "Perdana Menteri manakah yang dikenali sebagai 'Bapa Pembangunan'?",
+"o": [
+[
+"Tun Abdul Razak",
+"Tun Abdul Razak"
+],
+[
+"Tun Hussein Onn",
+"Tun Hussein Onn"
+],
+[
+"Tunku Abdul Rahman",
+"Tunku Abdul Rahman"
+],
+[
+"Tun Dr Mahathir Mohamad",
+"Tun Dr Mahathir Mohamad"
+]
+],
+"a": 0,
+"xe": "Tun Abdul Razak is called Bapa Pembangunan for his rural development programmes.",
+"xm": "Tun Abdul Razak digelar Bapa Pembangunan kerana program pembangunan luar bandar beliau."
+},
+{
+"k": "myh-022",
+"t": "MC",
+"d": "N",
+"en": "Which Prime Minister is known as the 'Father of Unity' (Bapa Perpaduan)?",
+"ms": "Perdana Menteri manakah yang dikenali sebagai 'Bapa Perpaduan'?",
+"o": [
+[
+"Tun Hussein Onn",
+"Tun Hussein Onn"
+],
+[
+"Tun Abdul Razak",
+"Tun Abdul Razak"
+],
+[
+"Tun Abdullah Ahmad Badawi",
+"Tun Abdullah Ahmad Badawi"
+],
+[
+"Tunku Abdul Rahman",
+"Tunku Abdul Rahman"
+]
+],
+"a": 0,
+"xe": "Tun Hussein Onn, the third Prime Minister (1976–1981), is called Bapa Perpaduan.",
+"xm": "Tun Hussein Onn, Perdana Menteri ketiga (1976–1981), digelar Bapa Perpaduan."
+},
+{
+"k": "myh-023",
+"t": "MC",
+"d": "N",
+"en": "Which Prime Minister is known as the 'Father of Modernisation' (Bapa Pemodenan)?",
+"ms": "Perdana Menteri manakah yang dikenali sebagai 'Bapa Pemodenan'?",
+"o": [
+[
+"Tun Dr Mahathir Mohamad",
+"Tun Dr Mahathir Mohamad"
+],
+[
+"Tun Abdul Razak",
+"Tun Abdul Razak"
+],
+[
+"Tun Hussein Onn",
+"Tun Hussein Onn"
+],
+[
+"Tunku Abdul Rahman",
+"Tunku Abdul Rahman"
+]
+],
+"a": 0,
+"xe": "Tun Dr Mahathir Mohamad, Prime Minister 1981–2003 and 2018–2020, is called Bapa Pemodenan.",
+"xm": "Tun Dr Mahathir Mohamad, Perdana Menteri 1981–2003 dan 2018–2020, digelar Bapa Pemodenan."
+},
+{
+"k": "myh-024",
+"t": "MC",
+"d": "H",
+"en": "Which legendary Melaka warrior is famous for the saying 'Takkan Melayu hilang di dunia'?",
+"ms": "Pahlawan Melaka lagenda manakah yang terkenal dengan ungkapan 'Takkan Melayu hilang di dunia'?",
+"o": [
+[
+"Hang Jebat",
+"Hang Jebat"
+],
+[
+"Hang Tuah",
+"Hang Tuah"
+],
+[
+"Hang Kasturi",
+"Hang Kasturi"
+],
+[
+"Hang Lekir",
+"Hang Lekir"
+]
+],
+"a": 1,
+"xe": "The phrase is traditionally attributed to Hang Tuah.",
+"xm": "Ungkapan itu secara tradisinya dikaitkan dengan Hang Tuah."
+},
+{
+"k": "myh-025",
+"t": "MC",
+"d": "H",
+"en": "Which classical Malay text records the history of the Malacca Sultanate?",
+"ms": "Teks Melayu klasik manakah yang merekodkan sejarah Kesultanan Melayu Melaka?",
+"o": [
+[
+"Hikayat Merong Mahawangsa",
+"Hikayat Merong Mahawangsa"
+],
+[
+"Sulalatus Salatin (Sejarah Melayu)",
+"Sulalatus Salatin (Sejarah Melayu)"
+],
+[
+"Tuhfat al-Nafis",
+"Tuhfat al-Nafis"
+],
+[
+"Hikayat Abdullah",
+"Hikayat Abdullah"
+]
+],
+"a": 1,
+"xe": "Sulalatus Salatin, also called Sejarah Melayu (Malay Annals), chronicles Melaka's rulers.",
+"xm": "Sulalatus Salatin, juga dikenali sebagai Sejarah Melayu, mencatat sejarah raja-raja Melaka."
+},
+{
+"k": "myh-026",
+"t": "MC",
+"d": "X",
+"en": "Which ancient archaeological site in Kedah has remains of a Hindu-Buddhist civilisation over 1,000 years old?",
+"ms": "Tapak arkeologi purba manakah di Kedah yang mempunyai tinggalan tamadun Hindu-Buddha berusia lebih 1,000 tahun?",
+"o": [
+[
+"Lembah Bujang",
+"Lembah Bujang"
+],
+[
+"Lembah Lenggong",
+"Lembah Lenggong"
+],
+[
+"Gua Niah",
+"Gua Niah"
+],
+[
+"Kota Gelanggi",
+"Kota Gelanggi"
+]
+],
+"a": 0,
+"xe": "Lembah Bujang (Bujang Valley) contains temple remains (candi) dating back over a millennium.",
+"xm": "Lembah Bujang mempunyai tinggalan candi yang berusia lebih seribu tahun."
+},
+{
+"k": "myh-027",
+"t": "MC",
+"d": "H",
+"en": "Which Sarawak cave contains evidence of human presence about 40,000 years ago?",
+"ms": "Gua di Sarawak manakah yang mempunyai bukti kehadiran manusia kira-kira 40,000 tahun dahulu?",
+"o": [
+[
+"Niah Caves",
+"Gua Niah"
+],
+[
+"Batu Caves",
+"Batu Caves"
+],
+[
+"Gua Tempurung",
+"Gua Tempurung"
+],
+[
+"Clearwater Cave",
+"Gua Air Jernih"
+]
+],
+"a": 0,
+"xe": "The 'Deep Skull' found at Niah is roughly 40,000 years old.",
+"xm": "'Deep Skull' yang ditemui di Niah berusia kira-kira 40,000 tahun."
+},
+{
+"k": "myh-028",
+"t": "MC",
+"d": "N",
+"en": "What is the name of Malaysia's head of state?",
+"ms": "Apakah gelaran ketua negara Malaysia?",
+"o": [
+[
+"Sultan",
+"Sultan"
+],
+[
+"Yang di-Pertuan Agong",
+"Yang di-Pertuan Agong"
+],
+[
+"Raja Muda",
+"Raja Muda"
+],
+[
+"Yang di-Pertua Negeri",
+"Yang di-Pertua Negeri"
+]
+],
+"a": 1,
+"xe": "The Yang di-Pertuan Agong is elected by the Conference of Rulers for a five-year term.",
+"xm": "Yang di-Pertuan Agong dipilih oleh Majlis Raja-Raja untuk tempoh lima tahun."
+},
+{
+"k": "myh-029",
+"t": "MC",
+"d": "H",
+"en": "For how many years does a Yang di-Pertuan Agong normally reign?",
+"ms": "Berapa tahunkah tempoh pemerintahan biasa seorang Yang di-Pertuan Agong?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"5",
+"5"
+],
+[
+"6",
+"6"
+],
+[
+"7",
+"7"
+]
+],
+"a": 1,
+"xe": "The office rotates among the nine Malay rulers, each term lasting five years.",
+"xm": "Jawatan ini bergilir antara sembilan Raja Melayu, setiap penggal selama lima tahun."
+},
+{
+"k": "myh-030",
+"t": "MC",
+"d": "N",
+"en": "How many Malay rulers take part in electing the Yang di-Pertuan Agong?",
+"ms": "Berapakah bilangan Raja Melayu yang terlibat dalam memilih Yang di-Pertuan Agong?",
+"o": [
+[
+"7",
+"7"
+],
+[
+"9",
+"9"
+],
+[
+"11",
+"11"
+],
+[
+"13",
+"13"
+]
+],
+"a": 1,
+"xe": "The nine hereditary rulers of the Malay states elect the King.",
+"xm": "Sembilan raja warisan negeri-negeri Melayu memilih Yang di-Pertuan Agong."
+},
+{
+"k": "myh-031",
+"t": "MC",
+"d": "H",
+"en": "What was 'Rukun Negara', introduced in 1970?",
+"ms": "Apakah 'Rukun Negara' yang diperkenalkan pada 1970?",
+"o": [
+[
+"The national principles",
+"Prinsip kebangsaan"
+],
+[
+"A five-year plan",
+"Rancangan lima tahun"
+],
+[
+"A language law",
+"Undang-undang bahasa"
+],
+[
+"A defence pact",
+"Pakatan pertahanan"
+]
+],
+"a": 0,
+"xe": "Rukun Negara sets out five national principles to foster unity.",
+"xm": "Rukun Negara menggariskan lima prinsip kebangsaan untuk memupuk perpaduan."
+},
+{
+"k": "myh-032",
+"t": "MC",
+"d": "N",
+"en": "What is the first principle of the Rukun Negara?",
+"ms": "Apakah prinsip pertama Rukun Negara?",
+"o": [
+[
+"Belief in God",
+"Kepercayaan kepada Tuhan"
+],
+[
+"Loyalty to King and Country",
+"Kesetiaan kepada Raja dan Negara"
+],
+[
+"Supremacy of the Constitution",
+"Keluhuran Perlembagaan"
+],
+[
+"Rule of Law",
+"Kedaulatan Undang-Undang"
+]
+],
+"a": 0,
+"xe": "The five principles begin with Belief in God and end with Courtesy and Morality.",
+"xm": "Lima prinsip bermula dengan Kepercayaan kepada Tuhan dan berakhir dengan Kesopanan dan Kesusilaan."
+},
+{
+"k": "myh-033",
+"t": "MC",
+"d": "H",
+"en": "Which policy was launched in 1971 to reduce poverty and restructure society?",
+"ms": "Dasar manakah yang dilancarkan pada 1971 untuk membasmi kemiskinan dan menyusun semula masyarakat?",
+"o": [
+[
+"New Economic Policy",
+"Dasar Ekonomi Baru"
+],
+[
+"Vision 2020",
+"Wawasan 2020"
+],
+[
+"Look East Policy",
+"Dasar Pandang ke Timur"
+],
+[
+"National Development Policy",
+"Dasar Pembangunan Nasional"
+]
+],
+"a": 0,
+"xe": "The New Economic Policy (DEB/NEP) ran from 1971 to 1990.",
+"xm": "Dasar Ekonomi Baru (DEB) berjalan dari 1971 hingga 1990."
+},
+{
+"k": "myh-034",
+"t": "MC",
+"d": "N",
+"en": "Which vision, announced in 1991, aimed for Malaysia to become a developed nation?",
+"ms": "Wawasan manakah, diumumkan pada 1991, menyasarkan Malaysia menjadi negara maju?",
+"o": [
+[
+"Vision 2020",
+"Wawasan 2020"
+],
+[
+"Vision 2000",
+"Wawasan 2000"
+],
+[
+"Malaysia Baharu",
+"Malaysia Baharu"
+],
+[
+"1Malaysia",
+"1Malaysia"
+]
+],
+"a": 0,
+"xe": "Wawasan 2020 was introduced by Tun Dr Mahathir in 1991.",
+"xm": "Wawasan 2020 diperkenalkan oleh Tun Dr Mahathir pada 1991."
+},
+{
+"k": "myh-035",
+"t": "MC",
+"d": "H",
+"en": "Which policy announced in 1982 encouraged learning from Japan and South Korea?",
+"ms": "Dasar manakah yang diumumkan pada 1982 menggalakkan pembelajaran daripada Jepun dan Korea Selatan?",
+"o": [
+[
+"Look East Policy",
+"Dasar Pandang ke Timur"
+],
+[
+"New Economic Policy",
+"Dasar Ekonomi Baru"
+],
+[
+"Privatisation Policy",
+"Dasar Penswastaan"
+],
+[
+"Industrial Master Plan",
+"Pelan Induk Perindustrian"
+]
+],
+"a": 0,
+"xe": "The Look East Policy was launched in 1982.",
+"xm": "Dasar Pandang ke Timur dilancarkan pada 1982."
+},
+{
+"k": "myh-036",
+"t": "TF",
+"d": "E",
+"en": "Malaya gained independence from Britain.",
+"ms": "Tanah Melayu mencapai kemerdekaan daripada British.",
+"a": true,
+"xe": "Malaya was a British protectorate and colony before 1957.",
+"xm": "Tanah Melayu ialah naungan dan tanah jajahan British sebelum 1957."
+},
+{
+"k": "myh-037",
+"t": "TF",
+"d": "E",
+"en": "Sabah and Sarawak were part of Malaya at independence in 1957.",
+"ms": "Sabah dan Sarawak sebahagian daripada Tanah Melayu semasa merdeka pada 1957.",
+"a": false,
+"xe": "They joined with Malaya and Singapore to form Malaysia in 1963.",
+"xm": "Mereka bergabung dengan Tanah Melayu dan Singapura untuk membentuk Malaysia pada 1963."
+},
+{
+"k": "myh-038",
+"t": "TF",
+"d": "N",
+"en": "Brunei chose not to join Malaysia in 1963.",
+"ms": "Brunei memilih untuk tidak menyertai Malaysia pada 1963.",
+"a": true,
+"xe": "Brunei remained a British protectorate and became independent in 1984.",
+"xm": "Brunei kekal sebagai naungan British dan merdeka pada 1984."
+},
+{
+"k": "myh-039",
+"t": "TF",
+"d": "N",
+"en": "The Japanese occupation of Malaya lasted from 1942 to 1945.",
+"ms": "Pendudukan Jepun di Tanah Melayu berlangsung dari 1942 hingga 1945.",
+"a": true,
+"xe": "Singapore fell in February 1942; Japan surrendered in 1945.",
+"xm": "Singapura jatuh pada Februari 1942; Jepun menyerah kalah pada 1945."
+},
+{
+"k": "myh-040",
+"t": "TF",
+"d": "N",
+"en": "The Straits Settlements consisted of Penang, Melaka and Singapore.",
+"ms": "Negeri-Negeri Selat terdiri daripada Pulau Pinang, Melaka dan Singapura.",
+"a": true,
+"xe": "The Straits Settlements were formed in 1826 (Labuan was added later).",
+"xm": "Negeri-Negeri Selat dibentuk pada 1826 (Labuan ditambah kemudian)."
+},
+{
+"k": "myh-041",
+"t": "TF",
+"d": "H",
+"en": "The Federated Malay States consisted of Perak, Selangor, Negeri Sembilan and Pahang.",
+"ms": "Negeri-Negeri Melayu Bersekutu terdiri daripada Perak, Selangor, Negeri Sembilan dan Pahang.",
+"a": true,
+"xe": "These four states federated in 1895–1896.",
+"xm": "Empat negeri ini bersekutu pada 1895–1896."
+},
+{
+"k": "myh-042",
+"t": "TF",
+"d": "N",
+"en": "Melaka was captured by the Dutch before the Portuguese.",
+"ms": "Melaka ditawan oleh Belanda sebelum Portugis.",
+"a": false,
+"xe": "The Portuguese captured Melaka in 1511; the Dutch took it from them in 1641.",
+"xm": "Portugis menawan Melaka pada 1511; Belanda merampasnya pada 1641."
+},
+{
+"k": "myh-043",
+"t": "TF",
+"d": "H",
+"en": "The Reid Commission drafted the constitution of the Federation of Malaya.",
+"ms": "Suruhanjaya Reid merangka perlembagaan Persekutuan Tanah Melayu.",
+"a": true,
+"xe": "The Reid Commission (1956–1957) produced the draft constitution.",
+"xm": "Suruhanjaya Reid (1956–1957) menghasilkan draf perlembagaan."
+},
+{
+"k": "myh-044",
+"t": "TX",
+"d": "E",
+"en": "Which word was shouted seven times by Tunku Abdul Rahman when declaring independence?",
+"ms": "Perkataan apakah yang dilaungkan sebanyak tujuh kali oleh Tunku Abdul Rahman ketika mengisytiharkan kemerdekaan?",
+"a": "Merdeka",
+"am": [
+"Merdeka"
+],
+"xe": "The crowd joined the Tunku in shouting 'Merdeka!' seven times.",
+"xm": "Orang ramai bersama Tunku melaungkan 'Merdeka!' sebanyak tujuh kali."
+},
+{
+"k": "myh-045",
+"t": "TX",
+"d": "N",
+"en": "Parameswara founded a famous sultanate around 1400. Name the place it was centred on.",
+"ms": "Parameswara mengasaskan sebuah kesultanan terkenal sekitar 1400. Namakan tempat pusatnya.",
+"a": "Melaka",
+"ae": [
+"Malacca"
+],
+"am": [
+"Melaka"
+],
+"xe": "Parameswara founded the Malacca Sultanate.",
+"xm": "Parameswara mengasaskan Kesultanan Melayu Melaka."
+},
+{
+"k": "myh-046",
+"t": "TX",
+"d": "N",
+"en": "What is the surname of the family that ruled Sarawak as 'White Rajahs' for about 100 years?",
+"ms": "Apakah nama keluarga yang memerintah Sarawak sebagai 'Raja Putih' selama kira-kira 100 tahun?",
+"a": "Brooke",
+"am": [
+"Brooke"
+],
+"xe": "The Brooke dynasty ruled Sarawak from 1841 to 1946.",
+"xm": "Dinasti Brooke memerintah Sarawak dari 1841 hingga 1946."
+},
+{
+"k": "myh-047",
+"t": "NUM",
+"d": "E",
+"en": "In which year did Malaya gain independence?",
+"ms": "Pada tahun berapakah Tanah Melayu merdeka?",
+"a": 1957,
+"xe": "31 August 1957.",
+"xm": "31 Ogos 1957."
+},
+{
+"k": "myh-048",
+"t": "NUM",
+"d": "N",
+"en": "In which year did the Portuguese capture Melaka?",
+"ms": "Pada tahun berapakah Portugis menawan Melaka?",
+"a": 1511,
+"xe": "Melaka fell to the Portuguese in 1511.",
+"xm": "Melaka jatuh ke tangan Portugis pada 1511."
+},
+{
+"k": "myh-049",
+"t": "NUM",
+"d": "N",
+"en": "How many principles make up the Rukun Negara?",
+"ms": "Berapakah bilangan prinsip dalam Rukun Negara?",
+"a": 5,
+"xe": "Rukun Negara has five principles.",
+"xm": "Rukun Negara mempunyai lima prinsip."
+},
+{
+"k": "myh-050",
+"t": "NUM",
+"d": "H",
+"en": "In which year was Francis Light's settlement in Penang founded?",
+"ms": "Pada tahun berapakah penempatan Francis Light di Pulau Pinang dibuka?",
+"a": 1786,
+"xe": "Francis Light landed in Penang in 1786.",
+"xm": "Francis Light mendarat di Pulau Pinang pada 1786."
+}
+]
+}

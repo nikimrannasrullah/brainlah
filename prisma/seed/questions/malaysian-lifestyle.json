@@ -1,0 +1,1124 @@
+{
+"category": "malaysian-lifestyle",
+"status": "A",
+"questions": [
+{
+"k": "myl-001",
+"t": "MC",
+"d": "E",
+"en": "What is Malaysia's currency?",
+"ms": "Apakah mata wang Malaysia?",
+"o": [
+[
+"Ringgit",
+"Ringgit"
+],
+[
+"Rupiah",
+"Rupiah"
+],
+[
+"Baht",
+"Baht"
+],
+[
+"Peso",
+"Peso"
+]
+],
+"a": 0,
+"xe": "The Malaysian ringgit (RM, MYR) is divided into 100 sen.",
+"xm": "Ringgit Malaysia (RM, MYR) dibahagikan kepada 100 sen."
+},
+{
+"k": "myl-002",
+"t": "MC",
+"d": "H",
+"en": "Which coin is the smallest denomination still issued in Malaysia?",
+"ms": "Syiling manakah nilai terkecil yang masih dikeluarkan di Malaysia?",
+"o": [
+[
+"5 sen",
+"5 sen"
+],
+[
+"1 sen",
+"1 sen"
+],
+[
+"10 sen",
+"10 sen"
+],
+[
+"20 sen",
+"20 sen"
+]
+],
+"a": 0,
+"xe": "1 sen coins stopped being issued in 2008; prices are rounded to the nearest 5 sen.",
+"xm": "Syiling 1 sen berhenti dikeluarkan pada 2008; harga dibundarkan kepada 5 sen terdekat."
+},
+{
+"k": "myl-003",
+"t": "MC",
+"d": "E",
+"en": "Which side of the road do Malaysians drive on?",
+"ms": "Di sebelah manakah rakyat Malaysia memandu di jalan raya?",
+"o": [
+[
+"Left",
+"Kiri"
+],
+[
+"Right",
+"Kanan"
+],
+[
+"Either side",
+"Mana-mana sebelah"
+],
+[
+"Middle",
+"Tengah"
+]
+],
+"a": 0,
+"xe": "Malaysia drives on the left, a legacy of British rule.",
+"xm": "Malaysia memandu di sebelah kiri, warisan pemerintahan British."
+},
+{
+"k": "myl-004",
+"t": "MC",
+"d": "E",
+"en": "What is a 'mamak' in Malaysian everyday life?",
+"ms": "Apakah 'mamak' dalam kehidupan harian rakyat Malaysia?",
+"o": [
+[
+"A casual Indian-Muslim eatery",
+"Kedai makan India-Muslim santai"
+],
+[
+"A shopping mall",
+"Pusat beli-belah"
+],
+[
+"A night club",
+"Kelab malam"
+],
+[
+"A bus station",
+"Stesen bas"
+]
+],
+"a": 0,
+"xe": "Mamak restaurants, often open late or 24 hours, are popular hangouts.",
+"xm": "Restoran mamak, selalunya dibuka lewat atau 24 jam, menjadi tempat lepak popular."
+},
+{
+"k": "myl-005",
+"t": "MC",
+"d": "E",
+"en": "What does 'lepak' mean in Malaysian slang?",
+"ms": "Apakah maksud 'lepak' dalam slanga Malaysia?",
+"o": [
+[
+"To hang out and relax",
+"Melepak dan bersantai"
+],
+[
+"To hurry",
+"Tergesa-gesa"
+],
+[
+"To argue",
+"Bertengkar"
+],
+[
+"To study hard",
+"Belajar bersungguh-sungguh"
+]
+],
+"a": 0,
+"xe": "Lepak means chilling out with friends, often at a mamak.",
+"xm": "Lepak bermaksud bersantai dengan kawan, selalunya di kedai mamak."
+},
+{
+"k": "myl-006",
+"t": "MC",
+"d": "E",
+"en": "What is a 'pasar malam'?",
+"ms": "Apakah 'pasar malam'?",
+"o": [
+[
+"Night market",
+"Pasar malam"
+],
+[
+"Morning gym class",
+"Kelas gimnasium pagi"
+],
+[
+"Train station",
+"Stesen kereta api"
+],
+[
+"Government office",
+"Pejabat kerajaan"
+]
+],
+"a": 0,
+"xe": "Pasar malam are weekly street markets selling food and goods in the evening.",
+"xm": "Pasar malam ialah pasar jalanan mingguan yang menjual makanan dan barangan pada waktu petang."
+},
+{
+"k": "myl-007",
+"t": "MC",
+"d": "N",
+"en": "What does the Malaysian expression 'tapau' mean?",
+"ms": "Apakah maksud ungkapan Malaysia 'tapau'?",
+"o": [
+[
+"Take away food",
+"Bungkus makanan"
+],
+[
+"Pay the bill",
+"Bayar bil"
+],
+[
+"Eat with your hands",
+"Makan dengan tangan"
+],
+[
+"Order more",
+"Pesan lagi"
+]
+],
+"a": 0,
+"xe": "Tapau (from Cantonese) means packing food to take away.",
+"xm": "Tapau (daripada bahasa Kantonis) bermaksud membungkus makanan untuk dibawa pulang."
+},
+{
+"k": "myl-008",
+"t": "MC",
+"d": "N",
+"en": "In Malaysian English, what does 'can or not?' usually ask?",
+"ms": "Dalam bahasa Inggeris Malaysia, apakah yang biasanya ditanya oleh 'can or not?'?",
+"o": [
+[
+"Is it possible?",
+"Boleh atau tidak?"
+],
+[
+"Is it cheap?",
+"Murah atau tidak?"
+],
+[
+"Is it far?",
+"Jauh atau tidak?"
+],
+[
+"Is it spicy?",
+"Pedas atau tidak?"
+]
+],
+"a": 0,
+"xe": "A typically Malaysian way of asking whether something is possible or allowed.",
+"xm": "Cara tipikal rakyat Malaysia bertanya sama ada sesuatu boleh dilakukan."
+},
+{
+"k": "myl-009",
+"t": "MC",
+"d": "N",
+"en": "What is 'Manglish'?",
+"ms": "Apakah 'Manglish'?",
+"o": [
+[
+"Malaysian English slang",
+"Slanga bahasa Inggeris Malaysia"
+],
+[
+"A Malaysian dance",
+"Tarian Malaysia"
+],
+[
+"A mango dessert",
+"Pencuci mulut mangga"
+],
+[
+"A sports league",
+"Liga sukan"
+]
+],
+"a": 0,
+"xe": "Manglish mixes English with Malay, Chinese dialects and Tamil.",
+"xm": "Manglish mencampurkan bahasa Inggeris dengan Melayu, dialek Cina dan Tamil."
+},
+{
+"k": "myl-010",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian particle is added at the end of sentences for emphasis, as in 'Okay ___'?",
+"ms": "Partikel Malaysia manakah yang ditambah di hujung ayat untuk penegasan, seperti 'Okay ___'?",
+"o": [
+[
+"lah",
+"lah"
+],
+[
+"desu",
+"desu"
+],
+[
+"eh",
+"eh"
+],
+[
+"ne",
+"ne"
+]
+],
+"a": 0,
+"xe": "'Lah' softens or emphasises a statement, as in 'okay lah'.",
+"xm": "'Lah' melembutkan atau menegaskan kenyataan, contohnya 'okay lah'."
+},
+{
+"k": "myl-011",
+"t": "MC",
+"d": "N",
+"en": "What is the common greeting 'Dah makan?' literally asking?",
+"ms": "Apakah yang ditanya secara harfiah oleh sapaan 'Dah makan?'",
+"o": [
+[
+"Have you eaten?",
+"Sudahkah anda makan?"
+],
+[
+"Where are you going?",
+"Hendak ke mana?"
+],
+[
+"How are you?",
+"Apa khabar?"
+],
+[
+"What time is it?",
+"Pukul berapa?"
+]
+],
+"a": 0,
+"xe": "Asking whether someone has eaten is a friendly everyday greeting.",
+"xm": "Bertanya sama ada seseorang sudah makan ialah sapaan mesra harian."
+},
+{
+"k": "myl-012",
+"t": "MC",
+"d": "N",
+"en": "What is Malaysia's time zone?",
+"ms": "Apakah zon waktu Malaysia?",
+"o": [
+[
+"UTC+7",
+"UTC+7"
+],
+[
+"UTC+8",
+"UTC+8"
+],
+[
+"UTC+9",
+"UTC+9"
+],
+[
+"UTC+6",
+"UTC+6"
+]
+],
+"a": 1,
+"xe": "Malaysia Standard Time is UTC+8 across the whole country.",
+"xm": "Waktu Piawai Malaysia ialah UTC+8 di seluruh negara."
+},
+{
+"k": "myl-013",
+"t": "MC",
+"d": "N",
+"en": "What is Malaysia's international dialling code?",
+"ms": "Apakah kod panggilan antarabangsa Malaysia?",
+"o": [
+[
+"+60",
+"+60"
+],
+[
+"+62",
+"+62"
+],
+[
+"+65",
+"+65"
+],
+[
+"+66",
+"+66"
+]
+],
+"a": 0,
+"xe": "+60 is Malaysia; +62 Indonesia, +65 Singapore, +66 Thailand.",
+"xm": "+60 ialah Malaysia; +62 Indonesia, +65 Singapura, +66 Thailand."
+},
+{
+"k": "myl-014",
+"t": "MC",
+"d": "N",
+"en": "What is Malaysia's emergency phone number?",
+"ms": "Apakah nombor telefon kecemasan Malaysia?",
+"o": [
+[
+"999",
+"999"
+],
+[
+"911",
+"911"
+],
+[
+"112 only",
+"112 sahaja"
+],
+[
+"000",
+"000"
+]
+],
+"a": 0,
+"xe": "999 connects to police, ambulance and fire services (112 also works from mobiles).",
+"xm": "999 menghubungkan polis, ambulans dan bomba (112 juga boleh digunakan dari telefon bimbit)."
+},
+{
+"k": "myl-015",
+"t": "MC",
+"d": "N",
+"en": "What is Malaysia's internet country domain?",
+"ms": "Apakah domain internet negara Malaysia?",
+"o": [
+[
+".my",
+".my"
+],
+[
+".ma",
+".ma"
+],
+[
+".ml",
+".ml"
+],
+[
+".ms",
+".ms"
+]
+],
+"a": 0,
+"xe": ".my is Malaysia's country-code top-level domain.",
+"xm": ".my ialah domain peringkat atas kod negara Malaysia."
+},
+{
+"k": "myl-016",
+"t": "MC",
+"d": "N",
+"en": "Which tall twin skyscrapers are an icon of Kuala Lumpur?",
+"ms": "Bangunan pencakar langit berkembar manakah yang menjadi ikon Kuala Lumpur?",
+"o": [
+[
+"Petronas Twin Towers",
+"Menara Berkembar Petronas"
+],
+[
+"KL Tower",
+"Menara KL"
+],
+[
+"Merdeka 118",
+"Merdeka 118"
+],
+[
+"Exchange 106",
+"Exchange 106"
+]
+],
+"a": 0,
+"xe": "The Petronas Twin Towers were the world's tallest buildings from 1998 to 2004.",
+"xm": "Menara Berkembar Petronas ialah bangunan tertinggi dunia dari 1998 hingga 2004."
+},
+{
+"k": "myl-017",
+"t": "MC",
+"d": "H",
+"en": "How many floors does each Petronas Twin Tower have?",
+"ms": "Berapakah bilangan tingkat setiap Menara Berkembar Petronas?",
+"o": [
+[
+"88",
+"88"
+],
+[
+"101",
+"101"
+],
+[
+"78",
+"78"
+],
+[
+"118",
+"118"
+]
+],
+"a": 0,
+"xe": "Each tower has 88 floors, linked by a skybridge on floors 41 and 42.",
+"xm": "Setiap menara mempunyai 88 tingkat, dihubungkan oleh jambatan langit di tingkat 41 dan 42."
+},
+{
+"k": "myl-018",
+"t": "MC",
+"d": "N",
+"en": "Which skyscraper in Kuala Lumpur became the second tallest building in the world when completed in 2023?",
+"ms": "Bangunan pencakar langit manakah di Kuala Lumpur menjadi bangunan kedua tertinggi di dunia apabila siap pada 2023?",
+"o": [
+[
+"Merdeka 118",
+"Merdeka 118"
+],
+[
+"Petronas Tower 3",
+"Menara Petronas 3"
+],
+[
+"KL Tower",
+"Menara KL"
+],
+[
+"The Exchange 106",
+"The Exchange 106"
+]
+],
+"a": 0,
+"xe": "Merdeka 118 is about 679 m tall, second only to the Burj Khalifa.",
+"xm": "Merdeka 118 setinggi kira-kira 679 m, kedua selepas Burj Khalifa.",
+"s": "R",
+"note": "Ranking may change as new towers are built."
+},
+{
+"k": "myl-019",
+"t": "MC",
+"d": "N",
+"en": "What is the name of the electronic toll card widely used on Malaysian highways and public transport?",
+"ms": "Apakah nama kad tol elektronik yang digunakan secara meluas di lebuh raya dan pengangkutan awam Malaysia?",
+"o": [
+[
+"Touch 'n Go",
+"Touch 'n Go"
+],
+[
+"Octopus",
+"Octopus"
+],
+[
+"EZ-Link",
+"EZ-Link"
+],
+[
+"Oyster",
+"Oyster"
+]
+],
+"a": 0,
+"xe": "Touch 'n Go is Malaysia's contactless payment card; Octopus, EZ-Link and Oyster are from Hong Kong, Singapore and London.",
+"xm": "Touch 'n Go ialah kad pembayaran tanpa sentuh Malaysia; Octopus, EZ-Link dan Oyster dari Hong Kong, Singapura dan London."
+},
+{
+"k": "myl-020",
+"t": "MC",
+"d": "N",
+"en": "What is the main north–south highway on Peninsular Malaysia called?",
+"ms": "Apakah nama lebuh raya utama utara–selatan di Semenanjung Malaysia?",
+"o": [
+[
+"PLUS Expressway",
+"Lebuhraya PLUS"
+],
+[
+"Pan Borneo Highway",
+"Lebuhraya Pan Borneo"
+],
+[
+"Karak Highway",
+"Lebuhraya Karak"
+],
+[
+"Federal Highway",
+"Lebuhraya Persekutuan"
+]
+],
+"a": 0,
+"xe": "The North–South Expressway (PLUS) runs from Bukit Kayu Hitam to Johor Bahru.",
+"xm": "Lebuhraya Utara–Selatan (PLUS) merentang dari Bukit Kayu Hitam ke Johor Bahru."
+},
+{
+"k": "myl-021",
+"t": "MC",
+"d": "N",
+"en": "Which Malaysian airport is the country's main international gateway?",
+"ms": "Lapangan terbang Malaysia manakah merupakan pintu masuk antarabangsa utama negara?",
+"o": [
+[
+"KLIA",
+"KLIA"
+],
+[
+"Subang Airport",
+"Lapangan Terbang Subang"
+],
+[
+"Penang Airport",
+"Lapangan Terbang Pulau Pinang"
+],
+[
+"Senai Airport",
+"Lapangan Terbang Senai"
+]
+],
+"a": 0,
+"xe": "Kuala Lumpur International Airport (KLIA) in Sepang opened in 1998.",
+"xm": "Lapangan Terbang Antarabangsa Kuala Lumpur (KLIA) di Sepang dibuka pada 1998."
+},
+{
+"k": "myl-022",
+"t": "MC",
+"d": "E",
+"en": "What is the 'balik kampung' exodus?",
+"ms": "Apakah fenomena 'balik kampung'?",
+"o": [
+[
+"Returning to hometowns for festivals",
+"Pulang ke kampung halaman untuk perayaan"
+],
+[
+"Moving abroad",
+"Berpindah ke luar negara"
+],
+[
+"A school holiday camp",
+"Kem cuti sekolah"
+],
+[
+"A marathon",
+"Larian maraton"
+]
+],
+"a": 0,
+"xe": "Millions travel home before Hari Raya, Chinese New Year and Deepavali.",
+"xm": "Berjuta-juta orang pulang ke kampung sebelum Hari Raya, Tahun Baru Cina dan Deepavali."
+},
+{
+"k": "myl-023",
+"t": "MC",
+"d": "N",
+"en": "What is the word for the evening meal Muslims eat to break the fast during Ramadan?",
+"ms": "Apakah istilah bagi hidangan petang untuk berbuka puasa pada bulan Ramadan?",
+"o": [
+[
+"Iftar (berbuka puasa)",
+"Iftar (berbuka puasa)"
+],
+[
+"Sahur",
+"Sahur"
+],
+[
+"Kenduri",
+"Kenduri"
+],
+[
+"Jamuan teh",
+"Jamuan teh"
+]
+],
+"a": 0,
+"xe": "Sahur is the pre-dawn meal; berbuka is breaking the fast at sunset.",
+"xm": "Sahur ialah hidangan sebelum subuh; berbuka ialah makan ketika matahari terbenam."
+},
+{
+"k": "myl-024",
+"t": "MC",
+"d": "N",
+"en": "Popular markets selling food during Ramadan afternoons are called?",
+"ms": "Pasar popular yang menjual makanan pada petang Ramadan dipanggil apa?",
+"o": [
+[
+"Bazar Ramadan",
+"Bazar Ramadan"
+],
+[
+"Pasar tani",
+"Pasar tani"
+],
+[
+"Pasar borong",
+"Pasar borong"
+],
+[
+"Pasar karat",
+"Pasar karat"
+]
+],
+"a": 0,
+"xe": "Bazar Ramadan sell food for breaking the fast.",
+"xm": "Bazar Ramadan menjual juadah untuk berbuka puasa."
+},
+{
+"k": "myl-025",
+"t": "MC",
+"d": "N",
+"en": "What does 'jom' mean in Malaysian conversation?",
+"ms": "Apakah maksud 'jom' dalam perbualan Malaysia?",
+"o": [
+[
+"Let's go / let's do it",
+"Mari / ayuh"
+],
+[
+"Goodbye",
+"Selamat tinggal"
+],
+[
+"Thank you",
+"Terima kasih"
+],
+[
+"Sorry",
+"Maaf"
+]
+],
+"a": 0,
+"xe": "'Jom makan!' means 'Let's eat!'",
+"xm": "'Jom makan!' bermaksud 'Mari makan!'"
+},
+{
+"k": "myl-026",
+"t": "MC",
+"d": "N",
+"en": "What does 'syok' mean in Malaysian slang?",
+"ms": "Apakah maksud 'syok' dalam slanga Malaysia?",
+"o": [
+[
+"Fun or enjoyable",
+"Seronok"
+],
+[
+"Shocked",
+"Terkejut"
+],
+[
+"Tired",
+"Penat"
+],
+[
+"Expensive",
+"Mahal"
+]
+],
+"a": 0,
+"xe": "'Syok gila!' means 'Really fun!'",
+"xm": "'Syok gila!' bermaksud 'Seronok sangat!'"
+},
+{
+"k": "myl-027",
+"t": "MC",
+"d": "N",
+"en": "What does 'kiasu' describe?",
+"ms": "Apakah yang digambarkan oleh 'kiasu'?",
+"o": [
+[
+"Fear of missing out / losing out",
+"Takut ketinggalan atau rugi"
+],
+[
+"Being very generous",
+"Sangat pemurah"
+],
+[
+"Being sleepy",
+"Mengantuk"
+],
+[
+"Being polite",
+"Bersopan"
+]
+],
+"a": 0,
+"xe": "Kiasu comes from Hokkien for 'afraid to lose'.",
+"xm": "Kiasu berasal daripada bahasa Hokkien bermaksud 'takut kalah'."
+},
+{
+"k": "myl-028",
+"t": "MC",
+"d": "N",
+"en": "What is the official religion of the Federation of Malaysia under the Constitution?",
+"ms": "Apakah agama rasmi Persekutuan Malaysia menurut Perlembagaan?",
+"o": [
+[
+"Islam",
+"Islam"
+],
+[
+"Buddhism",
+"Buddha"
+],
+[
+"Hinduism",
+"Hindu"
+],
+[
+"Christianity",
+"Kristian"
+]
+],
+"a": 0,
+"xe": "Article 3 makes Islam the religion of the Federation, while other religions may be practised in peace.",
+"xm": "Perkara 3 menetapkan Islam sebagai agama Persekutuan, manakala agama lain boleh diamalkan dengan aman."
+},
+{
+"k": "myl-029",
+"t": "MC",
+"d": "N",
+"en": "What is the 'KL Tower' officially called in Malay?",
+"ms": "Apakah nama rasmi 'KL Tower' dalam bahasa Melayu?",
+"o": [
+[
+"Menara Kuala Lumpur",
+"Menara Kuala Lumpur"
+],
+[
+"Menara Merdeka",
+"Menara Merdeka"
+],
+[
+"Menara Warisan",
+"Menara Warisan"
+],
+[
+"Menara Rakyat",
+"Menara Rakyat"
+]
+],
+"a": 0,
+"xe": "Menara Kuala Lumpur is a 421 m telecommunications tower.",
+"xm": "Menara Kuala Lumpur ialah menara telekomunikasi setinggi 421 m."
+},
+{
+"k": "myl-030",
+"t": "MC",
+"d": "H",
+"en": "Which railway line connects KL Sentral to KLIA in about 30 minutes?",
+"ms": "Laluan kereta api manakah yang menghubungkan KL Sentral ke KLIA dalam kira-kira 30 minit?",
+"o": [
+[
+"KLIA Ekspres",
+"KLIA Ekspres"
+],
+[
+"LRT Kelana Jaya",
+"LRT Kelana Jaya"
+],
+[
+"Monorail",
+"Monorel"
+],
+[
+"ETS",
+"ETS"
+]
+],
+"a": 0,
+"xe": "The KLIA Ekspres is a non-stop airport rail link.",
+"xm": "KLIA Ekspres ialah perkhidmatan rel lapangan terbang tanpa henti."
+},
+{
+"k": "myl-031",
+"t": "MC",
+"d": "N",
+"en": "In Malaysia, a 'Datuk' or 'Dato'' is…",
+"ms": "Di Malaysia, 'Datuk' atau 'Dato'' ialah…",
+"o": [
+[
+"An honorific title",
+"Gelaran kehormat"
+],
+[
+"A type of food",
+"Sejenis makanan"
+],
+[
+"A sports team",
+"Pasukan sukan"
+],
+[
+"A school level",
+"Peringkat sekolah"
+]
+],
+"a": 0,
+"xe": "Datuk/Dato' is an honorary title conferred by rulers or governors.",
+"xm": "Datuk/Dato' ialah gelaran kehormat yang dianugerahkan oleh raja atau Yang di-Pertua Negeri."
+},
+{
+"k": "myl-032",
+"t": "MC",
+"d": "N",
+"en": "What are the public secondary-school exams taken at age 17 called?",
+"ms": "Apakah nama peperiksaan awam sekolah menengah yang diambil pada umur 17 tahun?",
+"o": [
+[
+"SPM",
+"SPM"
+],
+[
+"UPSR",
+"UPSR"
+],
+[
+"STPM",
+"STPM"
+],
+[
+"PT3",
+"PT3"
+]
+],
+"a": 0,
+"xe": "Sijil Pelajaran Malaysia (SPM) is taken in Form 5.",
+"xm": "Sijil Pelajaran Malaysia (SPM) diambil di Tingkatan 5."
+},
+{
+"k": "myl-033",
+"t": "MC",
+"d": "N",
+"en": "What does 'Malaysia Boleh!' mean?",
+"ms": "Apakah maksud 'Malaysia Boleh!'?",
+"o": [
+[
+"Malaysia Can!",
+"Malaysia Boleh!"
+],
+[
+"Malaysia Wins!",
+"Malaysia Menang!"
+],
+[
+"Malaysia Is Beautiful!",
+"Malaysia Cantik!"
+],
+[
+"Welcome to Malaysia!",
+"Selamat Datang ke Malaysia!"
+]
+],
+"a": 0,
+"xe": "A national slogan of can-do spirit.",
+"xm": "Slogan semangat 'boleh' rakyat Malaysia."
+},
+{
+"k": "myl-034",
+"t": "MC",
+"d": "N",
+"en": "What is 'Cuti-Cuti Malaysia'?",
+"ms": "Apakah 'Cuti-Cuti Malaysia'?",
+"o": [
+[
+"A domestic tourism campaign",
+"Kempen pelancongan domestik"
+],
+[
+"A school exam",
+"Peperiksaan sekolah"
+],
+[
+"A TV drama",
+"Drama TV"
+],
+[
+"A football cup",
+"Piala bola sepak"
+]
+],
+"a": 0,
+"xe": "The campaign encourages Malaysians to holiday at home.",
+"xm": "Kempen ini menggalakkan rakyat Malaysia bercuti di dalam negara."
+},
+{
+"k": "myl-035",
+"t": "TF",
+"d": "E",
+"en": "Malaysia uses the same time zone across the peninsula, Sabah and Sarawak.",
+"ms": "Malaysia menggunakan zon waktu yang sama di semenanjung, Sabah dan Sarawak.",
+"a": true,
+"xe": "The whole country has used UTC+8 since 1982.",
+"xm": "Seluruh negara menggunakan UTC+8 sejak 1982."
+},
+{
+"k": "myl-036",
+"t": "TF",
+"d": "E",
+"en": "In Malaysia, cars drive on the right side of the road.",
+"ms": "Di Malaysia, kereta dipandu di sebelah kanan jalan.",
+"a": false,
+"xe": "Malaysia drives on the left.",
+"xm": "Malaysia memandu di sebelah kiri."
+},
+{
+"k": "myl-037",
+"t": "TF",
+"d": "N",
+"en": "'Kopitiam' refers to a traditional coffee shop.",
+"ms": "'Kopitiam' merujuk kepada kedai kopi tradisional.",
+"a": true,
+"xe": "Kopitiam combines Malay 'kopi' and Hokkien 'tiam' (shop).",
+"xm": "Kopitiam menggabungkan perkataan Melayu 'kopi' dan Hokkien 'tiam' (kedai)."
+},
+{
+"k": "myl-038",
+"t": "TF",
+"d": "N",
+"en": "Malaysia's international dialling code is +65.",
+"ms": "Kod panggilan antarabangsa Malaysia ialah +65.",
+"a": false,
+"xe": "Malaysia is +60; +65 is Singapore.",
+"xm": "Malaysia ialah +60; +65 ialah Singapura."
+},
+{
+"k": "myl-039",
+"t": "TF",
+"d": "N",
+"en": "Eating with the right hand is customary in many Malay and Indian households.",
+"ms": "Makan dengan tangan kanan adalah adat dalam banyak keluarga Melayu dan India.",
+"a": true,
+"xe": "The right hand is used for eating and giving.",
+"xm": "Tangan kanan digunakan untuk makan dan memberi."
+},
+{
+"k": "myl-040",
+"t": "TF",
+"d": "N",
+"en": "Pointing with the index finger is considered more polite than pointing with the thumb in Malay culture.",
+"ms": "Menunjuk dengan jari telunjuk dianggap lebih sopan berbanding ibu jari dalam budaya Melayu.",
+"a": false,
+"xe": "Using the thumb (with fingers folded) is considered more polite.",
+"xm": "Menggunakan ibu jari (dengan jari lain dilipat) dianggap lebih sopan."
+},
+{
+"k": "myl-041",
+"t": "TF",
+"d": "E",
+"en": "It is customary to remove shoes before entering a Malaysian home.",
+"ms": "Adalah menjadi adat untuk menanggalkan kasut sebelum masuk ke rumah di Malaysia.",
+"a": true,
+"xe": "Most Malaysian households expect shoes off at the door.",
+"xm": "Kebanyakan rumah di Malaysia mengharapkan kasut ditanggalkan di pintu."
+},
+{
+"k": "myl-042",
+"t": "TF",
+"d": "N",
+"en": "Merdeka 118 is taller than the Petronas Twin Towers.",
+"ms": "Merdeka 118 lebih tinggi daripada Menara Berkembar Petronas.",
+"a": true,
+"xe": "Merdeka 118 is about 679 m; the Petronas Towers are about 452 m.",
+"xm": "Merdeka 118 kira-kira 679 m; Menara Petronas kira-kira 452 m."
+},
+{
+"k": "myl-043",
+"t": "TX",
+"d": "E",
+"en": "What is the name of Malaysia's currency?",
+"ms": "Apakah nama mata wang Malaysia?",
+"a": "Ringgit",
+"ae": [
+"Malaysian ringgit",
+"RM",
+"MYR"
+],
+"am": [
+"Ringgit",
+"Ringgit Malaysia",
+"RM"
+],
+"xe": "The ringgit.",
+"xm": "Ringgit."
+},
+{
+"k": "myl-044",
+"t": "TX",
+"d": "N",
+"en": "What is the pre-dawn meal before a day of fasting called in Malay?",
+"ms": "Apakah nama hidangan sebelum subuh sebelum berpuasa?",
+"a": "Sahur",
+"ae": [
+"Sahoor",
+"Suhoor"
+],
+"am": [
+"Sahur"
+],
+"xe": "Sahur is eaten before dawn.",
+"xm": "Sahur dimakan sebelum subuh."
+},
+{
+"k": "myl-045",
+"t": "TX",
+"d": "N",
+"en": "What one-word Malay invitation means 'let's go'?",
+"ms": "Apakah perkataan ajakan satu perkataan yang bermaksud 'mari pergi'?",
+"a": "Jom",
+"ae": [
+"Jum"
+],
+"am": [
+"Jom",
+"Jum"
+],
+"xe": "Jom!",
+"xm": "Jom!"
+},
+{
+"k": "myl-046",
+"t": "NUM",
+"d": "E",
+"en": "How many sen are in one ringgit?",
+"ms": "Berapakah sen dalam satu ringgit?",
+"a": 100,
+"xe": "RM1 = 100 sen.",
+"xm": "RM1 = 100 sen."
+},
+{
+"k": "myl-047",
+"t": "NUM",
+"d": "N",
+"en": "What is Malaysia's emergency telephone number?",
+"ms": "Apakah nombor telefon kecemasan Malaysia?",
+"a": 999,
+"xe": "Dial 999.",
+"xm": "Dail 999."
+},
+{
+"k": "myl-048",
+"t": "NUM",
+"d": "H",
+"en": "Malaysia's time is UTC plus how many hours?",
+"ms": "Waktu Malaysia ialah UTC tambah berapa jam?",
+"a": 8,
+"xe": "UTC+8.",
+"xm": "UTC+8."
+}
+]
+}
