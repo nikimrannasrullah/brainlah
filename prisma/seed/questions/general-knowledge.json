@@ -1,0 +1,1502 @@
+{
+"category": "general-knowledge",
+"status": "A",
+"questions": [
+{
+"k": "gk-001",
+"t": "MC",
+"d": "E",
+"en": "How many days are in a leap year?",
+"ms": "Berapakah hari dalam tahun lompat?",
+"o": [
+[
+"366",
+"366"
+],
+[
+"365",
+"365"
+],
+[
+"364",
+"364"
+],
+[
+"360",
+"360"
+]
+],
+"a": 0,
+"xe": "Leap years add 29 February.",
+"xm": "Tahun lompat menambah 29 Februari."
+},
+{
+"k": "gk-002",
+"t": "MC",
+"d": "E",
+"en": "What colour do you get by mixing blue and yellow paint?",
+"ms": "Apakah warna yang terhasil apabila mencampurkan cat biru dan kuning?",
+"o": [
+[
+"Green",
+"Hijau"
+],
+[
+"Purple",
+"Ungu"
+],
+[
+"Orange",
+"Oren"
+],
+[
+"Brown",
+"Coklat"
+]
+],
+"a": 0,
+"xe": "Blue + yellow = green.",
+"xm": "Biru + kuning = hijau."
+},
+{
+"k": "gk-003",
+"t": "MC",
+"d": "E",
+"en": "What colour do you get by mixing red and white paint?",
+"ms": "Apakah warna yang terhasil apabila mencampurkan cat merah dan putih?",
+"o": [
+[
+"Pink",
+"Merah jambu"
+],
+[
+"Orange",
+"Oren"
+],
+[
+"Purple",
+"Ungu"
+],
+[
+"Maroon",
+"Merah tua"
+]
+],
+"a": 0,
+"xe": "Red + white = pink.",
+"xm": "Merah + putih = merah jambu."
+},
+{
+"k": "gk-004",
+"t": "MC",
+"d": "E",
+"en": "How many colours are in a rainbow, traditionally?",
+"ms": "Berapakah warna pelangi, secara tradisional?",
+"o": [
+[
+"7",
+"7"
+],
+[
+"5",
+"5"
+],
+[
+"6",
+"6"
+],
+[
+"8",
+"8"
+]
+],
+"a": 0,
+"xe": "Red, orange, yellow, green, blue, indigo, violet.",
+"xm": "Merah, jingga, kuning, hijau, biru, indigo, ungu."
+},
+{
+"k": "gk-005",
+"t": "MC",
+"d": "N",
+"en": "Which language has the most native speakers in the world?",
+"ms": "Bahasa manakah mempunyai penutur asli paling ramai di dunia?",
+"o": [
+[
+"Mandarin Chinese",
+"Bahasa Mandarin"
+],
+[
+"English",
+"Bahasa Inggeris"
+],
+[
+"Spanish",
+"Bahasa Sepanyol"
+],
+[
+"Hindi",
+"Bahasa Hindi"
+]
+],
+"a": 0,
+"xe": "Mandarin has the most native speakers; English has the most total speakers.",
+"xm": "Mandarin mempunyai penutur asli paling ramai; Inggeris mempunyai jumlah penutur paling ramai."
+},
+{
+"k": "gk-006",
+"t": "MC",
+"d": "N",
+"en": "What is the currency of Japan?",
+"ms": "Apakah mata wang Jepun?",
+"o": [
+[
+"Yen",
+"Yen"
+],
+[
+"Won",
+"Won"
+],
+[
+"Yuan",
+"Yuan"
+],
+[
+"Baht",
+"Baht"
+]
+],
+"a": 0,
+"xe": "The Japanese yen.",
+"xm": "Yen Jepun."
+},
+{
+"k": "gk-007",
+"t": "MC",
+"d": "N",
+"en": "What is the currency of the United Kingdom?",
+"ms": "Apakah mata wang United Kingdom?",
+"o": [
+[
+"Pound sterling",
+"Paun sterling"
+],
+[
+"Euro",
+"Euro"
+],
+[
+"Dollar",
+"Dolar"
+],
+[
+"Franc",
+"Franc"
+]
+],
+"a": 0,
+"xe": "The pound sterling.",
+"xm": "Paun sterling."
+},
+{
+"k": "gk-008",
+"t": "MC",
+"d": "N",
+"en": "What is the currency of Thailand?",
+"ms": "Apakah mata wang Thailand?",
+"o": [
+[
+"Baht",
+"Baht"
+],
+[
+"Rupiah",
+"Rupiah"
+],
+[
+"Peso",
+"Peso"
+],
+[
+"Kyat",
+"Kyat"
+]
+],
+"a": 0,
+"xe": "The Thai baht.",
+"xm": "Baht Thailand."
+},
+{
+"k": "gk-009",
+"t": "MC",
+"d": "N",
+"en": "What is the currency of Indonesia?",
+"ms": "Apakah mata wang Indonesia?",
+"o": [
+[
+"Rupiah",
+"Rupiah"
+],
+[
+"Ringgit",
+"Ringgit"
+],
+[
+"Rupee",
+"Rupee"
+],
+[
+"Dong",
+"Dong"
+]
+],
+"a": 0,
+"xe": "The Indonesian rupiah.",
+"xm": "Rupiah Indonesia."
+},
+{
+"k": "gk-010",
+"t": "MC",
+"d": "N",
+"en": "Which is the most widely used currency in the European Union?",
+"ms": "Mata wang manakah paling banyak digunakan di Kesatuan Eropah?",
+"o": [
+[
+"Euro",
+"Euro"
+],
+[
+"Pound",
+"Paun"
+],
+[
+"Franc",
+"Franc"
+],
+[
+"Mark",
+"Mark"
+]
+],
+"a": 0,
+"xe": "The euro is used by most EU members.",
+"xm": "Euro digunakan oleh kebanyakan negara anggota EU."
+},
+{
+"k": "gk-011",
+"t": "MC",
+"d": "N",
+"en": "Who wrote 'Romeo and Juliet'?",
+"ms": "Siapakah penulis 'Romeo and Juliet'?",
+"o": [
+[
+"William Shakespeare",
+"William Shakespeare"
+],
+[
+"Charles Dickens",
+"Charles Dickens"
+],
+[
+"Jane Austen",
+"Jane Austen"
+],
+[
+"Mark Twain",
+"Mark Twain"
+]
+],
+"a": 0,
+"xe": "Shakespeare wrote it in the 1590s.",
+"xm": "Shakespeare menulisnya pada 1590-an."
+},
+{
+"k": "gk-012",
+"t": "MC",
+"d": "N",
+"en": "Which shape has three sides?",
+"ms": "Bentuk manakah mempunyai tiga sisi?",
+"o": [
+[
+"Triangle",
+"Segi tiga"
+],
+[
+"Square",
+"Segi empat sama"
+],
+[
+"Pentagon",
+"Pentagon"
+],
+[
+"Circle",
+"Bulatan"
+]
+],
+"a": 0,
+"xe": "A triangle.",
+"xm": "Segi tiga."
+},
+{
+"k": "gk-013",
+"t": "MC",
+"d": "N",
+"en": "Which day comes after Friday?",
+"ms": "Hari apakah selepas Jumaat?",
+"o": [
+[
+"Saturday",
+"Sabtu"
+],
+[
+"Thursday",
+"Khamis"
+],
+[
+"Sunday",
+"Ahad"
+],
+[
+"Monday",
+"Isnin"
+]
+],
+"a": 0,
+"xe": "Saturday.",
+"xm": "Sabtu."
+},
+{
+"k": "gk-014",
+"t": "MC",
+"d": "N",
+"en": "What is the opposite of 'ancient'?",
+"ms": "Apakah lawan bagi 'purba'?",
+"o": [
+[
+"Modern",
+"Moden"
+],
+[
+"Old",
+"Lama"
+],
+[
+"Historic",
+"Bersejarah"
+],
+[
+"Antique",
+"Antik"
+]
+],
+"a": 0,
+"xe": "Modern.",
+"xm": "Moden."
+},
+{
+"k": "gk-015",
+"t": "MC",
+"d": "N",
+"en": "What is the international emergency distress signal in Morse code?",
+"ms": "Apakah isyarat kecemasan antarabangsa dalam kod Morse?",
+"o": [
+[
+"SOS",
+"SOS"
+],
+[
+"HELP",
+"HELP"
+],
+[
+"MAYDAY",
+"MAYDAY"
+],
+[
+"911",
+"911"
+]
+],
+"a": 0,
+"xe": "SOS: · · · — — — · · ·",
+"xm": "SOS: · · · — — — · · ·"
+},
+{
+"k": "gk-016",
+"t": "MC",
+"d": "N",
+"en": "Which organ do humans use to think?",
+"ms": "Organ manakah digunakan manusia untuk berfikir?",
+"o": [
+[
+"Brain",
+"Otak"
+],
+[
+"Heart",
+"Jantung"
+],
+[
+"Stomach",
+"Perut"
+],
+[
+"Liver",
+"Hati"
+]
+],
+"a": 0,
+"xe": "The brain.",
+"xm": "Otak."
+},
+{
+"k": "gk-017",
+"t": "MC",
+"d": "N",
+"en": "Which famous clock tower in London is commonly called 'Big Ben'?",
+"ms": "Menara jam terkenal di London manakah biasa dipanggil 'Big Ben'?",
+"o": [
+[
+"Elizabeth Tower",
+"Menara Elizabeth"
+],
+[
+"Tower of London",
+"Menara London"
+],
+[
+"The Shard",
+"The Shard"
+],
+[
+"Tower Bridge",
+"Tower Bridge"
+]
+],
+"a": 0,
+"xe": "Big Ben is strictly the bell; the tower was renamed Elizabeth Tower in 2012.",
+"xm": "Big Ben sebenarnya nama loceng; menara itu dinamakan Menara Elizabeth pada 2012."
+},
+{
+"k": "gk-018",
+"t": "MC",
+"d": "N",
+"en": "Which statue was a gift from France to the United States in 1886?",
+"ms": "Patung manakah hadiah Perancis kepada Amerika Syarikat pada 1886?",
+"o": [
+[
+"Statue of Liberty",
+"Patung Liberty"
+],
+[
+"Christ the Redeemer",
+"Christ the Redeemer"
+],
+[
+"The Thinker",
+"The Thinker"
+],
+[
+"Lincoln Memorial",
+"Lincoln Memorial"
+]
+],
+"a": 0,
+"xe": "It stands in New York Harbor.",
+"xm": "Ia berdiri di Pelabuhan New York."
+},
+{
+"k": "gk-019",
+"t": "MC",
+"d": "N",
+"en": "How many hours are in a week?",
+"ms": "Berapakah jam dalam seminggu?",
+"o": [
+[
+"168",
+"168"
+],
+[
+"144",
+"144"
+],
+[
+"160",
+"160"
+],
+[
+"172",
+"172"
+]
+],
+"a": 0,
+"xe": "7 × 24 = 168.",
+"xm": "7 × 24 = 168."
+},
+{
+"k": "gk-020",
+"t": "MC",
+"d": "N",
+"en": "What is the name for a word that reads the same backwards, like 'level'?",
+"ms": "Apakah nama bagi perkataan yang dibaca sama dari belakang, seperti 'katak'?",
+"o": [
+[
+"Palindrome",
+"Palindrom"
+],
+[
+"Anagram",
+"Anagram"
+],
+[
+"Acronym",
+"Akronim"
+],
+[
+"Synonym",
+"Sinonim"
+]
+],
+"a": 0,
+"xe": "A palindrome.",
+"xm": "Palindrom."
+},
+{
+"k": "gk-021",
+"t": "MC",
+"d": "N",
+"en": "Which month has the fewest days?",
+"ms": "Bulan manakah mempunyai hari paling sedikit?",
+"o": [
+[
+"February",
+"Februari"
+],
+[
+"April",
+"April"
+],
+[
+"June",
+"Jun"
+],
+[
+"November",
+"November"
+]
+],
+"a": 0,
+"xe": "February has 28 or 29 days.",
+"xm": "Februari mempunyai 28 atau 29 hari."
+},
+{
+"k": "gk-022",
+"t": "MC",
+"d": "N",
+"en": "What is the Roman numeral for 10?",
+"ms": "Apakah angka Roman bagi 10?",
+"o": [
+[
+"X",
+"X"
+],
+[
+"V",
+"V"
+],
+[
+"L",
+"L"
+],
+[
+"C",
+"C"
+]
+],
+"a": 0,
+"xe": "I = 1, V = 5, X = 10, L = 50, C = 100.",
+"xm": "I = 1, V = 5, X = 10, L = 50, C = 100."
+},
+{
+"k": "gk-023",
+"t": "MC",
+"d": "H",
+"en": "Which instrument measures air pressure and helps forecast weather?",
+"ms": "Alat manakah mengukur tekanan udara dan membantu meramal cuaca?",
+"o": [
+[
+"Barometer",
+"Barometer"
+],
+[
+"Thermometer",
+"Termometer"
+],
+[
+"Hygrometer",
+"Higrometer"
+],
+[
+"Speedometer",
+"Meter laju"
+]
+],
+"a": 0,
+"xe": "A barometer; falling pressure often means bad weather.",
+"xm": "Barometer; tekanan yang menurun selalunya bermakna cuaca buruk."
+},
+{
+"k": "gk-024",
+"t": "MC",
+"d": "N",
+"en": "How many years are in a century?",
+"ms": "Berapakah tahun dalam satu abad?",
+"o": [
+[
+"100",
+"100"
+],
+[
+"10",
+"10"
+],
+[
+"1000",
+"1000"
+],
+[
+"50",
+"50"
+]
+],
+"a": 0,
+"xe": "A century is 100 years; a millennium is 1,000.",
+"xm": "Satu abad ialah 100 tahun; satu alaf ialah 1,000."
+},
+{
+"k": "gk-025",
+"t": "MC",
+"d": "N",
+"en": "Which wedding anniversary is traditionally 'golden'?",
+"ms": "Ulang tahun perkahwinan ke berapakah dikenali sebagai 'emas'?",
+"o": [
+[
+"50th",
+"Ke-50"
+],
+[
+"25th",
+"Ke-25"
+],
+[
+"40th",
+"Ke-40"
+],
+[
+"60th",
+"Ke-60"
+]
+],
+"a": 0,
+"xe": "25th is silver, 50th is golden, 60th is diamond.",
+"xm": "Ke-25 perak, ke-50 emas, ke-60 berlian."
+},
+{
+"k": "gk-026",
+"t": "MC",
+"d": "N",
+"en": "What does a thermometer measure?",
+"ms": "Apakah yang diukur oleh termometer?",
+"o": [
+[
+"Temperature",
+"Suhu"
+],
+[
+"Pressure",
+"Tekanan"
+],
+[
+"Weight",
+"Berat"
+],
+[
+"Speed",
+"Kelajuan"
+]
+],
+"a": 0,
+"xe": "Temperature.",
+"xm": "Suhu."
+},
+{
+"k": "gk-027",
+"t": "MC",
+"d": "N",
+"en": "Which direction does a compass needle point?",
+"ms": "Ke arah manakah jarum kompas menunjuk?",
+"o": [
+[
+"North",
+"Utara"
+],
+[
+"South",
+"Selatan"
+],
+[
+"East",
+"Timur"
+],
+[
+"West",
+"Barat"
+]
+],
+"a": 0,
+"xe": "It points to magnetic north.",
+"xm": "Ia menunjuk ke utara magnet."
+},
+{
+"k": "gk-028",
+"t": "MC",
+"d": "H",
+"en": "Which language is the official language of Brazil?",
+"ms": "Apakah bahasa rasmi Brazil?",
+"o": [
+[
+"Portuguese",
+"Portugis"
+],
+[
+"Spanish",
+"Sepanyol"
+],
+[
+"English",
+"Inggeris"
+],
+[
+"French",
+"Perancis"
+]
+],
+"a": 0,
+"xe": "Brazil was a Portuguese colony.",
+"xm": "Brazil pernah menjadi tanah jajahan Portugal."
+},
+{
+"k": "gk-029",
+"t": "MC",
+"d": "N",
+"en": "What is the most common blood type in the world?",
+"ms": "Apakah jenis darah paling biasa di dunia?",
+"o": [
+[
+"O",
+"O"
+],
+[
+"A",
+"A"
+],
+[
+"B",
+"B"
+],
+[
+"AB",
+"AB"
+]
+],
+"a": 0,
+"xe": "Type O (especially O+) is most common globally.",
+"xm": "Jenis O (terutama O+) paling biasa di peringkat global."
+},
+{
+"k": "gk-030",
+"t": "TF",
+"d": "E",
+"en": "There are 60 minutes in an hour.",
+"ms": "Terdapat 60 minit dalam sejam.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "gk-031",
+"t": "TF",
+"d": "N",
+"en": "The Great Wall of China is easily visible from the Moon with the naked eye.",
+"ms": "Tembok Besar China mudah dilihat dari Bulan dengan mata kasar.",
+"a": false,
+"xe": "It's far too narrow to see from the Moon.",
+"xm": "Ia terlalu sempit untuk dilihat dari Bulan."
+},
+{
+"k": "gk-032",
+"t": "TF",
+"d": "N",
+"en": "A year on Earth is about 365 days long.",
+"ms": "Setahun di Bumi lebih kurang 365 hari.",
+"a": true,
+"xe": "About 365.25 days, hence leap years.",
+"xm": "Kira-kira 365.25 hari, oleh itu wujud tahun lompat."
+},
+{
+"k": "gk-033",
+"t": "TF",
+"d": "N",
+"en": "Goldfish have a memory of only three seconds.",
+"ms": "Ikan emas hanya mempunyai ingatan selama tiga saat.",
+"a": false,
+"xe": "Studies show goldfish remember things for months.",
+"xm": "Kajian menunjukkan ikan emas boleh mengingati sesuatu selama berbulan-bulan."
+},
+{
+"k": "gk-034",
+"t": "TF",
+"d": "N",
+"en": "The Statue of Liberty is in New York.",
+"ms": "Patung Liberty terletak di New York.",
+"a": true,
+"xe": "On Liberty Island in New York Harbor.",
+"xm": "Di Pulau Liberty, Pelabuhan New York."
+},
+{
+"k": "gk-035",
+"t": "TF",
+"d": "N",
+"en": "Lightning never strikes the same place twice.",
+"ms": "Kilat tidak pernah menyambar tempat yang sama dua kali.",
+"a": false,
+"xe": "Tall buildings are struck many times a year.",
+"xm": "Bangunan tinggi disambar kilat berkali-kali setiap tahun."
+},
+{
+"k": "gk-036",
+"t": "TF",
+"d": "H",
+"en": "An 'octogenarian' is a person in their eighties.",
+"ms": "'Octogenarian' ialah orang yang berusia lapan puluhan.",
+"a": true,
+"xe": "From the Latin 'octoginta', eighty.",
+"xm": "Daripada perkataan Latin 'octoginta', lapan puluh."
+},
+{
+"k": "gk-037",
+"t": "TF",
+"d": "N",
+"en": "A square has four equal sides.",
+"ms": "Segi empat sama mempunyai empat sisi yang sama panjang.",
+"a": true,
+"xe": "And four right angles.",
+"xm": "Dan empat sudut tegak."
+},
+{
+"k": "gk-038",
+"t": "TF",
+"d": "N",
+"en": "Humans use only 10% of their brains.",
+"ms": "Manusia hanya menggunakan 10% otak mereka.",
+"a": false,
+"xe": "Brain scans show activity throughout the brain.",
+"xm": "Imbasan otak menunjukkan aktiviti di seluruh otak."
+},
+{
+"k": "gk-039",
+"t": "TX",
+"d": "E",
+"en": "What is the colour of a ripe banana?",
+"ms": "Apakah warna pisang yang masak?",
+"a": "Yellow",
+"am": [
+"Kuning"
+],
+"xe": "Yellow.",
+"xm": "Kuning."
+},
+{
+"k": "gk-040",
+"t": "TX",
+"d": "N",
+"en": "What do we call a baby dog?",
+"ms": "Apakah panggilan bagi anak anjing dalam bahasa Inggeris?",
+"a": "Puppy",
+"ae": [
+"Pup"
+],
+"am": [
+"Puppy",
+"Anak anjing"
+],
+"xe": "A puppy.",
+"xm": "Puppy (anak anjing)."
+},
+{
+"k": "gk-041",
+"t": "TX",
+"d": "N",
+"en": "Which day of the week is named after the Sun in English?",
+"ms": "Hari manakah dalam bahasa Inggeris dinamakan sempena Matahari?",
+"a": "Sunday",
+"am": [
+"Ahad",
+"Sunday"
+],
+"xe": "Sunday.",
+"xm": "Sunday (Ahad)."
+},
+{
+"k": "gk-042",
+"t": "NUM",
+"d": "E",
+"en": "How many days are in a non-leap year?",
+"ms": "Berapakah hari dalam tahun bukan lompat?",
+"a": 365,
+"xe": "365.",
+"xm": "365."
+},
+{
+"k": "gk-043",
+"t": "NUM",
+"d": "N",
+"en": "How many seconds are in one hour?",
+"ms": "Berapakah saat dalam satu jam?",
+"a": 3600,
+"xe": "60 × 60 = 3,600.",
+"xm": "60 × 60 = 3,600."
+},
+{
+"k": "gk-044",
+"t": "NUM",
+"d": "N",
+"en": "How many weeks are in a year (rounded down)?",
+"ms": "Berapakah minggu dalam setahun (dibundarkan ke bawah)?",
+"a": 52,
+"xe": "365 ÷ 7 ≈ 52.1.",
+"xm": "365 ÷ 7 ≈ 52.1."
+},
+{
+"k": "gk-045",
+"t": "NUM",
+"d": "N",
+"en": "How many letters are in the English alphabet?",
+"ms": "Berapakah huruf dalam abjad bahasa Inggeris?",
+"a": 26,
+"xe": "26.",
+"xm": "26."
+},
+{
+"k": "gk-046",
+"t": "NUM",
+"d": "H",
+"en": "What number does the Roman numeral 'MMXXVI' represent?",
+"ms": "Apakah nombor yang diwakili angka Roman 'MMXXVI'?",
+"a": 2026,
+"xe": "MM = 2000, XX = 20, VI = 6.",
+"xm": "MM = 2000, XX = 20, VI = 6."
+},
+{
+"k": "gk-047",
+"t": "TF",
+"d": "E",
+"en": "The human heart is on the far right side of the chest.",
+"ms": "Jantung manusia terletak di bahagian paling kanan dada.",
+"a": false,
+"xe": "It sits in the middle, tilted slightly left.",
+"xm": "Ia terletak di tengah, condong sedikit ke kiri."
+},
+{
+"k": "gk-048",
+"t": "TF",
+"d": "E",
+"en": "Mount Everest is in the Himalayas.",
+"ms": "Gunung Everest terletak di Banjaran Himalaya.",
+"a": true,
+"xe": "On the Nepal–China border.",
+"xm": "Di sempadan Nepal–China."
+},
+{
+"k": "gk-049",
+"t": "TF",
+"d": "E",
+"en": "The Sun rises in the west.",
+"ms": "Matahari terbit di barat.",
+"a": false,
+"xe": "It rises in the east.",
+"xm": "Ia terbit di timur."
+},
+{
+"k": "gk-050",
+"t": "TF",
+"d": "E",
+"en": "Penguins can fly.",
+"ms": "Penguin boleh terbang.",
+"a": false,
+"xe": "Penguins are flightless but excellent swimmers.",
+"xm": "Penguin tidak boleh terbang tetapi perenang hebat."
+},
+{
+"k": "gk-051",
+"t": "TF",
+"d": "H",
+"en": "A tomato is red because it contains chlorophyll.",
+"ms": "Tomato berwarna merah kerana mengandungi klorofil.",
+"a": false,
+"xe": "The red comes from lycopene; chlorophyll is green.",
+"xm": "Warna merah daripada likopena; klorofil berwarna hijau."
+},
+{
+"k": "gk-052",
+"t": "TF",
+"d": "H",
+"en": "Snakes have eyelids.",
+"ms": "Ular mempunyai kelopak mata.",
+"a": false,
+"xe": "Snakes have a clear scale (spectacle) instead.",
+"xm": "Ular mempunyai sisik lutsinar (spectacle) sebagai ganti."
+},
+{
+"k": "gk-053",
+"t": "TF",
+"d": "N",
+"en": "A kilometre is longer than a mile.",
+"ms": "Satu kilometer lebih panjang daripada satu batu.",
+"a": false,
+"xe": "A mile is about 1.6 km.",
+"xm": "Satu batu kira-kira 1.6 km."
+},
+{
+"k": "gk-054",
+"t": "TF",
+"d": "H",
+"en": "The Pacific Ocean is larger than all of Earth's land combined.",
+"ms": "Lautan Pasifik lebih besar daripada semua daratan Bumi digabungkan.",
+"a": true,
+"xe": "It covers about 165 million km²; land is about 149 million km².",
+"xm": "Ia meliputi kira-kira 165 juta km²; daratan kira-kira 149 juta km²."
+},
+{
+"k": "gk-055",
+"t": "TF",
+"d": "E",
+"en": "Water is made of hydrogen and oxygen.",
+"ms": "Air terdiri daripada hidrogen dan oksigen.",
+"a": true,
+"xe": "H₂O.",
+"xm": "H₂O."
+},
+{
+"k": "gk-056",
+"t": "TF",
+"d": "E",
+"en": "The Eiffel Tower is in London.",
+"ms": "Menara Eiffel terletak di London.",
+"a": false,
+"xe": "It's in Paris.",
+"xm": "Ia di Paris."
+},
+{
+"k": "gk-057",
+"t": "TF",
+"d": "E",
+"en": "Humans have five senses traditionally: sight, hearing, smell, taste and touch.",
+"ms": "Manusia secara tradisional mempunyai lima deria: penglihatan, pendengaran, bau, rasa dan sentuhan.",
+"a": true,
+"xe": "That's the traditional list.",
+"xm": "Itulah senarai tradisional."
+},
+{
+"k": "gk-058",
+"t": "TF",
+"d": "E",
+"en": "A leap year happens every 3 years.",
+"ms": "Tahun lompat berlaku setiap 3 tahun.",
+"a": false,
+"xe": "Usually every 4 years.",
+"xm": "Biasanya setiap 4 tahun."
+},
+{
+"k": "gk-059",
+"t": "TF",
+"d": "N",
+"en": "The chemical symbol for silver is Ag.",
+"ms": "Simbol kimia bagi perak ialah Ag.",
+"a": true,
+"xe": "From the Latin 'argentum'.",
+"xm": "Daripada perkataan Latin 'argentum'."
+},
+{
+"k": "gk-060",
+"t": "TF",
+"d": "N",
+"en": "Venus is the closest planet to the Sun.",
+"ms": "Zuhrah ialah planet paling hampir dengan Matahari.",
+"a": false,
+"xe": "Mercury is closest.",
+"xm": "Utarid paling hampir."
+},
+{
+"k": "gk-061",
+"t": "TF",
+"d": "E",
+"en": "An octagon has eight sides.",
+"ms": "Oktagon mempunyai lapan sisi.",
+"a": true,
+"xe": "Octo = eight.",
+"xm": "Octo = lapan."
+},
+{
+"k": "gk-062",
+"t": "TF",
+"d": "N",
+"en": "Bamboo is a type of grass.",
+"ms": "Buluh ialah sejenis rumput.",
+"a": true,
+"xe": "Bamboo belongs to the grass family.",
+"xm": "Buluh tergolong dalam keluarga rumput."
+},
+{
+"k": "gk-063",
+"t": "TF",
+"d": "E",
+"en": "Whales are fish.",
+"ms": "Ikan paus ialah ikan.",
+"a": false,
+"xe": "Whales are mammals.",
+"xm": "Ikan paus ialah mamalia."
+},
+{
+"k": "gk-064",
+"t": "TF",
+"d": "H",
+"en": "Mars has two moons.",
+"ms": "Marikh mempunyai dua bulan.",
+"a": true,
+"xe": "Phobos and Deimos.",
+"xm": "Phobos dan Deimos."
+},
+{
+"k": "gk-065",
+"t": "TF",
+"d": "H",
+"en": "The Nile flows into the Mediterranean Sea.",
+"ms": "Sungai Nil mengalir ke Laut Mediterranean.",
+"a": true,
+"xe": "Through its delta in northern Egypt.",
+"xm": "Melalui deltanya di utara Mesir."
+},
+{
+"k": "gk-066",
+"t": "TF",
+"d": "N",
+"en": "Glass is made mainly from sand.",
+"ms": "Kaca dibuat terutamanya daripada pasir.",
+"a": true,
+"xe": "Silica sand is the main ingredient.",
+"xm": "Pasir silika ialah bahan utama."
+},
+{
+"k": "gk-067",
+"t": "TF",
+"d": "E",
+"en": "A spider spins its web from silk.",
+"ms": "Labah-labah menenun sarangnya daripada sutera.",
+"a": true,
+"xe": "Spider silk is a protein fibre.",
+"xm": "Sutera labah-labah ialah gentian protein."
+},
+{
+"k": "gk-068",
+"t": "TF",
+"d": "N",
+"en": "Thunder can happen without lightning.",
+"ms": "Guruh boleh berlaku tanpa kilat.",
+"a": false,
+"xe": "Thunder is the sound caused by lightning.",
+"xm": "Guruh ialah bunyi yang disebabkan oleh kilat."
+},
+{
+"k": "gk-069",
+"t": "TF",
+"d": "E",
+"en": "The Atlantic is the largest ocean.",
+"ms": "Lautan Atlantik ialah lautan terbesar.",
+"a": false,
+"xe": "The Pacific is largest.",
+"xm": "Lautan Pasifik terbesar."
+},
+{
+"k": "gk-070",
+"t": "TF",
+"d": "N",
+"en": "A baby goat is called a kid.",
+"ms": "Anak kambing dipanggil 'kid' dalam bahasa Inggeris.",
+"a": true,
+"xe": "Kid.",
+"xm": "Kid."
+},
+{
+"k": "gk-071",
+"t": "TF",
+"d": "E",
+"en": "Hot air rises.",
+"ms": "Udara panas naik ke atas.",
+"a": true,
+"xe": "It is less dense than cooler air.",
+"xm": "Ia kurang tumpat berbanding udara sejuk."
+},
+{
+"k": "gk-072",
+"t": "TF",
+"d": "E",
+"en": "The Earth is the third planet from the Sun.",
+"ms": "Bumi ialah planet ketiga dari Matahari.",
+"a": true,
+"xe": "Mercury, Venus, Earth.",
+"xm": "Utarid, Zuhrah, Bumi."
+},
+{
+"k": "gk-073",
+"t": "TF",
+"d": "N",
+"en": "Ostriches bury their heads in the sand when scared.",
+"ms": "Burung unta membenamkan kepala dalam pasir apabila takut.",
+"a": false,
+"xe": "A myth; they lie low or run.",
+"xm": "Mitos; mereka merendahkan badan atau lari."
+},
+{
+"k": "gk-074",
+"t": "TF",
+"d": "E",
+"en": "Sugar dissolves faster in hot water than cold water.",
+"ms": "Gula larut lebih cepat dalam air panas berbanding air sejuk.",
+"a": true,
+"xe": "Heat speeds up dissolving.",
+"xm": "Haba mempercepatkan pelarutan."
+},
+{
+"k": "gk-075",
+"t": "TF",
+"d": "E",
+"en": "A decade is 20 years.",
+"ms": "Satu dekad ialah 20 tahun.",
+"a": false,
+"xe": "A decade is 10 years.",
+"xm": "Satu dekad ialah 10 tahun."
+},
+{
+"k": "gk-076",
+"t": "TF",
+"d": "N",
+"en": "Camels store water in their humps.",
+"ms": "Unta menyimpan air dalam bonggolnya.",
+"a": false,
+"xe": "Humps store fat, not water.",
+"xm": "Bonggol menyimpan lemak, bukan air."
+},
+{
+"k": "gk-077",
+"t": "TF",
+"d": "X",
+"en": "The human body has more bacterial cells than you might think, roughly as many as human cells.",
+"ms": "Badan manusia mempunyai sel bakteria kira-kira sama banyak dengan sel manusia.",
+"a": true,
+"xe": "Recent estimates put the ratio near 1:1.",
+"xm": "Anggaran terkini meletakkan nisbah hampir 1:1."
+},
+{
+"k": "gk-078",
+"t": "TF",
+"d": "N",
+"en": "Seahorse fathers carry the eggs until they hatch.",
+"ms": "Kuda laut jantan membawa telur sehingga menetas.",
+"a": true,
+"xe": "Males have a brood pouch.",
+"xm": "Jantan mempunyai kantung pengeraman."
+},
+{
+"k": "gk-079",
+"t": "TF",
+"d": "N",
+"en": "Rice is a type of grass seed.",
+"ms": "Beras ialah biji sejenis rumput.",
+"a": true,
+"xe": "Rice is a cereal grass.",
+"xm": "Padi ialah rumput bijirin."
+},
+{
+"k": "gk-080",
+"t": "TF",
+"d": "N",
+"en": "Stars twinkle because they switch on and off.",
+"ms": "Bintang berkelip kerana ia menyala dan padam.",
+"a": false,
+"xe": "Twinkling is caused by Earth's atmosphere.",
+"xm": "Kelipan disebabkan oleh atmosfera Bumi."
+},
+{
+"k": "gk-081",
+"t": "TF",
+"d": "E",
+"en": "Copper is a good conductor of electricity.",
+"ms": "Kuprum ialah konduktor elektrik yang baik.",
+"a": true,
+"xe": "That's why it's used in wires.",
+"xm": "Itulah sebabnya ia digunakan dalam wayar."
+},
+{
+"k": "gk-082",
+"t": "TF",
+"d": "E",
+"en": "Rubber is a good conductor of electricity.",
+"ms": "Getah ialah konduktor elektrik yang baik.",
+"a": false,
+"xe": "Rubber is an insulator.",
+"xm": "Getah ialah penebat."
+},
+{
+"k": "gk-083",
+"t": "TF",
+"d": "N",
+"en": "The Sahara is the largest hot desert on Earth.",
+"ms": "Sahara ialah gurun panas terbesar di Bumi.",
+"a": true,
+"xe": "Antarctica is the largest desert overall.",
+"xm": "Antartika ialah gurun terbesar keseluruhannya."
+},
+{
+"k": "gk-084",
+"t": "TF",
+"d": "N",
+"en": "Bees communicate by dancing.",
+"ms": "Lebah berkomunikasi dengan menari.",
+"a": true,
+"xe": "The 'waggle dance' shows where food is.",
+"xm": "'Tarian goyang' menunjukkan lokasi makanan."
+},
+{
+"k": "gk-085",
+"t": "TF",
+"d": "N",
+"en": "All deserts are hot.",
+"ms": "Semua gurun panas.",
+"a": false,
+"xe": "Antarctica and the Gobi are cold deserts.",
+"xm": "Antartika dan Gobi ialah gurun sejuk."
+},
+{
+"k": "gk-086",
+"t": "TF",
+"d": "H",
+"en": "Light from the Sun takes about 8 minutes to reach Earth.",
+"ms": "Cahaya Matahari mengambil masa kira-kira 8 minit untuk sampai ke Bumi.",
+"a": true,
+"xe": "About 8 minutes 20 seconds.",
+"xm": "Kira-kira 8 minit 20 saat."
+},
+{
+"k": "gk-087",
+"t": "TF",
+"d": "N",
+"en": "A triangle's angles add up to 180 degrees.",
+"ms": "Sudut-sudut segi tiga berjumlah 180 darjah.",
+"a": true,
+"xe": "In flat (Euclidean) geometry.",
+"xm": "Dalam geometri satah (Euclid)."
+},
+{
+"k": "gk-088",
+"t": "TF",
+"d": "H",
+"en": "Most of Earth's fresh water is in ice caps and glaciers.",
+"ms": "Kebanyakan air tawar Bumi berada dalam litupan ais dan glasier.",
+"a": true,
+"xe": "About two-thirds of fresh water is frozen.",
+"xm": "Kira-kira dua pertiga air tawar beku."
+},
+{
+"k": "gk-089",
+"t": "TF",
+"d": "N",
+"en": "The Moon has its own atmosphere like Earth's.",
+"ms": "Bulan mempunyai atmosfera seperti Bumi.",
+"a": false,
+"xe": "The Moon has an extremely thin exosphere, nothing like Earth's.",
+"xm": "Bulan hanya mempunyai eksosfera yang sangat nipis, tidak seperti Bumi."
+},
+{
+"k": "gk-090",
+"t": "TF",
+"d": "H",
+"en": "Elephants can jump.",
+"ms": "Gajah boleh melompat.",
+"a": false,
+"xe": "Adult elephants cannot lift all four feet off the ground at once.",
+"xm": "Gajah dewasa tidak boleh mengangkat keempat-empat kaki serentak."
+},
+{
+"k": "gk-091",
+"t": "TF",
+"d": "N",
+"en": "Coral reefs are made by tiny animals.",
+"ms": "Terumbu karang dibina oleh haiwan kecil.",
+"a": true,
+"xe": "Coral polyps build calcium carbonate skeletons.",
+"xm": "Polip karang membina rangka kalsium karbonat."
+},
+{
+"k": "gk-092",
+"t": "TF",
+"d": "N",
+"en": "Paper was first invented in China.",
+"ms": "Kertas pertama kali dicipta di China.",
+"a": true,
+"xe": "Traditionally credited to Cai Lun around 105 CE.",
+"xm": "Secara tradisi dikreditkan kepada Cai Lun sekitar 105 M."
+},
+{
+"k": "gk-093",
+"t": "TF",
+"d": "N",
+"en": "Ice is denser than liquid water.",
+"ms": "Ais lebih tumpat daripada air cecair.",
+"a": false,
+"xe": "Ice is less dense, so it floats.",
+"xm": "Ais kurang tumpat, jadi ia terapung."
+},
+{
+"k": "gk-094",
+"t": "TF",
+"d": "H",
+"en": "Humans share a common ancestor with chimpanzees.",
+"ms": "Manusia berkongsi nenek moyang yang sama dengan cimpanzi.",
+"a": true,
+"xe": "Our lineages split roughly 6–7 million years ago.",
+"xm": "Keturunan kita berpisah kira-kira 6–7 juta tahun lalu."
+},
+{
+"k": "gk-095",
+"t": "TF",
+"d": "N",
+"en": "A group of fish is called a school.",
+"ms": "Sekumpulan ikan dipanggil 'school' dalam bahasa Inggeris.",
+"a": true,
+"xe": "Also a shoal.",
+"xm": "Juga 'shoal'."
+},
+{
+"k": "gk-096",
+"t": "TF",
+"d": "H",
+"en": "Saturn is the only planet with rings.",
+"ms": "Zuhal satu-satunya planet yang mempunyai gelang.",
+"a": false,
+"xe": "Jupiter, Uranus and Neptune also have faint rings.",
+"xm": "Musytari, Uranus dan Neptun juga mempunyai gelang yang samar."
+}
+]
+}

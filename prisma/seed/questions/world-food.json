@@ -1,0 +1,920 @@
+{
+"category": "world-food",
+"status": "A",
+"questions": [
+{
+"k": "wf-001",
+"t": "MC",
+"d": "E",
+"en": "Which country is pizza originally from?",
+"ms": "Piza berasal dari negara mana?",
+"o": [
+[
+"Italy",
+"Itali"
+],
+[
+"France",
+"Perancis"
+],
+[
+"United States",
+"Amerika Syarikat"
+],
+[
+"Greece",
+"Greece"
+]
+],
+"a": 0,
+"xe": "Modern pizza comes from Naples, Italy.",
+"xm": "Piza moden berasal dari Naples, Itali."
+},
+{
+"k": "wf-002",
+"t": "MC",
+"d": "E",
+"en": "Sushi is a traditional dish from which country?",
+"ms": "Sushi ialah hidangan tradisional dari negara mana?",
+"o": [
+[
+"Japan",
+"Jepun"
+],
+[
+"China",
+"China"
+],
+[
+"South Korea",
+"Korea Selatan"
+],
+[
+"Thailand",
+"Thailand"
+]
+],
+"a": 0,
+"xe": "Sushi is Japanese.",
+"xm": "Sushi berasal dari Jepun."
+},
+{
+"k": "wf-003",
+"t": "MC",
+"d": "E",
+"en": "Kimchi is a fermented dish from which country?",
+"ms": "Kimchi ialah hidangan diperam dari negara mana?",
+"o": [
+[
+"Korea",
+"Korea"
+],
+[
+"Japan",
+"Jepun"
+],
+[
+"Vietnam",
+"Vietnam"
+],
+[
+"China",
+"China"
+]
+],
+"a": 0,
+"xe": "Kimchi is usually made from napa cabbage.",
+"xm": "Kimchi biasanya dibuat daripada kubis cina."
+},
+{
+"k": "wf-004",
+"t": "MC",
+"d": "N",
+"en": "Pho is a noodle soup from which country?",
+"ms": "Pho ialah sup mi dari negara mana?",
+"o": [
+[
+"Vietnam",
+"Vietnam"
+],
+[
+"Thailand",
+"Thailand"
+],
+[
+"Cambodia",
+"Kemboja"
+],
+[
+"Laos",
+"Laos"
+]
+],
+"a": 0,
+"xe": "Pho is Vietnamese.",
+"xm": "Pho berasal dari Vietnam."
+},
+{
+"k": "wf-005",
+"t": "MC",
+"d": "N",
+"en": "Tom yum soup comes from which country?",
+"ms": "Sup tom yam berasal dari negara mana?",
+"o": [
+[
+"Thailand",
+"Thailand"
+],
+[
+"Indonesia",
+"Indonesia"
+],
+[
+"Philippines",
+"Filipina"
+],
+[
+"Myanmar",
+"Myanmar"
+]
+],
+"a": 0,
+"xe": "Tom yum is a hot and sour Thai soup.",
+"xm": "Tom yam ialah sup pedas masam Thailand."
+},
+{
+"k": "wf-006",
+"t": "MC",
+"d": "N",
+"en": "Paella is a famous rice dish from which country?",
+"ms": "Paella ialah hidangan nasi terkenal dari negara mana?",
+"o": [
+[
+"Spain",
+"Sepanyol"
+],
+[
+"Italy",
+"Itali"
+],
+[
+"Portugal",
+"Portugal"
+],
+[
+"Mexico",
+"Mexico"
+]
+],
+"a": 0,
+"xe": "Paella comes from Valencia, Spain.",
+"xm": "Paella berasal dari Valencia, Sepanyol."
+},
+{
+"k": "wf-007",
+"t": "MC",
+"d": "N",
+"en": "Tacos are a traditional food from which country?",
+"ms": "Taco ialah makanan tradisional dari negara mana?",
+"o": [
+[
+"Mexico",
+"Mexico"
+],
+[
+"Spain",
+"Sepanyol"
+],
+[
+"Brazil",
+"Brazil"
+],
+[
+"Peru",
+"Peru"
+]
+],
+"a": 0,
+"xe": "Tacos are Mexican.",
+"xm": "Taco berasal dari Mexico."
+},
+{
+"k": "wf-008",
+"t": "MC",
+"d": "N",
+"en": "Croissants are most associated with which country?",
+"ms": "Croissant paling dikaitkan dengan negara mana?",
+"o": [
+[
+"France",
+"Perancis"
+],
+[
+"Germany",
+"Jerman"
+],
+[
+"Belgium",
+"Belgium"
+],
+[
+"Switzerland",
+"Switzerland"
+]
+],
+"a": 0,
+"xe": "Croissants are a French pastry (inspired by the Austrian kipferl).",
+"xm": "Croissant ialah pastri Perancis (diilhamkan oleh kipferl Austria)."
+},
+{
+"k": "wf-009",
+"t": "MC",
+"d": "N",
+"en": "What is the main ingredient of guacamole?",
+"ms": "Apakah bahan utama guacamole?",
+"o": [
+[
+"Avocado",
+"Avokado"
+],
+[
+"Tomato",
+"Tomato"
+],
+[
+"Pea",
+"Kacang pis"
+],
+[
+"Cucumber",
+"Timun"
+]
+],
+"a": 0,
+"xe": "Guacamole is mashed avocado.",
+"xm": "Guacamole ialah avokado yang dilenyek."
+},
+{
+"k": "wf-010",
+"t": "MC",
+"d": "N",
+"en": "What is the main ingredient of hummus?",
+"ms": "Apakah bahan utama hummus?",
+"o": [
+[
+"Chickpeas",
+"Kacang kuda"
+],
+[
+"Lentils",
+"Kacang dal"
+],
+[
+"Potatoes",
+"Kentang"
+],
+[
+"Eggplant",
+"Terung"
+]
+],
+"a": 0,
+"xe": "Hummus is made from chickpeas and tahini.",
+"xm": "Hummus dibuat daripada kacang kuda dan tahini."
+},
+{
+"k": "wf-011",
+"t": "MC",
+"d": "N",
+"en": "Tofu is made from which bean?",
+"ms": "Tauhu dibuat daripada kacang apa?",
+"o": [
+[
+"Soybean",
+"Kacang soya"
+],
+[
+"Kidney bean",
+"Kacang merah"
+],
+[
+"Mung bean",
+"Kacang hijau"
+],
+[
+"Black bean",
+"Kacang hitam"
+]
+],
+"a": 0,
+"xe": "Tofu is curdled soy milk.",
+"xm": "Tauhu ialah susu soya yang dibekukan."
+},
+{
+"k": "wf-012",
+"t": "MC",
+"d": "N",
+"en": "Which spice is the most expensive by weight?",
+"ms": "Rempah manakah paling mahal mengikut berat?",
+"o": [
+[
+"Saffron",
+"Kunyit Sepanyol (safron)"
+],
+[
+"Cinnamon",
+"Kayu manis"
+],
+[
+"Black pepper",
+"Lada hitam"
+],
+[
+"Turmeric",
+"Kunyit"
+]
+],
+"a": 0,
+"xe": "Saffron is hand-picked from crocus flowers.",
+"xm": "Safron dipetik dengan tangan daripada bunga krokus."
+},
+{
+"k": "wf-013",
+"t": "MC",
+"d": "N",
+"en": "Which nut is used to make marzipan?",
+"ms": "Kacang manakah digunakan untuk membuat marzipan?",
+"o": [
+[
+"Almond",
+"Badam"
+],
+[
+"Peanut",
+"Kacang tanah"
+],
+[
+"Cashew",
+"Gajus"
+],
+[
+"Walnut",
+"Walnut"
+]
+],
+"a": 0,
+"xe": "Marzipan is almond paste and sugar.",
+"xm": "Marzipan ialah pes badam dan gula."
+},
+{
+"k": "wf-014",
+"t": "MC",
+"d": "N",
+"en": "Which grain is used to make traditional Japanese sake?",
+"ms": "Bijirin manakah digunakan untuk membuat sake tradisional Jepun?",
+"o": [
+[
+"Rice",
+"Beras"
+],
+[
+"Wheat",
+"Gandum"
+],
+[
+"Barley",
+"Barli"
+],
+[
+"Corn",
+"Jagung"
+]
+],
+"a": 0,
+"xe": "Sake is brewed from rice.",
+"xm": "Sake dibuat daripada beras."
+},
+{
+"k": "wf-015",
+"t": "MC",
+"d": "N",
+"en": "Which fruit is known as the 'king of fruits' in Southeast Asia?",
+"ms": "Buah manakah dikenali sebagai 'raja buah' di Asia Tenggara?",
+"o": [
+[
+"Durian",
+"Durian"
+],
+[
+"Mango",
+"Mangga"
+],
+[
+"Mangosteen",
+"Manggis"
+],
+[
+"Jackfruit",
+"Nangka"
+]
+],
+"a": 0,
+"xe": "Durian; mangosteen is often called the 'queen of fruits'.",
+"xm": "Durian; manggis sering digelar 'ratu buah'."
+},
+{
+"k": "wf-016",
+"t": "MC",
+"d": "N",
+"en": "Which country is famous for dim sum?",
+"ms": "Negara manakah terkenal dengan dim sum?",
+"o": [
+[
+"China",
+"China"
+],
+[
+"Japan",
+"Jepun"
+],
+[
+"India",
+"India"
+],
+[
+"Turkey",
+"Turkiye"
+]
+],
+"a": 0,
+"xe": "Dim sum is especially associated with Cantonese cuisine.",
+"xm": "Dim sum terutamanya dikaitkan dengan masakan Kantonis."
+},
+{
+"k": "wf-017",
+"t": "MC",
+"d": "N",
+"en": "Which country is the origin of the dish 'biryani' most commonly associated with?",
+"ms": "Hidangan 'biryani' paling biasa dikaitkan dengan rantau mana?",
+"o": [
+[
+"South Asia (India/Pakistan)",
+"Asia Selatan (India/Pakistan)"
+],
+[
+"East Africa",
+"Afrika Timur"
+],
+[
+"Southern Europe",
+"Eropah Selatan"
+],
+[
+"Central America",
+"Amerika Tengah"
+]
+],
+"a": 0,
+"xe": "Biryani developed on the Indian subcontinent, influenced by Persian cooking.",
+"xm": "Biryani berkembang di benua kecil India, dipengaruhi masakan Parsi."
+},
+{
+"k": "wf-018",
+"t": "MC",
+"d": "N",
+"en": "What is the Italian dish of thin, flat pasta layered with sauce and cheese and baked?",
+"ms": "Apakah hidangan Itali pasta nipis berlapis dengan sos dan keju lalu dibakar?",
+"o": [
+[
+"Lasagne",
+"Lasagna"
+],
+[
+"Risotto",
+"Risotto"
+],
+[
+"Gnocchi",
+"Gnocchi"
+],
+[
+"Ravioli",
+"Ravioli"
+]
+],
+"a": 0,
+"xe": "Lasagne.",
+"xm": "Lasagna."
+},
+{
+"k": "wf-019",
+"t": "MC",
+"d": "N",
+"en": "Which cheese is traditionally used on a Margherita pizza?",
+"ms": "Keju manakah biasanya digunakan pada piza Margherita?",
+"o": [
+[
+"Mozzarella",
+"Mozzarella"
+],
+[
+"Cheddar",
+"Cheddar"
+],
+[
+"Parmesan",
+"Parmesan"
+],
+[
+"Feta",
+"Feta"
+]
+],
+"a": 0,
+"xe": "Mozzarella, tomato and basil.",
+"xm": "Mozzarella, tomato dan selasih."
+},
+{
+"k": "wf-020",
+"t": "MC",
+"d": "N",
+"en": "Feta cheese is traditionally from which country?",
+"ms": "Keju feta berasal dari negara mana?",
+"o": [
+[
+"Greece",
+"Greece"
+],
+[
+"Italy",
+"Itali"
+],
+[
+"France",
+"Perancis"
+],
+[
+"Netherlands",
+"Belanda"
+]
+],
+"a": 0,
+"xe": "Feta is a Greek brined cheese.",
+"xm": "Feta ialah keju jeruk Greece."
+},
+{
+"k": "wf-021",
+"t": "MC",
+"d": "N",
+"en": "Which plant's beans are used to make chocolate?",
+"ms": "Biji tumbuhan manakah digunakan untuk membuat coklat?",
+"o": [
+[
+"Cacao",
+"Koko"
+],
+[
+"Coffee",
+"Kopi"
+],
+[
+"Vanilla",
+"Vanila"
+],
+[
+"Carob",
+"Karob"
+]
+],
+"a": 0,
+"xe": "Chocolate comes from cacao beans.",
+"xm": "Coklat dibuat daripada biji koko."
+},
+{
+"k": "wf-022",
+"t": "MC",
+"d": "N",
+"en": "Which spice gives curry its yellow colour?",
+"ms": "Rempah manakah memberikan warna kuning kepada kari?",
+"o": [
+[
+"Turmeric",
+"Kunyit"
+],
+[
+"Cumin",
+"Jintan putih"
+],
+[
+"Paprika",
+"Paprika"
+],
+[
+"Cardamom",
+"Buah pelaga"
+]
+],
+"a": 0,
+"xe": "Turmeric contains curcumin, a yellow pigment.",
+"xm": "Kunyit mengandungi kurkumin, pigmen kuning."
+},
+{
+"k": "wf-023",
+"t": "MC",
+"d": "H",
+"en": "Which country produces the most coffee in the world?",
+"ms": "Negara manakah pengeluar kopi terbesar di dunia?",
+"o": [
+[
+"Brazil",
+"Brazil"
+],
+[
+"Colombia",
+"Colombia"
+],
+[
+"Vietnam",
+"Vietnam"
+],
+[
+"Ethiopia",
+"Ethiopia"
+]
+],
+"a": 0,
+"xe": "Brazil has led world coffee production for over 150 years.",
+"xm": "Brazil mendahului pengeluaran kopi dunia selama lebih 150 tahun."
+},
+{
+"k": "wf-024",
+"t": "MC",
+"d": "H",
+"en": "Ramen noodles are traditionally made from which flour?",
+"ms": "Mi ramen biasanya dibuat daripada tepung apa?",
+"o": [
+[
+"Wheat",
+"Gandum"
+],
+[
+"Rice",
+"Beras"
+],
+[
+"Buckwheat",
+"Soba (gandum kuda)"
+],
+[
+"Corn",
+"Jagung"
+]
+],
+"a": 0,
+"xe": "Ramen uses wheat noodles; soba uses buckwheat.",
+"xm": "Ramen menggunakan mi gandum; soba menggunakan gandum kuda."
+},
+{
+"k": "wf-025",
+"t": "MC",
+"d": "N",
+"en": "Baklava, a sweet pastry with nuts and syrup, is popular in which region?",
+"ms": "Baklava, pastri manis dengan kacang dan sirap, popular di rantau mana?",
+"o": [
+[
+"Turkey and the Middle East",
+"Turkiye dan Timur Tengah"
+],
+[
+"Scandinavia",
+"Scandinavia"
+],
+[
+"South America",
+"Amerika Selatan"
+],
+[
+"East Asia",
+"Asia Timur"
+]
+],
+"a": 0,
+"xe": "Baklava is associated with Ottoman cuisine.",
+"xm": "Baklava dikaitkan dengan masakan Uthmaniyah."
+},
+{
+"k": "wf-026",
+"t": "MC",
+"d": "N",
+"en": "Which fruit is dried to make raisins?",
+"ms": "Buah manakah dikeringkan untuk membuat kismis?",
+"o": [
+[
+"Grapes",
+"Anggur"
+],
+[
+"Plums",
+"Plum"
+],
+[
+"Figs",
+"Tin"
+],
+[
+"Cherries",
+"Ceri"
+]
+],
+"a": 0,
+"xe": "Raisins are dried grapes; prunes are dried plums.",
+"xm": "Kismis ialah anggur kering; prun ialah plum kering."
+},
+{
+"k": "wf-027",
+"t": "MC",
+"d": "N",
+"en": "Which vegetable is the main ingredient in a traditional Middle Eastern 'baba ghanoush'?",
+"ms": "Sayur manakah bahan utama 'baba ghanoush' Timur Tengah?",
+"o": [
+[
+"Eggplant",
+"Terung"
+],
+[
+"Zucchini",
+"Zukini"
+],
+[
+"Carrot",
+"Lobak merah"
+],
+[
+"Pumpkin",
+"Labu"
+]
+],
+"a": 0,
+"xe": "Roasted eggplant (aubergine).",
+"xm": "Terung bakar."
+},
+{
+"k": "wf-028",
+"t": "MC",
+"d": "N",
+"en": "'Adobo' is considered a national dish of which country?",
+"ms": "'Adobo' dianggap hidangan kebangsaan negara mana?",
+"o": [
+[
+"Philippines",
+"Filipina"
+],
+[
+"Thailand",
+"Thailand"
+],
+[
+"Spain",
+"Sepanyol"
+],
+[
+"Cuba",
+"Cuba"
+]
+],
+"a": 0,
+"xe": "Filipino adobo is meat stewed in vinegar, soy sauce and garlic.",
+"xm": "Adobo Filipina ialah daging direneh dengan cuka, kicap dan bawang putih."
+},
+{
+"k": "wf-029",
+"t": "TF",
+"d": "E",
+"en": "French fries were invented in France for certain.",
+"ms": "Kentang goreng (french fries) pasti dicipta di Perancis.",
+"a": false,
+"xe": "Their origin is disputed; Belgium also claims them.",
+"xm": "Asal-usulnya dipertikaikan; Belgium juga mendakwanya."
+},
+{
+"k": "wf-030",
+"t": "TF",
+"d": "N",
+"en": "Tomatoes are botanically a fruit.",
+"ms": "Dari segi botani, tomato ialah buah.",
+"a": true,
+"xe": "They develop from a flower and contain seeds.",
+"xm": "Ia berkembang daripada bunga dan mengandungi biji."
+},
+{
+"k": "wf-031",
+"t": "TF",
+"d": "N",
+"en": "Peanuts are true nuts.",
+"ms": "Kacang tanah ialah kekacang sebenar (nut).",
+"a": false,
+"xe": "Peanuts are legumes.",
+"xm": "Kacang tanah ialah legum."
+},
+{
+"k": "wf-032",
+"t": "TF",
+"d": "N",
+"en": "Honey can last for a very long time without spoiling.",
+"ms": "Madu boleh tahan sangat lama tanpa rosak.",
+"a": true,
+"xe": "Its low water content and acidity stop bacteria.",
+"xm": "Kandungan air yang rendah dan keasidannya menghalang bakteria."
+},
+{
+"k": "wf-033",
+"t": "TF",
+"d": "N",
+"en": "Wasabi served outside Japan is often horseradish coloured green.",
+"ms": "Wasabi yang dihidangkan di luar Jepun selalunya lobak pedas (horseradish) yang diwarnakan hijau.",
+"a": true,
+"xe": "Real wasabi is expensive, so substitutes are common.",
+"xm": "Wasabi sebenar mahal, jadi pengganti adalah biasa."
+},
+{
+"k": "wf-034",
+"t": "TF",
+"d": "H",
+"en": "Bananas grow on trees.",
+"ms": "Pisang tumbuh di pokok kayu.",
+"a": false,
+"xe": "The banana plant is a giant herb; its 'trunk' is made of leaf stalks.",
+"xm": "Pokok pisang ialah herba gergasi; 'batangnya' terdiri daripada pelepah daun."
+},
+{
+"k": "wf-035",
+"t": "TF",
+"d": "N",
+"en": "Cashew nuts grow at the bottom of a fruit called the cashew apple.",
+"ms": "Gajus tumbuh di bahagian bawah buah yang dipanggil jambu monyet (buah gajus).",
+"a": true,
+"xe": "Each cashew apple has one nut hanging beneath it.",
+"xm": "Setiap buah gajus mempunyai satu biji tergantung di bawahnya."
+},
+{
+"k": "wf-036",
+"t": "TX",
+"d": "E",
+"en": "What Italian food is made of dough topped with tomato sauce and cheese, then baked?",
+"ms": "Makanan Itali apakah diperbuat daripada doh dengan sos tomato dan keju di atasnya, lalu dibakar?",
+"a": "Pizza",
+"am": [
+"Piza",
+"Pizza"
+],
+"xe": "Pizza.",
+"xm": "Piza."
+},
+{
+"k": "wf-037",
+"t": "TX",
+"d": "N",
+"en": "What Japanese dish consists of thin slices of raw fish served without rice?",
+"ms": "Hidangan Jepun apakah terdiri daripada hirisan nipis ikan mentah tanpa nasi?",
+"a": "Sashimi",
+"am": [
+"Sashimi"
+],
+"xe": "Sashimi; sushi includes vinegared rice.",
+"xm": "Sashimi; sushi mengandungi nasi bercuka."
+},
+{
+"k": "wf-038",
+"t": "TX",
+"d": "N",
+"en": "What drink is made by brewing roasted beans and comes in types like espresso and latte?",
+"ms": "Minuman apakah dibuat dengan membancuh biji yang dipanggang dan ada jenis seperti espresso dan latte?",
+"a": "Coffee",
+"am": [
+"Kopi"
+],
+"xe": "Coffee.",
+"xm": "Kopi."
+},
+{
+"k": "wf-039",
+"t": "NUM",
+"d": "N",
+"en": "How many slices are there when a round pizza is cut into quarters and then each quarter is halved?",
+"ms": "Berapakah hirisan apabila piza bulat dipotong empat dan kemudian setiap suku dibahagi dua?",
+"a": 8,
+"xe": "4 × 2 = 8.",
+"xm": "4 × 2 = 8."
+},
+{
+"k": "wf-040",
+"t": "NUM",
+"d": "H",
+"en": "How many teaspoons make one tablespoon in standard cooking measures?",
+"ms": "Berapakah sudu teh bersamaan satu sudu besar dalam sukatan masakan piawai?",
+"a": 3,
+"xe": "1 tablespoon = 3 teaspoons (about 15 ml).",
+"xm": "1 sudu besar = 3 sudu teh (kira-kira 15 ml)."
+}
+]
+}
