@@ -1,0 +1,990 @@
+{
+"category": "logic-riddles",
+"status": "A",
+"questions": [
+{
+"k": "lr-001",
+"t": "MC",
+"d": "E",
+"en": "What comes next: 2, 4, 6, 8, …?",
+"ms": "Apakah seterusnya: 2, 4, 6, 8, …?",
+"o": [
+[
+"10",
+"10"
+],
+[
+"12",
+"12"
+],
+[
+"9",
+"9"
+],
+[
+"16",
+"16"
+]
+],
+"a": 0,
+"xe": "Add 2 each time.",
+"xm": "Tambah 2 setiap kali."
+},
+{
+"k": "lr-002",
+"t": "MC",
+"d": "N",
+"en": "What comes next: 1, 1, 2, 3, 5, 8, …?",
+"ms": "Apakah seterusnya: 1, 1, 2, 3, 5, 8, …?",
+"o": [
+[
+"13",
+"13"
+],
+[
+"11",
+"11"
+],
+[
+"12",
+"12"
+],
+[
+"16",
+"16"
+]
+],
+"a": 0,
+"xe": "Fibonacci: each number is the sum of the two before it.",
+"xm": "Fibonacci: setiap nombor ialah hasil tambah dua nombor sebelumnya."
+},
+{
+"k": "lr-003",
+"t": "MC",
+"d": "N",
+"en": "What comes next: 1, 4, 9, 16, 25, …?",
+"ms": "Apakah seterusnya: 1, 4, 9, 16, 25, …?",
+"o": [
+[
+"36",
+"36"
+],
+[
+"30",
+"30"
+],
+[
+"35",
+"35"
+],
+[
+"49",
+"49"
+]
+],
+"a": 0,
+"xe": "Square numbers: 6² = 36.",
+"xm": "Nombor kuasa dua: 6² = 36."
+},
+{
+"k": "lr-004",
+"t": "MC",
+"d": "N",
+"en": "What comes next: 3, 6, 12, 24, …?",
+"ms": "Apakah seterusnya: 3, 6, 12, 24, …?",
+"o": [
+[
+"48",
+"48"
+],
+[
+"36",
+"36"
+],
+[
+"30",
+"30"
+],
+[
+"42",
+"42"
+]
+],
+"a": 0,
+"xe": "Double each time.",
+"xm": "Gandakan setiap kali."
+},
+{
+"k": "lr-005",
+"t": "MC",
+"d": "N",
+"en": "What comes next: J, F, M, A, M, J, …?",
+"ms": "Apakah seterusnya (bulan dalam bahasa Inggeris): J, F, M, A, M, J, …?",
+"o": [
+[
+"J",
+"J"
+],
+[
+"A",
+"A"
+],
+[
+"S",
+"S"
+],
+[
+"O",
+"O"
+]
+],
+"a": 0,
+"xe": "Initials of the months: January … June, then July.",
+"xm": "Huruf awal nama bulan dalam bahasa Inggeris: January … June, kemudian July."
+},
+{
+"k": "lr-006",
+"t": "MC",
+"d": "N",
+"en": "What comes next: O, T, T, F, F, S, S, …?",
+"ms": "Apakah seterusnya (nombor dalam bahasa Inggeris): O, T, T, F, F, S, S, …?",
+"o": [
+[
+"E",
+"E"
+],
+[
+"N",
+"N"
+],
+[
+"T",
+"T"
+],
+[
+"S",
+"S"
+]
+],
+"a": 0,
+"xe": "One, Two, Three, Four, Five, Six, Seven, Eight.",
+"xm": "One, Two, Three, Four, Five, Six, Seven, Eight."
+},
+{
+"k": "lr-007",
+"t": "MC",
+"d": "E",
+"en": "What has keys but can't open locks?",
+"ms": "Apakah yang mempunyai kunci (kekunci) tetapi tidak boleh membuka mangga?",
+"o": [
+[
+"A piano",
+"Piano"
+],
+[
+"A door",
+"Pintu"
+],
+[
+"A car",
+"Kereta"
+],
+[
+"A map",
+"Peta"
+]
+],
+"a": 0,
+"xe": "A piano has keys (a keyboard also works).",
+"xm": "Piano mempunyai kekunci (papan kekunci juga boleh)."
+},
+{
+"k": "lr-008",
+"t": "MC",
+"d": "E",
+"en": "What gets wetter the more it dries?",
+"ms": "Apakah yang semakin basah semakin ia mengeringkan?",
+"o": [
+[
+"A towel",
+"Tuala"
+],
+[
+"A sponge cake",
+"Kek span"
+],
+[
+"The sun",
+"Matahari"
+],
+[
+"A rock",
+"Batu"
+]
+],
+"a": 0,
+"xe": "A towel gets wet as it dries you.",
+"xm": "Tuala menjadi basah apabila mengeringkan anda."
+},
+{
+"k": "lr-009",
+"t": "MC",
+"d": "N",
+"en": "What has a neck but no head?",
+"ms": "Apakah yang mempunyai leher tetapi tiada kepala?",
+"o": [
+[
+"A bottle",
+"Botol"
+],
+[
+"A snake",
+"Ular"
+],
+[
+"A shirt collar",
+"Kolar baju"
+],
+[
+"A giraffe",
+"Zirafah"
+]
+],
+"a": 0,
+"xe": "A bottle has a neck.",
+"xm": "Botol mempunyai leher."
+},
+{
+"k": "lr-010",
+"t": "MC",
+"d": "N",
+"en": "What can you catch but not throw?",
+"ms": "Apakah yang boleh ditangkap tetapi tidak boleh dibaling?",
+"o": [
+[
+"A cold",
+"Selsema"
+],
+[
+"A ball",
+"Bola"
+],
+[
+"A fish",
+"Ikan"
+],
+[
+"A bus",
+"Bas"
+]
+],
+"a": 0,
+"xe": "You can catch a cold.",
+"xm": "Anda boleh 'menangkap' selsema (dijangkiti)."
+},
+{
+"k": "lr-011",
+"t": "MC",
+"d": "N",
+"en": "The more you take, the more you leave behind. What are they?",
+"ms": "Semakin banyak anda ambil, semakin banyak anda tinggalkan. Apakah itu?",
+"o": [
+[
+"Footsteps",
+"Jejak kaki"
+],
+[
+"Photos",
+"Gambar"
+],
+[
+"Coins",
+"Syiling"
+],
+[
+"Books",
+"Buku"
+]
+],
+"a": 0,
+"xe": "Taking steps leaves footprints.",
+"xm": "Melangkah meninggalkan jejak kaki."
+},
+{
+"k": "lr-012",
+"t": "MC",
+"d": "N",
+"en": "What has hands but cannot clap?",
+"ms": "Apakah yang mempunyai tangan (jarum) tetapi tidak boleh bertepuk?",
+"o": [
+[
+"A clock",
+"Jam"
+],
+[
+"A glove",
+"Sarung tangan"
+],
+[
+"A robot",
+"Robot"
+],
+[
+"A statue",
+"Patung"
+]
+],
+"a": 0,
+"xe": "A clock has hands.",
+"xm": "Jam mempunyai jarum (hands)."
+},
+{
+"k": "lr-013",
+"t": "MC",
+"d": "N",
+"en": "If you have it, you want to share it. If you share it, you no longer have it. What is it?",
+"ms": "Jika anda memilikinya, anda mahu berkongsi. Jika anda berkongsi, anda tidak lagi memilikinya. Apakah itu?",
+"o": [
+[
+"A secret",
+"Rahsia"
+],
+[
+"Money",
+"Wang"
+],
+[
+"Food",
+"Makanan"
+],
+[
+"Happiness",
+"Kegembiraan"
+]
+],
+"a": 0,
+"xe": "Once shared, it's no longer a secret.",
+"xm": "Sebaik dikongsi, ia bukan lagi rahsia."
+},
+{
+"k": "lr-014",
+"t": "MC",
+"d": "N",
+"en": "Ali is taller than Ben. Ben is taller than Chong. Who is shortest?",
+"ms": "Ali lebih tinggi daripada Ben. Ben lebih tinggi daripada Chong. Siapakah paling rendah?",
+"o": [
+[
+"Chong",
+"Chong"
+],
+[
+"Ben",
+"Ben"
+],
+[
+"Ali",
+"Ali"
+],
+[
+"Cannot tell",
+"Tidak dapat ditentukan"
+]
+],
+"a": 0,
+"xe": "Ali > Ben > Chong.",
+"xm": "Ali > Ben > Chong."
+},
+{
+"k": "lr-015",
+"t": "MC",
+"d": "N",
+"en": "If all bloops are razzies and all razzies are lazzies, are all bloops lazzies?",
+"ms": "Jika semua bloop ialah razzi dan semua razzi ialah lazzi, adakah semua bloop ialah lazzi?",
+"o": [
+[
+"Yes",
+"Ya"
+],
+[
+"No",
+"Tidak"
+],
+[
+"Only some",
+"Hanya sebahagian"
+],
+[
+"Cannot tell",
+"Tidak dapat ditentukan"
+]
+],
+"a": 0,
+"xe": "The relationship carries through: bloops ⊂ razzies ⊂ lazzies.",
+"xm": "Hubungan itu berterusan: bloop ⊂ razzi ⊂ lazzi."
+},
+{
+"k": "lr-016",
+"t": "MC",
+"d": "H",
+"en": "A bat and a ball cost RM1.10 in total. The bat costs RM1.00 more than the ball. How much is the ball?",
+"ms": "Sebatang pemukul dan sebiji bola berharga RM1.10 semuanya. Pemukul RM1.00 lebih mahal daripada bola. Berapakah harga bola?",
+"o": [
+[
+"5 sen",
+"5 sen"
+],
+[
+"10 sen",
+"10 sen"
+],
+[
+"15 sen",
+"15 sen"
+],
+[
+"1 sen",
+"1 sen"
+]
+],
+"a": 0,
+"xe": "Ball = 5 sen, bat = RM1.05; total RM1.10.",
+"xm": "Bola = 5 sen, pemukul = RM1.05; jumlah RM1.10."
+},
+{
+"k": "lr-017",
+"t": "MC",
+"d": "H",
+"en": "If 5 machines take 5 minutes to make 5 widgets, how long do 100 machines take to make 100 widgets?",
+"ms": "Jika 5 mesin mengambil 5 minit untuk membuat 5 alat, berapa lamakah 100 mesin untuk membuat 100 alat?",
+"o": [
+[
+"5 minutes",
+"5 minit"
+],
+[
+"100 minutes",
+"100 minit"
+],
+[
+"20 minutes",
+"20 minit"
+],
+[
+"1 minute",
+"1 minit"
+]
+],
+"a": 0,
+"xe": "Each machine makes one widget in 5 minutes.",
+"xm": "Setiap mesin membuat satu alat dalam 5 minit."
+},
+{
+"k": "lr-018",
+"t": "MC",
+"d": "H",
+"en": "A patch of lily pads doubles in size every day and covers the lake on day 48. On which day did it cover half the lake?",
+"ms": "Sekumpulan daun teratai berganda saiz setiap hari dan menutupi tasik pada hari ke-48. Pada hari ke berapakah ia menutupi separuh tasik?",
+"o": [
+[
+"Day 47",
+"Hari ke-47"
+],
+[
+"Day 24",
+"Hari ke-24"
+],
+[
+"Day 46",
+"Hari ke-46"
+],
+[
+"Day 12",
+"Hari ke-12"
+]
+],
+"a": 0,
+"xe": "It doubles daily, so half was one day earlier.",
+"xm": "Ia berganda setiap hari, jadi separuh adalah sehari sebelumnya."
+},
+{
+"k": "lr-019",
+"t": "MC",
+"d": "N",
+"en": "Which word does not belong: apple, banana, carrot, mango?",
+"ms": "Perkataan manakah tidak sepadan: epal, pisang, lobak merah, mangga?",
+"o": [
+[
+"Carrot",
+"Lobak merah"
+],
+[
+"Apple",
+"Epal"
+],
+[
+"Banana",
+"Pisang"
+],
+[
+"Mango",
+"Mangga"
+]
+],
+"a": 0,
+"xe": "A carrot is a vegetable; the rest are fruits.",
+"xm": "Lobak merah ialah sayur; yang lain buah-buahan."
+},
+{
+"k": "lr-020",
+"t": "MC",
+"d": "N",
+"en": "Which number does not belong: 2, 3, 5, 9, 11?",
+"ms": "Nombor manakah tidak sepadan: 2, 3, 5, 9, 11?",
+"o": [
+[
+"9",
+"9"
+],
+[
+"2",
+"2"
+],
+[
+"5",
+"5"
+],
+[
+"11",
+"11"
+]
+],
+"a": 0,
+"xe": "9 is not a prime number.",
+"xm": "9 bukan nombor perdana."
+},
+{
+"k": "lr-021",
+"t": "MC",
+"d": "N",
+"en": "If today is Wednesday, what day will it be in 10 days?",
+"ms": "Jika hari ini Rabu, apakah hari 10 hari lagi?",
+"o": [
+[
+"Saturday",
+"Sabtu"
+],
+[
+"Friday",
+"Jumaat"
+],
+[
+"Sunday",
+"Ahad"
+],
+[
+"Thursday",
+"Khamis"
+]
+],
+"a": 0,
+"xe": "10 days = 1 week + 3 days; Wednesday + 3 = Saturday.",
+"xm": "10 hari = 1 minggu + 3 hari; Rabu + 3 = Sabtu."
+},
+{
+"k": "lr-022",
+"t": "MC",
+"d": "N",
+"en": "A farmer has 17 sheep. All but 9 run away. How many are left?",
+"ms": "Seorang petani mempunyai 17 ekor biri-biri. Semua kecuali 9 lari. Berapa ekor yang tinggal?",
+"o": [
+[
+"9",
+"9"
+],
+[
+"8",
+"8"
+],
+[
+"17",
+"17"
+],
+[
+"0",
+"0"
+]
+],
+"a": 0,
+"xe": "'All but 9' means 9 remain.",
+"xm": "'Semua kecuali 9' bermakna 9 tinggal."
+},
+{
+"k": "lr-023",
+"t": "MC",
+"d": "N",
+"en": "How many months have 28 days?",
+"ms": "Berapa bulankah yang mempunyai 28 hari?",
+"o": [
+[
+"All 12",
+"Kesemua 12"
+],
+[
+"1",
+"1"
+],
+[
+"2",
+"2"
+],
+[
+"6",
+"6"
+]
+],
+"a": 0,
+"xe": "Every month has at least 28 days.",
+"xm": "Setiap bulan mempunyai sekurang-kurangnya 28 hari."
+},
+{
+"k": "lr-024",
+"t": "MC",
+"d": "H",
+"en": "You are in a race and overtake the person in second place. What position are you in now?",
+"ms": "Anda dalam perlumbaan dan memotong orang di tempat kedua. Di tempat ke berapakah anda sekarang?",
+"o": [
+[
+"Second",
+"Kedua"
+],
+[
+"First",
+"Pertama"
+],
+[
+"Third",
+"Ketiga"
+],
+[
+"Last",
+"Terakhir"
+]
+],
+"a": 0,
+"xe": "You take their place: second.",
+"xm": "Anda mengambil tempatnya: kedua."
+},
+{
+"k": "lr-025",
+"t": "MC",
+"d": "N",
+"en": "What is always in front of you but can't be seen?",
+"ms": "Apakah yang sentiasa di hadapan anda tetapi tidak dapat dilihat?",
+"o": [
+[
+"The future",
+"Masa depan"
+],
+[
+"Your nose",
+"Hidung anda"
+],
+[
+"Air",
+"Udara"
+],
+[
+"Your shadow",
+"Bayang-bayang anda"
+]
+],
+"a": 0,
+"xe": "The future is always ahead.",
+"xm": "Masa depan sentiasa di hadapan."
+},
+{
+"k": "lr-026",
+"t": "MC",
+"d": "H",
+"en": "Which is heavier: a kilogram of feathers or a kilogram of iron?",
+"ms": "Manakah lebih berat: sekilogram bulu pelepah atau sekilogram besi?",
+"o": [
+[
+"They weigh the same",
+"Sama berat"
+],
+[
+"Iron",
+"Besi"
+],
+[
+"Feathers",
+"Bulu pelepah"
+],
+[
+"Depends on gravity",
+"Bergantung pada graviti"
+]
+],
+"a": 0,
+"xe": "Both are one kilogram.",
+"xm": "Kedua-duanya satu kilogram."
+},
+{
+"k": "lr-027",
+"t": "MC",
+"d": "N",
+"en": "Mary's mother has four children: April, May, June and …?",
+"ms": "Ibu Mary mempunyai empat anak: April, May, June dan …?",
+"o": [
+[
+"Mary",
+"Mary"
+],
+[
+"July",
+"July"
+],
+[
+"March",
+"March"
+],
+[
+"August",
+"August"
+]
+],
+"a": 0,
+"xe": "The question says it's Mary's mother.",
+"xm": "Soalan menyatakan itu ibu Mary."
+},
+{
+"k": "lr-028",
+"t": "MC",
+"d": "N",
+"en": "Which shape has the most sides?",
+"ms": "Bentuk manakah mempunyai sisi paling banyak?",
+"o": [
+[
+"Octagon",
+"Oktagon"
+],
+[
+"Hexagon",
+"Heksagon"
+],
+[
+"Pentagon",
+"Pentagon"
+],
+[
+"Square",
+"Segi empat sama"
+]
+],
+"a": 0,
+"xe": "Octagon 8, hexagon 6, pentagon 5, square 4.",
+"xm": "Oktagon 8, heksagon 6, pentagon 5, segi empat sama 4."
+},
+{
+"k": "lr-029",
+"t": "TF",
+"d": "E",
+"en": "If you rearrange the letters 'LISTEN', you can spell 'SILENT'.",
+"ms": "Jika anda menyusun semula huruf 'LISTEN', anda boleh mengeja 'SILENT'.",
+"a": true,
+"xe": "They are anagrams.",
+"xm": "Kedua-duanya anagram."
+},
+{
+"k": "lr-030",
+"t": "TF",
+"d": "N",
+"en": "If some cats are black and Tom is a cat, Tom must be black.",
+"ms": "Jika sesetengah kucing berwarna hitam dan Tom ialah kucing, Tom mesti hitam.",
+"a": false,
+"xe": "'Some' does not mean all.",
+"xm": "'Sesetengah' tidak bermakna semua."
+},
+{
+"k": "lr-031",
+"t": "TF",
+"d": "N",
+"en": "A dozen dozens is 144.",
+"ms": "Sedozen dozen ialah 144.",
+"a": true,
+"xe": "12 × 12 = 144 (a gross).",
+"xm": "12 × 12 = 144 (satu gros)."
+},
+{
+"k": "lr-032",
+"t": "TF",
+"d": "N",
+"en": "'Racecar' reads the same backwards.",
+"ms": "'Racecar' dibaca sama dari belakang.",
+"a": true,
+"xe": "It's a palindrome.",
+"xm": "Ia palindrom."
+},
+{
+"k": "lr-033",
+"t": "TF",
+"d": "H",
+"en": "If it takes 3 minutes to boil one egg, it takes 9 minutes to boil three eggs together in the same pot.",
+"ms": "Jika merebus sebiji telur mengambil masa 3 minit, merebus tiga biji telur bersama dalam periuk yang sama mengambil masa 9 minit.",
+"a": false,
+"xe": "They boil at the same time: still about 3 minutes.",
+"xm": "Ia direbus serentak: masih kira-kira 3 minit."
+},
+{
+"k": "lr-034",
+"t": "TF",
+"d": "N",
+"en": "Take half of 2, then add 2. The result is 3.",
+"ms": "Ambil separuh daripada 2, kemudian tambah 2. Hasilnya ialah 3.",
+"a": true,
+"xe": "Half of 2 is 1; 1 + 2 = 3.",
+"xm": "Separuh daripada 2 ialah 1; 1 + 2 = 3."
+},
+{
+"k": "lr-035",
+"t": "TF",
+"d": "H",
+"en": "A clock showing 3:15 has its hour and minute hands exactly on top of each other.",
+"ms": "Jam yang menunjukkan 3:15 mempunyai jarum jam dan jarum minit bertindih tepat.",
+"a": false,
+"xe": "At 3:15 the hour hand has moved a quarter of the way towards 4.",
+"xm": "Pada 3:15 jarum jam telah bergerak suku jalan ke arah 4."
+},
+{
+"k": "lr-036",
+"t": "TX",
+"d": "E",
+"en": "What has to be broken before you can use it?",
+"ms": "Apakah yang perlu dipecahkan sebelum boleh digunakan?",
+"a": "Egg",
+"ae": [
+"An egg",
+"Eggs"
+],
+"am": [
+"Telur"
+],
+"xe": "An egg.",
+"xm": "Telur."
+},
+{
+"k": "lr-037",
+"t": "TX",
+"d": "N",
+"en": "What month has 28 days in a normal year and 29 in a leap year?",
+"ms": "Bulan apakah mempunyai 28 hari dalam tahun biasa dan 29 dalam tahun lompat?",
+"a": "February",
+"ae": [
+"Feb"
+],
+"am": [
+"Februari",
+"Feb"
+],
+"xe": "February.",
+"xm": "Februari."
+},
+{
+"k": "lr-038",
+"t": "TX",
+"d": "N",
+"en": "I'm tall when I'm young and short when I'm old. What am I?",
+"ms": "Saya tinggi ketika muda dan pendek ketika tua. Apakah saya?",
+"a": "Candle",
+"ae": [
+"A candle"
+],
+"am": [
+"Lilin"
+],
+"xe": "A candle burns down.",
+"xm": "Lilin semakin pendek apabila terbakar."
+},
+{
+"k": "lr-039",
+"t": "NUM",
+"d": "E",
+"en": "What comes next: 5, 10, 15, 20, …?",
+"ms": "Apakah seterusnya: 5, 10, 15, 20, …?",
+"a": 25,
+"xe": "Add 5.",
+"xm": "Tambah 5."
+},
+{
+"k": "lr-040",
+"t": "NUM",
+"d": "N",
+"en": "What comes next: 2, 6, 18, 54, …?",
+"ms": "Apakah seterusnya: 2, 6, 18, 54, …?",
+"a": 162,
+"xe": "Multiply by 3.",
+"xm": "Darab dengan 3."
+},
+{
+"k": "lr-041",
+"t": "NUM",
+"d": "N",
+"en": "What comes next: 1, 3, 6, 10, 15, …?",
+"ms": "Apakah seterusnya: 1, 3, 6, 10, 15, …?",
+"a": 21,
+"xe": "Triangular numbers: add 2, 3, 4, 5, then 6.",
+"xm": "Nombor segi tiga: tambah 2, 3, 4, 5, kemudian 6."
+},
+{
+"k": "lr-042",
+"t": "NUM",
+"d": "N",
+"en": "What comes next: 100, 90, 81, 73, 66, …?",
+"ms": "Apakah seterusnya: 100, 90, 81, 73, 66, …?",
+"a": 60,
+"xe": "Subtract 10, 9, 8, 7, then 6.",
+"xm": "Tolak 10, 9, 8, 7, kemudian 6."
+},
+{
+"k": "lr-043",
+"t": "NUM",
+"d": "H",
+"en": "How many times does the digit 1 appear when writing the numbers from 1 to 20?",
+"ms": "Berapa kalikah digit 1 muncul apabila menulis nombor dari 1 hingga 20?",
+"a": 12,
+"xe": "1, 10, 11 (two), 12–19 (eight): 1 + 1 + 2 + 8 = 12.",
+"xm": "1, 10, 11 (dua), 12–19 (lapan): 1 + 1 + 2 + 8 = 12."
+},
+{
+"k": "lr-044",
+"t": "NUM",
+"d": "H",
+"en": "How many handshakes happen if 6 people each shake hands once with every other person?",
+"ms": "Berapakah jabat tangan berlaku jika 6 orang masing-masing berjabat tangan sekali dengan setiap orang lain?",
+"a": 15,
+"xe": "6 × 5 ÷ 2 = 15.",
+"xm": "6 × 5 ÷ 2 = 15."
+},
+{
+"k": "lr-045",
+"t": "NUM",
+"d": "H",
+"en": "A snail climbs 3 m up a 10 m wall each day and slides back 2 m each night. On which day does it reach the top?",
+"ms": "Seekor siput memanjat 3 m dinding setinggi 10 m setiap hari dan tergelincir 2 m setiap malam. Pada hari ke berapakah ia sampai ke puncak?",
+"a": 8,
+"xe": "After 7 days it's at 7 m; on day 8 it climbs 3 m to reach 10 m.",
+"xm": "Selepas 7 hari ia di 7 m; pada hari ke-8 ia memanjat 3 m untuk sampai 10 m."
+},
+{
+"k": "lr-046",
+"t": "NUM",
+"d": "N",
+"en": "How many legs do 3 chickens and 2 cows have altogether?",
+"ms": "Berapakah jumlah kaki 3 ekor ayam dan 2 ekor lembu?",
+"a": 14,
+"xe": "3 × 2 + 2 × 4 = 14.",
+"xm": "3 × 2 + 2 × 4 = 14."
+}
+]
+}
