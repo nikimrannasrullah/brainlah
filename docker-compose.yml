@@ -1,0 +1,27 @@
+services:
+  brainlah:
+    build: .
+    image: brainlah:latest
+    container_name: brainlah
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      # Inside the container the app always listens on 3000; PORT in .env picks the port on your server.
+      PORT: 3000
+      DATABASE_URL: file:/app/data/brainlah.db
+    ports:
+      - '${PORT:-3000}:3000'
+    volumes:
+      # Database lives on the server in ./data, so it survives restarts, rebuilds and updates.
+      - ./data:/app/data
+    healthcheck:
+      test: ['CMD', 'node', '-e', "fetch('http://127.0.0.1:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+    logging:
+      driver: json-file
+      options:
+        max-size: '10m'
+        max-file: '3'
