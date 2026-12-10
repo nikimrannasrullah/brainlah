@@ -2,7 +2,6 @@
 // duplicate questions, translation completeness and a summary per category.
 // Usage: npm run questions:check
 import { canonicalizeQuestion, questionInputSchema, validateQuestion } from '../questions/validation';
-import { normalizeText } from '../questions/normalize';
 import { loadSeedFiles } from './seed';
 import { seedToInput } from './seedFormat';
 
@@ -22,7 +21,7 @@ for (const f of files) {
       problems++;
     }
     keys.set(q.k, f.category);
-    const norm = normalizeText(q.en);
+    const norm = q.en.toLowerCase().replace(/\s+/g, ' ').trim();
     if (texts.has(norm)) {
       console.log(`DUPLICATE QUESTION ${q.k} = ${texts.get(norm)}: ${q.en}`);
       problems++;
