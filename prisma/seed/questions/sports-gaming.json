@@ -924,6 +924,3959 @@
 "a": 16,
 "xe": "8 pawns and 8 other pieces.",
 "xm": "8 bidak dan 8 buah lain."
+},
+{
+"k": "sg-043",
+"t": "MC",
+"d": "E",
+"en": "In which sport do you hit a small ball into holes using clubs?",
+"ms": "Dalam sukan manakah anda memukul bola kecil ke dalam lubang menggunakan kayu?",
+"o": [
+[
+"Golf",
+"Golf"
+],
+[
+"Hockey",
+"Hoki"
+],
+[
+"Tennis",
+"Tenis"
+],
+[
+"Cricket",
+"Kriket"
+]
+],
+"a": 0,
+"xe": "Golf.",
+"xm": "Golf."
+},
+{
+"k": "sg-044",
+"t": "MC",
+"d": "E",
+"en": "Which sport is played with a bat and wickets, popular in India?",
+"ms": "Sukan manakah dimainkan dengan pemukul dan wiket, popular di India?",
+"o": [
+[
+"Hockey",
+"Hoki"
+],
+[
+"Golf",
+"Golf"
+],
+[
+"Cricket",
+"Kriket"
+],
+[
+"Baseball",
+"Besbol"
+]
+],
+"a": 2,
+"xe": "Cricket.",
+"xm": "Kriket."
+},
+{
+"k": "sg-045",
+"t": "MC",
+"d": "E",
+"en": "In which sport do players try to throw a ball through a hoop?",
+"ms": "Dalam sukan manakah pemain cuba membaling bola melalui gelung?",
+"o": [
+[
+"Rugby",
+"Ragbi"
+],
+[
+"Handball",
+"Bola baling"
+],
+[
+"Basketball",
+"Bola keranjang"
+],
+[
+"Volleyball",
+"Bola tampar"
+]
+],
+"a": 2,
+"xe": "Basketball.",
+"xm": "Bola keranjang."
+},
+{
+"k": "sg-046",
+"t": "MC",
+"d": "E",
+"en": "Which sport takes place in a ring with gloves?",
+"ms": "Sukan manakah berlangsung dalam gelanggang dengan sarung tangan?",
+"o": [
+[
+"Swimming",
+"Renang"
+],
+[
+"Golf",
+"Golf"
+],
+[
+"Cycling",
+"Berbasikal"
+],
+[
+"Boxing",
+"Tinju"
+]
+],
+"a": 3,
+"xe": "Boxing.",
+"xm": "Tinju."
+},
+{
+"k": "sg-047",
+"t": "MC",
+"d": "E",
+"en": "Which sport is played on ice with sticks and a puck?",
+"ms": "Sukan manakah dimainkan atas ais dengan kayu dan puck?",
+"o": [
+[
+"Skiing",
+"Ski"
+],
+[
+"Ice hockey",
+"Hoki ais"
+],
+[
+"Curling",
+"Curling"
+],
+[
+"Figure skating",
+"Luncur indah"
+]
+],
+"a": 1,
+"xe": "Ice hockey.",
+"xm": "Hoki ais."
+},
+{
+"k": "sg-048",
+"t": "MC",
+"d": "E",
+"en": "Which sport involves riding waves on a board?",
+"ms": "Sukan manakah melibatkan menunggang ombak di atas papan?",
+"o": [
+[
+"Surfing",
+"Luncur ombak"
+],
+[
+"Skiing",
+"Ski"
+],
+[
+"Rowing",
+"Mendayung"
+],
+[
+"Sailing",
+"Belayar"
+]
+],
+"a": 0,
+"xe": "Surfing.",
+"xm": "Luncur ombak."
+},
+{
+"k": "sg-049",
+"t": "MC",
+"d": "E",
+"en": "What colour medal is given for second place?",
+"ms": "Pingat warna apakah diberi untuk tempat kedua?",
+"o": [
+[
+"Silver",
+"Perak"
+],
+[
+"Gold",
+"Emas"
+],
+[
+"Bronze",
+"Gangsa"
+],
+[
+"Blue",
+"Biru"
+]
+],
+"a": 0,
+"xe": "Silver.",
+"xm": "Perak."
+},
+{
+"k": "sg-050",
+"t": "MC",
+"d": "E",
+"en": "What colour medal is given for third place?",
+"ms": "Pingat warna apakah diberi untuk tempat ketiga?",
+"o": [
+[
+"Gold",
+"Emas"
+],
+[
+"White",
+"Putih"
+],
+[
+"Bronze",
+"Gangsa"
+],
+[
+"Silver",
+"Perak"
+]
+],
+"a": 2,
+"xe": "Bronze.",
+"xm": "Gangsa."
+},
+{
+"k": "sg-051",
+"t": "MC",
+"d": "E",
+"en": "Which famous footballer is from Argentina and won the 2022 World Cup?",
+"ms": "Pemain bola sepak terkenal manakah dari Argentina dan memenangi Piala Dunia 2022?",
+"o": [
+[
+"Neymar",
+"Neymar"
+],
+[
+"Kylian Mbappé",
+"Kylian Mbappé"
+],
+[
+"Lionel Messi",
+"Lionel Messi"
+],
+[
+"Cristiano Ronaldo",
+"Cristiano Ronaldo"
+]
+],
+"a": 2,
+"xe": "Lionel Messi.",
+"xm": "Lionel Messi."
+},
+{
+"k": "sg-052",
+"t": "MC",
+"d": "E",
+"en": "Which famous footballer is from Portugal and known as 'CR7'?",
+"ms": "Pemain bola sepak terkenal manakah dari Portugal dan dikenali sebagai 'CR7'?",
+"o": [
+[
+"Luka Modrić",
+"Luka Modrić"
+],
+[
+"Mohamed Salah",
+"Mohamed Salah"
+],
+[
+"Cristiano Ronaldo",
+"Cristiano Ronaldo"
+],
+[
+"Lionel Messi",
+"Lionel Messi"
+]
+],
+"a": 2,
+"xe": "Cristiano Ronaldo.",
+"xm": "Cristiano Ronaldo."
+},
+{
+"k": "sg-053",
+"t": "MC",
+"d": "E",
+"en": "Which game console is made by Sony?",
+"ms": "Konsol permainan manakah dibuat oleh Sony?",
+"o": [
+[
+"Xbox",
+"Xbox"
+],
+[
+"Switch",
+"Switch"
+],
+[
+"Game Boy",
+"Game Boy"
+],
+[
+"PlayStation",
+"PlayStation"
+]
+],
+"a": 3,
+"xe": "PlayStation.",
+"xm": "PlayStation."
+},
+{
+"k": "sg-054",
+"t": "MC",
+"d": "E",
+"en": "Which game console is made by Microsoft?",
+"ms": "Konsol permainan manakah dibuat oleh Microsoft?",
+"o": [
+[
+"Wii",
+"Wii"
+],
+[
+"Xbox",
+"Xbox"
+],
+[
+"PlayStation",
+"PlayStation"
+],
+[
+"Switch",
+"Switch"
+]
+],
+"a": 1,
+"xe": "Xbox.",
+"xm": "Xbox."
+},
+{
+"k": "sg-055",
+"t": "MC",
+"d": "E",
+"en": "Which company makes the Switch console?",
+"ms": "Syarikat manakah membuat konsol Switch?",
+"o": [
+[
+"Sony",
+"Sony"
+],
+[
+"Microsoft",
+"Microsoft"
+],
+[
+"Sega",
+"Sega"
+],
+[
+"Nintendo",
+"Nintendo"
+]
+],
+"a": 3,
+"xe": "Nintendo.",
+"xm": "Nintendo."
+},
+{
+"k": "sg-056",
+"t": "MC",
+"d": "E",
+"en": "What colour is Sonic the Hedgehog?",
+"ms": "Apakah warna Sonic the Hedgehog?",
+"o": [
+[
+"Yellow",
+"Kuning"
+],
+[
+"Blue",
+"Biru"
+],
+[
+"Red",
+"Merah"
+],
+[
+"Green",
+"Hijau"
+]
+],
+"a": 1,
+"xe": "Sonic is blue.",
+"xm": "Sonic berwarna biru."
+},
+{
+"k": "sg-057",
+"t": "MC",
+"d": "E",
+"en": "In 'Angry Birds', what do the birds attack?",
+"ms": "Dalam 'Angry Birds', apakah yang diserang burung?",
+"o": [
+[
+"Cats",
+"Kucing"
+],
+[
+"Snakes",
+"Ular"
+],
+[
+"Robots",
+"Robot"
+],
+[
+"Pigs",
+"Babi"
+]
+],
+"a": 3,
+"xe": "Green pigs.",
+"xm": "Babi hijau."
+},
+{
+"k": "sg-058",
+"t": "MC",
+"d": "E",
+"en": "What is the goal of a race?",
+"ms": "Apakah matlamat perlumbaan?",
+"o": [
+[
+"Finish last",
+"Tamat terakhir"
+],
+[
+"Score goals",
+"Menjaring gol"
+],
+[
+"Catch a ball",
+"Menangkap bola"
+],
+[
+"Finish first",
+"Tamat dahulu"
+]
+],
+"a": 3,
+"xe": "Be the fastest.",
+"xm": "Menjadi paling laju."
+},
+{
+"k": "sg-059",
+"t": "MC",
+"d": "E",
+"en": "Which piece in chess looks like a castle?",
+"ms": "Buah catur manakah kelihatan seperti istana?",
+"o": [
+[
+"Pawn",
+"Bidak"
+],
+[
+"Rook",
+"Tir"
+],
+[
+"Knight",
+"Kuda"
+],
+[
+"Bishop",
+"Gajah"
+]
+],
+"a": 1,
+"xe": "The rook.",
+"xm": "Tir."
+},
+{
+"k": "sg-060",
+"t": "MC",
+"d": "E",
+"en": "What game uses a board with ladders and snakes?",
+"ms": "Permainan manakah menggunakan papan dengan tangga dan ular?",
+"o": [
+[
+"Monopoly",
+"Monopoly"
+],
+[
+"Scrabble",
+"Scrabble"
+],
+[
+"Snakes and Ladders",
+"Ular dan Tangga"
+],
+[
+"Chess",
+"Catur"
+]
+],
+"a": 2,
+"xe": "Snakes and Ladders.",
+"xm": "Ular dan Tangga."
+},
+{
+"k": "sg-061",
+"t": "MC",
+"d": "E",
+"en": "Which board game involves buying properties and collecting rent?",
+"ms": "Permainan papan manakah melibatkan membeli hartanah dan mengutip sewa?",
+"o": [
+[
+"Monopoly",
+"Monopoly"
+],
+[
+"Chess",
+"Catur"
+],
+[
+"Ludo",
+"Ludo"
+],
+[
+"Scrabble",
+"Scrabble"
+]
+],
+"a": 0,
+"xe": "Monopoly.",
+"xm": "Monopoly."
+},
+{
+"k": "sg-062",
+"t": "MC",
+"d": "E",
+"en": "Which board game is about making words with letter tiles?",
+"ms": "Permainan papan manakah tentang membentuk perkataan dengan jubin huruf?",
+"o": [
+[
+"Chess",
+"Catur"
+],
+[
+"Ludo",
+"Ludo"
+],
+[
+"Checkers",
+"Dam"
+],
+[
+"Scrabble",
+"Scrabble"
+]
+],
+"a": 3,
+"xe": "Scrabble.",
+"xm": "Scrabble."
+},
+{
+"k": "sg-063",
+"t": "MC",
+"d": "E",
+"en": "In which sport do you score a 'goal' with your feet?",
+"ms": "Dalam sukan manakah anda menjaring 'gol' dengan kaki?",
+"o": [
+[
+"Basketball",
+"Bola keranjang"
+],
+[
+"Tennis",
+"Tenis"
+],
+[
+"Golf",
+"Golf"
+],
+[
+"Football",
+"Bola sepak"
+]
+],
+"a": 3,
+"xe": "Football.",
+"xm": "Bola sepak."
+},
+{
+"k": "sg-064",
+"t": "MC",
+"d": "E",
+"en": "How many sides does a standard dice have?",
+"ms": "Berapakah sisi dadu standard?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"8",
+"8"
+],
+[
+"12",
+"12"
+],
+[
+"6",
+"6"
+]
+],
+"a": 3,
+"xe": "Six faces.",
+"xm": "Enam muka."
+},
+{
+"k": "sg-065",
+"t": "MC",
+"d": "E",
+"en": "In which sport do athletes swim, cycle and run in one race?",
+"ms": "Dalam sukan manakah atlet berenang, berbasikal dan berlari dalam satu perlumbaan?",
+"o": [
+[
+"Decathlon",
+"Dekatlon"
+],
+[
+"Marathon",
+"Marathon"
+],
+[
+"Triathlon",
+"Triatlon"
+],
+[
+"Pentathlon",
+"Pentatlon"
+]
+],
+"a": 2,
+"xe": "Triathlon.",
+"xm": "Triatlon."
+},
+{
+"k": "sg-066",
+"t": "MC",
+"d": "E",
+"en": "Which popular battle royale game features building and a shrinking storm?",
+"ms": "Permainan battle royale popular manakah menampilkan binaan dan ribut yang mengecil?",
+"o": [
+[
+"Tetris",
+"Tetris"
+],
+[
+"FIFA",
+"FIFA"
+],
+[
+"Fortnite",
+"Fortnite"
+],
+[
+"Minecraft",
+"Minecraft"
+]
+],
+"a": 2,
+"xe": "Fortnite.",
+"xm": "Fortnite."
+},
+{
+"k": "sg-067",
+"t": "MC",
+"d": "E",
+"en": "Which game features plants defending a house from zombies?",
+"ms": "Permainan manakah menampilkan tumbuhan mempertahankan rumah daripada zombi?",
+"o": [
+[
+"Candy Crush",
+"Candy Crush"
+],
+[
+"Plants vs. Zombies",
+"Plants vs. Zombies"
+],
+[
+"Minecraft",
+"Minecraft"
+],
+[
+"Angry Birds",
+"Angry Birds"
+]
+],
+"a": 1,
+"xe": "Plants vs. Zombies.",
+"xm": "Plants vs. Zombies."
+},
+{
+"k": "sg-068",
+"t": "MC",
+"d": "E",
+"en": "Which mobile game is about matching coloured sweets?",
+"ms": "Permainan mudah alih manakah tentang memadankan gula-gula berwarna?",
+"o": [
+[
+"Pokémon GO",
+"Pokémon GO"
+],
+[
+"Subway Surfers",
+"Subway Surfers"
+],
+[
+"Candy Crush Saga",
+"Candy Crush Saga"
+],
+[
+"Clash of Clans",
+"Clash of Clans"
+]
+],
+"a": 2,
+"xe": "Candy Crush Saga.",
+"xm": "Candy Crush Saga."
+},
+{
+"k": "sg-069",
+"t": "MC",
+"d": "E",
+"en": "Which mobile game lets you catch Pokémon in the real world using your phone's camera and GPS?",
+"ms": "Permainan mudah alih manakah membolehkan anda menangkap Pokémon di dunia sebenar?",
+"o": [
+[
+"Pokémon Red",
+"Pokémon Red"
+],
+[
+"Clash Royale",
+"Clash Royale"
+],
+[
+"Among Us",
+"Among Us"
+],
+[
+"Pokémon GO",
+"Pokémon GO"
+]
+],
+"a": 3,
+"xe": "Pokémon GO (2016).",
+"xm": "Pokémon GO (2016)."
+},
+{
+"k": "sg-070",
+"t": "MC",
+"d": "E",
+"en": "Which game has crewmates and impostors on a spaceship?",
+"ms": "Permainan manakah mempunyai krew dan penyamar di kapal angkasa?",
+"o": [
+[
+"Among Us",
+"Among Us"
+],
+[
+"Fortnite",
+"Fortnite"
+],
+[
+"Roblox",
+"Roblox"
+],
+[
+"Minecraft",
+"Minecraft"
+]
+],
+"a": 0,
+"xe": "Among Us.",
+"xm": "Among Us."
+},
+{
+"k": "sg-071",
+"t": "TF",
+"d": "E",
+"en": "A football match has two halves.",
+"ms": "Perlawanan bola sepak mempunyai dua separuh masa.",
+"a": true,
+"xe": "45 minutes each.",
+"xm": "45 minit setiap satu."
+},
+{
+"k": "sg-072",
+"t": "TF",
+"d": "E",
+"en": "Tennis is played with a racket.",
+"ms": "Tenis dimainkan dengan raket.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "sg-073",
+"t": "TF",
+"d": "E",
+"en": "Golfers try to use as many strokes as possible.",
+"ms": "Pemain golf cuba menggunakan seberapa banyak pukulan.",
+"a": false,
+"xe": "The fewest strokes wins.",
+"xm": "Pukulan paling sedikit menang."
+},
+{
+"k": "sg-074",
+"t": "TF",
+"d": "E",
+"en": "Swimming is an Olympic sport.",
+"ms": "Renang ialah sukan Olimpik.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "sg-075",
+"t": "TF",
+"d": "E",
+"en": "Pac-Man is a ghost.",
+"ms": "Pac-Man ialah hantu.",
+"a": false,
+"xe": "Pac-Man eats dots and avoids ghosts.",
+"xm": "Pac-Man makan titik dan mengelak hantu."
+},
+{
+"k": "sg-076",
+"t": "TF",
+"d": "E",
+"en": "Minecraft worlds are made of blocks.",
+"ms": "Dunia Minecraft diperbuat daripada blok.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "sg-077",
+"t": "TF",
+"d": "E",
+"en": "A gold medal is for first place.",
+"ms": "Pingat emas untuk tempat pertama.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "sg-078",
+"t": "TF",
+"d": "E",
+"en": "In basketball, you can carry the ball while running without bouncing it.",
+"ms": "Dalam bola keranjang, anda boleh membawa bola sambil berlari tanpa melantunnya.",
+"a": false,
+"xe": "That's travelling, a violation.",
+"xm": "Itu 'travelling', satu kesalahan."
+},
+{
+"k": "sg-079",
+"t": "TX",
+"d": "E",
+"en": "Which sport is played at the FIFA World Cup?",
+"ms": "Sukan apakah dimainkan di Piala Dunia FIFA?",
+"a": "Football",
+"ae": [
+"Soccer"
+],
+"am": [
+"Bola sepak"
+],
+"xe": "Football.",
+"xm": "Bola sepak."
+},
+{
+"k": "sg-080",
+"t": "TX",
+"d": "E",
+"en": "Which company created Mario?",
+"ms": "Syarikat manakah mencipta Mario?",
+"a": "Nintendo",
+"am": [
+"Nintendo"
+],
+"xe": "Nintendo.",
+"xm": "Nintendo."
+},
+{
+"k": "sg-081",
+"t": "NUM",
+"d": "E",
+"en": "How many holes are played in a standard round of golf?",
+"ms": "Berapakah lubang dimainkan dalam satu pusingan golf standard?",
+"a": 18,
+"xe": "18 holes.",
+"xm": "18 lubang."
+},
+{
+"k": "sg-082",
+"t": "NUM",
+"d": "E",
+"en": "How many players are on a tennis singles court, in total?",
+"ms": "Berapakah jumlah pemain di gelanggang tenis perseorangan?",
+"a": 2,
+"xe": "One each side.",
+"xm": "Seorang setiap pihak."
+},
+{
+"k": "sg-083",
+"t": "MC",
+"d": "N",
+"en": "Which country hosted the 2022 FIFA World Cup?",
+"ms": "Negara manakah menjadi tuan rumah Piala Dunia FIFA 2022?",
+"o": [
+[
+"Japan",
+"Jepun"
+],
+[
+"Qatar",
+"Qatar"
+],
+[
+"Russia",
+"Rusia"
+],
+[
+"Brazil",
+"Brazil"
+]
+],
+"a": 1,
+"xe": "Qatar.",
+"xm": "Qatar."
+},
+{
+"k": "sg-084",
+"t": "MC",
+"d": "N",
+"en": "Which city hosted the 2024 Summer Olympics?",
+"ms": "Bandar manakah menjadi tuan rumah Sukan Olimpik Musim Panas 2024?",
+"o": [
+[
+"London",
+"London"
+],
+[
+"Paris",
+"Paris"
+],
+[
+"Tokyo",
+"Tokyo"
+],
+[
+"Los Angeles",
+"Los Angeles"
+]
+],
+"a": 1,
+"xe": "Paris.",
+"xm": "Paris."
+},
+{
+"k": "sg-085",
+"t": "MC",
+"d": "N",
+"en": "Which city will host the 2028 Summer Olympics?",
+"ms": "Bandar manakah akan menjadi tuan rumah Sukan Olimpik Musim Panas 2028?",
+"o": [
+[
+"Brisbane",
+"Brisbane"
+],
+[
+"Paris",
+"Paris"
+],
+[
+"Rome",
+"Rome"
+],
+[
+"Los Angeles",
+"Los Angeles"
+]
+],
+"a": 3,
+"xe": "LA 2028.",
+"xm": "LA 2028."
+},
+{
+"k": "sg-086",
+"t": "MC",
+"d": "N",
+"en": "Which swimmer has won the most Olympic gold medals?",
+"ms": "Perenang manakah memenangi pingat emas Olimpik terbanyak?",
+"o": [
+[
+"Mark Spitz",
+"Mark Spitz"
+],
+[
+"Ian Thorpe",
+"Ian Thorpe"
+],
+[
+"Ryan Lochte",
+"Ryan Lochte"
+],
+[
+"Michael Phelps",
+"Michael Phelps"
+]
+],
+"a": 3,
+"xe": "23 golds.",
+"xm": "23 emas."
+},
+{
+"k": "sg-087",
+"t": "MC",
+"d": "N",
+"en": "Which tennis player has won the most men's Grand Slam singles titles?",
+"ms": "Pemain tenis manakah memenangi gelaran perseorangan Grand Slam lelaki terbanyak?",
+"o": [
+[
+"Novak Djokovic",
+"Novak Djokovic"
+],
+[
+"Rafael Nadal",
+"Rafael Nadal"
+],
+[
+"Roger Federer",
+"Roger Federer"
+],
+[
+"Pete Sampras",
+"Pete Sampras"
+]
+],
+"a": 0,
+"xe": "24 titles.",
+"xm": "24 gelaran.",
+"s": "R"
+},
+{
+"k": "sg-088",
+"t": "MC",
+"d": "N",
+"en": "Which tennis Grand Slam is played on clay?",
+"ms": "Grand Slam tenis manakah dimainkan atas tanah liat?",
+"o": [
+[
+"Australian Open",
+"Terbuka Australia"
+],
+[
+"French Open",
+"Terbuka Perancis"
+],
+[
+"Wimbledon",
+"Wimbledon"
+],
+[
+"US Open",
+"Terbuka AS"
+]
+],
+"a": 1,
+"xe": "Roland-Garros.",
+"xm": "Roland-Garros."
+},
+{
+"k": "sg-089",
+"t": "MC",
+"d": "N",
+"en": "Which basketball player is nicknamed 'King James'?",
+"ms": "Pemain bola keranjang manakah digelar 'King James'?",
+"o": [
+[
+"Michael Jordan",
+"Michael Jordan"
+],
+[
+"Kobe Bryant",
+"Kobe Bryant"
+],
+[
+"Stephen Curry",
+"Stephen Curry"
+],
+[
+"LeBron James",
+"LeBron James"
+]
+],
+"a": 3,
+"xe": "LeBron James.",
+"xm": "LeBron James."
+},
+{
+"k": "sg-090",
+"t": "MC",
+"d": "N",
+"en": "Which video game franchise features Master Chief?",
+"ms": "Francais permainan video manakah menampilkan Master Chief?",
+"o": [
+[
+"Gears of War",
+"Gears of War"
+],
+[
+"Destiny",
+"Destiny"
+],
+[
+"Halo",
+"Halo"
+],
+[
+"Call of Duty",
+"Call of Duty"
+]
+],
+"a": 2,
+"xe": "Halo.",
+"xm": "Halo."
+},
+{
+"k": "sg-091",
+"t": "MC",
+"d": "N",
+"en": "Which Nintendo character is a pink puffball who inhales enemies?",
+"ms": "Watak Nintendo manakah bola gebu merah jambu yang menyedut musuh?",
+"o": [
+[
+"Kirby",
+"Kirby"
+],
+[
+"Jigglypuff",
+"Jigglypuff"
+],
+[
+"Yoshi",
+"Yoshi"
+],
+[
+"Toad",
+"Toad"
+]
+],
+"a": 0,
+"xe": "Kirby.",
+"xm": "Kirby."
+},
+{
+"k": "sg-092",
+"t": "MC",
+"d": "N",
+"en": "What kind of creature is Yoshi?",
+"ms": "Apakah jenis makhluk Yoshi?",
+"o": [
+[
+"Frog",
+"Katak"
+],
+[
+"Dinosaur",
+"Dinosaur"
+],
+[
+"Turtle",
+"Kura-kura"
+],
+[
+"Dragon",
+"Naga"
+]
+],
+"a": 1,
+"xe": "A green dinosaur.",
+"xm": "Dinosaur hijau."
+},
+{
+"k": "sg-093",
+"t": "MC",
+"d": "N",
+"en": "Who is Mario's main enemy, a spiky turtle king?",
+"ms": "Siapakah musuh utama Mario, raja kura-kura berduri?",
+"o": [
+[
+"Bowser",
+"Bowser"
+],
+[
+"Wario",
+"Wario"
+],
+[
+"Donkey Kong",
+"Donkey Kong"
+],
+[
+"Ganon",
+"Ganon"
+]
+],
+"a": 0,
+"xe": "Bowser.",
+"xm": "Bowser."
+},
+{
+"k": "sg-094",
+"t": "MC",
+"d": "N",
+"en": "Which game company created 'Grand Theft Auto'?",
+"ms": "Syarikat permainan manakah mencipta 'Grand Theft Auto'?",
+"o": [
+[
+"Rockstar Games",
+"Rockstar Games"
+],
+[
+"EA",
+"EA"
+],
+[
+"Ubisoft",
+"Ubisoft"
+],
+[
+"Activision",
+"Activision"
+]
+],
+"a": 0,
+"xe": "Rockstar Games.",
+"xm": "Rockstar Games."
+},
+{
+"k": "sg-095",
+"t": "MC",
+"d": "N",
+"en": "Which online game platform lets users create games, with currency called Robux?",
+"ms": "Platform permainan dalam talian manakah membolehkan pengguna mencipta permainan, dengan mata wang Robux?",
+"o": [
+[
+"Fortnite",
+"Fortnite"
+],
+[
+"Roblox",
+"Roblox"
+],
+[
+"Minecraft",
+"Minecraft"
+],
+[
+"Steam",
+"Steam"
+]
+],
+"a": 1,
+"xe": "Roblox.",
+"xm": "Roblox."
+},
+{
+"k": "sg-096",
+"t": "MC",
+"d": "N",
+"en": "Which video game series includes 'Breath of the Wild'?",
+"ms": "Siri permainan video manakah termasuk 'Breath of the Wild'?",
+"o": [
+[
+"Final Fantasy",
+"Final Fantasy"
+],
+[
+"Pokémon",
+"Pokémon"
+],
+[
+"Metroid",
+"Metroid"
+],
+[
+"The Legend of Zelda",
+"The Legend of Zelda"
+]
+],
+"a": 3,
+"xe": "Zelda.",
+"xm": "Zelda."
+},
+{
+"k": "sg-097",
+"t": "MC",
+"d": "N",
+"en": "In darts, what is the highest score with three darts?",
+"ms": "Dalam dart, berapakah markah tertinggi dengan tiga anak panah?",
+"o": [
+[
+"100",
+"100"
+],
+[
+"300",
+"300"
+],
+[
+"180",
+"180"
+],
+[
+"150",
+"150"
+]
+],
+"a": 2,
+"xe": "Three triple 20s.",
+"xm": "Tiga 20 ganda tiga."
+},
+{
+"k": "sg-098",
+"t": "TF",
+"d": "N",
+"en": "A perfect game in ten-pin bowling scores 300.",
+"ms": "Permainan sempurna dalam boling sepuluh pin mencatat 300.",
+"a": true,
+"xe": "Twelve strikes in a row.",
+"xm": "Dua belas strike berturut-turut."
+},
+{
+"k": "sg-099",
+"t": "TF",
+"d": "N",
+"en": "Pokémon originated in Japan.",
+"ms": "Pokémon berasal dari Jepun.",
+"a": true,
+"xe": "In 1996.",
+"xm": "Pada 1996."
+},
+{
+"k": "sg-100",
+"t": "TX",
+"d": "N",
+"en": "Which Grand Slam tennis tournament is played in London?",
+"ms": "Kejohanan tenis Grand Slam manakah dimainkan di London?",
+"a": "Wimbledon",
+"am": [
+"Wimbledon"
+],
+"xe": "Wimbledon.",
+"xm": "Wimbledon."
+},
+{
+"k": "sg-101",
+"t": "NUM",
+"d": "N",
+"en": "How many Grand Slam tournaments are there in tennis each year?",
+"ms": "Berapakah kejohanan Grand Slam tenis setiap tahun?",
+"a": 4,
+"xe": "Australian, French, Wimbledon, US.",
+"xm": "Australia, Perancis, Wimbledon, AS."
+},
+{
+"k": "sg-102",
+"t": "MC",
+"d": "H",
+"en": "Which country has won the most Olympic medals overall?",
+"ms": "Negara manakah memenangi pingat Olimpik terbanyak secara keseluruhan?",
+"o": [
+[
+"Russia",
+"Rusia"
+],
+[
+"Great Britain",
+"Great Britain"
+],
+[
+"United States",
+"Amerika Syarikat"
+],
+[
+"China",
+"China"
+]
+],
+"a": 2,
+"xe": "The USA leads by far.",
+"xm": "AS mendahului jauh."
+},
+{
+"k": "sg-103",
+"t": "MC",
+"d": "H",
+"en": "Which country won the 2018 FIFA World Cup?",
+"ms": "Negara manakah memenangi Piala Dunia FIFA 2018?",
+"o": [
+[
+"Croatia",
+"Croatia"
+],
+[
+"Germany",
+"Jerman"
+],
+[
+"Brazil",
+"Brazil"
+],
+[
+"France",
+"Perancis"
+]
+],
+"a": 3,
+"xe": "France beat Croatia 4–2.",
+"xm": "Perancis menewaskan Croatia 4–2."
+},
+{
+"k": "sg-104",
+"t": "MC",
+"d": "H",
+"en": "Which country won the 2010 FIFA World Cup?",
+"ms": "Negara manakah memenangi Piala Dunia FIFA 2010?",
+"o": [
+[
+"Germany",
+"Jerman"
+],
+[
+"Italy",
+"Itali"
+],
+[
+"Spain",
+"Sepanyol"
+],
+[
+"Netherlands",
+"Belanda"
+]
+],
+"a": 2,
+"xe": "Spain beat the Netherlands.",
+"xm": "Sepanyol menewaskan Belanda."
+},
+{
+"k": "sg-105",
+"t": "MC",
+"d": "H",
+"en": "Which country hosted the 2010 FIFA World Cup, the first in Africa?",
+"ms": "Negara manakah menjadi tuan rumah Piala Dunia FIFA 2010, yang pertama di Afrika?",
+"o": [
+[
+"Morocco",
+"Maghribi"
+],
+[
+"South Africa",
+"Afrika Selatan"
+],
+[
+"Egypt",
+"Mesir"
+],
+[
+"Nigeria",
+"Nigeria"
+]
+],
+"a": 1,
+"xe": "South Africa.",
+"xm": "Afrika Selatan."
+},
+{
+"k": "sg-106",
+"t": "MC",
+"d": "H",
+"en": "Which three countries will co-host the 2026 FIFA World Cup?",
+"ms": "Tiga negara manakah akan menjadi tuan rumah bersama Piala Dunia FIFA 2026?",
+"o": [
+[
+"Japan, Korea, China",
+"Jepun, Korea, China"
+],
+[
+"USA, Canada, Mexico",
+"AS, Kanada, Mexico"
+],
+[
+"USA, Brazil, Argentina",
+"AS, Brazil, Argentina"
+],
+[
+"Spain, Portugal, Morocco",
+"Sepanyol, Portugal, Maghribi"
+]
+],
+"a": 1,
+"xe": "The first with 48 teams.",
+"xm": "Pertama dengan 48 pasukan."
+},
+{
+"k": "sg-107",
+"t": "MC",
+"d": "H",
+"en": "Which English football club is nicknamed 'The Red Devils'?",
+"ms": "Kelab bola sepak England manakah digelar 'Syaitan Merah'?",
+"o": [
+[
+"Liverpool",
+"Liverpool"
+],
+[
+"Arsenal",
+"Arsenal"
+],
+[
+"Chelsea",
+"Chelsea"
+],
+[
+"Manchester United",
+"Manchester United"
+]
+],
+"a": 3,
+"xe": "Manchester United.",
+"xm": "Manchester United."
+},
+{
+"k": "sg-108",
+"t": "MC",
+"d": "H",
+"en": "Which club is nicknamed 'The Gunners'?",
+"ms": "Kelab manakah digelar 'The Gunners'?",
+"o": [
+[
+"Chelsea",
+"Chelsea"
+],
+[
+"Tottenham",
+"Tottenham"
+],
+[
+"West Ham",
+"West Ham"
+],
+[
+"Arsenal",
+"Arsenal"
+]
+],
+"a": 3,
+"xe": "Arsenal.",
+"xm": "Arsenal."
+},
+{
+"k": "sg-109",
+"t": "MC",
+"d": "H",
+"en": "Which Spanish club plays at the Santiago Bernabéu?",
+"ms": "Kelab Sepanyol manakah bermain di Santiago Bernabéu?",
+"o": [
+[
+"Atlético Madrid",
+"Atlético Madrid"
+],
+[
+"Sevilla",
+"Sevilla"
+],
+[
+"Real Madrid",
+"Real Madrid"
+],
+[
+"Barcelona",
+"Barcelona"
+]
+],
+"a": 2,
+"xe": "Real Madrid.",
+"xm": "Real Madrid."
+},
+{
+"k": "sg-110",
+"t": "MC",
+"d": "H",
+"en": "Which club plays at Camp Nou?",
+"ms": "Kelab manakah bermain di Camp Nou?",
+"o": [
+[
+"Valencia",
+"Valencia"
+],
+[
+"Espanyol",
+"Espanyol"
+],
+[
+"Barcelona",
+"Barcelona"
+],
+[
+"Real Madrid",
+"Real Madrid"
+]
+],
+"a": 2,
+"xe": "FC Barcelona.",
+"xm": "FC Barcelona."
+},
+{
+"k": "sg-111",
+"t": "MC",
+"d": "H",
+"en": "Which club has won the most UEFA Champions League/European Cup titles?",
+"ms": "Kelab manakah memenangi gelaran Liga Juara-Juara UEFA terbanyak?",
+"o": [
+[
+"AC Milan",
+"AC Milan"
+],
+[
+"Bayern Munich",
+"Bayern Munich"
+],
+[
+"Liverpool",
+"Liverpool"
+],
+[
+"Real Madrid",
+"Real Madrid"
+]
+],
+"a": 3,
+"xe": "15 titles as of 2024.",
+"xm": "15 gelaran setakat 2024.",
+"s": "R"
+},
+{
+"k": "sg-112",
+"t": "MC",
+"d": "H",
+"en": "Which Formula One driver shares the record of seven world titles with Michael Schumacher?",
+"ms": "Pemandu F1 manakah berkongsi rekod tujuh gelaran dunia dengan Michael Schumacher?",
+"o": [
+[
+"Sebastian Vettel",
+"Sebastian Vettel"
+],
+[
+"Max Verstappen",
+"Max Verstappen"
+],
+[
+"Ayrton Senna",
+"Ayrton Senna"
+],
+[
+"Lewis Hamilton",
+"Lewis Hamilton"
+]
+],
+"a": 3,
+"xe": "Lewis Hamilton.",
+"xm": "Lewis Hamilton.",
+"s": "R"
+},
+{
+"k": "sg-113",
+"t": "MC",
+"d": "H",
+"en": "In which country is the Monaco Grand Prix held?",
+"ms": "Di negara manakah Grand Prix Monaco diadakan?",
+"o": [
+[
+"France",
+"Perancis"
+],
+[
+"Italy",
+"Itali"
+],
+[
+"Spain",
+"Sepanyol"
+],
+[
+"Monaco",
+"Monaco"
+]
+],
+"a": 3,
+"xe": "On the streets of Monte Carlo.",
+"xm": "Di jalan raya Monte Carlo."
+},
+{
+"k": "sg-114",
+"t": "MC",
+"d": "H",
+"en": "Which boxer called himself 'The Greatest'?",
+"ms": "Peninju manakah menggelar dirinya 'The Greatest'?",
+"o": [
+[
+"Joe Frazier",
+"Joe Frazier"
+],
+[
+"Muhammad Ali",
+"Muhammad Ali"
+],
+[
+"Mike Tyson",
+"Mike Tyson"
+],
+[
+"Floyd Mayweather",
+"Floyd Mayweather"
+]
+],
+"a": 1,
+"xe": "Muhammad Ali.",
+"xm": "Muhammad Ali."
+},
+{
+"k": "sg-115",
+"t": "MC",
+"d": "H",
+"en": "In which sport would you compete for the Stanley Cup?",
+"ms": "Dalam sukan manakah anda bersaing untuk Piala Stanley?",
+"o": [
+[
+"Ice hockey",
+"Hoki ais"
+],
+[
+"Baseball",
+"Besbol"
+],
+[
+"American football",
+"Bola sepak Amerika"
+],
+[
+"Basketball",
+"Bola keranjang"
+]
+],
+"a": 0,
+"xe": "The NHL trophy.",
+"xm": "Trofi NHL."
+},
+{
+"k": "sg-116",
+"t": "MC",
+"d": "H",
+"en": "What is the American football championship game called?",
+"ms": "Apakah nama perlawanan kejuaraan bola sepak Amerika?",
+"o": [
+[
+"NBA Finals",
+"NBA Finals"
+],
+[
+"Super Bowl",
+"Super Bowl"
+],
+[
+"World Series",
+"World Series"
+],
+[
+"Stanley Cup",
+"Stanley Cup"
+]
+],
+"a": 1,
+"xe": "The Super Bowl.",
+"xm": "Super Bowl."
+},
+{
+"k": "sg-117",
+"t": "MC",
+"d": "H",
+"en": "What is baseball's championship series called?",
+"ms": "Apakah nama siri kejuaraan besbol?",
+"o": [
+[
+"Super Bowl",
+"Super Bowl"
+],
+[
+"Grand Final",
+"Grand Final"
+],
+[
+"Stanley Cup",
+"Stanley Cup"
+],
+[
+"World Series",
+"World Series"
+]
+],
+"a": 3,
+"xe": "The World Series.",
+"xm": "World Series."
+},
+{
+"k": "sg-118",
+"t": "MC",
+"d": "H",
+"en": "In cricket, how many balls are in a standard over?",
+"ms": "Dalam kriket, berapakah bola dalam satu over standard?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"8",
+"8"
+],
+[
+"10",
+"10"
+],
+[
+"6",
+"6"
+]
+],
+"a": 3,
+"xe": "Six balls.",
+"xm": "Enam bola."
+},
+{
+"k": "sg-119",
+"t": "MC",
+"d": "H",
+"en": "In which sport would you hear the term 'love'?",
+"ms": "Dalam sukan manakah anda mendengar istilah 'love'?",
+"o": [
+[
+"Boxing",
+"Tinju"
+],
+[
+"Tennis",
+"Tenis"
+],
+[
+"Golf",
+"Golf"
+],
+[
+"Cricket",
+"Kriket"
+]
+],
+"a": 1,
+"xe": "Love = zero.",
+"xm": "Love = sifar."
+},
+{
+"k": "sg-120",
+"t": "MC",
+"d": "H",
+"en": "In golf, what is two strokes under par called?",
+"ms": "Dalam golf, apakah nama dua pukulan di bawah par?",
+"o": [
+[
+"Eagle",
+"Eagle"
+],
+[
+"Birdie",
+"Birdie"
+],
+[
+"Bogey",
+"Bogey"
+],
+[
+"Albatross",
+"Albatross"
+]
+],
+"a": 0,
+"xe": "An eagle.",
+"xm": "Eagle."
+},
+{
+"k": "sg-121",
+"t": "MC",
+"d": "H",
+"en": "In golf, what is one stroke over par called?",
+"ms": "Dalam golf, apakah nama satu pukulan melebihi par?",
+"o": [
+[
+"Birdie",
+"Birdie"
+],
+[
+"Eagle",
+"Eagle"
+],
+[
+"Par",
+"Par"
+],
+[
+"Bogey",
+"Bogey"
+]
+],
+"a": 3,
+"xe": "A bogey.",
+"xm": "Bogey."
+},
+{
+"k": "sg-122",
+"t": "MC",
+"d": "H",
+"en": "Which game series features the character Lara Croft?",
+"ms": "Siri permainan manakah menampilkan watak Lara Croft?",
+"o": [
+[
+"Tomb Raider",
+"Tomb Raider"
+],
+[
+"Uncharted",
+"Uncharted"
+],
+[
+"Resident Evil",
+"Resident Evil"
+],
+[
+"Metal Gear",
+"Metal Gear"
+]
+],
+"a": 0,
+"xe": "Tomb Raider.",
+"xm": "Tomb Raider."
+},
+{
+"k": "sg-123",
+"t": "MC",
+"d": "H",
+"en": "Which game series features Kratos, a Spartan warrior?",
+"ms": "Siri permainan manakah menampilkan Kratos, pahlawan Sparta?",
+"o": [
+[
+"Devil May Cry",
+"Devil May Cry"
+],
+[
+"God of War",
+"God of War"
+],
+[
+"Assassin's Creed",
+"Assassin's Creed"
+],
+[
+"Halo",
+"Halo"
+]
+],
+"a": 1,
+"xe": "God of War.",
+"xm": "God of War."
+},
+{
+"k": "sg-124",
+"t": "MC",
+"d": "H",
+"en": "Which game company developed 'The Sims'?",
+"ms": "Syarikat permainan manakah membangunkan 'The Sims'?",
+"o": [
+[
+"Valve",
+"Valve"
+],
+[
+"Bungie",
+"Bungie"
+],
+[
+"Maxis",
+"Maxis"
+],
+[
+"Blizzard",
+"Blizzard"
+]
+],
+"a": 2,
+"xe": "Maxis, published by EA.",
+"xm": "Maxis, diterbitkan oleh EA."
+},
+{
+"k": "sg-125",
+"t": "MC",
+"d": "H",
+"en": "Which company developed 'World of Warcraft'?",
+"ms": "Syarikat manakah membangunkan 'World of Warcraft'?",
+"o": [
+[
+"Valve",
+"Valve"
+],
+[
+"Bethesda",
+"Bethesda"
+],
+[
+"Blizzard Entertainment",
+"Blizzard Entertainment"
+],
+[
+"Riot Games",
+"Riot Games"
+]
+],
+"a": 2,
+"xe": "Blizzard.",
+"xm": "Blizzard."
+},
+{
+"k": "sg-126",
+"t": "MC",
+"d": "H",
+"en": "Which company developed 'League of Legends'?",
+"ms": "Syarikat manakah membangunkan 'League of Legends'?",
+"o": [
+[
+"Riot Games",
+"Riot Games"
+],
+[
+"Valve",
+"Valve"
+],
+[
+"Blizzard",
+"Blizzard"
+],
+[
+"Epic Games",
+"Epic Games"
+]
+],
+"a": 0,
+"xe": "Riot Games.",
+"xm": "Riot Games."
+},
+{
+"k": "sg-127",
+"t": "MC",
+"d": "H",
+"en": "Which company created Fortnite?",
+"ms": "Syarikat manakah mencipta Fortnite?",
+"o": [
+[
+"EA",
+"EA"
+],
+[
+"Ubisoft",
+"Ubisoft"
+],
+[
+"Epic Games",
+"Epic Games"
+],
+[
+"Valve",
+"Valve"
+]
+],
+"a": 2,
+"xe": "Epic Games.",
+"xm": "Epic Games."
+},
+{
+"k": "sg-128",
+"t": "MC",
+"d": "H",
+"en": "Which company runs the Steam game store?",
+"ms": "Syarikat manakah mengendalikan kedai permainan Steam?",
+"o": [
+[
+"Sony",
+"Sony"
+],
+[
+"Valve",
+"Valve"
+],
+[
+"Epic Games",
+"Epic Games"
+],
+[
+"Microsoft",
+"Microsoft"
+]
+],
+"a": 1,
+"xe": "Valve.",
+"xm": "Valve."
+},
+{
+"k": "sg-129",
+"t": "MC",
+"d": "H",
+"en": "Which game is the best-selling video game of all time?",
+"ms": "Permainan manakah permainan video terlaris sepanjang zaman?",
+"o": [
+[
+"Tetris",
+"Tetris"
+],
+[
+"GTA V",
+"GTA V"
+],
+[
+"Wii Sports",
+"Wii Sports"
+],
+[
+"Minecraft",
+"Minecraft"
+]
+],
+"a": 3,
+"xe": "Over 300 million copies.",
+"xm": "Lebih 300 juta salinan.",
+"s": "R"
+},
+{
+"k": "sg-130",
+"t": "MC",
+"d": "H",
+"en": "In which year was the first PlayStation released in Japan?",
+"ms": "Pada tahun berapakah PlayStation pertama dikeluarkan di Jepun?",
+"o": [
+[
+"2000",
+"2000"
+],
+[
+"1994",
+"1994"
+],
+[
+"1990",
+"1990"
+],
+[
+"1998",
+"1998"
+]
+],
+"a": 1,
+"xe": "December 1994.",
+"xm": "Disember 1994."
+},
+{
+"k": "sg-131",
+"t": "TF",
+"d": "H",
+"en": "Usain Bolt is from Jamaica.",
+"ms": "Usain Bolt berasal dari Jamaica.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "sg-132",
+"t": "TF",
+"d": "H",
+"en": "The Tour de France always finishes in Paris.",
+"ms": "Tour de France sentiasa tamat di Paris.",
+"a": false,
+"xe": "Usually Paris, but 2024 ended in Nice.",
+"xm": "Biasanya Paris, tetapi 2024 tamat di Nice."
+},
+{
+"k": "sg-133",
+"t": "TF",
+"d": "H",
+"en": "Michael Jordan won six NBA championships.",
+"ms": "Michael Jordan memenangi enam kejuaraan NBA.",
+"a": true,
+"xe": "All with the Chicago Bulls.",
+"xm": "Semuanya dengan Chicago Bulls."
+},
+{
+"k": "sg-134",
+"t": "TF",
+"d": "H",
+"en": "Minecraft was originally created by Markus 'Notch' Persson.",
+"ms": "Minecraft asalnya dicipta oleh Markus 'Notch' Persson.",
+"a": true,
+"xe": "Released in 2009 (full release 2011).",
+"xm": "Dikeluarkan 2009 (keluaran penuh 2011)."
+},
+{
+"k": "sg-135",
+"t": "TX",
+"d": "H",
+"en": "Which football club is nicknamed 'The Reds' and plays at Anfield?",
+"ms": "Kelab bola sepak manakah digelar 'The Reds' dan bermain di Anfield?",
+"a": "Liverpool",
+"am": [
+"Liverpool"
+],
+"xe": "Liverpool FC.",
+"xm": "Liverpool FC."
+},
+{
+"k": "sg-136",
+"t": "NUM",
+"d": "H",
+"en": "How many players are on a cricket team?",
+"ms": "Berapakah pemain dalam satu pasukan kriket?",
+"a": 11,
+"xe": "Eleven.",
+"xm": "Sebelas."
+},
+{
+"k": "sg-137",
+"t": "NUM",
+"d": "H",
+"en": "How many Olympic gold medals did Michael Phelps win?",
+"ms": "Berapakah pingat emas Olimpik dimenangi Michael Phelps?",
+"a": 23,
+"xe": "23 golds, 28 medals in total.",
+"xm": "23 emas, 28 pingat keseluruhan."
+},
+{
+"k": "sg-138",
+"t": "NUM",
+"d": "H",
+"en": "How long is an Olympic swimming pool in metres?",
+"ms": "Berapakah panjang kolam renang Olimpik dalam meter?",
+"a": 50,
+"xe": "50 m.",
+"xm": "50 m."
+},
+{
+"k": "sg-139",
+"t": "MC",
+"d": "X",
+"en": "Which country won the first Cricket World Cup in 1975?",
+"ms": "Negara manakah memenangi Piala Dunia Kriket pertama pada 1975?",
+"o": [
+[
+"England",
+"England"
+],
+[
+"India",
+"India"
+],
+[
+"West Indies",
+"Hindia Barat"
+],
+[
+"Australia",
+"Australia"
+]
+],
+"a": 2,
+"xe": "West Indies.",
+"xm": "Hindia Barat."
+},
+{
+"k": "sg-140",
+"t": "MC",
+"d": "X",
+"en": "Who was the first player to score 100 international centuries in cricket?",
+"ms": "Siapakah pemain pertama menjaringkan 100 abad antarabangsa dalam kriket?",
+"o": [
+[
+"Brian Lara",
+"Brian Lara"
+],
+[
+"Ricky Ponting",
+"Ricky Ponting"
+],
+[
+"Sachin Tendulkar",
+"Sachin Tendulkar"
+],
+[
+"Virat Kohli",
+"Virat Kohli"
+]
+],
+"a": 2,
+"xe": "Sachin Tendulkar.",
+"xm": "Sachin Tendulkar."
+},
+{
+"k": "sg-141",
+"t": "MC",
+"d": "X",
+"en": "Which footballer scored the 'Hand of God' goal in 1986?",
+"ms": "Pemain bola sepak manakah menjaringkan gol 'Tangan Tuhan' pada 1986?",
+"o": [
+[
+"Zinedine Zidane",
+"Zinedine Zidane"
+],
+[
+"Diego Maradona",
+"Diego Maradona"
+],
+[
+"Pelé",
+"Pelé"
+],
+[
+"Lionel Messi",
+"Lionel Messi"
+]
+],
+"a": 1,
+"xe": "Maradona, vs England.",
+"xm": "Maradona, menentang England."
+},
+{
+"k": "sg-142",
+"t": "MC",
+"d": "X",
+"en": "Which player has won the most Ballon d'Or awards?",
+"ms": "Pemain manakah memenangi anugerah Ballon d'Or terbanyak?",
+"o": [
+[
+"Cristiano Ronaldo",
+"Cristiano Ronaldo"
+],
+[
+"Michel Platini",
+"Michel Platini"
+],
+[
+"Johan Cruyff",
+"Johan Cruyff"
+],
+[
+"Lionel Messi",
+"Lionel Messi"
+]
+],
+"a": 3,
+"xe": "Eight Ballon d'Ors.",
+"xm": "Lapan Ballon d'Or.",
+"s": "R"
+},
+{
+"k": "sg-143",
+"t": "MC",
+"d": "X",
+"en": "Who is the all-time top scorer in men's World Cup history?",
+"ms": "Siapakah penjaring terbanyak sepanjang zaman dalam sejarah Piala Dunia lelaki?",
+"o": [
+[
+"Pelé",
+"Pelé"
+],
+[
+"Miroslav Klose",
+"Miroslav Klose"
+],
+[
+"Ronaldo Nazário",
+"Ronaldo Nazário"
+],
+[
+"Lionel Messi",
+"Lionel Messi"
+]
+],
+"a": 1,
+"xe": "16 goals.",
+"xm": "16 gol."
+},
+{
+"k": "sg-144",
+"t": "MC",
+"d": "X",
+"en": "Which Brazilian won three World Cups as a player?",
+"ms": "Pemain Brazil manakah memenangi tiga Piala Dunia sebagai pemain?",
+"o": [
+[
+"Romário",
+"Romário"
+],
+[
+"Pelé",
+"Pelé"
+],
+[
+"Ronaldo Nazário",
+"Ronaldo Nazário"
+],
+[
+"Zico",
+"Zico"
+]
+],
+"a": 1,
+"xe": "1958, 1962 and 1970.",
+"xm": "1958, 1962 dan 1970."
+},
+{
+"k": "sg-145",
+"t": "MC",
+"d": "X",
+"en": "Which country won the most recent FIFA Women's World Cup, in 2023?",
+"ms": "Negara manakah memenangi Piala Dunia Wanita FIFA 2023?",
+"o": [
+[
+"USA",
+"AS"
+],
+[
+"Sweden",
+"Sweden"
+],
+[
+"Spain",
+"Sepanyol"
+],
+[
+"England",
+"England"
+]
+],
+"a": 2,
+"xe": "Spain beat England 1–0.",
+"xm": "Sepanyol menewaskan England 1–0."
+},
+{
+"k": "sg-146",
+"t": "MC",
+"d": "X",
+"en": "Which female tennis player won 23 Grand Slam singles titles in the Open Era?",
+"ms": "Pemain tenis wanita manakah memenangi 23 gelaran perseorangan Grand Slam dalam Era Terbuka?",
+"o": [
+[
+"Martina Navratilova",
+"Martina Navratilova"
+],
+[
+"Venus Williams",
+"Venus Williams"
+],
+[
+"Serena Williams",
+"Serena Williams"
+],
+[
+"Steffi Graf",
+"Steffi Graf"
+]
+],
+"a": 2,
+"xe": "Serena Williams.",
+"xm": "Serena Williams."
+},
+{
+"k": "sg-148",
+"t": "MC",
+"d": "X",
+"en": "Which tennis player won the 'Golden Slam' in 1988?",
+"ms": "Pemain tenis manakah memenangi 'Golden Slam' pada 1988?",
+"o": [
+[
+"Chris Evert",
+"Chris Evert"
+],
+[
+"Monica Seles",
+"Monica Seles"
+],
+[
+"Steffi Graf",
+"Steffi Graf"
+],
+[
+"Martina Navratilova",
+"Martina Navratilova"
+]
+],
+"a": 2,
+"xe": "All four majors plus Olympic gold.",
+"xm": "Keempat-empat kejohanan utama serta emas Olimpik."
+},
+{
+"k": "sg-149",
+"t": "MC",
+"d": "X",
+"en": "Which marathon runner first ran under two hours (in an unofficial event)?",
+"ms": "Pelari maraton manakah pertama berlari di bawah dua jam (dalam acara tidak rasmi)?",
+"o": [
+[
+"Kelvin Kiptum",
+"Kelvin Kiptum"
+],
+[
+"Haile Gebrselassie",
+"Haile Gebrselassie"
+],
+[
+"Mo Farah",
+"Mo Farah"
+],
+[
+"Eliud Kipchoge",
+"Eliud Kipchoge"
+]
+],
+"a": 3,
+"xe": "1:59:40 in Vienna, 2019.",
+"xm": "1:59:40 di Vienna, 2019."
+},
+{
+"k": "sg-150",
+"t": "MC",
+"d": "X",
+"en": "Which gymnast scored the first perfect 10 at the Olympics in 1976?",
+"ms": "Ahli gimnas manakah mencatat 10 sempurna pertama di Olimpik 1976?",
+"o": [
+[
+"Olga Korbut",
+"Olga Korbut"
+],
+[
+"Simone Biles",
+"Simone Biles"
+],
+[
+"Mary Lou Retton",
+"Mary Lou Retton"
+],
+[
+"Nadia Comăneci",
+"Nadia Comăneci"
+]
+],
+"a": 3,
+"xe": "Nadia Comăneci.",
+"xm": "Nadia Comăneci."
+},
+{
+"k": "sg-151",
+"t": "MC",
+"d": "X",
+"en": "Which athlete won four gold medals at the 1936 Berlin Olympics?",
+"ms": "Atlet manakah memenangi empat pingat emas di Olimpik Berlin 1936?",
+"o": [
+[
+"Paavo Nurmi",
+"Paavo Nurmi"
+],
+[
+"Emil Zátopek",
+"Emil Zátopek"
+],
+[
+"Jesse Owens",
+"Jesse Owens"
+],
+[
+"Carl Lewis",
+"Carl Lewis"
+]
+],
+"a": 2,
+"xe": "Jesse Owens.",
+"xm": "Jesse Owens."
+},
+{
+"k": "sg-152",
+"t": "MC",
+"d": "X",
+"en": "Which city hosted the 1964 Olympics, the first in Asia?",
+"ms": "Bandar manakah menjadi tuan rumah Olimpik 1964, yang pertama di Asia?",
+"o": [
+[
+"Manila",
+"Manila"
+],
+[
+"Tokyo",
+"Tokyo"
+],
+[
+"Seoul",
+"Seoul"
+],
+[
+"Beijing",
+"Beijing"
+]
+],
+"a": 1,
+"xe": "Tokyo 1964.",
+"xm": "Tokyo 1964."
+},
+{
+"k": "sg-153",
+"t": "MC",
+"d": "X",
+"en": "Who founded the modern Olympic Games?",
+"ms": "Siapakah pengasas Sukan Olimpik moden?",
+"o": [
+[
+"Pierre de Coubertin",
+"Pierre de Coubertin"
+],
+[
+"Avery Brundage",
+"Avery Brundage"
+],
+[
+"Juan Antonio Samaranch",
+"Juan Antonio Samaranch"
+],
+[
+"Thomas Bach",
+"Thomas Bach"
+]
+],
+"a": 0,
+"xe": "Baron Pierre de Coubertin.",
+"xm": "Baron Pierre de Coubertin."
+},
+{
+"k": "sg-154",
+"t": "MC",
+"d": "X",
+"en": "What do the five Olympic rings represent?",
+"ms": "Apakah yang diwakili lima gelang Olimpik?",
+"o": [
+[
+"The five inhabited continents",
+"Lima benua berpenghuni"
+],
+[
+"Five founding countries",
+"Lima negara pengasas"
+],
+[
+"Five sports",
+"Lima sukan"
+],
+[
+"Five oceans",
+"Lima lautan"
+]
+],
+"a": 0,
+"xe": "Unity of the continents.",
+"xm": "Perpaduan benua."
+},
+{
+"k": "sg-155",
+"t": "MC",
+"d": "X",
+"en": "Which F1 team has won the most Constructors' Championships?",
+"ms": "Pasukan F1 manakah memenangi Kejuaraan Pembina terbanyak?",
+"o": [
+[
+"Mercedes",
+"Mercedes"
+],
+[
+"Ferrari",
+"Ferrari"
+],
+[
+"McLaren",
+"McLaren"
+],
+[
+"Williams",
+"Williams"
+]
+],
+"a": 1,
+"xe": "16 titles.",
+"xm": "16 gelaran.",
+"s": "R"
+},
+{
+"k": "sg-156",
+"t": "MC",
+"d": "X",
+"en": "Which Brazilian F1 legend died at Imola in 1994?",
+"ms": "Lagenda F1 Brazil manakah meninggal dunia di Imola pada 1994?",
+"o": [
+[
+"Emerson Fittipaldi",
+"Emerson Fittipaldi"
+],
+[
+"Rubens Barrichello",
+"Rubens Barrichello"
+],
+[
+"Ayrton Senna",
+"Ayrton Senna"
+],
+[
+"Nelson Piquet",
+"Nelson Piquet"
+]
+],
+"a": 2,
+"xe": "Ayrton Senna.",
+"xm": "Ayrton Senna."
+},
+{
+"k": "sg-157",
+"t": "MC",
+"d": "X",
+"en": "Who was the youngest F1 race winner?",
+"ms": "Siapakah pemenang perlumbaan F1 termuda?",
+"o": [
+[
+"Sebastian Vettel",
+"Sebastian Vettel"
+],
+[
+"Lewis Hamilton",
+"Lewis Hamilton"
+],
+[
+"Fernando Alonso",
+"Fernando Alonso"
+],
+[
+"Max Verstappen",
+"Max Verstappen"
+]
+],
+"a": 3,
+"xe": "Age 18, Spain 2016.",
+"xm": "Umur 18, Sepanyol 2016."
+},
+{
+"k": "sg-158",
+"t": "MC",
+"d": "X",
+"en": "In chess, what is it called when the king and rook move together?",
+"ms": "Dalam catur, apakah nama apabila raja dan tir bergerak bersama?",
+"o": [
+[
+"En passant",
+"En passant"
+],
+[
+"Promotion",
+"Promosi"
+],
+[
+"Fork",
+"Garpu"
+],
+[
+"Castling",
+"Kastling"
+]
+],
+"a": 3,
+"xe": "Castling.",
+"xm": "Kastling."
+},
+{
+"k": "sg-159",
+"t": "MC",
+"d": "X",
+"en": "Which chess player became world champion in 2013 and held the title until 2023?",
+"ms": "Pemain catur manakah menjadi juara dunia pada 2013 dan memegangnya hingga 2023?",
+"o": [
+[
+"Garry Kasparov",
+"Garry Kasparov"
+],
+[
+"Ding Liren",
+"Ding Liren"
+],
+[
+"Magnus Carlsen",
+"Magnus Carlsen"
+],
+[
+"Viswanathan Anand",
+"Viswanathan Anand"
+]
+],
+"a": 2,
+"xe": "Magnus Carlsen of Norway.",
+"xm": "Magnus Carlsen dari Norway."
+},
+{
+"k": "sg-160",
+"t": "MC",
+"d": "X",
+"en": "Which IBM computer beat Garry Kasparov in 1997?",
+"ms": "Komputer IBM manakah mengalahkan Garry Kasparov pada 1997?",
+"o": [
+[
+"Stockfish",
+"Stockfish"
+],
+[
+"Deep Blue",
+"Deep Blue"
+],
+[
+"Watson",
+"Watson"
+],
+[
+"AlphaZero",
+"AlphaZero"
+]
+],
+"a": 1,
+"xe": "Deep Blue.",
+"xm": "Deep Blue."
+},
+{
+"k": "sg-161",
+"t": "MC",
+"d": "X",
+"en": "Which AI program beat Go champion Lee Sedol in 2016?",
+"ms": "Program AI manakah mengalahkan juara Go Lee Sedol pada 2016?",
+"o": [
+[
+"Stockfish",
+"Stockfish"
+],
+[
+"AlphaGo",
+"AlphaGo"
+],
+[
+"Deep Blue",
+"Deep Blue"
+],
+[
+"Watson",
+"Watson"
+]
+],
+"a": 1,
+"xe": "DeepMind's AlphaGo.",
+"xm": "AlphaGo oleh DeepMind."
+},
+{
+"k": "sg-162",
+"t": "MC",
+"d": "X",
+"en": "Who created Mario and The Legend of Zelda?",
+"ms": "Siapakah pencipta Mario dan The Legend of Zelda?",
+"o": [
+[
+"Satoru Iwata",
+"Satoru Iwata"
+],
+[
+"Hironobu Sakaguchi",
+"Hironobu Sakaguchi"
+],
+[
+"Shigeru Miyamoto",
+"Shigeru Miyamoto"
+],
+[
+"Hideo Kojima",
+"Hideo Kojima"
+]
+],
+"a": 2,
+"xe": "Shigeru Miyamoto.",
+"xm": "Shigeru Miyamoto."
+},
+{
+"k": "sg-163",
+"t": "MC",
+"d": "X",
+"en": "Who created the 'Metal Gear' series?",
+"ms": "Siapakah pencipta siri 'Metal Gear'?",
+"o": [
+[
+"Shigeru Miyamoto",
+"Shigeru Miyamoto"
+],
+[
+"Yuji Naka",
+"Yuji Naka"
+],
+[
+"Keiji Inafune",
+"Keiji Inafune"
+],
+[
+"Hideo Kojima",
+"Hideo Kojima"
+]
+],
+"a": 3,
+"xe": "Hideo Kojima.",
+"xm": "Hideo Kojima."
+},
+{
+"k": "sg-164",
+"t": "MC",
+"d": "X",
+"en": "Which 1972 arcade game was a simple table-tennis simulation?",
+"ms": "Permainan arked 1972 manakah simulasi pingpong ringkas?",
+"o": [
+[
+"Breakout",
+"Breakout"
+],
+[
+"Pong",
+"Pong"
+],
+[
+"Space Invaders",
+"Space Invaders"
+],
+[
+"Asteroids",
+"Asteroids"
+]
+],
+"a": 1,
+"xe": "Pong by Atari.",
+"xm": "Pong oleh Atari."
+},
+{
+"k": "sg-165",
+"t": "MC",
+"d": "X",
+"en": "Which Japanese arcade game from 1978 had players shoot descending aliens?",
+"ms": "Permainan arked Jepun 1978 manakah pemain menembak makhluk asing yang turun?",
+"o": [
+[
+"Galaga",
+"Galaga"
+],
+[
+"Pac-Man",
+"Pac-Man"
+],
+[
+"Asteroids",
+"Asteroids"
+],
+[
+"Space Invaders",
+"Space Invaders"
+]
+],
+"a": 3,
+"xe": "Space Invaders by Taito.",
+"xm": "Space Invaders oleh Taito."
+},
+{
+"k": "sg-166",
+"t": "MC",
+"d": "X",
+"en": "What was Mario originally called in 'Donkey Kong' (1981)?",
+"ms": "Apakah nama asal Mario dalam 'Donkey Kong' (1981)?",
+"o": [
+[
+"Luigi",
+"Luigi"
+],
+[
+"Jumpman",
+"Jumpman"
+],
+[
+"Plumberman",
+"Plumberman"
+],
+[
+"Mr Video",
+"Mr Video"
+]
+],
+"a": 1,
+"xe": "Jumpman.",
+"xm": "Jumpman."
+},
+{
+"k": "sg-167",
+"t": "MC",
+"d": "X",
+"en": "Which Soviet engineer created Tetris in 1984?",
+"ms": "Jurutera Soviet manakah mencipta Tetris pada 1984?",
+"o": [
+[
+"Henk Rogers",
+"Henk Rogers"
+],
+[
+"Alexey Pajitnov",
+"Alexey Pajitnov"
+],
+[
+"Vadim Gerasimov",
+"Vadim Gerasimov"
+],
+[
+"Dmitry Pavlovsky",
+"Dmitry Pavlovsky"
+]
+],
+"a": 1,
+"xe": "Alexey Pajitnov.",
+"xm": "Alexey Pajitnov."
+},
+{
+"k": "sg-168",
+"t": "MC",
+"d": "X",
+"en": "Which handheld console sold with Tetris in 1989?",
+"ms": "Konsol pegang tangan manakah dijual bersama Tetris pada 1989?",
+"o": [
+[
+"Atari Lynx",
+"Atari Lynx"
+],
+[
+"Nintendo DS",
+"Nintendo DS"
+],
+[
+"Game Boy",
+"Game Boy"
+],
+[
+"Game Gear",
+"Game Gear"
+]
+],
+"a": 2,
+"xe": "Nintendo Game Boy.",
+"xm": "Nintendo Game Boy."
+},
+{
+"k": "sg-169",
+"t": "MC",
+"d": "X",
+"en": "What is the best-selling video game console of all time?",
+"ms": "Apakah konsol permainan video terlaris sepanjang zaman?",
+"o": [
+[
+"Game Boy",
+"Game Boy"
+],
+[
+"PlayStation 2",
+"PlayStation 2"
+],
+[
+"Nintendo DS",
+"Nintendo DS"
+],
+[
+"Nintendo Switch",
+"Nintendo Switch"
+]
+],
+"a": 1,
+"xe": "Over 155 million units.",
+"xm": "Lebih 155 juta unit.",
+"s": "R"
+},
+{
+"k": "sg-170",
+"t": "MC",
+"d": "X",
+"en": "How many original Pokémon were in Pokémon Red and Green?",
+"ms": "Berapakah Pokémon asal dalam Pokémon Red dan Green?",
+"o": [
+[
+"150",
+"150"
+],
+[
+"251",
+"251"
+],
+[
+"151",
+"151"
+],
+[
+"100",
+"100"
+]
+],
+"a": 2,
+"xe": "151, including Mew.",
+"xm": "151, termasuk Mew."
+},
+{
+"k": "sg-171",
+"t": "MC",
+"d": "X",
+"en": "Which Pokémon is number 001 in the National Pokédex?",
+"ms": "Pokémon manakah nombor 001 dalam Pokédex Nasional?",
+"o": [
+[
+"Pikachu",
+"Pikachu"
+],
+[
+"Charmander",
+"Charmander"
+],
+[
+"Mew",
+"Mew"
+],
+[
+"Bulbasaur",
+"Bulbasaur"
+]
+],
+"a": 3,
+"xe": "Bulbasaur.",
+"xm": "Bulbasaur."
+},
+{
+"k": "sg-172",
+"t": "TF",
+"d": "X",
+"en": "The first FIFA World Cup was held in Uruguay.",
+"ms": "Piala Dunia FIFA pertama diadakan di Uruguay.",
+"a": true,
+"xe": "1930.",
+"xm": "1930."
+},
+{
+"k": "sg-173",
+"t": "TF",
+"d": "X",
+"en": "Simone Biles is an American gymnast.",
+"ms": "Simone Biles ialah ahli gimnas Amerika.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "sg-174",
+"t": "TF",
+"d": "X",
+"en": "Brazil has won five men's World Cups.",
+"ms": "Brazil memenangi lima Piala Dunia lelaki.",
+"a": true,
+"xe": "1958, 1962, 1970, 1994, 2002.",
+"xm": "1958, 1962, 1970, 1994, 2002."
+},
+{
+"k": "sg-175",
+"t": "TF",
+"d": "X",
+"en": "Ice hockey's Stanley Cup was donated by a Canadian governor general.",
+"ms": "Piala Stanley hoki ais didermakan oleh gabenor jeneral Kanada.",
+"a": true,
+"xe": "Lord Stanley of Preston, 1892.",
+"xm": "Lord Stanley of Preston, 1892."
+},
+{
+"k": "sg-176",
+"t": "TF",
+"d": "X",
+"en": "'Super Mario Bros.' was released for the NES in 1985.",
+"ms": "'Super Mario Bros.' dikeluarkan untuk NES pada 1985.",
+"a": true,
+"xe": "Yes.",
+"xm": "Ya."
+},
+{
+"k": "sg-177",
+"t": "TX",
+"d": "X",
+"en": "Which Japanese company created Pac-Man?",
+"ms": "Syarikat Jepun manakah mencipta Pac-Man?",
+"a": "Namco",
+"ae": [
+"Bandai Namco"
+],
+"am": [
+"Namco",
+"Bandai Namco"
+],
+"xe": "Namco (1980).",
+"xm": "Namco (1980)."
+},
+{
+"k": "sg-178",
+"t": "NUM",
+"d": "X",
+"en": "How many squares does a standard Rubik's Cube face have?",
+"ms": "Berapakah petak pada satu muka Kiub Rubik standard?",
+"a": 9,
+"xe": "3 × 3.",
+"xm": "3 × 3."
+},
+{
+"k": "sg-179",
+"t": "NUM",
+"d": "X",
+"en": "In which year did Usain Bolt set the 100 m world record of 9.58 s?",
+"ms": "Pada tahun berapakah Usain Bolt mencipta rekod dunia 100 m 9.58 s?",
+"a": 2009,
+"xe": "Berlin, 2009.",
+"xm": "Berlin, 2009."
+},
+{
+"k": "sg-180",
+"t": "MC",
+"d": "E",
+"en": "Which sport uses a net, a shuttlecock and rackets?",
+"ms": "Sukan manakah menggunakan jaring, bulu tangkis dan raket?",
+"o": [
+[
+"Tennis",
+"Tenis"
+],
+[
+"Squash",
+"Skuasy"
+],
+[
+"Volleyball",
+"Bola tampar"
+],
+[
+"Badminton",
+"Badminton"
+]
+],
+"a": 3,
+"xe": "Badminton.",
+"xm": "Badminton."
+},
+{
+"k": "sg-181",
+"t": "TF",
+"d": "E",
+"en": "A marathon is a running race.",
+"ms": "Maraton ialah perlumbaan larian.",
+"a": true,
+"xe": "Yes, about 42 km.",
+"xm": "Ya, kira-kira 42 km."
+},
+{
+"k": "sg-182",
+"t": "MC",
+"d": "N",
+"en": "In bowling, what is it called when you knock down all ten pins with two balls?",
+"ms": "Dalam boling, apakah nama apabila anda menjatuhkan kesemua sepuluh pin dengan dua bola?",
+"o": [
+[
+"Spare",
+"Spare"
+],
+[
+"Strike",
+"Strike"
+],
+[
+"Gutter",
+"Gutter"
+],
+[
+"Split",
+"Split"
+]
+],
+"a": 0,
+"xe": "A spare.",
+"xm": "Spare."
+},
+{
+"k": "sg-183",
+"t": "MC",
+"d": "N",
+"en": "Which sport uses the terms 'serve', 'set' and 'spike'?",
+"ms": "Sukan manakah menggunakan istilah 'servis', 'set' dan 'rejam'?",
+"o": [
+[
+"Golf",
+"Golf"
+],
+[
+"Cricket",
+"Kriket"
+],
+[
+"Boxing",
+"Tinju"
+],
+[
+"Volleyball",
+"Bola tampar"
+]
+],
+"a": 3,
+"xe": "Volleyball.",
+"xm": "Bola tampar."
+},
+{
+"k": "sg-184",
+"t": "MC",
+"d": "N",
+"en": "In which sport is the 'Ryder Cup' contested?",
+"ms": "Dalam sukan manakah 'Piala Ryder' dipertandingkan?",
+"o": [
+[
+"Sailing",
+"Belayar"
+],
+[
+"Cricket",
+"Kriket"
+],
+[
+"Golf",
+"Golf"
+],
+[
+"Tennis",
+"Tenis"
+]
+],
+"a": 2,
+"xe": "Europe vs USA golf.",
+"xm": "Golf Eropah lawan AS."
+},
+{
+"k": "sg-185",
+"t": "MC",
+"d": "N",
+"en": "Which video game features a plumber rescuing Princess Peach?",
+"ms": "Permainan video manakah menampilkan tukang paip menyelamatkan Puteri Peach?",
+"o": [
+[
+"Zelda",
+"Zelda"
+],
+[
+"Kirby",
+"Kirby"
+],
+[
+"Super Mario Bros.",
+"Super Mario Bros."
+],
+[
+"Sonic",
+"Sonic"
+]
+],
+"a": 2,
+"xe": "Super Mario Bros.",
+"xm": "Super Mario Bros."
+},
+{
+"k": "sg-186",
+"t": "MC",
+"d": "H",
+"en": "In tennis, what is a score of 40–40 called?",
+"ms": "Dalam tenis, apakah nama markah 40–40?",
+"o": [
+[
+"Advantage",
+"Advantage"
+],
+[
+"Love",
+"Love"
+],
+[
+"Break",
+"Break"
+],
+[
+"Deuce",
+"Deuce"
+]
+],
+"a": 3,
+"xe": "Deuce.",
+"xm": "Deuce."
+},
+{
+"k": "sg-187",
+"t": "MC",
+"d": "H",
+"en": "Which country won the 2014 FIFA World Cup?",
+"ms": "Negara manakah memenangi Piala Dunia FIFA 2014?",
+"o": [
+[
+"Argentina",
+"Argentina"
+],
+[
+"Brazil",
+"Brazil"
+],
+[
+"Netherlands",
+"Belanda"
+],
+[
+"Germany",
+"Jerman"
+]
+],
+"a": 3,
+"xe": "Germany beat Argentina 1–0.",
+"xm": "Jerman menewaskan Argentina 1–0."
+},
+{
+"k": "sg-188",
+"t": "MC",
+"d": "H",
+"en": "Which country hosted the 2008 Summer Olympics?",
+"ms": "Negara manakah menjadi tuan rumah Olimpik Musim Panas 2008?",
+"o": [
+[
+"Greece",
+"Greece"
+],
+[
+"United Kingdom",
+"United Kingdom"
+],
+[
+"Australia",
+"Australia"
+],
+[
+"China",
+"China"
+]
+],
+"a": 3,
+"xe": "Beijing 2008.",
+"xm": "Beijing 2008."
+},
+{
+"k": "sg-189",
+"t": "MC",
+"d": "H",
+"en": "Which city hosted the 2000 Summer Olympics?",
+"ms": "Bandar manakah menjadi tuan rumah Olimpik Musim Panas 2000?",
+"o": [
+[
+"Beijing",
+"Beijing"
+],
+[
+"Sydney",
+"Sydney"
+],
+[
+"Athens",
+"Athens"
+],
+[
+"Atlanta",
+"Atlanta"
+]
+],
+"a": 1,
+"xe": "Sydney 2000.",
+"xm": "Sydney 2000."
+},
+{
+"k": "sg-190",
+"t": "MC",
+"d": "H",
+"en": "In snooker, which ball is worth the most points?",
+"ms": "Dalam snuker, bola manakah bernilai mata tertinggi?",
+"o": [
+[
+"Blue",
+"Biru"
+],
+[
+"Red",
+"Merah"
+],
+[
+"Black",
+"Hitam"
+],
+[
+"Pink",
+"Merah jambu"
+]
+],
+"a": 2,
+"xe": "Black = 7 points.",
+"xm": "Hitam = 7 mata."
+},
+{
+"k": "sg-191",
+"t": "MC",
+"d": "H",
+"en": "In which sport is a 'googly' bowled?",
+"ms": "Dalam sukan manakah 'googly' dibaling?",
+"o": [
+[
+"Cricket",
+"Kriket"
+],
+[
+"Baseball",
+"Besbol"
+],
+[
+"Bowling",
+"Boling"
+],
+[
+"Softball",
+"Sofbol"
+]
+],
+"a": 0,
+"xe": "Cricket.",
+"xm": "Kriket."
+},
+{
+"k": "sg-192",
+"t": "MC",
+"d": "H",
+"en": "Which game features a character named Steve and creepers that explode?",
+"ms": "Permainan manakah menampilkan watak Steve dan creeper yang meletup?",
+"o": [
+[
+"Roblox",
+"Roblox"
+],
+[
+"Fortnite",
+"Fortnite"
+],
+[
+"Minecraft",
+"Minecraft"
+],
+[
+"Terraria",
+"Terraria"
+]
+],
+"a": 2,
+"xe": "Minecraft.",
+"xm": "Minecraft."
+},
+{
+"k": "sg-193",
+"t": "MC",
+"d": "H",
+"en": "Which racing game series stars Mario characters driving karts?",
+"ms": "Siri permainan lumba manakah menampilkan watak Mario memandu kart?",
+"o": [
+[
+"Gran Turismo",
+"Gran Turismo"
+],
+[
+"Need for Speed",
+"Need for Speed"
+],
+[
+"Forza",
+"Forza"
+],
+[
+"Mario Kart",
+"Mario Kart"
+]
+],
+"a": 3,
+"xe": "Mario Kart.",
+"xm": "Mario Kart."
+},
+{
+"k": "sg-194",
+"t": "NUM",
+"d": "H",
+"en": "How many points is the black ball worth in snooker?",
+"ms": "Berapakah mata bola hitam dalam snuker?",
+"a": 7,
+"xe": "Seven.",
+"xm": "Tujuh."
+},
+{
+"k": "sg-195",
+"t": "MC",
+"d": "X",
+"en": "In snooker, what is the maximum break with no fouls?",
+"ms": "Dalam snuker, berapakah break maksimum tanpa kesalahan?",
+"o": [
+[
+"100",
+"100"
+],
+[
+"147",
+"147"
+],
+[
+"155",
+"155"
+],
+[
+"180",
+"180"
+]
+],
+"a": 1,
+"xe": "15 reds with blacks, then the colours.",
+"xm": "15 merah dengan hitam, kemudian warna."
+},
+{
+"k": "sg-196",
+"t": "MC",
+"d": "X",
+"en": "Which country hosted the first Asian Games in 1951?",
+"ms": "Negara manakah menjadi tuan rumah Sukan Asia pertama pada 1951?",
+"o": [
+[
+"Philippines",
+"Filipina"
+],
+[
+"Indonesia",
+"Indonesia"
+],
+[
+"India",
+"India"
+],
+[
+"Japan",
+"Jepun"
+]
+],
+"a": 2,
+"xe": "New Delhi, 1951.",
+"xm": "New Delhi, 1951."
+},
+{
+"k": "sg-197",
+"t": "MC",
+"d": "X",
+"en": "Which city hosted the 1988 Summer Olympics?",
+"ms": "Bandar manakah menjadi tuan rumah Olimpik Musim Panas 1988?",
+"o": [
+[
+"Tokyo",
+"Tokyo"
+],
+[
+"Barcelona",
+"Barcelona"
+],
+[
+"Moscow",
+"Moscow"
+],
+[
+"Seoul",
+"Seoul"
+]
+],
+"a": 3,
+"xe": "Seoul 1988.",
+"xm": "Seoul 1988."
+},
+{
+"k": "sg-198",
+"t": "MC",
+"d": "X",
+"en": "Which country won the first Rugby World Cup in 1987?",
+"ms": "Negara manakah memenangi Piala Dunia Ragbi pertama pada 1987?",
+"o": [
+[
+"South Africa",
+"Afrika Selatan"
+],
+[
+"England",
+"England"
+],
+[
+"New Zealand",
+"New Zealand"
+],
+[
+"Australia",
+"Australia"
+]
+],
+"a": 2,
+"xe": "The All Blacks.",
+"xm": "All Blacks."
+},
+{
+"k": "sg-199",
+"t": "MC",
+"d": "X",
+"en": "What is the national team of New Zealand rugby called?",
+"ms": "Apakah nama pasukan ragbi kebangsaan New Zealand?",
+"o": [
+[
+"All Blacks",
+"All Blacks"
+],
+[
+"Wallabies",
+"Wallabies"
+],
+[
+"Springboks",
+"Springboks"
+],
+[
+"Pumas",
+"Pumas"
+]
+],
+"a": 0,
+"xe": "The All Blacks.",
+"xm": "All Blacks."
+},
+{
+"k": "sg-200",
+"t": "MC",
+"d": "X",
+"en": "Which video game company was originally a playing-card maker founded in 1889?",
+"ms": "Syarikat permainan video manakah asalnya pembuat daun terup yang diasaskan pada 1889?",
+"o": [
+[
+"Sega",
+"Sega"
+],
+[
+"Konami",
+"Konami"
+],
+[
+"Capcom",
+"Capcom"
+],
+[
+"Nintendo",
+"Nintendo"
+]
+],
+"a": 3,
+"xe": "Nintendo, in Kyoto.",
+"xm": "Nintendo, di Kyoto."
+},
+{
+"k": "sg-201",
+"t": "MC",
+"d": "X",
+"en": "Which company developed the 'Street Fighter' series?",
+"ms": "Syarikat manakah membangunkan siri 'Street Fighter'?",
+"o": [
+[
+"Capcom",
+"Capcom"
+],
+[
+"SNK",
+"SNK"
+],
+[
+"Namco",
+"Namco"
+],
+[
+"Sega",
+"Sega"
+]
+],
+"a": 0,
+"xe": "Capcom.",
+"xm": "Capcom."
+},
+{
+"k": "sg-202",
+"t": "MC",
+"d": "X",
+"en": "Which company created the 'Final Fantasy' series?",
+"ms": "Syarikat manakah mencipta siri 'Final Fantasy'?",
+"o": [
+[
+"Konami",
+"Konami"
+],
+[
+"Sega",
+"Sega"
+],
+[
+"Square (Square Enix)",
+"Square (Square Enix)"
+],
+[
+"Capcom",
+"Capcom"
+]
+],
+"a": 2,
+"xe": "Square, now Square Enix.",
+"xm": "Square, kini Square Enix."
+},
+{
+"k": "sg-203",
+"t": "MC",
+"d": "X",
+"en": "Which game company created 'Half-Life'?",
+"ms": "Syarikat permainan manakah mencipta 'Half-Life'?",
+"o": [
+[
+"Valve",
+"Valve"
+],
+[
+"id Software",
+"id Software"
+],
+[
+"Epic Games",
+"Epic Games"
+],
+[
+"Bungie",
+"Bungie"
+]
+],
+"a": 0,
+"xe": "Valve, 1998.",
+"xm": "Valve, 1998."
+},
+{
+"k": "sg-204",
+"t": "MC",
+"d": "X",
+"en": "Which company made the 'Doom' series?",
+"ms": "Syarikat manakah membuat siri 'Doom'?",
+"o": [
+[
+"Bungie",
+"Bungie"
+],
+[
+"id Software",
+"id Software"
+],
+[
+"Valve",
+"Valve"
+],
+[
+"Bethesda Game Studios",
+"Bethesda Game Studios"
+]
+],
+"a": 1,
+"xe": "id Software, 1993.",
+"xm": "id Software, 1993."
+},
+{
+"k": "sg-205",
+"t": "MC",
+"d": "X",
+"en": "Which country has won the most Thomas Cup badminton titles?",
+"ms": "Negara manakah memenangi gelaran Piala Thomas badminton terbanyak?",
+"o": [
+[
+"China",
+"China"
+],
+[
+"Malaysia",
+"Malaysia"
+],
+[
+"Denmark",
+"Denmark"
+],
+[
+"Indonesia",
+"Indonesia"
+]
+],
+"a": 3,
+"xe": "14 titles.",
+"xm": "14 gelaran."
 }
 ]
 }
