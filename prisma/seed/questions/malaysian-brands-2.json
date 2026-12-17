@@ -1,0 +1,5540 @@
+{
+ "category": "malaysian-brands",
+ "status": "A",
+ "questions": [
+  {
+   "k": "mb2-001",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian bank is known by the short name 'RHB'?",
+   "ms": "Bank Malaysia manakah dikenali dengan nama pendek 'RHB'?",
+   "o": [
+    [
+     "Rakyat Hong Bank",
+     "Rakyat Hong Bank"
+    ],
+    [
+     "Royal Holdings Bank",
+     "Royal Holdings Bank"
+    ],
+    [
+     "Rashid Hussain Berhad",
+     "Rashid Hussain Berhad"
+    ],
+    [
+     "Rangkaian Harta Bank",
+     "Rangkaian Harta Bank"
+    ]
+   ],
+   "a": 2,
+   "xe": "Named after founder Rashid Hussain.",
+   "xm": "Dinamakan sempena pengasas Rashid Hussain."
+  },
+  {
+   "k": "mb2-002",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian bank was founded by Kwek Hong Png's family group as part of a conglomerate with the same name?",
+   "ms": "Bank Malaysia manakah sebahagian kumpulan konglomerat dengan nama yang sama, Hong Leong?",
+   "o": [
+    [
+     "Alliance Bank",
+     "Alliance Bank"
+    ],
+    [
+     "Public Bank",
+     "Public Bank"
+    ],
+    [
+     "Hong Leong Bank",
+     "Hong Leong Bank"
+    ],
+    [
+     "AmBank",
+     "AmBank"
+    ]
+   ],
+   "a": 2,
+   "xe": "Hong Leong Group also has businesses in Singapore.",
+   "xm": "Kumpulan Hong Leong juga berniaga di Singapura."
+  },
+  {
+   "k": "mb2-003",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian bank is a cooperative bank for members and civil servants?",
+   "ms": "Bank Malaysia manakah bank koperasi untuk ahli dan penjawat awam?",
+   "o": [
+    [
+     "Bank Islam",
+     "Bank Islam"
+    ],
+    [
+     "Maybank",
+     "Maybank"
+    ],
+    [
+     "Bank Rakyat",
+     "Bank Rakyat"
+    ],
+    [
+     "BSN",
+     "BSN"
+    ]
+   ],
+   "a": 2,
+   "xe": "Founded in 1954.",
+   "xm": "Diasaskan pada 1954."
+  },
+  {
+   "k": "mb2-004",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'BSN' stand for?",
+   "ms": "Apakah maksud 'BSN'?",
+   "o": [
+    [
+     "Badan Simpanan Negeri",
+     "Badan Simpanan Negeri"
+    ],
+    [
+     "Bank Sentral Negara",
+     "Bank Sentral Negara"
+    ],
+    [
+     "Bank Simpanan Nasional",
+     "Bank Simpanan Nasional"
+    ],
+    [
+     "Bank Sejahtera Nasional",
+     "Bank Sejahtera Nasional"
+    ]
+   ],
+   "a": 2,
+   "xe": "Known for its Premium Saving Certificates.",
+   "xm": "Terkenal dengan Sijil Simpanan Premium."
+  },
+  {
+   "k": "mb2-005",
+   "t": "MC",
+   "d": "H",
+   "en": "Which BSN product is a savings certificate with lucky draws?",
+   "ms": "Produk BSN manakah sijil simpanan dengan cabutan bertuah?",
+   "o": [
+    [
+     "KWSP",
+     "KWSP"
+    ],
+    [
+     "Tabung Haji",
+     "Tabung Haji"
+    ],
+    [
+     "Sijil Simpanan Premium (SSP)",
+     "Sijil Simpanan Premium (SSP)"
+    ],
+    [
+     "ASB",
+     "ASB"
+    ]
+   ],
+   "a": 2,
+   "xe": "You keep your savings and can win prizes.",
+   "xm": "Simpanan kekal dan boleh memenangi hadiah."
+  },
+  {
+   "k": "mb2-006",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the Malaysian retirement savings fund for private-sector workers?",
+   "ms": "Apakah dana simpanan persaraan Malaysia untuk pekerja swasta?",
+   "o": [
+    [
+     "PNB",
+     "PNB"
+    ],
+    [
+     "Tabung Haji",
+     "Tabung Haji"
+    ],
+    [
+     "KWAP",
+     "KWAP"
+    ],
+    [
+     "KWSP (EPF)",
+     "KWSP (EPF)"
+    ]
+   ],
+   "a": 3,
+   "xe": "Both employer and employee contribute.",
+   "xm": "Majikan dan pekerja mencarum."
+  },
+  {
+   "k": "mb2-007",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'PERKESO' (SOCSO) provide?",
+   "ms": "Apakah yang disediakan oleh 'PERKESO' (SOCSO)?",
+   "o": [
+    [
+     "Student loans",
+     "Pinjaman pelajar"
+    ],
+    [
+     "Hajj savings",
+     "Simpanan haji"
+    ],
+    [
+     "Social security for workers' injuries",
+     "Keselamatan sosial untuk kecederaan pekerja"
+    ],
+    [
+     "Home loans",
+     "Pinjaman rumah"
+    ]
+   ],
+   "a": 2,
+   "xe": "It covers work accidents and invalidity.",
+   "xm": "Ia melindungi kemalangan kerja dan keilatan."
+  },
+  {
+   "k": "mb2-008",
+   "t": "MC",
+   "d": "H",
+   "en": "Which agency manages Amanah Saham funds such as ASB?",
+   "ms": "Agensi manakah menguruskan dana Amanah Saham seperti ASB?",
+   "o": [
+    [
+     "PNB (Permodalan Nasional Berhad)",
+     "PNB (Permodalan Nasional Berhad)"
+    ],
+    [
+     "Khazanah",
+     "Khazanah"
+    ],
+    [
+     "KWSP",
+     "KWSP"
+    ],
+    [
+     "Bank Negara",
+     "Bank Negara"
+    ]
+   ],
+   "a": 0,
+   "xe": "Founded in 1978.",
+   "xm": "Diasaskan pada 1978."
+  },
+  {
+   "k": "mb2-009",
+   "t": "MC",
+   "d": "H",
+   "en": "What is Malaysia's central bank?",
+   "ms": "Apakah bank pusat Malaysia?",
+   "o": [
+    [
+     "Bank Negara Malaysia",
+     "Bank Negara Malaysia"
+    ],
+    [
+     "CIMB",
+     "CIMB"
+    ],
+    [
+     "Bank Rakyat",
+     "Bank Rakyat"
+    ],
+    [
+     "Maybank",
+     "Maybank"
+    ]
+   ],
+   "a": 0,
+   "xe": "It sets the Overnight Policy Rate.",
+   "xm": "Ia menetapkan Kadar Dasar Semalaman."
+  },
+  {
+   "k": "mb2-010",
+   "t": "MC",
+   "d": "H",
+   "en": "What is Malaysia's stock exchange called?",
+   "ms": "Apakah nama bursa saham Malaysia?",
+   "o": [
+    [
+     "KLSE Exchange",
+     "Bursa KLSE"
+    ],
+    [
+     "SGX",
+     "SGX"
+    ],
+    [
+     "MESDAQ Board",
+     "Lembaga MESDAQ"
+    ],
+    [
+     "Bursa Malaysia",
+     "Bursa Malaysia"
+    ]
+   ],
+   "a": 3,
+   "xe": "It was formerly the KLSE.",
+   "xm": "Dahulunya KLSE."
+  },
+  {
+   "k": "mb2-011",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the main stock index of Bursa Malaysia?",
+   "ms": "Apakah indeks saham utama Bursa Malaysia?",
+   "o": [
+    [
+     "Hang Seng",
+     "Hang Seng"
+    ],
+    [
+     "SET Index",
+     "Indeks SET"
+    ],
+    [
+     "FBM KLCI",
+     "FBM KLCI"
+    ],
+    [
+     "STI",
+     "STI"
+    ]
+   ],
+   "a": 2,
+   "xe": "It tracks 30 large companies.",
+   "xm": "Ia menjejak 30 syarikat besar."
+  },
+  {
+   "k": "mb2-012",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian telco is owned by Telekom Malaysia and offers mobile service?",
+   "ms": "Telco Malaysia manakah dimiliki Telekom Malaysia dan menawarkan perkhidmatan mudah alih?",
+   "o": [
+    [
+     "Unifi Mobile",
+     "Unifi Mobile"
+    ],
+    [
+     "CelcomDigi",
+     "CelcomDigi"
+    ],
+    [
+     "Maxis",
+     "Maxis"
+    ],
+    [
+     "U Mobile",
+     "U Mobile"
+    ]
+   ],
+   "a": 0,
+   "xe": "Formerly Webe.",
+   "xm": "Dahulunya Webe."
+  },
+  {
+   "k": "mb2-013",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian telco has an orange logo and was launched in 2008?",
+   "ms": "Telco Malaysia manakah berlogo oren dan dilancarkan pada 2008?",
+   "o": [
+    [
+     "Maxis",
+     "Maxis"
+    ],
+    [
+     "Digi",
+     "Digi"
+    ],
+    [
+     "Celcom",
+     "Celcom"
+    ],
+    [
+     "U Mobile",
+     "U Mobile"
+    ]
+   ],
+   "a": 3,
+   "xe": "It grew with cheap data plans.",
+   "xm": "Ia berkembang dengan pelan data murah."
+  },
+  {
+   "k": "mb2-014",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian group owns Celcom's former parent company?",
+   "ms": "Kumpulan Malaysia manakah memiliki syarikat induk bekas Celcom?",
+   "o": [
+    [
+     "Axiata",
+     "Axiata"
+    ],
+    [
+     "Maxis",
+     "Maxis"
+    ],
+    [
+     "Telekom Malaysia",
+     "Telekom Malaysia"
+    ],
+    [
+     "Petronas",
+     "Petronas"
+    ]
+   ],
+   "a": 0,
+   "xe": "Axiata also runs telcos in other Asian countries.",
+   "xm": "Axiata juga mengendalikan telco di negara Asia lain."
+  },
+  {
+   "k": "mb2-015",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian e-wallet is owned by Axiata?",
+   "ms": "E-dompet Malaysia manakah dimiliki Axiata?",
+   "o": [
+    [
+     "Boost",
+     "Boost"
+    ],
+    [
+     "GrabPay",
+     "GrabPay"
+    ],
+    [
+     "BigPay",
+     "BigPay"
+    ],
+    [
+     "Touch 'n Go eWallet",
+     "Touch 'n Go eWallet"
+    ]
+   ],
+   "a": 0,
+   "xe": "It has an orange theme.",
+   "xm": "Ia bertema oren."
+  },
+  {
+   "k": "mb2-016",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian conglomerate founded by Yeoh Tiong Lay runs power, cement and hotels?",
+   "ms": "Konglomerat Malaysia manakah diasaskan Yeoh Tiong Lay mengendalikan tenaga, simen dan hotel?",
+   "o": [
+    [
+     "Genting",
+     "Genting"
+    ],
+    [
+     "YTL Corporation",
+     "YTL Corporation"
+    ],
+    [
+     "Berjaya",
+     "Berjaya"
+    ],
+    [
+     "Sunway",
+     "Sunway"
+    ]
+   ],
+   "a": 1,
+   "xe": "Also involved in YES 4G.",
+   "xm": "Juga terlibat dengan YES 4G."
+  },
+  {
+   "k": "mb2-017",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian group runs Sports Toto and the Berjaya Times Square mall?",
+   "ms": "Kumpulan Malaysia manakah mengendalikan Sports Toto dan pusat beli-belah Berjaya Times Square?",
+   "o": [
+    [
+     "YTL",
+     "YTL"
+    ],
+    [
+     "Sunway",
+     "Sunway"
+    ],
+    [
+     "Genting",
+     "Genting"
+    ],
+    [
+     "Berjaya Group",
+     "Berjaya Group"
+    ]
+   ],
+   "a": 3,
+   "xe": "Founded by Vincent Tan in 1984.",
+   "xm": "Diasaskan oleh Vincent Tan pada 1984."
+  },
+  {
+   "k": "mb2-018",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian construction company built the Klang Valley MRT lines with MMC?",
+   "ms": "Syarikat pembinaan Malaysia manakah membina laluan MRT Lembah Klang bersama MMC?",
+   "o": [
+    [
+     "IJM",
+     "IJM"
+    ],
+    [
+     "WCT",
+     "WCT"
+    ],
+    [
+     "Sunway Construction",
+     "Sunway Construction"
+    ],
+    [
+     "Gamuda",
+     "Gamuda"
+    ]
+   ],
+   "a": 3,
+   "xe": "Also built the SMART Tunnel.",
+   "xm": "Juga membina Terowong SMART."
+  },
+  {
+   "k": "mb2-019",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian company is a big name in plantations, property and industrial equipment, founded by British planters?",
+   "ms": "Syarikat Malaysia manakah nama besar dalam perladangan, hartanah dan peralatan industri, diasaskan oleh peladang British?",
+   "o": [
+    [
+     "Genting",
+     "Genting"
+    ],
+    [
+     "Felda",
+     "Felda"
+    ],
+    [
+     "IOI",
+     "IOI"
+    ],
+    [
+     "Sime Darby",
+     "Sime Darby"
+    ]
+   ],
+   "a": 3,
+   "xe": "It later split into three listed companies.",
+   "xm": "Ia kemudian dipecah kepada tiga syarikat tersenarai."
+  },
+  {
+   "k": "mb2-020",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian group, founded by Lee Shin Cheng, is a major palm oil player?",
+   "ms": "Kumpulan Malaysia manakah, diasaskan Lee Shin Cheng, pemain utama minyak sawit?",
+   "o": [
+    [
+     "IOI Group",
+     "IOI Group"
+    ],
+    [
+     "FGV",
+     "FGV"
+    ],
+    [
+     "Sime Darby",
+     "Sime Darby"
+    ],
+    [
+     "KLK",
+     "KLK"
+    ]
+   ],
+   "a": 0,
+   "xe": "It also owns IOI City Mall.",
+   "xm": "Ia juga memiliki IOI City Mall."
+  },
+  {
+   "k": "mb2-021",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'KLK' stand for in Malaysian plantations?",
+   "ms": "Apakah maksud 'KLK' dalam perladangan Malaysia?",
+   "o": [
+    [
+     "Kuala Langat Kebun",
+     "Kuala Langat Kebun"
+    ],
+    [
+     "Kuala Lumpur Kepong",
+     "Kuala Lumpur Kepong"
+    ],
+    [
+     "Kelantan Ladang Kelapa",
+     "Kelantan Ladang Kelapa"
+    ],
+    [
+     "Kedah Ladang Kopi",
+     "Kedah Ladang Kopi"
+    ]
+   ],
+   "a": 1,
+   "xe": "One of the largest plantation groups.",
+   "xm": "Antara kumpulan perladangan terbesar."
+  },
+  {
+   "k": "mb2-022",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian company is listed as the arm of FELDA?",
+   "ms": "Syarikat Malaysia manakah bertindak sebagai cabang tersenarai FELDA?",
+   "o": [
+    [
+     "KLK",
+     "KLK"
+    ],
+    [
+     "Sime Darby Plantation",
+     "Sime Darby Plantation"
+    ],
+    [
+     "FGV Holdings",
+     "FGV Holdings"
+    ],
+    [
+     "IOI",
+     "IOI"
+    ]
+   ],
+   "a": 2,
+   "xe": "Listed in 2012.",
+   "xm": "Disenaraikan pada 2012."
+  },
+  {
+   "k": "mb2-023",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian rubber glove maker is based in Klang and is one of the 'big four'?",
+   "ms": "Pembuat sarung tangan getah Malaysia manakah berpangkalan di Klang dan antara 'empat besar'?",
+   "o": [
+    [
+     "Top Glove",
+     "Top Glove"
+    ],
+    [
+     "Kossan",
+     "Kossan"
+    ],
+    [
+     "Hartalega",
+     "Hartalega"
+    ],
+    [
+     "Supermax",
+     "Supermax"
+    ]
+   ],
+   "a": 2,
+   "xe": "Known for nitrile gloves.",
+   "xm": "Terkenal dengan sarung tangan nitril."
+  },
+  {
+   "k": "mb2-024",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian property developer is known for 'Setia' townships?",
+   "ms": "Pemaju hartanah Malaysia manakah terkenal dengan perbandaran 'Setia'?",
+   "o": [
+    [
+     "EcoWorld",
+     "EcoWorld"
+    ],
+    [
+     "S P Setia",
+     "S P Setia"
+    ],
+    [
+     "Mah Sing",
+     "Mah Sing"
+    ],
+    [
+     "UEM Sunrise",
+     "UEM Sunrise"
+    ]
+   ],
+   "a": 1,
+   "xe": "Projects include Setia Alam.",
+   "xm": "Projek termasuk Setia Alam."
+  },
+  {
+   "k": "mb2-025",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Kuala Lumpur mall has the iconic 'Times Square' name?",
+   "ms": "Pusat beli-belah KL manakah bernama 'Times Square'?",
+   "o": [
+    [
+     "Mid Valley Megamall",
+     "Mid Valley Megamall"
+    ],
+    [
+     "Sunway Pyramid",
+     "Sunway Pyramid"
+    ],
+    [
+     "Pavilion KL",
+     "Pavilion KL"
+    ],
+    [
+     "Berjaya Times Square",
+     "Berjaya Times Square"
+    ]
+   ],
+   "a": 3,
+   "xe": "It once had an indoor theme park.",
+   "xm": "Ia pernah mempunyai taman tema dalam bangunan."
+  },
+  {
+   "k": "mb2-026",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Sunway mall is shaped like an Egyptian pyramid with a lion entrance?",
+   "ms": "Pusat beli-belah Sunway manakah berbentuk piramid Mesir dengan pintu masuk singa?",
+   "o": [
+    [
+     "Sunway Putra",
+     "Sunway Putra"
+    ],
+    [
+     "Sunway Carnival",
+     "Sunway Carnival"
+    ],
+    [
+     "Sunway Velocity",
+     "Sunway Velocity"
+    ],
+    [
+     "Sunway Pyramid",
+     "Sunway Pyramid"
+    ]
+   ],
+   "a": 3,
+   "xe": "It has an ice rink.",
+   "xm": "Ia mempunyai gelanggang ais."
+  },
+  {
+   "k": "mb2-027",
+   "t": "MC",
+   "d": "H",
+   "en": "Which KL mall is in Bukit Bintang and is known for luxury brands and a crystal fountain?",
+   "ms": "Pusat beli-belah KL manakah di Bukit Bintang terkenal dengan jenama mewah dan air pancut kristal?",
+   "o": [
+    [
+     "Pavilion KL",
+     "Pavilion KL"
+    ],
+    [
+     "Lot 10",
+     "Lot 10"
+    ],
+    [
+     "Suria KLCC",
+     "Suria KLCC"
+    ],
+    [
+     "The Gardens Mall",
+     "The Gardens Mall"
+    ]
+   ],
+   "a": 0,
+   "xe": "Opened in 2007.",
+   "xm": "Dibuka pada 2007."
+  },
+  {
+   "k": "mb2-028",
+   "t": "MC",
+   "d": "H",
+   "en": "Which mall sits at the base of the Petronas Twin Towers?",
+   "ms": "Pusat beli-belah manakah terletak di kaki Menara Berkembar Petronas?",
+   "o": [
+    [
+     "Suria KLCC",
+     "Suria KLCC"
+    ],
+    [
+     "Avenue K",
+     "Avenue K"
+    ],
+    [
+     "Pavilion KL",
+     "Pavilion KL"
+    ],
+    [
+     "Lot 10",
+     "Lot 10"
+    ]
+   ],
+   "a": 0,
+   "xe": "It overlooks KLCC Park.",
+   "xm": "Ia menghadap Taman KLCC."
+  },
+  {
+   "k": "mb2-029",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian hypermarket chain was founded by Ameer Ali Mydin?",
+   "ms": "Rangkaian pasar raya besar Malaysia manakah diasaskan oleh Ameer Ali Mydin?",
+   "o": [
+    [
+     "Mydin",
+     "Mydin"
+    ],
+    [
+     "Econsave",
+     "Econsave"
+    ],
+    [
+     "Aeon Big",
+     "Aeon Big"
+    ],
+    [
+     "Giant",
+     "Giant"
+    ]
+   ],
+   "a": 0,
+   "xe": "Known for 'Mydin Mart' and wholesale.",
+   "xm": "Terkenal dengan 'Mydin Mart' dan borong."
+  },
+  {
+   "k": "mb2-030",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian supermarket chain, founded in Klang, has a red logo with 'save' in its name?",
+   "ms": "Rangkaian pasar raya Malaysia manakah, diasaskan di Klang, mempunyai 'save' dalam namanya?",
+   "o": [
+    [
+     "Mydin",
+     "Mydin"
+    ],
+    [
+     "Giant",
+     "Giant"
+    ],
+    [
+     "Econsave",
+     "Econsave"
+    ],
+    [
+     "Village Grocer",
+     "Village Grocer"
+    ]
+   ],
+   "a": 2,
+   "xe": "Known for affordable groceries.",
+   "xm": "Terkenal dengan barangan runcit mampu milik."
+  },
+  {
+   "k": "mb2-031",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian premium supermarket started in Bangsar?",
+   "ms": "Pasar raya premium Malaysia manakah bermula di Bangsar?",
+   "o": [
+    [
+     "Village Grocer",
+     "Village Grocer"
+    ],
+    [
+     "Mydin",
+     "Mydin"
+    ],
+    [
+     "Jaya Grocer",
+     "Jaya Grocer"
+    ],
+    [
+     "Econsave",
+     "Econsave"
+    ]
+   ],
+   "a": 0,
+   "xe": "Popular with expatriates.",
+   "xm": "Popular dalam kalangan ekspatriat."
+  },
+  {
+   "k": "mb2-032",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian department store chain was started by Lion Group?",
+   "ms": "Rangkaian gedung serbaneka Malaysia manakah dimulakan oleh Kumpulan Lion?",
+   "o": [
+    [
+     "Metrojaya",
+     "Metrojaya"
+    ],
+    [
+     "Parkson",
+     "Parkson"
+    ],
+    [
+     "Isetan",
+     "Isetan"
+    ],
+    [
+     "Aeon",
+     "Aeon"
+    ]
+   ],
+   "a": 1,
+   "xe": "It also opened stores in China.",
+   "xm": "Ia juga membuka kedai di China."
+  },
+  {
+   "k": "mb2-033",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian convenience chain is run by the Berjaya Group with a famous '7' logo?",
+   "ms": "Rangkaian kedai serbaneka manakah dikendalikan Kumpulan Berjaya dengan logo '7'?",
+   "o": [
+    [
+     "KK Mart",
+     "KK Mart"
+    ],
+    [
+     "7-Eleven Malaysia",
+     "7-Eleven Malaysia"
+    ],
+    [
+     "FamilyMart",
+     "FamilyMart"
+    ],
+    [
+     "myNEWS",
+     "myNEWS"
+    ]
+   ],
+   "a": 1,
+   "xe": "Malaysia's largest convenience chain.",
+   "xm": "Rangkaian kedai serbaneka terbesar Malaysia."
+  },
+  {
+   "k": "mb2-034",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian convenience chain started as a newspaper and magazine kiosk business?",
+   "ms": "Rangkaian kedai serbaneka Malaysia manakah bermula sebagai perniagaan kiosk surat khabar?",
+   "o": [
+    [
+     "KK Mart",
+     "KK Mart"
+    ],
+    [
+     "myNEWS",
+     "myNEWS"
+    ],
+    [
+     "99 Speedmart",
+     "99 Speedmart"
+    ],
+    [
+     "7-Eleven",
+     "7-Eleven"
+    ]
+   ],
+   "a": 1,
+   "xe": "Now it also bakes its own bread and pastries.",
+   "xm": "Kini ia juga membakar roti dan pastri sendiri."
+  },
+  {
+   "k": "mb2-035",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian cracker brand is famous for its plain cream crackers made in Johor?",
+   "ms": "Jenama keropok Malaysia manakah terkenal dengan biskut krim biasa buatan Johor?",
+   "o": [
+    [
+     "Munchy's",
+     "Munchy's"
+    ],
+    [
+     "Julie's",
+     "Julie's"
+    ],
+    [
+     "Hup Seng",
+     "Hup Seng"
+    ],
+    [
+     "Jacob's",
+     "Jacob's"
+    ]
+   ],
+   "a": 2,
+   "xe": "Its red-and-white tin is iconic.",
+   "xm": "Tin merah-putihnya ikonik."
+  },
+  {
+   "k": "mb2-036",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian snack brand makes 'Super Ring' cheese snacks?",
+   "ms": "Jenama snek Malaysia manakah membuat snek keju 'Super Ring'?",
+   "o": [
+    [
+     "Mamee",
+     "Mamee"
+    ],
+    [
+     "Oriental Food Industries",
+     "Oriental Food Industries"
+    ],
+    [
+     "Munchy's",
+     "Munchy's"
+    ],
+    [
+     "Julie's",
+     "Julie's"
+    ]
+   ],
+   "a": 1,
+   "xe": "Based in Melaka.",
+   "xm": "Berpangkalan di Melaka."
+  },
+  {
+   "k": "mb2-037",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian chocolate brand is famous for its 'Chocolate-coated almonds'?",
+   "ms": "Jenama coklat Malaysia manakah terkenal dengan 'badam bersalut coklat'?",
+   "o": [
+    [
+     "Kinder",
+     "Kinder"
+    ],
+    [
+     "Cadbury",
+     "Cadbury"
+    ],
+    [
+     "Hershey's",
+     "Hershey's"
+    ],
+    [
+     "Beryl's",
+     "Beryl's"
+    ]
+   ],
+   "a": 3,
+   "xe": "Founded in 1995.",
+   "xm": "Diasaskan pada 1995."
+  },
+  {
+   "k": "mb2-038",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian spice brand is known for curry powder with a fan and prawn logo?",
+   "ms": "Jenama rempah Malaysia manakah terkenal dengan serbuk kari berlogo kipas dan udang?",
+   "o": [
+    [
+     "Adabi",
+     "Adabi"
+    ],
+    [
+     "Alagappa's",
+     "Alagappa's"
+    ],
+    [
+     "Cap Kipas Udang",
+     "Cap Kipas Udang"
+    ],
+    [
+     "Baba's",
+     "Baba's"
+    ]
+   ],
+   "a": 2,
+   "xe": "Its name means 'fan and prawn brand'.",
+   "xm": "Namanya bermaksud 'jenama kipas dan udang'."
+  },
+  {
+   "k": "mb2-039",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian isotonic drink is made by F&N?",
+   "ms": "Minuman isotonik Malaysia manakah dibuat oleh F&N?",
+   "o": [
+    [
+     "Gatorade",
+     "Gatorade"
+    ],
+    [
+     "Revive",
+     "Revive"
+    ],
+    [
+     "Pocari Sweat",
+     "Pocari Sweat"
+    ],
+    [
+     "100Plus",
+     "100Plus"
+    ]
+   ],
+   "a": 3,
+   "xe": "Launched in 1983.",
+   "xm": "Dilancarkan pada 1983."
+  },
+  {
+   "k": "mb2-040",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian dairy brand makes 'Vitagen' cultured milk drink?",
+   "ms": "Jenama tenusu manakah membuat minuman susu berkultur 'Vitagen'?",
+   "o": [
+    [
+     "Dutch Lady",
+     "Dutch Lady"
+    ],
+    [
+     "Marigold",
+     "Marigold"
+    ],
+    [
+     "Nestlé",
+     "Nestlé"
+    ],
+    [
+     "Malaysia Milk",
+     "Malaysia Milk"
+    ]
+   ],
+   "a": 3,
+   "xe": "Sold in packs of five small bottles.",
+   "xm": "Dijual dalam pek lima botol kecil."
+  },
+  {
+   "k": "mb2-041",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Proton model launched in 2020 is a compact SUV?",
+   "ms": "Model Proton manakah dilancarkan pada 2020 ialah SUV kompak?",
+   "o": [
+    [
+     "Persona",
+     "Persona"
+    ],
+    [
+     "Saga",
+     "Saga"
+    ],
+    [
+     "X50",
+     "X50"
+    ],
+    [
+     "X70",
+     "X70"
+    ]
+   ],
+   "a": 2,
+   "xe": "Based on a Geely design.",
+   "xm": "Berasaskan reka bentuk Geely."
+  },
+  {
+   "k": "mb2-042",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Proton model was a 1994 sporty hatchback?",
+   "ms": "Model Proton manakah hatchback sport 1994?",
+   "o": [
+    [
+     "Wira",
+     "Wira"
+    ],
+    [
+     "Satria",
+     "Satria"
+    ],
+    [
+     "Tiara",
+     "Tiara"
+    ],
+    [
+     "Putra",
+     "Putra"
+    ]
+   ],
+   "a": 1,
+   "xe": "Later revived as the Satria Neo.",
+   "xm": "Kemudian dihidupkan semula sebagai Satria Neo."
+  },
+  {
+   "k": "mb2-043",
+   "t": "MC",
+   "d": "H",
+   "en": "Which small Proton car of 1996 was based on the Citroën AX?",
+   "ms": "Kereta kecil Proton 1996 manakah berasaskan Citroën AX?",
+   "o": [
+    [
+     "Tiara",
+     "Tiara"
+    ],
+    [
+     "Kancil",
+     "Kancil"
+    ],
+    [
+     "Satria",
+     "Satria"
+    ],
+    [
+     "Savvy",
+     "Savvy"
+    ]
+   ],
+   "a": 0,
+   "xe": "Proton's smallest car of the 1990s.",
+   "xm": "Kereta Proton terkecil pada 1990-an."
+  },
+  {
+   "k": "mb2-044",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Proton pickup truck was launched in 2002?",
+   "ms": "Trak pikap Proton manakah dilancarkan pada 2002?",
+   "o": [
+    [
+     "Exora",
+     "Exora"
+    ],
+    [
+     "Putra",
+     "Putra"
+    ],
+    [
+     "Juara",
+     "Juara"
+    ],
+    [
+     "Arena",
+     "Arena"
+    ]
+   ],
+   "a": 3,
+   "xe": "Based on the Wira.",
+   "xm": "Berasaskan Wira."
+  },
+  {
+   "k": "mb2-045",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Proton coupé was launched in 1996?",
+   "ms": "Coupé Proton manakah dilancarkan pada 1996?",
+   "o": [
+    [
+     "Tiara",
+     "Tiara"
+    ],
+    [
+     "Satria",
+     "Satria"
+    ],
+    [
+     "Inspira",
+     "Inspira"
+    ],
+    [
+     "Putra",
+     "Putra"
+    ]
+   ],
+   "a": 3,
+   "xe": "A two-door version of the Wira.",
+   "xm": "Versi dua pintu Wira."
+  },
+  {
+   "k": "mb2-046",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Proton sedan of 2010 was based on the Mitsubishi Lancer?",
+   "ms": "Sedan Proton 2010 manakah berasaskan Mitsubishi Lancer?",
+   "o": [
+    [
+     "Persona",
+     "Persona"
+    ],
+    [
+     "Waja",
+     "Waja"
+    ],
+    [
+     "Inspira",
+     "Inspira"
+    ],
+    [
+     "Prevé",
+     "Prevé"
+    ]
+   ],
+   "a": 2,
+   "xe": "It shared many parts with the Lancer.",
+   "xm": "Ia berkongsi banyak komponen dengan Lancer."
+  },
+  {
+   "k": "mb2-047",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Proton small hatchback was launched in 2005, with a French engine?",
+   "ms": "Hatchback kecil Proton manakah dilancarkan pada 2005, dengan enjin Perancis?",
+   "o": [
+    [
+     "Satria Neo",
+     "Satria Neo"
+    ],
+    [
+     "Iriz",
+     "Iriz"
+    ],
+    [
+     "Tiara",
+     "Tiara"
+    ],
+    [
+     "Savvy",
+     "Savvy"
+    ]
+   ],
+   "a": 3,
+   "xe": "The engine came from Renault.",
+   "xm": "Enjin datang dari Renault."
+  },
+  {
+   "k": "mb2-048",
+   "t": "MC",
+   "d": "H",
+   "en": "Which animal is on Proton's logo?",
+   "ms": "Haiwan apakah pada logo Proton?",
+   "o": [
+    [
+     "Tiger",
+     "Harimau"
+    ],
+    [
+     "Eagle",
+     "Helang"
+    ],
+    [
+     "Kancil",
+     "Kancil"
+    ],
+    [
+     "Lion",
+     "Singa"
+    ]
+   ],
+   "a": 0,
+   "xe": "A stylised tiger head.",
+   "xm": "Kepala harimau yang digayakan."
+  },
+  {
+   "k": "mb2-049",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Perodua compact SUV was launched in 2021?",
+   "ms": "SUV kompak Perodua manakah dilancarkan pada 2021?",
+   "o": [
+    [
+     "Ativa",
+     "Ativa"
+    ],
+    [
+     "Kembara",
+     "Kembara"
+    ],
+    [
+     "Aruz",
+     "Aruz"
+    ],
+    [
+     "Nautica",
+     "Nautica"
+    ]
+   ],
+   "a": 0,
+   "xe": "Based on the Daihatsu Rocky.",
+   "xm": "Berasaskan Daihatsu Rocky."
+  },
+  {
+   "k": "mb2-050",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Perodua small hatchback of 2001 replaced the Kancil in part?",
+   "ms": "Hatchback kecil Perodua 2001 manakah sebahagiannya menggantikan Kancil?",
+   "o": [
+    [
+     "Viva",
+     "Viva"
+    ],
+    [
+     "Rusa",
+     "Rusa"
+    ],
+    [
+     "Kenari",
+     "Kenari"
+    ],
+    [
+     "Kelisa",
+     "Kelisa"
+    ]
+   ],
+   "a": 3,
+   "xe": "It was later replaced by the Viva.",
+   "xm": "Ia kemudian diganti oleh Viva."
+  },
+  {
+   "k": "mb2-051",
+   "t": "MC",
+   "d": "H",
+   "en": "Which tall Perodua hatchback from 2000 was based on the Daihatsu Move?",
+   "ms": "Hatchback tinggi Perodua manakah dari 2000 berasaskan Daihatsu Move?",
+   "o": [
+    [
+     "Kembara",
+     "Kembara"
+    ],
+    [
+     "Alza",
+     "Alza"
+    ],
+    [
+     "Kenari",
+     "Kenari"
+    ],
+    [
+     "Kelisa",
+     "Kelisa"
+    ]
+   ],
+   "a": 2,
+   "xe": "Known for its boxy shape.",
+   "xm": "Terkenal dengan bentuk kotaknya."
+  },
+  {
+   "k": "mb2-052",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian company makes handmade luxury cars with retro styling?",
+   "ms": "Syarikat Malaysia manakah membuat kereta mewah buatan tangan bergaya retro?",
+   "o": [
+    [
+     "Naza",
+     "Naza"
+    ],
+    [
+     "Inokom",
+     "Inokom"
+    ],
+    [
+     "Proton",
+     "Proton"
+    ],
+    [
+     "Bufori",
+     "Bufori"
+    ]
+   ],
+   "a": 3,
+   "xe": "Its cars have a classic 1930s look.",
+   "xm": "Keretanya berpenampilan klasik 1930-an."
+  },
+  {
+   "k": "mb2-053",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian group assembled Kia cars and made the 'Ria' MPV?",
+   "ms": "Kumpulan Malaysia manakah memasang kereta Kia dan membuat MPV 'Ria'?",
+   "o": [
+    [
+     "Berjaya",
+     "Berjaya"
+    ],
+    [
+     "Naza",
+     "Naza"
+    ],
+    [
+     "DRB-Hicom",
+     "DRB-Hicom"
+    ],
+    [
+     "Sime Darby",
+     "Sime Darby"
+    ]
+   ],
+   "a": 1,
+   "xe": "Founded by SM Nasimuddin Amin.",
+   "xm": "Diasaskan oleh SM Nasimuddin Amin."
+  },
+  {
+   "k": "mb2-054",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian company built the 'Gempita' armoured vehicle?",
+   "ms": "Syarikat Malaysia manakah membina kenderaan perisai 'Gempita'?",
+   "o": [
+    [
+     "Proton",
+     "Proton"
+    ],
+    [
+     "Modenas",
+     "Modenas"
+    ],
+    [
+     "DefTech",
+     "DefTech"
+    ],
+    [
+     "Naza",
+     "Naza"
+    ]
+   ],
+   "a": 2,
+   "xe": "Part of DRB-Hicom.",
+   "xm": "Sebahagian DRB-Hicom."
+  },
+  {
+   "k": "mb2-055",
+   "t": "MC",
+   "d": "H",
+   "en": "Which brand did Proton launch for its electric vehicles in 2024?",
+   "ms": "Jenama manakah dilancarkan Proton untuk kenderaan elektriknya pada 2024?",
+   "o": [
+    [
+     "Smart",
+     "Smart"
+    ],
+    [
+     "e.MAS",
+     "e.MAS"
+    ],
+    [
+     "Zeekr",
+     "Zeekr"
+    ],
+    [
+     "Lotus",
+     "Lotus"
+    ]
+   ],
+   "a": 1,
+   "xe": "Its first model was the e.MAS 7.",
+   "xm": "Model pertamanya e.MAS 7."
+  },
+  {
+   "k": "mb2-056",
+   "t": "MC",
+   "d": "H",
+   "en": "What is AirAsia's loyalty points programme called?",
+   "ms": "Apakah nama program mata kesetiaan AirAsia?",
+   "o": [
+    [
+     "Asia Miles",
+     "Asia Miles"
+    ],
+    [
+     "AirAsia rewards (formerly BIG)",
+     "AirAsia rewards (dahulunya BIG)"
+    ],
+    [
+     "KrisFlyer",
+     "KrisFlyer"
+    ],
+    [
+     "Enrich",
+     "Enrich"
+    ]
+   ],
+   "a": 1,
+   "xe": "Points can be used for flights.",
+   "xm": "Mata boleh digunakan untuk penerbangan.",
+   "s": "R"
+  },
+  {
+   "k": "mb2-057",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of AirAsia's logistics and delivery arm?",
+   "ms": "Apakah nama cabang logistik dan penghantaran AirAsia?",
+   "o": [
+    [
+     "Lalamove",
+     "Lalamove"
+    ],
+    [
+     "Pos Laju",
+     "Pos Laju"
+    ],
+    [
+     "Teleport",
+     "Teleport"
+    ],
+    [
+     "GDex",
+     "GDex"
+    ]
+   ],
+   "a": 2,
+   "xe": "It uses spare cargo space on flights.",
+   "xm": "Ia menggunakan ruang kargo kosong dalam penerbangan."
+  },
+  {
+   "k": "mb2-058",
+   "t": "MC",
+   "d": "H",
+   "en": "Which fintech card and app was started by AirAsia?",
+   "ms": "Kad dan aplikasi fintech manakah dimulakan oleh AirAsia?",
+   "o": [
+    [
+     "ShopeePay",
+     "ShopeePay"
+    ],
+    [
+     "Boost",
+     "Boost"
+    ],
+    [
+     "BigPay",
+     "BigPay"
+    ],
+    [
+     "GrabPay",
+     "GrabPay"
+    ]
+   ],
+   "a": 2,
+   "xe": "A prepaid card with low foreign fees.",
+   "xm": "Kad prabayar dengan caj asing rendah."
+  },
+  {
+   "k": "mb2-059",
+   "t": "MC",
+   "d": "H",
+   "en": "Which group is the parent company of Malaysia Airlines?",
+   "ms": "Kumpulan manakah syarikat induk Malaysia Airlines?",
+   "o": [
+    [
+     "Malaysia Aviation Group (MAG)",
+     "Malaysia Aviation Group (MAG)"
+    ],
+    [
+     "DRB-Hicom",
+     "DRB-Hicom"
+    ],
+    [
+     "Khazanah Aviation",
+     "Khazanah Aviation"
+    ],
+    [
+     "Capital A",
+     "Capital A"
+    ]
+   ],
+   "a": 0,
+   "xe": "It also owns Firefly and MASwings.",
+   "xm": "Ia juga memiliki Firefly dan MASwings."
+  },
+  {
+   "k": "mb2-060",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian airline stopped flying suddenly in October 2023?",
+   "ms": "Syarikat penerbangan Malaysia manakah berhenti terbang secara tiba-tiba pada Oktober 2023?",
+   "o": [
+    [
+     "MASwings",
+     "MASwings"
+    ],
+    [
+     "Firefly",
+     "Firefly"
+    ],
+    [
+     "MYAirline",
+     "MYAirline"
+    ],
+    [
+     "Batik Air",
+     "Batik Air"
+    ]
+   ],
+   "a": 2,
+   "xe": "It had started flights only in 2022.",
+   "xm": "Ia baru mula terbang pada 2022."
+  },
+  {
+   "k": "mb2-061",
+   "t": "MC",
+   "d": "H",
+   "en": "Which traditional outfit is worn by Malaysia Airlines' female cabin crew?",
+   "ms": "Pakaian tradisional manakah dipakai anak kapal wanita Malaysia Airlines?",
+   "o": [
+    [
+     "Sari",
+     "Sari"
+    ],
+    [
+     "Baju kurung only",
+     "Baju kurung sahaja"
+    ],
+    [
+     "Sarong kebaya",
+     "Sarong kebaya"
+    ],
+    [
+     "Cheongsam",
+     "Cheongsam"
+    ]
+   ],
+   "a": 2,
+   "xe": "Its batik pattern is iconic.",
+   "xm": "Corak batiknya ikonik."
+  },
+  {
+   "k": "mb2-062",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Petronas fuel brand is sold at its stations?",
+   "ms": "Jenama bahan api Petronas manakah dijual di stesennya?",
+   "o": [
+    [
+     "Blaze",
+     "Blaze"
+    ],
+    [
+     "V-Power",
+     "V-Power"
+    ],
+    [
+     "Techron",
+     "Techron"
+    ],
+    [
+     "Primax",
+     "Primax"
+    ]
+   ],
+   "a": 3,
+   "xe": "Primax 95 and 97 are common.",
+   "xm": "Primax 95 dan 97 biasa."
+  },
+  {
+   "k": "mb2-063",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Petronas subsidiary runs its petrol stations in Malaysia?",
+   "ms": "Anak syarikat Petronas manakah mengendalikan stesen minyaknya di Malaysia?",
+   "o": [
+    [
+     "Petronas Carigali",
+     "Petronas Carigali"
+    ],
+    [
+     "Petronas Dagangan",
+     "Petronas Dagangan"
+    ],
+    [
+     "Petronas Gas",
+     "Petronas Gas"
+    ],
+    [
+     "Petronas Chemicals",
+     "Petronas Chemicals"
+    ]
+   ],
+   "a": 1,
+   "xe": "Listed on Bursa Malaysia.",
+   "xm": "Disenaraikan di Bursa Malaysia."
+  },
+  {
+   "k": "mb2-064",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Swiss F1 team used Petronas-branded engines from 1997 to 2005?",
+   "ms": "Pasukan F1 Switzerland manakah menggunakan enjin berjenama Petronas dari 1997 hingga 2005?",
+   "o": [
+    [
+     "Toro Rosso",
+     "Toro Rosso"
+    ],
+    [
+     "Williams",
+     "Williams"
+    ],
+    [
+     "Sauber",
+     "Sauber"
+    ],
+    [
+     "Ferrari",
+     "Ferrari"
+    ]
+   ],
+   "a": 2,
+   "xe": "The engines were Ferrari-based.",
+   "xm": "Enjin berasaskan Ferrari."
+  },
+  {
+   "k": "mb2-065",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian-backed MotoGP satellite team raced from 2019 to 2021 with Yamaha?",
+   "ms": "Pasukan satelit MotoGP sokongan Malaysia manakah berlumba dari 2019 hingga 2021 dengan Yamaha?",
+   "o": [
+    [
+     "Tech3",
+     "Tech3"
+    ],
+    [
+     "Petronas Yamaha SRT",
+     "Petronas Yamaha SRT"
+    ],
+    [
+     "LCR Honda",
+     "LCR Honda"
+    ],
+    [
+     "Gresini",
+     "Gresini"
+    ]
+   ],
+   "a": 1,
+   "xe": "Franco Morbidelli and Fabio Quartararo rode for it.",
+   "xm": "Franco Morbidelli dan Fabio Quartararo menunggang untuknya."
+  },
+  {
+   "k": "mb2-066",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of Genting Highlands' cable car opened in 2016?",
+   "ms": "Apakah nama kereta kabel Genting Highlands yang dibuka pada 2016?",
+   "o": [
+    [
+     "Langkawi Cable Car",
+     "Langkawi Cable Car"
+    ],
+    [
+     "Genting Skyway",
+     "Genting Skyway"
+    ],
+    [
+     "Awana Skyway",
+     "Awana Skyway"
+    ],
+    [
+     "Penang Hill Railway",
+     "Penang Hill Railway"
+    ]
+   ],
+   "a": 2,
+   "xe": "It stops at Chin Swee Temple.",
+   "xm": "Ia berhenti di Kuil Chin Swee."
+  },
+  {
+   "k": "mb2-067",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Genting hotel was once listed as the world's largest hotel by rooms?",
+   "ms": "Hotel Genting manakah pernah tersenarai sebagai hotel terbesar dunia mengikut bilik?",
+   "o": [
+    [
+     "Awana Hotel",
+     "Awana Hotel"
+    ],
+    [
+     "Genting Grand",
+     "Genting Grand"
+    ],
+    [
+     "Maxims",
+     "Maxims"
+    ],
+    [
+     "First World Hotel",
+     "First World Hotel"
+    ]
+   ],
+   "a": 3,
+   "xe": "It has over 7,000 rooms.",
+   "xm": "Ia mempunyai lebih 7,000 bilik."
+  },
+  {
+   "k": "mb2-068",
+   "t": "MC",
+   "d": "H",
+   "en": "Which outdoor theme park opened at Genting Highlands in 2022?",
+   "ms": "Taman tema luar manakah dibuka di Genting Highlands pada 2022?",
+   "o": [
+    [
+     "Legoland Malaysia",
+     "Legoland Malaysia"
+    ],
+    [
+     "Desaru Coast Adventure Waterpark",
+     "Desaru Coast Adventure Waterpark"
+    ],
+    [
+     "Sunway Lagoon",
+     "Sunway Lagoon"
+    ],
+    [
+     "Genting SkyWorlds",
+     "Genting SkyWorlds"
+    ]
+   ],
+   "a": 3,
+   "xe": "It has movie-themed zones.",
+   "xm": "Ia mempunyai zon bertema filem."
+  },
+  {
+   "k": "mb2-069",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Singapore resort is owned by the Genting Group?",
+   "ms": "Resort Singapura manakah dimiliki Kumpulan Genting?",
+   "o": [
+    [
+     "Marina Bay Sands",
+     "Marina Bay Sands"
+    ],
+    [
+     "Jewel Changi",
+     "Jewel Changi"
+    ],
+    [
+     "Raffles Hotel",
+     "Raffles Hotel"
+    ],
+    [
+     "Resorts World Sentosa",
+     "Resorts World Sentosa"
+    ]
+   ],
+   "a": 3,
+   "xe": "It includes Universal Studios Singapore.",
+   "xm": "Ia termasuk Universal Studios Singapore."
+  },
+  {
+   "k": "mb2-070",
+   "t": "MC",
+   "d": "H",
+   "en": "Which British water company is owned by YTL?",
+   "ms": "Syarikat air British manakah dimiliki YTL?",
+   "o": [
+    [
+     "Severn Trent",
+     "Severn Trent"
+    ],
+    [
+     "Wessex Water",
+     "Wessex Water"
+    ],
+    [
+     "Thames Water",
+     "Thames Water"
+    ],
+    [
+     "Anglian Water",
+     "Anglian Water"
+    ]
+   ],
+   "a": 1,
+   "xe": "It serves south-west England.",
+   "xm": "Ia berkhidmat di barat daya England."
+  },
+  {
+   "k": "mb2-071",
+   "t": "MC",
+   "d": "H",
+   "en": "Which YTL subsidiary runs the KLIA Ekspres train?",
+   "ms": "Anak syarikat YTL manakah mengendalikan kereta api KLIA Ekspres?",
+   "o": [
+    [
+     "Prasarana",
+     "Prasarana"
+    ],
+    [
+     "KTMB",
+     "KTMB"
+    ],
+    [
+     "MRT Corp",
+     "MRT Corp"
+    ],
+    [
+     "Express Rail Link (ERL)",
+     "Express Rail Link (ERL)"
+    ]
+   ],
+   "a": 3,
+   "xe": "It opened in 2002.",
+   "xm": "Ia dibuka pada 2002."
+  },
+  {
+   "k": "mb2-072",
+   "t": "MC",
+   "d": "H",
+   "en": "Which body was Tenaga Nasional formed from in 1990?",
+   "ms": "Badan manakah menjadi asal Tenaga Nasional pada 1990?",
+   "o": [
+    [
+     "Jabatan Kerja Raya",
+     "JKR"
+    ],
+    [
+     "Telekom Malaysia",
+     "Telekom Malaysia"
+    ],
+    [
+     "Lembaga Letrik Negara (LLN)",
+     "Lembaga Letrik Negara (LLN)"
+    ],
+    [
+     "Petronas",
+     "Petronas"
+    ]
+   ],
+   "a": 2,
+   "xe": "LLN was set up in 1949.",
+   "xm": "LLN ditubuhkan pada 1949."
+  },
+  {
+   "k": "mb2-073",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company supplies electricity in Sarawak?",
+   "ms": "Syarikat manakah membekalkan elektrik di Sarawak?",
+   "o": [
+    [
+     "SESB",
+     "SESB"
+    ],
+    [
+     "Sarawak Energy",
+     "Sarawak Energy"
+    ],
+    [
+     "Petronas",
+     "Petronas"
+    ],
+    [
+     "TNB",
+     "TNB"
+    ]
+   ],
+   "a": 1,
+   "xe": "TNB does not serve Sarawak.",
+   "xm": "TNB tidak berkhidmat di Sarawak."
+  },
+  {
+   "k": "mb2-074",
+   "t": "MC",
+   "d": "H",
+   "en": "What was Telekom Malaysia's older broadband service before Unifi became dominant?",
+   "ms": "Apakah perkhidmatan jalur lebar lama Telekom Malaysia sebelum Unifi mendominasi?",
+   "o": [
+    [
+     "Jaring",
+     "Jaring"
+    ],
+    [
+     "Yes 4G",
+     "Yes 4G"
+    ],
+    [
+     "Time Fibre",
+     "Time Fibre"
+    ],
+    [
+     "Streamyx",
+     "Streamyx"
+    ]
+   ],
+   "a": 3,
+   "xe": "It used ADSL over phone lines.",
+   "xm": "Ia menggunakan ADSL melalui talian telefon."
+  },
+  {
+   "k": "mb2-075",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Norwegian company owned Digi before the CelcomDigi merger?",
+   "ms": "Syarikat Norway manakah memiliki Digi sebelum penggabungan CelcomDigi?",
+   "o": [
+    [
+     "Telenor",
+     "Telenor"
+    ],
+    [
+     "Ericsson",
+     "Ericsson"
+    ],
+    [
+     "Nokia",
+     "Nokia"
+    ],
+    [
+     "Equinor",
+     "Equinor"
+    ]
+   ],
+   "a": 0,
+   "xe": "Digi's colour was yellow.",
+   "xm": "Warna Digi kuning."
+  },
+  {
+   "k": "mb2-076",
+   "t": "MC",
+   "d": "H",
+   "en": "What is Celcom's prepaid brand?",
+   "ms": "Apakah jenama prabayar Celcom?",
+   "o": [
+    [
+     "Hotlink",
+     "Hotlink"
+    ],
+    [
+     "Giler",
+     "Giler"
+    ],
+    [
+     "Digi Prepaid",
+     "Digi Prepaid"
+    ],
+    [
+     "Xpax",
+     "Xpax"
+    ]
+   ],
+   "a": 3,
+   "xe": "Popular with students.",
+   "xm": "Popular dalam kalangan pelajar."
+  },
+  {
+   "k": "mb2-077",
+   "t": "MC",
+   "d": "H",
+   "en": "Which free-to-view satellite TV service is offered by Astro?",
+   "ms": "Perkhidmatan TV satelit percuma manakah ditawarkan Astro?",
+   "o": [
+    [
+     "Tonton",
+     "Tonton"
+    ],
+    [
+     "MYTV",
+     "MYTV"
+    ],
+    [
+     "NJOI",
+     "NJOI"
+    ],
+    [
+     "sooka",
+     "sooka"
+    ]
+   ],
+   "a": 2,
+   "xe": "Needs a dish but no monthly fee.",
+   "xm": "Memerlukan piring tetapi tiada yuran bulanan."
+  },
+  {
+   "k": "mb2-078",
+   "t": "MC",
+   "d": "H",
+   "en": "Which streaming service was launched by Astro in 2021?",
+   "ms": "Perkhidmatan penstriman manakah dilancarkan Astro pada 2021?",
+   "o": [
+    [
+     "sooka",
+     "sooka"
+    ],
+    [
+     "Tonton",
+     "Tonton"
+    ],
+    [
+     "Viu",
+     "Viu"
+    ],
+    [
+     "iflix",
+     "iflix"
+    ]
+   ],
+   "a": 0,
+   "xe": "Known for live sports and local shows.",
+   "xm": "Terkenal dengan sukan langsung dan rancangan tempatan."
+  },
+  {
+   "k": "mb2-079",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian media group owns TV3, NTV7, 8TV and TV9?",
+   "ms": "Kumpulan media Malaysia manakah memiliki TV3, NTV7, 8TV dan TV9?",
+   "o": [
+    [
+     "Utusan Group",
+     "Utusan Group"
+    ],
+    [
+     "Astro",
+     "Astro"
+    ],
+    [
+     "Media Prima",
+     "Media Prima"
+    ],
+    [
+     "RTM",
+     "RTM"
+    ]
+   ],
+   "a": 2,
+   "xe": "Also owns Tonton.",
+   "xm": "Juga memiliki Tonton."
+  },
+  {
+   "k": "mb2-080",
+   "t": "MC",
+   "d": "H",
+   "en": "Which public broadcaster runs TV1 and TV2?",
+   "ms": "Penyiar awam manakah mengendalikan TV1 dan TV2?",
+   "o": [
+    [
+     "RTM",
+     "RTM"
+    ],
+    [
+     "Media Prima",
+     "Media Prima"
+    ],
+    [
+     "Astro",
+     "Astro"
+    ],
+    [
+     "Bernama",
+     "Bernama"
+    ]
+   ],
+   "a": 0,
+   "xe": "Radio Televisyen Malaysia.",
+   "xm": "Radio Televisyen Malaysia."
+  },
+  {
+   "k": "mb2-081",
+   "t": "MC",
+   "d": "H",
+   "en": "Which is the oldest English-language newspaper in Malaysia, traced to 1845?",
+   "ms": "Manakah akhbar bahasa Inggeris tertua di Malaysia, berasal dari 1845?",
+   "o": [
+    [
+     "The Star",
+     "The Star"
+    ],
+    [
+     "The Edge",
+     "The Edge"
+    ],
+    [
+     "Malay Mail",
+     "Malay Mail"
+    ],
+    [
+     "New Straits Times",
+     "New Straits Times"
+    ]
+   ],
+   "a": 3,
+   "xe": "It began as The Straits Times.",
+   "xm": "Ia bermula sebagai The Straits Times."
+  },
+  {
+   "k": "mb2-082",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian online news site was launched in 1999?",
+   "ms": "Laman berita dalam talian Malaysia manakah dilancarkan pada 1999?",
+   "o": [
+    [
+     "Malaysiakini",
+     "Malaysiakini"
+    ],
+    [
+     "The Star Online",
+     "The Star Online"
+    ],
+    [
+     "Free Malaysia Today",
+     "Free Malaysia Today"
+    ],
+    [
+     "Harian Metro",
+     "Harian Metro"
+    ]
+   ],
+   "a": 0,
+   "xe": "One of the first independent news sites.",
+   "xm": "Antara laman berita bebas terawal."
+  },
+  {
+   "k": "mb2-083",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian glove maker is based in Klang and known for its 'Kossan' brand?",
+   "ms": "Pembuat sarung tangan Malaysia manakah berpangkalan di Klang dan terkenal dengan jenama 'Kossan'?",
+   "o": [
+    [
+     "Supermax",
+     "Supermax"
+    ],
+    [
+     "Hartalega",
+     "Hartalega"
+    ],
+    [
+     "Kossan Rubber Industries",
+     "Kossan Rubber Industries"
+    ],
+    [
+     "Top Glove",
+     "Top Glove"
+    ]
+   ],
+   "a": 2,
+   "xe": "Founded in 1979.",
+   "xm": "Diasaskan pada 1979."
+  },
+  {
+   "k": "mb2-084",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian online marketplace was started for used cars in 2015?",
+   "ms": "Pasaran dalam talian Malaysia manakah dimulakan untuk kereta terpakai pada 2015?",
+   "o": [
+    [
+     "Carsome",
+     "Carsome"
+    ],
+    [
+     "Grab",
+     "Grab"
+    ],
+    [
+     "Carlist",
+     "Carlist"
+    ],
+    [
+     "Mudah.my",
+     "Mudah.my"
+    ]
+   ],
+   "a": 0,
+   "xe": "It became a unicorn in 2021.",
+   "xm": "Ia menjadi unikorn pada 2021."
+  },
+  {
+   "k": "mb2-085",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian company provides online government services like road tax renewal?",
+   "ms": "Syarikat Malaysia manakah menyediakan perkhidmatan kerajaan dalam talian seperti pembaharuan cukai jalan?",
+   "o": [
+    [
+     "Carsome",
+     "Carsome"
+    ],
+    [
+     "MyEG",
+     "MyEG"
+    ],
+    [
+     "Pos Malaysia",
+     "Pos Malaysia"
+    ],
+    [
+     "JPJ Online",
+     "JPJ Online"
+    ]
+   ],
+   "a": 1,
+   "xe": "Started in 2000.",
+   "xm": "Dimulakan pada 2000."
+  },
+  {
+   "k": "mb2-086",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian company is known for commercial drones and is from Cyberjaya?",
+   "ms": "Syarikat Malaysia manakah terkenal dengan dron komersial dan dari Cyberjaya?",
+   "o": [
+    [
+     "Carsome",
+     "Carsome"
+    ],
+    [
+     "Inari",
+     "Inari"
+    ],
+    [
+     "ViTrox",
+     "ViTrox"
+    ],
+    [
+     "Aerodyne",
+     "Aerodyne"
+    ]
+   ],
+   "a": 3,
+   "xe": "One of the largest drone service firms.",
+   "xm": "Antara firma perkhidmatan dron terbesar."
+  },
+  {
+   "k": "mb2-087",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Penang company makes automated vision inspection machines?",
+   "ms": "Syarikat Pulau Pinang manakah membuat mesin pemeriksaan visi automatik?",
+   "o": [
+    [
+     "Inari",
+     "Inari"
+    ],
+    [
+     "Top Glove",
+     "Top Glove"
+    ],
+    [
+     "Pensonic",
+     "Pensonic"
+    ],
+    [
+     "ViTrox",
+     "ViTrox"
+    ]
+   ],
+   "a": 3,
+   "xe": "Founded in 2000.",
+   "xm": "Diasaskan pada 2000."
+  },
+  {
+   "k": "mb2-088",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian classifieds site lets people sell second-hand items?",
+   "ms": "Laman iklan Malaysia manakah membolehkan orang menjual barang terpakai?",
+   "o": [
+    [
+     "Carsome",
+     "Carsome"
+    ],
+    [
+     "Lazada",
+     "Lazada"
+    ],
+    [
+     "Mudah.my",
+     "Mudah.my"
+    ],
+    [
+     "Zalora",
+     "Zalora"
+    ]
+   ],
+   "a": 2,
+   "xe": "Its name means 'easy'.",
+   "xm": "Namanya bermaksud 'mudah'."
+  },
+  {
+   "k": "mb2-089",
+   "t": "MC",
+   "d": "H",
+   "en": "Which streaming service was founded in Kuala Lumpur in 2015 by Patrick Grove's group?",
+   "ms": "Perkhidmatan penstriman manakah diasaskan di Kuala Lumpur pada 2015 oleh kumpulan Patrick Grove?",
+   "o": [
+    [
+     "sooka",
+     "sooka"
+    ],
+    [
+     "Viu",
+     "Viu"
+    ],
+    [
+     "iflix",
+     "iflix"
+    ],
+    [
+     "Tonton",
+     "Tonton"
+    ]
+   ],
+   "a": 2,
+   "xe": "It was later bought by Tencent.",
+   "xm": "Ia kemudian dibeli oleh Tencent."
+  },
+  {
+   "k": "mb2-090",
+   "t": "MC",
+   "d": "H",
+   "en": "Which device is stuck on a car windscreen to pay tolls without stopping?",
+   "ms": "Peranti manakah dilekatkan pada cermin kereta untuk membayar tol tanpa berhenti?",
+   "o": [
+    [
+     "Boost card",
+     "Kad Boost"
+    ],
+    [
+     "SmartTAG or RFID tag",
+     "SmartTAG atau tag RFID"
+    ],
+    [
+     "MyKad",
+     "MyKad"
+    ],
+    [
+     "DuitNow",
+     "DuitNow"
+    ]
+   ],
+   "a": 1,
+   "xe": "Used in Touch 'n Go lanes.",
+   "xm": "Digunakan di lorong Touch 'n Go."
+  },
+  {
+   "k": "mb2-091",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian gummy brand is famous for 'Lot 100'?",
+   "ms": "Jenama gula-gula getah Malaysia manakah terkenal dengan 'Lot 100'?",
+   "o": [
+    [
+     "Mamee",
+     "Mamee"
+    ],
+    [
+     "Apollo",
+     "Apollo"
+    ],
+    [
+     "Cocoaland",
+     "Cocoaland"
+    ],
+    [
+     "Beryl's",
+     "Beryl's"
+    ]
+   ],
+   "a": 2,
+   "xe": "Listed on Bursa Malaysia.",
+   "xm": "Disenaraikan di Bursa Malaysia."
+  },
+  {
+   "k": "mb2-092",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian snack company makes 'Mister Potato' crisps?",
+   "ms": "Syarikat snek Malaysia manakah membuat kerepek 'Mister Potato'?",
+   "o": [
+    [
+     "Oriental Food",
+     "Oriental Food"
+    ],
+    [
+     "Mamee-Double Decker",
+     "Mamee-Double Decker"
+    ],
+    [
+     "Julie's",
+     "Julie's"
+    ],
+    [
+     "Munchy's",
+     "Munchy's"
+    ]
+   ],
+   "a": 1,
+   "xe": "Launched in 1995.",
+   "xm": "Dilancarkan pada 1995."
+  },
+  {
+   "k": "mb2-093",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian biscuit brand makes 'Lexus' cream crackers?",
+   "ms": "Jenama biskut Malaysia manakah membuat biskut krim 'Lexus'?",
+   "o": [
+    [
+     "Hup Seng",
+     "Hup Seng"
+    ],
+    [
+     "Julie's",
+     "Julie's"
+    ],
+    [
+     "Munchy's",
+     "Munchy's"
+    ],
+    [
+     "Jacob's",
+     "Jacob's"
+    ]
+   ],
+   "a": 2,
+   "xe": "Based in Batu Pahat, Johor.",
+   "xm": "Berpangkalan di Batu Pahat, Johor."
+  },
+  {
+   "k": "mb2-094",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian brand is famous for 'Mexican coffee buns'?",
+   "ms": "Jenama Malaysia manakah terkenal dengan 'roti kopi Mexico'?",
+   "o": [
+    [
+     "Big Apple",
+     "Big Apple"
+    ],
+    [
+     "OldTown",
+     "OldTown"
+    ],
+    [
+     "Rotiboy",
+     "Rotiboy"
+    ],
+    [
+     "Secret Recipe",
+     "Secret Recipe"
+    ]
+   ],
+   "a": 2,
+   "xe": "Started in Penang in 1998.",
+   "xm": "Bermula di Pulau Pinang pada 1998."
+  },
+  {
+   "k": "mb2-095",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian doughnut chain was founded in 2007?",
+   "ms": "Rangkaian donat Malaysia manakah diasaskan pada 2007?",
+   "o": [
+    [
+     "J.Co",
+     "J.Co"
+    ],
+    [
+     "Big Apple Donuts",
+     "Big Apple Donuts"
+    ],
+    [
+     "Krispy Kreme",
+     "Krispy Kreme"
+    ],
+    [
+     "Dunkin'",
+     "Dunkin'"
+    ]
+   ],
+   "a": 1,
+   "xe": "Known for colourful toppings.",
+   "xm": "Terkenal dengan topping berwarna-warni."
+  },
+  {
+   "k": "mb2-096",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian Japanese-food chain is known for conveyor-belt sushi?",
+   "ms": "Rangkaian makanan Jepun Malaysia manakah terkenal dengan sushi tali sawat?",
+   "o": [
+    [
+     "Sushi Tei",
+     "Sushi Tei"
+    ],
+    [
+     "Genki Sushi",
+     "Genki Sushi"
+    ],
+    [
+     "Sushi Zanmai",
+     "Sushi Zanmai"
+    ],
+    [
+     "Sushi King",
+     "Sushi King"
+    ]
+   ],
+   "a": 3,
+   "xe": "Founded in 1995.",
+   "xm": "Diasaskan pada 1995."
+  },
+  {
+   "k": "mb2-097",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian kopitiam chain was founded in 2005 and expanded to Australia?",
+   "ms": "Rangkaian kopitiam Malaysia manakah diasaskan pada 2005 dan berkembang ke Australia?",
+   "o": [
+    [
+     "PappaRich",
+     "PappaRich"
+    ],
+    [
+     "OldTown",
+     "OldTown"
+    ],
+    [
+     "Marrybrown",
+     "Marrybrown"
+    ],
+    [
+     "Secret Recipe",
+     "Secret Recipe"
+    ]
+   ],
+   "a": 0,
+   "xe": "Known for nasi lemak and kaya toast.",
+   "xm": "Terkenal dengan nasi lemak dan roti bakar kaya."
+  },
+  {
+   "k": "mb2-098",
+   "t": "MC",
+   "d": "X",
+   "en": "Who was Petronas's first chairman?",
+   "ms": "Siapakah pengerusi pertama Petronas?",
+   "o": [
+    [
+     "Daim Zainuddin",
+     "Daim Zainuddin"
+    ],
+    [
+     "Tun Abdul Razak",
+     "Tun Abdul Razak"
+    ],
+    [
+     "Mahathir Mohamad",
+     "Mahathir Mohamad"
+    ],
+    [
+     "Tengku Razaleigh Hamzah",
+     "Tengku Razaleigh Hamzah"
+    ]
+   ],
+   "a": 3,
+   "xe": "He later became finance minister.",
+   "xm": "Beliau kemudian menjadi menteri kewangan."
+  },
+  {
+   "k": "mb2-099",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1974 law gave Petronas ownership of Malaysia's petroleum resources?",
+   "ms": "Undang-undang 1974 manakah memberi Petronas pemilikan sumber petroleum Malaysia?",
+   "o": [
+    [
+     "Petroleum Development Act",
+     "Akta Kemajuan Petroleum"
+    ],
+    [
+     "Oil and Gas Act",
+     "Akta Minyak dan Gas"
+    ],
+    [
+     "Energy Commission Act",
+     "Akta Suruhanjaya Tenaga"
+    ],
+    [
+     "Petroleum Mining Act",
+     "Akta Perlombongan Petroleum"
+    ]
+   ],
+   "a": 0,
+   "xe": "Signed in 1974.",
+   "xm": "Ditandatangani pada 1974."
+  },
+  {
+   "k": "mb2-100",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Petronas subsidiary handles exploration and production?",
+   "ms": "Anak syarikat Petronas manakah mengendalikan penerokaan dan pengeluaran?",
+   "o": [
+    [
+     "Petronas Chemicals",
+     "Petronas Chemicals"
+    ],
+    [
+     "Petronas Gas",
+     "Petronas Gas"
+    ],
+    [
+     "Petronas Dagangan",
+     "Petronas Dagangan"
+    ],
+    [
+     "Petronas Carigali",
+     "Petronas Carigali"
+    ]
+   ],
+   "a": 3,
+   "xe": "'Carigali' means 'search and dig'.",
+   "xm": "'Carigali' bermaksud 'cari dan gali'."
+  },
+  {
+   "k": "mb2-101",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Petronas floating facility was the world's first floating LNG plant?",
+   "ms": "Kemudahan terapung Petronas manakah loji LNG terapung pertama di dunia?",
+   "o": [
+    [
+     "Prelude",
+     "Prelude"
+    ],
+    [
+     "Bintulu LNG",
+     "Bintulu LNG"
+    ],
+    [
+     "PFLNG Satu",
+     "PFLNG Satu"
+    ],
+    [
+     "Kebabangan",
+     "Kebabangan"
+    ]
+   ],
+   "a": 2,
+   "xe": "Began operating in 2017.",
+   "xm": "Mula beroperasi pada 2017."
+  },
+  {
+   "k": "mb2-102",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Proton chairman was also Malaysia's prime minister?",
+   "ms": "Pengerusi Proton manakah juga perdana menteri Malaysia?",
+   "o": [
+    [
+     "Abdullah Badawi",
+     "Abdullah Badawi"
+    ],
+    [
+     "Najib Razak",
+     "Najib Razak"
+    ],
+    [
+     "Muhyiddin Yassin",
+     "Muhyiddin Yassin"
+    ],
+    [
+     "Mahathir Mohamad",
+     "Mahathir Mohamad"
+    ]
+   ],
+   "a": 3,
+   "xe": "He was Proton's chairman in the 2010s.",
+   "xm": "Beliau pengerusi Proton pada 2010-an."
+  },
+  {
+   "k": "mb2-103",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Japanese company was Proton's original technology partner?",
+   "ms": "Syarikat Jepun manakah rakan teknologi asal Proton?",
+   "o": [
+    [
+     "Mitsubishi",
+     "Mitsubishi"
+    ],
+    [
+     "Honda",
+     "Honda"
+    ],
+    [
+     "Daihatsu",
+     "Daihatsu"
+    ],
+    [
+     "Toyota",
+     "Toyota"
+    ]
+   ],
+   "a": 0,
+   "xe": "The first Saga was based on the Lancer Fiore.",
+   "xm": "Saga pertama berasaskan Lancer Fiore."
+  },
+  {
+   "k": "mb2-104",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian group took over Proton from Khazanah in 2012?",
+   "ms": "Kumpulan Malaysia manakah mengambil alih Proton daripada Khazanah pada 2012?",
+   "o": [
+    [
+     "Berjaya",
+     "Berjaya"
+    ],
+    [
+     "Naza",
+     "Naza"
+    ],
+    [
+     "Sime Darby",
+     "Sime Darby"
+    ],
+    [
+     "DRB-Hicom",
+     "DRB-Hicom"
+    ]
+   ],
+   "a": 3,
+   "xe": "Before Geely bought a stake.",
+   "xm": "Sebelum Geely membeli pegangan."
+  },
+  {
+   "k": "mb2-105",
+   "t": "MC",
+   "d": "X",
+   "en": "What percentage of Proton did Geely buy in 2017?",
+   "ms": "Berapa peratus Proton dibeli Geely pada 2017?",
+   "o": [
+    [
+     "30%",
+     "30%"
+    ],
+    [
+     "25%",
+     "25%"
+    ],
+    [
+     "51%",
+     "51%"
+    ],
+    [
+     "49.9%",
+     "49.9%"
+    ]
+   ],
+   "a": 3,
+   "xe": "DRB-Hicom kept 50.1%.",
+   "xm": "DRB-Hicom mengekalkan 50.1%."
+  },
+  {
+   "k": "mb2-106",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Proton plant town in Perak was built as its second factory?",
+   "ms": "Pekan kilang Proton di Perak manakah dibina sebagai kilang keduanya?",
+   "o": [
+    [
+     "Tanjung Malim",
+     "Tanjung Malim"
+    ],
+    [
+     "Kampar",
+     "Kampar"
+    ],
+    [
+     "Gopeng",
+     "Gopeng"
+    ],
+    [
+     "Sitiawan",
+     "Sitiawan"
+    ]
+   ],
+   "a": 0,
+   "xe": "Part of the 'Proton City' plan.",
+   "xm": "Sebahagian rancangan 'Proton City'."
+  },
+  {
+   "k": "mb2-107",
+   "t": "MC",
+   "d": "X",
+   "en": "Where is Proton's original factory?",
+   "ms": "Di manakah kilang asal Proton?",
+   "o": [
+    [
+     "Tanjung Malim",
+     "Tanjung Malim"
+    ],
+    [
+     "Rawang",
+     "Rawang"
+    ],
+    [
+     "Shah Alam",
+     "Shah Alam"
+    ],
+    [
+     "Gurun",
+     "Gurun"
+    ]
+   ],
+   "a": 2,
+   "xe": "Opened in 1985.",
+   "xm": "Dibuka pada 1985."
+  },
+  {
+   "k": "mb2-108",
+   "t": "MC",
+   "d": "X",
+   "en": "Where is Perodua's main factory?",
+   "ms": "Di manakah kilang utama Perodua?",
+   "o": [
+    [
+     "Shah Alam",
+     "Shah Alam"
+    ],
+    [
+     "Pekan",
+     "Pekan"
+    ],
+    [
+     "Rawang (Serendah)",
+     "Rawang (Serendah)"
+    ],
+    [
+     "Gurun",
+     "Gurun"
+    ]
+   ],
+   "a": 2,
+   "xe": "In Selangor.",
+   "xm": "Di Selangor."
+  },
+  {
+   "k": "mb2-109",
+   "t": "MC",
+   "d": "X",
+   "en": "Which car model has been Malaysia's best-selling car for many years?",
+   "ms": "Model kereta manakah kereta terlaris Malaysia selama bertahun-tahun?",
+   "o": [
+    [
+     "Honda City",
+     "Honda City"
+    ],
+    [
+     "Proton Saga",
+     "Proton Saga"
+    ],
+    [
+     "Perodua Myvi",
+     "Perodua Myvi"
+    ],
+    [
+     "Toyota Vios",
+     "Toyota Vios"
+    ]
+   ],
+   "a": 2,
+   "xe": "It was named 'King of the Road'.",
+   "xm": "Ia digelar 'Raja Jalan Raya'.",
+   "s": "R"
+  },
+  {
+   "k": "mb2-110",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Perodua model is Malaysia's cheapest new car for many years?",
+   "ms": "Model Perodua manakah kereta baharu termurah Malaysia selama bertahun-tahun?",
+   "o": [
+    [
+     "Bezza",
+     "Bezza"
+    ],
+    [
+     "Axia",
+     "Axia"
+    ],
+    [
+     "Alza",
+     "Alza"
+    ],
+    [
+     "Myvi",
+     "Myvi"
+    ]
+   ],
+   "a": 1,
+   "xe": "An entry-level hatchback.",
+   "xm": "Hatchback peringkat permulaan.",
+   "s": "R"
+  },
+  {
+   "k": "mb2-111",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Daihatsu model is the Perodua Myvi originally based on?",
+   "ms": "Model Daihatsu manakah asal Perodua Myvi?",
+   "o": [
+    [
+     "Daihatsu Terios",
+     "Daihatsu Terios"
+    ],
+    [
+     "Daihatsu Boon/Sirion",
+     "Daihatsu Boon/Sirion"
+    ],
+    [
+     "Daihatsu Move",
+     "Daihatsu Move"
+    ],
+    [
+     "Daihatsu Mira",
+     "Daihatsu Mira"
+    ]
+   ],
+   "a": 1,
+   "xe": "The first Myvi came in 2005.",
+   "xm": "Myvi pertama pada 2005."
+  },
+  {
+   "k": "mb2-112",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Daihatsu model was the first Kancil based on?",
+   "ms": "Model Daihatsu manakah asal Kancil pertama?",
+   "o": [
+    [
+     "Daihatsu Rocky",
+     "Daihatsu Rocky"
+    ],
+    [
+     "Daihatsu Charade",
+     "Daihatsu Charade"
+    ],
+    [
+     "Daihatsu Move",
+     "Daihatsu Move"
+    ],
+    [
+     "Daihatsu Mira",
+     "Daihatsu Mira"
+    ]
+   ],
+   "a": 3,
+   "xe": "A tiny 660cc or 850cc car.",
+   "xm": "Kereta kecil 660cc atau 850cc."
+  },
+  {
+   "k": "mb2-113",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian company owns Pos Malaysia, Proton stake and DefTech?",
+   "ms": "Syarikat Malaysia manakah memiliki Pos Malaysia, pegangan Proton dan DefTech?",
+   "o": [
+    [
+     "Sime Darby",
+     "Sime Darby"
+    ],
+    [
+     "DRB-Hicom",
+     "DRB-Hicom"
+    ],
+    [
+     "Khazanah",
+     "Khazanah"
+    ],
+    [
+     "Berjaya",
+     "Berjaya"
+    ]
+   ],
+   "a": 1,
+   "xe": "Founded as Diversified Resources Berhad.",
+   "xm": "Diasaskan sebagai Diversified Resources Berhad."
+  },
+  {
+   "k": "mb2-114",
+   "t": "MC",
+   "d": "X",
+   "en": "Who founded DRB-Hicom's predecessor, Diversified Resources Berhad?",
+   "ms": "Siapakah mengasaskan pendahulu DRB-Hicom, Diversified Resources Berhad?",
+   "o": [
+    [
+     "Halim Saad",
+     "Halim Saad"
+    ],
+    [
+     "Tony Fernandes",
+     "Tony Fernandes"
+    ],
+    [
+     "Yahaya Ahmad",
+     "Yahaya Ahmad"
+    ],
+    [
+     "Syed Mokhtar Albukhary",
+     "Syed Mokhtar Albukhary"
+    ]
+   ],
+   "a": 2,
+   "xe": "He died in a 1997 helicopter crash.",
+   "xm": "Beliau meninggal dalam nahas helikopter 1997."
+  },
+  {
+   "k": "mb2-115",
+   "t": "MC",
+   "d": "X",
+   "en": "Which tycoon controls DRB-Hicom, MMC and Bernas?",
+   "ms": "Tokoh perniagaan manakah mengawal DRB-Hicom, MMC dan Bernas?",
+   "o": [
+    [
+     "Vincent Tan",
+     "Vincent Tan"
+    ],
+    [
+     "Syed Mokhtar Albukhary",
+     "Syed Mokhtar Albukhary"
+    ],
+    [
+     "Robert Kuok",
+     "Robert Kuok"
+    ],
+    [
+     "Ananda Krishnan",
+     "Ananda Krishnan"
+    ]
+   ],
+   "a": 1,
+   "xe": "One of Malaysia's richest Bumiputera businessmen.",
+   "xm": "Antara usahawan Bumiputera terkaya Malaysia."
+  },
+  {
+   "k": "mb2-116",
+   "t": "MC",
+   "d": "X",
+   "en": "Which company holds the rice import and distribution role in Malaysia?",
+   "ms": "Syarikat manakah memegang peranan import dan pengedaran beras di Malaysia?",
+   "o": [
+    [
+     "Mydin",
+     "Mydin"
+    ],
+    [
+     "Felda",
+     "Felda"
+    ],
+    [
+     "Bernas",
+     "Bernas"
+    ],
+    [
+     "MARDI",
+     "MARDI"
+    ]
+   ],
+   "a": 2,
+   "xe": "Short for Padiberas Nasional.",
+   "xm": "Singkatan Padiberas Nasional."
+  },
+  {
+   "k": "mb2-117",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian-born tycoon founded the Shangri-La hotel chain?",
+   "ms": "Tokoh perniagaan kelahiran Malaysia manakah mengasaskan rangkaian hotel Shangri-La?",
+   "o": [
+    [
+     "Quek Leng Chan",
+     "Quek Leng Chan"
+    ],
+    [
+     "Robert Kuok",
+     "Robert Kuok"
+    ],
+    [
+     "Lim Goh Tong",
+     "Lim Goh Tong"
+    ],
+    [
+     "Vincent Tan",
+     "Vincent Tan"
+    ]
+   ],
+   "a": 1,
+   "xe": "Born in Johor Bahru in 1923.",
+   "xm": "Lahir di Johor Bahru pada 1923."
+  },
+  {
+   "k": "mb2-118",
+   "t": "MC",
+   "d": "X",
+   "en": "Which sugar company did Robert Kuok build into a giant, earning him the title 'Sugar King'?",
+   "ms": "Syarikat gula manakah dibangunkan Robert Kuok hingga beliau digelar 'Raja Gula'?",
+   "o": [
+    [
+     "Felda Sugar",
+     "Felda Sugar"
+    ],
+    [
+     "CSR",
+     "CSR"
+    ],
+    [
+     "Gula Padang Terap",
+     "Gula Padang Terap"
+    ],
+    [
+     "Malayan Sugar Manufacturing (MSM)",
+     "Malayan Sugar Manufacturing (MSM)"
+    ]
+   ],
+   "a": 3,
+   "xe": "He later founded Wilmar with his nephew.",
+   "xm": "Beliau kemudian mengasaskan Wilmar bersama anak saudaranya."
+  },
+  {
+   "k": "mb2-119",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian tycoon founded Maxis and Astro?",
+   "ms": "Tokoh perniagaan Malaysia manakah mengasaskan Maxis dan Astro?",
+   "o": [
+    [
+     "Francis Yeoh",
+     "Francis Yeoh"
+    ],
+    [
+     "Robert Kuok",
+     "Robert Kuok"
+    ],
+    [
+     "Ananda Krishnan",
+     "Ananda Krishnan"
+    ],
+    [
+     "Syed Mokhtar",
+     "Syed Mokhtar"
+    ]
+   ],
+   "a": 2,
+   "xe": "He also backed the Petronas Twin Towers project.",
+   "xm": "Beliau juga menyokong projek Menara Berkembar Petronas."
+  },
+  {
+   "k": "mb2-120",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian bank founder started Public Bank in 1966?",
+   "ms": "Pengasas bank Malaysia manakah memulakan Public Bank pada 1966?",
+   "o": [
+    [
+     "Khoo Teck Puat",
+     "Khoo Teck Puat"
+    ],
+    [
+     "Teh Hong Piow",
+     "Teh Hong Piow"
+    ],
+    [
+     "Quek Leng Chan",
+     "Quek Leng Chan"
+    ],
+    [
+     "Tan Sri Jeffrey Cheah",
+     "Tan Sri Jeffrey Cheah"
+    ]
+   ],
+   "a": 1,
+   "xe": "He chaired it until his death in 2022.",
+   "xm": "Beliau mempengerusikannya sehingga meninggal pada 2022."
+  },
+  {
+   "k": "mb2-121",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian bank was formed from the merger of Arab-Malaysian Bank?",
+   "ms": "Bank Malaysia manakah terbentuk daripada Arab-Malaysian Bank?",
+   "o": [
+    [
+     "Affin Bank",
+     "Affin Bank"
+    ],
+    [
+     "Alliance Bank",
+     "Alliance Bank"
+    ],
+    [
+     "AmBank",
+     "AmBank"
+    ],
+    [
+     "Bank Muamalat",
+     "Bank Muamalat"
+    ]
+   ],
+   "a": 2,
+   "xe": "Its logo is a red star-like shape.",
+   "xm": "Logonya bentuk bintang merah."
+  },
+  {
+   "k": "mb2-122",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian bank was the country's second Islamic bank, founded in 1999?",
+   "ms": "Bank Malaysia manakah bank Islam kedua negara, diasaskan pada 1999?",
+   "o": [
+    [
+     "Bank Muamalat",
+     "Bank Muamalat"
+    ],
+    [
+     "Affin Islamic",
+     "Affin Islamic"
+    ],
+    [
+     "Bank Islam",
+     "Bank Islam"
+    ],
+    [
+     "Bank Rakyat",
+     "Bank Rakyat"
+    ]
+   ],
+   "a": 0,
+   "xe": "Formed from Bank Bumiputra's Islamic arm.",
+   "xm": "Dibentuk daripada cabang Islam Bank Bumiputra."
+  },
+  {
+   "k": "mb2-123",
+   "t": "MC",
+   "d": "X",
+   "en": "Which bank merged with Commerce to form Bumiputra-Commerce, later CIMB?",
+   "ms": "Bank manakah bergabung dengan Commerce membentuk Bumiputra-Commerce, kemudian CIMB?",
+   "o": [
+    [
+     "Maybank",
+     "Maybank"
+    ],
+    [
+     "United Malayan Banking Corporation",
+     "United Malayan Banking Corporation"
+    ],
+    [
+     "Bank Rakyat",
+     "Bank Rakyat"
+    ],
+    [
+     "Bank Bumiputra",
+     "Bank Bumiputra"
+    ]
+   ],
+   "a": 3,
+   "xe": "The merger happened in 1999.",
+   "xm": "Penggabungan berlaku pada 1999."
+  },
+  {
+   "k": "mb2-124",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'Maybank' stand for?",
+   "ms": "Apakah maksud 'Maybank'?",
+   "o": [
+    [
+     "May Banking Corporation",
+     "May Banking Corporation"
+    ],
+    [
+     "Malaysia Bank Berhad",
+     "Malaysia Bank Berhad"
+    ],
+    [
+     "Malayan Banking Berhad",
+     "Malayan Banking Berhad"
+    ],
+    [
+     "Malay Bank Berhad",
+     "Malay Bank Berhad"
+    ]
+   ],
+   "a": 2,
+   "xe": "Founded in 1960 by Khoo Teck Puat.",
+   "xm": "Diasaskan pada 1960 oleh Khoo Teck Puat."
+  },
+  {
+   "k": "mb2-125",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian bank has the tagline 'Humanising Financial Services'?",
+   "ms": "Bank Malaysia manakah bertagline 'Humanising Financial Services'?",
+   "o": [
+    [
+     "Maybank",
+     "Maybank"
+    ],
+    [
+     "CIMB",
+     "CIMB"
+    ],
+    [
+     "RHB",
+     "RHB"
+    ],
+    [
+     "Public Bank",
+     "Public Bank"
+    ]
+   ],
+   "a": 0,
+   "xe": "Its tiger logo is well known.",
+   "xm": "Logo harimaunya terkenal."
+  },
+  {
+   "k": "mb2-126",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian state fund, set up in 1993, invests for the government?",
+   "ms": "Dana negara Malaysia manakah, ditubuhkan pada 1993, melabur untuk kerajaan?",
+   "o": [
+    [
+     "1MDB",
+     "1MDB"
+    ],
+    [
+     "KWAP",
+     "KWAP"
+    ],
+    [
+     "PNB",
+     "PNB"
+    ],
+    [
+     "Khazanah Nasional",
+     "Khazanah Nasional"
+    ]
+   ],
+   "a": 3,
+   "xe": "It owns stakes in TNB, TM and others.",
+   "xm": "Ia memiliki pegangan dalam TNB, TM dan lain-lain."
+  },
+  {
+   "k": "mb2-127",
+   "t": "MC",
+   "d": "X",
+   "en": "Which fund manages pensions for Malaysian civil servants?",
+   "ms": "Dana manakah menguruskan pencen penjawat awam Malaysia?",
+   "o": [
+    [
+     "KWAP",
+     "KWAP"
+    ],
+    [
+     "Tabung Haji",
+     "Tabung Haji"
+    ],
+    [
+     "PNB",
+     "PNB"
+    ],
+    [
+     "KWSP",
+     "KWSP"
+    ]
+   ],
+   "a": 0,
+   "xe": "Retirement Fund (Incorporated).",
+   "xm": "Kumpulan Wang Persaraan (Diperbadankan)."
+  },
+  {
+   "k": "mb2-128",
+   "t": "MC",
+   "d": "X",
+   "en": "Which state-owned investment fund was at the centre of a global scandal from 2015?",
+   "ms": "Dana pelaburan milik negara manakah di tengah skandal global dari 2015?",
+   "o": [
+    [
+     "FELDA",
+     "FELDA"
+    ],
+    [
+     "Khazanah",
+     "Khazanah"
+    ],
+    [
+     "PNB",
+     "PNB"
+    ],
+    [
+     "1MDB",
+     "1MDB"
+    ]
+   ],
+   "a": 3,
+   "xe": "Investigated in several countries.",
+   "xm": "Disiasat di beberapa negara."
+  },
+  {
+   "k": "mb2-129",
+   "t": "MC",
+   "d": "X",
+   "en": "Which unit trust fund under PNB is for all Malaysians, launched in 2009?",
+   "ms": "Dana unit amanah PNB manakah untuk semua rakyat Malaysia, dilancarkan pada 2009?",
+   "o": [
+    [
+     "ASW",
+     "ASW"
+    ],
+    [
+     "ASB",
+     "ASB"
+    ],
+    [
+     "ASN",
+     "ASN"
+    ],
+    [
+     "ASM 1Malaysia (ASM)",
+     "Amanah Saham Malaysia"
+    ]
+   ],
+   "a": 3,
+   "xe": "ASB is for Bumiputera.",
+   "xm": "ASB untuk Bumiputera."
+  },
+  {
+   "k": "mb2-130",
+   "t": "MC",
+   "d": "X",
+   "en": "What was Telekom Malaysia's predecessor government department?",
+   "ms": "Apakah jabatan kerajaan pendahulu Telekom Malaysia?",
+   "o": [
+    [
+     "Lembaga Letrik Negara",
+     "Lembaga Letrik Negara"
+    ],
+    [
+     "Jabatan Telekom Malaysia",
+     "Jabatan Telekom Malaysia"
+    ],
+    [
+     "Pos Malaysia",
+     "Pos Malaysia"
+    ],
+    [
+     "RTM",
+     "RTM"
+    ]
+   ],
+   "a": 1,
+   "xe": "Corporatised in 1987.",
+   "xm": "Dikorporatkan pada 1987."
+  },
+  {
+   "k": "mb2-131",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian telco built the 4G network under the 'Yes' brand?",
+   "ms": "Telco Malaysia manakah membina rangkaian 4G di bawah jenama 'Yes'?",
+   "o": [
+    [
+     "TM",
+     "TM"
+    ],
+    [
+     "U Mobile",
+     "U Mobile"
+    ],
+    [
+     "Maxis",
+     "Maxis"
+    ],
+    [
+     "YTL Communications",
+     "YTL Communications"
+    ]
+   ],
+   "a": 3,
+   "xe": "Launched in 2010.",
+   "xm": "Dilancarkan pada 2010."
+  },
+  {
+   "k": "mb2-132",
+   "t": "MC",
+   "d": "X",
+   "en": "Which government-owned company was set up in 2021 to build Malaysia's 5G network?",
+   "ms": "Syarikat milik kerajaan manakah ditubuhkan pada 2021 untuk membina rangkaian 5G Malaysia?",
+   "o": [
+    [
+     "MDEC",
+     "MDEC"
+    ],
+    [
+     "TM",
+     "TM"
+    ],
+    [
+     "MCMC",
+     "MCMC"
+    ],
+    [
+     "Digital Nasional Berhad (DNB)",
+     "Digital Nasional Berhad (DNB)"
+    ]
+   ],
+   "a": 3,
+   "xe": "A second 5G network was later approved.",
+   "xm": "Rangkaian 5G kedua kemudian diluluskan."
+  },
+  {
+   "k": "mb2-133",
+   "t": "MC",
+   "d": "X",
+   "en": "Which agency promotes Malaysia's digital economy and ran the MSC?",
+   "ms": "Agensi manakah mempromosikan ekonomi digital Malaysia dan mengendalikan MSC?",
+   "o": [
+    [
+     "SIRIM",
+     "SIRIM"
+    ],
+    [
+     "MIDA",
+     "MIDA"
+    ],
+    [
+     "MCMC",
+     "MCMC"
+    ],
+    [
+     "MDEC",
+     "MDEC"
+    ]
+   ],
+   "a": 3,
+   "xe": "Malaysia Digital Economy Corporation.",
+   "xm": "Perbadanan Ekonomi Digital Malaysia."
+  },
+  {
+   "k": "mb2-134",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian agency certifies product quality and standards?",
+   "ms": "Agensi Malaysia manakah mengesahkan kualiti dan piawaian produk?",
+   "o": [
+    [
+     "MARDI",
+     "MARDI"
+    ],
+    [
+     "JAKIM",
+     "JAKIM"
+    ],
+    [
+     "MDEC",
+     "MDEC"
+    ],
+    [
+     "SIRIM",
+     "SIRIM"
+    ]
+   ],
+   "a": 3,
+   "xe": "Its 'SIRIM' sticker appears on electrical goods.",
+   "xm": "Pelekat 'SIRIM' terdapat pada barangan elektrik."
+  },
+  {
+   "k": "mb2-135",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian body issues halal certification?",
+   "ms": "Badan Malaysia manakah mengeluarkan pensijilan halal?",
+   "o": [
+    [
+     "MATRADE",
+     "MATRADE"
+    ],
+    [
+     "JAKIM",
+     "JAKIM"
+    ],
+    [
+     "SIRIM",
+     "SIRIM"
+    ],
+    [
+     "MARDI",
+     "MARDI"
+    ]
+   ],
+   "a": 1,
+   "xe": "Its logo is recognised internationally.",
+   "xm": "Logonya diiktiraf di peringkat antarabangsa."
+  },
+  {
+   "k": "mb2-136",
+   "t": "MC",
+   "d": "X",
+   "en": "Which agency promotes Malaysian exports?",
+   "ms": "Agensi manakah mempromosikan eksport Malaysia?",
+   "o": [
+    [
+     "MATRADE",
+     "MATRADE"
+    ],
+    [
+     "SME Corp",
+     "SME Corp"
+    ],
+    [
+     "MDEC",
+     "MDEC"
+    ],
+    [
+     "MIDA",
+     "MIDA"
+    ]
+   ],
+   "a": 0,
+   "xe": "Malaysia External Trade Development Corporation.",
+   "xm": "Perbadanan Pembangunan Perdagangan Luar Malaysia."
+  },
+  {
+   "k": "mb2-137",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian agency gives business loans and training to Bumiputera, founded in 1966?",
+   "ms": "Agensi Malaysia manakah memberi pinjaman perniagaan dan latihan kepada Bumiputera, diasaskan pada 1966?",
+   "o": [
+    [
+     "FELDA",
+     "FELDA"
+    ],
+    [
+     "TEKUN",
+     "TEKUN"
+    ],
+    [
+     "MARA",
+     "MARA"
+    ],
+    [
+     "PNB",
+     "PNB"
+    ]
+   ],
+   "a": 2,
+   "xe": "It also runs MRSM schools.",
+   "xm": "Ia juga mengendalikan sekolah MRSM."
+  },
+  {
+   "k": "mb2-138",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian microcredit agency offers small business loans?",
+   "ms": "Agensi kredit mikro Malaysia manakah menawarkan pinjaman perniagaan kecil?",
+   "o": [
+    [
+     "PNB",
+     "PNB"
+    ],
+    [
+     "TEKUN Nasional",
+     "TEKUN Nasional"
+    ],
+    [
+     "MARA",
+     "MARA"
+    ],
+    [
+     "Bank Negara",
+     "Bank Negara"
+    ]
+   ],
+   "a": 1,
+   "xe": "Short for 'Tabung Ekonomi Kumpulan Usaha Niaga'.",
+   "xm": "Singkatan 'Tabung Ekonomi Kumpulan Usaha Niaga'."
+  },
+  {
+   "k": "mb2-139",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian microfinance institution lends to poor women, modelled on Grameen Bank?",
+   "ms": "Institusi kewangan mikro Malaysia manakah memberi pinjaman kepada wanita miskin, mencontohi Grameen Bank?",
+   "o": [
+    [
+     "Bank Rakyat",
+     "Bank Rakyat"
+    ],
+    [
+     "TEKUN",
+     "TEKUN"
+    ],
+    [
+     "Amanah Ikhtiar Malaysia (AIM)",
+     "Amanah Ikhtiar Malaysia (AIM)"
+    ],
+    [
+     "MARA",
+     "MARA"
+    ]
+   ],
+   "a": 2,
+   "xe": "Founded in 1987.",
+   "xm": "Diasaskan pada 1987."
+  },
+  {
+   "k": "mb2-140",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian theme park opened in Johor in 2012 as Asia's first of its brand?",
+   "ms": "Taman tema Malaysia manakah dibuka di Johor pada 2012 sebagai yang pertama di Asia bagi jenamanya?",
+   "o": [
+    [
+     "Sunway Lagoon",
+     "Sunway Lagoon"
+    ],
+    [
+     "Hello Kitty Town",
+     "Hello Kitty Town"
+    ],
+    [
+     "Legoland Malaysia",
+     "Legoland Malaysia"
+    ],
+    [
+     "Movie Animation Park Studios",
+     "Movie Animation Park Studios"
+    ]
+   ],
+   "a": 2,
+   "xe": "In Iskandar Puteri.",
+   "xm": "Di Iskandar Puteri."
+  },
+  {
+   "k": "mb2-141",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Perak theme park, opened in 2017, was based on animation studios?",
+   "ms": "Taman tema Perak manakah, dibuka pada 2017, berasaskan studio animasi?",
+   "o": [
+    [
+     "Movie Animation Park Studios (MAPS)",
+     "Movie Animation Park Studios (MAPS)"
+    ],
+    [
+     "Legoland",
+     "Legoland"
+    ],
+    [
+     "Bukit Merah Waterpark",
+     "Bukit Merah Waterpark"
+    ],
+    [
+     "Lost World of Tambun",
+     "Lost World of Tambun"
+    ]
+   ],
+   "a": 0,
+   "xe": "It featured characters like Upin & Ipin.",
+   "xm": "Ia memaparkan watak seperti Upin & Ipin."
+  },
+  {
+   "k": "mb2-142",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian animation studio created 'Upin & Ipin'?",
+   "ms": "Studio animasi Malaysia manakah mencipta 'Upin & Ipin'?",
+   "o": [
+    [
+     "Digital Durian",
+     "Digital Durian"
+    ],
+    [
+     "Animonsta",
+     "Animonsta"
+    ],
+    [
+     "Les' Copaque",
+     "Les' Copaque"
+    ],
+    [
+     "Monsta",
+     "Monsta"
+    ]
+   ],
+   "a": 2,
+   "xe": "Founded in 2005.",
+   "xm": "Diasaskan pada 2005."
+  },
+  {
+   "k": "mb2-143",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian studio created 'Ejen Ali'?",
+   "ms": "Studio Malaysia manakah mencipta 'Ejen Ali'?",
+   "o": [
+    [
+     "Les' Copaque",
+     "Les' Copaque"
+    ],
+    [
+     "Primeworks",
+     "Primeworks"
+    ],
+    [
+     "WAU Animation",
+     "WAU Animation"
+    ],
+    [
+     "Animonsta",
+     "Animonsta"
+    ]
+   ],
+   "a": 2,
+   "xe": "Its film won Best Film at FFM.",
+   "xm": "Filemnya memenangi Filem Terbaik di FFM."
+  },
+  {
+   "k": "mb2-144",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian fashion designer is famous in New York for evening gowns?",
+   "ms": "Pereka fesyen Malaysia manakah terkenal di New York dengan gaun malam?",
+   "o": [
+    [
+     "Zang Toi",
+     "Zang Toi"
+    ],
+    [
+     "Bernard Chandran",
+     "Bernard Chandran"
+    ],
+    [
+     "Rizalman Ibrahim",
+     "Rizalman Ibrahim"
+    ],
+    [
+     "Jimmy Choo",
+     "Jimmy Choo"
+    ]
+   ],
+   "a": 0,
+   "xe": "Born in Kuantan.",
+   "xm": "Lahir di Kuantan."
+  },
+  {
+   "k": "mb2-145",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian designer is known for dressing royalty and his avant-garde style, based in KL and London?",
+   "ms": "Pereka Malaysia manakah terkenal kerana mendandan kerabat diraja dan gaya avant-garde, berpangkalan di KL dan London?",
+   "o": [
+    [
+     "Jimmy Choo",
+     "Jimmy Choo"
+    ],
+    [
+     "Bernard Chandran",
+     "Bernard Chandran"
+    ],
+    [
+     "Zang Toi",
+     "Zang Toi"
+    ],
+    [
+     "Melinda Looi",
+     "Melinda Looi"
+    ]
+   ],
+   "a": 1,
+   "xe": "He dressed Lady Gaga.",
+   "xm": "Beliau mendandan Lady Gaga."
+  },
+  {
+   "k": "mb2-146",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian actress founded the hijab brand Naelofar?",
+   "ms": "Pelakon Malaysia manakah mengasaskan jenama tudung Naelofar?",
+   "o": [
+    [
+     "Siti Nurhaliza",
+     "Siti Nurhaliza"
+    ],
+    [
+     "Nora Danish",
+     "Nora Danish"
+    ],
+    [
+     "Fazura",
+     "Fazura"
+    ],
+    [
+     "Neelofa",
+     "Neelofa"
+    ]
+   ],
+   "a": 3,
+   "xe": "Launched in 2014.",
+   "xm": "Dilancarkan pada 2014."
+  },
+  {
+   "k": "mb2-147",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian shoe brand was founded by Christy Ng?",
+   "ms": "Jenama kasut Malaysia manakah diasaskan oleh Christy Ng?",
+   "o": [
+    [
+     "Christy Ng",
+     "Christy Ng"
+    ],
+    [
+     "Jimmy Choo",
+     "Jimmy Choo"
+    ],
+    [
+     "Vincci",
+     "Vincci"
+    ],
+    [
+     "Nose",
+     "Nose"
+    ]
+   ],
+   "a": 0,
+   "xe": "Sold mostly online.",
+   "xm": "Dijual kebanyakannya dalam talian."
+  },
+  {
+   "k": "mb2-148",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian business is famous for 'Simply Siti' cosmetics?",
+   "ms": "Perniagaan Malaysia manakah terkenal dengan kosmetik 'Simply Siti'?",
+   "o": [
+    [
+     "Vivy Yusof's brand",
+     "Jenama Vivy Yusof"
+    ],
+    [
+     "Neelofa's brand",
+     "Jenama Neelofa"
+    ],
+    [
+     "Siti Nurhaliza's brand",
+     "Jenama Siti Nurhaliza"
+    ],
+    [
+     "Zang Toi's brand",
+     "Jenama Zang Toi"
+    ]
+   ],
+   "a": 2,
+   "xe": "Launched in 2011.",
+   "xm": "Dilancarkan pada 2011."
+  },
+  {
+   "k": "mb2-149",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian firm owns the '7-Eleven' licence and 'Caring Pharmacy'?",
+   "ms": "Firma Malaysia manakah memiliki lesen '7-Eleven' dan 'Caring Pharmacy'?",
+   "o": [
+    [
+     "Mydin",
+     "Mydin"
+    ],
+    [
+     "QL Resources",
+     "QL Resources"
+    ],
+    [
+     "7-Eleven Malaysia Holdings (Berjaya)",
+     "7-Eleven Malaysia Holdings (Berjaya)"
+    ],
+    [
+     "Dairy Farm",
+     "Dairy Farm"
+    ]
+   ],
+   "a": 2,
+   "xe": "Caring was acquired in 2019.",
+   "xm": "Caring diambil alih pada 2019."
+  },
+  {
+   "k": "mb2-150",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian company runs FamilyMart convenience stores locally?",
+   "ms": "Syarikat Malaysia manakah mengendalikan kedai FamilyMart di sini?",
+   "o": [
+    [
+     "QL Resources",
+     "QL Resources"
+    ],
+    [
+     "Aeon",
+     "Aeon"
+    ],
+    [
+     "Berjaya",
+     "Berjaya"
+    ],
+    [
+     "Mydin",
+     "Mydin"
+    ]
+   ],
+   "a": 0,
+   "xe": "It opened the first local store in 2016.",
+   "xm": "Ia membuka kedai tempatan pertama pada 2016."
+  },
+  {
+   "k": "mb2-151",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian company is Asia's big egg producer and makes surimi?",
+   "ms": "Syarikat Malaysia manakah pengeluar telur besar Asia dan membuat surimi?",
+   "o": [
+    [
+     "Leong Hup",
+     "Leong Hup"
+    ],
+    [
+     "QL Resources",
+     "QL Resources"
+    ],
+    [
+     "Sime Darby",
+     "Sime Darby"
+    ],
+    [
+     "FGV",
+     "FGV"
+    ]
+   ],
+   "a": 1,
+   "xe": "It also runs FamilyMart Malaysia.",
+   "xm": "Ia juga mengendalikan FamilyMart Malaysia."
+  },
+  {
+   "k": "mb2-152",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian oil and gas services company was formed in 2012 from SapuraCrest and Kencana?",
+   "ms": "Syarikat perkhidmatan minyak dan gas Malaysia manakah dibentuk pada 2012 daripada SapuraCrest dan Kencana?",
+   "o": [
+    [
+     "Bumi Armada",
+     "Bumi Armada"
+    ],
+    [
+     "Sapura Energy (SapuraKencana)",
+     "Sapura Energy (SapuraKencana)"
+    ],
+    [
+     "Dialog Group",
+     "Dialog Group"
+    ],
+    [
+     "Petronas Carigali",
+     "Petronas Carigali"
+    ]
+   ],
+   "a": 1,
+   "xe": "Later renamed Sapura Energy.",
+   "xm": "Kemudian dinamakan Sapura Energy."
+  },
+  {
+   "k": "mb2-153",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'PLUS' stand for?",
+   "ms": "Apakah maksud 'PLUS'?",
+   "o": [
+    [
+     "Pengangkutan Lebuhraya Utara Selatan",
+     "Pengangkutan Lebuhraya Utara Selatan"
+    ],
+    [
+     "Perbadanan Lebuhraya Utama Semenanjung",
+     "Perbadanan Lebuhraya Utama Semenanjung"
+    ],
+    [
+     "Program Lebuhraya Usaha Swasta",
+     "Program Lebuhraya Usaha Swasta"
+    ],
+    [
+     "Projek Lebuhraya Usahasama",
+     "Projek Lebuhraya Usahasama"
+    ]
+   ],
+   "a": 3,
+   "xe": "It operates the North–South Expressway.",
+   "xm": "Ia mengendalikan Lebuhraya Utara–Selatan."
+  },
+  {
+   "k": "mb2-154",
+   "t": "MC",
+   "d": "X",
+   "en": "Which shipping company was Malaysia's national carrier, now part of Petronas?",
+   "ms": "Syarikat perkapalan manakah syarikat perkapalan kebangsaan Malaysia, kini sebahagian Petronas?",
+   "o": [
+    [
+     "Bumi Armada",
+     "Bumi Armada"
+    ],
+    [
+     "PNSL",
+     "PNSL"
+    ],
+    [
+     "MISC",
+     "MISC"
+    ],
+    [
+     "Westports",
+     "Westports"
+    ]
+   ],
+   "a": 2,
+   "xe": "Formerly Malaysia International Shipping Corporation.",
+   "xm": "Dahulunya Malaysia International Shipping Corporation."
+  },
+  {
+   "k": "mb2-155",
+   "t": "MC",
+   "d": "X",
+   "en": "Which company operates Port Klang's Westports?",
+   "ms": "Syarikat manakah mengendalikan Westports di Pelabuhan Klang?",
+   "o": [
+    [
+     "DP World",
+     "DP World"
+    ],
+    [
+     "MMC Corporation",
+     "MMC Corporation"
+    ],
+    [
+     "MISC",
+     "MISC"
+    ],
+    [
+     "Westports Holdings",
+     "Westports Holdings"
+    ]
+   ],
+   "a": 3,
+   "xe": "It is on Pulau Indah.",
+   "xm": "Ia di Pulau Indah."
+  },
+  {
+   "k": "mb2-156",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian theme-park brand runs water parks like 'Lost World of Tambun'?",
+   "ms": "Jenama taman tema Malaysia manakah mengendalikan taman air seperti 'Lost World of Tambun'?",
+   "o": [
+    [
+     "Sunway",
+     "Sunway"
+    ],
+    [
+     "Berjaya",
+     "Berjaya"
+    ],
+    [
+     "Genting",
+     "Genting"
+    ],
+    [
+     "Legoland",
+     "Legoland"
+    ]
+   ],
+   "a": 0,
+   "xe": "Sunway also owns Sunway Lagoon.",
+   "xm": "Sunway juga memiliki Sunway Lagoon."
+  },
+  {
+   "k": "mb2-157",
+   "t": "MC",
+   "d": "X",
+   "en": "Which hospital group, with Khazanah as a major shareholder, runs Pantai and Gleneagles hospitals?",
+   "ms": "Kumpulan hospital manakah, dengan Khazanah sebagai pemegang saham utama, mengendalikan hospital Pantai dan Gleneagles?",
+   "o": [
+    [
+     "KPJ Healthcare",
+     "KPJ Healthcare"
+    ],
+    [
+     "IHH Healthcare",
+     "IHH Healthcare"
+    ],
+    [
+     "Sunway Healthcare",
+     "Sunway Healthcare"
+    ],
+    [
+     "Columbia Asia",
+     "Columbia Asia"
+    ]
+   ],
+   "a": 1,
+   "xe": "One of the world's largest private hospital groups.",
+   "xm": "Antara kumpulan hospital swasta terbesar dunia."
+  },
+  {
+   "k": "mb2-158",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian private hospital group is linked to Johor Corporation?",
+   "ms": "Kumpulan hospital swasta Malaysia manakah berkait dengan Johor Corporation?",
+   "o": [
+    [
+     "IHH Healthcare",
+     "IHH Healthcare"
+    ],
+    [
+     "Pantai Holdings",
+     "Pantai Holdings"
+    ],
+    [
+     "Columbia Asia",
+     "Columbia Asia"
+    ],
+    [
+     "KPJ Healthcare",
+     "KPJ Healthcare"
+    ]
+   ],
+   "a": 3,
+   "xe": "It runs over 20 hospitals.",
+   "xm": "Ia mengendalikan lebih 20 hospital."
+  },
+  {
+   "k": "mb2-159",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Johor state company owns KPJ and Kulim plantations?",
+   "ms": "Syarikat negeri Johor manakah memiliki KPJ dan Kulim?",
+   "o": [
+    [
+     "FELDA",
+     "FELDA"
+    ],
+    [
+     "PNB",
+     "PNB"
+    ],
+    [
+     "Johor Corporation (JCorp)",
+     "Johor Corporation (JCorp)"
+    ],
+    [
+     "Khazanah",
+     "Khazanah"
+    ]
+   ],
+   "a": 2,
+   "xe": "A state-linked investment company.",
+   "xm": "Syarikat pelaburan berkaitan negeri."
+  },
+  {
+   "k": "mb2-160",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian university is owned by Petronas?",
+   "ms": "Universiti Malaysia manakah dimiliki Petronas?",
+   "o": [
+    [
+     "Universiti Tenaga Nasional (UNITEN)",
+     "Universiti Tenaga Nasional (UNITEN)"
+    ],
+    [
+     "Universiti Teknologi Petronas (UTP)",
+     "Universiti Teknologi Petronas (UTP)"
+    ],
+    [
+     "Universiti Kuala Lumpur",
+     "Universiti Kuala Lumpur"
+    ],
+    [
+     "Multimedia University (MMU)",
+     "Multimedia University (MMU)"
+    ]
+   ],
+   "a": 1,
+   "xe": "In Seri Iskandar, Perak.",
+   "xm": "Di Seri Iskandar, Perak."
+  },
+  {
+   "k": "mb2-161",
+   "t": "MC",
+   "d": "X",
+   "en": "Which university is owned by Tenaga Nasional?",
+   "ms": "Universiti manakah dimiliki Tenaga Nasional?",
+   "o": [
+    [
+     "UTP",
+     "UTP"
+    ],
+    [
+     "UniKL",
+     "UniKL"
+    ],
+    [
+     "UNITEN",
+     "UNITEN"
+    ],
+    [
+     "MMU",
+     "MMU"
+    ]
+   ],
+   "a": 2,
+   "xe": "In Putrajaya and Bandar Muadzam Shah.",
+   "xm": "Di Putrajaya dan Bandar Muadzam Shah."
+  },
+  {
+   "k": "mb2-162",
+   "t": "MC",
+   "d": "X",
+   "en": "Which university is owned by Telekom Malaysia?",
+   "ms": "Universiti manakah dimiliki Telekom Malaysia?",
+   "o": [
+    [
+     "Multimedia University (MMU)",
+     "Multimedia University (MMU)"
+    ],
+    [
+     "UTP",
+     "UTP"
+    ],
+    [
+     "Taylor's University",
+     "Taylor's University"
+    ],
+    [
+     "UNITEN",
+     "UNITEN"
+    ]
+   ],
+   "a": 0,
+   "xe": "Campuses in Cyberjaya and Melaka.",
+   "xm": "Kampus di Cyberjaya dan Melaka."
+  },
+  {
+   "k": "mb2-163",
+   "t": "TF",
+   "d": "X",
+   "en": "Perodua is a joint venture with Daihatsu.",
+   "ms": "Perodua usaha sama dengan Daihatsu.",
+   "a": true,
+   "xe": "Daihatsu and Toyota-linked firms hold shares.",
+   "xm": "Daihatsu dan firma berkaitan Toyota memegang saham."
+  },
+  {
+   "k": "mb2-164",
+   "t": "TF",
+   "d": "X",
+   "en": "Malaysia Airlines and AirAsia once had a share swap.",
+   "ms": "Malaysia Airlines dan AirAsia pernah bertukar saham.",
+   "a": true,
+   "xe": "In 2011, later reversed.",
+   "xm": "Pada 2011, kemudian dibatalkan."
+  },
+  {
+   "k": "mb2-165",
+   "t": "TF",
+   "d": "X",
+   "en": "Proton once owned a stake in MV Agusta.",
+   "ms": "Proton pernah memiliki pegangan dalam MV Agusta.",
+   "a": true,
+   "xe": "It bought a majority stake in 2004 and sold it in 2005.",
+   "xm": "Ia membeli pegangan majoriti pada 2004 dan menjualnya pada 2005."
+  },
+  {
+   "k": "mb2-166",
+   "t": "NUM",
+   "d": "X",
+   "en": "In what year did AirAsia X begin flights?",
+   "ms": "Pada tahun manakah AirAsia X mula terbang?",
+   "a": 2007,
+   "xe": "Its first route was KL to Gold Coast.",
+   "xm": "Laluan pertamanya KL ke Gold Coast."
+  },
+  {
+   "k": "mb2-167",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian sovereign wealth fund was the original owner of Malaysia Airlines after its 2015 restructuring?",
+   "ms": "Dana kekayaan Malaysia manakah pemilik Malaysia Airlines selepas penstrukturan semula 2015?",
+   "o": [
+    [
+     "PNB",
+     "PNB"
+    ],
+    [
+     "KWSP",
+     "KWSP"
+    ],
+    [
+     "Khazanah Nasional",
+     "Khazanah Nasional"
+    ],
+    [
+     "Petronas",
+     "Petronas"
+    ]
+   ],
+   "a": 2,
+   "xe": "It took the airline private in 2014.",
+   "xm": "Ia menswastakan syarikat penerbangan itu pada 2014."
+  },
+  {
+   "k": "mb2-168",
+   "t": "MC",
+   "d": "X",
+   "en": "In 2014, which two Malaysia Airlines flights were lost?",
+   "ms": "Pada 2014, dua penerbangan Malaysia Airlines manakah hilang?",
+   "o": [
+    [
+     "MH17 and MH124",
+     "MH17 dan MH124"
+    ],
+    [
+     "MH1 and MH2",
+     "MH1 dan MH2"
+    ],
+    [
+     "MH370 and MH17",
+     "MH370 dan MH17"
+    ],
+    [
+     "MH370 and MH653",
+     "MH370 dan MH653"
+    ]
+   ],
+   "a": 2,
+   "xe": "MH17 was shot down over Ukraine.",
+   "xm": "MH17 ditembak jatuh di Ukraine."
+  },
+  {
+   "k": "mb2-169",
+   "t": "MC",
+   "d": "X",
+   "en": "What was AirAsia Group renamed in 2022?",
+   "ms": "Apakah nama baharu Kumpulan AirAsia pada 2022?",
+   "o": [
+    [
+     "Capital A",
+     "Capital A"
+    ],
+    [
+     "Tune Group",
+     "Tune Group"
+    ],
+    [
+     "Asia Aviation",
+     "Asia Aviation"
+    ],
+    [
+     "AirAsia Digital",
+     "AirAsia Digital"
+    ]
+   ],
+   "a": 0,
+   "xe": "Its airline business was later moved to AirAsia X.",
+   "xm": "Perniagaan penerbangannya kemudian dipindahkan ke AirAsia X.",
+   "s": "R"
+  },
+  {
+   "k": "mb2-170",
+   "t": "MC",
+   "d": "X",
+   "en": "Which English football club did Tony Fernandes own?",
+   "ms": "Kelab bola sepak Inggeris manakah pernah dimiliki Tony Fernandes?",
+   "o": [
+    [
+     "Queens Park Rangers",
+     "Queens Park Rangers"
+    ],
+    [
+     "West Ham",
+     "West Ham"
+    ],
+    [
+     "Leeds United",
+     "Leeds United"
+    ],
+    [
+     "Cardiff City",
+     "Cardiff City"
+    ]
+   ],
+   "a": 0,
+   "xe": "He bought it in 2011.",
+   "xm": "Beliau membelinya pada 2011."
+  },
+  {
+   "k": "mb2-171",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Welsh football club did Vincent Tan own?",
+   "ms": "Kelab bola sepak Wales manakah dimiliki Vincent Tan?",
+   "o": [
+    [
+     "Wrexham",
+     "Wrexham"
+    ],
+    [
+     "Cardiff City",
+     "Cardiff City"
+    ],
+    [
+     "Swansea City",
+     "Swansea City"
+    ],
+    [
+     "Newport County",
+     "Newport County"
+    ]
+   ],
+   "a": 1,
+   "xe": "He changed its kit to red.",
+   "xm": "Beliau menukar jersinya kepada merah."
+  },
+  {
+   "k": "mb2-172",
+   "t": "MC",
+   "d": "X",
+   "en": "Which F1 team did Tony Fernandes run from 2010 to 2011?",
+   "ms": "Pasukan F1 manakah dikendalikan Tony Fernandes dari 2010 hingga 2011?",
+   "o": [
+    [
+     "Virgin Racing",
+     "Virgin Racing"
+    ],
+    [
+     "HRT",
+     "HRT"
+    ],
+    [
+     "Lotus Racing (later Caterham)",
+     "Lotus Racing (later Caterham)"
+    ],
+    [
+     "Petronas Sauber",
+     "Petronas Sauber"
+    ]
+   ],
+   "a": 2,
+   "xe": "It was renamed Caterham in 2012.",
+   "xm": "Ia dinamakan semula Caterham pada 2012."
+  },
+  {
+   "k": "mb2-173",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian circuit hosted the Formula One Malaysian Grand Prix from 1999 to 2017?",
+   "ms": "Litar Malaysia manakah menganjurkan Grand Prix Malaysia F1 dari 1999 hingga 2017?",
+   "o": [
+    [
+     "Sepang International Circuit",
+     "Litar Antarabangsa Sepang"
+    ],
+    [
+     "Batu Tiga",
+     "Batu Tiga"
+    ],
+    [
+     "Shah Alam Circuit",
+     "Litar Shah Alam"
+    ],
+    [
+     "Johor Circuit",
+     "Litar Johor"
+    ]
+   ],
+   "a": 0,
+   "xe": "Designed by Hermann Tilke.",
+   "xm": "Direka oleh Hermann Tilke."
+  },
+  {
+   "k": "mb2-174",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian company makes Pensonic home appliances, based in Penang?",
+   "ms": "Syarikat Malaysia manakah membuat peralatan rumah Pensonic, berpangkalan di Pulau Pinang?",
+   "o": [
+    [
+     "Pensonic Holdings",
+     "Pensonic Holdings"
+    ],
+    [
+     "Elba",
+     "Elba"
+    ],
+    [
+     "Khind Holdings",
+     "Khind Holdings"
+    ],
+    [
+     "Butterfly",
+     "Butterfly"
+    ]
+   ],
+   "a": 0,
+   "xe": "Founded by Chew Chuon Jin.",
+   "xm": "Diasaskan oleh Chew Chuon Jin."
+  },
+  {
+   "k": "mb2-175",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian property group developed Bandar Utama and 1 Utama mall?",
+   "ms": "Kumpulan hartanah Malaysia manakah membangunkan Bandar Utama dan pusat beli-belah 1 Utama?",
+   "o": [
+    [
+     "Bandar Utama City Corporation (BUCC)",
+     "Bandar Utama City Corporation (BUCC)"
+    ],
+    [
+     "IOI Properties",
+     "IOI Properties"
+    ],
+    [
+     "SP Setia",
+     "SP Setia"
+    ],
+    [
+     "Sunway",
+     "Sunway"
+    ]
+   ],
+   "a": 0,
+   "xe": "1 Utama is among the largest malls in the world.",
+   "xm": "1 Utama antara pusat beli-belah terbesar di dunia."
+  },
+  {
+   "k": "mb2-176",
+   "t": "MC",
+   "d": "X",
+   "en": "Which mall in Mid Valley City was once one of Asia's largest?",
+   "ms": "Pusat beli-belah manakah di Mid Valley City pernah antara terbesar di Asia?",
+   "o": [
+    [
+     "1 Utama",
+     "1 Utama"
+    ],
+    [
+     "The Gardens Mall",
+     "The Gardens Mall"
+    ],
+    [
+     "Mid Valley Megamall",
+     "Mid Valley Megamall"
+    ],
+    [
+     "Sunway Pyramid",
+     "Sunway Pyramid"
+    ]
+   ],
+   "a": 2,
+   "xe": "Opened in 1999.",
+   "xm": "Dibuka pada 1999."
+  },
+  {
+   "k": "mb2-177",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian group developed Mid Valley City?",
+   "ms": "Kumpulan Malaysia manakah membangunkan Mid Valley City?",
+   "o": [
+    [
+     "YTL",
+     "YTL"
+    ],
+    [
+     "Sunway",
+     "Sunway"
+    ],
+    [
+     "IGB Corporation",
+     "IGB Corporation"
+    ],
+    [
+     "Berjaya",
+     "Berjaya"
+    ]
+   ],
+   "a": 2,
+   "xe": "IGB also owns hotels.",
+   "xm": "IGB juga memiliki hotel."
+  },
+  {
+   "k": "mb2-178",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian property developer built Putrajaya?",
+   "ms": "Pemaju hartanah Malaysia manakah membina Putrajaya?",
+   "o": [
+    [
+     "SP Setia",
+     "SP Setia"
+    ],
+    [
+     "UEM Sunrise",
+     "UEM Sunrise"
+    ],
+    [
+     "Sime Darby Property",
+     "Sime Darby Property"
+    ],
+    [
+     "Putrajaya Holdings",
+     "Putrajaya Holdings"
+    ]
+   ],
+   "a": 3,
+   "xe": "A Petronas-linked developer.",
+   "xm": "Pemaju berkaitan Petronas."
+  },
+  {
+   "k": "mb2-179",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian company built the Petronas Twin Towers' Tower 2?",
+   "ms": "Syarikat manakah membina Menara 2 Menara Berkembar Petronas?",
+   "o": [
+    [
+     "Hazama consortium",
+     "Konsortium Hazama"
+    ],
+    [
+     "Samsung C&T consortium",
+     "Konsortium Samsung C&T"
+    ],
+    [
+     "Gamuda",
+     "Gamuda"
+    ],
+    [
+     "Sunway Construction",
+     "Sunway Construction"
+    ]
+   ],
+   "a": 1,
+   "xe": "Tower 1 was built by a Japanese consortium.",
+   "xm": "Menara 1 dibina oleh konsortium Jepun."
+  },
+  {
+   "k": "mb2-180",
+   "t": "MC",
+   "d": "X",
+   "en": "Which company operates KLIA and most Malaysian airports?",
+   "ms": "Syarikat manakah mengendalikan KLIA dan kebanyakan lapangan terbang Malaysia?",
+   "o": [
+    [
+     "Malaysia Airports Holdings Berhad (MAHB)",
+     "Malaysia Airports Holdings Berhad (MAHB)"
+    ],
+    [
+     "Malaysia Aviation Group",
+     "Malaysia Aviation Group"
+    ],
+    [
+     "Prasarana",
+     "Prasarana"
+    ],
+    [
+     "Capital A",
+     "Capital A"
+    ]
+   ],
+   "a": 0,
+   "xe": "It also ran Istanbul's Sabiha Gökçen airport.",
+   "xm": "Ia juga mengendalikan lapangan terbang Sabiha Gökçen di Istanbul."
+  },
+  {
+   "k": "mb2-181",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian company owns the KFC franchise in Malaysia?",
+   "ms": "Syarikat Malaysia manakah memiliki francais KFC di Malaysia?",
+   "o": [
+    [
+     "Berjaya",
+     "Berjaya"
+    ],
+    [
+     "Johor Corporation",
+     "Johor Corporation"
+    ],
+    [
+     "QSR Brands",
+     "QSR Brands"
+    ],
+    [
+     "Texchem",
+     "Texchem"
+    ]
+   ],
+   "a": 2,
+   "xe": "It also runs Pizza Hut Malaysia.",
+   "xm": "Ia juga mengendalikan Pizza Hut Malaysia."
+  },
+  {
+   "k": "mb2-182",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian coffee chain was founded in 2019 and uses a dark-blue logo?",
+   "ms": "Rangkaian kopi Malaysia manakah diasaskan pada 2019 dan menggunakan logo biru gelap?",
+   "o": [
+    [
+     "Tealive",
+     "Tealive"
+    ],
+    [
+     "Kenangan Coffee",
+     "Kenangan Coffee"
+    ],
+    [
+     "Gigi Coffee",
+     "Gigi Coffee"
+    ],
+    [
+     "ZUS Coffee",
+     "ZUS Coffee"
+    ]
+   ],
+   "a": 3,
+   "xe": "Known for app-only ordering at first.",
+   "xm": "Terkenal dengan pesanan melalui aplikasi pada mulanya."
+  },
+  {
+   "k": "mb2-183",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Taiwanese bubble tea brand did Bryan Loo's company run in Malaysia before Tealive?",
+   "ms": "Jenama teh boba Taiwan manakah dikendalikan syarikat Bryan Loo di Malaysia sebelum Tealive?",
+   "o": [
+    [
+     "Tiger Sugar",
+     "Tiger Sugar"
+    ],
+    [
+     "CoCo",
+     "CoCo"
+    ],
+    [
+     "Chatime",
+     "Chatime"
+    ],
+    [
+     "Gong Cha",
+     "Gong Cha"
+    ]
+   ],
+   "a": 2,
+   "xe": "The franchise dispute led to Tealive in 2017.",
+   "xm": "Pertikaian francais membawa kepada Tealive pada 2017."
+  },
+  {
+   "k": "mb2-184",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian nasi kandar restaurant in Penang dates from 1907?",
+   "ms": "Restoran nasi kandar manakah di Pulau Pinang bermula pada 1907?",
+   "o": [
+    [
+     "Hameediyah",
+     "Hameediyah"
+    ],
+    [
+     "Pelita",
+     "Pelita"
+    ],
+    [
+     "Line Clear",
+     "Line Clear"
+    ],
+    [
+     "Kassim Mustafa",
+     "Kassim Mustafa"
+    ]
+   ],
+   "a": 0,
+   "xe": "Claimed to be the oldest nasi kandar restaurant.",
+   "xm": "Didakwa restoran nasi kandar tertua."
+  },
+  {
+   "k": "mb2-185",
+   "t": "MC",
+   "d": "X",
+   "en": "Which nasi kandar chain was founded in Penang and expanded nationwide?",
+   "ms": "Rangkaian nasi kandar manakah diasaskan di Pulau Pinang dan berkembang ke seluruh negara?",
+   "o": [
+    [
+     "Hameediyah",
+     "Hameediyah"
+    ],
+    [
+     "Nasi Kandar Pelita",
+     "Nasi Kandar Pelita"
+    ],
+    [
+     "Line Clear",
+     "Line Clear"
+    ],
+    [
+     "Kayu",
+     "Kayu"
+    ]
+   ],
+   "a": 1,
+   "xe": "Many outlets open 24 hours.",
+   "xm": "Banyak cawangan dibuka 24 jam."
+  },
+  {
+   "k": "mb2-186",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian e-wallet was formed as a joint venture between Touch 'n Go and Ant Group?",
+   "ms": "Dompet elektronik Malaysia manakah terbentuk sebagai usaha sama Touch 'n Go dan Ant Group?",
+   "o": [
+    [
+     "Boost",
+     "Boost"
+    ],
+    [
+     "ShopeePay",
+     "ShopeePay"
+    ],
+    [
+     "BigPay",
+     "BigPay"
+    ],
+    [
+     "Touch 'n Go eWallet",
+     "Touch 'n Go eWallet"
+    ]
+   ],
+   "a": 3,
+   "xe": "Ant Group is linked to Alipay.",
+   "xm": "Ant Group berkait dengan Alipay."
+  },
+  {
+   "k": "mb2-187",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian payment network runs DuitNow and MyDebit?",
+   "ms": "Rangkaian pembayaran Malaysia manakah mengendalikan DuitNow dan MyDebit?",
+   "o": [
+    [
+     "MEPS only",
+     "MEPS sahaja"
+    ],
+    [
+     "Visa",
+     "Visa"
+    ],
+    [
+     "Bank Negara",
+     "Bank Negara"
+    ],
+    [
+     "PayNet",
+     "PayNet"
+    ]
+   ],
+   "a": 3,
+   "xe": "Formed from MEPS and MyClear.",
+   "xm": "Dibentuk daripada MEPS dan MyClear."
+  },
+  {
+   "k": "mb2-188",
+   "t": "MC",
+   "d": "X",
+   "en": "Which digital bank in Malaysia is a joint venture led by Grab and Singtel?",
+   "ms": "Bank digital manakah di Malaysia usaha sama diketuai Grab dan Singtel?",
+   "o": [
+    [
+     "KAF Digital",
+     "KAF Digital"
+    ],
+    [
+     "Boost Bank",
+     "Boost Bank"
+    ],
+    [
+     "GXBank",
+     "GXBank"
+    ],
+    [
+     "AEON Bank",
+     "AEON Bank"
+    ]
+   ],
+   "a": 2,
+   "xe": "It launched in 2023.",
+   "xm": "Ia dilancarkan pada 2023.",
+   "s": "R"
+  },
+  {
+   "k": "mb2-189",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian digital bank was formed by Boost and RHB?",
+   "ms": "Bank digital Malaysia manakah dibentuk oleh Boost dan RHB?",
+   "o": [
+    [
+     "GXBank",
+     "GXBank"
+    ],
+    [
+     "Boost Bank",
+     "Boost Bank"
+    ],
+    [
+     "Ryt Bank",
+     "Ryt Bank"
+    ],
+    [
+     "AEON Bank",
+     "AEON Bank"
+    ]
+   ],
+   "a": 1,
+   "xe": "Launched in 2024.",
+   "xm": "Dilancarkan pada 2024.",
+   "s": "R"
+  },
+  {
+   "k": "mb2-190",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian budget hotel chain was founded by Tony Fernandes?",
+   "ms": "Rangkaian hotel bajet Malaysia manakah diasaskan oleh Tony Fernandes?",
+   "o": [
+    [
+     "Red Planet",
+     "Red Planet"
+    ],
+    [
+     "Tune Inn",
+     "Tune Inn"
+    ],
+    [
+     "Hotel 81",
+     "Hotel 81"
+    ],
+    [
+     "Tune Hotels",
+     "Tune Hotels"
+    ]
+   ],
+   "a": 3,
+   "xe": "Started in 2007 in KL.",
+   "xm": "Bermula pada 2007 di KL."
+  },
+  {
+   "k": "mb2-191",
+   "t": "MC",
+   "d": "X",
+   "en": "Which YTL resort is a private island in Perak?",
+   "ms": "Resort YTL manakah pulau persendirian di Perak?",
+   "o": [
+    [
+     "Tanjong Jara",
+     "Tanjong Jara"
+    ],
+    [
+     "Gaya Island Resort",
+     "Gaya Island Resort"
+    ],
+    [
+     "Cameron Highlands Resort",
+     "Cameron Highlands Resort"
+    ],
+    [
+     "Pangkor Laut Resort",
+     "Pangkor Laut Resort"
+    ]
+   ],
+   "a": 3,
+   "xe": "Luciano Pavarotti once stayed there.",
+   "xm": "Luciano Pavarotti pernah menginap di sana."
+  },
+  {
+   "k": "mb2-192",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian resort in Terengganu, run by YTL, was inspired by Malay palaces?",
+   "ms": "Resort Malaysia manakah di Terengganu, dikendalikan YTL, diilhamkan oleh istana Melayu?",
+   "o": [
+    [
+     "Tanjong Jara Resort",
+     "Tanjong Jara Resort"
+    ],
+    [
+     "The Datai",
+     "The Datai"
+    ],
+    [
+     "Pangkor Laut",
+     "Pangkor Laut"
+    ],
+    [
+     "Berjaya Langkawi",
+     "Berjaya Langkawi"
+    ]
+   ],
+   "a": 0,
+   "xe": "Near Dungun.",
+   "xm": "Berhampiran Dungun."
+  },
+  {
+   "k": "mb2-193",
+   "t": "MC",
+   "d": "X",
+   "en": "Which famous rainforest resort in Langkawi is set on a secluded bay in the north-west?",
+   "ms": "Resort hutan hujan terkenal manakah di Langkawi terletak di teluk terpencil di barat laut?",
+   "o": [
+    [
+     "Gaya Island Resort",
+     "Gaya Island Resort"
+    ],
+    [
+     "Tanjong Jara",
+     "Tanjong Jara"
+    ],
+    [
+     "Pangkor Laut",
+     "Pangkor Laut"
+    ],
+    [
+     "The Datai Langkawi",
+     "The Datai Langkawi"
+    ]
+   ],
+   "a": 3,
+   "xe": "It sits on Datai Bay.",
+   "xm": "Ia terletak di Teluk Datai."
+  },
+  {
+   "k": "mb2-194",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian company builds and runs the MRT and LRT assets as the government's land transport owner?",
+   "ms": "Syarikat Malaysia manakah membina dan memiliki aset MRT dan LRT sebagai pemilik pengangkutan darat kerajaan?",
+   "o": [
+    [
+     "KTMB",
+     "KTMB"
+    ],
+    [
+     "Prasarana Malaysia",
+     "Prasarana Malaysia"
+    ],
+    [
+     "MRT Corp only",
+     "MRT Corp sahaja"
+    ],
+    [
+     "SPAD",
+     "SPAD"
+    ]
+   ],
+   "a": 1,
+   "xe": "Its operating arm is Rapid Rail.",
+   "xm": "Cabang operasinya Rapid Rail."
+  },
+  {
+   "k": "mb2-195",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian bus brand runs city buses in Penang?",
+   "ms": "Jenama bas Malaysia manakah mengendalikan bas bandar di Pulau Pinang?",
+   "o": [
+    [
+     "Rapid Penang",
+     "Rapid Penang"
+    ],
+    [
+     "myBAS",
+     "myBAS"
+    ],
+    [
+     "Cityliner",
+     "Cityliner"
+    ],
+    [
+     "Rapid KL",
+     "Rapid KL"
+    ]
+   ],
+   "a": 0,
+   "xe": "Run by Prasarana.",
+   "xm": "Dikendalikan oleh Prasarana."
+  },
+  {
+   "k": "mb2-196",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian free city bus service runs in KL's city centre?",
+   "ms": "Perkhidmatan bas bandar percuma Malaysia manakah beroperasi di pusat bandar KL?",
+   "o": [
+    [
+     "GoKL",
+     "GoKL"
+    ],
+    [
+     "Smart Selangor",
+     "Smart Selangor"
+    ],
+    [
+     "Rapid KL",
+     "Rapid KL"
+    ],
+    [
+     "MRT Feeder",
+     "MRT Feeder"
+    ]
+   ],
+   "a": 0,
+   "xe": "It has colour-coded routes.",
+   "xm": "Ia mempunyai laluan berkod warna."
+  },
+  {
+   "k": "mb2-197",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian company assembles Hyundai and other brands at its Kulim plant?",
+   "ms": "Syarikat Malaysia manakah memasang Hyundai dan jenama lain di kilang Kulimnya?",
+   "o": [
+    [
+     "Perodua",
+     "Perodua"
+    ],
+    [
+     "Modenas",
+     "Modenas"
+    ],
+    [
+     "Inokom",
+     "Inokom"
+    ],
+    [
+     "Proton",
+     "Proton"
+    ]
+   ],
+   "a": 2,
+   "xe": "Part of the Sime Darby group.",
+   "xm": "Sebahagian kumpulan Sime Darby."
+  },
+  {
+   "k": "mb2-198",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian supermarket chain is part of the Japanese Aeon group, formerly 'Jusco'?",
+   "ms": "Rangkaian pasar raya manakah sebahagian kumpulan Jepun Aeon, dahulunya 'Jusco'?",
+   "o": [
+    [
+     "Isetan",
+     "Isetan"
+    ],
+    [
+     "Parkson",
+     "Parkson"
+    ],
+    [
+     "Giant",
+     "Giant"
+    ],
+    [
+     "AEON",
+     "AEON"
+    ]
+   ],
+   "a": 3,
+   "xe": "Renamed AEON in 2012.",
+   "xm": "Dinamakan semula AEON pada 2012."
+  },
+  {
+   "k": "mb2-199",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian company's name comes from 'Perusahaan Otomobil Kedua'?",
+   "ms": "Syarikat Malaysia manakah namanya datang daripada 'Perusahaan Otomobil Kedua'?",
+   "o": [
+    [
+     "Proton",
+     "Proton"
+    ],
+    [
+     "Inokom",
+     "Inokom"
+    ],
+    [
+     "Perodua",
+     "Perodua"
+    ],
+    [
+     "Modenas",
+     "Modenas"
+    ]
+   ],
+   "a": 2,
+   "xe": "Founded in 1993.",
+   "xm": "Diasaskan pada 1993."
+  },
+  {
+   "k": "mb2-200",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian dairy brand has a cow logo and is owned by FrieslandCampina?",
+   "ms": "Jenama tenusu manakah berlogo lembu dan dimiliki FrieslandCampina?",
+   "o": [
+    [
+     "Dutch Lady",
+     "Dutch Lady"
+    ],
+    [
+     "Marigold",
+     "Marigold"
+    ],
+    [
+     "Goodday",
+     "Goodday"
+    ],
+    [
+     "Farm Fresh",
+     "Farm Fresh"
+    ]
+   ],
+   "a": 0,
+   "xe": "It has a factory in Petaling Jaya.",
+   "xm": "Ia mempunyai kilang di Petaling Jaya."
+  }
+ ]
+}
