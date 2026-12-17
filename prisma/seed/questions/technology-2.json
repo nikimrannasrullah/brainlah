@@ -1,0 +1,4886 @@
+{
+ "category": "technology",
+ "status": "A",
+ "questions": [
+  {
+   "k": "te2-001",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'PC' stand for?",
+   "ms": "Apakah maksud 'PC'?",
+   "o": [
+    [
+     "Private computer",
+     "Komputer persendirian"
+    ],
+    [
+     "Personal computer",
+     "Komputer peribadi"
+    ],
+    [
+     "Power computer",
+     "Komputer berkuasa"
+    ],
+    [
+     "Public computer",
+     "Komputer awam"
+    ]
+   ],
+   "a": 1,
+   "xe": "IBM's 1981 'PC' popularised the term.",
+   "xm": "'PC' IBM 1981 mempopularkan istilah ini."
+  },
+  {
+   "k": "te2-002",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'HDD' stand for?",
+   "ms": "Apakah maksud 'HDD'?",
+   "o": [
+    [
+     "Hard disk drive",
+     "Pemacu cakera keras"
+    ],
+    [
+     "Home digital drive",
+     "Pemacu digital rumah"
+    ],
+    [
+     "High data device",
+     "Peranti data tinggi"
+    ],
+    [
+     "Hard data disk",
+     "Cakera data keras"
+    ]
+   ],
+   "a": 0,
+   "xe": "HDDs use spinning platters.",
+   "xm": "HDD menggunakan cakera berputar."
+  },
+  {
+   "k": "te2-003",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'HDMI' carry?",
+   "ms": "Apakah yang dibawa oleh 'HDMI'?",
+   "o": [
+    [
+     "Only analogue audio",
+     "Audio analog sahaja"
+    ],
+    [
+     "Digital video and audio",
+     "Video dan audio digital"
+    ],
+    [
+     "Only power",
+     "Kuasa sahaja"
+    ],
+    [
+     "Only internet data",
+     "Data internet sahaja"
+    ]
+   ],
+   "a": 1,
+   "xe": "High-Definition Multimedia Interface.",
+   "xm": "High-Definition Multimedia Interface."
+  },
+  {
+   "k": "te2-004",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'Wi-Fi' use to send data?",
+   "ms": "Apakah yang digunakan 'Wi-Fi' untuk menghantar data?",
+   "o": [
+    [
+     "Light beams",
+     "Pancaran cahaya"
+    ],
+    [
+     "Copper cables",
+     "Kabel kuprum"
+    ],
+    [
+     "Sound waves",
+     "Gelombang bunyi"
+    ],
+    [
+     "Radio waves",
+     "Gelombang radio"
+    ]
+   ],
+   "a": 3,
+   "xe": "Mostly at 2.4 GHz and 5 GHz.",
+   "xm": "Kebanyakannya pada 2.4 GHz dan 5 GHz."
+  },
+  {
+   "k": "te2-005",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'AR' stand for in tech?",
+   "ms": "Apakah maksud 'AR' dalam teknologi?",
+   "o": [
+    [
+     "Augmented reality",
+     "Realiti terimbuh"
+    ],
+    [
+     "Artificial reality",
+     "Realiti buatan"
+    ],
+    [
+     "Automatic response",
+     "Respons automatik"
+    ],
+    [
+     "Advanced robotics",
+     "Robotik termaju"
+    ]
+   ],
+   "a": 0,
+   "xe": "AR adds digital objects to the real world.",
+   "xm": "AR menambah objek digital ke dunia sebenar."
+  },
+  {
+   "k": "te2-006",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'VR' stand for?",
+   "ms": "Apakah maksud 'VR'?",
+   "o": [
+    [
+     "Variable resolution",
+     "Resolusi berubah"
+    ],
+    [
+     "Visual rendering",
+     "Pemaparan visual"
+    ],
+    [
+     "Virtual reality",
+     "Realiti maya"
+    ],
+    [
+     "Video recording",
+     "Rakaman video"
+    ]
+   ],
+   "a": 2,
+   "xe": "VR headsets fully replace your view.",
+   "xm": "Set kepala VR menggantikan pandangan sepenuhnya."
+  },
+  {
+   "k": "te2-007",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company makes the Quest VR headsets?",
+   "ms": "Syarikat manakah membuat set kepala VR Quest?",
+   "o": [
+    [
+     "HTC",
+     "HTC"
+    ],
+    [
+     "Sony",
+     "Sony"
+    ],
+    [
+     "Meta",
+     "Meta"
+    ],
+    [
+     "Apple",
+     "Apple"
+    ]
+   ],
+   "a": 2,
+   "xe": "Formerly Oculus.",
+   "xm": "Dahulunya Oculus."
+  },
+  {
+   "k": "te2-008",
+   "t": "MC",
+   "d": "H",
+   "en": "What is Apple's mixed-reality headset launched in 2024 called?",
+   "ms": "Apakah nama set kepala realiti campuran Apple yang dilancarkan pada 2024?",
+   "o": [
+    [
+     "Apple Reality",
+     "Apple Reality"
+    ],
+    [
+     "Vision Pro",
+     "Vision Pro"
+    ],
+    [
+     "AirView",
+     "AirView"
+    ],
+    [
+     "iGlass",
+     "iGlass"
+    ]
+   ],
+   "a": 1,
+   "xe": "Launched in the US in February 2024.",
+   "xm": "Dilancarkan di AS pada Februari 2024."
+  },
+  {
+   "k": "te2-009",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of Apple's voice assistant?",
+   "ms": "Apakah nama pembantu suara Apple?",
+   "o": [
+    [
+     "Bixby",
+     "Bixby"
+    ],
+    [
+     "Alexa",
+     "Alexa"
+    ],
+    [
+     "Siri",
+     "Siri"
+    ],
+    [
+     "Cortana",
+     "Cortana"
+    ]
+   ],
+   "a": 2,
+   "xe": "Launched in 2011 on the iPhone 4S.",
+   "xm": "Dilancarkan pada 2011 di iPhone 4S."
+  },
+  {
+   "k": "te2-010",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of Amazon's voice assistant?",
+   "ms": "Apakah nama pembantu suara Amazon?",
+   "o": [
+    [
+     "Cortana",
+     "Cortana"
+    ],
+    [
+     "Bixby",
+     "Bixby"
+    ],
+    [
+     "Alexa",
+     "Alexa"
+    ],
+    [
+     "Siri",
+     "Siri"
+    ]
+   ],
+   "a": 2,
+   "xe": "Used on Echo speakers.",
+   "xm": "Digunakan pada pembesar suara Echo."
+  },
+  {
+   "k": "te2-011",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of Samsung's voice assistant?",
+   "ms": "Apakah nama pembantu suara Samsung?",
+   "o": [
+    [
+     "Cortana",
+     "Cortana"
+    ],
+    [
+     "Alexa",
+     "Alexa"
+    ],
+    [
+     "Bixby",
+     "Bixby"
+    ],
+    [
+     "Siri",
+     "Siri"
+    ]
+   ],
+   "a": 2,
+   "xe": "Launched in 2017.",
+   "xm": "Dilancarkan pada 2017."
+  },
+  {
+   "k": "te2-012",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company makes the Echo smart speakers?",
+   "ms": "Syarikat manakah membuat pembesar suara pintar Echo?",
+   "o": [
+    [
+     "Apple",
+     "Apple"
+    ],
+    [
+     "Amazon",
+     "Amazon"
+    ],
+    [
+     "Sonos",
+     "Sonos"
+    ],
+    [
+     "Google",
+     "Google"
+    ]
+   ],
+   "a": 1,
+   "xe": "They use Alexa.",
+   "xm": "Ia menggunakan Alexa."
+  },
+  {
+   "k": "te2-013",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company created the Chrome OS laptops called Chromebooks?",
+   "ms": "Syarikat manakah mencipta komputer riba Chromebook?",
+   "o": [
+    [
+     "Apple",
+     "Apple"
+    ],
+    [
+     "Microsoft",
+     "Microsoft"
+    ],
+    [
+     "Google",
+     "Google"
+    ],
+    [
+     "Dell",
+     "Dell"
+    ]
+   ],
+   "a": 2,
+   "xe": "Many brands make Chromebooks.",
+   "xm": "Banyak jenama membuat Chromebook."
+  },
+  {
+   "k": "te2-014",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company makes the Galaxy Tab tablets?",
+   "ms": "Syarikat manakah membuat tablet Galaxy Tab?",
+   "o": [
+    [
+     "Samsung",
+     "Samsung"
+    ],
+    [
+     "Huawei",
+     "Huawei"
+    ],
+    [
+     "Xiaomi",
+     "Xiaomi"
+    ],
+    [
+     "Lenovo",
+     "Lenovo"
+    ]
+   ],
+   "a": 0,
+   "xe": "A South Korean company.",
+   "xm": "Syarikat Korea Selatan."
+  },
+  {
+   "k": "te2-015",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Chinese company makes the Mi and Redmi phones?",
+   "ms": "Syarikat China manakah membuat telefon Mi dan Redmi?",
+   "o": [
+    [
+     "Huawei",
+     "Huawei"
+    ],
+    [
+     "Vivo",
+     "Vivo"
+    ],
+    [
+     "Xiaomi",
+     "Xiaomi"
+    ],
+    [
+     "Oppo",
+     "Oppo"
+    ]
+   ],
+   "a": 2,
+   "xe": "Founded by Lei Jun in 2010.",
+   "xm": "Diasaskan oleh Lei Jun pada 2010."
+  },
+  {
+   "k": "te2-016",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company makes the ThinkPad laptops today?",
+   "ms": "Syarikat manakah membuat komputer riba ThinkPad hari ini?",
+   "o": [
+    [
+     "Lenovo",
+     "Lenovo"
+    ],
+    [
+     "IBM",
+     "IBM"
+    ],
+    [
+     "Dell",
+     "Dell"
+    ],
+    [
+     "HP",
+     "HP"
+    ]
+   ],
+   "a": 0,
+   "xe": "Lenovo bought IBM's PC business in 2005.",
+   "xm": "Lenovo membeli perniagaan PC IBM pada 2005."
+  },
+  {
+   "k": "te2-017",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company makes the Alienware gaming PCs?",
+   "ms": "Syarikat manakah membuat PC permainan Alienware?",
+   "o": [
+    [
+     "Dell",
+     "Dell"
+    ],
+    [
+     "Acer",
+     "Acer"
+    ],
+    [
+     "Asus",
+     "Asus"
+    ],
+    [
+     "HP",
+     "HP"
+    ]
+   ],
+   "a": 0,
+   "xe": "Dell bought Alienware in 2006.",
+   "xm": "Dell membeli Alienware pada 2006."
+  },
+  {
+   "k": "te2-018",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Taiwanese company makes the ROG gaming laptops?",
+   "ms": "Syarikat Taiwan manakah membuat komputer riba permainan ROG?",
+   "o": [
+    [
+     "Gigabyte",
+     "Gigabyte"
+    ],
+    [
+     "Acer",
+     "Acer"
+    ],
+    [
+     "Asus",
+     "Asus"
+    ],
+    [
+     "MSI",
+     "MSI"
+    ]
+   ],
+   "a": 2,
+   "xe": "ROG means Republic of Gamers.",
+   "xm": "ROG bermaksud Republic of Gamers."
+  },
+  {
+   "k": "te2-019",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company makes the Intel Core processors?",
+   "ms": "Syarikat manakah membuat pemproses Intel Core?",
+   "o": [
+    [
+     "Qualcomm",
+     "Qualcomm"
+    ],
+    [
+     "Nvidia",
+     "Nvidia"
+    ],
+    [
+     "Intel",
+     "Intel"
+    ],
+    [
+     "AMD",
+     "AMD"
+    ]
+   ],
+   "a": 2,
+   "xe": "Intel was founded in 1968.",
+   "xm": "Intel diasaskan pada 1968."
+  },
+  {
+   "k": "te2-020",
+   "t": "MC",
+   "d": "H",
+   "en": "What are Apple's own Mac chips called, starting with the M1 in 2020?",
+   "ms": "Apakah nama cip Mac buatan Apple sendiri, bermula dengan M1 pada 2020?",
+   "o": [
+    [
+     "Apple Core",
+     "Apple Core"
+    ],
+    [
+     "iChip",
+     "iChip"
+    ],
+    [
+     "A-Series Max",
+     "A-Series Max"
+    ],
+    [
+     "Apple silicon",
+     "Apple silicon"
+    ]
+   ],
+   "a": 3,
+   "xe": "Based on Arm architecture.",
+   "xm": "Berasaskan seni bina Arm."
+  },
+  {
+   "k": "te2-021",
+   "t": "MC",
+   "d": "H",
+   "en": "Which chip design company's architecture is used in most smartphones?",
+   "ms": "Seni bina syarikat reka bentuk cip manakah digunakan dalam kebanyakan telefon pintar?",
+   "o": [
+    [
+     "IBM",
+     "IBM"
+    ],
+    [
+     "Arm",
+     "Arm"
+    ],
+    [
+     "Intel",
+     "Intel"
+    ],
+    [
+     "AMD",
+     "AMD"
+    ]
+   ],
+   "a": 1,
+   "xe": "Arm licenses its designs.",
+   "xm": "Arm melesenkan reka bentuknya."
+  },
+  {
+   "k": "te2-022",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'IT' stand for?",
+   "ms": "Apakah maksud 'IT'?",
+   "o": [
+    [
+     "Information technology",
+     "Teknologi maklumat"
+    ],
+    [
+     "Intelligent technology",
+     "Teknologi pintar"
+    ],
+    [
+     "Internet technology",
+     "Teknologi internet"
+    ],
+    [
+     "Integrated tools",
+     "Alat bersepadu"
+    ]
+   ],
+   "a": 0,
+   "xe": "The use of computers to handle information.",
+   "xm": "Penggunaan komputer untuk mengurus maklumat."
+  },
+  {
+   "k": "te2-023",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'app' short for?",
+   "ms": "'App' ialah singkatan bagi apa?",
+   "o": [
+    [
+     "Apparatus",
+     "Radas"
+    ],
+    [
+     "Application",
+     "Aplikasi"
+    ],
+    [
+     "Approval",
+     "Kelulusan"
+    ],
+    [
+     "Appliance",
+     "Perkakas"
+    ]
+   ],
+   "a": 1,
+   "xe": "A software application.",
+   "xm": "Aplikasi perisian."
+  },
+  {
+   "k": "te2-024",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'FAQ' stand for?",
+   "ms": "Apakah maksud 'FAQ'?",
+   "o": [
+    [
+     "Fast Answer Query",
+     "Pertanyaan Jawapan Pantas"
+    ],
+    [
+     "Free Answers Quick",
+     "Jawapan Percuma Pantas"
+    ],
+    [
+     "Frequently Asked Questions",
+     "Soalan Lazim"
+    ],
+    [
+     "File Access Queue",
+     "Baris Gilir Akses Fail"
+    ]
+   ],
+   "a": 2,
+   "xe": "A common website section.",
+   "xm": "Bahagian laman web yang biasa."
+  },
+  {
+   "k": "te2-025",
+   "t": "MC",
+   "d": "H",
+   "en": "Which keyboard shortcut usually saves a file on Windows?",
+   "ms": "Pintasan papan kekunci manakah biasanya menyimpan fail di Windows?",
+   "o": [
+    [
+     "Ctrl + A",
+     "Ctrl + A"
+    ],
+    [
+     "Ctrl + S",
+     "Ctrl + S"
+    ],
+    [
+     "Ctrl + P",
+     "Ctrl + P"
+    ],
+    [
+     "Ctrl + V",
+     "Ctrl + V"
+    ]
+   ],
+   "a": 1,
+   "xe": "On a Mac it is Cmd + S.",
+   "xm": "Di Mac ia Cmd + S."
+  },
+  {
+   "k": "te2-026",
+   "t": "MC",
+   "d": "H",
+   "en": "Which keyboard shortcut usually selects all?",
+   "ms": "Pintasan papan kekunci manakah biasanya memilih semua?",
+   "o": [
+    [
+     "Ctrl + A",
+     "Ctrl + A"
+    ],
+    [
+     "Ctrl + Z",
+     "Ctrl + Z"
+    ],
+    [
+     "Ctrl + S",
+     "Ctrl + S"
+    ],
+    [
+     "Ctrl + X",
+     "Ctrl + X"
+    ]
+   ],
+   "a": 0,
+   "xe": "A for 'all'.",
+   "xm": "A untuk 'all'."
+  },
+  {
+   "k": "te2-027",
+   "t": "MC",
+   "d": "H",
+   "en": "Which keyboard shortcut usually cuts selected text?",
+   "ms": "Pintasan papan kekunci manakah biasanya memotong teks yang dipilih?",
+   "o": [
+    [
+     "Ctrl + V",
+     "Ctrl + V"
+    ],
+    [
+     "Ctrl + Z",
+     "Ctrl + Z"
+    ],
+    [
+     "Ctrl + C",
+     "Ctrl + C"
+    ],
+    [
+     "Ctrl + X",
+     "Ctrl + X"
+    ]
+   ],
+   "a": 3,
+   "xe": "X looks like scissors.",
+   "xm": "X kelihatan seperti gunting."
+  },
+  {
+   "k": "te2-028",
+   "t": "MC",
+   "d": "H",
+   "en": "Which key combination opens Task Manager directly on Windows?",
+   "ms": "Gabungan kekunci manakah membuka Task Manager terus di Windows?",
+   "o": [
+    [
+     "Alt + F4",
+     "Alt + F4"
+    ],
+    [
+     "Win + D",
+     "Win + D"
+    ],
+    [
+     "Ctrl + Alt + T",
+     "Ctrl + Alt + T"
+    ],
+    [
+     "Ctrl + Shift + Esc",
+     "Ctrl + Shift + Esc"
+    ]
+   ],
+   "a": 3,
+   "xe": "Ctrl + Alt + Del gives a menu instead.",
+   "xm": "Ctrl + Alt + Del memberi menu."
+  },
+  {
+   "k": "te2-029",
+   "t": "MC",
+   "d": "H",
+   "en": "What does Alt + F4 usually do on Windows?",
+   "ms": "Apakah yang biasanya dilakukan Alt + F4 di Windows?",
+   "o": [
+    [
+     "Closes the current window",
+     "Menutup tetingkap semasa"
+    ],
+    [
+     "Opens a new tab",
+     "Membuka tab baharu"
+    ],
+    [
+     "Takes a screenshot",
+     "Mengambil tangkapan skrin"
+    ],
+    [
+     "Restarts the PC",
+     "Memulakan semula PC"
+    ]
+   ],
+   "a": 0,
+   "xe": "A quick way to close apps.",
+   "xm": "Cara cepat menutup aplikasi."
+  },
+  {
+   "k": "te2-030",
+   "t": "MC",
+   "d": "H",
+   "en": "Which key usually takes a screenshot on Windows?",
+   "ms": "Kekunci manakah biasanya mengambil tangkapan skrin di Windows?",
+   "o": [
+    [
+     "Print Screen (PrtSc)",
+     "Print Screen (PrtSc)"
+    ],
+    [
+     "Scroll Lock",
+     "Scroll Lock"
+    ],
+    [
+     "Insert",
+     "Insert"
+    ],
+    [
+     "Pause",
+     "Pause"
+    ]
+   ],
+   "a": 0,
+   "xe": "Win + Shift + S opens the snipping tool.",
+   "xm": "Win + Shift + S membuka alat snipping."
+  },
+  {
+   "k": "te2-031",
+   "t": "MC",
+   "d": "H",
+   "en": "Which file type is a compressed archive?",
+   "ms": "Jenis fail manakah ialah arkib termampat?",
+   "o": [
+    [
+     ".mp3",
+     ".mp3"
+    ],
+    [
+     ".docx",
+     ".docx"
+    ],
+    [
+     ".txt",
+     ".txt"
+    ],
+    [
+     ".zip",
+     ".zip"
+    ]
+   ],
+   "a": 3,
+   "xe": "Zip files bundle and shrink files.",
+   "xm": "Fail zip menghimpun dan mengecilkan fail."
+  },
+  {
+   "k": "te2-032",
+   "t": "MC",
+   "d": "H",
+   "en": "Which file extension is used for Microsoft Word documents?",
+   "ms": "Sambungan fail manakah digunakan untuk dokumen Microsoft Word?",
+   "o": [
+    [
+     ".docx",
+     ".docx"
+    ],
+    [
+     ".pptx",
+     ".pptx"
+    ],
+    [
+     ".pdf",
+     ".pdf"
+    ],
+    [
+     ".xlsx",
+     ".xlsx"
+    ]
+   ],
+   "a": 0,
+   "xe": "Since Office 2007.",
+   "xm": "Sejak Office 2007."
+  },
+  {
+   "k": "te2-033",
+   "t": "MC",
+   "d": "H",
+   "en": "Which file extension is used for Microsoft Excel spreadsheets?",
+   "ms": "Sambungan fail manakah digunakan untuk hamparan Microsoft Excel?",
+   "o": [
+    [
+     ".pptx",
+     ".pptx"
+    ],
+    [
+     ".docx",
+     ".docx"
+    ],
+    [
+     ".csv",
+     ".csv"
+    ],
+    [
+     ".xlsx",
+     ".xlsx"
+    ]
+   ],
+   "a": 3,
+   "xe": "CSV is plain-text data.",
+   "xm": "CSV ialah data teks biasa."
+  },
+  {
+   "k": "te2-034",
+   "t": "MC",
+   "d": "H",
+   "en": "Which image format supports animation and is popular for memes?",
+   "ms": "Format imej manakah menyokong animasi dan popular untuk meme?",
+   "o": [
+    [
+     "JPEG",
+     "JPEG"
+    ],
+    [
+     "GIF",
+     "GIF"
+    ],
+    [
+     "TIFF",
+     "TIFF"
+    ],
+    [
+     "BMP",
+     "BMP"
+    ]
+   ],
+   "a": 1,
+   "xe": "Created by CompuServe in 1987.",
+   "xm": "Dicipta oleh CompuServe pada 1987."
+  },
+  {
+   "k": "te2-035",
+   "t": "MC",
+   "d": "H",
+   "en": "Which image format supports transparency and lossless compression?",
+   "ms": "Format imej manakah menyokong ketelusan dan mampatan tanpa kehilangan?",
+   "o": [
+    [
+     "JPEG",
+     "JPEG"
+    ],
+    [
+     "GIF",
+     "GIF"
+    ],
+    [
+     "PNG",
+     "PNG"
+    ],
+    [
+     "RAW",
+     "RAW"
+    ]
+   ],
+   "a": 2,
+   "xe": "Portable Network Graphics.",
+   "xm": "Portable Network Graphics."
+  },
+  {
+   "k": "te2-036",
+   "t": "MC",
+   "d": "H",
+   "en": "Which video file format is very common on the web and phones?",
+   "ms": "Format fail video manakah sangat biasa di web dan telefon?",
+   "o": [
+    [
+     "PNG",
+     "PNG"
+    ],
+    [
+     "MP3",
+     "MP3"
+    ],
+    [
+     "DOCX",
+     "DOCX"
+    ],
+    [
+     "MP4",
+     "MP4"
+    ]
+   ],
+   "a": 3,
+   "xe": "MPEG-4 Part 14.",
+   "xm": "MPEG-4 Bahagian 14."
+  },
+  {
+   "k": "te2-037",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'trojan horse' in computing?",
+   "ms": "Apakah 'kuda Trojan' dalam pengkomputeran?",
+   "o": [
+    [
+     "Malware disguised as useful software",
+     "Perisian hasad yang menyamar sebagai perisian berguna"
+    ],
+    [
+     "A type of cable",
+     "Sejenis kabel"
+    ],
+    [
+     "A fast processor",
+     "Pemproses pantas"
+    ],
+    [
+     "A web browser",
+     "Pelayar web"
+    ]
+   ],
+   "a": 0,
+   "xe": "Named after the Greek story.",
+   "xm": "Dinamakan sempena kisah Greek."
+  },
+  {
+   "k": "te2-038",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a computer 'worm'?",
+   "ms": "Apakah 'cacing' komputer?",
+   "o": [
+    [
+     "Malware that spreads by itself across networks",
+     "Perisian hasad yang merebak sendiri merentasi rangkaian"
+    ],
+    [
+     "A cable fault",
+     "Kerosakan kabel"
+    ],
+    [
+     "A keyboard error",
+     "Ralat papan kekunci"
+    ],
+    [
+     "A slow computer",
+     "Komputer perlahan"
+    ]
+   ],
+   "a": 0,
+   "xe": "Unlike viruses, worms need no host file.",
+   "xm": "Tidak seperti virus, cacing tidak memerlukan fail perumah."
+  },
+  {
+   "k": "te2-039",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'spyware'?",
+   "ms": "Apakah 'perisian intip'?",
+   "o": [
+    [
+     "Antivirus software",
+     "Perisian antivirus"
+    ],
+    [
+     "Software that secretly collects your information",
+     "Perisian yang mengumpul maklumat anda secara rahsia"
+    ],
+    [
+     "A game cheat",
+     "Penipuan permainan"
+    ],
+    [
+     "A backup tool",
+     "Alat sandaran"
+    ]
+   ],
+   "a": 1,
+   "xe": "It can record keystrokes and browsing.",
+   "xm": "Ia boleh merekod tekanan kekunci dan pelayaran."
+  },
+  {
+   "k": "te2-040",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'CAPTCHA' used for?",
+   "ms": "Untuk apakah 'CAPTCHA' digunakan?",
+   "o": [
+    [
+     "Telling humans and bots apart",
+     "Membezakan manusia dan bot"
+    ],
+    [
+     "Encrypting files",
+     "Menyulitkan fail"
+    ],
+    [
+     "Saving passwords",
+     "Menyimpan kata laluan"
+    ],
+    [
+     "Speeding up websites",
+     "Mempercepat laman web"
+    ]
+   ],
+   "a": 0,
+   "xe": "Often asks you to pick images.",
+   "xm": "Sering meminta anda memilih imej."
+  },
+  {
+   "k": "te2-041",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'two-factor authentication' commonly using as a second step?",
+   "ms": "Apakah yang biasa digunakan oleh 'pengesahan dua faktor' sebagai langkah kedua?",
+   "o": [
+    [
+     "Your username",
+     "Nama pengguna"
+    ],
+    [
+     "Your birthday",
+     "Tarikh lahir"
+    ],
+    [
+     "A second password only",
+     "Kata laluan kedua sahaja"
+    ],
+    [
+     "A one-time code",
+     "Kod sekali guna"
+    ]
+   ],
+   "a": 3,
+   "xe": "Codes come by app, SMS or key.",
+   "xm": "Kod datang melalui aplikasi, SMS atau kunci."
+  },
+  {
+   "k": "te2-042",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'password manager'?",
+   "ms": "Apakah 'pengurus kata laluan'?",
+   "o": [
+    [
+     "A type of virus",
+     "Sejenis virus"
+    ],
+    [
+     "A keyboard",
+     "Papan kekunci"
+    ],
+    [
+     "A person who resets passwords",
+     "Orang yang menetap semula kata laluan"
+    ],
+    [
+     "An app that stores passwords securely",
+     "Aplikasi yang menyimpan kata laluan dengan selamat"
+    ]
+   ],
+   "a": 3,
+   "xe": "It helps you use unique passwords.",
+   "xm": "Ia membantu anda menggunakan kata laluan unik."
+  },
+  {
+   "k": "te2-043",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'browser extension'?",
+   "ms": "Apakah 'sambungan pelayar'?",
+   "o": [
+    [
+     "A type of virus",
+     "Sejenis virus"
+    ],
+    [
+     "A longer cable",
+     "Kabel lebih panjang"
+    ],
+    [
+     "A small add-on that adds features to a browser",
+     "Tambahan kecil yang menambah ciri pelayar"
+    ],
+    [
+     "A website address",
+     "Alamat laman web"
+    ]
+   ],
+   "a": 2,
+   "xe": "Like ad blockers.",
+   "xm": "Seperti penyekat iklan."
+  },
+  {
+   "k": "te2-044",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'incognito mode' in a browser do?",
+   "ms": "Apakah fungsi 'mod inkognito' dalam pelayar?",
+   "o": [
+    [
+     "Doesn't save local browsing history",
+     "Tidak menyimpan sejarah pelayaran tempatan"
+    ],
+    [
+     "Blocks all ads",
+     "Menyekat semua iklan"
+    ],
+    [
+     "Makes the internet faster",
+     "Mempercepat internet"
+    ],
+    [
+     "Hides you from all websites",
+     "Menyembunyikan anda daripada semua laman"
+    ]
+   ],
+   "a": 0,
+   "xe": "Sites and your ISP can still see activity.",
+   "xm": "Laman web dan ISP masih boleh melihat aktiviti."
+  },
+  {
+   "k": "te2-045",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'bit' short for?",
+   "ms": "'Bit' ialah singkatan bagi apa?",
+   "o": [
+    [
+     "Byte item",
+     "Item bait"
+    ],
+    [
+     "Binary digit",
+     "Digit perduaan"
+    ],
+    [
+     "Basic information token",
+     "Token maklumat asas"
+    ],
+    [
+     "Big integer",
+     "Integer besar"
+    ]
+   ],
+   "a": 1,
+   "xe": "A bit is a 0 or a 1.",
+   "xm": "Bit ialah 0 atau 1."
+  },
+  {
+   "k": "te2-046",
+   "t": "MC",
+   "d": "H",
+   "en": "Which is larger: a petabyte or a terabyte?",
+   "ms": "Manakah lebih besar: petabait atau terabait?",
+   "o": [
+    [
+     "It depends",
+     "Bergantung"
+    ],
+    [
+     "Terabyte",
+     "Terabait"
+    ],
+    [
+     "They are equal",
+     "Sama"
+    ],
+    [
+     "Petabyte",
+     "Petabait"
+    ]
+   ],
+   "a": 3,
+   "xe": "1 PB = 1,000 TB.",
+   "xm": "1 PB = 1,000 TB."
+  },
+  {
+   "k": "te2-047",
+   "t": "MC",
+   "d": "H",
+   "en": "What does a 'router' do?",
+   "ms": "Apakah fungsi 'penghala'?",
+   "o": [
+    [
+     "Stores files",
+     "Menyimpan fail"
+    ],
+    [
+     "Directs data between networks",
+     "Mengarahkan data antara rangkaian"
+    ],
+    [
+     "Cools the CPU",
+     "Menyejukkan CPU"
+    ],
+    [
+     "Prints documents",
+     "Mencetak dokumen"
+    ]
+   ],
+   "a": 1,
+   "xe": "Home routers connect devices to the internet.",
+   "xm": "Penghala rumah menyambung peranti ke internet."
+  },
+  {
+   "k": "te2-048",
+   "t": "MC",
+   "d": "H",
+   "en": "What does a 'modem' do?",
+   "ms": "Apakah fungsi 'modem'?",
+   "o": [
+    [
+     "Displays images",
+     "Memaparkan imej"
+    ],
+    [
+     "Converts signals for internet connections",
+     "Menukar isyarat untuk sambungan internet"
+    ],
+    [
+     "Plays sounds",
+     "Memainkan bunyi"
+    ],
+    [
+     "Charges phones",
+     "Mengecas telefon"
+    ]
+   ],
+   "a": 1,
+   "xe": "Modulator–demodulator.",
+   "xm": "Pemodulat–penyahmodulat."
+  },
+  {
+   "k": "te2-049",
+   "t": "MC",
+   "d": "H",
+   "en": "What kind of cable carries internet using light?",
+   "ms": "Jenis kabel manakah membawa internet menggunakan cahaya?",
+   "o": [
+    [
+     "HDMI",
+     "HDMI"
+    ],
+    [
+     "Coaxial",
+     "Sepaksi"
+    ],
+    [
+     "Fibre optic",
+     "Gentian optik"
+    ],
+    [
+     "Copper twisted pair",
+     "Kuprum terpiuh"
+    ]
+   ],
+   "a": 2,
+   "xe": "Malaysia's home fibre is often called 'Unifi'.",
+   "xm": "Gentian rumah di Malaysia sering dikenali sebagai 'Unifi'."
+  },
+  {
+   "k": "te2-050",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'Mbps' measure?",
+   "ms": "Apakah yang diukur oleh 'Mbps'?",
+   "o": [
+    [
+     "Screen size",
+     "Saiz skrin"
+    ],
+    [
+     "Storage size",
+     "Saiz storan"
+    ],
+    [
+     "Battery life",
+     "Hayat bateri"
+    ],
+    [
+     "Data speed",
+     "Kelajuan data"
+    ]
+   ],
+   "a": 3,
+   "xe": "Megabits per second.",
+   "xm": "Megabit sesaat."
+  },
+  {
+   "k": "te2-051",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'mAh' measure on a phone?",
+   "ms": "Apakah yang diukur oleh 'mAh' pada telefon?",
+   "o": [
+    [
+     "Screen brightness",
+     "Kecerahan skrin"
+    ],
+    [
+     "Storage",
+     "Storan"
+    ],
+    [
+     "Camera quality",
+     "Kualiti kamera"
+    ],
+    [
+     "Battery capacity",
+     "Kapasiti bateri"
+    ]
+   ],
+   "a": 3,
+   "xe": "Milliampere-hours.",
+   "xm": "Miliampere-jam."
+  },
+  {
+   "k": "te2-052",
+   "t": "MC",
+   "d": "H",
+   "en": "What type of screen is used in most modern phones for deep blacks?",
+   "ms": "Jenis skrin manakah digunakan dalam kebanyakan telefon moden untuk hitam yang pekat?",
+   "o": [
+    [
+     "CRT",
+     "CRT"
+    ],
+    [
+     "OLED",
+     "OLED"
+    ],
+    [
+     "Plasma",
+     "Plasma"
+    ],
+    [
+     "LCD with backlight",
+     "LCD berlampu latar"
+    ]
+   ],
+   "a": 1,
+   "xe": "OLED pixels make their own light.",
+   "xm": "Piksel OLED menghasilkan cahaya sendiri."
+  },
+  {
+   "k": "te2-053",
+   "t": "MC",
+   "d": "H",
+   "en": "What does a 'refresh rate' of 120 Hz mean on a screen?",
+   "ms": "Apakah maksud 'kadar segar semula' 120 Hz pada skrin?",
+   "o": [
+    [
+     "It has 120 pixels",
+     "Ia ada 120 piksel"
+    ],
+    [
+     "It updates 120 times per second",
+     "Ia dikemas kini 120 kali sesaat"
+    ],
+    [
+     "It uses 120 watts",
+     "Ia menggunakan 120 watt"
+    ],
+    [
+     "It lasts 120 hours",
+     "Ia tahan 120 jam"
+    ]
+   ],
+   "a": 1,
+   "xe": "Higher feels smoother.",
+   "xm": "Lebih tinggi terasa lebih lancar."
+  },
+  {
+   "k": "te2-054",
+   "t": "MC",
+   "d": "H",
+   "en": "Which wireless charging standard is used by most phones?",
+   "ms": "Piawaian pengecasan tanpa wayar manakah digunakan oleh kebanyakan telefon?",
+   "o": [
+    [
+     "NFC",
+     "NFC"
+    ],
+    [
+     "Wi-Fi Direct",
+     "Wi-Fi Direct"
+    ],
+    [
+     "Qi",
+     "Qi"
+    ],
+    [
+     "Bluetooth",
+     "Bluetooth"
+    ]
+   ],
+   "a": 2,
+   "xe": "Pronounced 'chee'.",
+   "xm": "Disebut 'chee'."
+  },
+  {
+   "k": "te2-055",
+   "t": "MC",
+   "d": "H",
+   "en": "Which connector became standard on new iPhones in 2023?",
+   "ms": "Penyambung manakah menjadi standard pada iPhone baharu pada 2023?",
+   "o": [
+    [
+     "30-pin",
+     "30-pin"
+    ],
+    [
+     "Micro-USB",
+     "Micro-USB"
+    ],
+    [
+     "USB-C",
+     "USB-C"
+    ],
+    [
+     "Lightning",
+     "Lightning"
+    ]
+   ],
+   "a": 2,
+   "xe": "Starting with the iPhone 15.",
+   "xm": "Bermula dengan iPhone 15."
+  },
+  {
+   "k": "te2-056",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company makes the AirPods?",
+   "ms": "Syarikat manakah membuat AirPods?",
+   "o": [
+    [
+     "Sony",
+     "Sony"
+    ],
+    [
+     "Bose",
+     "Bose"
+    ],
+    [
+     "Samsung",
+     "Samsung"
+    ],
+    [
+     "Apple",
+     "Apple"
+    ]
+   ],
+   "a": 3,
+   "xe": "Launched in 2016.",
+   "xm": "Dilancarkan pada 2016."
+  },
+  {
+   "k": "te2-057",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company makes the Apple Watch's rival 'Galaxy Watch'?",
+   "ms": "Syarikat manakah membuat 'Galaxy Watch'?",
+   "o": [
+    [
+     "Samsung",
+     "Samsung"
+    ],
+    [
+     "Google",
+     "Google"
+    ],
+    [
+     "Garmin",
+     "Garmin"
+    ],
+    [
+     "Huawei",
+     "Huawei"
+    ]
+   ],
+   "a": 0,
+   "xe": "Runs Wear OS.",
+   "xm": "Menggunakan Wear OS."
+  },
+  {
+   "k": "te2-058",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company owns the Fitbit brand?",
+   "ms": "Syarikat manakah memiliki jenama Fitbit?",
+   "o": [
+    [
+     "Samsung",
+     "Samsung"
+    ],
+    [
+     "Apple",
+     "Apple"
+    ],
+    [
+     "Garmin",
+     "Garmin"
+    ],
+    [
+     "Google",
+     "Google"
+    ]
+   ],
+   "a": 3,
+   "xe": "Google bought it in 2021.",
+   "xm": "Google membelinya pada 2021."
+  },
+  {
+   "k": "te2-059",
+   "t": "MC",
+   "d": "H",
+   "en": "Which ride-hailing app is headquartered in Singapore and was founded in Malaysia?",
+   "ms": "Aplikasi e-hailing manakah beribu pejabat di Singapura dan diasaskan di Malaysia?",
+   "o": [
+    [
+     "Grab",
+     "Grab"
+    ],
+    [
+     "AirAsia Ride",
+     "AirAsia Ride"
+    ],
+    [
+     "Gojek",
+     "Gojek"
+    ],
+    [
+     "Uber",
+     "Uber"
+    ]
+   ],
+   "a": 0,
+   "xe": "Founded as MyTeksi in 2012.",
+   "xm": "Diasaskan sebagai MyTeksi pada 2012."
+  },
+  {
+   "k": "te2-060",
+   "t": "MC",
+   "d": "H",
+   "en": "Which e-commerce platform with an orange logo is popular in Southeast Asia?",
+   "ms": "Platform e-dagang berlogo oren manakah popular di Asia Tenggara?",
+   "o": [
+    [
+     "Zalora",
+     "Zalora"
+    ],
+    [
+     "Shopee",
+     "Shopee"
+    ],
+    [
+     "Amazon",
+     "Amazon"
+    ],
+    [
+     "Lazada",
+     "Lazada"
+    ]
+   ],
+   "a": 1,
+   "xe": "Owned by Sea Group.",
+   "xm": "Dimiliki oleh Sea Group."
+  },
+  {
+   "k": "te2-061",
+   "t": "MC",
+   "d": "H",
+   "en": "Which e-commerce platform in Southeast Asia is owned by Alibaba?",
+   "ms": "Platform e-dagang Asia Tenggara manakah dimiliki Alibaba?",
+   "o": [
+    [
+     "Zalora",
+     "Zalora"
+    ],
+    [
+     "Lazada",
+     "Lazada"
+    ],
+    [
+     "Shopee",
+     "Shopee"
+    ],
+    [
+     "Tokopedia",
+     "Tokopedia"
+    ]
+   ],
+   "a": 1,
+   "xe": "Founded in 2012.",
+   "xm": "Diasaskan pada 2012."
+  },
+  {
+   "k": "te2-062",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'e-wallet' let you do?",
+   "ms": "Apakah yang boleh dilakukan dengan 'e-dompet'?",
+   "o": [
+    [
+     "Pay with your phone",
+     "Membayar menggunakan telefon"
+    ],
+    [
+     "Store photos",
+     "Menyimpan foto"
+    ],
+    [
+     "Make calls",
+     "Membuat panggilan"
+    ],
+    [
+     "Print money",
+     "Mencetak wang"
+    ]
+   ],
+   "a": 0,
+   "xe": "Like Touch 'n Go eWallet in Malaysia.",
+   "xm": "Seperti Touch 'n Go eWallet di Malaysia."
+  },
+  {
+   "k": "te2-063",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of Malaysia's national QR payment standard?",
+   "ms": "Apakah nama piawaian pembayaran QR kebangsaan Malaysia?",
+   "o": [
+    [
+     "Ringgit QR",
+     "Ringgit QR"
+    ],
+    [
+     "MyQR",
+     "MyQR"
+    ],
+    [
+     "DuitNow QR",
+     "DuitNow QR"
+    ],
+    [
+     "PayNow",
+     "PayNow"
+    ]
+   ],
+   "a": 2,
+   "xe": "Launched in 2019.",
+   "xm": "Dilancarkan pada 2019."
+  },
+  {
+   "k": "te2-064",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'Bluetooth' mainly allow?",
+   "ms": "Apakah yang dibenarkan terutamanya oleh 'Bluetooth'?",
+   "o": [
+    [
+     "Long-distance calls",
+     "Panggilan jarak jauh"
+    ],
+    [
+     "Wired charging",
+     "Pengecasan berwayar"
+    ],
+    [
+     "Satellite internet",
+     "Internet satelit"
+    ],
+    [
+     "Short-range wireless connections",
+     "Sambungan tanpa wayar jarak dekat"
+    ]
+   ],
+   "a": 3,
+   "xe": "Typically up to about 10 m.",
+   "xm": "Biasanya sehingga kira-kira 10 m."
+  },
+  {
+   "k": "te2-065",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'OTP' stand for in banking messages?",
+   "ms": "Apakah maksud 'OTP' dalam mesej perbankan?",
+   "o": [
+    [
+     "Open trust protocol",
+     "Protokol amanah terbuka"
+    ],
+    [
+     "Online transfer payment",
+     "Bayaran pindahan dalam talian"
+    ],
+    [
+     "Official transaction pin",
+     "Pin transaksi rasmi"
+    ],
+    [
+     "One-time password",
+     "Kata laluan sekali guna"
+    ]
+   ],
+   "a": 3,
+   "xe": "Never share your OTP with anyone.",
+   "xm": "Jangan sekali-kali berkongsi OTP."
+  },
+  {
+   "k": "te2-066",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'scam call' pretending to be from a bank trying to get?",
+   "ms": "Apakah yang cuba diperoleh oleh 'panggilan penipuan' yang menyamar sebagai bank?",
+   "o": [
+    [
+     "Your favourite colour",
+     "Warna kegemaran"
+    ],
+    [
+     "Free advice",
+     "Nasihat percuma"
+    ],
+    [
+     "A survey answer",
+     "Jawapan tinjauan"
+    ],
+    [
+     "Your personal and banking details",
+     "Butiran peribadi dan perbankan anda"
+    ]
+   ],
+   "a": 3,
+   "xe": "Banks never ask for your OTP or PIN.",
+   "xm": "Bank tidak pernah meminta OTP atau PIN."
+  },
+  {
+   "k": "te2-067",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'deepfake'?",
+   "ms": "Apakah 'deepfake'?",
+   "o": [
+    [
+     "A hacked password",
+     "Kata laluan digodam"
+    ],
+    [
+     "AI-generated fake video or audio of a real person",
+     "Video atau audio palsu orang sebenar yang dijana AI"
+    ],
+    [
+     "A fake app store",
+     "Kedai aplikasi palsu"
+    ],
+    [
+     "A very deep website",
+     "Laman web yang sangat dalam"
+    ]
+   ],
+   "a": 1,
+   "xe": "They can be used for scams.",
+   "xm": "Ia boleh digunakan untuk penipuan."
+  },
+  {
+   "k": "te2-068",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'LLM' stand for in AI?",
+   "ms": "Apakah maksud 'LLM' dalam AI?",
+   "o": [
+    [
+     "Long learning machine",
+     "Mesin pembelajaran panjang"
+    ],
+    [
+     "Linked language map",
+     "Peta bahasa terpaut"
+    ],
+    [
+     "Large language model",
+     "Model bahasa besar"
+    ],
+    [
+     "Logic layer module",
+     "Modul lapisan logik"
+    ]
+   ],
+   "a": 2,
+   "xe": "Models like GPT and Claude.",
+   "xm": "Model seperti GPT dan Claude."
+  },
+  {
+   "k": "te2-069",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company makes the AI assistant Claude?",
+   "ms": "Syarikat manakah membuat pembantu AI Claude?",
+   "o": [
+    [
+     "Google",
+     "Google"
+    ],
+    [
+     "Anthropic",
+     "Anthropic"
+    ],
+    [
+     "Meta",
+     "Meta"
+    ],
+    [
+     "OpenAI",
+     "OpenAI"
+    ]
+   ],
+   "a": 1,
+   "xe": "Founded in 2021.",
+   "xm": "Diasaskan pada 2021."
+  },
+  {
+   "k": "te2-070",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company makes the Gemini AI models?",
+   "ms": "Syarikat manakah membuat model AI Gemini?",
+   "o": [
+    [
+     "Google",
+     "Google"
+    ],
+    [
+     "OpenAI",
+     "OpenAI"
+    ],
+    [
+     "Microsoft",
+     "Microsoft"
+    ],
+    [
+     "Anthropic",
+     "Anthropic"
+    ]
+   ],
+   "a": 0,
+   "xe": "Previously called Bard.",
+   "xm": "Dahulunya dipanggil Bard."
+  },
+  {
+   "k": "te2-071",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company makes the open-weight Llama AI models?",
+   "ms": "Syarikat manakah membuat model AI Llama?",
+   "o": [
+    [
+     "Meta",
+     "Meta"
+    ],
+    [
+     "Google",
+     "Google"
+    ],
+    [
+     "Apple",
+     "Apple"
+    ],
+    [
+     "Amazon",
+     "Amazon"
+    ]
+   ],
+   "a": 0,
+   "xe": "First released in 2023.",
+   "xm": "Pertama dikeluarkan pada 2023."
+  },
+  {
+   "k": "te2-072",
+   "t": "MC",
+   "d": "H",
+   "en": "Which AI image generator was made by OpenAI?",
+   "ms": "Penjana imej AI manakah dibuat oleh OpenAI?",
+   "o": [
+    [
+     "Midjourney",
+     "Midjourney"
+    ],
+    [
+     "Stable Diffusion",
+     "Stable Diffusion"
+    ],
+    [
+     "Firefly",
+     "Firefly"
+    ],
+    [
+     "DALL·E",
+     "DALL·E"
+    ]
+   ],
+   "a": 3,
+   "xe": "Named after Dalí and WALL-E.",
+   "xm": "Dinamakan sempena Dalí dan WALL-E."
+  },
+  {
+   "k": "te2-073",
+   "t": "MC",
+   "d": "H",
+   "en": "In AI, what is 'machine learning'?",
+   "ms": "Dalam AI, apakah 'pembelajaran mesin'?",
+   "o": [
+    [
+     "Typing faster",
+     "Menaip lebih laju"
+    ],
+    [
+     "Computers learning patterns from data",
+     "Komputer mempelajari corak daripada data"
+    ],
+    [
+     "Repairing machines",
+     "Membaiki mesin"
+    ],
+    [
+     "Building robots by hand",
+     "Membina robot secara manual"
+    ]
+   ],
+   "a": 1,
+   "xe": "It improves with more data.",
+   "xm": "Ia bertambah baik dengan lebih banyak data."
+  },
+  {
+   "k": "te2-074",
+   "t": "TF",
+   "d": "H",
+   "en": "A computer virus can only spread through email.",
+   "ms": "Virus komputer hanya boleh merebak melalui e-mel.",
+   "a": false,
+   "xe": "It can spread via USB drives, downloads and networks.",
+   "xm": "Ia boleh merebak melalui pemacu USB, muat turun dan rangkaian."
+  },
+  {
+   "k": "te2-075",
+   "t": "TF",
+   "d": "H",
+   "en": "RAM keeps its data when the computer is turned off.",
+   "ms": "RAM menyimpan data apabila komputer dimatikan.",
+   "a": false,
+   "xe": "RAM is volatile memory.",
+   "xm": "RAM ialah memori meruap."
+  },
+  {
+   "k": "te2-076",
+   "t": "TF",
+   "d": "H",
+   "en": "The first iPhone was released in 2007.",
+   "ms": "iPhone pertama dikeluarkan pada 2007.",
+   "a": true,
+   "xe": "Announced in January, released in June 2007.",
+   "xm": "Diumumkan Januari, dikeluarkan Jun 2007."
+  },
+  {
+   "k": "te2-077",
+   "t": "TF",
+   "d": "H",
+   "en": "Android is based on the Linux kernel.",
+   "ms": "Android berasaskan kernel Linux.",
+   "a": true,
+   "xe": "A modified Linux kernel.",
+   "xm": "Kernel Linux yang diubah suai."
+  },
+  {
+   "k": "te2-078",
+   "t": "TF",
+   "d": "H",
+   "en": "Google was founded in a garage.",
+   "ms": "Google diasaskan di sebuah garaj.",
+   "a": true,
+   "xe": "In Susan Wojcicki's garage in 1998.",
+   "xm": "Di garaj Susan Wojcicki pada 1998."
+  },
+  {
+   "k": "te2-079",
+   "t": "TF",
+   "d": "H",
+   "en": "Microsoft was founded in Seattle.",
+   "ms": "Microsoft diasaskan di Seattle.",
+   "a": false,
+   "xe": "It was founded in Albuquerque, New Mexico, in 1975.",
+   "xm": "Ia diasaskan di Albuquerque, New Mexico, pada 1975."
+  },
+  {
+   "k": "te2-080",
+   "t": "TF",
+   "d": "H",
+   "en": "Amazon started by selling books online.",
+   "ms": "Amazon bermula dengan menjual buku dalam talian.",
+   "a": true,
+   "xe": "Founded in 1994.",
+   "xm": "Diasaskan pada 1994."
+  },
+  {
+   "k": "te2-081",
+   "t": "TF",
+   "d": "H",
+   "en": "Twitter's original character limit was 140.",
+   "ms": "Had aksara asal Twitter ialah 140.",
+   "a": true,
+   "xe": "Raised to 280 in 2017.",
+   "xm": "Dinaikkan kepada 280 pada 2017."
+  },
+  {
+   "k": "te2-082",
+   "t": "TF",
+   "d": "H",
+   "en": "A QR code can only store website links.",
+   "ms": "Kod QR hanya boleh menyimpan pautan laman web.",
+   "a": false,
+   "xe": "It can store text, contacts, Wi-Fi details and more.",
+   "xm": "Ia boleh menyimpan teks, kenalan, butiran Wi-Fi dan lain-lain."
+  },
+  {
+   "k": "te2-083",
+   "t": "TF",
+   "d": "H",
+   "en": "5G is the fifth generation of mobile networks.",
+   "ms": "5G ialah generasi kelima rangkaian mudah alih.",
+   "a": true,
+   "xe": "It follows 4G LTE.",
+   "xm": "Ia selepas 4G LTE."
+  },
+  {
+   "k": "te2-084",
+   "t": "TF",
+   "d": "H",
+   "en": "Public Wi-Fi is always safe for online banking.",
+   "ms": "Wi-Fi awam sentiasa selamat untuk perbankan dalam talian.",
+   "a": false,
+   "xe": "Public networks can be insecure; use mobile data or a VPN.",
+   "xm": "Rangkaian awam mungkin tidak selamat; gunakan data mudah alih atau VPN."
+  },
+  {
+   "k": "te2-085",
+   "t": "TF",
+   "d": "H",
+   "en": "Linux is free and open-source.",
+   "ms": "Linux percuma dan sumber terbuka.",
+   "a": true,
+   "xe": "Released under the GPL licence.",
+   "xm": "Dikeluarkan di bawah lesen GPL."
+  },
+  {
+   "k": "te2-086",
+   "t": "TF",
+   "d": "H",
+   "en": "Emoji originated in Japan.",
+   "ms": "Emoji berasal dari Jepun.",
+   "a": true,
+   "xe": "Created by Shigetaka Kurita around 1999.",
+   "xm": "Dicipta oleh Shigetaka Kurita sekitar 1999."
+  },
+  {
+   "k": "te2-087",
+   "t": "TF",
+   "d": "H",
+   "en": "Wikipedia is written mostly by volunteers.",
+   "ms": "Wikipedia kebanyakannya ditulis oleh sukarelawan.",
+   "a": true,
+   "xe": "Launched in 2001.",
+   "xm": "Dilancarkan pada 2001."
+  },
+  {
+   "k": "te2-088",
+   "t": "TF",
+   "d": "H",
+   "en": "Apple's first product was the iPod.",
+   "ms": "Produk pertama Apple ialah iPod.",
+   "a": false,
+   "xe": "It was the Apple I computer in 1976.",
+   "xm": "Ia ialah komputer Apple I pada 1976."
+  },
+  {
+   "k": "te2-089",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many bits are in a nibble?",
+   "ms": "Berapakah bit dalam satu nibble?",
+   "a": 4,
+   "xe": "Half a byte.",
+   "xm": "Separuh bait."
+  },
+  {
+   "k": "te2-090",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many gigabytes are in one terabyte (decimal SI)?",
+   "ms": "Berapakah gigabait dalam satu terabait (SI perpuluhan)?",
+   "a": 1000,
+   "xe": "1 TB = 1,000 GB.",
+   "xm": "1 TB = 1,000 GB."
+  },
+  {
+   "k": "te2-091",
+   "t": "NUM",
+   "d": "H",
+   "en": "What is binary 101 in decimal?",
+   "ms": "Apakah nombor perduaan 101 dalam perpuluhan?",
+   "a": 5,
+   "xe": "4 + 0 + 1 = 5.",
+   "xm": "4 + 0 + 1 = 5."
+  },
+  {
+   "k": "te2-092",
+   "t": "NUM",
+   "d": "H",
+   "en": "What is binary 1000 in decimal?",
+   "ms": "Apakah nombor perduaan 1000 dalam perpuluhan?",
+   "a": 8,
+   "xe": "2³ = 8.",
+   "xm": "2³ = 8."
+  },
+  {
+   "k": "te2-093",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many keys are on a standard full-size US keyboard (approximately)?",
+   "ms": "Berapakah kekunci pada papan kekunci saiz penuh AS biasa (lebih kurang)?",
+   "a": 104,
+   "xe": "Most full-size layouts have 104 keys.",
+   "xm": "Kebanyakan susun atur saiz penuh mempunyai 104 kekunci."
+  },
+  {
+   "k": "te2-094",
+   "t": "NUM",
+   "d": "H",
+   "en": "In which year did Google launch?",
+   "ms": "Pada tahun berapakah Google dilancarkan?",
+   "a": 1998,
+   "xe": "Founded in September 1998.",
+   "xm": "Diasaskan pada September 1998."
+  },
+  {
+   "k": "te2-095",
+   "t": "NUM",
+   "d": "H",
+   "en": "In which year was Facebook launched?",
+   "ms": "Pada tahun berapakah Facebook dilancarkan?",
+   "a": 2004,
+   "xe": "At Harvard in February 2004.",
+   "xm": "Di Harvard pada Februari 2004."
+  },
+  {
+   "k": "te2-096",
+   "t": "NUM",
+   "d": "H",
+   "en": "In which year was YouTube founded?",
+   "ms": "Pada tahun berapakah YouTube diasaskan?",
+   "a": 2005,
+   "xe": "The first video was uploaded in April 2005.",
+   "xm": "Video pertama dimuat naik pada April 2005."
+  },
+  {
+   "k": "te2-097",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company makes the Galaxy Z Fold foldable phones?",
+   "ms": "Syarikat manakah membuat telefon boleh lipat Galaxy Z Fold?",
+   "o": [
+    [
+     "Huawei",
+     "Huawei"
+    ],
+    [
+     "Oppo",
+     "Oppo"
+    ],
+    [
+     "Motorola",
+     "Motorola"
+    ],
+    [
+     "Samsung",
+     "Samsung"
+    ]
+   ],
+   "a": 3,
+   "xe": "First Fold launched in 2019.",
+   "xm": "Fold pertama dilancarkan pada 2019."
+  },
+  {
+   "k": "te2-098",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company owns TikTok?",
+   "ms": "Syarikat manakah memiliki TikTok?",
+   "o": [
+    [
+     "ByteDance",
+     "ByteDance"
+    ],
+    [
+     "Alibaba",
+     "Alibaba"
+    ],
+    [
+     "Tencent",
+     "Tencent"
+    ],
+    [
+     "Baidu",
+     "Baidu"
+    ]
+   ],
+   "a": 0,
+   "xe": "Douyin is its Chinese version.",
+   "xm": "Douyin ialah versi Chinanya."
+  },
+  {
+   "k": "te2-099",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Chinese search engine is the biggest in China?",
+   "ms": "Enjin carian China manakah terbesar di China?",
+   "o": [
+    [
+     "Sogou",
+     "Sogou"
+    ],
+    [
+     "Bing",
+     "Bing"
+    ],
+    [
+     "Baidu",
+     "Baidu"
+    ],
+    [
+     "Yandex",
+     "Yandex"
+    ]
+   ],
+   "a": 2,
+   "xe": "Founded in 2000.",
+   "xm": "Diasaskan pada 2000."
+  },
+  {
+   "k": "te2-100",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Russian company runs Russia's most popular search engine?",
+   "ms": "Syarikat Rusia manakah mengendalikan enjin carian paling popular di Rusia?",
+   "o": [
+    [
+     "VK",
+     "VK"
+    ],
+    [
+     "Mail.ru",
+     "Mail.ru"
+    ],
+    [
+     "Kaspersky",
+     "Kaspersky"
+    ],
+    [
+     "Yandex",
+     "Yandex"
+    ]
+   ],
+   "a": 3,
+   "xe": "Founded in 1997.",
+   "xm": "Diasaskan pada 1997."
+  },
+  {
+   "k": "te2-101",
+   "t": "MC",
+   "d": "X",
+   "en": "Which mathematician described the 'universal machine' that models computation in 1936?",
+   "ms": "Ahli matematik manakah memerihalkan 'mesin universal' yang memodelkan pengiraan pada 1936?",
+   "o": [
+    [
+     "Claude Shannon",
+     "Claude Shannon"
+    ],
+    [
+     "Kurt Gödel",
+     "Kurt Gödel"
+    ],
+    [
+     "John von Neumann",
+     "John von Neumann"
+    ],
+    [
+     "Alan Turing",
+     "Alan Turing"
+    ]
+   ],
+   "a": 3,
+   "xe": "Now called the Turing machine.",
+   "xm": "Kini dipanggil mesin Turing."
+  },
+  {
+   "k": "te2-102",
+   "t": "MC",
+   "d": "X",
+   "en": "Who founded information theory with a 1948 paper?",
+   "ms": "Siapakah mengasaskan teori maklumat melalui kertas kerja 1948?",
+   "o": [
+    [
+     "John McCarthy",
+     "John McCarthy"
+    ],
+    [
+     "Alan Turing",
+     "Alan Turing"
+    ],
+    [
+     "Claude Shannon",
+     "Claude Shannon"
+    ],
+    [
+     "Norbert Wiener",
+     "Norbert Wiener"
+    ]
+   ],
+   "a": 2,
+   "xe": "He introduced the 'bit' as a unit of information.",
+   "xm": "Beliau memperkenalkan 'bit' sebagai unit maklumat."
+  },
+  {
+   "k": "te2-103",
+   "t": "MC",
+   "d": "X",
+   "en": "Which computer architecture stores programs and data in the same memory?",
+   "ms": "Seni bina komputer manakah menyimpan program dan data dalam memori yang sama?",
+   "o": [
+    [
+     "Von Neumann architecture",
+     "Seni bina von Neumann"
+    ],
+    [
+     "Dataflow",
+     "Aliran data"
+    ],
+    [
+     "RISC",
+     "RISC"
+    ],
+    [
+     "Harvard architecture",
+     "Seni bina Harvard"
+    ]
+   ],
+   "a": 0,
+   "xe": "Harvard architecture separates them.",
+   "xm": "Seni bina Harvard memisahkannya."
+  },
+  {
+   "k": "te2-104",
+   "t": "MC",
+   "d": "X",
+   "en": "Which early electronic computer was completed in 1945 at the University of Pennsylvania?",
+   "ms": "Komputer elektronik awal manakah siap pada 1945 di Universiti Pennsylvania?",
+   "o": [
+    [
+     "Colossus",
+     "Colossus"
+    ],
+    [
+     "ENIAC",
+     "ENIAC"
+    ],
+    [
+     "EDSAC",
+     "EDSAC"
+    ],
+    [
+     "UNIVAC",
+     "UNIVAC"
+    ]
+   ],
+   "a": 1,
+   "xe": "It weighed about 27 tonnes.",
+   "xm": "Beratnya kira-kira 27 tan."
+  },
+  {
+   "k": "te2-105",
+   "t": "MC",
+   "d": "X",
+   "en": "Which British codebreaking computer was used at Bletchley Park from 1944?",
+   "ms": "Komputer pemecah kod British manakah digunakan di Bletchley Park dari 1944?",
+   "o": [
+    [
+     "Manchester Baby",
+     "Manchester Baby"
+    ],
+    [
+     "Colossus",
+     "Colossus"
+    ],
+    [
+     "ENIAC",
+     "ENIAC"
+    ],
+    [
+     "Bombe",
+     "Bombe"
+    ]
+   ],
+   "a": 1,
+   "xe": "Designed by Tommy Flowers.",
+   "xm": "Direka oleh Tommy Flowers."
+  },
+  {
+   "k": "te2-106",
+   "t": "MC",
+   "d": "X",
+   "en": "Which was the first commercially sold computer in the United States (1951)?",
+   "ms": "Manakah komputer pertama dijual secara komersial di Amerika Syarikat (1951)?",
+   "o": [
+    [
+     "UNIVAC I",
+     "UNIVAC I"
+    ],
+    [
+     "Apple I",
+     "Apple I"
+    ],
+    [
+     "ENIAC",
+     "ENIAC"
+    ],
+    [
+     "IBM 701",
+     "IBM 701"
+    ]
+   ],
+   "a": 0,
+   "xe": "It predicted Eisenhower's 1952 win.",
+   "xm": "Ia meramalkan kemenangan Eisenhower 1952."
+  },
+  {
+   "k": "te2-107",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1981 product made 'PC' a household term?",
+   "ms": "Produk 1981 manakah menjadikan 'PC' istilah biasa?",
+   "o": [
+    [
+     "Commodore 64",
+     "Commodore 64"
+    ],
+    [
+     "Apple II",
+     "Apple II"
+    ],
+    [
+     "Macintosh",
+     "Macintosh"
+    ],
+    [
+     "IBM PC",
+     "IBM PC"
+    ]
+   ],
+   "a": 3,
+   "xe": "Model 5150.",
+   "xm": "Model 5150."
+  },
+  {
+   "k": "te2-108",
+   "t": "MC",
+   "d": "X",
+   "en": "Which home computer is often called the best-selling single computer model ever?",
+   "ms": "Komputer rumah manakah sering dianggap model komputer tunggal terlaris?",
+   "o": [
+    [
+     "Amiga 500",
+     "Amiga 500"
+    ],
+    [
+     "Commodore 64",
+     "Commodore 64"
+    ],
+    [
+     "ZX Spectrum",
+     "ZX Spectrum"
+    ],
+    [
+     "Apple II",
+     "Apple II"
+    ]
+   ],
+   "a": 1,
+   "xe": "Released in 1982.",
+   "xm": "Dikeluarkan pada 1982."
+  },
+  {
+   "k": "te2-109",
+   "t": "MC",
+   "d": "X",
+   "en": "Which company created the mouse-driven graphical interface at its Palo Alto lab first?",
+   "ms": "Syarikat manakah pertama mencipta antara muka grafik dipandu tetikus di makmal Palo Alto?",
+   "o": [
+    [
+     "Microsoft",
+     "Microsoft"
+    ],
+    [
+     "Xerox",
+     "Xerox"
+    ],
+    [
+     "Apple",
+     "Apple"
+    ],
+    [
+     "IBM",
+     "IBM"
+    ]
+   ],
+   "a": 1,
+   "xe": "The Xerox Alto (1973).",
+   "xm": "Xerox Alto (1973)."
+  },
+  {
+   "k": "te2-110",
+   "t": "MC",
+   "d": "X",
+   "en": "Who demonstrated the computer mouse in the 1968 'Mother of All Demos'?",
+   "ms": "Siapakah mendemonstrasikan tetikus komputer dalam 'Mother of All Demos' 1968?",
+   "o": [
+    [
+     "Douglas Engelbart",
+     "Douglas Engelbart"
+    ],
+    [
+     "Alan Kay",
+     "Alan Kay"
+    ],
+    [
+     "Steve Jobs",
+     "Steve Jobs"
+    ],
+    [
+     "Ivan Sutherland",
+     "Ivan Sutherland"
+    ]
+   ],
+   "a": 0,
+   "xe": "It also showed hypertext and video calls.",
+   "xm": "Ia juga menunjukkan hiperteks dan panggilan video."
+  },
+  {
+   "k": "te2-111",
+   "t": "MC",
+   "d": "X",
+   "en": "Which operating system was developed at Bell Labs in 1969?",
+   "ms": "Sistem pengendalian manakah dibangunkan di Bell Labs pada 1969?",
+   "o": [
+    [
+     "Unix",
+     "Unix"
+    ],
+    [
+     "VMS",
+     "VMS"
+    ],
+    [
+     "CP/M",
+     "CP/M"
+    ],
+    [
+     "MS-DOS",
+     "MS-DOS"
+    ]
+   ],
+   "a": 0,
+   "xe": "By Ken Thompson and Dennis Ritchie.",
+   "xm": "Oleh Ken Thompson dan Dennis Ritchie."
+  },
+  {
+   "k": "te2-112",
+   "t": "MC",
+   "d": "X",
+   "en": "What was Microsoft's first major operating system, licensed to IBM?",
+   "ms": "Apakah sistem pengendalian utama pertama Microsoft, dilesenkan kepada IBM?",
+   "o": [
+    [
+     "OS/2",
+     "OS/2"
+    ],
+    [
+     "Xenix",
+     "Xenix"
+    ],
+    [
+     "Windows 1.0",
+     "Windows 1.0"
+    ],
+    [
+     "MS-DOS",
+     "MS-DOS"
+    ]
+   ],
+   "a": 3,
+   "xe": "Released in 1981.",
+   "xm": "Dikeluarkan pada 1981."
+  },
+  {
+   "k": "te2-113",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Windows version introduced the Start button and taskbar?",
+   "ms": "Versi Windows manakah memperkenalkan butang Start dan bar tugas?",
+   "o": [
+    [
+     "Windows 3.1",
+     "Windows 3.1"
+    ],
+    [
+     "Windows XP",
+     "Windows XP"
+    ],
+    [
+     "Windows 98",
+     "Windows 98"
+    ],
+    [
+     "Windows 95",
+     "Windows 95"
+    ]
+   ],
+   "a": 3,
+   "xe": "Launched in August 1995.",
+   "xm": "Dilancarkan pada Ogos 1995."
+  },
+  {
+   "k": "te2-114",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Windows version was widely criticised and followed by Windows 7?",
+   "ms": "Versi Windows manakah banyak dikritik dan digantikan oleh Windows 7?",
+   "o": [
+    [
+     "Windows Vista",
+     "Windows Vista"
+    ],
+    [
+     "Windows 8",
+     "Windows 8"
+    ],
+    [
+     "Windows XP",
+     "Windows XP"
+    ],
+    [
+     "Windows ME",
+     "Windows ME"
+    ]
+   ],
+   "a": 0,
+   "xe": "Released in 2007.",
+   "xm": "Dikeluarkan pada 2007."
+  },
+  {
+   "k": "te2-115",
+   "t": "MC",
+   "d": "X",
+   "en": "What does the 'X' in macOS's former name 'Mac OS X' represent?",
+   "ms": "Apakah yang diwakili 'X' dalam nama lama 'Mac OS X'?",
+   "o": [
+    [
+     "Cross-platform",
+     "Rentas platform"
+    ],
+    [
+     "Extreme",
+     "Ekstrem"
+    ],
+    [
+     "The number 10",
+     "Nombor 10"
+    ],
+    [
+     "Experimental",
+     "Eksperimen"
+    ]
+   ],
+   "a": 2,
+   "xe": "It is the Roman numeral ten.",
+   "xm": "Ia angka Roman sepuluh."
+  },
+  {
+   "k": "te2-116",
+   "t": "MC",
+   "d": "X",
+   "en": "On which Unix-like system is macOS based?",
+   "ms": "Sistem seperti Unix manakah menjadi asas macOS?",
+   "o": [
+    [
+     "Minix",
+     "Minix"
+    ],
+    [
+     "Darwin (BSD)",
+     "Darwin (BSD)"
+    ],
+    [
+     "Linux",
+     "Linux"
+    ],
+    [
+     "Solaris",
+     "Solaris"
+    ]
+   ],
+   "a": 1,
+   "xe": "It came from NeXTSTEP.",
+   "xm": "Ia berasal daripada NeXTSTEP."
+  },
+  {
+   "k": "te2-117",
+   "t": "MC",
+   "d": "X",
+   "en": "Which company did Steve Jobs found after leaving Apple in 1985?",
+   "ms": "Syarikat manakah diasaskan Steve Jobs selepas meninggalkan Apple pada 1985?",
+   "o": [
+    [
+     "NeXT",
+     "NeXT"
+    ],
+    [
+     "Atari",
+     "Atari"
+    ],
+    [
+     "General Magic",
+     "General Magic"
+    ],
+    [
+     "Pixar",
+     "Pixar"
+    ]
+   ],
+   "a": 0,
+   "xe": "Apple bought NeXT in 1997.",
+   "xm": "Apple membeli NeXT pada 1997."
+  },
+  {
+   "k": "te2-118",
+   "t": "MC",
+   "d": "X",
+   "en": "Which animation studio did Steve Jobs buy from Lucasfilm in 1986?",
+   "ms": "Studio animasi manakah dibeli Steve Jobs daripada Lucasfilm pada 1986?",
+   "o": [
+    [
+     "Industrial Light & Magic",
+     "Industrial Light & Magic"
+    ],
+    [
+     "DreamWorks",
+     "DreamWorks"
+    ],
+    [
+     "Blue Sky",
+     "Blue Sky"
+    ],
+    [
+     "Pixar",
+     "Pixar"
+    ]
+   ],
+   "a": 3,
+   "xe": "Disney bought Pixar in 2006.",
+   "xm": "Disney membeli Pixar pada 2006."
+  },
+  {
+   "k": "te2-119",
+   "t": "MC",
+   "d": "X",
+   "en": "Which company created the first commercially successful smartphone keyboard device, the 'CrackBerry'?",
+   "ms": "Syarikat manakah mencipta peranti berpapan kekunci yang digelar 'CrackBerry'?",
+   "o": [
+    [
+     "HTC",
+     "HTC"
+    ],
+    [
+     "Nokia",
+     "Nokia"
+    ],
+    [
+     "Palm",
+     "Palm"
+    ],
+    [
+     "BlackBerry (RIM)",
+     "BlackBerry (RIM)"
+    ]
+   ],
+   "a": 3,
+   "xe": "Research In Motion of Canada.",
+   "xm": "Research In Motion dari Kanada."
+  },
+  {
+   "k": "te2-120",
+   "t": "MC",
+   "d": "X",
+   "en": "What was the name of IBM's 1994 device often called the first smartphone?",
+   "ms": "Apakah nama peranti IBM 1994 yang sering dianggap telefon pintar pertama?",
+   "o": [
+    [
+     "DynaTAC",
+     "DynaTAC"
+    ],
+    [
+     "ThinkPhone",
+     "ThinkPhone"
+    ],
+    [
+     "Simon Personal Communicator",
+     "Simon Personal Communicator"
+    ],
+    [
+     "IBM Pager",
+     "IBM Pager"
+    ]
+   ],
+   "a": 2,
+   "xe": "It had a touchscreen.",
+   "xm": "Ia mempunyai skrin sentuh."
+  },
+  {
+   "k": "te2-121",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Motorola phone was the first handheld mobile phone, demonstrated in 1973?",
+   "ms": "Telefon Motorola manakah telefon mudah alih pegang tangan pertama, didemonstrasikan pada 1973?",
+   "o": [
+    [
+     "DynaTAC",
+     "DynaTAC"
+    ],
+    [
+     "MicroTAC",
+     "MicroTAC"
+    ],
+    [
+     "RAZR",
+     "RAZR"
+    ],
+    [
+     "StarTAC",
+     "StarTAC"
+    ]
+   ],
+   "a": 0,
+   "xe": "Martin Cooper made the first call.",
+   "xm": "Martin Cooper membuat panggilan pertama."
+  },
+  {
+   "k": "te2-122",
+   "t": "MC",
+   "d": "X",
+   "en": "What was the first text message (SMS) sent in 1992?",
+   "ms": "Apakah mesej teks (SMS) pertama yang dihantar pada 1992?",
+   "o": [
+    [
+     "Testing 123",
+     "Testing 123"
+    ],
+    [
+     "Merry Christmas",
+     "Merry Christmas"
+    ],
+    [
+     "Can you hear me?",
+     "Can you hear me?"
+    ],
+    [
+     "Hello world",
+     "Hello world"
+    ]
+   ],
+   "a": 1,
+   "xe": "Sent from a computer to a phone.",
+   "xm": "Dihantar dari komputer ke telefon."
+  },
+  {
+   "k": "te2-123",
+   "t": "MC",
+   "d": "X",
+   "en": "What was the name of Google's first Android phone, released in 2008?",
+   "ms": "Apakah nama telefon Android pertama Google, dikeluarkan pada 2008?",
+   "o": [
+    [
+     "Motorola Droid",
+     "Motorola Droid"
+    ],
+    [
+     "Pixel",
+     "Pixel"
+    ],
+    [
+     "HTC Dream (T-Mobile G1)",
+     "HTC Dream (T-Mobile G1)"
+    ],
+    [
+     "Nexus One",
+     "Nexus One"
+    ]
+   ],
+   "a": 2,
+   "xe": "It had a slide-out keyboard.",
+   "xm": "Ia mempunyai papan kekunci gelongsor."
+  },
+  {
+   "k": "te2-124",
+   "t": "MC",
+   "d": "X",
+   "en": "What were Android versions famously named after until Android 10?",
+   "ms": "Versi Android terkenal dinamakan sempena apa sehingga Android 10?",
+   "o": [
+    [
+     "Planets",
+     "Planet"
+    ],
+    [
+     "Desserts",
+     "Pencuci mulut"
+    ],
+    [
+     "Animals",
+     "Haiwan"
+    ],
+    [
+     "Cities",
+     "Bandar"
+    ]
+   ],
+   "a": 1,
+   "xe": "Like KitKat, Lollipop and Oreo.",
+   "xm": "Seperti KitKat, Lollipop dan Oreo."
+  },
+  {
+   "k": "te2-125",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Apple programming language replaced Objective-C as the main iOS language?",
+   "ms": "Bahasa pengaturcaraan Apple manakah menggantikan Objective-C sebagai bahasa utama iOS?",
+   "o": [
+    [
+     "Rust",
+     "Rust"
+    ],
+    [
+     "Swift",
+     "Swift"
+    ],
+    [
+     "Go",
+     "Go"
+    ],
+    [
+     "Kotlin",
+     "Kotlin"
+    ]
+   ],
+   "a": 1,
+   "xe": "Announced in 2014.",
+   "xm": "Diumumkan pada 2014."
+  },
+  {
+   "k": "te2-126",
+   "t": "MC",
+   "d": "X",
+   "en": "Which programming language was created at Google in 2009?",
+   "ms": "Bahasa pengaturcaraan manakah dicipta di Google pada 2009?",
+   "o": [
+    [
+     "Go",
+     "Go"
+    ],
+    [
+     "Rust",
+     "Rust"
+    ],
+    [
+     "Kotlin",
+     "Kotlin"
+    ],
+    [
+     "Dart",
+     "Dart"
+    ]
+   ],
+   "a": 0,
+   "xe": "Also called Golang.",
+   "xm": "Juga dipanggil Golang."
+  },
+  {
+   "k": "te2-127",
+   "t": "MC",
+   "d": "X",
+   "en": "Which systems language, first sponsored by Mozilla, focuses on memory safety?",
+   "ms": "Bahasa sistem manakah, mula ditaja oleh Mozilla, menumpukan keselamatan memori?",
+   "o": [
+    [
+     "Zig",
+     "Zig"
+    ],
+    [
+     "Go",
+     "Go"
+    ],
+    [
+     "Rust",
+     "Rust"
+    ],
+    [
+     "C",
+     "C"
+    ]
+   ],
+   "a": 2,
+   "xe": "Version 1.0 came in 2015.",
+   "xm": "Versi 1.0 dikeluarkan pada 2015."
+  },
+  {
+   "k": "te2-128",
+   "t": "MC",
+   "d": "X",
+   "en": "Which language is TypeScript a superset of?",
+   "ms": "TypeScript ialah superset bagi bahasa manakah?",
+   "o": [
+    [
+     "Java",
+     "Java"
+    ],
+    [
+     "C#",
+     "C#"
+    ],
+    [
+     "Python",
+     "Python"
+    ],
+    [
+     "JavaScript",
+     "JavaScript"
+    ]
+   ],
+   "a": 3,
+   "xe": "Made by Microsoft in 2012.",
+   "xm": "Dibuat oleh Microsoft pada 2012."
+  },
+  {
+   "k": "te2-129",
+   "t": "MC",
+   "d": "X",
+   "en": "Which programming language uses indentation to define code blocks?",
+   "ms": "Bahasa pengaturcaraan manakah menggunakan inden untuk menentukan blok kod?",
+   "o": [
+    [
+     "C",
+     "C"
+    ],
+    [
+     "JavaScript",
+     "JavaScript"
+    ],
+    [
+     "Java",
+     "Java"
+    ],
+    [
+     "Python",
+     "Python"
+    ]
+   ],
+   "a": 3,
+   "xe": "No curly braces needed.",
+   "xm": "Tiada kurungan kerinting diperlukan."
+  },
+  {
+   "k": "te2-130",
+   "t": "MC",
+   "d": "X",
+   "en": "Which language is mainly used for statistics and data analysis, named with one letter?",
+   "ms": "Bahasa manakah terutamanya untuk statistik dan analisis data, bernama satu huruf?",
+   "o": [
+    [
+     "D",
+     "D"
+    ],
+    [
+     "C",
+     "C"
+    ],
+    [
+     "J",
+     "J"
+    ],
+    [
+     "R",
+     "R"
+    ]
+   ],
+   "a": 3,
+   "xe": "Created in the 1990s.",
+   "xm": "Dicipta pada 1990-an."
+  },
+  {
+   "k": "te2-131",
+   "t": "MC",
+   "d": "X",
+   "en": "Which old language, created in 1957, is used for scientific computing?",
+   "ms": "Bahasa lama manakah, dicipta pada 1957, digunakan untuk pengkomputeran saintifik?",
+   "o": [
+    [
+     "BASIC",
+     "BASIC"
+    ],
+    [
+     "Fortran",
+     "Fortran"
+    ],
+    [
+     "COBOL",
+     "COBOL"
+    ],
+    [
+     "Pascal",
+     "Pascal"
+    ]
+   ],
+   "a": 1,
+   "xe": "'Formula Translation'.",
+   "xm": "'Formula Translation'."
+  },
+  {
+   "k": "te2-132",
+   "t": "MC",
+   "d": "X",
+   "en": "Which language, designed for business in 1959, still runs many banking systems?",
+   "ms": "Bahasa manakah, direka untuk perniagaan pada 1959, masih menjalankan banyak sistem perbankan?",
+   "o": [
+    [
+     "COBOL",
+     "COBOL"
+    ],
+    [
+     "Ada",
+     "Ada"
+    ],
+    [
+     "Lisp",
+     "Lisp"
+    ],
+    [
+     "Fortran",
+     "Fortran"
+    ]
+   ],
+   "a": 0,
+   "xe": "Common Business-Oriented Language.",
+   "xm": "Common Business-Oriented Language."
+  },
+  {
+   "k": "te2-133",
+   "t": "MC",
+   "d": "X",
+   "en": "Which programming language is named after the first computer programmer?",
+   "ms": "Bahasa pengaturcaraan manakah dinamakan sempena pengaturcara komputer pertama?",
+   "o": [
+    [
+     "Babbage",
+     "Babbage"
+    ],
+    [
+     "Pascal",
+     "Pascal"
+    ],
+    [
+     "Grace",
+     "Grace"
+    ],
+    [
+     "Ada",
+     "Ada"
+    ]
+   ],
+   "a": 3,
+   "xe": "After Ada Lovelace.",
+   "xm": "Sempena Ada Lovelace."
+  },
+  {
+   "k": "te2-134",
+   "t": "MC",
+   "d": "X",
+   "en": "Which programming paradigm treats computation as evaluating functions without changing state?",
+   "ms": "Paradigma pengaturcaraan manakah melihat pengiraan sebagai menilai fungsi tanpa mengubah keadaan?",
+   "o": [
+    [
+     "Assembly",
+     "Himpunan"
+    ],
+    [
+     "Functional programming",
+     "Pengaturcaraan berfungsi"
+    ],
+    [
+     "Procedural",
+     "Prosedural"
+    ],
+    [
+     "Object-oriented",
+     "Berorientasikan objek"
+    ]
+   ],
+   "a": 1,
+   "xe": "Haskell is a pure functional language.",
+   "xm": "Haskell ialah bahasa berfungsi tulen."
+  },
+  {
+   "k": "te2-135",
+   "t": "MC",
+   "d": "X",
+   "en": "In object-oriented programming, what is a blueprint for creating objects called?",
+   "ms": "Dalam pengaturcaraan berorientasikan objek, apakah nama pelan untuk mencipta objek?",
+   "o": [
+    [
+     "Array",
+     "Tatasusunan"
+    ],
+    [
+     "Loop",
+     "Gelung"
+    ],
+    [
+     "Class",
+     "Kelas"
+    ],
+    [
+     "Variable",
+     "Pemboleh ubah"
+    ]
+   ],
+   "a": 2,
+   "xe": "Objects are instances of classes.",
+   "xm": "Objek ialah tika kelas."
+  },
+  {
+   "k": "te2-136",
+   "t": "MC",
+   "d": "X",
+   "en": "What is it called when a function calls itself?",
+   "ms": "Apakah nama apabila fungsi memanggil dirinya sendiri?",
+   "o": [
+    [
+     "Recursion",
+     "Rekursi"
+    ],
+    [
+     "Compilation",
+     "Kompilasi"
+    ],
+    [
+     "Iteration",
+     "Lelaran"
+    ],
+    [
+     "Inheritance",
+     "Pewarisan"
+    ]
+   ],
+   "a": 0,
+   "xe": "It needs a base case to stop.",
+   "xm": "Ia memerlukan kes asas untuk berhenti."
+  },
+  {
+   "k": "te2-137",
+   "t": "MC",
+   "d": "X",
+   "en": "Which sorting algorithm has an average time of O(n log n) and uses a 'pivot'?",
+   "ms": "Algoritma isihan manakah mempunyai purata masa O(n log n) dan menggunakan 'pangsi'?",
+   "o": [
+    [
+     "Bubble sort",
+     "Bubble sort"
+    ],
+    [
+     "Quicksort",
+     "Quicksort"
+    ],
+    [
+     "Insertion sort",
+     "Insertion sort"
+    ],
+    [
+     "Selection sort",
+     "Selection sort"
+    ]
+   ],
+   "a": 1,
+   "xe": "Invented by Tony Hoare in 1959.",
+   "xm": "Dicipta oleh Tony Hoare pada 1959."
+  },
+  {
+   "k": "te2-138",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the worst-case time complexity of bubble sort?",
+   "ms": "Apakah kerumitan masa kes terburuk isihan buih?",
+   "o": [
+    [
+     "O(n²)",
+     "O(n²)"
+    ],
+    [
+     "O(n log n)",
+     "O(n log n)"
+    ],
+    [
+     "O(n)",
+     "O(n)"
+    ],
+    [
+     "O(log n)",
+     "O(log n)"
+    ]
+   ],
+   "a": 0,
+   "xe": "It compares neighbours repeatedly.",
+   "xm": "Ia membandingkan jiran berulang kali."
+  },
+  {
+   "k": "te2-139",
+   "t": "MC",
+   "d": "X",
+   "en": "Which data structure stores key–value pairs for fast lookup?",
+   "ms": "Struktur data manakah menyimpan pasangan kunci–nilai untuk carian pantas?",
+   "o": [
+    [
+     "Hash table",
+     "Jadual cincang"
+    ],
+    [
+     "Stack",
+     "Tindanan"
+    ],
+    [
+     "Linked list",
+     "Senarai terpaut"
+    ],
+    [
+     "Queue",
+     "Baris gilir"
+    ]
+   ],
+   "a": 0,
+   "xe": "Average lookup is O(1).",
+   "xm": "Carian purata ialah O(1)."
+  },
+  {
+   "k": "te2-140",
+   "t": "MC",
+   "d": "X",
+   "en": "Which algorithm finds the shortest path in a graph with non-negative weights?",
+   "ms": "Algoritma manakah mencari laluan terpendek dalam graf berpemberat bukan negatif?",
+   "o": [
+    [
+     "Huffman coding",
+     "Pengekodan Huffman"
+    ],
+    [
+     "Binary search",
+     "Carian perduaan"
+    ],
+    [
+     "Dijkstra's algorithm",
+     "Algoritma Dijkstra"
+    ],
+    [
+     "Bubble sort",
+     "Isihan buih"
+    ]
+   ],
+   "a": 2,
+   "xe": "Published in 1959.",
+   "xm": "Diterbitkan pada 1959."
+  },
+  {
+   "k": "te2-141",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the famous unsolved problem asking whether every quickly checkable problem is quickly solvable?",
+   "ms": "Apakah masalah terkenal belum selesai yang bertanya sama ada setiap masalah yang cepat disemak juga cepat diselesaikan?",
+   "o": [
+    [
+     "Fermat's Last Theorem",
+     "Teorem Terakhir Fermat"
+    ],
+    [
+     "The halting problem",
+     "Masalah berhenti"
+    ],
+    [
+     "P vs NP",
+     "P vs NP"
+    ],
+    [
+     "Riemann hypothesis",
+     "Hipotesis Riemann"
+    ]
+   ],
+   "a": 2,
+   "xe": "A Millennium Prize problem worth US$1 million.",
+   "xm": "Masalah Hadiah Milenium bernilai AS$1 juta."
+  },
+  {
+   "k": "te2-142",
+   "t": "MC",
+   "d": "X",
+   "en": "Which proof by Turing shows no program can decide if every program will finish?",
+   "ms": "Bukti Turing manakah menunjukkan tiada program boleh menentukan sama ada setiap program akan tamat?",
+   "o": [
+    [
+     "The halting problem",
+     "Masalah berhenti"
+    ],
+    [
+     "The Turing test",
+     "Ujian Turing"
+    ],
+    [
+     "The Church–Turing thesis",
+     "Tesis Church–Turing"
+    ],
+    [
+     "P vs NP",
+     "P vs NP"
+    ]
+   ],
+   "a": 0,
+   "xe": "Proved undecidable in 1936.",
+   "xm": "Dibuktikan tidak boleh diputuskan pada 1936."
+  },
+  {
+   "k": "te2-143",
+   "t": "MC",
+   "d": "X",
+   "en": "Which compression method assigns shorter codes to more frequent symbols?",
+   "ms": "Kaedah mampatan manakah memberi kod lebih pendek kepada simbol yang lebih kerap?",
+   "o": [
+    [
+     "Run-length encoding",
+     "Pengekodan panjang larian"
+    ],
+    [
+     "Base64",
+     "Base64"
+    ],
+    [
+     "Huffman coding",
+     "Pengekodan Huffman"
+    ],
+    [
+     "Caesar cipher",
+     "Sifer Caesar"
+    ]
+   ],
+   "a": 2,
+   "xe": "David Huffman, 1952.",
+   "xm": "David Huffman, 1952."
+  },
+  {
+   "k": "te2-144",
+   "t": "MC",
+   "d": "X",
+   "en": "Which simple cipher shifts each letter a fixed number of places?",
+   "ms": "Sifer ringkas manakah mengalihkan setiap huruf sejumlah tempat yang tetap?",
+   "o": [
+    [
+     "RSA",
+     "RSA"
+    ],
+    [
+     "Vigenère cipher",
+     "Sifer Vigenère"
+    ],
+    [
+     "Enigma",
+     "Enigma"
+    ],
+    [
+     "Caesar cipher",
+     "Sifer Caesar"
+    ]
+   ],
+   "a": 3,
+   "xe": "Named after Julius Caesar.",
+   "xm": "Dinamakan sempena Julius Caesar."
+  },
+  {
+   "k": "te2-145",
+   "t": "MC",
+   "d": "X",
+   "en": "Which encryption algorithm is named after Rivest, Shamir and Adleman?",
+   "ms": "Algoritma penyulitan manakah dinamakan sempena Rivest, Shamir dan Adleman?",
+   "o": [
+    [
+     "AES",
+     "AES"
+    ],
+    [
+     "SHA",
+     "SHA"
+    ],
+    [
+     "DES",
+     "DES"
+    ],
+    [
+     "RSA",
+     "RSA"
+    ]
+   ],
+   "a": 3,
+   "xe": "A public-key system from 1977.",
+   "xm": "Sistem kunci awam dari 1977."
+  },
+  {
+   "k": "te2-146",
+   "t": "MC",
+   "d": "X",
+   "en": "Which symmetric encryption standard was adopted by the US in 2001?",
+   "ms": "Piawaian penyulitan simetri manakah diterima pakai AS pada 2001?",
+   "o": [
+    [
+     "AES",
+     "AES"
+    ],
+    [
+     "MD5",
+     "MD5"
+    ],
+    [
+     "DES",
+     "DES"
+    ],
+    [
+     "RSA",
+     "RSA"
+    ]
+   ],
+   "a": 0,
+   "xe": "Advanced Encryption Standard.",
+   "xm": "Advanced Encryption Standard."
+  },
+  {
+   "k": "te2-147",
+   "t": "MC",
+   "d": "X",
+   "en": "What is a 'zero-day' vulnerability?",
+   "ms": "Apakah kelemahan 'zero-day'?",
+   "o": [
+    [
+     "A bug fixed on day one",
+     "Pepijat dibaiki hari pertama"
+    ],
+    [
+     "A flaw unknown to the vendor with no fix yet",
+     "Kelemahan yang tidak diketahui vendor dan belum ada pembaikan"
+    ],
+    [
+     "A password that expires today",
+     "Kata laluan yang luput hari ini"
+    ],
+    [
+     "A virus that deletes itself",
+     "Virus yang memadam dirinya"
+    ]
+   ],
+   "a": 1,
+   "xe": "Attackers can exploit it before a patch.",
+   "xm": "Penyerang boleh mengeksploitasinya sebelum tampalan."
+  },
+  {
+   "k": "te2-148",
+   "t": "MC",
+   "d": "X",
+   "en": "What is a 'DDoS' attack?",
+   "ms": "Apakah serangan 'DDoS'?",
+   "o": [
+    [
+     "Hacking a phone camera",
+     "Menggodam kamera telefon"
+    ],
+    [
+     "Deleting a database",
+     "Memadam pangkalan data"
+    ],
+    [
+     "Stealing one password",
+     "Mencuri satu kata laluan"
+    ],
+    [
+     "Flooding a service with traffic from many machines",
+     "Membanjiri perkhidmatan dengan trafik dari banyak mesin"
+    ]
+   ],
+   "a": 3,
+   "xe": "Distributed Denial of Service.",
+   "xm": "Distributed Denial of Service."
+  },
+  {
+   "k": "te2-149",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'SQL injection'?",
+   "ms": "Apakah 'suntikan SQL'?",
+   "o": [
+    [
+     "A type of RAM",
+     "Sejenis RAM"
+    ],
+    [
+     "A database backup method",
+     "Kaedah sandaran pangkalan data"
+    ],
+    [
+     "A fast query",
+     "Pertanyaan pantas"
+    ],
+    [
+     "Inserting malicious database code via input fields",
+     "Memasukkan kod pangkalan data berniat jahat melalui medan input"
+    ]
+   ],
+   "a": 3,
+   "xe": "Prevented with parameterised queries.",
+   "xm": "Dicegah dengan pertanyaan berparameter."
+  },
+  {
+   "k": "te2-150",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 2010 computer worm sabotaged Iranian nuclear centrifuges?",
+   "ms": "Cacing komputer 2010 manakah mensabotaj emparan nuklear Iran?",
+   "o": [
+    [
+     "Stuxnet",
+     "Stuxnet"
+    ],
+    [
+     "ILOVEYOU",
+     "ILOVEYOU"
+    ],
+    [
+     "WannaCry",
+     "WannaCry"
+    ],
+    [
+     "Conficker",
+     "Conficker"
+    ]
+   ],
+   "a": 0,
+   "xe": "Considered the first digital weapon.",
+   "xm": "Dianggap senjata digital pertama."
+  },
+  {
+   "k": "te2-151",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 2017 ransomware attack hit the UK's NHS and many countries?",
+   "ms": "Serangan perisian tebusan 2017 manakah melanda NHS UK dan banyak negara?",
+   "o": [
+    [
+     "NotPetya",
+     "NotPetya"
+    ],
+    [
+     "WannaCry",
+     "WannaCry"
+    ],
+    [
+     "Stuxnet",
+     "Stuxnet"
+    ],
+    [
+     "Mirai",
+     "Mirai"
+    ]
+   ],
+   "a": 1,
+   "xe": "It spread via a Windows flaw called EternalBlue.",
+   "xm": "Ia merebak melalui kelemahan Windows bernama EternalBlue."
+  },
+  {
+   "k": "te2-152",
+   "t": "MC",
+   "d": "X",
+   "en": "Which open-source logging library had the 'Log4Shell' flaw in 2021?",
+   "ms": "Pustaka log sumber terbuka manakah mempunyai kelemahan 'Log4Shell' pada 2021?",
+   "o": [
+    [
+     "Bash",
+     "Bash"
+    ],
+    [
+     "Log4j",
+     "Log4j"
+    ],
+    [
+     "jQuery",
+     "jQuery"
+    ],
+    [
+     "OpenSSL",
+     "OpenSSL"
+    ]
+   ],
+   "a": 1,
+   "xe": "A Java library from Apache.",
+   "xm": "Pustaka Java daripada Apache."
+  },
+  {
+   "k": "te2-153",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 2014 OpenSSL bug leaked server memory?",
+   "ms": "Pepijat OpenSSL 2014 manakah membocorkan memori pelayan?",
+   "o": [
+    [
+     "Spectre",
+     "Spectre"
+    ],
+    [
+     "Meltdown",
+     "Meltdown"
+    ],
+    [
+     "Shellshock",
+     "Shellshock"
+    ],
+    [
+     "Heartbleed",
+     "Heartbleed"
+    ]
+   ],
+   "a": 3,
+   "xe": "It affected about 17% of secure web servers.",
+   "xm": "Ia menjejaskan kira-kira 17% pelayan web selamat."
+  },
+  {
+   "k": "te2-154",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'CVE' stand for in security?",
+   "ms": "Apakah maksud 'CVE' dalam keselamatan?",
+   "o": [
+    [
+     "Computer Vulnerability Exchange",
+     "Computer Vulnerability Exchange"
+    ],
+    [
+     "Common Vulnerabilities and Exposures",
+     "Common Vulnerabilities and Exposures"
+    ],
+    [
+     "Critical Virus Entry",
+     "Critical Virus Entry"
+    ],
+    [
+     "Central Verification Engine",
+     "Central Verification Engine"
+    ]
+   ],
+   "a": 1,
+   "xe": "A public catalogue of security flaws.",
+   "xm": "Katalog awam kelemahan keselamatan."
+  },
+  {
+   "k": "te2-155",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'API' stand for?",
+   "ms": "Apakah maksud 'API'?",
+   "o": [
+    [
+     "Advanced Program Integration",
+     "Advanced Program Integration"
+    ],
+    [
+     "Application Process Index",
+     "Application Process Index"
+    ],
+    [
+     "Automated Process Input",
+     "Automated Process Input"
+    ],
+    [
+     "Application Programming Interface",
+     "Application Programming Interface"
+    ]
+   ],
+   "a": 3,
+   "xe": "It lets programs talk to each other.",
+   "xm": "Ia membolehkan program berkomunikasi."
+  },
+  {
+   "k": "te2-156",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'JSON' stand for?",
+   "ms": "Apakah maksud 'JSON'?",
+   "o": [
+    [
+     "JavaScript Object Notation",
+     "JavaScript Object Notation"
+    ],
+    [
+     "Java Standard Output Network",
+     "Java Standard Output Network"
+    ],
+    [
+     "JavaScript Online Node",
+     "JavaScript Online Node"
+    ],
+    [
+     "Joint Script Object Name",
+     "Joint Script Object Name"
+    ]
+   ],
+   "a": 0,
+   "xe": "A text data format.",
+   "xm": "Format data teks."
+  },
+  {
+   "k": "te2-157",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'XML' stand for?",
+   "ms": "Apakah maksud 'XML'?",
+   "o": [
+    [
+     "eXtensible Markup Language",
+     "eXtensible Markup Language"
+    ],
+    [
+     "eXtra Modern Language",
+     "eXtra Modern Language"
+    ],
+    [
+     "eXecutable Machine Language",
+     "eXecutable Machine Language"
+    ],
+    [
+     "eXternal Media Link",
+     "eXternal Media Link"
+    ]
+   ],
+   "a": 0,
+   "xe": "Similar to HTML in style.",
+   "xm": "Gayanya serupa HTML."
+  },
+  {
+   "k": "te2-158",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'CPU cache' do?",
+   "ms": "Apakah fungsi 'cache CPU'?",
+   "o": [
+    [
+     "Cools the processor",
+     "Menyejukkan pemproses"
+    ],
+    [
+     "Connects to Wi-Fi",
+     "Menyambung ke Wi-Fi"
+    ],
+    [
+     "Stores frequently used data close to the processor",
+     "Menyimpan data kerap digunakan dekat dengan pemproses"
+    ],
+    [
+     "Stores files permanently",
+     "Menyimpan fail secara kekal"
+    ]
+   ],
+   "a": 2,
+   "xe": "L1 is the fastest and smallest.",
+   "xm": "L1 paling laju dan kecil."
+  },
+  {
+   "k": "te2-159",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'BIOS' stand for?",
+   "ms": "Apakah maksud 'BIOS'?",
+   "o": [
+    [
+     "Basic Input/Output System",
+     "Basic Input/Output System"
+    ],
+    [
+     "Binary Integrated Operating System",
+     "Binary Integrated Operating System"
+    ],
+    [
+     "Basic Internal Operating Setup",
+     "Basic Internal Operating Setup"
+    ],
+    [
+     "Boot Instruction Operating Software",
+     "Boot Instruction Operating Software"
+    ]
+   ],
+   "a": 0,
+   "xe": "Largely replaced by UEFI.",
+   "xm": "Kebanyakannya digantikan oleh UEFI."
+  },
+  {
+   "k": "te2-160",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'DRAM' need regularly to keep its data?",
+   "ms": "Apakah yang perlu dilakukan 'DRAM' secara berkala untuk mengekalkan datanya?",
+   "o": [
+    [
+     "Defragmenting",
+     "Dinyahserpih"
+    ],
+    [
+     "Cooling",
+     "Disejukkan"
+    ],
+    [
+     "Refreshing",
+     "Disegarkan"
+    ],
+    [
+     "Compressing",
+     "Dimampatkan"
+    ]
+   ],
+   "a": 2,
+   "xe": "Its capacitors leak charge.",
+   "xm": "Kapasitornya membocorkan cas."
+  },
+  {
+   "k": "te2-161",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'NAS' stand for in home networking?",
+   "ms": "Apakah maksud 'NAS' dalam rangkaian rumah?",
+   "o": [
+    [
+     "New access server",
+     "Pelayan akses baharu"
+    ],
+    [
+     "Network-attached storage",
+     "Storan sambungan rangkaian"
+    ],
+    [
+     "Network address system",
+     "Sistem alamat rangkaian"
+    ],
+    [
+     "Node auto switch",
+     "Suis auto nod"
+    ]
+   ],
+   "a": 1,
+   "xe": "A storage box on your home network.",
+   "xm": "Kotak storan dalam rangkaian rumah."
+  },
+  {
+   "k": "te2-162",
+   "t": "MC",
+   "d": "X",
+   "en": "Which protocol assigns IP addresses automatically on a network?",
+   "ms": "Protokol manakah menetapkan alamat IP secara automatik dalam rangkaian?",
+   "o": [
+    [
+     "SMTP",
+     "SMTP"
+    ],
+    [
+     "FTP",
+     "FTP"
+    ],
+    [
+     "DHCP",
+     "DHCP"
+    ],
+    [
+     "DNS",
+     "DNS"
+    ]
+   ],
+   "a": 2,
+   "xe": "Dynamic Host Configuration Protocol.",
+   "xm": "Dynamic Host Configuration Protocol."
+  },
+  {
+   "k": "te2-163",
+   "t": "MC",
+   "d": "X",
+   "en": "Which protocol is used to send email between servers?",
+   "ms": "Protokol manakah digunakan untuk menghantar e-mel antara pelayan?",
+   "o": [
+    [
+     "FTP",
+     "FTP"
+    ],
+    [
+     "SNMP",
+     "SNMP"
+    ],
+    [
+     "HTTP",
+     "HTTP"
+    ],
+    [
+     "SMTP",
+     "SMTP"
+    ]
+   ],
+   "a": 3,
+   "xe": "Simple Mail Transfer Protocol.",
+   "xm": "Simple Mail Transfer Protocol."
+  },
+  {
+   "k": "te2-164",
+   "t": "MC",
+   "d": "X",
+   "en": "Which protocol is used to transfer files and dates back to 1971?",
+   "ms": "Protokol manakah digunakan untuk memindah fail dan bermula pada 1971?",
+   "o": [
+    [
+     "FTP",
+     "FTP"
+    ],
+    [
+     "SMTP",
+     "SMTP"
+    ],
+    [
+     "HTTP",
+     "HTTP"
+    ],
+    [
+     "SSH",
+     "SSH"
+    ]
+   ],
+   "a": 0,
+   "xe": "File Transfer Protocol.",
+   "xm": "File Transfer Protocol."
+  },
+  {
+   "k": "te2-165",
+   "t": "MC",
+   "d": "X",
+   "en": "Which layer of the OSI model handles routing between networks?",
+   "ms": "Lapisan model OSI manakah mengendalikan penghalaan antara rangkaian?",
+   "o": [
+    [
+     "Application layer (7)",
+     "Lapisan aplikasi (7)"
+    ],
+    [
+     "Transport layer (4)",
+     "Lapisan pengangkutan (4)"
+    ],
+    [
+     "Data link layer (2)",
+     "Lapisan pautan data (2)"
+    ],
+    [
+     "Network layer (3)",
+     "Lapisan rangkaian (3)"
+    ]
+   ],
+   "a": 3,
+   "xe": "IP works at layer 3.",
+   "xm": "IP berfungsi di lapisan 3."
+  },
+  {
+   "k": "te2-166",
+   "t": "MC",
+   "d": "X",
+   "en": "How many layers does the OSI model have?",
+   "ms": "Berapakah lapisan model OSI?",
+   "o": [
+    [
+     "5",
+     "5"
+    ],
+    [
+     "4",
+     "4"
+    ],
+    [
+     "9",
+     "9"
+    ],
+    [
+     "7",
+     "7"
+    ]
+   ],
+   "a": 3,
+   "xe": "From physical to application.",
+   "xm": "Dari fizikal hingga aplikasi."
+  },
+  {
+   "k": "te2-167",
+   "t": "MC",
+   "d": "X",
+   "en": "Which transport protocol guarantees ordered, reliable delivery?",
+   "ms": "Protokol pengangkutan manakah menjamin penghantaran tersusun dan boleh dipercayai?",
+   "o": [
+    [
+     "TCP",
+     "TCP"
+    ],
+    [
+     "UDP",
+     "UDP"
+    ],
+    [
+     "ICMP",
+     "ICMP"
+    ],
+    [
+     "IP",
+     "IP"
+    ]
+   ],
+   "a": 0,
+   "xe": "UDP is faster but unreliable.",
+   "xm": "UDP lebih laju tetapi tidak boleh dipercayai."
+  },
+  {
+   "k": "te2-168",
+   "t": "MC",
+   "d": "X",
+   "en": "Which command-line tool checks if a host is reachable using ICMP?",
+   "ms": "Alat baris arahan manakah menyemak sama ada hos boleh dicapai menggunakan ICMP?",
+   "o": [
+    [
+     "cd",
+     "cd"
+    ],
+    [
+     "ping",
+     "ping"
+    ],
+    [
+     "ls",
+     "ls"
+    ],
+    [
+     "grep",
+     "grep"
+    ]
+   ],
+   "a": 1,
+   "xe": "Named after sonar pings.",
+   "xm": "Dinamakan sempena ping sonar."
+  },
+  {
+   "k": "te2-169",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Linux command lists files in a directory?",
+   "ms": "Arahan Linux manakah menyenaraikan fail dalam direktori?",
+   "o": [
+    [
+     "pwd",
+     "pwd"
+    ],
+    [
+     "cd",
+     "cd"
+    ],
+    [
+     "ls",
+     "ls"
+    ],
+    [
+     "rm",
+     "rm"
+    ]
+   ],
+   "a": 2,
+   "xe": "'cd' changes directory.",
+   "xm": "'cd' menukar direktori."
+  },
+  {
+   "k": "te2-170",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Linux command shows the current directory path?",
+   "ms": "Arahan Linux manakah menunjukkan laluan direktori semasa?",
+   "o": [
+    [
+     "ls",
+     "ls"
+    ],
+    [
+     "pwd",
+     "pwd"
+    ],
+    [
+     "cat",
+     "cat"
+    ],
+    [
+     "whoami",
+     "whoami"
+    ]
+   ],
+   "a": 1,
+   "xe": "Print working directory.",
+   "xm": "Print working directory."
+  },
+  {
+   "k": "te2-171",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Git command uploads local commits to a remote repository?",
+   "ms": "Arahan Git manakah memuat naik commit tempatan ke repositori jauh?",
+   "o": [
+    [
+     "git pull",
+     "git pull"
+    ],
+    [
+     "git push",
+     "git push"
+    ],
+    [
+     "git clone",
+     "git clone"
+    ],
+    [
+     "git commit",
+     "git commit"
+    ]
+   ],
+   "a": 1,
+   "xe": "'git pull' downloads changes.",
+   "xm": "'git pull' memuat turun perubahan."
+  },
+  {
+   "k": "te2-172",
+   "t": "MC",
+   "d": "X",
+   "en": "Which company originally created Kubernetes?",
+   "ms": "Syarikat manakah mencipta Kubernetes?",
+   "o": [
+    [
+     "Amazon",
+     "Amazon"
+    ],
+    [
+     "Red Hat",
+     "Red Hat"
+    ],
+    [
+     "Google",
+     "Google"
+    ],
+    [
+     "Microsoft",
+     "Microsoft"
+    ]
+   ],
+   "a": 2,
+   "xe": "Released in 2014, now run by the CNCF.",
+   "xm": "Dikeluarkan pada 2014, kini dikendalikan CNCF."
+  },
+  {
+   "k": "te2-173",
+   "t": "MC",
+   "d": "X",
+   "en": "Which company runs the largest cloud platform, AWS?",
+   "ms": "Syarikat manakah mengendalikan platform awan terbesar, AWS?",
+   "o": [
+    [
+     "Google",
+     "Google"
+    ],
+    [
+     "Microsoft",
+     "Microsoft"
+    ],
+    [
+     "Amazon",
+     "Amazon"
+    ],
+    [
+     "IBM",
+     "IBM"
+    ]
+   ],
+   "a": 2,
+   "xe": "Amazon Web Services launched in 2006.",
+   "xm": "Amazon Web Services dilancarkan pada 2006."
+  },
+  {
+   "k": "te2-174",
+   "t": "MC",
+   "d": "X",
+   "en": "What is Microsoft's cloud platform called?",
+   "ms": "Apakah nama platform awan Microsoft?",
+   "o": [
+    [
+     "GCP",
+     "GCP"
+    ],
+    [
+     "AWS",
+     "AWS"
+    ],
+    [
+     "Azure",
+     "Azure"
+    ],
+    [
+     "Bluemix",
+     "Bluemix"
+    ]
+   ],
+   "a": 2,
+   "xe": "Launched in 2010.",
+   "xm": "Dilancarkan pada 2010."
+  },
+  {
+   "k": "te2-175",
+   "t": "MC",
+   "d": "X",
+   "en": "Which company bought Activision Blizzard in 2023?",
+   "ms": "Syarikat manakah membeli Activision Blizzard pada 2023?",
+   "o": [
+    [
+     "Amazon",
+     "Amazon"
+    ],
+    [
+     "Tencent",
+     "Tencent"
+    ],
+    [
+     "Sony",
+     "Sony"
+    ],
+    [
+     "Microsoft",
+     "Microsoft"
+    ]
+   ],
+   "a": 3,
+   "xe": "For about US$69 billion.",
+   "xm": "Kira-kira AS$69 bilion."
+  },
+  {
+   "k": "te2-176",
+   "t": "MC",
+   "d": "X",
+   "en": "Which company bought Instagram in 2012?",
+   "ms": "Syarikat manakah membeli Instagram pada 2012?",
+   "o": [
+    [
+     "Google",
+     "Google"
+    ],
+    [
+     "Twitter",
+     "Twitter"
+    ],
+    [
+     "Yahoo",
+     "Yahoo"
+    ],
+    [
+     "Facebook (Meta)",
+     "Facebook (Meta)"
+    ]
+   ],
+   "a": 3,
+   "xe": "For about US$1 billion.",
+   "xm": "Kira-kira AS$1 bilion."
+  },
+  {
+   "k": "te2-177",
+   "t": "MC",
+   "d": "X",
+   "en": "Which company did Microsoft buy in 2016 for its professional network?",
+   "ms": "Syarikat manakah dibeli Microsoft pada 2016 untuk rangkaian profesionalnya?",
+   "o": [
+    [
+     "LinkedIn",
+     "LinkedIn"
+    ],
+    [
+     "Yammer",
+     "Yammer"
+    ],
+    [
+     "Indeed",
+     "Indeed"
+    ],
+    [
+     "Skype",
+     "Skype"
+    ]
+   ],
+   "a": 0,
+   "xe": "About US$26 billion.",
+   "xm": "Kira-kira AS$26 bilion."
+  },
+  {
+   "k": "te2-178",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian state hosts the 'Silicon Island' semiconductor hub?",
+   "ms": "Negeri Malaysia manakah menjadi hab semikonduktor 'Pulau Silikon'?",
+   "o": [
+    [
+     "Selangor",
+     "Selangor"
+    ],
+    [
+     "Johor",
+     "Johor"
+    ],
+    [
+     "Penang",
+     "Pulau Pinang"
+    ],
+    [
+     "Melaka",
+     "Melaka"
+    ]
+   ],
+   "a": 2,
+   "xe": "Intel opened there in 1972.",
+   "xm": "Intel dibuka di situ pada 1972."
+  },
+  {
+   "k": "te2-179",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian city is the national tech hub planned as Malaysia's 'Silicon Valley'?",
+   "ms": "Bandar Malaysia manakah hab teknologi yang dirancang sebagai 'Silicon Valley' Malaysia?",
+   "o": [
+    [
+     "Putrajaya",
+     "Putrajaya"
+    ],
+    [
+     "Shah Alam",
+     "Shah Alam"
+    ],
+    [
+     "Cyberjaya",
+     "Cyberjaya"
+    ],
+    [
+     "Iskandar Puteri",
+     "Iskandar Puteri"
+    ]
+   ],
+   "a": 2,
+   "xe": "Part of the Multimedia Super Corridor.",
+   "xm": "Sebahagian Koridor Raya Multimedia."
+  },
+  {
+   "k": "te2-180",
+   "t": "MC",
+   "d": "X",
+   "en": "What was the Multimedia Super Corridor (MSC) launched in 1996 meant to do?",
+   "ms": "Apakah tujuan Koridor Raya Multimedia (MSC) yang dilancarkan pada 1996?",
+   "o": [
+    [
+     "Build highways",
+     "Membina lebuh raya"
+    ],
+    [
+     "Expand palm oil",
+     "Mengembangkan kelapa sawit"
+    ],
+    [
+     "Grow Malaysia's ICT industry",
+     "Membangunkan industri ICT Malaysia"
+    ],
+    [
+     "Promote tourism",
+     "Mempromosi pelancongan"
+    ]
+   ],
+   "a": 2,
+   "xe": "Launched under Dr Mahathir.",
+   "xm": "Dilancarkan di bawah Dr Mahathir."
+  },
+  {
+   "k": "te2-181",
+   "t": "TF",
+   "d": "X",
+   "en": "The first computer mouse was made of wood.",
+   "ms": "Tetikus komputer pertama diperbuat daripada kayu.",
+   "a": true,
+   "xe": "Engelbart's 1960s prototype had a wooden shell.",
+   "xm": "Prototaip Engelbart pada 1960-an berkelongsong kayu."
+  },
+  {
+   "k": "te2-182",
+   "t": "TF",
+   "d": "X",
+   "en": "Python is older than Java.",
+   "ms": "Python lebih tua daripada Java.",
+   "a": true,
+   "xe": "Python 1991, Java 1995.",
+   "xm": "Python 1991, Java 1995."
+  },
+  {
+   "k": "te2-183",
+   "t": "TF",
+   "d": "X",
+   "en": "JavaScript and Java are the same language.",
+   "ms": "JavaScript dan Java ialah bahasa yang sama.",
+   "a": false,
+   "xe": "They are different languages with similar names.",
+   "xm": "Ia bahasa berbeza dengan nama serupa."
+  },
+  {
+   "k": "te2-184",
+   "t": "TF",
+   "d": "X",
+   "en": "HTML is a programming language.",
+   "ms": "HTML ialah bahasa pengaturcaraan.",
+   "a": false,
+   "xe": "It is a markup language.",
+   "xm": "Ia bahasa penanda."
+  },
+  {
+   "k": "te2-185",
+   "t": "TF",
+   "d": "X",
+   "en": "The first website is still online.",
+   "ms": "Laman web pertama masih dalam talian.",
+   "a": true,
+   "xe": "CERN restored it at info.cern.ch.",
+   "xm": "CERN memulihkannya di info.cern.ch."
+  },
+  {
+   "k": "te2-186",
+   "t": "TF",
+   "d": "X",
+   "en": "Linus Torvalds also created Git.",
+   "ms": "Linus Torvalds juga mencipta Git.",
+   "a": true,
+   "xe": "In 2005, for Linux development.",
+   "xm": "Pada 2005, untuk pembangunan Linux."
+  },
+  {
+   "k": "te2-187",
+   "t": "TF",
+   "d": "X",
+   "en": "A 32-bit system can directly address up to 4 GB of memory.",
+   "ms": "Sistem 32-bit boleh mengalamatkan terus sehingga 4 GB memori.",
+   "a": true,
+   "xe": "2³² bytes = 4 GiB.",
+   "xm": "2³² bait = 4 GiB."
+  },
+  {
+   "k": "te2-188",
+   "t": "TF",
+   "d": "X",
+   "en": "Quantum computers use qubits that can be in superposition.",
+   "ms": "Komputer kuantum menggunakan qubit yang boleh berada dalam superposisi.",
+   "a": true,
+   "xe": "A qubit can be 0 and 1 at once.",
+   "xm": "Qubit boleh menjadi 0 dan 1 serentak."
+  },
+  {
+   "k": "te2-189",
+   "t": "TF",
+   "d": "X",
+   "en": "Moore's Law says computer prices double every year.",
+   "ms": "Hukum Moore menyatakan harga komputer berganda setiap tahun.",
+   "a": false,
+   "xe": "It is about transistor counts doubling about every two years.",
+   "xm": "Ia tentang bilangan transistor berganda kira-kira setiap dua tahun."
+  },
+  {
+   "k": "te2-190",
+   "t": "TF",
+   "d": "X",
+   "en": "The Spectre and Meltdown flaws affected CPUs.",
+   "ms": "Kelemahan Spectre dan Meltdown menjejaskan CPU.",
+   "a": true,
+   "xe": "Disclosed in January 2018.",
+   "xm": "Didedahkan pada Januari 2018."
+  },
+  {
+   "k": "te2-191",
+   "t": "TF",
+   "d": "X",
+   "en": "Bitcoin's supply is capped at 21 million coins.",
+   "ms": "Bekalan Bitcoin dihadkan kepada 21 juta syiling.",
+   "a": true,
+   "xe": "Built into its protocol.",
+   "xm": "Ditetapkan dalam protokolnya."
+  },
+  {
+   "k": "te2-192",
+   "t": "NUM",
+   "d": "X",
+   "en": "What is the decimal value of hexadecimal '1F'?",
+   "ms": "Apakah nilai perpuluhan heksadesimal '1F'?",
+   "a": 31,
+   "xe": "16 + 15 = 31.",
+   "xm": "16 + 15 = 31."
+  },
+  {
+   "k": "te2-193",
+   "t": "NUM",
+   "d": "X",
+   "en": "What is binary 11001 in decimal?",
+   "ms": "Apakah nombor perduaan 11001 dalam perpuluhan?",
+   "a": 25,
+   "xe": "16 + 8 + 1 = 25.",
+   "xm": "16 + 8 + 1 = 25."
+  },
+  {
+   "k": "te2-194",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many bytes are in a kilobyte in the old binary sense?",
+   "ms": "Berapakah bait dalam satu kilobait dalam pengertian perduaan lama?",
+   "a": 1024,
+   "xe": "2¹⁰ = 1,024.",
+   "xm": "2¹⁰ = 1,024."
+  },
+  {
+   "k": "te2-195",
+   "t": "NUM",
+   "d": "X",
+   "en": "Which port does FTP use for control by default?",
+   "ms": "Port manakah digunakan FTP untuk kawalan secara lalai?",
+   "a": 21,
+   "xe": "Data often uses port 20.",
+   "xm": "Data sering menggunakan port 20."
+  },
+  {
+   "k": "te2-196",
+   "t": "NUM",
+   "d": "X",
+   "en": "Which port does SMTP traditionally use?",
+   "ms": "Port manakah digunakan SMTP secara tradisi?",
+   "a": 25,
+   "xe": "Port 587 is used for submission.",
+   "xm": "Port 587 digunakan untuk penyerahan."
+  },
+  {
+   "k": "te2-197",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many hexadecimal digits represent one byte?",
+   "ms": "Berapakah digit heksadesimal mewakili satu bait?",
+   "a": 2,
+   "xe": "Each hex digit is 4 bits.",
+   "xm": "Setiap digit heks ialah 4 bit."
+  },
+  {
+   "k": "te2-198",
+   "t": "MC",
+   "d": "X",
+   "en": "Which engineer led the software team for NASA's Apollo guidance computer?",
+   "ms": "Jurutera manakah mengetuai pasukan perisian komputer panduan Apollo NASA?",
+   "o": [
+    [
+     "Grace Hopper",
+     "Grace Hopper"
+    ],
+    [
+     "Margaret Hamilton",
+     "Margaret Hamilton"
+    ],
+    [
+     "Katherine Johnson",
+     "Katherine Johnson"
+    ],
+    [
+     "Ada Lovelace",
+     "Ada Lovelace"
+    ]
+   ],
+   "a": 1,
+   "xe": "She helped popularise the term 'software engineering'.",
+   "xm": "Beliau membantu mempopularkan istilah 'kejuruteraan perisian'."
+  },
+  {
+   "k": "te2-199",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Hollywood actress co-invented frequency-hopping, a basis for Wi-Fi and Bluetooth?",
+   "ms": "Pelakon Hollywood manakah turut mencipta lompatan frekuensi, asas Wi-Fi dan Bluetooth?",
+   "o": [
+    [
+     "Audrey Hepburn",
+     "Audrey Hepburn"
+    ],
+    [
+     "Marilyn Monroe",
+     "Marilyn Monroe"
+    ],
+    [
+     "Grace Kelly",
+     "Grace Kelly"
+    ],
+    [
+     "Hedy Lamarr",
+     "Hedy Lamarr"
+    ]
+   ],
+   "a": 3,
+   "xe": "Patented in 1942.",
+   "xm": "Dipatenkan pada 1942."
+  },
+  {
+   "k": "te2-200",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Apple co-founder designed the Apple I and Apple II?",
+   "ms": "Pengasas bersama Apple manakah mereka bentuk Apple I dan Apple II?",
+   "o": [
+    [
+     "Mike Markkula",
+     "Mike Markkula"
+    ],
+    [
+     "Ronald Wayne",
+     "Ronald Wayne"
+    ],
+    [
+     "Steve Jobs",
+     "Steve Jobs"
+    ],
+    [
+     "Steve Wozniak",
+     "Steve Wozniak"
+    ]
+   ],
+   "a": 3,
+   "xe": "Nicknamed 'Woz'.",
+   "xm": "Digelar 'Woz'."
+  }
+ ]
+}

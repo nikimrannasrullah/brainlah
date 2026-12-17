@@ -6,6 +6,7 @@ import { checkAnswer } from '../backend/src/questions/answerCheck';
 import { canonicalizeQuestion, questionInputSchema, validateQuestion } from '../backend/src/questions/validation';
 import { validateNickname, nicknameKey } from '../backend/src/rooms/nickname';
 import type { GameQuestion } from '../backend/src/questions/types';
+import { withShuffledOptions } from '../backend/src/questions/shuffle';
 
 describe('numeric parsing', () => {
   it.each([
@@ -174,5 +175,27 @@ describe('nicknames', () => {
   it('detects duplicates case-insensitively', () => {
     expect(nicknameKey('Ali')).toBe(nicknameKey('ALI'));
     expect(nicknameKey('Zoë')).toBe(nicknameKey('zoe'));
+  });
+});
+
+describe('option shuffling', () => {
+  const base = {
+    id: 1, categoryId: 1, categoryName: { en: 'c', ms: 'c' }, type: 'MULTIPLE_CHOICE', difficulty: 'EASY',
+    text: { en: 'q', ms: 'q' }, explanation: { en: '', ms: '' },
+    options: ['a', 'b', 'c', 'd'].map((id) => ({ id, en: id, ms: id })),
+    correctAnswer: 'a', accepted: { en: [], ms: [] }, tolerance: 0, timeLimit: 20, imageReference: null,
+  } as unknown as GameQuestion;
+
+  it('keeps the same options and correct id', () => {
+    const s = withShuffledOptions(base);
+    expect(s.correctAnswer).toBe('a');
+    expect(s.options.map((o) => o.id).sort()).toEqual(['a', 'b', 'c', 'd']);
+    expect(base.options.map((o) => o.id)).toEqual(['a', 'b', 'c', 'd']);
+  });
+
+  it('puts the correct answer in every slot over many games', () => {
+    const slots = new Set<number>();
+    for (let i = 0; i < 200; i++) slots.add(withShuffledOptions(base).options.findIndex((o) => o.id === 'a'));
+    expect([...slots].sort()).toEqual([0, 1, 2, 3]);
   });
 });

@@ -1,0 +1,5534 @@
+{
+ "category": "world-history",
+ "status": "A",
+ "questions": [
+  {
+   "k": "wh2-001",
+   "t": "MC",
+   "d": "H",
+   "en": "Which ancient civilisation built the city of Mohenjo-daro?",
+   "ms": "Tamadun purba manakah membina bandar Mohenjo-daro?",
+   "o": [
+    [
+     "Persians",
+     "Parsi"
+    ],
+    [
+     "Ancient Egyptians",
+     "Mesir Purba"
+    ],
+    [
+     "Mesopotamians",
+     "Mesopotamia"
+    ],
+    [
+     "Indus Valley civilisation",
+     "Tamadun Lembah Indus"
+    ]
+   ],
+   "a": 3,
+   "xe": "It had advanced drainage systems.",
+   "xm": "Ia mempunyai sistem saliran yang maju."
+  },
+  {
+   "k": "wh2-002",
+   "t": "MC",
+   "d": "H",
+   "en": "Which ancient people built the stone city of Great Zimbabwe?",
+   "ms": "Kaum purba manakah membina bandar batu Great Zimbabwe?",
+   "o": [
+    [
+     "Zulu",
+     "Zulu"
+    ],
+    [
+     "Egyptians",
+     "Orang Mesir"
+    ],
+    [
+     "Phoenicians",
+     "Orang Phoenicia"
+    ],
+    [
+     "Shona people",
+     "Kaum Shona"
+    ]
+   ],
+   "a": 3,
+   "xe": "Built between the 11th and 15th centuries.",
+   "xm": "Dibina antara abad ke-11 dan ke-15."
+  },
+  {
+   "k": "wh2-003",
+   "t": "MC",
+   "d": "H",
+   "en": "Which seafaring people created an alphabet that inspired Greek and Latin?",
+   "ms": "Kaum pelaut manakah mencipta abjad yang mengilhamkan Greek dan Latin?",
+   "o": [
+    [
+     "Minoans",
+     "Orang Minoa"
+    ],
+    [
+     "Egyptians",
+     "Orang Mesir"
+    ],
+    [
+     "Phoenicians",
+     "Orang Phoenicia"
+    ],
+    [
+     "Sumerians",
+     "Orang Sumeria"
+    ]
+   ],
+   "a": 2,
+   "xe": "They came from modern Lebanon.",
+   "xm": "Mereka dari Lubnan moden."
+  },
+  {
+   "k": "wh2-004",
+   "t": "MC",
+   "d": "H",
+   "en": "Which city did the Phoenicians found in North Africa?",
+   "ms": "Bandar manakah diasaskan orang Phoenicia di Afrika Utara?",
+   "o": [
+    [
+     "Cyrene",
+     "Cyrene"
+    ],
+    [
+     "Carthage",
+     "Carthage"
+    ],
+    [
+     "Leptis Magna",
+     "Leptis Magna"
+    ],
+    [
+     "Alexandria",
+     "Alexandria"
+    ]
+   ],
+   "a": 1,
+   "xe": "Rome destroyed it in 146 BCE.",
+   "xm": "Rom memusnahkannya pada 146 SM."
+  },
+  {
+   "k": "wh2-005",
+   "t": "MC",
+   "d": "H",
+   "en": "Which wars were fought between Rome and Carthage?",
+   "ms": "Peperangan manakah berlaku antara Rom dan Carthage?",
+   "o": [
+    [
+     "Peloponnesian War",
+     "Perang Peloponnesia"
+    ],
+    [
+     "Persian Wars",
+     "Perang Parsi"
+    ],
+    [
+     "Gallic Wars",
+     "Perang Gaul"
+    ],
+    [
+     "Punic Wars",
+     "Perang Punic"
+    ]
+   ],
+   "a": 3,
+   "xe": "There were three of them.",
+   "xm": "Ada tiga kesemuanya."
+  },
+  {
+   "k": "wh2-006",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Roman emperor built a wall across northern Britain?",
+   "ms": "Maharaja Rom manakah membina tembok merentasi utara Britain?",
+   "o": [
+    [
+     "Hadrian",
+     "Hadrian"
+    ],
+    [
+     "Caligula",
+     "Caligula"
+    ],
+    [
+     "Nero",
+     "Nero"
+    ],
+    [
+     "Trajan",
+     "Trajan"
+    ]
+   ],
+   "a": 0,
+   "xe": "Begun in 122 CE.",
+   "xm": "Dimulakan pada 122 M."
+  },
+  {
+   "k": "wh2-007",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Roman emperor is famous for 'fiddling while Rome burned'?",
+   "ms": "Maharaja Rom manakah terkenal 'bermain biola ketika Rom terbakar'?",
+   "o": [
+    [
+     "Nero",
+     "Nero"
+    ],
+    [
+     "Caligula",
+     "Caligula"
+    ],
+    [
+     "Hadrian",
+     "Hadrian"
+    ],
+    [
+     "Augustus",
+     "Augustus"
+    ]
+   ],
+   "a": 0,
+   "xe": "The great fire was in 64 CE.",
+   "xm": "Kebakaran besar pada 64 M."
+  },
+  {
+   "k": "wh2-008",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Roman emperor and Stoic philosopher wrote 'Meditations'?",
+   "ms": "Maharaja Rom dan ahli falsafah Stoik manakah menulis 'Meditations'?",
+   "o": [
+    [
+     "Cicero",
+     "Cicero"
+    ],
+    [
+     "Trajan",
+     "Trajan"
+    ],
+    [
+     "Seneca",
+     "Seneca"
+    ],
+    [
+     "Marcus Aurelius",
+     "Marcus Aurelius"
+    ]
+   ],
+   "a": 3,
+   "xe": "He ruled from 161 to 180 CE.",
+   "xm": "Beliau memerintah dari 161 hingga 180 M."
+  },
+  {
+   "k": "wh2-009",
+   "t": "MC",
+   "d": "H",
+   "en": "Which river did Julius Caesar cross in 49 BCE, starting a civil war?",
+   "ms": "Sungai manakah diseberangi Julius Caesar pada 49 SM, memulakan perang saudara?",
+   "o": [
+    [
+     "Rubicon",
+     "Rubicon"
+    ],
+    [
+     "Tiber",
+     "Tiber"
+    ],
+    [
+     "Po",
+     "Po"
+    ],
+    [
+     "Rhine",
+     "Rhine"
+    ]
+   ],
+   "a": 0,
+   "xe": "'Crossing the Rubicon' means a point of no return.",
+   "xm": "'Menyeberangi Rubicon' bermaksud titik tanpa patah balik."
+  },
+  {
+   "k": "wh2-010",
+   "t": "MC",
+   "d": "H",
+   "en": "On which date was Julius Caesar assassinated?",
+   "ms": "Pada tarikh apakah Julius Caesar dibunuh?",
+   "o": [
+    [
+     "1 May",
+     "1 Mei"
+    ],
+    [
+     "25 December",
+     "25 Disember"
+    ],
+    [
+     "1 January",
+     "1 Januari"
+    ],
+    [
+     "The Ides of March (15 March)",
+     "Ides Mac (15 Mac)"
+    ]
+   ],
+   "a": 3,
+   "xe": "In 44 BCE.",
+   "xm": "Pada 44 SM."
+  },
+  {
+   "k": "wh2-011",
+   "t": "MC",
+   "d": "H",
+   "en": "Which ancient Greek historian is called the 'Father of History'?",
+   "ms": "Ahli sejarah Greek purba manakah digelar 'Bapa Sejarah'?",
+   "o": [
+    [
+     "Thucydides",
+     "Thucydides"
+    ],
+    [
+     "Plato",
+     "Plato"
+    ],
+    [
+     "Herodotus",
+     "Herodotus"
+    ],
+    [
+     "Homer",
+     "Homer"
+    ]
+   ],
+   "a": 2,
+   "xe": "He wrote about the Greco-Persian Wars.",
+   "xm": "Beliau menulis tentang Perang Greek-Parsi."
+  },
+  {
+   "k": "wh2-012",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Greek poet is credited with the 'Iliad' and the 'Odyssey'?",
+   "ms": "Penyair Greek manakah dikaitkan dengan 'Iliad' dan 'Odyssey'?",
+   "o": [
+    [
+     "Homer",
+     "Homer"
+    ],
+    [
+     "Sophocles",
+     "Sophocles"
+    ],
+    [
+     "Hesiod",
+     "Hesiod"
+    ],
+    [
+     "Virgil",
+     "Virgil"
+    ]
+   ],
+   "a": 0,
+   "xe": "Both are epic poems.",
+   "xm": "Kedua-duanya puisi epik."
+  },
+  {
+   "k": "wh2-013",
+   "t": "MC",
+   "d": "H",
+   "en": "Which battle in 490 BCE gave its name to a long-distance race?",
+   "ms": "Pertempuran manakah pada 490 SM memberi nama kepada perlumbaan jarak jauh?",
+   "o": [
+    [
+     "Battle of Plataea",
+     "Pertempuran Plataea"
+    ],
+    [
+     "Battle of Marathon",
+     "Pertempuran Marathon"
+    ],
+    [
+     "Battle of Salamis",
+     "Pertempuran Salamis"
+    ],
+    [
+     "Battle of Thermopylae",
+     "Pertempuran Thermopylae"
+    ]
+   ],
+   "a": 1,
+   "xe": "A runner reportedly ran to Athens with the news.",
+   "xm": "Seorang pelari dikatakan berlari ke Athens membawa berita."
+  },
+  {
+   "k": "wh2-014",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Athenian leader oversaw the building of the Parthenon?",
+   "ms": "Pemimpin Athens manakah mengawasi pembinaan Parthenon?",
+   "o": [
+    [
+     "Themistocles",
+     "Themistocles"
+    ],
+    [
+     "Pericles",
+     "Pericles"
+    ],
+    [
+     "Solon",
+     "Solon"
+    ],
+    [
+     "Cleisthenes",
+     "Cleisthenes"
+    ]
+   ],
+   "a": 1,
+   "xe": "Athens' 'Golden Age'.",
+   "xm": "'Zaman Kegemilangan' Athens."
+  },
+  {
+   "k": "wh2-015",
+   "t": "MC",
+   "d": "H",
+   "en": "Which ancient wonder was a temple at Ephesus?",
+   "ms": "Keajaiban purba manakah sebuah kuil di Ephesus?",
+   "o": [
+    [
+     "Parthenon",
+     "Parthenon"
+    ],
+    [
+     "Mausoleum",
+     "Mausoleum"
+    ],
+    [
+     "Temple of Artemis",
+     "Kuil Artemis"
+    ],
+    [
+     "Temple of Zeus",
+     "Kuil Zeus"
+    ]
+   ],
+   "a": 2,
+   "xe": "In modern Turkey.",
+   "xm": "Di Turki moden."
+  },
+  {
+   "k": "wh2-016",
+   "t": "MC",
+   "d": "H",
+   "en": "Which ancient Egyptian queen ruled as pharaoh and built a temple at Deir el-Bahari?",
+   "ms": "Ratu Mesir purba manakah memerintah sebagai firaun dan membina kuil di Deir el-Bahari?",
+   "o": [
+    [
+     "Nefertari",
+     "Nefertari"
+    ],
+    [
+     "Hatshepsut",
+     "Hatshepsut"
+    ],
+    [
+     "Nefertiti",
+     "Nefertiti"
+    ],
+    [
+     "Cleopatra",
+     "Cleopatra"
+    ]
+   ],
+   "a": 1,
+   "xe": "One of Egypt's most successful rulers.",
+   "xm": "Antara pemerintah Mesir paling berjaya."
+  },
+  {
+   "k": "wh2-017",
+   "t": "MC",
+   "d": "H",
+   "en": "Which pharaoh built the great temples at Abu Simbel?",
+   "ms": "Firaun manakah membina kuil besar di Abu Simbel?",
+   "o": [
+    [
+     "Tutankhamun",
+     "Tutankhamun"
+    ],
+    [
+     "Akhenaten",
+     "Akhenaten"
+    ],
+    [
+     "Khufu",
+     "Khufu"
+    ],
+    [
+     "Ramesses II",
+     "Ramesses II"
+    ]
+   ],
+   "a": 3,
+   "xe": "Also called Ramesses the Great.",
+   "xm": "Juga dipanggil Ramesses Agung."
+  },
+  {
+   "k": "wh2-018",
+   "t": "MC",
+   "d": "H",
+   "en": "Which pharaoh is believed to have built the Great Pyramid of Giza?",
+   "ms": "Firaun manakah dipercayai membina Piramid Besar Giza?",
+   "o": [
+    [
+     "Khafre",
+     "Khafre"
+    ],
+    [
+     "Menkaure",
+     "Menkaure"
+    ],
+    [
+     "Djoser",
+     "Djoser"
+    ],
+    [
+     "Khufu",
+     "Khufu"
+    ]
+   ],
+   "a": 3,
+   "xe": "Also known as Cheops.",
+   "xm": "Juga dikenali sebagai Cheops."
+  },
+  {
+   "k": "wh2-019",
+   "t": "MC",
+   "d": "H",
+   "en": "Which French scholar first deciphered Egyptian hieroglyphs in 1822?",
+   "ms": "Sarjana Perancis manakah pertama mentafsir hieroglif Mesir pada 1822?",
+   "o": [
+    [
+     "Auguste Mariette",
+     "Auguste Mariette"
+    ],
+    [
+     "Jean-François Champollion",
+     "Jean-François Champollion"
+    ],
+    [
+     "Napoleon Bonaparte",
+     "Napoleon Bonaparte"
+    ],
+    [
+     "Howard Carter",
+     "Howard Carter"
+    ]
+   ],
+   "a": 1,
+   "xe": "He used the Rosetta Stone.",
+   "xm": "Beliau menggunakan Batu Rosetta."
+  },
+  {
+   "k": "wh2-020",
+   "t": "MC",
+   "d": "H",
+   "en": "Which English aristocrat funded the search for Tutankhamun's tomb?",
+   "ms": "Bangsawan Inggeris manakah membiayai pencarian makam Tutankhamun?",
+   "o": [
+    [
+     "Lord Nelson",
+     "Lord Nelson"
+    ],
+    [
+     "Lord Elgin",
+     "Lord Elgin"
+    ],
+    [
+     "Lord Byron",
+     "Lord Byron"
+    ],
+    [
+     "Lord Carnarvon",
+     "Lord Carnarvon"
+    ]
+   ],
+   "a": 3,
+   "xe": "He died months after the tomb was opened.",
+   "xm": "Beliau meninggal beberapa bulan selepas makam dibuka."
+  },
+  {
+   "k": "wh2-021",
+   "t": "MC",
+   "d": "H",
+   "en": "Which ancient Indian emperor converted to Buddhism after the Kalinga War?",
+   "ms": "Maharaja India purba manakah memeluk Buddha selepas Perang Kalinga?",
+   "o": [
+    [
+     "Ashoka",
+     "Ashoka"
+    ],
+    [
+     "Harsha",
+     "Harsha"
+    ],
+    [
+     "Chandragupta Maurya",
+     "Chandragupta Maurya"
+    ],
+    [
+     "Akbar",
+     "Akbar"
+    ]
+   ],
+   "a": 0,
+   "xe": "His lion capital is India's emblem.",
+   "xm": "Kepala singanya lambang India."
+  },
+  {
+   "k": "wh2-022",
+   "t": "MC",
+   "d": "H",
+   "en": "Who founded Buddhism?",
+   "ms": "Siapakah pengasas agama Buddha?",
+   "o": [
+    [
+     "Confucius",
+     "Confucius"
+    ],
+    [
+     "Mahavira",
+     "Mahavira"
+    ],
+    [
+     "Laozi",
+     "Laozi"
+    ],
+    [
+     "Siddhartha Gautama",
+     "Siddhartha Gautama"
+    ]
+   ],
+   "a": 3,
+   "xe": "He lived around the 5th century BCE.",
+   "xm": "Beliau hidup sekitar abad ke-5 SM."
+  },
+  {
+   "k": "wh2-023",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Chinese philosopher's teachings shaped ideas of family and government?",
+   "ms": "Ahli falsafah China manakah ajarannya membentuk idea keluarga dan pemerintahan?",
+   "o": [
+    [
+     "Laozi",
+     "Laozi"
+    ],
+    [
+     "Mencius",
+     "Mencius"
+    ],
+    [
+     "Confucius",
+     "Confucius"
+    ],
+    [
+     "Sun Tzu",
+     "Sun Tzu"
+    ]
+   ],
+   "a": 2,
+   "xe": "His sayings are in the 'Analects'.",
+   "xm": "Kata-katanya dalam 'Analects'."
+  },
+  {
+   "k": "wh2-024",
+   "t": "MC",
+   "d": "H",
+   "en": "Which ancient Chinese general is credited with 'The Art of War'?",
+   "ms": "Jeneral China purba manakah dikaitkan dengan 'The Art of War'?",
+   "o": [
+    [
+     "Confucius",
+     "Confucius"
+    ],
+    [
+     "Sun Tzu",
+     "Sun Tzu"
+    ],
+    [
+     "Zhuge Liang",
+     "Zhuge Liang"
+    ],
+    [
+     "Cao Cao",
+     "Cao Cao"
+    ]
+   ],
+   "a": 1,
+   "xe": "Still studied by military and business leaders.",
+   "xm": "Masih dikaji oleh pemimpin tentera dan perniagaan."
+  },
+  {
+   "k": "wh2-025",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Chinese dynasty invented paper money?",
+   "ms": "Dinasti China manakah mencipta wang kertas?",
+   "o": [
+    [
+     "Han",
+     "Han"
+    ],
+    [
+     "Ming",
+     "Ming"
+    ],
+    [
+     "Song",
+     "Song"
+    ],
+    [
+     "Qin",
+     "Qin"
+    ]
+   ],
+   "a": 2,
+   "xe": "In the 11th century.",
+   "xm": "Pada abad ke-11."
+  },
+  {
+   "k": "wh2-026",
+   "t": "MC",
+   "d": "H",
+   "en": "Which invention, made in Han China around 105 CE, is credited to Cai Lun?",
+   "ms": "Ciptaan manakah, di Han China sekitar 105 M, dikaitkan dengan Cai Lun?",
+   "o": [
+    [
+     "Compass",
+     "Kompas"
+    ],
+    [
+     "Paper",
+     "Kertas"
+    ],
+    [
+     "Gunpowder",
+     "Serbuk letupan"
+    ],
+    [
+     "Printing",
+     "Percetakan"
+    ]
+   ],
+   "a": 1,
+   "xe": "One of the 'Four Great Inventions'.",
+   "xm": "Antara 'Empat Ciptaan Agung'."
+  },
+  {
+   "k": "wh2-027",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Japanese military ruler unified Japan and founded a shogunate in 1603?",
+   "ms": "Pemerintah tentera Jepun manakah menyatukan Jepun dan mengasaskan shogun pada 1603?",
+   "o": [
+    [
+     "Minamoto no Yoritomo",
+     "Minamoto no Yoritomo"
+    ],
+    [
+     "Tokugawa Ieyasu",
+     "Tokugawa Ieyasu"
+    ],
+    [
+     "Oda Nobunaga",
+     "Oda Nobunaga"
+    ],
+    [
+     "Toyotomi Hideyoshi",
+     "Toyotomi Hideyoshi"
+    ]
+   ],
+   "a": 1,
+   "xe": "Its capital was Edo (Tokyo).",
+   "xm": "Ibu kotanya Edo (Tokyo)."
+  },
+  {
+   "k": "wh2-028",
+   "t": "MC",
+   "d": "H",
+   "en": "What was the title of Japan's military dictators?",
+   "ms": "Apakah gelaran diktator tentera Jepun?",
+   "o": [
+    [
+     "Ninja",
+     "Ninja"
+    ],
+    [
+     "Shogun",
+     "Shogun"
+    ],
+    [
+     "Samurai",
+     "Samurai"
+    ],
+    [
+     "Daimyo",
+     "Daimyo"
+    ]
+   ],
+   "a": 1,
+   "xe": "The emperor remained a figurehead.",
+   "xm": "Maharaja kekal sebagai tokoh simbolik."
+  },
+  {
+   "k": "wh2-029",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Korean king created the Hangul alphabet?",
+   "ms": "Raja Korea manakah mencipta abjad Hangul?",
+   "o": [
+    [
+     "Taejo",
+     "Taejo"
+    ],
+    [
+     "Sejong the Great",
+     "Sejong Agung"
+    ],
+    [
+     "Yeongjo",
+     "Yeongjo"
+    ],
+    [
+     "Gwanggaeto",
+     "Gwanggaeto"
+    ]
+   ],
+   "a": 1,
+   "xe": "Announced in 1446.",
+   "xm": "Diumumkan pada 1446."
+  },
+  {
+   "k": "wh2-030",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Korean admiral defeated Japanese fleets with 'turtle ships'?",
+   "ms": "Laksamana Korea manakah mengalahkan armada Jepun dengan 'kapal penyu'?",
+   "o": [
+    [
+     "Yi Sun-sin",
+     "Yi Sun-sin"
+    ],
+    [
+     "Kim Yu-sin",
+     "Kim Yu-sin"
+    ],
+    [
+     "Jang Bogo",
+     "Jang Bogo"
+    ],
+    [
+     "Sejong",
+     "Sejong"
+    ]
+   ],
+   "a": 0,
+   "xe": "In the 1590s.",
+   "xm": "Pada 1590-an."
+  },
+  {
+   "k": "wh2-031",
+   "t": "MC",
+   "d": "H",
+   "en": "Which empire was ruled by Mansa Musa, one of history's richest men?",
+   "ms": "Empayar manakah diperintah oleh Mansa Musa, antara manusia terkaya dalam sejarah?",
+   "o": [
+    [
+     "Ethiopian Empire",
+     "Empayar Ethiopia"
+    ],
+    [
+     "Ghana Empire",
+     "Empayar Ghana"
+    ],
+    [
+     "Songhai Empire",
+     "Empayar Songhai"
+    ],
+    [
+     "Mali Empire",
+     "Empayar Mali"
+    ]
+   ],
+   "a": 3,
+   "xe": "His 1324 pilgrimage to Mecca was legendary.",
+   "xm": "Haji beliau pada 1324 menjadi lagenda."
+  },
+  {
+   "k": "wh2-032",
+   "t": "MC",
+   "d": "H",
+   "en": "Which city in Mali was a famous centre of Islamic learning?",
+   "ms": "Bandar manakah di Mali pusat pembelajaran Islam terkenal?",
+   "o": [
+    [
+     "Djenné",
+     "Djenné"
+    ],
+    [
+     "Bamako",
+     "Bamako"
+    ],
+    [
+     "Gao",
+     "Gao"
+    ],
+    [
+     "Timbuktu",
+     "Timbuktu"
+    ]
+   ],
+   "a": 3,
+   "xe": "Home to the Sankore Mosque.",
+   "xm": "Tempat Masjid Sankore."
+  },
+  {
+   "k": "wh2-033",
+   "t": "MC",
+   "d": "H",
+   "en": "Which African country defeated Italy at the Battle of Adwa in 1896?",
+   "ms": "Negara Afrika manakah mengalahkan Itali dalam Pertempuran Adwa pada 1896?",
+   "o": [
+    [
+     "Libya",
+     "Libya"
+    ],
+    [
+     "Ethiopia",
+     "Ethiopia"
+    ],
+    [
+     "Somalia",
+     "Somalia"
+    ],
+    [
+     "Egypt",
+     "Mesir"
+    ]
+   ],
+   "a": 1,
+   "xe": "It stayed independent during the Scramble for Africa.",
+   "xm": "Ia kekal merdeka semasa Perebutan Afrika."
+  },
+  {
+   "k": "wh2-034",
+   "t": "MC",
+   "d": "H",
+   "en": "Which 1884–85 conference divided Africa among European powers?",
+   "ms": "Persidangan 1884–85 manakah membahagikan Afrika antara kuasa Eropah?",
+   "o": [
+    [
+     "Yalta Conference",
+     "Persidangan Yalta"
+    ],
+    [
+     "Berlin Conference",
+     "Persidangan Berlin"
+    ],
+    [
+     "Paris Peace Conference",
+     "Persidangan Damai Paris"
+    ],
+    [
+     "Congress of Vienna",
+     "Kongres Vienna"
+    ]
+   ],
+   "a": 1,
+   "xe": "No Africans were invited.",
+   "xm": "Tiada orang Afrika dijemput."
+  },
+  {
+   "k": "wh2-035",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country was the first in sub-Saharan Africa to gain independence from colonial rule, in 1957?",
+   "ms": "Negara manakah pertama di sub-Sahara Afrika merdeka daripada penjajah, pada 1957?",
+   "o": [
+    [
+     "Kenya",
+     "Kenya"
+    ],
+    [
+     "Nigeria",
+     "Nigeria"
+    ],
+    [
+     "Senegal",
+     "Senegal"
+    ],
+    [
+     "Ghana",
+     "Ghana"
+    ]
+   ],
+   "a": 3,
+   "xe": "Led by Kwame Nkrumah.",
+   "xm": "Dipimpin oleh Kwame Nkrumah."
+  },
+  {
+   "k": "wh2-036",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Haitian leader led the only successful large slave revolt, forming a nation?",
+   "ms": "Pemimpin Haiti manakah memimpin satu-satunya pemberontakan hamba besar yang berjaya, membentuk negara?",
+   "o": [
+    [
+     "Jean-Jacques Dessalines",
+     "Jean-Jacques Dessalines"
+    ],
+    [
+     "Simón Bolívar",
+     "Simón Bolívar"
+    ],
+    [
+     "Toussaint Louverture",
+     "Toussaint Louverture"
+    ],
+    [
+     "José de San Martín",
+     "José de San Martín"
+    ]
+   ],
+   "a": 2,
+   "xe": "Haiti became independent in 1804.",
+   "xm": "Haiti merdeka pada 1804."
+  },
+  {
+   "k": "wh2-037",
+   "t": "MC",
+   "d": "H",
+   "en": "Which leader, called 'The Liberator', freed much of South America from Spain?",
+   "ms": "Pemimpin manakah, digelar 'Pembebas', membebaskan sebahagian besar Amerika Selatan daripada Sepanyol?",
+   "o": [
+    [
+     "Simón Bolívar",
+     "Simón Bolívar"
+    ],
+    [
+     "Pancho Villa",
+     "Pancho Villa"
+    ],
+    [
+     "Che Guevara",
+     "Che Guevara"
+    ],
+    [
+     "Emiliano Zapata",
+     "Emiliano Zapata"
+    ]
+   ],
+   "a": 0,
+   "xe": "Bolivia is named after him.",
+   "xm": "Bolivia dinamakan sempena beliau."
+  },
+  {
+   "k": "wh2-038",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country did Mexico fight in 1846–48, losing California and Texas?",
+   "ms": "Mexico berperang dengan negara manakah pada 1846–48, kehilangan California dan Texas?",
+   "o": [
+    [
+     "France",
+     "Perancis"
+    ],
+    [
+     "Spain",
+     "Sepanyol"
+    ],
+    [
+     "United States",
+     "Amerika Syarikat"
+    ],
+    [
+     "Britain",
+     "Britain"
+    ]
+   ],
+   "a": 2,
+   "xe": "The Mexican–American War.",
+   "xm": "Perang Mexico–Amerika."
+  },
+  {
+   "k": "wh2-039",
+   "t": "MC",
+   "d": "H",
+   "en": "Which 1836 battle in Texas became famous with the cry 'Remember the Alamo'?",
+   "ms": "Pertempuran 1836 manakah di Texas terkenal dengan laungan 'Remember the Alamo'?",
+   "o": [
+    [
+     "Battle of Yorktown",
+     "Pertempuran Yorktown"
+    ],
+    [
+     "Battle of Little Bighorn",
+     "Pertempuran Little Bighorn"
+    ],
+    [
+     "Battle of the Alamo",
+     "Pertempuran Alamo"
+    ],
+    [
+     "Battle of Gettysburg",
+     "Pertempuran Gettysburg"
+    ]
+   ],
+   "a": 2,
+   "xe": "In San Antonio.",
+   "xm": "Di San Antonio."
+  },
+  {
+   "k": "wh2-040",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country sold Alaska to the United States in 1867?",
+   "ms": "Negara manakah menjual Alaska kepada Amerika Syarikat pada 1867?",
+   "o": [
+    [
+     "Russia",
+     "Rusia"
+    ],
+    [
+     "Spain",
+     "Sepanyol"
+    ],
+    [
+     "Canada",
+     "Kanada"
+    ],
+    [
+     "Britain",
+     "Britain"
+    ]
+   ],
+   "a": 0,
+   "xe": "For 7.2 million dollars.",
+   "xm": "Dengan harga 7.2 juta dolar."
+  },
+  {
+   "k": "wh2-041",
+   "t": "MC",
+   "d": "H",
+   "en": "Which 1803 deal doubled the size of the United States?",
+   "ms": "Perjanjian 1803 manakah menggandakan saiz Amerika Syarikat?",
+   "o": [
+    [
+     "Alaska Purchase",
+     "Pembelian Alaska"
+    ],
+    [
+     "Louisiana Purchase",
+     "Pembelian Louisiana"
+    ],
+    [
+     "Treaty of Paris",
+     "Perjanjian Paris"
+    ],
+    [
+     "Gadsden Purchase",
+     "Pembelian Gadsden"
+    ]
+   ],
+   "a": 1,
+   "xe": "Bought from Napoleon's France.",
+   "xm": "Dibeli daripada Perancis Napoleon."
+  },
+  {
+   "k": "wh2-042",
+   "t": "MC",
+   "d": "H",
+   "en": "Which American event in 1773 saw tea thrown into a harbour?",
+   "ms": "Peristiwa Amerika 1773 manakah menyaksikan teh dibuang ke pelabuhan?",
+   "o": [
+    [
+     "Boston Tea Party",
+     "Boston Tea Party"
+    ],
+    [
+     "Boston Massacre",
+     "Pembunuhan Boston"
+    ],
+    [
+     "Stamp Act protest",
+     "Bantahan Akta Setem"
+    ],
+    [
+     "Battle of Bunker Hill",
+     "Pertempuran Bunker Hill"
+    ]
+   ],
+   "a": 0,
+   "xe": "A protest against British taxes.",
+   "xm": "Bantahan terhadap cukai British."
+  },
+  {
+   "k": "wh2-043",
+   "t": "MC",
+   "d": "H",
+   "en": "Which US president delivered the Gettysburg Address?",
+   "ms": "Presiden AS manakah menyampaikan Ucapan Gettysburg?",
+   "o": [
+    [
+     "Abraham Lincoln",
+     "Abraham Lincoln"
+    ],
+    [
+     "Thomas Jefferson",
+     "Thomas Jefferson"
+    ],
+    [
+     "Ulysses S. Grant",
+     "Ulysses S. Grant"
+    ],
+    [
+     "George Washington",
+     "George Washington"
+    ]
+   ],
+   "a": 0,
+   "xe": "Given in 1863.",
+   "xm": "Disampaikan pada 1863."
+  },
+  {
+   "k": "wh2-044",
+   "t": "MC",
+   "d": "H",
+   "en": "Who was the main author of the US Declaration of Independence?",
+   "ms": "Siapakah penulis utama Deklarasi Kemerdekaan AS?",
+   "o": [
+    [
+     "Benjamin Franklin",
+     "Benjamin Franklin"
+    ],
+    [
+     "John Adams",
+     "John Adams"
+    ],
+    [
+     "Thomas Jefferson",
+     "Thomas Jefferson"
+    ],
+    [
+     "George Washington",
+     "George Washington"
+    ]
+   ],
+   "a": 2,
+   "xe": "He later became the third president.",
+   "xm": "Beliau kemudian menjadi presiden ketiga."
+  },
+  {
+   "k": "wh2-045",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Black American woman refused to give up her bus seat in 1955?",
+   "ms": "Wanita kulit hitam Amerika manakah enggan memberikan tempat duduk basnya pada 1955?",
+   "o": [
+    [
+     "Coretta Scott King",
+     "Coretta Scott King"
+    ],
+    [
+     "Harriet Tubman",
+     "Harriet Tubman"
+    ],
+    [
+     "Rosa Parks",
+     "Rosa Parks"
+    ],
+    [
+     "Maya Angelou",
+     "Maya Angelou"
+    ]
+   ],
+   "a": 2,
+   "xe": "It sparked the Montgomery bus boycott.",
+   "xm": "Ia mencetuskan boikot bas Montgomery."
+  },
+  {
+   "k": "wh2-046",
+   "t": "MC",
+   "d": "H",
+   "en": "Which US president resigned over the Watergate scandal?",
+   "ms": "Presiden AS manakah meletak jawatan kerana skandal Watergate?",
+   "o": [
+    [
+     "Lyndon Johnson",
+     "Lyndon Johnson"
+    ],
+    [
+     "Richard Nixon",
+     "Richard Nixon"
+    ],
+    [
+     "Jimmy Carter",
+     "Jimmy Carter"
+    ],
+    [
+     "Gerald Ford",
+     "Gerald Ford"
+    ]
+   ],
+   "a": 1,
+   "xe": "He resigned in 1974.",
+   "xm": "Beliau meletak jawatan pada 1974."
+  },
+  {
+   "k": "wh2-047",
+   "t": "MC",
+   "d": "H",
+   "en": "Which economic crisis began with the Wall Street Crash of 1929?",
+   "ms": "Krisis ekonomi manakah bermula dengan Kejatuhan Wall Street 1929?",
+   "o": [
+    [
+     "Asian Financial Crisis",
+     "Krisis Kewangan Asia"
+    ],
+    [
+     "Global Financial Crisis",
+     "Krisis Kewangan Global"
+    ],
+    [
+     "Oil Crisis",
+     "Krisis Minyak"
+    ],
+    [
+     "Great Depression",
+     "Kemelesetan Besar"
+    ]
+   ],
+   "a": 3,
+   "xe": "It lasted through the 1930s.",
+   "xm": "Ia berlarutan sepanjang 1930-an."
+  },
+  {
+   "k": "wh2-048",
+   "t": "MC",
+   "d": "H",
+   "en": "Which US president introduced the 'New Deal'?",
+   "ms": "Presiden AS manakah memperkenalkan 'New Deal'?",
+   "o": [
+    [
+     "Franklin D. Roosevelt",
+     "Franklin D. Roosevelt"
+    ],
+    [
+     "Harry Truman",
+     "Harry Truman"
+    ],
+    [
+     "Theodore Roosevelt",
+     "Theodore Roosevelt"
+    ],
+    [
+     "Herbert Hoover",
+     "Herbert Hoover"
+    ]
+   ],
+   "a": 0,
+   "xe": "To recover from the Great Depression.",
+   "xm": "Untuk pulih daripada Kemelesetan Besar."
+  },
+  {
+   "k": "wh2-049",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Asian financial crisis started in Thailand?",
+   "ms": "Krisis kewangan Asia manakah bermula di Thailand?",
+   "o": [
+    [
+     "1997 Asian Financial Crisis",
+     "Krisis Kewangan Asia 1997"
+    ],
+    [
+     "2008 Global Financial Crisis",
+     "Krisis Kewangan Global 2008"
+    ],
+    [
+     "1973 Oil Crisis",
+     "Krisis Minyak 1973"
+    ],
+    [
+     "1929 Crash",
+     "Kejatuhan 1929"
+    ]
+   ],
+   "a": 0,
+   "xe": "It began with the fall of the baht.",
+   "xm": "Ia bermula dengan kejatuhan baht."
+  },
+  {
+   "k": "wh2-050",
+   "t": "MC",
+   "d": "H",
+   "en": "Which British prime minister signed the Munich Agreement in 1938?",
+   "ms": "Perdana menteri British manakah menandatangani Perjanjian Munich pada 1938?",
+   "o": [
+    [
+     "Winston Churchill",
+     "Winston Churchill"
+    ],
+    [
+     "Stanley Baldwin",
+     "Stanley Baldwin"
+    ],
+    [
+     "Neville Chamberlain",
+     "Neville Chamberlain"
+    ],
+    [
+     "Clement Attlee",
+     "Clement Attlee"
+    ]
+   ],
+   "a": 2,
+   "xe": "He claimed 'peace for our time'.",
+   "xm": "Beliau mendakwa 'keamanan untuk zaman kita'."
+  },
+  {
+   "k": "wh2-051",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country did Germany invade on 1 September 1939?",
+   "ms": "Negara manakah diserang Jerman pada 1 September 1939?",
+   "o": [
+    [
+     "Poland",
+     "Poland"
+    ],
+    [
+     "France",
+     "Perancis"
+    ],
+    [
+     "Belgium",
+     "Belgium"
+    ],
+    [
+     "Czechoslovakia",
+     "Czechoslovakia"
+    ]
+   ],
+   "a": 0,
+   "xe": "Britain and France then declared war.",
+   "xm": "Britain dan Perancis kemudian mengisytiharkan perang."
+  },
+  {
+   "k": "wh2-052",
+   "t": "MC",
+   "d": "H",
+   "en": "Which 1940 air battle saw the RAF defend Britain?",
+   "ms": "Pertempuran udara 1940 manakah menyaksikan RAF mempertahankan Britain?",
+   "o": [
+    [
+     "Battle of Britain",
+     "Pertempuran Britain"
+    ],
+    [
+     "Battle of El Alamein",
+     "Pertempuran El Alamein"
+    ],
+    [
+     "Battle of the Bulge",
+     "Pertempuran Bulge"
+    ],
+    [
+     "Battle of Midway",
+     "Pertempuran Midway"
+    ]
+   ],
+   "a": 0,
+   "xe": "Churchill praised 'the few'.",
+   "xm": "Churchill memuji 'segelintir itu'."
+  },
+  {
+   "k": "wh2-053",
+   "t": "MC",
+   "d": "H",
+   "en": "Which French port saw the evacuation of over 300,000 Allied soldiers in 1940?",
+   "ms": "Pelabuhan Perancis manakah menyaksikan pemindahan lebih 300,000 askar Bersekutu pada 1940?",
+   "o": [
+    [
+     "Marseille",
+     "Marseille"
+    ],
+    [
+     "Calais",
+     "Calais"
+    ],
+    [
+     "Dunkirk",
+     "Dunkirk"
+    ],
+    [
+     "Normandy",
+     "Normandy"
+    ]
+   ],
+   "a": 2,
+   "xe": "Many small civilian boats helped.",
+   "xm": "Banyak bot kecil awam membantu."
+  },
+  {
+   "k": "wh2-054",
+   "t": "MC",
+   "d": "H",
+   "en": "Which 1942–43 battle on the Volga was a turning point against Germany?",
+   "ms": "Pertempuran 1942–43 manakah di Volga menjadi titik perubahan menentang Jerman?",
+   "o": [
+    [
+     "Battle of Kursk",
+     "Pertempuran Kursk"
+    ],
+    [
+     "Battle of Stalingrad",
+     "Pertempuran Stalingrad"
+    ],
+    [
+     "Battle of Moscow",
+     "Pertempuran Moscow"
+    ],
+    [
+     "Siege of Leningrad",
+     "Pengepungan Leningrad"
+    ]
+   ],
+   "a": 1,
+   "xe": "One of the bloodiest battles in history.",
+   "xm": "Antara pertempuran paling berdarah dalam sejarah."
+  },
+  {
+   "k": "wh2-055",
+   "t": "MC",
+   "d": "H",
+   "en": "Which 1942 naval battle was a turning point in the Pacific War?",
+   "ms": "Pertempuran laut 1942 manakah titik perubahan dalam Perang Pasifik?",
+   "o": [
+    [
+     "Battle of the Coral Sea",
+     "Pertempuran Laut Karang"
+    ],
+    [
+     "Battle of Midway",
+     "Pertempuran Midway"
+    ],
+    [
+     "Battle of Okinawa",
+     "Pertempuran Okinawa"
+    ],
+    [
+     "Battle of Leyte Gulf",
+     "Pertempuran Teluk Leyte"
+    ]
+   ],
+   "a": 1,
+   "xe": "Japan lost four aircraft carriers.",
+   "xm": "Jepun kehilangan empat kapal pengangkut pesawat."
+  },
+  {
+   "k": "wh2-056",
+   "t": "MC",
+   "d": "H",
+   "en": "Which city was hit by the second atomic bomb in 1945?",
+   "ms": "Bandar manakah dibom atom kedua pada 1945?",
+   "o": [
+    [
+     "Tokyo",
+     "Tokyo"
+    ],
+    [
+     "Nagasaki",
+     "Nagasaki"
+    ],
+    [
+     "Hiroshima",
+     "Hiroshima"
+    ],
+    [
+     "Osaka",
+     "Osaka"
+    ]
+   ],
+   "a": 1,
+   "xe": "On 9 August 1945.",
+   "xm": "Pada 9 Ogos 1945."
+  },
+  {
+   "k": "wh2-057",
+   "t": "MC",
+   "d": "H",
+   "en": "Which young diarist hid from the Nazis in Amsterdam?",
+   "ms": "Penulis diari muda manakah bersembunyi daripada Nazi di Amsterdam?",
+   "o": [
+    [
+     "Irena Sendler",
+     "Irena Sendler"
+    ],
+    [
+     "Sophie Scholl",
+     "Sophie Scholl"
+    ],
+    [
+     "Anne Frank",
+     "Anne Frank"
+    ],
+    [
+     "Corrie ten Boom",
+     "Corrie ten Boom"
+    ]
+   ],
+   "a": 2,
+   "xe": "Her diary was published in 1947.",
+   "xm": "Diarinya diterbitkan pada 1947."
+  },
+  {
+   "k": "wh2-058",
+   "t": "MC",
+   "d": "H",
+   "en": "Which trials prosecuted Nazi leaders after WWII?",
+   "ms": "Perbicaraan manakah mendakwa pemimpin Nazi selepas Perang Dunia II?",
+   "o": [
+    [
+     "Berlin trials",
+     "Perbicaraan Berlin"
+    ],
+    [
+     "Tokyo trials",
+     "Perbicaraan Tokyo"
+    ],
+    [
+     "Nuremberg trials",
+     "Perbicaraan Nuremberg"
+    ],
+    [
+     "Hague trials",
+     "Perbicaraan Hague"
+    ]
+   ],
+   "a": 2,
+   "xe": "Held in 1945–46.",
+   "xm": "Diadakan pada 1945–46."
+  },
+  {
+   "k": "wh2-059",
+   "t": "MC",
+   "d": "H",
+   "en": "Which 1948–49 operation flew supplies into West Berlin?",
+   "ms": "Operasi 1948–49 manakah menerbangkan bekalan ke Berlin Barat?",
+   "o": [
+    [
+     "Operation Overlord",
+     "Operasi Overlord"
+    ],
+    [
+     "Marshall Plan",
+     "Rancangan Marshall"
+    ],
+    [
+     "Operation Barbarossa",
+     "Operasi Barbarossa"
+    ],
+    [
+     "Berlin Airlift",
+     "Pengangkutan Udara Berlin"
+    ]
+   ],
+   "a": 3,
+   "xe": "Responding to a Soviet blockade.",
+   "xm": "Membalas sekatan Soviet."
+  },
+  {
+   "k": "wh2-060",
+   "t": "MC",
+   "d": "H",
+   "en": "What was the code name of Germany's 1941 invasion of the Soviet Union?",
+   "ms": "Apakah nama kod serangan Jerman ke atas Kesatuan Soviet pada 1941?",
+   "o": [
+    [
+     "Operation Torch",
+     "Operasi Torch"
+    ],
+    [
+     "Operation Sea Lion",
+     "Operasi Sea Lion"
+    ],
+    [
+     "Operation Barbarossa",
+     "Operasi Barbarossa"
+    ],
+    [
+     "Operation Overlord",
+     "Operasi Overlord"
+    ]
+   ],
+   "a": 2,
+   "xe": "Named after a medieval emperor.",
+   "xm": "Dinamakan sempena maharaja zaman pertengahan."
+  },
+  {
+   "k": "wh2-061",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country was led by Benito Mussolini?",
+   "ms": "Negara manakah dipimpin oleh Benito Mussolini?",
+   "o": [
+    [
+     "Spain",
+     "Sepanyol"
+    ],
+    [
+     "Germany",
+     "Jerman"
+    ],
+    [
+     "Portugal",
+     "Portugal"
+    ],
+    [
+     "Italy",
+     "Itali"
+    ]
+   ],
+   "a": 3,
+   "xe": "He founded fascism.",
+   "xm": "Beliau mengasaskan fasisme."
+  },
+  {
+   "k": "wh2-062",
+   "t": "MC",
+   "d": "H",
+   "en": "Which general led Spain's Nationalists in the 1936–39 civil war?",
+   "ms": "Jeneral manakah memimpin Nasionalis Sepanyol dalam perang saudara 1936–39?",
+   "o": [
+    [
+     "Francisco Franco",
+     "Francisco Franco"
+    ],
+    [
+     "Juan Perón",
+     "Juan Perón"
+    ],
+    [
+     "Antonio Salazar",
+     "Antonio Salazar"
+    ],
+    [
+     "Miguel Primo de Rivera",
+     "Miguel Primo de Rivera"
+    ]
+   ],
+   "a": 0,
+   "xe": "He ruled until 1975.",
+   "xm": "Beliau memerintah hingga 1975."
+  },
+  {
+   "k": "wh2-063",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Argentine leader's wife, Eva, became a national icon?",
+   "ms": "Isteri pemimpin Argentina manakah, Eva, menjadi ikon negara?",
+   "o": [
+    [
+     "Juan Perón",
+     "Juan Perón"
+    ],
+    [
+     "Raúl Alfonsín",
+     "Raúl Alfonsín"
+    ],
+    [
+     "Carlos Menem",
+     "Carlos Menem"
+    ],
+    [
+     "Néstor Kirchner",
+     "Néstor Kirchner"
+    ]
+   ],
+   "a": 0,
+   "xe": "She inspired the musical 'Evita'.",
+   "xm": "Beliau mengilhamkan muzikal 'Evita'."
+  },
+  {
+   "k": "wh2-064",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Chilean president was overthrown in a 1973 coup?",
+   "ms": "Presiden Chile manakah digulingkan dalam rampasan kuasa 1973?",
+   "o": [
+    [
+     "Salvador Allende",
+     "Salvador Allende"
+    ],
+    [
+     "Michelle Bachelet",
+     "Michelle Bachelet"
+    ],
+    [
+     "Augusto Pinochet",
+     "Augusto Pinochet"
+    ],
+    [
+     "Eduardo Frei",
+     "Eduardo Frei"
+    ]
+   ],
+   "a": 0,
+   "xe": "Pinochet then ruled until 1990.",
+   "xm": "Pinochet kemudian memerintah hingga 1990."
+  },
+  {
+   "k": "wh2-065",
+   "t": "MC",
+   "d": "H",
+   "en": "Which revolutionary, born in Argentina, fought alongside Fidel Castro?",
+   "ms": "Pejuang revolusi manakah, lahir di Argentina, berjuang bersama Fidel Castro?",
+   "o": [
+    [
+     "Simón Bolívar",
+     "Simón Bolívar"
+    ],
+    [
+     "Pancho Villa",
+     "Pancho Villa"
+    ],
+    [
+     "Che Guevara",
+     "Che Guevara"
+    ],
+    [
+     "Hugo Chávez",
+     "Hugo Chávez"
+    ]
+   ],
+   "a": 2,
+   "xe": "His image is on countless T-shirts.",
+   "xm": "Imejnya pada banyak baju-T."
+  },
+  {
+   "k": "wh2-066",
+   "t": "MC",
+   "d": "H",
+   "en": "Which failed 1961 invasion of Cuba was backed by the CIA?",
+   "ms": "Serangan gagal 1961 ke atas Cuba manakah disokong CIA?",
+   "o": [
+    [
+     "Grenada invasion",
+     "Serangan Grenada"
+    ],
+    [
+     "Cuban Missile Crisis",
+     "Krisis Peluru Berpandu Cuba"
+    ],
+    [
+     "Bay of Pigs",
+     "Teluk Babi"
+    ],
+    [
+     "Operation Mongoose",
+     "Operasi Mongoose"
+    ]
+   ],
+   "a": 2,
+   "xe": "Over 1,000 exiles were captured.",
+   "xm": "Lebih 1,000 orang buangan ditangkap."
+  },
+  {
+   "k": "wh2-067",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Soviet leader banged his shoe at the UN in 1960, reportedly?",
+   "ms": "Pemimpin Soviet manakah dikatakan menghentak kasutnya di PBB pada 1960?",
+   "o": [
+    [
+     "Joseph Stalin",
+     "Joseph Stalin"
+    ],
+    [
+     "Leonid Brezhnev",
+     "Leonid Brezhnev"
+    ],
+    [
+     "Yuri Andropov",
+     "Yuri Andropov"
+    ],
+    [
+     "Nikita Khrushchev",
+     "Nikita Khrushchev"
+    ]
+   ],
+   "a": 3,
+   "xe": "He led the USSR during the Cuban Missile Crisis.",
+   "xm": "Beliau memimpin USSR semasa Krisis Peluru Berpandu Cuba."
+  },
+  {
+   "k": "wh2-068",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country did the Soviet Union invade in 1979?",
+   "ms": "Negara manakah diserang Kesatuan Soviet pada 1979?",
+   "o": [
+    [
+     "Poland",
+     "Poland"
+    ],
+    [
+     "Hungary",
+     "Hungary"
+    ],
+    [
+     "Afghanistan",
+     "Afghanistan"
+    ],
+    [
+     "Iran",
+     "Iran"
+    ]
+   ],
+   "a": 2,
+   "xe": "The war lasted until 1989.",
+   "xm": "Perang berlarutan hingga 1989."
+  },
+  {
+   "k": "wh2-069",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Polish trade union, led by Lech Wałęsa, challenged communism?",
+   "ms": "Kesatuan sekerja Poland manakah, dipimpin Lech Wałęsa, mencabar komunisme?",
+   "o": [
+    [
+     "Solidarity",
+     "Solidarność"
+    ],
+    [
+     "Comecon",
+     "Comecon"
+    ],
+    [
+     "Charter 77",
+     "Charter 77"
+    ],
+    [
+     "Velvet",
+     "Velvet"
+    ]
+   ],
+   "a": 0,
+   "xe": "Founded in 1980 at the Gdańsk shipyard.",
+   "xm": "Diasaskan pada 1980 di limbungan Gdańsk."
+  },
+  {
+   "k": "wh2-070",
+   "t": "MC",
+   "d": "H",
+   "en": "Which 1989 revolution peacefully ended communism in Czechoslovakia?",
+   "ms": "Revolusi 1989 manakah menamatkan komunisme di Czechoslovakia secara aman?",
+   "o": [
+    [
+     "Rose Revolution",
+     "Revolusi Mawar"
+    ],
+    [
+     "Orange Revolution",
+     "Revolusi Oren"
+    ],
+    [
+     "Velvet Revolution",
+     "Revolusi Baldu"
+    ],
+    [
+     "Carnation Revolution",
+     "Revolusi Teluki"
+    ]
+   ],
+   "a": 2,
+   "xe": "Václav Havel became president.",
+   "xm": "Václav Havel menjadi presiden."
+  },
+  {
+   "k": "wh2-071",
+   "t": "MC",
+   "d": "H",
+   "en": "In which year did East and West Germany reunify?",
+   "ms": "Pada tahun manakah Jerman Timur dan Barat bersatu semula?",
+   "o": [
+    [
+     "1992",
+     "1992"
+    ],
+    [
+     "1989",
+     "1989"
+    ],
+    [
+     "1991",
+     "1991"
+    ],
+    [
+     "1990",
+     "1990"
+    ]
+   ],
+   "a": 3,
+   "xe": "On 3 October 1990.",
+   "xm": "Pada 3 Oktober 1990."
+  },
+  {
+   "k": "wh2-072",
+   "t": "MC",
+   "d": "H",
+   "en": "Which 1994 genocide killed about 800,000 people in 100 days?",
+   "ms": "Pembunuhan beramai-ramai 1994 manakah membunuh kira-kira 800,000 orang dalam 100 hari?",
+   "o": [
+    [
+     "Cambodian genocide",
+     "Pembunuhan beramai-ramai Kemboja"
+    ],
+    [
+     "Darfur genocide",
+     "Pembunuhan beramai-ramai Darfur"
+    ],
+    [
+     "Bosnian genocide",
+     "Pembunuhan beramai-ramai Bosnia"
+    ],
+    [
+     "Rwandan genocide",
+     "Pembunuhan beramai-ramai Rwanda"
+    ]
+   ],
+   "a": 3,
+   "xe": "Mostly Tutsi were targeted.",
+   "xm": "Kebanyakannya kaum Tutsi menjadi sasaran."
+  },
+  {
+   "k": "wh2-073",
+   "t": "MC",
+   "d": "H",
+   "en": "Which 1995 massacre in Bosnia killed about 8,000 Muslim men and boys?",
+   "ms": "Pembunuhan 1995 manakah di Bosnia membunuh kira-kira 8,000 lelaki dan budak Muslim?",
+   "o": [
+    [
+     "Srebrenica",
+     "Srebrenica"
+    ],
+    [
+     "Vukovar",
+     "Vukovar"
+    ],
+    [
+     "Sarajevo",
+     "Sarajevo"
+    ],
+    [
+     "Mostar",
+     "Mostar"
+    ]
+   ],
+   "a": 0,
+   "xe": "Ruled a genocide by international courts.",
+   "xm": "Diputuskan sebagai genosid oleh mahkamah antarabangsa."
+  },
+  {
+   "k": "wh2-074",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country was formerly called Ceylon?",
+   "ms": "Negara manakah dahulunya dipanggil Ceylon?",
+   "o": [
+    [
+     "Bangladesh",
+     "Bangladesh"
+    ],
+    [
+     "Myanmar",
+     "Myanmar"
+    ],
+    [
+     "Sri Lanka",
+     "Sri Lanka"
+    ],
+    [
+     "Maldives",
+     "Maldives"
+    ]
+   ],
+   "a": 2,
+   "xe": "Renamed in 1972.",
+   "xm": "Dinamakan semula pada 1972."
+  },
+  {
+   "k": "wh2-075",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country was formerly called Siam?",
+   "ms": "Negara manakah dahulunya dipanggil Siam?",
+   "o": [
+    [
+     "Laos",
+     "Laos"
+    ],
+    [
+     "Cambodia",
+     "Kemboja"
+    ],
+    [
+     "Thailand",
+     "Thailand"
+    ],
+    [
+     "Myanmar",
+     "Myanmar"
+    ]
+   ],
+   "a": 2,
+   "xe": "Renamed in 1939.",
+   "xm": "Dinamakan semula pada 1939."
+  },
+  {
+   "k": "wh2-076",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country was formerly called Persia?",
+   "ms": "Negara manakah dahulunya dipanggil Parsi?",
+   "o": [
+    [
+     "Iraq",
+     "Iraq"
+    ],
+    [
+     "Turkey",
+     "Turki"
+    ],
+    [
+     "Iran",
+     "Iran"
+    ],
+    [
+     "Afghanistan",
+     "Afghanistan"
+    ]
+   ],
+   "a": 2,
+   "xe": "The name changed internationally in 1935.",
+   "xm": "Nama berubah di peringkat antarabangsa pada 1935."
+  },
+  {
+   "k": "wh2-077",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country was formerly called Burma?",
+   "ms": "Negara manakah dahulunya dipanggil Burma?",
+   "o": [
+    [
+     "Myanmar",
+     "Myanmar"
+    ],
+    [
+     "Laos",
+     "Laos"
+    ],
+    [
+     "Sri Lanka",
+     "Sri Lanka"
+    ],
+    [
+     "Thailand",
+     "Thailand"
+    ]
+   ],
+   "a": 0,
+   "xe": "Renamed in 1989.",
+   "xm": "Dinamakan semula pada 1989."
+  },
+  {
+   "k": "wh2-078",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country was formerly called Rhodesia?",
+   "ms": "Negara manakah dahulunya dipanggil Rhodesia?",
+   "o": [
+    [
+     "Botswana",
+     "Botswana"
+    ],
+    [
+     "Zambia",
+     "Zambia"
+    ],
+    [
+     "Zimbabwe",
+     "Zimbabwe"
+    ],
+    [
+     "Malawi",
+     "Malawi"
+    ]
+   ],
+   "a": 2,
+   "xe": "Named after Cecil Rhodes.",
+   "xm": "Dinamakan sempena Cecil Rhodes."
+  },
+  {
+   "k": "wh2-079",
+   "t": "MC",
+   "d": "H",
+   "en": "Which city was formerly called Edo?",
+   "ms": "Bandar manakah dahulunya dipanggil Edo?",
+   "o": [
+    [
+     "Osaka",
+     "Osaka"
+    ],
+    [
+     "Nara",
+     "Nara"
+    ],
+    [
+     "Kyoto",
+     "Kyoto"
+    ],
+    [
+     "Tokyo",
+     "Tokyo"
+    ]
+   ],
+   "a": 3,
+   "xe": "Renamed in 1868.",
+   "xm": "Dinamakan semula pada 1868."
+  },
+  {
+   "k": "wh2-080",
+   "t": "MC",
+   "d": "H",
+   "en": "Which city was formerly called Saigon?",
+   "ms": "Bandar manakah dahulunya dipanggil Saigon?",
+   "o": [
+    [
+     "Hanoi",
+     "Hanoi"
+    ],
+    [
+     "Da Nang",
+     "Da Nang"
+    ],
+    [
+     "Ho Chi Minh City",
+     "Bandar Raya Ho Chi Minh"
+    ],
+    [
+     "Hue",
+     "Hue"
+    ]
+   ],
+   "a": 2,
+   "xe": "Renamed in 1976.",
+   "xm": "Dinamakan semula pada 1976."
+  },
+  {
+   "k": "wh2-081",
+   "t": "MC",
+   "d": "H",
+   "en": "Which city was formerly called Bombay?",
+   "ms": "Bandar manakah dahulunya dipanggil Bombay?",
+   "o": [
+    [
+     "Kolkata",
+     "Kolkata"
+    ],
+    [
+     "Mumbai",
+     "Mumbai"
+    ],
+    [
+     "Delhi",
+     "Delhi"
+    ],
+    [
+     "Chennai",
+     "Chennai"
+    ]
+   ],
+   "a": 1,
+   "xe": "Renamed in 1995.",
+   "xm": "Dinamakan semula pada 1995."
+  },
+  {
+   "k": "wh2-082",
+   "t": "MC",
+   "d": "H",
+   "en": "Which city was formerly called New Amsterdam?",
+   "ms": "Bandar manakah dahulunya dipanggil New Amsterdam?",
+   "o": [
+    [
+     "Boston",
+     "Boston"
+    ],
+    [
+     "Cape Town",
+     "Cape Town"
+    ],
+    [
+     "New York",
+     "New York"
+    ],
+    [
+     "Philadelphia",
+     "Philadelphia"
+    ]
+   ],
+   "a": 2,
+   "xe": "Renamed by the English in 1664.",
+   "xm": "Dinamakan semula oleh Inggeris pada 1664."
+  },
+  {
+   "k": "wh2-083",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Russian city was called Leningrad during Soviet times?",
+   "ms": "Bandar Rusia manakah dipanggil Leningrad semasa zaman Soviet?",
+   "o": [
+    [
+     "Kaliningrad",
+     "Kaliningrad"
+    ],
+    [
+     "Moscow",
+     "Moscow"
+    ],
+    [
+     "Volgograd",
+     "Volgograd"
+    ],
+    [
+     "St Petersburg",
+     "St Petersburg"
+    ]
+   ],
+   "a": 3,
+   "xe": "Founded by Peter the Great.",
+   "xm": "Diasaskan oleh Peter Agung."
+  },
+  {
+   "k": "wh2-084",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Russian tsar founded St Petersburg and modernised Russia?",
+   "ms": "Tsar Rusia manakah mengasaskan St Petersburg dan memodenkan Rusia?",
+   "o": [
+    [
+     "Peter the Great",
+     "Peter Agung"
+    ],
+    [
+     "Alexander I",
+     "Alexander I"
+    ],
+    [
+     "Nicholas II",
+     "Nicholas II"
+    ],
+    [
+     "Ivan the Terrible",
+     "Ivan yang Ganas"
+    ]
+   ],
+   "a": 0,
+   "xe": "He founded the city in 1703.",
+   "xm": "Beliau mengasaskan bandar itu pada 1703."
+  },
+  {
+   "k": "wh2-085",
+   "t": "MC",
+   "d": "H",
+   "en": "Which German-born empress ruled Russia from 1762 to 1796?",
+   "ms": "Maharani kelahiran Jerman manakah memerintah Rusia dari 1762 hingga 1796?",
+   "o": [
+    [
+     "Elizabeth of Russia",
+     "Elizabeth dari Rusia"
+    ],
+    [
+     "Catherine the Great",
+     "Catherine Agung"
+    ],
+    [
+     "Anna Ivanovna",
+     "Anna Ivanovna"
+    ],
+    [
+     "Alexandra Feodorovna",
+     "Alexandra Feodorovna"
+    ]
+   ],
+   "a": 1,
+   "xe": "She expanded Russia greatly.",
+   "xm": "Beliau meluaskan Rusia dengan banyak."
+  },
+  {
+   "k": "wh2-086",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Prussian statesman unified Germany in 1871?",
+   "ms": "Negarawan Prusia manakah menyatukan Jerman pada 1871?",
+   "o": [
+    [
+     "Paul von Hindenburg",
+     "Paul von Hindenburg"
+    ],
+    [
+     "Frederick the Great",
+     "Frederick Agung"
+    ],
+    [
+     "Kaiser Wilhelm II",
+     "Kaiser Wilhelm II"
+    ],
+    [
+     "Otto von Bismarck",
+     "Otto von Bismarck"
+    ]
+   ],
+   "a": 3,
+   "xe": "Called the 'Iron Chancellor'.",
+   "xm": "Digelar 'Canselor Besi'."
+  },
+  {
+   "k": "wh2-087",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Italian general led the 'Redshirts' to unify Italy?",
+   "ms": "Jeneral Itali manakah memimpin 'Baju Merah' untuk menyatukan Itali?",
+   "o": [
+    [
+     "Giuseppe Mazzini",
+     "Giuseppe Mazzini"
+    ],
+    [
+     "Victor Emmanuel II",
+     "Victor Emmanuel II"
+    ],
+    [
+     "Giuseppe Garibaldi",
+     "Giuseppe Garibaldi"
+    ],
+    [
+     "Camillo Cavour",
+     "Camillo Cavour"
+    ]
+   ],
+   "a": 2,
+   "xe": "Italy unified in 1861.",
+   "xm": "Itali bersatu pada 1861."
+  },
+  {
+   "k": "wh2-088",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Florentine writer wrote 'The Prince' on political power?",
+   "ms": "Penulis Florence manakah menulis 'The Prince' tentang kuasa politik?",
+   "o": [
+    [
+     "Niccolò Machiavelli",
+     "Niccolò Machiavelli"
+    ],
+    [
+     "Dante Alighieri",
+     "Dante Alighieri"
+    ],
+    [
+     "Boccaccio",
+     "Boccaccio"
+    ],
+    [
+     "Petrarch",
+     "Petrarch"
+    ]
+   ],
+   "a": 0,
+   "xe": "Written in 1513.",
+   "xm": "Ditulis pada 1513."
+  },
+  {
+   "k": "wh2-089",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Florentine banking family were great patrons of the Renaissance?",
+   "ms": "Keluarga perbankan Florence manakah penaung besar Renaissance?",
+   "o": [
+    [
+     "Medici",
+     "Medici"
+    ],
+    [
+     "Borgia",
+     "Borgia"
+    ],
+    [
+     "Sforza",
+     "Sforza"
+    ],
+    [
+     "Este",
+     "Este"
+    ]
+   ],
+   "a": 0,
+   "xe": "They also produced four popes.",
+   "xm": "Mereka juga melahirkan empat paus."
+  },
+  {
+   "k": "wh2-090",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Italian astronomer was tried by the Inquisition in 1633?",
+   "ms": "Ahli astronomi Itali manakah dibicarakan oleh Inkuisisi pada 1633?",
+   "o": [
+    [
+     "Giordano Bruno",
+     "Giordano Bruno"
+    ],
+    [
+     "Nicolaus Copernicus",
+     "Nicolaus Copernicus"
+    ],
+    [
+     "Johannes Kepler",
+     "Johannes Kepler"
+    ],
+    [
+     "Galileo Galilei",
+     "Galileo Galilei"
+    ]
+   ],
+   "a": 3,
+   "xe": "He supported a Sun-centred universe.",
+   "xm": "Beliau menyokong alam semesta berpusatkan Matahari."
+  },
+  {
+   "k": "wh2-091",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Polish astronomer proposed that Earth orbits the Sun?",
+   "ms": "Ahli astronomi Poland manakah mencadangkan Bumi mengorbit Matahari?",
+   "o": [
+    [
+     "Johannes Kepler",
+     "Johannes Kepler"
+    ],
+    [
+     "Tycho Brahe",
+     "Tycho Brahe"
+    ],
+    [
+     "Galileo Galilei",
+     "Galileo Galilei"
+    ],
+    [
+     "Nicolaus Copernicus",
+     "Nicolaus Copernicus"
+    ]
+   ],
+   "a": 3,
+   "xe": "Published in 1543.",
+   "xm": "Diterbitkan pada 1543."
+  },
+  {
+   "k": "wh2-092",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Scottish engineer improved the steam engine in the 1760s–70s?",
+   "ms": "Jurutera Scotland manakah menambah baik enjin wap pada 1760-an–70-an?",
+   "o": [
+    [
+     "James Watt",
+     "James Watt"
+    ],
+    [
+     "George Stephenson",
+     "George Stephenson"
+    ],
+    [
+     "Thomas Newcomen",
+     "Thomas Newcomen"
+    ],
+    [
+     "Isambard Brunel",
+     "Isambard Brunel"
+    ]
+   ],
+   "a": 0,
+   "xe": "The unit of power is named after him.",
+   "xm": "Unit kuasa dinamakan sempena beliau."
+  },
+  {
+   "k": "wh2-093",
+   "t": "MC",
+   "d": "H",
+   "en": "Who built the 'Rocket', an early steam locomotive, in 1829?",
+   "ms": "Siapakah membina 'Rocket', lokomotif wap awal, pada 1829?",
+   "o": [
+    [
+     "Isambard Brunel",
+     "Isambard Brunel"
+    ],
+    [
+     "George and Robert Stephenson",
+     "George dan Robert Stephenson"
+    ],
+    [
+     "James Watt",
+     "James Watt"
+    ],
+    [
+     "Richard Trevithick",
+     "Richard Trevithick"
+    ]
+   ],
+   "a": 1,
+   "xe": "It won the Rainhill Trials.",
+   "xm": "Ia memenangi Ujian Rainhill."
+  },
+  {
+   "k": "wh2-094",
+   "t": "MC",
+   "d": "H",
+   "en": "Which British naval hero died at the Battle of Trafalgar in 1805?",
+   "ms": "Wira laut British manakah terkorban dalam Pertempuran Trafalgar pada 1805?",
+   "o": [
+    [
+     "James Cook",
+     "James Cook"
+    ],
+    [
+     "Francis Drake",
+     "Francis Drake"
+    ],
+    [
+     "Walter Raleigh",
+     "Walter Raleigh"
+    ],
+    [
+     "Horatio Nelson",
+     "Horatio Nelson"
+    ]
+   ],
+   "a": 3,
+   "xe": "His column stands in London.",
+   "xm": "Tiangnya berdiri di London."
+  },
+  {
+   "k": "wh2-095",
+   "t": "MC",
+   "d": "H",
+   "en": "Which English sailor was the first Englishman to circumnavigate the globe?",
+   "ms": "Pelaut Inggeris manakah orang Inggeris pertama mengelilingi dunia?",
+   "o": [
+    [
+     "Walter Raleigh",
+     "Walter Raleigh"
+    ],
+    [
+     "James Cook",
+     "James Cook"
+    ],
+    [
+     "Francis Drake",
+     "Francis Drake"
+    ],
+    [
+     "Henry Hudson",
+     "Henry Hudson"
+    ]
+   ],
+   "a": 2,
+   "xe": "Between 1577 and 1580.",
+   "xm": "Antara 1577 dan 1580."
+  },
+  {
+   "k": "wh2-096",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Viking explorer reached North America around 1000 CE?",
+   "ms": "Penjelajah Viking manakah sampai ke Amerika Utara sekitar 1000 M?",
+   "o": [
+    [
+     "Ragnar Lothbrok",
+     "Ragnar Lothbrok"
+    ],
+    [
+     "Leif Erikson",
+     "Leif Erikson"
+    ],
+    [
+     "Erik the Red",
+     "Erik the Red"
+    ],
+    [
+     "Harald Hardrada",
+     "Harald Hardrada"
+    ]
+   ],
+   "a": 1,
+   "xe": "He called it Vinland.",
+   "xm": "Beliau memanggilnya Vinland."
+  },
+  {
+   "k": "wh2-097",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Norwegian explorer was first to sail the Northwest Passage?",
+   "ms": "Penjelajah Norway manakah pertama melayari Laluan Barat Laut?",
+   "o": [
+    [
+     "Fridtjof Nansen",
+     "Fridtjof Nansen"
+    ],
+    [
+     "Roald Amundsen",
+     "Roald Amundsen"
+    ],
+    [
+     "Leif Erikson",
+     "Leif Erikson"
+    ],
+    [
+     "Thor Heyerdahl",
+     "Thor Heyerdahl"
+    ]
+   ],
+   "a": 1,
+   "xe": "Completed in 1906.",
+   "xm": "Selesai pada 1906."
+  },
+  {
+   "k": "wh2-098",
+   "t": "MC",
+   "d": "H",
+   "en": "Which two climbers first reached the summit of Everest in 1953?",
+   "ms": "Dua pendaki manakah pertama sampai ke puncak Everest pada 1953?",
+   "o": [
+    [
+     "Junko Tabei and Ang Tsering",
+     "Junko Tabei dan Ang Tsering"
+    ],
+    [
+     "George Mallory and Andrew Irvine",
+     "George Mallory dan Andrew Irvine"
+    ],
+    [
+     "Edmund Hillary and Tenzing Norgay",
+     "Edmund Hillary dan Tenzing Norgay"
+    ],
+    [
+     "Reinhold Messner and Peter Habeler",
+     "Reinhold Messner dan Peter Habeler"
+    ]
+   ],
+   "a": 2,
+   "xe": "On 29 May 1953.",
+   "xm": "Pada 29 Mei 1953."
+  },
+  {
+   "k": "wh2-099",
+   "t": "MC",
+   "d": "H",
+   "en": "Which British explorer died returning from the South Pole in 1912?",
+   "ms": "Penjelajah British manakah meninggal dalam perjalanan pulang dari Kutub Selatan pada 1912?",
+   "o": [
+    [
+     "David Livingstone",
+     "David Livingstone"
+    ],
+    [
+     "Ernest Shackleton",
+     "Ernest Shackleton"
+    ],
+    [
+     "Robert Falcon Scott",
+     "Robert Falcon Scott"
+    ],
+    [
+     "Edmund Hillary",
+     "Edmund Hillary"
+    ]
+   ],
+   "a": 2,
+   "xe": "Amundsen had beaten him there.",
+   "xm": "Amundsen telah mendahuluinya."
+  },
+  {
+   "k": "wh2-100",
+   "t": "MC",
+   "d": "H",
+   "en": "Whose ship 'Endurance' was crushed by Antarctic ice in 1915?",
+   "ms": "Kapal 'Endurance' milik siapakah dihimpit ais Antartika pada 1915?",
+   "o": [
+    [
+     "Ernest Shackleton",
+     "Ernest Shackleton"
+    ],
+    [
+     "Roald Amundsen",
+     "Roald Amundsen"
+    ],
+    [
+     "Robert Falcon Scott",
+     "Robert Falcon Scott"
+    ],
+    [
+     "James Cook",
+     "James Cook"
+    ]
+   ],
+   "a": 0,
+   "xe": "The wreck was found in 2022.",
+   "xm": "Bangkainya ditemui pada 2022."
+  },
+  {
+   "k": "wh2-101",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Sumerian city-state is among the oldest cities, home of the epic of Gilgamesh?",
+   "ms": "Negara kota Sumeria manakah antara bandar tertua, tempat epik Gilgamesh?",
+   "o": [
+    [
+     "Babylon",
+     "Babylon"
+    ],
+    [
+     "Nineveh",
+     "Nineveh"
+    ],
+    [
+     "Ur",
+     "Ur"
+    ],
+    [
+     "Uruk",
+     "Uruk"
+    ]
+   ],
+   "a": 3,
+   "xe": "Gilgamesh was its legendary king.",
+   "xm": "Gilgamesh ialah raja lagendanya."
+  },
+  {
+   "k": "wh2-102",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Assyrian city had a great library founded by Ashurbanipal?",
+   "ms": "Bandar Assyria manakah mempunyai perpustakaan besar diasaskan Ashurbanipal?",
+   "o": [
+    [
+     "Nineveh",
+     "Nineveh"
+    ],
+    [
+     "Persepolis",
+     "Persepolis"
+    ],
+    [
+     "Babylon",
+     "Babylon"
+    ],
+    [
+     "Ur",
+     "Ur"
+    ]
+   ],
+   "a": 0,
+   "xe": "Near modern Mosul, Iraq.",
+   "xm": "Berhampiran Mosul moden, Iraq."
+  },
+  {
+   "k": "wh2-103",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Babylonian king built the Ishtar Gate and conquered Jerusalem in 587 BCE?",
+   "ms": "Raja Babylon manakah membina Gerbang Ishtar dan menakluk Baitulmaqdis pada 587 SM?",
+   "o": [
+    [
+     "Cyrus the Great",
+     "Cyrus the Great"
+    ],
+    [
+     "Hammurabi",
+     "Hammurabi"
+    ],
+    [
+     "Nebuchadnezzar II",
+     "Nebuchadnezzar II"
+    ],
+    [
+     "Sargon of Akkad",
+     "Sargon of Akkad"
+    ]
+   ],
+   "a": 2,
+   "xe": "The gate is now in a Berlin museum.",
+   "xm": "Gerbang itu kini di muzium Berlin."
+  },
+  {
+   "k": "wh2-104",
+   "t": "MC",
+   "d": "X",
+   "en": "Which ruler created the world's first empire, Akkad, around 2300 BCE?",
+   "ms": "Pemerintah manakah mencipta empayar pertama dunia, Akkad, sekitar 2300 SM?",
+   "o": [
+    [
+     "Cyrus the Great",
+     "Cyrus the Great"
+    ],
+    [
+     "Hammurabi",
+     "Hammurabi"
+    ],
+    [
+     "Gilgamesh",
+     "Gilgamesh"
+    ],
+    [
+     "Sargon of Akkad",
+     "Sargon of Akkad"
+    ]
+   ],
+   "a": 3,
+   "xe": "He united Sumerian city-states.",
+   "xm": "Beliau menyatukan negara kota Sumeria."
+  },
+  {
+   "k": "wh2-105",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Persian king built the ceremonial capital Persepolis?",
+   "ms": "Raja Parsi manakah membina ibu kota upacara Persepolis?",
+   "o": [
+    [
+     "Xerxes II",
+     "Xerxes II"
+    ],
+    [
+     "Cambyses II",
+     "Cambyses II"
+    ],
+    [
+     "Cyrus the Great",
+     "Cyrus the Great"
+    ],
+    [
+     "Darius I",
+     "Darius I"
+    ]
+   ],
+   "a": 3,
+   "xe": "Alexander burned it in 330 BCE.",
+   "xm": "Alexander membakarnya pada 330 SM."
+  },
+  {
+   "k": "wh2-106",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Persian king's cylinder is sometimes called an early human rights charter?",
+   "ms": "Silinder raja Parsi manakah kadang-kadang digelar piagam hak asasi awal?",
+   "o": [
+    [
+     "Xerxes I",
+     "Xerxes I"
+    ],
+    [
+     "Cyrus the Great",
+     "Cyrus the Great"
+    ],
+    [
+     "Artaxerxes",
+     "Artaxerxes"
+    ],
+    [
+     "Darius I",
+     "Darius I"
+    ]
+   ],
+   "a": 1,
+   "xe": "Now in the British Museum.",
+   "xm": "Kini di Muzium British."
+  },
+  {
+   "k": "wh2-107",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Hittite capital lies in modern Turkey?",
+   "ms": "Ibu kota Hittite manakah terletak di Turki moden?",
+   "o": [
+    [
+     "Nineveh",
+     "Nineveh"
+    ],
+    [
+     "Hattusa",
+     "Hattusa"
+    ],
+    [
+     "Troy",
+     "Troy"
+    ],
+    [
+     "Ephesus",
+     "Ephesus"
+    ]
+   ],
+   "a": 1,
+   "xe": "The Hittites were early ironworkers.",
+   "xm": "Orang Hittite antara pekerja besi terawal."
+  },
+  {
+   "k": "wh2-108",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1274 BCE battle between Egypt and the Hittites led to an early peace treaty?",
+   "ms": "Pertempuran 1274 SM manakah antara Mesir dan Hittite membawa kepada perjanjian damai awal?",
+   "o": [
+    [
+     "Battle of Gaugamela",
+     "Pertempuran Gaugamela"
+    ],
+    [
+     "Battle of Megiddo",
+     "Pertempuran Megiddo"
+    ],
+    [
+     "Battle of Issus",
+     "Pertempuran Issus"
+    ],
+    [
+     "Battle of Kadesh",
+     "Pertempuran Kadesh"
+    ]
+   ],
+   "a": 3,
+   "xe": "The chariot battle was fought in Syria.",
+   "xm": "Pertempuran kereta kuda berlaku di Syria."
+  },
+  {
+   "k": "wh2-109",
+   "t": "MC",
+   "d": "X",
+   "en": "Which pharaoh tried to make Egypt worship only the sun disc Aten?",
+   "ms": "Firaun manakah cuba membuat Mesir menyembah hanya cakera matahari Aten?",
+   "o": [
+    [
+     "Thutmose III",
+     "Thutmose III"
+    ],
+    [
+     "Akhenaten",
+     "Akhenaten"
+    ],
+    [
+     "Ramesses II",
+     "Ramesses II"
+    ],
+    [
+     "Khufu",
+     "Khufu"
+    ]
+   ],
+   "a": 1,
+   "xe": "He was probably Tutankhamun's father.",
+   "xm": "Beliau mungkin bapa Tutankhamun."
+  },
+  {
+   "k": "wh2-110",
+   "t": "MC",
+   "d": "X",
+   "en": "Which step pyramid, designed by Imhotep, is Egypt's oldest?",
+   "ms": "Piramid bertangga manakah, direka oleh Imhotep, tertua di Mesir?",
+   "o": [
+    [
+     "Pyramid of Djoser",
+     "Piramid Djoser"
+    ],
+    [
+     "Red Pyramid",
+     "Piramid Merah"
+    ],
+    [
+     "Bent Pyramid",
+     "Piramid Bengkok"
+    ],
+    [
+     "Pyramid of Khafre",
+     "Piramid Khafre"
+    ]
+   ],
+   "a": 0,
+   "xe": "At Saqqara.",
+   "xm": "Di Saqqara."
+  },
+  {
+   "k": "wh2-111",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Bronze Age civilisation built the palace of Knossos on Crete?",
+   "ms": "Tamadun Zaman Gangsa manakah membina istana Knossos di Crete?",
+   "o": [
+    [
+     "Minoan",
+     "Minoa"
+    ],
+    [
+     "Hittite",
+     "Hittite"
+    ],
+    [
+     "Mycenaean",
+     "Mycenae"
+    ],
+    [
+     "Phoenician",
+     "Phoenicia"
+    ]
+   ],
+   "a": 0,
+   "xe": "Linked to the myth of the Minotaur.",
+   "xm": "Dikaitkan dengan mitos Minotaur."
+  },
+  {
+   "k": "wh2-112",
+   "t": "MC",
+   "d": "X",
+   "en": "Which German archaeologist excavated the site believed to be Troy?",
+   "ms": "Ahli arkeologi Jerman manakah menggali tapak dipercayai Troy?",
+   "o": [
+    [
+     "Heinrich Schliemann",
+     "Heinrich Schliemann"
+    ],
+    [
+     "Howard Carter",
+     "Howard Carter"
+    ],
+    [
+     "Flinders Petrie",
+     "Flinders Petrie"
+    ],
+    [
+     "Arthur Evans",
+     "Arthur Evans"
+    ]
+   ],
+   "a": 0,
+   "xe": "In the 1870s, at Hisarlik.",
+   "xm": "Pada 1870-an, di Hisarlik."
+  },
+  {
+   "k": "wh2-113",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Athenian statesman introduced reforms in 508 BCE often seen as the birth of democracy?",
+   "ms": "Negarawan Athens manakah memperkenalkan pembaharuan pada 508 SM, dianggap kelahiran demokrasi?",
+   "o": [
+    [
+     "Solon",
+     "Solon"
+    ],
+    [
+     "Cleisthenes",
+     "Cleisthenes"
+    ],
+    [
+     "Pericles",
+     "Pericles"
+    ],
+    [
+     "Draco",
+     "Draco"
+    ]
+   ],
+   "a": 1,
+   "xe": "He reorganised citizens into ten tribes.",
+   "xm": "Beliau menyusun semula rakyat kepada sepuluh puak."
+  },
+  {
+   "k": "wh2-114",
+   "t": "MC",
+   "d": "X",
+   "en": "Whose harsh law code gave us the word 'draconian'?",
+   "ms": "Kod undang-undang keras siapakah memberi kita perkataan 'draconian'?",
+   "o": [
+    [
+     "Lycurgus",
+     "Lycurgus"
+    ],
+    [
+     "Hammurabi",
+     "Hammurabi"
+    ],
+    [
+     "Solon",
+     "Solon"
+    ],
+    [
+     "Draco",
+     "Draco"
+    ]
+   ],
+   "a": 3,
+   "xe": "Many crimes carried the death penalty.",
+   "xm": "Banyak jenayah dikenakan hukuman mati."
+  },
+  {
+   "k": "wh2-115",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Athenian historian wrote the 'History of the Peloponnesian War'?",
+   "ms": "Ahli sejarah Athens manakah menulis 'Sejarah Perang Peloponnesia'?",
+   "o": [
+    [
+     "Plutarch",
+     "Plutarch"
+    ],
+    [
+     "Thucydides",
+     "Thucydides"
+    ],
+    [
+     "Herodotus",
+     "Herodotus"
+    ],
+    [
+     "Xenophon",
+     "Xenophon"
+    ]
+   ],
+   "a": 1,
+   "xe": "He was also a general in the war.",
+   "xm": "Beliau juga jeneral dalam perang itu."
+  },
+  {
+   "k": "wh2-116",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 480 BCE naval battle saw the Greeks defeat Xerxes' fleet?",
+   "ms": "Pertempuran laut 480 SM manakah menyaksikan Greek mengalahkan armada Xerxes?",
+   "o": [
+    [
+     "Battle of Salamis",
+     "Pertempuran Salamis"
+    ],
+    [
+     "Battle of Actium",
+     "Pertempuran Actium"
+    ],
+    [
+     "Battle of Marathon",
+     "Pertempuran Marathon"
+    ],
+    [
+     "Battle of Lepanto",
+     "Pertempuran Lepanto"
+    ]
+   ],
+   "a": 0,
+   "xe": "Led by Themistocles.",
+   "xm": "Dipimpin oleh Themistocles."
+  },
+  {
+   "k": "wh2-117",
+   "t": "MC",
+   "d": "X",
+   "en": "At which 331 BCE battle did Alexander decisively defeat Darius III?",
+   "ms": "Dalam pertempuran 331 SM manakah Alexander mengalahkan Darius III secara muktamad?",
+   "o": [
+    [
+     "Battle of Issus",
+     "Pertempuran Issus"
+    ],
+    [
+     "Battle of the Granicus",
+     "Pertempuran Granicus"
+    ],
+    [
+     "Battle of Gaugamela",
+     "Pertempuran Gaugamela"
+    ],
+    [
+     "Battle of Hydaspes",
+     "Pertempuran Hydaspes"
+    ]
+   ],
+   "a": 2,
+   "xe": "In modern northern Iraq.",
+   "xm": "Di utara Iraq moden."
+  },
+  {
+   "k": "wh2-118",
+   "t": "MC",
+   "d": "X",
+   "en": "Which city did Alexander the Great die in, in 323 BCE?",
+   "ms": "Di bandar manakah Alexander Agung meninggal pada 323 SM?",
+   "o": [
+    [
+     "Alexandria",
+     "Alexandria"
+    ],
+    [
+     "Babylon",
+     "Babylon"
+    ],
+    [
+     "Persepolis",
+     "Persepolis"
+    ],
+    [
+     "Pella",
+     "Pella"
+    ]
+   ],
+   "a": 1,
+   "xe": "He was 32 years old.",
+   "xm": "Beliau berusia 32 tahun."
+  },
+  {
+   "k": "wh2-119",
+   "t": "MC",
+   "d": "X",
+   "en": "Which general founded the dynasty that ruled Egypt after Alexander?",
+   "ms": "Jeneral manakah mengasaskan dinasti yang memerintah Mesir selepas Alexander?",
+   "o": [
+    [
+     "Antigonus",
+     "Antigonus"
+    ],
+    [
+     "Ptolemy I",
+     "Ptolemy I"
+    ],
+    [
+     "Cassander",
+     "Cassander"
+    ],
+    [
+     "Seleucus I",
+     "Seleucus I"
+    ]
+   ],
+   "a": 1,
+   "xe": "Cleopatra was the last of this line.",
+   "xm": "Cleopatra yang terakhir daripada salasilah ini."
+  },
+  {
+   "k": "wh2-120",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 31 BCE naval battle saw Octavian defeat Antony and Cleopatra?",
+   "ms": "Pertempuran laut 31 SM manakah menyaksikan Octavian mengalahkan Antony dan Cleopatra?",
+   "o": [
+    [
+     "Battle of Philippi",
+     "Pertempuran Philippi"
+    ],
+    [
+     "Battle of Actium",
+     "Pertempuran Actium"
+    ],
+    [
+     "Battle of Salamis",
+     "Pertempuran Salamis"
+    ],
+    [
+     "Battle of Pharsalus",
+     "Pertempuran Pharsalus"
+    ]
+   ],
+   "a": 1,
+   "xe": "Off western Greece.",
+   "xm": "Di luar barat Greece."
+  },
+  {
+   "k": "wh2-121",
+   "t": "MC",
+   "d": "X",
+   "en": "In which modern country did Hannibal win the Battle of Cannae in 216 BCE?",
+   "ms": "Di negara moden manakah Hannibal memenangi Pertempuran Cannae pada 216 SM?",
+   "o": [
+    [
+     "Tunisia",
+     "Tunisia"
+    ],
+    [
+     "Spain",
+     "Sepanyol"
+    ],
+    [
+     "Italy",
+     "Itali"
+    ],
+    [
+     "France",
+     "Perancis"
+    ]
+   ],
+   "a": 2,
+   "xe": "A famous encirclement victory.",
+   "xm": "Kemenangan kepungan terkenal."
+  },
+  {
+   "k": "wh2-122",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Roman general finally defeated Hannibal at Zama in 202 BCE?",
+   "ms": "Jeneral Rom manakah akhirnya mengalahkan Hannibal di Zama pada 202 SM?",
+   "o": [
+    [
+     "Scipio Africanus",
+     "Scipio Africanus"
+    ],
+    [
+     "Marius",
+     "Marius"
+    ],
+    [
+     "Fabius Maximus",
+     "Fabius Maximus"
+    ],
+    [
+     "Sulla",
+     "Sulla"
+    ]
+   ],
+   "a": 0,
+   "xe": "He earned the name 'Africanus'.",
+   "xm": "Beliau mendapat nama 'Africanus'."
+  },
+  {
+   "k": "wh2-123",
+   "t": "MC",
+   "d": "X",
+   "en": "Which slave and gladiator led a major revolt against Rome in 73–71 BCE?",
+   "ms": "Hamba dan gladiator manakah memimpin pemberontakan besar terhadap Rom pada 73–71 SM?",
+   "o": [
+    [
+     "Vercingetorix",
+     "Vercingetorix"
+    ],
+    [
+     "Arminius",
+     "Arminius"
+    ],
+    [
+     "Boudica",
+     "Boudica"
+    ],
+    [
+     "Spartacus",
+     "Spartacus"
+    ]
+   ],
+   "a": 3,
+   "xe": "He was from Thrace.",
+   "xm": "Beliau dari Thrace."
+  },
+  {
+   "k": "wh2-124",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Gallic chieftain surrendered to Caesar at Alesia in 52 BCE?",
+   "ms": "Ketua Gaul manakah menyerah kepada Caesar di Alesia pada 52 SM?",
+   "o": [
+    [
+     "Arminius",
+     "Arminius"
+    ],
+    [
+     "Boudica",
+     "Boudica"
+    ],
+    [
+     "Brennus",
+     "Brennus"
+    ],
+    [
+     "Vercingetorix",
+     "Vercingetorix"
+    ]
+   ],
+   "a": 3,
+   "xe": "He united Gallic tribes against Rome.",
+   "xm": "Beliau menyatukan puak Gaul menentang Rom."
+  },
+  {
+   "k": "wh2-125",
+   "t": "MC",
+   "d": "X",
+   "en": "Which British queen led a revolt against Rome in about 60 CE?",
+   "ms": "Ratu British manakah memimpin pemberontakan terhadap Rom sekitar 60 M?",
+   "o": [
+    [
+     "Æthelflæd",
+     "Æthelflæd"
+    ],
+    [
+     "Boudica",
+     "Boudica"
+    ],
+    [
+     "Matilda",
+     "Matilda"
+    ],
+    [
+     "Cartimandua",
+     "Cartimandua"
+    ]
+   ],
+   "a": 1,
+   "xe": "Queen of the Iceni.",
+   "xm": "Ratu kaum Iceni."
+  },
+  {
+   "k": "wh2-126",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Germanic leader destroyed three Roman legions in the Teutoburg Forest in 9 CE?",
+   "ms": "Pemimpin Jermanik manakah memusnahkan tiga legion Rom di Hutan Teutoburg pada 9 M?",
+   "o": [
+    [
+     "Attila",
+     "Attila"
+    ],
+    [
+     "Arminius",
+     "Arminius"
+    ],
+    [
+     "Odoacer",
+     "Odoacer"
+    ],
+    [
+     "Alaric",
+     "Alaric"
+    ]
+   ],
+   "a": 1,
+   "xe": "It stopped Rome expanding beyond the Rhine.",
+   "xm": "Ia menghentikan perluasan Rom melepasi Rhine."
+  },
+  {
+   "k": "wh2-127",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Visigoth king sacked Rome in 410 CE?",
+   "ms": "Raja Visigoth manakah menjarah Rom pada 410 M?",
+   "o": [
+    [
+     "Attila",
+     "Attila"
+    ],
+    [
+     "Odoacer",
+     "Odoacer"
+    ],
+    [
+     "Alaric I",
+     "Alaric I"
+    ],
+    [
+     "Genseric",
+     "Genseric"
+    ]
+   ],
+   "a": 2,
+   "xe": "The first sack of Rome in 800 years.",
+   "xm": "Penjarahan pertama Rom dalam 800 tahun."
+  },
+  {
+   "k": "wh2-128",
+   "t": "MC",
+   "d": "X",
+   "en": "Which leader of the Huns was called the 'Scourge of God'?",
+   "ms": "Pemimpin Hun manakah digelar 'Cemeti Tuhan'?",
+   "o": [
+    [
+     "Genghis Khan",
+     "Genghis Khan"
+    ],
+    [
+     "Alaric",
+     "Alaric"
+    ],
+    [
+     "Attila",
+     "Attila"
+    ],
+    [
+     "Odoacer",
+     "Odoacer"
+    ]
+   ],
+   "a": 2,
+   "xe": "He died in 453 CE.",
+   "xm": "Beliau meninggal pada 453 M."
+  },
+  {
+   "k": "wh2-129",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Germanic chieftain deposed the last Western Roman emperor in 476?",
+   "ms": "Ketua Jermanik manakah menggulingkan maharaja Rom Barat terakhir pada 476?",
+   "o": [
+    [
+     "Attila",
+     "Attila"
+    ],
+    [
+     "Odoacer",
+     "Odoacer"
+    ],
+    [
+     "Theodoric",
+     "Theodoric"
+    ],
+    [
+     "Alaric",
+     "Alaric"
+    ]
+   ],
+   "a": 1,
+   "xe": "He deposed Romulus Augustulus.",
+   "xm": "Beliau menggulingkan Romulus Augustulus."
+  },
+  {
+   "k": "wh2-130",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Byzantine emperor built the Hagia Sophia in its current form?",
+   "ms": "Maharaja Byzantine manakah membina Hagia Sophia dalam bentuk sekarang?",
+   "o": [
+    [
+     "Constantine I",
+     "Constantine I"
+    ],
+    [
+     "Basil II",
+     "Basil II"
+    ],
+    [
+     "Justinian I",
+     "Justinian I"
+    ],
+    [
+     "Theodosius II",
+     "Theodosius II"
+    ]
+   ],
+   "a": 2,
+   "xe": "Completed in 537 CE.",
+   "xm": "Siap pada 537 M."
+  },
+  {
+   "k": "wh2-131",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Abbasid caliph is linked to the 'Thousand and One Nights' and the height of Baghdad's glory?",
+   "ms": "Khalifah Abbasiyah manakah dikaitkan dengan 'Seribu Satu Malam' dan kemuncak kegemilangan Baghdad?",
+   "o": [
+    [
+     "Harun al-Rashid",
+     "Harun al-Rashid"
+    ],
+    [
+     "Al-Mansur",
+     "Al-Mansur"
+    ],
+    [
+     "Saladin",
+     "Saladin"
+    ],
+    [
+     "Al-Ma'mun",
+     "Al-Ma'mun"
+    ]
+   ],
+   "a": 0,
+   "xe": "He ruled from 786 to 809.",
+   "xm": "Beliau memerintah dari 786 hingga 809."
+  },
+  {
+   "k": "wh2-132",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Umayyad-ruled city in Spain had one of Europe's largest libraries in the 10th century?",
+   "ms": "Bandar Sepanyol pemerintahan Umaiyah manakah mempunyai antara perpustakaan terbesar Eropah pada abad ke-10?",
+   "o": [
+    [
+     "Seville",
+     "Seville"
+    ],
+    [
+     "Toledo",
+     "Toledo"
+    ],
+    [
+     "Granada",
+     "Granada"
+    ],
+    [
+     "Córdoba",
+     "Córdoba"
+    ]
+   ],
+   "a": 3,
+   "xe": "Its Great Mosque still stands.",
+   "xm": "Masjid Besarnya masih berdiri."
+  },
+  {
+   "k": "wh2-133",
+   "t": "MC",
+   "d": "X",
+   "en": "Which palace was the last Muslim stronghold in Spain, falling in 1492?",
+   "ms": "Istana manakah kubu terakhir Islam di Sepanyol, jatuh pada 1492?",
+   "o": [
+    [
+     "Mezquita of Córdoba",
+     "Mezquita Córdoba"
+    ],
+    [
+     "Alhambra (Granada)",
+     "Alhambra (Granada)"
+    ],
+    [
+     "Alcázar of Seville",
+     "Alcázar Seville"
+    ],
+    [
+     "Aljafería",
+     "Aljafería"
+    ]
+   ],
+   "a": 1,
+   "xe": "Surrendered to Ferdinand and Isabella.",
+   "xm": "Diserahkan kepada Ferdinand dan Isabella."
+  },
+  {
+   "k": "wh2-134",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 732 battle stopped the Umayyad advance into France?",
+   "ms": "Pertempuran 732 manakah menghentikan kemaraan Umaiyah ke Perancis?",
+   "o": [
+    [
+     "Battle of Manzikert",
+     "Pertempuran Manzikert"
+    ],
+    [
+     "Battle of Hastings",
+     "Pertempuran Hastings"
+    ],
+    [
+     "Battle of Hattin",
+     "Pertempuran Hattin"
+    ],
+    [
+     "Battle of Tours",
+     "Pertempuran Tours"
+    ]
+   ],
+   "a": 3,
+   "xe": "Charles Martel led the Franks.",
+   "xm": "Charles Martel memimpin kaum Frank."
+  },
+  {
+   "k": "wh2-135",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1071 battle saw the Seljuks defeat the Byzantines?",
+   "ms": "Pertempuran 1071 manakah menyaksikan Seljuk mengalahkan Byzantine?",
+   "o": [
+    [
+     "Battle of Kosovo",
+     "Pertempuran Kosovo"
+    ],
+    [
+     "Battle of Tours",
+     "Pertempuran Tours"
+    ],
+    [
+     "Battle of Manzikert",
+     "Pertempuran Manzikert"
+    ],
+    [
+     "Battle of Hattin",
+     "Pertempuran Hattin"
+    ]
+   ],
+   "a": 2,
+   "xe": "It opened Anatolia to Turkish settlement.",
+   "xm": "Ia membuka Anatolia kepada penempatan Turki."
+  },
+  {
+   "k": "wh2-136",
+   "t": "MC",
+   "d": "X",
+   "en": "Which battle in 1187 led to Saladin's capture of Jerusalem?",
+   "ms": "Pertempuran 1187 manakah membawa kepada penaklukan Baitulmaqdis oleh Salahuddin?",
+   "o": [
+    [
+     "Battle of Ain Jalut",
+     "Pertempuran Ain Jalut"
+    ],
+    [
+     "Battle of Manzikert",
+     "Pertempuran Manzikert"
+    ],
+    [
+     "Battle of Acre",
+     "Pertempuran Acre"
+    ],
+    [
+     "Battle of Hattin",
+     "Pertempuran Hattin"
+    ]
+   ],
+   "a": 3,
+   "xe": "The Crusader army was crushed.",
+   "xm": "Tentera Salib dihancurkan."
+  },
+  {
+   "k": "wh2-137",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1260 battle saw the Mamluks stop the Mongol advance?",
+   "ms": "Pertempuran 1260 manakah menyaksikan Mamluk menghentikan kemaraan Mongol?",
+   "o": [
+    [
+     "Battle of Talas",
+     "Pertempuran Talas"
+    ],
+    [
+     "Battle of Hattin",
+     "Pertempuran Hattin"
+    ],
+    [
+     "Battle of Kalka",
+     "Pertempuran Kalka"
+    ],
+    [
+     "Battle of Ain Jalut",
+     "Pertempuran Ain Jalut"
+    ]
+   ],
+   "a": 3,
+   "xe": "In Palestine.",
+   "xm": "Di Palestin."
+  },
+  {
+   "k": "wh2-138",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Mongol leader sacked Baghdad in 1258?",
+   "ms": "Pemimpin Mongol manakah menjarah Baghdad pada 1258?",
+   "o": [
+    [
+     "Batu Khan",
+     "Batu Khan"
+    ],
+    [
+     "Hulagu Khan",
+     "Hulagu Khan"
+    ],
+    [
+     "Kublai Khan",
+     "Kublai Khan"
+    ],
+    [
+     "Ögedei Khan",
+     "Ögedei Khan"
+    ]
+   ],
+   "a": 1,
+   "xe": "It ended the Abbasid Caliphate there.",
+   "xm": "Ia menamatkan Khilafah Abbasiyah di sana."
+  },
+  {
+   "k": "wh2-139",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Turco-Mongol conqueror built his capital at Samarkand?",
+   "ms": "Penakluk Turki-Mongol manakah membina ibu kotanya di Samarkand?",
+   "o": [
+    [
+     "Kublai Khan",
+     "Kublai Khan"
+    ],
+    [
+     "Babur",
+     "Babur"
+    ],
+    [
+     "Timur (Tamerlane)",
+     "Timur (Tamerlane)"
+    ],
+    [
+     "Genghis Khan",
+     "Genghis Khan"
+    ]
+   ],
+   "a": 2,
+   "xe": "He died in 1405.",
+   "xm": "Beliau meninggal pada 1405."
+  },
+  {
+   "k": "wh2-140",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 751 battle helped papermaking spread from China to the Islamic world?",
+   "ms": "Pertempuran 751 manakah membantu pembuatan kertas tersebar dari China ke dunia Islam?",
+   "o": [
+    [
+     "Battle of Manzikert",
+     "Pertempuran Manzikert"
+    ],
+    [
+     "Battle of Red Cliffs",
+     "Pertempuran Tebing Merah"
+    ],
+    [
+     "Battle of Ain Jalut",
+     "Pertempuran Ain Jalut"
+    ],
+    [
+     "Battle of Talas",
+     "Pertempuran Talas"
+    ]
+   ],
+   "a": 3,
+   "xe": "Abbasids defeated Tang China.",
+   "xm": "Abbasiyah mengalahkan Tang China."
+  },
+  {
+   "k": "wh2-141",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 208 CE battle on the Yangtze is famous from 'Romance of the Three Kingdoms'?",
+   "ms": "Pertempuran 208 M manakah di Yangtze terkenal daripada 'Kisah Tiga Kerajaan'?",
+   "o": [
+    [
+     "Battle of Changping",
+     "Pertempuran Changping"
+    ],
+    [
+     "Battle of Feishui",
+     "Pertempuran Feishui"
+    ],
+    [
+     "Battle of Red Cliffs",
+     "Pertempuran Tebing Merah"
+    ],
+    [
+     "Battle of Talas",
+     "Pertempuran Talas"
+    ]
+   ],
+   "a": 2,
+   "xe": "Cao Cao was defeated.",
+   "xm": "Cao Cao dikalahkan."
+  },
+  {
+   "k": "wh2-142",
+   "t": "MC",
+   "d": "X",
+   "en": "Which woman was the only empress regnant in Chinese history?",
+   "ms": "Wanita manakah satu-satunya maharani pemerintah dalam sejarah China?",
+   "o": [
+    [
+     "Lü Zhi",
+     "Lü Zhi"
+    ],
+    [
+     "Wu Zetian",
+     "Wu Zetian"
+    ],
+    [
+     "Yang Guifei",
+     "Yang Guifei"
+    ],
+    [
+     "Cixi",
+     "Cixi"
+    ]
+   ],
+   "a": 1,
+   "xe": "She ruled in the Tang era.",
+   "xm": "Beliau memerintah pada era Tang."
+  },
+  {
+   "k": "wh2-143",
+   "t": "MC",
+   "d": "X",
+   "en": "Which empress dowager effectively ruled late Qing China?",
+   "ms": "Maharani balu manakah secara efektif memerintah China Qing akhir?",
+   "o": [
+    [
+     "Cixi",
+     "Cixi"
+    ],
+    [
+     "Wu Zetian",
+     "Wu Zetian"
+    ],
+    [
+     "Longyu",
+     "Longyu"
+    ],
+    [
+     "Xiaozhuang",
+     "Xiaozhuang"
+    ]
+   ],
+   "a": 0,
+   "xe": "She died in 1908.",
+   "xm": "Beliau meninggal pada 1908."
+  },
+  {
+   "k": "wh2-144",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1850–64 rebellion in China was one of the deadliest civil wars ever?",
+   "ms": "Pemberontakan 1850–64 manakah di China antara perang saudara paling maut?",
+   "o": [
+    [
+     "Boxer Rebellion",
+     "Pemberontakan Boxer"
+    ],
+    [
+     "Opium War",
+     "Perang Candu"
+    ],
+    [
+     "Taiping Rebellion",
+     "Pemberontakan Taiping"
+    ],
+    [
+     "Xinhai Revolution",
+     "Revolusi Xinhai"
+    ]
+   ],
+   "a": 2,
+   "xe": "Its leader claimed to be Jesus' brother.",
+   "xm": "Pemimpinnya mendakwa saudara Jesus."
+  },
+  {
+   "k": "wh2-145",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1899–1901 uprising in China targeted foreigners?",
+   "ms": "Pemberontakan 1899–1901 manakah di China menyasarkan orang asing?",
+   "o": [
+    [
+     "Boxer Rebellion",
+     "Pemberontakan Boxer"
+    ],
+    [
+     "Taiping Rebellion",
+     "Pemberontakan Taiping"
+    ],
+    [
+     "Xinhai Revolution",
+     "Revolusi Xinhai"
+    ],
+    [
+     "May Fourth Movement",
+     "Gerakan Empat Mei"
+    ]
+   ],
+   "a": 0,
+   "xe": "Crushed by an eight-nation alliance.",
+   "xm": "Ditumpaskan oleh pakatan lapan negara."
+  },
+  {
+   "k": "wh2-146",
+   "t": "MC",
+   "d": "X",
+   "en": "Who led China's 1911 revolution and is called the 'Father of the Nation'?",
+   "ms": "Siapakah memimpin revolusi 1911 China dan digelar 'Bapa Negara'?",
+   "o": [
+    [
+     "Mao Zedong",
+     "Mao Zedong"
+    ],
+    [
+     "Sun Yat-sen",
+     "Sun Yat-sen"
+    ],
+    [
+     "Yuan Shikai",
+     "Yuan Shikai"
+    ],
+    [
+     "Chiang Kai-shek",
+     "Chiang Kai-shek"
+    ]
+   ],
+   "a": 1,
+   "xe": "He also spent time in Penang.",
+   "xm": "Beliau juga pernah tinggal di Pulau Pinang."
+  },
+  {
+   "k": "wh2-147",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1934–35 retreat did the Chinese Red Army make?",
+   "ms": "Pengunduran 1934–35 manakah dilakukan Tentera Merah China?",
+   "o": [
+    [
+     "Northern Expedition",
+     "Ekspedisi Utara"
+    ],
+    [
+     "Long March",
+     "Perarakan Panjang"
+    ],
+    [
+     "Great Leap Forward",
+     "Lompatan Jauh ke Hadapan"
+    ],
+    [
+     "Hundred Flowers",
+     "Seratus Bunga"
+    ]
+   ],
+   "a": 1,
+   "xe": "About 10,000 km.",
+   "xm": "Kira-kira 10,000 km."
+  },
+  {
+   "k": "wh2-148",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Nationalist leader retreated to Taiwan in 1949?",
+   "ms": "Pemimpin Nasionalis manakah berundur ke Taiwan pada 1949?",
+   "o": [
+    [
+     "Sun Yat-sen",
+     "Sun Yat-sen"
+    ],
+    [
+     "Yuan Shikai",
+     "Yuan Shikai"
+    ],
+    [
+     "Lee Teng-hui",
+     "Lee Teng-hui"
+    ],
+    [
+     "Chiang Kai-shek",
+     "Chiang Kai-shek"
+    ]
+   ],
+   "a": 3,
+   "xe": "He led the Kuomintang.",
+   "xm": "Beliau memimpin Kuomintang."
+  },
+  {
+   "k": "wh2-149",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Chinese leader launched economic reforms from 1978?",
+   "ms": "Pemimpin China manakah melancarkan pembaharuan ekonomi dari 1978?",
+   "o": [
+    [
+     "Jiang Zemin",
+     "Jiang Zemin"
+    ],
+    [
+     "Mao Zedong",
+     "Mao Zedong"
+    ],
+    [
+     "Deng Xiaoping",
+     "Deng Xiaoping"
+    ],
+    [
+     "Zhou Enlai",
+     "Zhou Enlai"
+    ]
+   ],
+   "a": 2,
+   "xe": "'It doesn't matter if a cat is black or white…'",
+   "xm": "'Tidak kira kucing hitam atau putih…'"
+  },
+  {
+   "k": "wh2-150",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Japanese warlord began unifying Japan before being betrayed in 1582?",
+   "ms": "Panglima perang Jepun manakah memulakan penyatuan Jepun sebelum dikhianati pada 1582?",
+   "o": [
+    [
+     "Takeda Shingen",
+     "Takeda Shingen"
+    ],
+    [
+     "Tokugawa Ieyasu",
+     "Tokugawa Ieyasu"
+    ],
+    [
+     "Oda Nobunaga",
+     "Oda Nobunaga"
+    ],
+    [
+     "Toyotomi Hideyoshi",
+     "Toyotomi Hideyoshi"
+    ]
+   ],
+   "a": 2,
+   "xe": "Killed at Honnō-ji temple.",
+   "xm": "Terbunuh di kuil Honnō-ji."
+  },
+  {
+   "k": "wh2-151",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1600 battle decided who would rule Japan?",
+   "ms": "Pertempuran 1600 manakah menentukan siapa memerintah Jepun?",
+   "o": [
+    [
+     "Siege of Osaka",
+     "Pengepungan Osaka"
+    ],
+    [
+     "Battle of Dan-no-ura",
+     "Pertempuran Dan-no-ura"
+    ],
+    [
+     "Battle of Sekigahara",
+     "Pertempuran Sekigahara"
+    ],
+    [
+     "Battle of Nagashino",
+     "Pertempuran Nagashino"
+    ]
+   ],
+   "a": 2,
+   "xe": "Tokugawa Ieyasu won.",
+   "xm": "Tokugawa Ieyasu menang."
+  },
+  {
+   "k": "wh2-152",
+   "t": "MC",
+   "d": "X",
+   "en": "Which typhoons supposedly saved Japan from Mongol invasions in 1274 and 1281?",
+   "ms": "Taufan manakah dikatakan menyelamatkan Jepun daripada serangan Mongol pada 1274 dan 1281?",
+   "o": [
+    [
+     "Bushido",
+     "Bushido"
+    ],
+    [
+     "Tsunami",
+     "Tsunami"
+    ],
+    [
+     "Kamikaze ('divine wind')",
+     "Kamikaze ('angin dewa')"
+    ],
+    [
+     "Sakoku",
+     "Sakoku"
+    ]
+   ],
+   "a": 2,
+   "xe": "The word was later used for WWII suicide pilots.",
+   "xm": "Perkataan itu kemudian digunakan untuk juruterbang berani mati WWII."
+  },
+  {
+   "k": "wh2-153",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Mughal emperor was imprisoned by his son Aurangzeb?",
+   "ms": "Maharaja Mughal manakah dipenjarakan oleh anaknya Aurangzeb?",
+   "o": [
+    [
+     "Shah Jahan",
+     "Shah Jahan"
+    ],
+    [
+     "Akbar",
+     "Akbar"
+    ],
+    [
+     "Jahangir",
+     "Jahangir"
+    ],
+    [
+     "Humayun",
+     "Humayun"
+    ]
+   ],
+   "a": 0,
+   "xe": "He could see the Taj Mahal from his prison.",
+   "xm": "Beliau boleh melihat Taj Mahal dari penjaranya."
+  },
+  {
+   "k": "wh2-154",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1757 battle began British control of Bengal?",
+   "ms": "Pertempuran 1757 manakah memulakan penguasaan British ke atas Bengal?",
+   "o": [
+    [
+     "Battle of Plassey",
+     "Pertempuran Plassey"
+    ],
+    [
+     "Battle of Panipat",
+     "Pertempuran Panipat"
+    ],
+    [
+     "Battle of Seringapatam",
+     "Pertempuran Seringapatam"
+    ],
+    [
+     "Battle of Buxar",
+     "Pertempuran Buxar"
+    ]
+   ],
+   "a": 0,
+   "xe": "Led by Robert Clive.",
+   "xm": "Dipimpin oleh Robert Clive."
+  },
+  {
+   "k": "wh2-155",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1857 uprising against the British East India Company began in Meerut?",
+   "ms": "Pemberontakan 1857 manakah terhadap Syarikat Hindia Timur British bermula di Meerut?",
+   "o": [
+    [
+     "Quit India Movement",
+     "Gerakan Quit India"
+    ],
+    [
+     "Salt March",
+     "Perarakan Garam"
+    ],
+    [
+     "Jallianwala Bagh",
+     "Jallianwala Bagh"
+    ],
+    [
+     "Indian Rebellion of 1857",
+     "Pemberontakan India 1857"
+    ]
+   ],
+   "a": 3,
+   "xe": "After it, the Crown took direct control.",
+   "xm": "Selepas itu, Kerajaan British mengambil alih secara langsung."
+  },
+  {
+   "k": "wh2-156",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1930 protest march did Gandhi lead against a British tax?",
+   "ms": "Perarakan bantahan 1930 manakah dipimpin Gandhi menentang cukai British?",
+   "o": [
+    [
+     "Salt March",
+     "Perarakan Garam"
+    ],
+    [
+     "Long March",
+     "Perarakan Panjang"
+    ],
+    [
+     "Quit India",
+     "Quit India"
+    ],
+    [
+     "March on Rome",
+     "Perarakan ke Rom"
+    ]
+   ],
+   "a": 0,
+   "xe": "About 390 km to Dandi.",
+   "xm": "Kira-kira 390 km ke Dandi."
+  },
+  {
+   "k": "wh2-157",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1919 massacre in Amritsar fuelled India's independence movement?",
+   "ms": "Pembunuhan 1919 manakah di Amritsar menyemarakkan gerakan kemerdekaan India?",
+   "o": [
+    [
+     "Jallianwala Bagh massacre",
+     "Pembunuhan Jallianwala Bagh"
+    ],
+    [
+     "Peterloo massacre",
+     "Pembunuhan Peterloo"
+    ],
+    [
+     "Amritsar treaty",
+     "Perjanjian Amritsar"
+    ],
+    [
+     "Sharpeville massacre",
+     "Pembunuhan Sharpeville"
+    ]
+   ],
+   "a": 0,
+   "xe": "Ordered by General Dyer.",
+   "xm": "Diarahkan oleh Jeneral Dyer."
+  },
+  {
+   "k": "wh2-158",
+   "t": "MC",
+   "d": "X",
+   "en": "Who was the last Viceroy of India?",
+   "ms": "Siapakah Wizurai India terakhir?",
+   "o": [
+    [
+     "Lord Irwin",
+     "Lord Irwin"
+    ],
+    [
+     "Lord Wavell",
+     "Lord Wavell"
+    ],
+    [
+     "Lord Mountbatten",
+     "Lord Mountbatten"
+    ],
+    [
+     "Lord Curzon",
+     "Lord Curzon"
+    ]
+   ],
+   "a": 2,
+   "xe": "He oversaw partition in 1947.",
+   "xm": "Beliau menyelia pemisahan pada 1947."
+  },
+  {
+   "k": "wh2-159",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Dutch company was the world's first publicly listed company?",
+   "ms": "Syarikat Belanda manakah syarikat tersenarai awam pertama di dunia?",
+   "o": [
+    [
+     "West India Company",
+     "Syarikat Hindia Barat"
+    ],
+    [
+     "Hudson's Bay Company",
+     "Syarikat Hudson's Bay"
+    ],
+    [
+     "Royal Dutch Shell",
+     "Royal Dutch Shell"
+    ],
+    [
+     "Dutch East India Company (VOC)",
+     "Syarikat Hindia Timur Belanda (VOC)"
+    ]
+   ],
+   "a": 3,
+   "xe": "Founded in 1602.",
+   "xm": "Diasaskan pada 1602."
+  },
+  {
+   "k": "wh2-160",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Dutch city in Java was the VOC's Asian headquarters?",
+   "ms": "Bandar Belanda manakah di Jawa ibu pejabat Asia VOC?",
+   "o": [
+    [
+     "Surabaya",
+     "Surabaya"
+    ],
+    [
+     "Bandung",
+     "Bandung"
+    ],
+    [
+     "Batavia (Jakarta)",
+     "Batavia (Jakarta)"
+    ],
+    [
+     "Semarang",
+     "Semarang"
+    ]
+   ],
+   "a": 2,
+   "xe": "Founded in 1619.",
+   "xm": "Diasaskan pada 1619."
+  },
+  {
+   "k": "wh2-161",
+   "t": "MC",
+   "d": "X",
+   "en": "Which spice islands were the only source of nutmeg in the 17th century?",
+   "ms": "Kepulauan rempah manakah satu-satunya sumber buah pala pada abad ke-17?",
+   "o": [
+    [
+     "Penang",
+     "Pulau Pinang"
+    ],
+    [
+     "Banda Islands",
+     "Kepulauan Banda"
+    ],
+    [
+     "Zanzibar",
+     "Zanzibar"
+    ],
+    [
+     "Sri Lanka",
+     "Sri Lanka"
+    ]
+   ],
+   "a": 1,
+   "xe": "Part of Indonesia's Maluku province.",
+   "xm": "Sebahagian wilayah Maluku, Indonesia."
+  },
+  {
+   "k": "wh2-162",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Dutch Golden Age painter created 'The Night Watch'?",
+   "ms": "Pelukis Zaman Kegemilangan Belanda manakah menghasilkan 'The Night Watch'?",
+   "o": [
+    [
+     "Van Gogh",
+     "Van Gogh"
+    ],
+    [
+     "Rembrandt",
+     "Rembrandt"
+    ],
+    [
+     "Rubens",
+     "Rubens"
+    ],
+    [
+     "Vermeer",
+     "Vermeer"
+    ]
+   ],
+   "a": 1,
+   "xe": "Painted in 1642.",
+   "xm": "Dilukis pada 1642."
+  },
+  {
+   "k": "wh2-163",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1688 event replaced James II with William and Mary in England?",
+   "ms": "Peristiwa 1688 manakah menggantikan James II dengan William dan Mary di England?",
+   "o": [
+    [
+     "English Civil War",
+     "Perang Saudara Inggeris"
+    ],
+    [
+     "Restoration",
+     "Pemulihan"
+    ],
+    [
+     "Act of Union",
+     "Akta Kesatuan"
+    ],
+    [
+     "Glorious Revolution",
+     "Revolusi Gemilang"
+    ]
+   ],
+   "a": 3,
+   "xe": "Largely bloodless in England.",
+   "xm": "Kebanyakannya tanpa pertumpahan darah di England."
+  },
+  {
+   "k": "wh2-164",
+   "t": "MC",
+   "d": "X",
+   "en": "Which English leader ruled as Lord Protector after Charles I's execution?",
+   "ms": "Pemimpin Inggeris manakah memerintah sebagai Lord Protector selepas Charles I dihukum mati?",
+   "o": [
+    [
+     "William of Orange",
+     "William of Orange"
+    ],
+    [
+     "Oliver Cromwell",
+     "Oliver Cromwell"
+    ],
+    [
+     "Thomas Cromwell",
+     "Thomas Cromwell"
+    ],
+    [
+     "Richard III",
+     "Richard III"
+    ]
+   ],
+   "a": 1,
+   "xe": "From 1653 to 1658.",
+   "xm": "Dari 1653 hingga 1658."
+  },
+  {
+   "k": "wh2-165",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1605 plot tried to blow up the English Parliament?",
+   "ms": "Komplot 1605 manakah cuba meletupkan Parlimen Inggeris?",
+   "o": [
+    [
+     "Gunpowder Plot",
+     "Komplot Serbuk Letupan"
+    ],
+    [
+     "Babington Plot",
+     "Komplot Babington"
+    ],
+    [
+     "Rye House Plot",
+     "Komplot Rye House"
+    ],
+    [
+     "Popish Plot",
+     "Komplot Popish"
+    ]
+   ],
+   "a": 0,
+   "xe": "Guy Fawkes was caught guarding the explosives.",
+   "xm": "Guy Fawkes ditangkap mengawal bahan letupan."
+  },
+  {
+   "k": "wh2-166",
+   "t": "MC",
+   "d": "X",
+   "en": "Which series of English civil wars was fought between the houses of Lancaster and York?",
+   "ms": "Siri perang saudara Inggeris manakah berlaku antara keluarga Lancaster dan York?",
+   "o": [
+    [
+     "Hundred Years' War",
+     "Perang Seratus Tahun"
+    ],
+    [
+     "Baron's War",
+     "Perang Baron"
+    ],
+    [
+     "English Civil War",
+     "Perang Saudara Inggeris"
+    ],
+    [
+     "Wars of the Roses",
+     "Perang Mawar"
+    ]
+   ],
+   "a": 3,
+   "xe": "Ended with Henry VII's victory in 1485.",
+   "xm": "Berakhir dengan kemenangan Henry VII pada 1485."
+  },
+  {
+   "k": "wh2-167",
+   "t": "MC",
+   "d": "X",
+   "en": "Which French teenager led French forces in the Hundred Years' War?",
+   "ms": "Remaja Perancis manakah memimpin tentera Perancis dalam Perang Seratus Tahun?",
+   "o": [
+    [
+     "Joan of Arc",
+     "Joan of Arc"
+    ],
+    [
+     "Catherine de' Medici",
+     "Catherine de' Medici"
+    ],
+    [
+     "Eleanor of Aquitaine",
+     "Eleanor of Aquitaine"
+    ],
+    [
+     "Marie Antoinette",
+     "Marie Antoinette"
+    ]
+   ],
+   "a": 0,
+   "xe": "Burned at the stake in 1431.",
+   "xm": "Dibakar hidup-hidup pada 1431."
+  },
+  {
+   "k": "wh2-168",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1415 battle saw English longbowmen defeat a larger French army?",
+   "ms": "Pertempuran 1415 manakah menyaksikan pemanah Inggeris mengalahkan tentera Perancis yang lebih besar?",
+   "o": [
+    [
+     "Battle of Agincourt",
+     "Pertempuran Agincourt"
+    ],
+    [
+     "Battle of Bosworth",
+     "Pertempuran Bosworth"
+    ],
+    [
+     "Battle of Poitiers",
+     "Pertempuran Poitiers"
+    ],
+    [
+     "Battle of Crécy",
+     "Pertempuran Crécy"
+    ]
+   ],
+   "a": 0,
+   "xe": "Led by Henry V.",
+   "xm": "Dipimpin oleh Henry V."
+  },
+  {
+   "k": "wh2-169",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1572 massacre of Huguenots took place in Paris?",
+   "ms": "Pembunuhan 1572 manakah terhadap Huguenot berlaku di Paris?",
+   "o": [
+    [
+     "St Bartholomew's Day massacre",
+     "Pembunuhan Hari St Bartholomew"
+    ],
+    [
+     "Sicilian Vespers",
+     "Vesper Sicily"
+    ],
+    [
+     "Massacre of Vassy",
+     "Pembunuhan Vassy"
+    ],
+    [
+     "Night of Long Knives",
+     "Malam Pisau Panjang"
+    ]
+   ],
+   "a": 0,
+   "xe": "Thousands of Protestants were killed.",
+   "xm": "Beribu-ribu Protestan terbunuh."
+  },
+  {
+   "k": "wh2-170",
+   "t": "MC",
+   "d": "X",
+   "en": "Which French king was called the 'Sun King'?",
+   "ms": "Raja Perancis manakah digelar 'Raja Matahari'?",
+   "o": [
+    [
+     "Charles X",
+     "Charles X"
+    ],
+    [
+     "Henry IV",
+     "Henry IV"
+    ],
+    [
+     "Louis XIV",
+     "Louis XIV"
+    ],
+    [
+     "Louis XVI",
+     "Louis XVI"
+    ]
+   ],
+   "a": 2,
+   "xe": "He built the Palace of Versailles.",
+   "xm": "Beliau membina Istana Versailles."
+  },
+  {
+   "k": "wh2-171",
+   "t": "MC",
+   "d": "X",
+   "en": "Which period of the French Revolution saw mass executions under Robespierre?",
+   "ms": "Tempoh Revolusi Perancis manakah menyaksikan hukuman mati beramai-ramai di bawah Robespierre?",
+   "o": [
+    [
+     "Directory",
+     "Direktori"
+    ],
+    [
+     "Consulate",
+     "Konsulat"
+    ],
+    [
+     "Restoration",
+     "Pemulihan"
+    ],
+    [
+     "Reign of Terror",
+     "Pemerintahan Keganasan"
+    ]
+   ],
+   "a": 3,
+   "xe": "1793 to 1794.",
+   "xm": "1793 hingga 1794."
+  },
+  {
+   "k": "wh2-172",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1805 battle is called Napoleon's greatest victory?",
+   "ms": "Pertempuran 1805 manakah digelar kemenangan terbesar Napoleon?",
+   "o": [
+    [
+     "Battle of Austerlitz",
+     "Pertempuran Austerlitz"
+    ],
+    [
+     "Battle of Borodino",
+     "Pertempuran Borodino"
+    ],
+    [
+     "Battle of Leipzig",
+     "Pertempuran Leipzig"
+    ],
+    [
+     "Battle of Waterloo",
+     "Pertempuran Waterloo"
+    ]
+   ],
+   "a": 0,
+   "xe": "The 'Battle of the Three Emperors'.",
+   "xm": "'Pertempuran Tiga Maharaja'."
+  },
+  {
+   "k": "wh2-173",
+   "t": "MC",
+   "d": "X",
+   "en": "Which island was Napoleon first exiled to in 1814?",
+   "ms": "Ke pulau manakah Napoleon pertama dibuang negeri pada 1814?",
+   "o": [
+    [
+     "Elba",
+     "Elba"
+    ],
+    [
+     "Sardinia",
+     "Sardinia"
+    ],
+    [
+     "Saint Helena",
+     "Saint Helena"
+    ],
+    [
+     "Corsica",
+     "Corsica"
+    ]
+   ],
+   "a": 0,
+   "xe": "He escaped after 10 months.",
+   "xm": "Beliau melarikan diri selepas 10 bulan."
+  },
+  {
+   "k": "wh2-174",
+   "t": "MC",
+   "d": "X",
+   "en": "Which British general defeated Napoleon at Waterloo?",
+   "ms": "Jeneral British manakah mengalahkan Napoleon di Waterloo?",
+   "o": [
+    [
+     "John Moore",
+     "John Moore"
+    ],
+    [
+     "Horatio Nelson",
+     "Horatio Nelson"
+    ],
+    [
+     "Duke of Wellington",
+     "Duke of Wellington"
+    ],
+    [
+     "Duke of Marlborough",
+     "Duke of Marlborough"
+    ]
+   ],
+   "a": 2,
+   "xe": "With Prussian help under Blücher.",
+   "xm": "Dengan bantuan Prusia di bawah Blücher."
+  },
+  {
+   "k": "wh2-175",
+   "t": "MC",
+   "d": "X",
+   "en": "Which year saw revolutions across Europe, called the 'Springtime of Nations'?",
+   "ms": "Tahun manakah menyaksikan revolusi di seluruh Eropah, digelar 'Musim Bunga Bangsa-bangsa'?",
+   "o": [
+    [
+     "1789",
+     "1789"
+    ],
+    [
+     "1848",
+     "1848"
+    ],
+    [
+     "1871",
+     "1871"
+    ],
+    [
+     "1830",
+     "1830"
+    ]
+   ],
+   "a": 1,
+   "xe": "Also the year of 'The Communist Manifesto'.",
+   "xm": "Juga tahun 'Manifesto Komunis'."
+  },
+  {
+   "k": "wh2-176",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1871 government briefly ruled Paris after the Franco-Prussian War?",
+   "ms": "Kerajaan 1871 manakah memerintah Paris seketika selepas Perang Perancis-Prusia?",
+   "o": [
+    [
+     "Paris Commune",
+     "Komun Paris"
+    ],
+    [
+     "Second Empire",
+     "Empayar Kedua"
+    ],
+    [
+     "July Monarchy",
+     "Monarki Julai"
+    ],
+    [
+     "Vichy France",
+     "Perancis Vichy"
+    ]
+   ],
+   "a": 0,
+   "xe": "It lasted about two months.",
+   "xm": "Ia bertahan kira-kira dua bulan."
+  },
+  {
+   "k": "wh2-177",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1854 charge of British cavalry is famous from a Tennyson poem?",
+   "ms": "Serangan kavaleri British 1854 manakah terkenal daripada puisi Tennyson?",
+   "o": [
+    [
+     "Charge of the Heavy Brigade",
+     "Serangan Briged Berat"
+    ],
+    [
+     "Pickett's Charge",
+     "Serangan Pickett"
+    ],
+    [
+     "Charge at Balaclava Hill",
+     "Serangan Bukit Balaclava"
+    ],
+    [
+     "Charge of the Light Brigade",
+     "Serangan Briged Ringan"
+    ]
+   ],
+   "a": 3,
+   "xe": "During the Crimean War.",
+   "xm": "Semasa Perang Crimea."
+  },
+  {
+   "k": "wh2-178",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1914 battle stopped the German advance on Paris?",
+   "ms": "Pertempuran 1914 manakah menghentikan kemaraan Jerman ke Paris?",
+   "o": [
+    [
+     "Battle of Ypres",
+     "Pertempuran Ypres"
+    ],
+    [
+     "Battle of the Somme",
+     "Pertempuran Somme"
+    ],
+    [
+     "Battle of Verdun",
+     "Pertempuran Verdun"
+    ],
+    [
+     "First Battle of the Marne",
+     "Pertempuran Marne Pertama"
+    ]
+   ],
+   "a": 3,
+   "xe": "Taxis carried French troops to the front.",
+   "xm": "Teksi membawa tentera Perancis ke barisan hadapan."
+  },
+  {
+   "k": "wh2-179",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1915–16 campaign saw ANZAC troops land in Turkey?",
+   "ms": "Kempen 1915–16 manakah menyaksikan tentera ANZAC mendarat di Turki?",
+   "o": [
+    [
+     "Somme",
+     "Somme"
+    ],
+    [
+     "Jutland",
+     "Jutland"
+    ],
+    [
+     "Gallipoli",
+     "Gallipoli"
+    ],
+    [
+     "Verdun",
+     "Verdun"
+    ]
+   ],
+   "a": 2,
+   "xe": "Remembered every year on Anzac Day.",
+   "xm": "Diingati setiap tahun pada Hari Anzac."
+  },
+  {
+   "k": "wh2-180",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1916 battle had the British army's bloodiest single day?",
+   "ms": "Pertempuran 1916 manakah mempunyai hari paling berdarah tentera British?",
+   "o": [
+    [
+     "Battle of Passchendaele",
+     "Pertempuran Passchendaele"
+    ],
+    [
+     "Battle of Jutland",
+     "Pertempuran Jutland"
+    ],
+    [
+     "Battle of the Somme",
+     "Pertempuran Somme"
+    ],
+    [
+     "Battle of Verdun",
+     "Pertempuran Verdun"
+    ]
+   ],
+   "a": 2,
+   "xe": "About 57,000 British casualties on 1 July 1916.",
+   "xm": "Kira-kira 57,000 korban British pada 1 Julai 1916."
+  },
+  {
+   "k": "wh2-181",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1916 naval battle was the largest of WWI?",
+   "ms": "Pertempuran laut 1916 manakah terbesar dalam Perang Dunia I?",
+   "o": [
+    [
+     "Battle of Jutland",
+     "Pertempuran Jutland"
+    ],
+    [
+     "Battle of the Atlantic",
+     "Pertempuran Atlantik"
+    ],
+    [
+     "Battle of Midway",
+     "Pertempuran Midway"
+    ],
+    [
+     "Battle of Tsushima",
+     "Pertempuran Tsushima"
+    ]
+   ],
+   "a": 0,
+   "xe": "Fought in the North Sea.",
+   "xm": "Berlaku di Laut Utara."
+  },
+  {
+   "k": "wh2-182",
+   "t": "MC",
+   "d": "X",
+   "en": "Which liner's sinking by a U-boat in 1915 turned US opinion against Germany?",
+   "ms": "Kapal penumpang manakah yang ditenggelamkan U-boat pada 1915 mengubah pandangan AS terhadap Jerman?",
+   "o": [
+    [
+     "SS Arctic",
+     "SS Arctic"
+    ],
+    [
+     "RMS Lusitania",
+     "RMS Lusitania"
+    ],
+    [
+     "RMS Titanic",
+     "RMS Titanic"
+    ],
+    [
+     "HMHS Britannic",
+     "HMHS Britannic"
+    ]
+   ],
+   "a": 1,
+   "xe": "1,198 people died.",
+   "xm": "1,198 orang terkorban."
+  },
+  {
+   "k": "wh2-183",
+   "t": "MC",
+   "d": "X",
+   "en": "Which secret 1917 German message to Mexico helped bring the USA into WWI?",
+   "ms": "Mesej rahsia Jerman 1917 manakah kepada Mexico membantu membawa AS ke dalam Perang Dunia I?",
+   "o": [
+    [
+     "Zimmermann Telegram",
+     "Telegram Zimmermann"
+    ],
+    [
+     "Schlieffen Plan",
+     "Rancangan Schlieffen"
+    ],
+    [
+     "Balfour Declaration",
+     "Deklarasi Balfour"
+    ],
+    [
+     "Ems Dispatch",
+     "Kiriman Ems"
+    ]
+   ],
+   "a": 0,
+   "xe": "Decoded by British intelligence.",
+   "xm": "Ditafsir oleh perisikan British."
+  },
+  {
+   "k": "wh2-184",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1917 British statement supported a Jewish homeland in Palestine?",
+   "ms": "Kenyataan British 1917 manakah menyokong tanah air Yahudi di Palestin?",
+   "o": [
+    [
+     "White Paper",
+     "Kertas Putih"
+    ],
+    [
+     "Balfour Declaration",
+     "Deklarasi Balfour"
+    ],
+    [
+     "Sykes–Picot Agreement",
+     "Perjanjian Sykes–Picot"
+    ],
+    [
+     "Zimmermann Telegram",
+     "Telegram Zimmermann"
+    ]
+   ],
+   "a": 1,
+   "xe": "Named after Foreign Secretary Arthur Balfour.",
+   "xm": "Dinamakan sempena Setiausaha Luar Arthur Balfour."
+  },
+  {
+   "k": "wh2-185",
+   "t": "MC",
+   "d": "X",
+   "en": "Which secret 1916 agreement divided the Ottoman Middle East between Britain and France?",
+   "ms": "Perjanjian rahsia 1916 manakah membahagikan Timur Tengah Uthmaniyah antara Britain dan Perancis?",
+   "o": [
+    [
+     "Treaty of Sèvres",
+     "Perjanjian Sèvres"
+    ],
+    [
+     "Treaty of Lausanne",
+     "Perjanjian Lausanne"
+    ],
+    [
+     "Balfour Declaration",
+     "Deklarasi Balfour"
+    ],
+    [
+     "Sykes–Picot Agreement",
+     "Perjanjian Sykes–Picot"
+    ]
+   ],
+   "a": 3,
+   "xe": "Revealed by the Bolsheviks in 1917.",
+   "xm": "Didedahkan oleh Bolshevik pada 1917."
+  },
+  {
+   "k": "wh2-186",
+   "t": "MC",
+   "d": "X",
+   "en": "Which pandemic of 1918–20 killed tens of millions worldwide?",
+   "ms": "Pandemik 1918–20 manakah membunuh berpuluh juta orang di seluruh dunia?",
+   "o": [
+    [
+     "Spanish flu",
+     "Selesema Sepanyol"
+    ],
+    [
+     "Black Death",
+     "Maut Hitam"
+    ],
+    [
+     "Cholera",
+     "Kolera"
+    ],
+    [
+     "Asian flu",
+     "Selesema Asia"
+    ]
+   ],
+   "a": 0,
+   "xe": "Caused by an H1N1 virus.",
+   "xm": "Disebabkan virus H1N1."
+  },
+  {
+   "k": "wh2-187",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1923 crisis saw German money become nearly worthless?",
+   "ms": "Krisis 1923 manakah menyaksikan wang Jerman hampir tidak bernilai?",
+   "o": [
+    [
+     "Great Depression",
+     "Kemelesetan Besar"
+    ],
+    [
+     "Hyperinflation",
+     "Hiperinflasi"
+    ],
+    [
+     "Oil crisis",
+     "Krisis minyak"
+    ],
+    [
+     "Dust Bowl",
+     "Dust Bowl"
+    ]
+   ],
+   "a": 1,
+   "xe": "People used banknotes as wallpaper.",
+   "xm": "Orang menggunakan wang kertas sebagai kertas dinding."
+  },
+  {
+   "k": "wh2-188",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1934 purge saw Hitler kill rivals in the SA?",
+   "ms": "Pembersihan 1934 manakah menyaksikan Hitler membunuh pesaing dalam SA?",
+   "o": [
+    [
+     "Beer Hall Putsch",
+     "Rampasan Beer Hall"
+    ],
+    [
+     "Kristallnacht",
+     "Kristallnacht"
+    ],
+    [
+     "Night of the Long Knives",
+     "Malam Pisau Panjang"
+    ],
+    [
+     "Reichstag fire",
+     "Kebakaran Reichstag"
+    ]
+   ],
+   "a": 2,
+   "xe": "Ernst Röhm was killed.",
+   "xm": "Ernst Röhm dibunuh."
+  },
+  {
+   "k": "wh2-189",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1938 Nazi attack on Jewish property is called the 'Night of Broken Glass'?",
+   "ms": "Serangan Nazi 1938 manakah ke atas harta Yahudi digelar 'Malam Kaca Pecah'?",
+   "o": [
+    [
+     "Kristallnacht",
+     "Kristallnacht"
+    ],
+    [
+     "Reichstag fire",
+     "Kebakaran Reichstag"
+    ],
+    [
+     "Anschluss",
+     "Anschluss"
+    ],
+    [
+     "Night of the Long Knives",
+     "Malam Pisau Panjang"
+    ]
+   ],
+   "a": 0,
+   "xe": "On 9–10 November 1938.",
+   "xm": "Pada 9–10 November 1938."
+  },
+  {
+   "k": "wh2-190",
+   "t": "MC",
+   "d": "X",
+   "en": "What was Germany's 1938 annexation of Austria called?",
+   "ms": "Apakah nama penggabungan Austria oleh Jerman pada 1938?",
+   "o": [
+    [
+     "Anschluss",
+     "Anschluss"
+    ],
+    [
+     "Blitzkrieg",
+     "Blitzkrieg"
+    ],
+    [
+     "Lebensraum",
+     "Lebensraum"
+    ],
+    [
+     "Kristallnacht",
+     "Kristallnacht"
+    ]
+   ],
+   "a": 0,
+   "xe": "Means 'connection' or 'joining'.",
+   "xm": "Bermaksud 'penyambungan'."
+  },
+  {
+   "k": "wh2-191",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1939 pact between Germany and the USSR shocked the world?",
+   "ms": "Pakatan 1939 manakah antara Jerman dan USSR mengejutkan dunia?",
+   "o": [
+    [
+     "Warsaw Pact",
+     "Pakatan Warsaw"
+    ],
+    [
+     "Munich Agreement",
+     "Perjanjian Munich"
+    ],
+    [
+     "Tripartite Pact",
+     "Pakatan Tripartit"
+    ],
+    [
+     "Molotov–Ribbentrop Pact",
+     "Pakatan Molotov–Ribbentrop"
+    ]
+   ],
+   "a": 3,
+   "xe": "It secretly divided Eastern Europe.",
+   "xm": "Ia secara rahsia membahagikan Eropah Timur."
+  },
+  {
+   "k": "wh2-192",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Allied codebreaking centre in England worked on German ciphers?",
+   "ms": "Pusat pemecah kod Bersekutu manakah di England mengusahakan sifir Jerman?",
+   "o": [
+    [
+     "Bletchley Park",
+     "Bletchley Park"
+    ],
+    [
+     "Fort Knox",
+     "Fort Knox"
+    ],
+    [
+     "Porton Down",
+     "Porton Down"
+    ],
+    [
+     "Los Alamos",
+     "Los Alamos"
+    ]
+   ],
+   "a": 0,
+   "xe": "Its work was secret for decades.",
+   "xm": "Kerjanya rahsia selama berdekad."
+  },
+  {
+   "k": "wh2-193",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1944–45 German offensive in the Ardennes was the last major one in the West?",
+   "ms": "Serangan Jerman 1944–45 manakah di Ardennes yang besar terakhir di Barat?",
+   "o": [
+    [
+     "Battle of Arnhem",
+     "Pertempuran Arnhem"
+    ],
+    [
+     "Operation Torch",
+     "Operasi Torch"
+    ],
+    [
+     "Operation Market Garden",
+     "Operasi Market Garden"
+    ],
+    [
+     "Battle of the Bulge",
+     "Pertempuran Bulge"
+    ]
+   ],
+   "a": 3,
+   "xe": "It failed after a month.",
+   "xm": "Ia gagal selepas sebulan."
+  },
+  {
+   "k": "wh2-194",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1944 airborne operation in the Netherlands failed at Arnhem?",
+   "ms": "Operasi udara 1944 manakah di Belanda gagal di Arnhem?",
+   "o": [
+    [
+     "Operation Torch",
+     "Operasi Torch"
+    ],
+    [
+     "Operation Market Garden",
+     "Operasi Market Garden"
+    ],
+    [
+     "Operation Overlord",
+     "Operasi Overlord"
+    ],
+    [
+     "Operation Dragoon",
+     "Operasi Dragoon"
+    ]
+   ],
+   "a": 1,
+   "xe": "Shown in 'A Bridge Too Far'.",
+   "xm": "Dipaparkan dalam 'A Bridge Too Far'."
+  },
+  {
+   "k": "wh2-195",
+   "t": "MC",
+   "d": "X",
+   "en": "What was the code name of the US atomic bomb project?",
+   "ms": "Apakah nama kod projek bom atom AS?",
+   "o": [
+    [
+     "Project Trinity",
+     "Projek Trinity"
+    ],
+    [
+     "Manhattan Project",
+     "Projek Manhattan"
+    ],
+    [
+     "Operation Paperclip",
+     "Operasi Paperclip"
+    ],
+    [
+     "Operation Crossroads",
+     "Operasi Crossroads"
+    ]
+   ],
+   "a": 1,
+   "xe": "Led scientifically by J. Robert Oppenheimer.",
+   "xm": "Dipimpin secara saintifik oleh J. Robert Oppenheimer."
+  },
+  {
+   "k": "wh2-196",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Japanese soldier kept fighting in the Philippine jungle until 1974?",
+   "ms": "Askar Jepun manakah terus berjuang di hutan Filipina hingga 1974?",
+   "o": [
+    [
+     "Shoichi Yokoi",
+     "Shoichi Yokoi"
+    ],
+    [
+     "Teruo Nakamura",
+     "Teruo Nakamura"
+    ],
+    [
+     "Isoroku Yamamoto",
+     "Isoroku Yamamoto"
+    ],
+    [
+     "Hiroo Onoda",
+     "Hiroo Onoda"
+    ]
+   ],
+   "a": 3,
+   "xe": "He surrendered only when his old commander ordered it.",
+   "xm": "Beliau menyerah hanya apabila bekas komandernya mengarahkan."
+  },
+  {
+   "k": "wh2-197",
+   "t": "TF",
+   "d": "X",
+   "en": "The Library of Alexandria was in Egypt.",
+   "ms": "Perpustakaan Alexandria terletak di Mesir.",
+   "a": true,
+   "xe": "Founded under the Ptolemies.",
+   "xm": "Diasaskan di bawah Ptolemy."
+  },
+  {
+   "k": "wh2-198",
+   "t": "TF",
+   "d": "X",
+   "en": "The Eiffel Tower was built for the 1889 World's Fair.",
+   "ms": "Menara Eiffel dibina untuk Pameran Dunia 1889.",
+   "a": true,
+   "xe": "It marked 100 years since the French Revolution.",
+   "xm": "Ia menandakan 100 tahun Revolusi Perancis."
+  },
+  {
+   "k": "wh2-199",
+   "t": "TF",
+   "d": "X",
+   "en": "Vikings wore horned helmets in battle.",
+   "ms": "Viking memakai topi keledar bertanduk dalam pertempuran.",
+   "a": false,
+   "xe": "The image came from 19th-century costume designs.",
+   "xm": "Imej itu datang dari reka bentuk kostum abad ke-19."
+  },
+  {
+   "k": "wh2-200",
+   "t": "NUM",
+   "d": "X",
+   "en": "In which year did the Suez Canal open?",
+   "ms": "Pada tahun manakah Terusan Suez dibuka?",
+   "a": 1869,
+   "xe": "It shortened the sea route from Europe to Asia.",
+   "xm": "Ia memendekkan laluan laut dari Eropah ke Asia."
+  }
+ ]
+}

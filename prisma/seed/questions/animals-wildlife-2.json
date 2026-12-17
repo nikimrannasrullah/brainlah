@@ -1,0 +1,4980 @@
+{
+ "category": "animals-wildlife",
+ "status": "A",
+ "questions": [
+  {
+   "k": "aw2-001",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the largest living species of bear?",
+   "ms": "Apakah spesies beruang terbesar yang masih hidup?",
+   "o": [
+    [
+     "Grizzly bear",
+     "Beruang grizzly"
+    ],
+    [
+     "Polar bear",
+     "Beruang kutub"
+    ],
+    [
+     "Kodiak bear",
+     "Beruang Kodiak"
+    ],
+    [
+     "Black bear",
+     "Beruang hitam"
+    ]
+   ],
+   "a": 1,
+   "xe": "Large males can exceed 600 kg.",
+   "xm": "Jantan besar boleh melebihi 600 kg."
+  },
+  {
+   "k": "aw2-002",
+   "t": "MC",
+   "d": "H",
+   "en": "Which animal is the tallest bird in the world?",
+   "ms": "Haiwan manakah burung paling tinggi di dunia?",
+   "o": [
+    [
+     "Ostrich",
+     "Burung unta"
+    ],
+    [
+     "Cassowary",
+     "Kasuari"
+    ],
+    [
+     "Crane",
+     "Burung jenjang"
+    ],
+    [
+     "Emu",
+     "Emu"
+    ]
+   ],
+   "a": 0,
+   "xe": "Ostriches can stand 2.7 m tall.",
+   "xm": "Burung unta boleh mencapai 2.7 m."
+  },
+  {
+   "k": "aw2-003",
+   "t": "MC",
+   "d": "H",
+   "en": "Which flightless bird lives in New Zealand and is its national symbol?",
+   "ms": "Burung tidak boleh terbang manakah tinggal di New Zealand dan menjadi simbol negaranya?",
+   "o": [
+    [
+     "Dodo",
+     "Dodo"
+    ],
+    [
+     "Kakapo",
+     "Kakapo"
+    ],
+    [
+     "Emu",
+     "Emu"
+    ],
+    [
+     "Kiwi",
+     "Kiwi"
+    ]
+   ],
+   "a": 3,
+   "xe": "New Zealanders are nicknamed 'Kiwis'.",
+   "xm": "Rakyat New Zealand digelar 'Kiwi'."
+  },
+  {
+   "k": "aw2-004",
+   "t": "MC",
+   "d": "H",
+   "en": "Which extinct flightless bird lived on Mauritius?",
+   "ms": "Burung tidak boleh terbang yang pupus manakah tinggal di Mauritius?",
+   "o": [
+    [
+     "Kiwi",
+     "Kiwi"
+    ],
+    [
+     "Great auk",
+     "Great auk"
+    ],
+    [
+     "Dodo",
+     "Dodo"
+    ],
+    [
+     "Moa",
+     "Moa"
+    ]
+   ],
+   "a": 2,
+   "xe": "Extinct by the late 1600s.",
+   "xm": "Pupus menjelang akhir 1600-an."
+  },
+  {
+   "k": "aw2-005",
+   "t": "MC",
+   "d": "H",
+   "en": "Which bird is the fastest runner?",
+   "ms": "Burung manakah pelari terpantas?",
+   "o": [
+    [
+     "Cassowary",
+     "Kasuari"
+    ],
+    [
+     "Roadrunner",
+     "Roadrunner"
+    ],
+    [
+     "Emu",
+     "Emu"
+    ],
+    [
+     "Ostrich",
+     "Burung unta"
+    ]
+   ],
+   "a": 3,
+   "xe": "Up to about 70 km/h.",
+   "xm": "Sehingga kira-kira 70 km/j."
+  },
+  {
+   "k": "aw2-006",
+   "t": "MC",
+   "d": "H",
+   "en": "Which large flightless bird with a casque on its head lives in New Guinea and Australia?",
+   "ms": "Burung besar tidak boleh terbang berjambul tanduk manakah tinggal di New Guinea dan Australia?",
+   "o": [
+    [
+     "Cassowary",
+     "Kasuari"
+    ],
+    [
+     "Rhea",
+     "Rhea"
+    ],
+    [
+     "Emu",
+     "Emu"
+    ],
+    [
+     "Ostrich",
+     "Burung unta"
+    ]
+   ],
+   "a": 0,
+   "xe": "Considered one of the most dangerous birds.",
+   "xm": "Dianggap antara burung paling berbahaya."
+  },
+  {
+   "k": "aw2-007",
+   "t": "MC",
+   "d": "H",
+   "en": "Which animal is the largest primate?",
+   "ms": "Haiwan manakah primat terbesar?",
+   "o": [
+    [
+     "Chimpanzee",
+     "Cimpanzi"
+    ],
+    [
+     "Gorilla",
+     "Gorilla"
+    ],
+    [
+     "Orangutan",
+     "Orangutan"
+    ],
+    [
+     "Mandrill",
+     "Mandrill"
+    ]
+   ],
+   "a": 1,
+   "xe": "Male gorillas can weigh over 200 kg.",
+   "xm": "Gorila jantan boleh melebihi 200 kg."
+  },
+  {
+   "k": "aw2-008",
+   "t": "MC",
+   "d": "H",
+   "en": "Which ape is the closest living relative of humans, along with the bonobo?",
+   "ms": "Mawas manakah saudara terdekat manusia, bersama bonobo?",
+   "o": [
+    [
+     "Chimpanzee",
+     "Cimpanzi"
+    ],
+    [
+     "Orangutan",
+     "Orangutan"
+    ],
+    [
+     "Gorilla",
+     "Gorilla"
+    ],
+    [
+     "Gibbon",
+     "Ungka"
+    ]
+   ],
+   "a": 0,
+   "xe": "We share about 98–99% of our DNA.",
+   "xm": "Kita berkongsi kira-kira 98–99% DNA."
+  },
+  {
+   "k": "aw2-009",
+   "t": "MC",
+   "d": "H",
+   "en": "Which monkey has a colourful red and blue face?",
+   "ms": "Monyet manakah mempunyai muka berwarna merah dan biru?",
+   "o": [
+    [
+     "Macaque",
+     "Kera"
+    ],
+    [
+     "Mandrill",
+     "Mandrill"
+    ],
+    [
+     "Howler monkey",
+     "Monyet howler"
+    ],
+    [
+     "Baboon",
+     "Babun"
+    ]
+   ],
+   "a": 1,
+   "xe": "The world's largest monkey.",
+   "xm": "Monyet terbesar di dunia."
+  },
+  {
+   "k": "aw2-010",
+   "t": "MC",
+   "d": "H",
+   "en": "What do we call the long-armed apes found in Malaysia that swing through trees?",
+   "ms": "Apakah nama mawas berlengan panjang di Malaysia yang berayun di pokok?",
+   "o": [
+    [
+     "Orangutans",
+     "Orang utan"
+    ],
+    [
+     "Macaques",
+     "Kera"
+    ],
+    [
+     "Gibbons",
+     "Ungka"
+    ],
+    [
+     "Lorises",
+     "Kongkang"
+    ]
+   ],
+   "a": 2,
+   "xe": "Gibbons sing loud morning calls.",
+   "xm": "Ungka menyanyi dengan panggilan pagi yang kuat."
+  },
+  {
+   "k": "aw2-011",
+   "t": "MC",
+   "d": "H",
+   "en": "Which slow-moving nocturnal primate in Malaysia has a toxic bite?",
+   "ms": "Primat malam yang perlahan manakah di Malaysia mempunyai gigitan beracun?",
+   "o": [
+    [
+     "Slow loris",
+     "Kongkang"
+    ],
+    [
+     "Leaf monkey",
+     "Lotong"
+    ],
+    [
+     "Gibbon",
+     "Ungka"
+    ],
+    [
+     "Tarsier",
+     "Kera hantu"
+    ]
+   ],
+   "a": 0,
+   "xe": "It is the only venomous primate group.",
+   "xm": "Ia satu-satunya kumpulan primat berbisa."
+  },
+  {
+   "k": "aw2-012",
+   "t": "MC",
+   "d": "H",
+   "en": "Which animal has the biggest eyes relative to body size of any mammal?",
+   "ms": "Haiwan manakah mempunyai mata terbesar berbanding saiz badan antara mamalia?",
+   "o": [
+    [
+     "Owl monkey",
+     "Monyet burung hantu"
+    ],
+    [
+     "Slow loris",
+     "Kongkang"
+    ],
+    [
+     "Lemur",
+     "Lemur"
+    ],
+    [
+     "Tarsier",
+     "Tarsier"
+    ]
+   ],
+   "a": 3,
+   "xe": "Each eye is as big as its brain.",
+   "xm": "Setiap mata sebesar otaknya."
+  },
+  {
+   "k": "aw2-013",
+   "t": "MC",
+   "d": "H",
+   "en": "Lemurs are found in the wild only on which island?",
+   "ms": "Lemur hanya ditemui di alam liar di pulau manakah?",
+   "o": [
+    [
+     "New Guinea",
+     "New Guinea"
+    ],
+    [
+     "Sri Lanka",
+     "Sri Lanka"
+    ],
+    [
+     "Borneo",
+     "Borneo"
+    ],
+    [
+     "Madagascar",
+     "Madagascar"
+    ]
+   ],
+   "a": 3,
+   "xe": "Madagascar has over 100 lemur species.",
+   "xm": "Madagascar mempunyai lebih 100 spesies lemur."
+  },
+  {
+   "k": "aw2-014",
+   "t": "MC",
+   "d": "H",
+   "en": "Which big cat is known for being the best climber and often stores prey in trees?",
+   "ms": "Kucing besar manakah terkenal sebagai pemanjat terbaik dan sering menyimpan mangsa di pokok?",
+   "o": [
+    [
+     "Leopard",
+     "Harimau bintang"
+    ],
+    [
+     "Tiger",
+     "Harimau"
+    ],
+    [
+     "Cheetah",
+     "Cheetah"
+    ],
+    [
+     "Lion",
+     "Singa"
+    ]
+   ],
+   "a": 0,
+   "xe": "Leopards haul prey up trees away from lions.",
+   "xm": "Harimau bintang menarik mangsa ke atas pokok jauh dari singa."
+  },
+  {
+   "k": "aw2-015",
+   "t": "MC",
+   "d": "H",
+   "en": "A black panther is usually a dark form of which cat in Asia and Africa?",
+   "ms": "Harimau kumbang biasanya bentuk gelap kucing manakah di Asia dan Afrika?",
+   "o": [
+    [
+     "Leopard",
+     "Harimau bintang"
+    ],
+    [
+     "Puma",
+     "Puma"
+    ],
+    [
+     "Lion",
+     "Singa"
+    ],
+    [
+     "Tiger",
+     "Harimau"
+    ]
+   ],
+   "a": 0,
+   "xe": "In the Americas, black panthers are jaguars.",
+   "xm": "Di Amerika, harimau kumbang ialah jaguar."
+  },
+  {
+   "k": "aw2-016",
+   "t": "MC",
+   "d": "H",
+   "en": "Which big cat lives in the Americas and has rosettes with spots inside?",
+   "ms": "Kucing besar manakah tinggal di Amerika dan mempunyai bintik roset dengan titik di dalam?",
+   "o": [
+    [
+     "Leopard",
+     "Harimau bintang"
+    ],
+    [
+     "Snow leopard",
+     "Harimau bintang salji"
+    ],
+    [
+     "Cheetah",
+     "Cheetah"
+    ],
+    [
+     "Jaguar",
+     "Jaguar"
+    ]
+   ],
+   "a": 3,
+   "xe": "Jaguars have the strongest bite of the big cats relative to size.",
+   "xm": "Jaguar mempunyai gigitan terkuat berbanding saiz antara kucing besar."
+  },
+  {
+   "k": "aw2-017",
+   "t": "MC",
+   "d": "H",
+   "en": "Which big cat lives high in the mountains of Central Asia?",
+   "ms": "Kucing besar manakah tinggal di pergunungan tinggi Asia Tengah?",
+   "o": [
+    [
+     "Clouded leopard",
+     "Harimau dahan"
+    ],
+    [
+     "Snow leopard",
+     "Harimau bintang salji"
+    ],
+    [
+     "Puma",
+     "Puma"
+    ],
+    [
+     "Lynx",
+     "Lynx"
+    ]
+   ],
+   "a": 1,
+   "xe": "It uses its long tail for balance and warmth.",
+   "xm": "Ia menggunakan ekor panjang untuk keseimbangan dan kehangatan."
+  },
+  {
+   "k": "aw2-018",
+   "t": "MC",
+   "d": "H",
+   "en": "Which wild cat in Malaysia has large cloud-shaped markings?",
+   "ms": "Kucing liar manakah di Malaysia mempunyai corak seperti awan?",
+   "o": [
+    [
+     "Marbled cat",
+     "Kucing dahan"
+    ],
+    [
+     "Clouded leopard",
+     "Harimau dahan"
+    ],
+    [
+     "Golden cat",
+     "Kucing emas"
+    ],
+    [
+     "Leopard cat",
+     "Kucing batu"
+    ]
+   ],
+   "a": 1,
+   "xe": "It has very long canine teeth.",
+   "xm": "Ia mempunyai gigi taring yang sangat panjang."
+  },
+  {
+   "k": "aw2-019",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the largest member of the dog family?",
+   "ms": "Apakah ahli terbesar keluarga anjing?",
+   "o": [
+    [
+     "African wild dog",
+     "Anjing liar Afrika"
+    ],
+    [
+     "Grey wolf",
+     "Serigala kelabu"
+    ],
+    [
+     "Coyote",
+     "Coyote"
+    ],
+    [
+     "Dingo",
+     "Dingo"
+    ]
+   ],
+   "a": 1,
+   "xe": "Some wolves weigh over 60 kg.",
+   "xm": "Sesetengah serigala melebihi 60 kg."
+  },
+  {
+   "k": "aw2-020",
+   "t": "MC",
+   "d": "H",
+   "en": "Which animal is known for building dams in rivers?",
+   "ms": "Haiwan manakah terkenal membina empangan di sungai?",
+   "o": [
+    [
+     "Muskrat",
+     "Muskrat"
+    ],
+    [
+     "Platypus",
+     "Platypus"
+    ],
+    [
+     "Beaver",
+     "Memerang"
+    ],
+    [
+     "Otter",
+     "Memerang air"
+    ]
+   ],
+   "a": 2,
+   "xe": "Beavers use logs, mud and stones.",
+   "xm": "Memerang menggunakan kayu, lumpur dan batu."
+  },
+  {
+   "k": "aw2-021",
+   "t": "MC",
+   "d": "H",
+   "en": "Which animal is the largest rodent?",
+   "ms": "Haiwan manakah tikus (roden) terbesar?",
+   "o": [
+    [
+     "Beaver",
+     "Memerang"
+    ],
+    [
+     "Capybara",
+     "Capybara"
+    ],
+    [
+     "Giant rat",
+     "Tikus gergasi"
+    ],
+    [
+     "Porcupine",
+     "Landak"
+    ]
+   ],
+   "a": 1,
+   "xe": "Capybaras can weigh about 60 kg.",
+   "xm": "Kapibara boleh mencecah kira-kira 60 kg."
+  },
+  {
+   "k": "aw2-022",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a porcupine's main defence?",
+   "ms": "Apakah pertahanan utama landak?",
+   "o": [
+    [
+     "Camouflage",
+     "Penyamaran"
+    ],
+    [
+     "Sharp quills",
+     "Duri tajam"
+    ],
+    [
+     "Poison spit",
+     "Ludah beracun"
+    ],
+    [
+     "Speed",
+     "Kelajuan"
+    ]
+   ],
+   "a": 1,
+   "xe": "Quills detach easily into attackers.",
+   "xm": "Duri mudah tertanggal ke dalam penyerang."
+  },
+  {
+   "k": "aw2-023",
+   "t": "MC",
+   "d": "H",
+   "en": "Which animal can rotate its head about 270 degrees?",
+   "ms": "Haiwan manakah boleh memusingkan kepalanya kira-kira 270 darjah?",
+   "o": [
+    [
+     "Cat",
+     "Kucing"
+    ],
+    [
+     "Chameleon",
+     "Sesumpah"
+    ],
+    [
+     "Parrot",
+     "Burung kakak tua"
+    ],
+    [
+     "Owl",
+     "Burung hantu"
+    ]
+   ],
+   "a": 3,
+   "xe": "Owls cannot move their eyes, so they turn their heads.",
+   "xm": "Burung hantu tidak boleh menggerakkan mata, jadi ia memusingkan kepala."
+  },
+  {
+   "k": "aw2-024",
+   "t": "MC",
+   "d": "H",
+   "en": "Which bird is famous for mimicking human speech?",
+   "ms": "Burung manakah terkenal meniru percakapan manusia?",
+   "o": [
+    [
+     "Parrot",
+     "Burung kakak tua"
+    ],
+    [
+     "Pigeon",
+     "Merpati"
+    ],
+    [
+     "Eagle",
+     "Helang"
+    ],
+    [
+     "Kingfisher",
+     "Pekaka"
+    ]
+   ],
+   "a": 0,
+   "xe": "African grey parrots are excellent talkers.",
+   "xm": "Burung kakak tua kelabu Afrika pandai bercakap."
+  },
+  {
+   "k": "aw2-025",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Malaysian bird is also good at mimicking human speech?",
+   "ms": "Burung Malaysia manakah juga pandai meniru percakapan manusia?",
+   "o": [
+    [
+     "Sparrow",
+     "Burung pipit"
+    ],
+    [
+     "Crow",
+     "Burung gagak"
+    ],
+    [
+     "Swiftlet",
+     "Burung walit"
+    ],
+    [
+     "Common hill myna",
+     "Burung tiong"
+    ]
+   ],
+   "a": 3,
+   "xe": "The hill myna is a famous talker.",
+   "xm": "Burung tiong terkenal pandai bercakap."
+  },
+  {
+   "k": "aw2-026",
+   "t": "MC",
+   "d": "H",
+   "en": "What do we call birds of prey such as eagles and hawks?",
+   "ms": "Apakah panggilan bagi burung pemangsa seperti helang?",
+   "o": [
+    [
+     "Passerines",
+     "Burung bertenggek"
+    ],
+    [
+     "Ratites",
+     "Ratit"
+    ],
+    [
+     "Raptors",
+     "Raptor"
+    ],
+    [
+     "Waders",
+     "Burung kedidi"
+    ]
+   ],
+   "a": 2,
+   "xe": "Raptors have hooked beaks and sharp talons.",
+   "xm": "Raptor mempunyai paruh bengkok dan kuku tajam."
+  },
+  {
+   "k": "aw2-027",
+   "t": "MC",
+   "d": "H",
+   "en": "Which eagle is the national bird of the United States?",
+   "ms": "Helang manakah burung kebangsaan Amerika Syarikat?",
+   "o": [
+    [
+     "Golden eagle",
+     "Helang emas"
+    ],
+    [
+     "Philippine eagle",
+     "Helang Filipina"
+    ],
+    [
+     "Bald eagle",
+     "Helang botak"
+    ],
+    [
+     "Harpy eagle",
+     "Helang harpy"
+    ]
+   ],
+   "a": 2,
+   "xe": "Chosen in 1782.",
+   "xm": "Dipilih pada 1782."
+  },
+  {
+   "k": "aw2-028",
+   "t": "MC",
+   "d": "H",
+   "en": "Which animal group includes snakes, lizards and turtles?",
+   "ms": "Kumpulan haiwan manakah termasuk ular, cicak dan penyu?",
+   "o": [
+    [
+     "Mammals",
+     "Mamalia"
+    ],
+    [
+     "Arthropods",
+     "Artropod"
+    ],
+    [
+     "Reptiles",
+     "Reptilia"
+    ],
+    [
+     "Amphibians",
+     "Amfibia"
+    ]
+   ],
+   "a": 2,
+   "xe": "Reptiles have scaly skin.",
+   "xm": "Reptilia mempunyai kulit bersisik."
+  },
+  {
+   "k": "aw2-029",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the longest snake species in the world?",
+   "ms": "Apakah spesies ular terpanjang di dunia?",
+   "o": [
+    [
+     "King cobra",
+     "Ular tedung selar"
+    ],
+    [
+     "Black mamba",
+     "Mamba hitam"
+    ],
+    [
+     "Green anaconda",
+     "Anakonda hijau"
+    ],
+    [
+     "Reticulated python",
+     "Ular sawa batik"
+    ]
+   ],
+   "a": 3,
+   "xe": "Found in Southeast Asia, including Malaysia.",
+   "xm": "Ditemui di Asia Tenggara, termasuk Malaysia."
+  },
+  {
+   "k": "aw2-030",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the heaviest snake species in the world?",
+   "ms": "Apakah spesies ular paling berat di dunia?",
+   "o": [
+    [
+     "Reticulated python",
+     "Ular sawa batik"
+    ],
+    [
+     "Green anaconda",
+     "Anakonda hijau"
+    ],
+    [
+     "Boa constrictor",
+     "Boa constrictor"
+    ],
+    [
+     "Burmese python",
+     "Ular sawa Burma"
+    ]
+   ],
+   "a": 1,
+   "xe": "It lives in South American swamps.",
+   "xm": "Ia tinggal di paya Amerika Selatan."
+  },
+  {
+   "k": "aw2-031",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the longest venomous snake?",
+   "ms": "Apakah ular berbisa terpanjang?",
+   "o": [
+    [
+     "Gaboon viper",
+     "Ular kapak Gaboon"
+    ],
+    [
+     "King cobra",
+     "Ular tedung selar"
+    ],
+    [
+     "Black mamba",
+     "Mamba hitam"
+    ],
+    [
+     "Inland taipan",
+     "Taipan pedalaman"
+    ]
+   ],
+   "a": 1,
+   "xe": "It can exceed 5 m.",
+   "xm": "Ia boleh melebihi 5 m."
+  },
+  {
+   "k": "aw2-032",
+   "t": "MC",
+   "d": "H",
+   "en": "Which snake is considered the most venomous on land?",
+   "ms": "Ular manakah dianggap paling berbisa di darat?",
+   "o": [
+    [
+     "Inland taipan",
+     "Taipan pedalaman"
+    ],
+    [
+     "Black mamba",
+     "Mamba hitam"
+    ],
+    [
+     "King cobra",
+     "Ular tedung selar"
+    ],
+    [
+     "Rattlesnake",
+     "Ular orok-orok"
+    ]
+   ],
+   "a": 0,
+   "xe": "It lives in Australia but rarely meets people.",
+   "xm": "Ia tinggal di Australia tetapi jarang bertemu manusia."
+  },
+  {
+   "k": "aw2-033",
+   "t": "MC",
+   "d": "H",
+   "en": "How do snakes smell?",
+   "ms": "Bagaimana ular menghidu?",
+   "o": [
+    [
+     "They cannot smell",
+     "Tidak boleh menghidu"
+    ],
+    [
+     "With their eyes",
+     "Dengan mata"
+    ],
+    [
+     "With their skin",
+     "Dengan kulit"
+    ],
+    [
+     "With their tongue",
+     "Dengan lidah"
+    ]
+   ],
+   "a": 3,
+   "xe": "The tongue carries scents to the Jacobson's organ.",
+   "xm": "Lidah membawa bau ke organ Jacobson."
+  },
+  {
+   "k": "aw2-034",
+   "t": "MC",
+   "d": "H",
+   "en": "Which lizard can run on water?",
+   "ms": "Cicak manakah boleh berlari di atas air?",
+   "o": [
+    [
+     "Gecko",
+     "Cicak"
+    ],
+    [
+     "Monitor lizard",
+     "Biawak"
+    ],
+    [
+     "Iguana",
+     "Iguana"
+    ],
+    [
+     "Basilisk lizard",
+     "Cicak basilisk"
+    ]
+   ],
+   "a": 3,
+   "xe": "Nicknamed the 'Jesus Christ lizard'.",
+   "xm": "Digelar 'cicak Jesus Christ'."
+  },
+  {
+   "k": "aw2-035",
+   "t": "MC",
+   "d": "H",
+   "en": "Which lizard is common near rivers and drains in Malaysia?",
+   "ms": "Biawak manakah biasa dilihat berhampiran sungai dan longkang di Malaysia?",
+   "o": [
+    [
+     "Chameleon",
+     "Sesumpah"
+    ],
+    [
+     "Iguana",
+     "Iguana"
+    ],
+    [
+     "Komodo dragon",
+     "Komodo"
+    ],
+    [
+     "Asian water monitor",
+     "Biawak air"
+    ]
+   ],
+   "a": 3,
+   "xe": "It can grow over 2 m long.",
+   "xm": "Ia boleh membesar lebih 2 m."
+  },
+  {
+   "k": "aw2-036",
+   "t": "MC",
+   "d": "H",
+   "en": "Which animal group do toads belong to?",
+   "ms": "Kumpulan haiwan manakah katak puru tergolong?",
+   "o": [
+    [
+     "Amphibians",
+     "Amfibia"
+    ],
+    [
+     "Reptiles",
+     "Reptilia"
+    ],
+    [
+     "Insects",
+     "Serangga"
+    ],
+    [
+     "Fish",
+     "Ikan"
+    ]
+   ],
+   "a": 0,
+   "xe": "Toads are a type of frog.",
+   "xm": "Katak puru sejenis katak."
+  },
+  {
+   "k": "aw2-037",
+   "t": "MC",
+   "d": "H",
+   "en": "Which brightly coloured frogs from South America are highly toxic?",
+   "ms": "Katak berwarna terang dari Amerika Selatan manakah sangat toksik?",
+   "o": [
+    [
+     "Bullfrogs",
+     "Katak lembu"
+    ],
+    [
+     "Cane toads",
+     "Katak puru tebu"
+    ],
+    [
+     "Tree frogs",
+     "Katak pokok"
+    ],
+    [
+     "Poison dart frogs",
+     "Katak panah beracun"
+    ]
+   ],
+   "a": 3,
+   "xe": "Their skin toxins were used on dart tips.",
+   "xm": "Toksin kulitnya digunakan pada mata panah."
+  },
+  {
+   "k": "aw2-038",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the largest fish in the world?",
+   "ms": "Apakah ikan terbesar di dunia?",
+   "o": [
+    [
+     "Great white shark",
+     "Jerung putih besar"
+    ],
+    [
+     "Whale shark",
+     "Jerung paus"
+    ],
+    [
+     "Ocean sunfish",
+     "Ikan matahari"
+    ],
+    [
+     "Blue whale",
+     "Paus biru"
+    ]
+   ],
+   "a": 1,
+   "xe": "Whale sharks eat plankton.",
+   "xm": "Jerung paus memakan plankton."
+  },
+  {
+   "k": "aw2-039",
+   "t": "MC",
+   "d": "H",
+   "en": "Which large fish has a long pointed bill?",
+   "ms": "Ikan besar manakah mempunyai muncung panjang tajam?",
+   "o": [
+    [
+     "Tuna",
+     "Tuna"
+    ],
+    [
+     "Barracuda",
+     "Ikan alu-alu"
+    ],
+    [
+     "Swordfish",
+     "Ikan todak"
+    ],
+    [
+     "Grouper",
+     "Kerapu"
+    ]
+   ],
+   "a": 2,
+   "xe": "It uses its bill to slash prey.",
+   "xm": "Ia menggunakan muncungnya untuk menetak mangsa."
+  },
+  {
+   "k": "aw2-040",
+   "t": "MC",
+   "d": "H",
+   "en": "Which fish can puff up into a spiky ball?",
+   "ms": "Ikan manakah boleh mengembang menjadi bola berduri?",
+   "o": [
+    [
+     "Stonefish",
+     "Ikan batu"
+    ],
+    [
+     "Clownfish",
+     "Ikan badut"
+    ],
+    [
+     "Lionfish",
+     "Ikan singa"
+    ],
+    [
+     "Pufferfish",
+     "Ikan buntal"
+    ]
+   ],
+   "a": 3,
+   "xe": "Many contain deadly tetrodotoxin.",
+   "xm": "Banyak mengandungi tetrodotoksin yang maut."
+  },
+  {
+   "k": "aw2-041",
+   "t": "MC",
+   "d": "H",
+   "en": "Which fish lives among sea anemones without being stung?",
+   "ms": "Ikan manakah tinggal di antara anemon laut tanpa disengat?",
+   "o": [
+    [
+     "Angelfish",
+     "Ikan bidadari"
+    ],
+    [
+     "Tang",
+     "Tang"
+    ],
+    [
+     "Butterflyfish",
+     "Ikan kepe-kepe"
+    ],
+    [
+     "Clownfish",
+     "Ikan badut"
+    ]
+   ],
+   "a": 3,
+   "xe": "Made famous by 'Finding Nemo'.",
+   "xm": "Terkenal melalui 'Finding Nemo'."
+  },
+  {
+   "k": "aw2-042",
+   "t": "MC",
+   "d": "H",
+   "en": "Which fish is considered the most venomous in the world?",
+   "ms": "Ikan manakah dianggap paling berbisa di dunia?",
+   "o": [
+    [
+     "Stingray",
+     "Ikan pari"
+    ],
+    [
+     "Lionfish",
+     "Ikan singa"
+    ],
+    [
+     "Pufferfish",
+     "Ikan buntal"
+    ],
+    [
+     "Stonefish",
+     "Ikan batu"
+    ]
+   ],
+   "a": 3,
+   "xe": "It looks like a rock on the reef.",
+   "xm": "Ia kelihatan seperti batu di terumbu."
+  },
+  {
+   "k": "aw2-043",
+   "t": "MC",
+   "d": "H",
+   "en": "What kind of animal is a seahorse?",
+   "ms": "Apakah jenis haiwan kuda laut?",
+   "o": [
+    [
+     "Fish",
+     "Ikan"
+    ],
+    [
+     "Crustacean",
+     "Krustasea"
+    ],
+    [
+     "Mollusc",
+     "Moluska"
+    ],
+    [
+     "Mammal",
+     "Mamalia"
+    ]
+   ],
+   "a": 0,
+   "xe": "Seahorses have gills and fins.",
+   "xm": "Kuda laut mempunyai insang dan sirip."
+  },
+  {
+   "k": "aw2-044",
+   "t": "MC",
+   "d": "H",
+   "en": "What kind of animal is a jellyfish?",
+   "ms": "Apakah jenis haiwan obor-obor?",
+   "o": [
+    [
+     "Mollusc",
+     "Moluska"
+    ],
+    [
+     "Crustacean",
+     "Krustasea"
+    ],
+    [
+     "Cnidarian",
+     "Knidaria"
+    ],
+    [
+     "Fish",
+     "Ikan"
+    ]
+   ],
+   "a": 2,
+   "xe": "Related to corals and sea anemones.",
+   "xm": "Berkait dengan karang dan anemon laut."
+  },
+  {
+   "k": "aw2-045",
+   "t": "MC",
+   "d": "H",
+   "en": "Octopuses, squids and snails belong to which group?",
+   "ms": "Sotong kurita, sotong dan siput tergolong dalam kumpulan manakah?",
+   "o": [
+    [
+     "Echinoderms",
+     "Ekinodermata"
+    ],
+    [
+     "Cnidarians",
+     "Knidaria"
+    ],
+    [
+     "Molluscs",
+     "Moluska"
+    ],
+    [
+     "Crustaceans",
+     "Krustasea"
+    ]
+   ],
+   "a": 2,
+   "xe": "Most molluscs have shells.",
+   "xm": "Kebanyakan moluska bercangkerang."
+  },
+  {
+   "k": "aw2-046",
+   "t": "MC",
+   "d": "H",
+   "en": "Crabs, lobsters and shrimps belong to which group?",
+   "ms": "Ketam, udang galah dan udang tergolong dalam kumpulan manakah?",
+   "o": [
+    [
+     "Insects",
+     "Serangga"
+    ],
+    [
+     "Crustaceans",
+     "Krustasea"
+    ],
+    [
+     "Molluscs",
+     "Moluska"
+    ],
+    [
+     "Arachnids",
+     "Araknida"
+    ]
+   ],
+   "a": 1,
+   "xe": "They have hard exoskeletons.",
+   "xm": "Ia mempunyai rangka luar keras."
+  },
+  {
+   "k": "aw2-047",
+   "t": "MC",
+   "d": "H",
+   "en": "Spiders, scorpions and ticks belong to which group?",
+   "ms": "Labah-labah, kala jengking dan sengkenit tergolong dalam kumpulan manakah?",
+   "o": [
+    [
+     "Myriapods",
+     "Miriapod"
+    ],
+    [
+     "Crustaceans",
+     "Krustasea"
+    ],
+    [
+     "Insects",
+     "Serangga"
+    ],
+    [
+     "Arachnids",
+     "Araknida"
+    ]
+   ],
+   "a": 3,
+   "xe": "Arachnids have eight legs.",
+   "xm": "Araknida berkaki lapan."
+  },
+  {
+   "k": "aw2-048",
+   "t": "MC",
+   "d": "H",
+   "en": "Which insect is the main carrier of malaria?",
+   "ms": "Serangga manakah pembawa utama malaria?",
+   "o": [
+    [
+     "Tsetse fly",
+     "Lalat tsetse"
+    ],
+    [
+     "Housefly",
+     "Lalat rumah"
+    ],
+    [
+     "Aedes mosquito",
+     "Nyamuk Aedes"
+    ],
+    [
+     "Anopheles mosquito",
+     "Nyamuk Anopheles"
+    ]
+   ],
+   "a": 3,
+   "xe": "Only female mosquitoes bite.",
+   "xm": "Hanya nyamuk betina menggigit."
+  },
+  {
+   "k": "aw2-049",
+   "t": "MC",
+   "d": "H",
+   "en": "What do we call a female bee that lays eggs in a hive?",
+   "ms": "Apakah nama lebah betina yang bertelur dalam sarang?",
+   "o": [
+    [
+     "Drone",
+     "Lebah jantan"
+    ],
+    [
+     "Nurse",
+     "Penjaga"
+    ],
+    [
+     "Worker",
+     "Pekerja"
+    ],
+    [
+     "Queen",
+     "Ratu"
+    ]
+   ],
+   "a": 3,
+   "xe": "A hive usually has one queen.",
+   "xm": "Sarang biasanya mempunyai seekor ratu."
+  },
+  {
+   "k": "aw2-050",
+   "t": "MC",
+   "d": "H",
+   "en": "Which insects live in colonies and build large mounds that can be several metres tall?",
+   "ms": "Serangga manakah hidup berkoloni dan membina busut setinggi beberapa meter?",
+   "o": [
+    [
+     "Ants",
+     "Semut"
+    ],
+    [
+     "Wasps",
+     "Tebuan"
+    ],
+    [
+     "Bees",
+     "Lebah"
+    ],
+    [
+     "Termites",
+     "Anai-anai"
+    ]
+   ],
+   "a": 3,
+   "xe": "Termites eat wood and plants.",
+   "xm": "Anai-anai memakan kayu dan tumbuhan."
+  },
+  {
+   "k": "aw2-051",
+   "t": "MC",
+   "d": "H",
+   "en": "Which insect is famous for its long-distance migration across North America?",
+   "ms": "Serangga manakah terkenal dengan penghijrahan jauh merentasi Amerika Utara?",
+   "o": [
+    [
+     "Honeybee",
+     "Lebah madu"
+    ],
+    [
+     "Locust",
+     "Belalang juta"
+    ],
+    [
+     "Monarch butterfly",
+     "Rama-rama raja"
+    ],
+    [
+     "Dragonfly",
+     "Pepatung"
+    ]
+   ],
+   "a": 2,
+   "xe": "They travel up to about 4,000 km to Mexico.",
+   "xm": "Ia mengembara sehingga kira-kira 4,000 km ke Mexico."
+  },
+  {
+   "k": "aw2-052",
+   "t": "MC",
+   "d": "H",
+   "en": "Which insect has the longest lifespan among these?",
+   "ms": "Serangga manakah mempunyai jangka hayat paling panjang antara ini?",
+   "o": [
+    [
+     "Termite queen",
+     "Ratu anai-anai"
+    ],
+    [
+     "Mayfly",
+     "Lalat sehari"
+    ],
+    [
+     "Housefly",
+     "Lalat rumah"
+    ],
+    [
+     "Mosquito",
+     "Nyamuk"
+    ]
+   ],
+   "a": 0,
+   "xe": "Termite queens can live for decades.",
+   "xm": "Ratu anai-anai boleh hidup berdekad-dekad."
+  },
+  {
+   "k": "aw2-053",
+   "t": "MC",
+   "d": "H",
+   "en": "Which insect has an adult lifespan often of just one day?",
+   "ms": "Serangga manakah selalunya hidup hanya sehari ketika dewasa?",
+   "o": [
+    [
+     "Mayfly",
+     "Lalat sehari"
+    ],
+    [
+     "Firefly",
+     "Kelip-kelip"
+    ],
+    [
+     "Cicada",
+     "Riang-riang"
+    ],
+    [
+     "Ladybird",
+     "Kumbang kura-kura"
+    ]
+   ],
+   "a": 0,
+   "xe": "The adult stage is very short.",
+   "xm": "Peringkat dewasa sangat singkat."
+  },
+  {
+   "k": "aw2-054",
+   "t": "MC",
+   "d": "H",
+   "en": "Which insect makes a loud buzzing song in Malaysian forests?",
+   "ms": "Serangga manakah menghasilkan bunyi kuat di hutan Malaysia?",
+   "o": [
+    [
+     "Beetle",
+     "Kumbang"
+    ],
+    [
+     "Cicada",
+     "Riang-riang"
+    ],
+    [
+     "Grasshopper",
+     "Belalang"
+    ],
+    [
+     "Firefly",
+     "Kelip-kelip"
+    ]
+   ],
+   "a": 1,
+   "xe": "Male cicadas sing to attract mates.",
+   "xm": "Riang-riang jantan menyanyi untuk menarik pasangan."
+  },
+  {
+   "k": "aw2-055",
+   "t": "MC",
+   "d": "H",
+   "en": "Which mammal migrates the longest distance?",
+   "ms": "Mamalia manakah berhijrah paling jauh?",
+   "o": [
+    [
+     "Caribou",
+     "Karibu"
+    ],
+    [
+     "Elephant",
+     "Gajah"
+    ],
+    [
+     "Humpback whale",
+     "Paus bongkok"
+    ],
+    [
+     "Wildebeest",
+     "Wildebeest"
+    ]
+   ],
+   "a": 2,
+   "xe": "Humpbacks travel thousands of km between feeding and breeding grounds.",
+   "xm": "Paus bongkok mengembara ribuan km antara kawasan makan dan biak."
+  },
+  {
+   "k": "aw2-056",
+   "t": "MC",
+   "d": "H",
+   "en": "Which animal migrates in huge herds across the Serengeti?",
+   "ms": "Haiwan manakah berhijrah dalam kawanan besar merentasi Serengeti?",
+   "o": [
+    [
+     "Rhinoceros",
+     "Badak sumbu"
+    ],
+    [
+     "Elephant",
+     "Gajah"
+    ],
+    [
+     "Wildebeest",
+     "Wildebeest"
+    ],
+    [
+     "Giraffe",
+     "Zirafah"
+    ]
+   ],
+   "a": 2,
+   "xe": "Over a million make the journey each year.",
+   "xm": "Lebih sejuta melakukan perjalanan setiap tahun."
+  },
+  {
+   "k": "aw2-057",
+   "t": "MC",
+   "d": "H",
+   "en": "Which is the largest elephant species?",
+   "ms": "Apakah spesies gajah terbesar?",
+   "o": [
+    [
+     "African bush elephant",
+     "Gajah semak Afrika"
+    ],
+    [
+     "Borneo pygmy elephant",
+     "Gajah pigmi Borneo"
+    ],
+    [
+     "African forest elephant",
+     "Gajah hutan Afrika"
+    ],
+    [
+     "Asian elephant",
+     "Gajah Asia"
+    ]
+   ],
+   "a": 0,
+   "xe": "It is the largest land animal.",
+   "xm": "Ia haiwan darat terbesar."
+  },
+  {
+   "k": "aw2-058",
+   "t": "MC",
+   "d": "H",
+   "en": "Where is the Borneo pygmy elephant mainly found?",
+   "ms": "Di manakah gajah pigmi Borneo kebanyakannya ditemui?",
+   "o": [
+    [
+     "Sabah",
+     "Sabah"
+    ],
+    [
+     "Sarawak",
+     "Sarawak"
+    ],
+    [
+     "Johor",
+     "Johor"
+    ],
+    [
+     "Pahang",
+     "Pahang"
+    ]
+   ],
+   "a": 0,
+   "xe": "Mostly in north-eastern Borneo.",
+   "xm": "Kebanyakannya di timur laut Borneo."
+  },
+  {
+   "k": "aw2-059",
+   "t": "MC",
+   "d": "H",
+   "en": "What are an elephant's tusks made of?",
+   "ms": "Gading gajah diperbuat daripada apa?",
+   "o": [
+    [
+     "Bone",
+     "Tulang"
+    ],
+    [
+     "Keratin",
+     "Keratin"
+    ],
+    [
+     "Horn",
+     "Tanduk"
+    ],
+    [
+     "Ivory (teeth)",
+     "Gading (gigi)"
+    ]
+   ],
+   "a": 3,
+   "xe": "Tusks are long incisor teeth.",
+   "xm": "Gading ialah gigi kacip yang panjang."
+  },
+  {
+   "k": "aw2-060",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a rhinoceros horn made of?",
+   "ms": "Tanduk badak sumbu diperbuat daripada apa?",
+   "o": [
+    [
+     "Ivory",
+     "Gading"
+    ],
+    [
+     "Keratin",
+     "Keratin"
+    ],
+    [
+     "Cartilage",
+     "Rawan"
+    ],
+    [
+     "Bone",
+     "Tulang"
+    ]
+   ],
+   "a": 1,
+   "xe": "The same protein as hair and nails.",
+   "xm": "Protein yang sama dengan rambut dan kuku."
+  },
+  {
+   "k": "aw2-061",
+   "t": "MC",
+   "d": "H",
+   "en": "Which rhino species once lived in Malaysia and is now critically endangered?",
+   "ms": "Spesies badak manakah pernah hidup di Malaysia dan kini sangat terancam?",
+   "o": [
+    [
+     "White rhinoceros",
+     "Badak putih"
+    ],
+    [
+     "Black rhinoceros",
+     "Badak hitam"
+    ],
+    [
+     "Indian rhinoceros",
+     "Badak India"
+    ],
+    [
+     "Sumatran rhinoceros",
+     "Badak Sumatera"
+    ]
+   ],
+   "a": 3,
+   "xe": "Malaysia's last one died in 2019.",
+   "xm": "Yang terakhir di Malaysia mati pada 2019."
+  },
+  {
+   "k": "aw2-062",
+   "t": "MC",
+   "d": "H",
+   "en": "Which animal has the strongest sense of smell among these?",
+   "ms": "Haiwan manakah mempunyai deria bau paling kuat antara ini?",
+   "o": [
+    [
+     "Bloodhound",
+     "Anjing bloodhound"
+    ],
+    [
+     "Eagle",
+     "Helang"
+    ],
+    [
+     "Human",
+     "Manusia"
+    ],
+    [
+     "Cat",
+     "Kucing"
+    ]
+   ],
+   "a": 0,
+   "xe": "Bloodhounds can track scents days old.",
+   "xm": "Bloodhound boleh menjejak bau berhari-hari."
+  },
+  {
+   "k": "aw2-063",
+   "t": "MC",
+   "d": "H",
+   "en": "Which animal can live without drinking water for months, getting moisture from seeds?",
+   "ms": "Haiwan manakah boleh hidup tanpa minum air berbulan-bulan, mendapat lembapan daripada biji?",
+   "o": [
+    [
+     "Camel",
+     "Unta"
+    ],
+    [
+     "Tortoise",
+     "Kura-kura darat"
+    ],
+    [
+     "Desert fox",
+     "Musang padang pasir"
+    ],
+    [
+     "Kangaroo rat",
+     "Tikus kanggaru"
+    ]
+   ],
+   "a": 3,
+   "xe": "It may never drink at all.",
+   "xm": "Ia mungkin tidak pernah minum langsung."
+  },
+  {
+   "k": "aw2-064",
+   "t": "TF",
+   "d": "H",
+   "en": "A camel's hump is full of fat, not water.",
+   "ms": "Bonggol unta penuh lemak, bukan air.",
+   "a": true,
+   "xe": "The fat is an energy store.",
+   "xm": "Lemak itu simpanan tenaga."
+  },
+  {
+   "k": "aw2-065",
+   "t": "TF",
+   "d": "H",
+   "en": "Hippos sweat a red, sunscreen-like fluid.",
+   "ms": "Badak air berpeluh cecair merah seperti pelindung matahari.",
+   "a": true,
+   "xe": "Often called 'blood sweat', it is not blood.",
+   "xm": "Sering digelar 'peluh darah', ia bukan darah."
+  },
+  {
+   "k": "aw2-066",
+   "t": "TF",
+   "d": "H",
+   "en": "All birds can fly.",
+   "ms": "Semua burung boleh terbang.",
+   "a": false,
+   "xe": "Penguins, ostriches and kiwis cannot fly.",
+   "xm": "Penguin, burung unta dan kiwi tidak boleh terbang."
+  },
+  {
+   "k": "aw2-067",
+   "t": "TF",
+   "d": "H",
+   "en": "Gorillas are carnivores.",
+   "ms": "Gorila ialah karnivor.",
+   "a": false,
+   "xe": "Gorillas mostly eat plants.",
+   "xm": "Gorila kebanyakannya makan tumbuhan."
+  },
+  {
+   "k": "aw2-068",
+   "t": "TF",
+   "d": "H",
+   "en": "A group of zebras is sometimes called a 'dazzle'.",
+   "ms": "Sekumpulan zebra kadang-kadang dipanggil 'dazzle'.",
+   "a": true,
+   "xe": "Also called a herd.",
+   "xm": "Juga dipanggil herd."
+  },
+  {
+   "k": "aw2-069",
+   "t": "TF",
+   "d": "H",
+   "en": "Penguins are mammals.",
+   "ms": "Penguin ialah mamalia.",
+   "a": false,
+   "xe": "Penguins are birds.",
+   "xm": "Penguin ialah burung."
+  },
+  {
+   "k": "aw2-070",
+   "t": "TF",
+   "d": "H",
+   "en": "Kangaroos cannot walk backwards easily.",
+   "ms": "Kanggaru tidak boleh berjalan ke belakang dengan mudah.",
+   "a": true,
+   "xe": "Their tail and leg shape make it very hard.",
+   "xm": "Bentuk ekor dan kakinya menyukarkannya."
+  },
+  {
+   "k": "aw2-071",
+   "t": "TF",
+   "d": "H",
+   "en": "Tigers are the only big cats with stripes.",
+   "ms": "Harimau satu-satunya kucing besar berbelang.",
+   "a": true,
+   "xe": "Other big cats have spots or plain coats.",
+   "xm": "Kucing besar lain berbintik atau polos."
+  },
+  {
+   "k": "aw2-072",
+   "t": "TF",
+   "d": "H",
+   "en": "An ostrich can run faster than a horse.",
+   "ms": "Burung unta boleh berlari lebih laju daripada kuda.",
+   "a": true,
+   "xe": "Ostriches reach about 70 km/h.",
+   "xm": "Burung unta mencapai kira-kira 70 km/j."
+  },
+  {
+   "k": "aw2-073",
+   "t": "TF",
+   "d": "H",
+   "en": "Orangutans spend most of their lives on the ground.",
+   "ms": "Orang utan menghabiskan kebanyakan hidupnya di tanah.",
+   "a": false,
+   "xe": "They are the world's largest tree-dwelling animals.",
+   "xm": "Ia haiwan terbesar yang tinggal di pokok."
+  },
+  {
+   "k": "aw2-074",
+   "t": "TF",
+   "d": "H",
+   "en": "The Malayan tiger is found only in Peninsular Malaysia (and a bit of southern Thailand).",
+   "ms": "Harimau Malaya hanya ditemui di Semenanjung Malaysia (dan sedikit di selatan Thailand).",
+   "a": true,
+   "xe": "It is critically endangered.",
+   "xm": "Ia sangat terancam."
+  },
+  {
+   "k": "aw2-075",
+   "t": "TF",
+   "d": "H",
+   "en": "Crocodiles are found in Malaysia.",
+   "ms": "Buaya ditemui di Malaysia.",
+   "a": true,
+   "xe": "Saltwater crocodiles live in Sarawak, Sabah and the peninsula.",
+   "xm": "Buaya tembaga terdapat di Sarawak, Sabah dan semenanjung."
+  },
+  {
+   "k": "aw2-076",
+   "t": "TF",
+   "d": "H",
+   "en": "Elephants are afraid of mice.",
+   "ms": "Gajah takut tikus.",
+   "a": false,
+   "xe": "There is no good evidence for this myth.",
+   "xm": "Tiada bukti kukuh untuk mitos ini."
+  },
+  {
+   "k": "aw2-077",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many tentacles does a squid have, including the two long ones?",
+   "ms": "Berapakah sesungut sotong, termasuk dua yang panjang?",
+   "a": 10,
+   "xe": "Eight arms and two tentacles.",
+   "xm": "Lapan lengan dan dua sesungut."
+  },
+  {
+   "k": "aw2-078",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many toes does a cat usually have on each front paw?",
+   "ms": "Berapakah jari kucing biasanya pada setiap kaki hadapan?",
+   "a": 5,
+   "xe": "Five on the front, four on the back.",
+   "xm": "Lima di hadapan, empat di belakang."
+  },
+  {
+   "k": "aw2-079",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many species of big cats in the genus Panthera are there (lion, tiger, leopard, jaguar, snow leopard)?",
+   "ms": "Berapakah spesies kucing besar dalam genus Panthera (singa, harimau, harimau bintang, jaguar, harimau bintang salji)?",
+   "a": 5,
+   "xe": "Five living Panthera species.",
+   "xm": "Lima spesies Panthera yang masih hidup."
+  },
+  {
+   "k": "aw2-080",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many wings does a bee have?",
+   "ms": "Berapakah sayap lebah?",
+   "a": 4,
+   "xe": "Two pairs, hooked together in flight.",
+   "xm": "Dua pasang, bercantum ketika terbang."
+  },
+  {
+   "k": "aw2-081",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many stomachs (compartments) does a camel have?",
+   "ms": "Berapakah ruang perut unta?",
+   "a": 3,
+   "xe": "Camels have three compartments, not four.",
+   "xm": "Unta mempunyai tiga ruang, bukan empat."
+  },
+  {
+   "k": "aw2-082",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many hearts does a hagfish have?",
+   "ms": "Berapakah jantung ikan hagfish?",
+   "a": 4,
+   "xe": "One main heart and three accessory hearts.",
+   "xm": "Satu jantung utama dan tiga jantung tambahan."
+  },
+  {
+   "k": "aw2-083",
+   "t": "MC",
+   "d": "H",
+   "en": "Which slow-moving mammal hangs upside down in Central and South American trees?",
+   "ms": "Mamalia perlahan manakah bergantung terbalik di pokok Amerika Tengah dan Selatan?",
+   "o": [
+    [
+     "Koala",
+     "Koala"
+    ],
+    [
+     "Sloth",
+     "Sloth (kungkang)"
+    ],
+    [
+     "Lemur",
+     "Lemur"
+    ],
+    [
+     "Opossum",
+     "Opossum"
+    ]
+   ],
+   "a": 1,
+   "xe": "Sloths come down about once a week.",
+   "xm": "Sloth turun kira-kira seminggu sekali."
+  },
+  {
+   "k": "aw2-084",
+   "t": "MC",
+   "d": "H",
+   "en": "Which animal rolls into an armoured ball for protection?",
+   "ms": "Haiwan manakah bergulung menjadi bola berperisai untuk perlindungan?",
+   "o": [
+    [
+     "Mole",
+     "Tikus mondok"
+    ],
+    [
+     "Hedgehog",
+     "Landak susu"
+    ],
+    [
+     "Armadillo",
+     "Armadillo"
+    ],
+    [
+     "Tapir",
+     "Tapir"
+    ]
+   ],
+   "a": 2,
+   "xe": "The three-banded armadillo can roll fully.",
+   "xm": "Armadilo tiga jalur boleh bergulung sepenuhnya."
+  },
+  {
+   "k": "aw2-085",
+   "t": "MC",
+   "d": "H",
+   "en": "Which animal has a long sticky tongue to eat ants and termites in South America?",
+   "ms": "Haiwan manakah mempunyai lidah panjang melekit untuk makan semut di Amerika Selatan?",
+   "o": [
+    [
+     "Aardvark",
+     "Aardvark"
+    ],
+    [
+     "Tapir",
+     "Tapir"
+    ],
+    [
+     "Giant anteater",
+     "Tenggiling gergasi Amerika"
+    ],
+    [
+     "Sloth",
+     "Sloth"
+    ]
+   ],
+   "a": 2,
+   "xe": "Its tongue can reach about 60 cm.",
+   "xm": "Lidahnya boleh mencapai kira-kira 60 cm."
+  },
+  {
+   "k": "aw2-086",
+   "t": "MC",
+   "d": "H",
+   "en": "Which small African mammal stands upright to keep watch for predators?",
+   "ms": "Mamalia kecil Afrika manakah berdiri tegak untuk berjaga dari pemangsa?",
+   "o": [
+    [
+     "Mongoose",
+     "Cerpelai"
+    ],
+    [
+     "Hyrax",
+     "Hyrax"
+    ],
+    [
+     "Meerkat",
+     "Meerkat"
+    ],
+    [
+     "Prairie dog",
+     "Prairie dog"
+    ]
+   ],
+   "a": 2,
+   "xe": "Meerkats take turns as sentries.",
+   "xm": "Meerkat bergilir-gilir menjadi pengawal."
+  },
+  {
+   "k": "aw2-087",
+   "t": "MC",
+   "d": "H",
+   "en": "Which African animal is known for its 'laughing' call?",
+   "ms": "Haiwan Afrika manakah terkenal dengan bunyi seperti 'ketawa'?",
+   "o": [
+    [
+     "Spotted hyena",
+     "Dubuk tutul"
+    ],
+    [
+     "Jackal",
+     "Jackal"
+    ],
+    [
+     "Warthog",
+     "Warthog"
+    ],
+    [
+     "Baboon",
+     "Babun"
+    ]
+   ],
+   "a": 0,
+   "xe": "Hyenas are skilled hunters, not just scavengers.",
+   "xm": "Dubuk pemburu yang mahir, bukan sekadar pemakan bangkai."
+  },
+  {
+   "k": "aw2-088",
+   "t": "MC",
+   "d": "H",
+   "en": "Which whale has a long spiral tusk?",
+   "ms": "Paus manakah mempunyai gading berpintal yang panjang?",
+   "o": [
+    [
+     "Orca",
+     "Orca"
+    ],
+    [
+     "Narwhal",
+     "Narwhal"
+    ],
+    [
+     "Beluga",
+     "Beluga"
+    ],
+    [
+     "Sperm whale",
+     "Paus sperma"
+    ]
+   ],
+   "a": 1,
+   "xe": "The tusk is actually a tooth.",
+   "xm": "Gading itu sebenarnya gigi."
+  },
+  {
+   "k": "aw2-089",
+   "t": "MC",
+   "d": "H",
+   "en": "Which white Arctic whale is known as the 'canary of the sea' for its calls?",
+   "ms": "Paus putih Artik manakah digelar 'burung kenari laut' kerana bunyinya?",
+   "o": [
+    [
+     "Narwhal",
+     "Narwhal"
+    ],
+    [
+     "Humpback whale",
+     "Paus bongkok"
+    ],
+    [
+     "Beluga",
+     "Beluga"
+    ],
+    [
+     "Minke whale",
+     "Paus minke"
+    ]
+   ],
+   "a": 2,
+   "xe": "Belugas are very vocal.",
+   "xm": "Beluga sangat banyak berbunyi."
+  },
+  {
+   "k": "aw2-090",
+   "t": "MC",
+   "d": "H",
+   "en": "Which marine mammal, also called a sea cow, lives in Malaysian seagrass beds?",
+   "ms": "Mamalia laut manakah, juga digelar lembu laut, tinggal di padang rumput laut Malaysia?",
+   "o": [
+    [
+     "Seal",
+     "Anjing laut"
+    ],
+    [
+     "Dugong",
+     "Dugong"
+    ],
+    [
+     "Manatee",
+     "Manatee"
+    ],
+    [
+     "Walrus",
+     "Walrus"
+    ]
+   ],
+   "a": 1,
+   "xe": "Dugongs feed on seagrass.",
+   "xm": "Dugong memakan rumput laut."
+  },
+  {
+   "k": "aw2-091",
+   "t": "MC",
+   "d": "H",
+   "en": "Which large Arctic marine mammal has long tusks and whiskers?",
+   "ms": "Mamalia laut Artik besar manakah mempunyai gading panjang dan misai?",
+   "o": [
+    [
+     "Narwhal",
+     "Narwhal"
+    ],
+    [
+     "Elephant seal",
+     "Anjing laut gajah"
+    ],
+    [
+     "Sea lion",
+     "Singa laut"
+    ],
+    [
+     "Walrus",
+     "Walrus"
+    ]
+   ],
+   "a": 3,
+   "xe": "Tusks help it haul out onto ice.",
+   "xm": "Gading membantunya naik ke atas ais."
+  },
+  {
+   "k": "aw2-092",
+   "t": "MC",
+   "d": "H",
+   "en": "Which marine mammal uses stones as tools to crack open shellfish?",
+   "ms": "Mamalia laut manakah menggunakan batu sebagai alat untuk memecahkan kerang?",
+   "o": [
+    [
+     "Sea otter",
+     "Memerang laut"
+    ],
+    [
+     "Dolphin",
+     "Lumba-lumba"
+    ],
+    [
+     "Walrus",
+     "Walrus"
+    ],
+    [
+     "Seal",
+     "Anjing laut"
+    ]
+   ],
+   "a": 0,
+   "xe": "They float on their backs while eating.",
+   "xm": "Ia terapung terlentang semasa makan."
+  },
+  {
+   "k": "aw2-093",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Mexican salamander keeps its gills its whole life and can regrow limbs?",
+   "ms": "Salamander Mexico manakah mengekalkan insang seumur hidup dan boleh tumbuh semula anggota?",
+   "o": [
+    [
+     "Olm",
+     "Olm"
+    ],
+    [
+     "Axolotl",
+     "Axolotl"
+    ],
+    [
+     "Newt",
+     "Newt"
+    ],
+    [
+     "Mudpuppy",
+     "Mudpuppy"
+    ]
+   ],
+   "a": 1,
+   "xe": "It stays in its larval form.",
+   "xm": "Ia kekal dalam bentuk larva."
+  },
+  {
+   "k": "aw2-094",
+   "t": "MC",
+   "d": "H",
+   "en": "Which reptile can move its eyes independently of each other?",
+   "ms": "Reptilia manakah boleh menggerakkan matanya secara berasingan?",
+   "o": [
+    [
+     "Gecko",
+     "Cicak"
+    ],
+    [
+     "Monitor lizard",
+     "Biawak"
+    ],
+    [
+     "Chameleon",
+     "Sesumpah"
+    ],
+    [
+     "Iguana",
+     "Iguana"
+    ]
+   ],
+   "a": 2,
+   "xe": "It can look two ways at once.",
+   "xm": "Ia boleh melihat dua arah serentak."
+  },
+  {
+   "k": "aw2-095",
+   "t": "MC",
+   "d": "H",
+   "en": "How do geckos climb smooth walls?",
+   "ms": "Bagaimana cicak memanjat dinding licin?",
+   "o": [
+    [
+     "Suction cups",
+     "Cawan sedut"
+    ],
+    [
+     "Sticky glue",
+     "Gam melekit"
+    ],
+    [
+     "Sharp claws only",
+     "Kuku tajam sahaja"
+    ],
+    [
+     "Tiny hairs on their toes",
+     "Bulu halus di jari kaki"
+    ]
+   ],
+   "a": 3,
+   "xe": "Millions of tiny setae grip surfaces.",
+   "xm": "Berjuta-juta seta halus mencengkam permukaan."
+  },
+  {
+   "k": "aw2-096",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Australian bird has a call that sounds like laughter?",
+   "ms": "Burung Australia manakah mempunyai bunyi seperti ketawa?",
+   "o": [
+    [
+     "Kookaburra",
+     "Kookaburra"
+    ],
+    [
+     "Cockatoo",
+     "Kakaktua"
+    ],
+    [
+     "Emu",
+     "Emu"
+    ],
+    [
+     "Lyrebird",
+     "Lyrebird"
+    ]
+   ],
+   "a": 0,
+   "xe": "It is a large kingfisher.",
+   "xm": "Ia sejenis pekaka besar."
+  },
+  {
+   "k": "aw2-097",
+   "t": "MC",
+   "d": "H",
+   "en": "Which bird spreads a huge, colourful tail fan to attract mates?",
+   "ms": "Burung manakah mengembangkan ekor besar berwarna-warni untuk menarik pasangan?",
+   "o": [
+    [
+     "Parrot",
+     "Burung kakak tua"
+    ],
+    [
+     "Turkey",
+     "Ayam belanda"
+    ],
+    [
+     "Peacock",
+     "Merak"
+    ],
+    [
+     "Pheasant",
+     "Kuang"
+    ]
+   ],
+   "a": 2,
+   "xe": "Only males have the fancy train.",
+   "xm": "Hanya jantan mempunyai ekor cantik."
+  },
+  {
+   "k": "aw2-098",
+   "t": "MC",
+   "d": "H",
+   "en": "Which South American fish is famous for sharp teeth and feeding in groups?",
+   "ms": "Ikan Amerika Selatan manakah terkenal dengan gigi tajam dan makan berkumpulan?",
+   "o": [
+    [
+     "Barracuda",
+     "Ikan alu-alu"
+    ],
+    [
+     "Arapaima",
+     "Arapaima"
+    ],
+    [
+     "Catfish",
+     "Ikan keli"
+    ],
+    [
+     "Piranha",
+     "Piranha"
+    ]
+   ],
+   "a": 3,
+   "xe": "Its danger to people is often exaggerated.",
+   "xm": "Bahayanya kepada manusia sering dibesar-besarkan."
+  },
+  {
+   "k": "aw2-099",
+   "t": "MC",
+   "d": "H",
+   "en": "Which fish swims from the sea up rivers to spawn where it was born?",
+   "ms": "Ikan manakah berenang dari laut ke hulu sungai untuk bertelur di tempat ia dilahirkan?",
+   "o": [
+    [
+     "Sardine",
+     "Sardine"
+    ],
+    [
+     "Salmon",
+     "Salmon"
+    ],
+    [
+     "Tuna",
+     "Tuna"
+    ],
+    [
+     "Cod",
+     "Cod"
+    ]
+   ],
+   "a": 1,
+   "xe": "Salmon can sense their home river.",
+   "xm": "Salmon boleh mengesan sungai asalnya."
+  },
+  {
+   "k": "aw2-100",
+   "t": "MC",
+   "d": "H",
+   "en": "Which fish can produce an electric shock of hundreds of volts?",
+   "ms": "Ikan manakah boleh menghasilkan kejutan elektrik ratusan volt?",
+   "o": [
+    [
+     "Electric eel",
+     "Belut elektrik"
+    ],
+    [
+     "Catfish",
+     "Ikan keli"
+    ],
+    [
+     "Moray eel",
+     "Belut moray"
+    ],
+    [
+     "Lungfish",
+     "Ikan paru-paru"
+    ]
+   ],
+   "a": 0,
+   "xe": "Up to about 860 volts.",
+   "xm": "Sehingga kira-kira 860 volt."
+  },
+  {
+   "k": "aw2-101",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the scientific name of the lion?",
+   "ms": "Apakah nama saintifik singa?",
+   "o": [
+    [
+     "Panthera leo",
+     "Panthera leo"
+    ],
+    [
+     "Panthera pardus",
+     "Panthera pardus"
+    ],
+    [
+     "Felis catus",
+     "Felis catus"
+    ],
+    [
+     "Panthera tigris",
+     "Panthera tigris"
+    ]
+   ],
+   "a": 0,
+   "xe": "Panthera pardus is the leopard.",
+   "xm": "Panthera pardus ialah harimau bintang."
+  },
+  {
+   "k": "aw2-102",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the scientific name of the domestic cat?",
+   "ms": "Apakah nama saintifik kucing peliharaan?",
+   "o": [
+    [
+     "Panthera leo",
+     "Panthera leo"
+    ],
+    [
+     "Felis silvestris lybica",
+     "Felis silvestris lybica"
+    ],
+    [
+     "Felis catus",
+     "Felis catus"
+    ],
+    [
+     "Canis familiaris",
+     "Canis familiaris"
+    ]
+   ],
+   "a": 2,
+   "xe": "The domestic cat descends from the African wildcat.",
+   "xm": "Kucing peliharaan berasal daripada kucing liar Afrika."
+  },
+  {
+   "k": "aw2-103",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the scientific name for modern humans?",
+   "ms": "Apakah nama saintifik manusia moden?",
+   "o": [
+    [
+     "Homo neanderthalensis",
+     "Homo neanderthalensis"
+    ],
+    [
+     "Homo erectus",
+     "Homo erectus"
+    ],
+    [
+     "Homo habilis",
+     "Homo habilis"
+    ],
+    [
+     "Homo sapiens",
+     "Homo sapiens"
+    ]
+   ],
+   "a": 3,
+   "xe": "Latin for 'wise man'.",
+   "xm": "Latin untuk 'manusia bijak'."
+  },
+  {
+   "k": "aw2-104",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the scientific name of the Bornean orangutan?",
+   "ms": "Apakah nama saintifik orang utan Borneo?",
+   "o": [
+    [
+     "Pan troglodytes",
+     "Pan troglodytes"
+    ],
+    [
+     "Gorilla gorilla",
+     "Gorilla gorilla"
+    ],
+    [
+     "Pongo abelii",
+     "Pongo abelii"
+    ],
+    [
+     "Pongo pygmaeus",
+     "Pongo pygmaeus"
+    ]
+   ],
+   "a": 3,
+   "xe": "Pongo abelii is the Sumatran orangutan.",
+   "xm": "Pongo abelii ialah orang utan Sumatera."
+  },
+  {
+   "k": "aw2-105",
+   "t": "MC",
+   "d": "X",
+   "en": "Which orangutan species was described as new to science in 2017?",
+   "ms": "Spesies orang utan manakah diperihalkan sebagai spesies baharu pada 2017?",
+   "o": [
+    [
+     "Tapanuli orangutan",
+     "Orang utan Tapanuli"
+    ],
+    [
+     "Bornean orangutan",
+     "Orang utan Borneo"
+    ],
+    [
+     "Sumatran orangutan",
+     "Orang utan Sumatera"
+    ],
+    [
+     "Javan orangutan",
+     "Orang utan Jawa"
+    ]
+   ],
+   "a": 0,
+   "xe": "Found only in North Sumatra.",
+   "xm": "Hanya ditemui di Sumatera Utara."
+  },
+  {
+   "k": "aw2-106",
+   "t": "MC",
+   "d": "X",
+   "en": "Who devised the two-part (binomial) system for naming species?",
+   "ms": "Siapakah mencipta sistem penamaan spesies dua bahagian (binomial)?",
+   "o": [
+    [
+     "Jean-Baptiste Lamarck",
+     "Jean-Baptiste Lamarck"
+    ],
+    [
+     "Charles Darwin",
+     "Charles Darwin"
+    ],
+    [
+     "Gregor Mendel",
+     "Gregor Mendel"
+    ],
+    [
+     "Carl Linnaeus",
+     "Carl Linnaeus"
+    ]
+   ],
+   "a": 3,
+   "xe": "Introduced in the 1750s.",
+   "xm": "Diperkenalkan pada 1750-an."
+  },
+  {
+   "k": "aw2-107",
+   "t": "MC",
+   "d": "X",
+   "en": "Which is the correct order of classification from broadest to narrowest?",
+   "ms": "Manakah susunan pengelasan yang betul dari paling luas ke paling sempit?",
+   "o": [
+    [
+     "Kingdom, class, phylum, family, order, genus, species",
+     "Alam, kelas, filum, famili, order, genus, spesies"
+    ],
+    [
+     "Kingdom, phylum, class, order, family, genus, species",
+     "Alam, filum, kelas, order, famili, genus, spesies"
+    ],
+    [
+     "Kingdom, phylum, order, class, family, species, genus",
+     "Alam, filum, order, kelas, famili, spesies, genus"
+    ],
+    [
+     "Phylum, kingdom, class, order, genus, family, species",
+     "Filum, alam, kelas, order, genus, famili, spesies"
+    ]
+   ],
+   "a": 1,
+   "xe": "'King Philip Came Over For Good Soup.'",
+   "xm": "'King Philip Came Over For Good Soup.'"
+  },
+  {
+   "k": "aw2-108",
+   "t": "MC",
+   "d": "X",
+   "en": "Which phylum do insects, spiders and crabs all belong to?",
+   "ms": "Filum manakah merangkumi serangga, labah-labah dan ketam?",
+   "o": [
+    [
+     "Chordata",
+     "Chordata"
+    ],
+    [
+     "Annelida",
+     "Annelida"
+    ],
+    [
+     "Arthropoda",
+     "Arthropoda"
+    ],
+    [
+     "Mollusca",
+     "Mollusca"
+    ]
+   ],
+   "a": 2,
+   "xe": "Arthropods have jointed legs.",
+   "xm": "Artropod mempunyai kaki bersendi."
+  },
+  {
+   "k": "aw2-109",
+   "t": "MC",
+   "d": "X",
+   "en": "Earthworms belong to which phylum?",
+   "ms": "Cacing tanah tergolong dalam filum manakah?",
+   "o": [
+    [
+     "Platyhelminthes",
+     "Platyhelminthes"
+    ],
+    [
+     "Nematoda",
+     "Nematoda"
+    ],
+    [
+     "Annelida",
+     "Annelida"
+    ],
+    [
+     "Arthropoda",
+     "Arthropoda"
+    ]
+   ],
+   "a": 2,
+   "xe": "Annelids are segmented worms.",
+   "xm": "Annelida ialah cacing bersegmen."
+  },
+  {
+   "k": "aw2-110",
+   "t": "MC",
+   "d": "X",
+   "en": "Which group of mammals lays eggs?",
+   "ms": "Kumpulan mamalia manakah bertelur?",
+   "o": [
+    [
+     "Rodents",
+     "Rodensia"
+    ],
+    [
+     "Marsupials",
+     "Marsupial"
+    ],
+    [
+     "Monotremes",
+     "Monotremata"
+    ],
+    [
+     "Placentals",
+     "Plasenta"
+    ]
+   ],
+   "a": 2,
+   "xe": "The platypus and echidnas.",
+   "xm": "Platipus dan ekidna."
+  },
+  {
+   "k": "aw2-111",
+   "t": "MC",
+   "d": "X",
+   "en": "Which venomous feature does the male platypus have?",
+   "ms": "Ciri berbisa apakah dimiliki platipus jantan?",
+   "o": [
+    [
+     "Spurs on its hind legs",
+     "Taji di kaki belakang"
+    ],
+    [
+     "Toxic skin",
+     "Kulit toksik"
+    ],
+    [
+     "Fangs",
+     "Taring"
+    ],
+    [
+     "A stinging tail",
+     "Ekor penyengat"
+    ]
+   ],
+   "a": 0,
+   "xe": "The spurs deliver painful venom.",
+   "xm": "Taji itu menyuntik bisa yang menyakitkan."
+  },
+  {
+   "k": "aw2-112",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Australian marsupial produces cube-shaped droppings?",
+   "ms": "Marsupial Australia manakah menghasilkan najis berbentuk kiub?",
+   "o": [
+    [
+     "Koala",
+     "Koala"
+    ],
+    [
+     "Kangaroo",
+     "Kanggaru"
+    ],
+    [
+     "Tasmanian devil",
+     "Syaitan Tasmania"
+    ],
+    [
+     "Wombat",
+     "Wombat"
+    ]
+   ],
+   "a": 3,
+   "xe": "The cubes stack without rolling away.",
+   "xm": "Kiub itu boleh disusun tanpa bergolek."
+  },
+  {
+   "k": "aw2-113",
+   "t": "MC",
+   "d": "X",
+   "en": "Which carnivorous marsupial is famous for its screeches and lives on an Australian island state?",
+   "ms": "Marsupial karnivor manakah terkenal dengan jeritan dan tinggal di sebuah negeri pulau Australia?",
+   "o": [
+    [
+     "Thylacine",
+     "Thylacine"
+    ],
+    [
+     "Tasmanian devil",
+     "Syaitan Tasmania"
+    ],
+    [
+     "Numbat",
+     "Numbat"
+    ],
+    [
+     "Quoll",
+     "Quoll"
+    ]
+   ],
+   "a": 1,
+   "xe": "Threatened by a facial tumour disease.",
+   "xm": "Terancam oleh penyakit tumor muka."
+  },
+  {
+   "k": "aw2-114",
+   "t": "MC",
+   "d": "X",
+   "en": "Which striped marsupial predator was declared extinct after the last known one died in 1936?",
+   "ms": "Pemangsa marsupial berbelang manakah diisytiharkan pupus selepas yang terakhir mati pada 1936?",
+   "o": [
+    [
+     "Thylacine (Tasmanian tiger)",
+     "Thylacine (harimau Tasmania)"
+    ],
+    [
+     "Quagga",
+     "Quagga"
+    ],
+    [
+     "Numbat",
+     "Numbat"
+    ],
+    [
+     "Dodo",
+     "Dodo"
+    ]
+   ],
+   "a": 0,
+   "xe": "It died in Hobart Zoo.",
+   "xm": "Ia mati di Zoo Hobart."
+  },
+  {
+   "k": "aw2-115",
+   "t": "MC",
+   "d": "X",
+   "en": "Which extinct relative of the zebra had stripes only on its front half?",
+   "ms": "Saudara zebra yang pupus manakah hanya berbelang di bahagian hadapan?",
+   "o": [
+    [
+     "Thylacine",
+     "Thylacine"
+    ],
+    [
+     "Quagga",
+     "Quagga"
+    ],
+    [
+     "Okapi",
+     "Okapi"
+    ],
+    [
+     "Onager",
+     "Onager"
+    ]
+   ],
+   "a": 1,
+   "xe": "The last died in 1883.",
+   "xm": "Yang terakhir mati pada 1883."
+  },
+  {
+   "k": "aw2-116",
+   "t": "MC",
+   "d": "X",
+   "en": "Which animal is the giraffe's closest living relative?",
+   "ms": "Haiwan manakah saudara terdekat zirafah yang masih hidup?",
+   "o": [
+    [
+     "Zebra",
+     "Zebra"
+    ],
+    [
+     "Okapi",
+     "Okapi"
+    ],
+    [
+     "Antelope",
+     "Antelop"
+    ],
+    [
+     "Camel",
+     "Unta"
+    ]
+   ],
+   "a": 1,
+   "xe": "It lives in the Congo rainforest.",
+   "xm": "Ia tinggal di hutan hujan Congo."
+  },
+  {
+   "k": "aw2-117",
+   "t": "MC",
+   "d": "X",
+   "en": "Which bird, once numbering in billions in North America, went extinct in 1914?",
+   "ms": "Burung manakah, pernah berbilion di Amerika Utara, pupus pada 1914?",
+   "o": [
+    [
+     "Carolina parakeet",
+     "Parakit Carolina"
+    ],
+    [
+     "Passenger pigeon",
+     "Merpati penumpang"
+    ],
+    [
+     "Great auk",
+     "Great auk"
+    ],
+    [
+     "Dodo",
+     "Dodo"
+    ]
+   ],
+   "a": 1,
+   "xe": "The last one, Martha, died in Cincinnati Zoo.",
+   "xm": "Yang terakhir, Martha, mati di Zoo Cincinnati."
+  },
+  {
+   "k": "aw2-118",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the heaviest flying bird?",
+   "ms": "Apakah burung terbang paling berat?",
+   "o": [
+    [
+     "Kori bustard or great bustard",
+     "Kori bustard atau great bustard"
+    ],
+    [
+     "Andean condor",
+     "Kondor Andes"
+    ],
+    [
+     "Wandering albatross",
+     "Albatros pengembara"
+    ],
+    [
+     "Mute swan",
+     "Angsa bisu"
+    ]
+   ],
+   "a": 0,
+   "xe": "Bustards can exceed 18 kg.",
+   "xm": "Bustard boleh melebihi 18 kg."
+  },
+  {
+   "k": "aw2-119",
+   "t": "MC",
+   "d": "X",
+   "en": "Which nocturnal flightless parrot from New Zealand is critically endangered?",
+   "ms": "Burung kakak tua malam tidak boleh terbang dari New Zealand manakah sangat terancam?",
+   "o": [
+    [
+     "Kaka",
+     "Kaka"
+    ],
+    [
+     "Kea",
+     "Kea"
+    ],
+    [
+     "Kiwi",
+     "Kiwi"
+    ],
+    [
+     "Kakapo",
+     "Kakapo"
+    ]
+   ],
+   "a": 3,
+   "xe": "Fewer than 300 exist.",
+   "xm": "Kurang daripada 300 ekor wujud.",
+   "s": "R"
+  },
+  {
+   "k": "aw2-120",
+   "t": "MC",
+   "d": "X",
+   "en": "Which bird lays its eggs in other birds' nests?",
+   "ms": "Burung manakah bertelur dalam sarang burung lain?",
+   "o": [
+    [
+     "Kingfisher",
+     "Pekaka"
+    ],
+    [
+     "Swallow",
+     "Layang-layang"
+    ],
+    [
+     "Sparrow",
+     "Burung pipit"
+    ],
+    [
+     "Cuckoo",
+     "Sewah"
+    ]
+   ],
+   "a": 3,
+   "xe": "This is called brood parasitism.",
+   "xm": "Ini dipanggil parasitisme induk."
+  },
+  {
+   "k": "aw2-121",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian hornbill has a solid, ivory-like casque?",
+   "ms": "Burung enggang Malaysia manakah mempunyai tanduk padat seperti gading?",
+   "o": [
+    [
+     "Helmeted hornbill",
+     "Enggang tebang mentua"
+    ],
+    [
+     "Great hornbill",
+     "Enggang papan"
+    ],
+    [
+     "Rhinoceros hornbill",
+     "Enggang badak"
+    ],
+    [
+     "Wreathed hornbill",
+     "Enggang gunung"
+    ]
+   ],
+   "a": 0,
+   "xe": "Its casque is called 'hornbill ivory'.",
+   "xm": "Tanduknya dipanggil 'gading enggang'."
+  },
+  {
+   "k": "aw2-122",
+   "t": "MC",
+   "d": "X",
+   "en": "What is unusual about the female hornbill when nesting?",
+   "ms": "Apakah keunikan enggang betina ketika bersarang?",
+   "o": [
+    [
+     "It lays eggs in water",
+     "Ia bertelur dalam air"
+    ],
+    [
+     "It nests on the ground",
+     "Ia bersarang di tanah"
+    ],
+    [
+     "It seals itself inside the tree hole",
+     "Ia menutup dirinya dalam lubang pokok"
+    ],
+    [
+     "It leaves the eggs to the male",
+     "Ia menyerahkan telur kepada jantan"
+    ]
+   ],
+   "a": 2,
+   "xe": "The male feeds her through a slit.",
+   "xm": "Jantan memberi makan melalui celah."
+  },
+  {
+   "k": "aw2-123",
+   "t": "MC",
+   "d": "X",
+   "en": "Which bird has the longest bill relative to its body?",
+   "ms": "Burung manakah mempunyai paruh paling panjang berbanding badannya?",
+   "o": [
+    [
+     "Kiwi",
+     "Kiwi"
+    ],
+    [
+     "Toucan",
+     "Tukan"
+    ],
+    [
+     "Pelican",
+     "Undan"
+    ],
+    [
+     "Sword-billed hummingbird",
+     "Burung madu paruh pedang"
+    ]
+   ],
+   "a": 3,
+   "xe": "Its bill is longer than its body.",
+   "xm": "Paruhnya lebih panjang daripada badannya."
+  },
+  {
+   "k": "aw2-124",
+   "t": "MC",
+   "d": "X",
+   "en": "Which bird is known to use a twig or cactus spine as a tool to get insects?",
+   "ms": "Burung manakah menggunakan ranting atau duri kaktus sebagai alat untuk mendapatkan serangga?",
+   "o": [
+    [
+     "Peacock",
+     "Merak"
+    ],
+    [
+     "Albatross",
+     "Albatros"
+    ],
+    [
+     "Woodpecker finch",
+     "Finch belatuk"
+    ],
+    [
+     "Ostrich",
+     "Burung unta"
+    ]
+   ],
+   "a": 2,
+   "xe": "Found on the Galápagos.",
+   "xm": "Ditemui di Galápagos."
+  },
+  {
+   "k": "aw2-125",
+   "t": "MC",
+   "d": "X",
+   "en": "Which bird is widely considered the most intelligent, solving multi-step puzzles?",
+   "ms": "Burung manakah dianggap paling pintar, boleh menyelesaikan teka-teki berbilang langkah?",
+   "o": [
+    [
+     "Chicken",
+     "Ayam"
+    ],
+    [
+     "Pigeon",
+     "Merpati"
+    ],
+    [
+     "Flamingo",
+     "Flamingo"
+    ],
+    [
+     "New Caledonian crow",
+     "Gagak New Caledonia"
+    ]
+   ],
+   "a": 3,
+   "xe": "They craft hooked tools.",
+   "xm": "Ia membuat alat bercangkuk."
+  },
+  {
+   "k": "aw2-126",
+   "t": "MC",
+   "d": "X",
+   "en": "Which mammal has the highest known bite force?",
+   "ms": "Mamalia manakah mempunyai daya gigitan tertinggi yang diketahui?",
+   "o": [
+    [
+     "Grizzly bear",
+     "Beruang grizzly"
+    ],
+    [
+     "Lion",
+     "Singa"
+    ],
+    [
+     "Gorilla",
+     "Gorilla"
+    ],
+    [
+     "Hippopotamus",
+     "Badak air"
+    ]
+   ],
+   "a": 3,
+   "xe": "Over 8,000 newtons have been estimated.",
+   "xm": "Lebih 8,000 newton dianggarkan.",
+   "s": "R"
+  },
+  {
+   "k": "aw2-127",
+   "t": "MC",
+   "d": "X",
+   "en": "Which animal is responsible for the most human deaths each year?",
+   "ms": "Haiwan manakah menyebabkan kematian manusia paling banyak setiap tahun?",
+   "o": [
+    [
+     "Shark",
+     "Jerung"
+    ],
+    [
+     "Mosquito",
+     "Nyamuk"
+    ],
+    [
+     "Snake",
+     "Ular"
+    ],
+    [
+     "Crocodile",
+     "Buaya"
+    ]
+   ],
+   "a": 1,
+   "xe": "By spreading diseases like malaria.",
+   "xm": "Dengan menyebarkan penyakit seperti malaria."
+  },
+  {
+   "k": "aw2-128",
+   "t": "MC",
+   "d": "X",
+   "en": "Which large African animal kills more people than lions do each year?",
+   "ms": "Haiwan besar Afrika manakah membunuh lebih ramai manusia berbanding singa setiap tahun?",
+   "o": [
+    [
+     "Hippopotamus",
+     "Badak air"
+    ],
+    [
+     "Zebra",
+     "Zebra"
+    ],
+    [
+     "Gorilla",
+     "Gorilla"
+    ],
+    [
+     "Giraffe",
+     "Zirafah"
+    ]
+   ],
+   "a": 0,
+   "xe": "Hippos are very territorial.",
+   "xm": "Badak air sangat mempertahankan kawasan."
+  },
+  {
+   "k": "aw2-129",
+   "t": "MC",
+   "d": "X",
+   "en": "How do sharks keep from sinking, given they have no swim bladder?",
+   "ms": "Bagaimana jerung tidak tenggelam walaupun tiada pundi renang?",
+   "o": [
+    [
+     "An oily liver",
+     "Hati berminyak"
+    ],
+    [
+     "Air in their bones",
+     "Udara dalam tulang"
+    ],
+    [
+     "Gas in their stomach",
+     "Gas dalam perut"
+    ],
+    [
+     "Large fins only",
+     "Sirip besar sahaja"
+    ]
+   ],
+   "a": 0,
+   "xe": "Their liver oil helps buoyancy.",
+   "xm": "Minyak hatinya membantu keapungan."
+  },
+  {
+   "k": "aw2-130",
+   "t": "MC",
+   "d": "X",
+   "en": "Which shark is the largest predatory fish?",
+   "ms": "Jerung manakah ikan pemangsa terbesar?",
+   "o": [
+    [
+     "Hammerhead shark",
+     "Jerung tukul"
+    ],
+    [
+     "Great white shark",
+     "Jerung putih besar"
+    ],
+    [
+     "Tiger shark",
+     "Jerung harimau"
+    ],
+    [
+     "Bull shark",
+     "Jerung lembu"
+    ]
+   ],
+   "a": 1,
+   "xe": "Whale sharks are bigger but eat plankton.",
+   "xm": "Jerung paus lebih besar tetapi memakan plankton."
+  },
+  {
+   "k": "aw2-131",
+   "t": "MC",
+   "d": "X",
+   "en": "Which shark can live in fresh water and swims up rivers?",
+   "ms": "Jerung manakah boleh hidup dalam air tawar dan berenang ke hulu sungai?",
+   "o": [
+    [
+     "Bull shark",
+     "Jerung lembu"
+    ],
+    [
+     "Great white shark",
+     "Jerung putih besar"
+    ],
+    [
+     "Nurse shark",
+     "Jerung jururawat"
+    ],
+    [
+     "Mako shark",
+     "Jerung mako"
+    ]
+   ],
+   "a": 0,
+   "xe": "Found far up the Amazon and Mississippi.",
+   "xm": "Ditemui jauh di hulu Amazon dan Mississippi."
+  },
+  {
+   "k": "aw2-132",
+   "t": "MC",
+   "d": "X",
+   "en": "Which shark may live for around 400 years, the longest of any vertebrate?",
+   "ms": "Jerung manakah mungkin hidup kira-kira 400 tahun, terlama antara vertebrata?",
+   "o": [
+    [
+     "Basking shark",
+     "Jerung berjemur"
+    ],
+    [
+     "Tiger shark",
+     "Jerung harimau"
+    ],
+    [
+     "Whale shark",
+     "Jerung paus"
+    ],
+    [
+     "Greenland shark",
+     "Jerung Greenland"
+    ]
+   ],
+   "a": 3,
+   "xe": "It grows about 1 cm a year.",
+   "xm": "Ia membesar kira-kira 1 cm setahun."
+  },
+  {
+   "k": "aw2-133",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the largest invertebrate?",
+   "ms": "Apakah invertebrata terbesar?",
+   "o": [
+    [
+     "Lion's mane jellyfish",
+     "Obor-obor surai singa"
+    ],
+    [
+     "Giant Pacific octopus",
+     "Sotong kurita gergasi Pasifik"
+    ],
+    [
+     "Japanese spider crab",
+     "Ketam labah-labah Jepun"
+    ],
+    [
+     "Colossal squid",
+     "Sotong kolosal"
+    ]
+   ],
+   "a": 3,
+   "xe": "It can weigh about 500 kg.",
+   "xm": "Ia boleh mencecah kira-kira 500 kg."
+  },
+  {
+   "k": "aw2-134",
+   "t": "MC",
+   "d": "X",
+   "en": "Which crab has the largest leg span?",
+   "ms": "Ketam manakah mempunyai rentang kaki paling besar?",
+   "o": [
+    [
+     "Mud crab",
+     "Ketam bakau"
+    ],
+    [
+     "Coconut crab",
+     "Ketam kelapa"
+    ],
+    [
+     "King crab",
+     "Ketam raja"
+    ],
+    [
+     "Japanese spider crab",
+     "Ketam labah-labah Jepun"
+    ]
+   ],
+   "a": 3,
+   "xe": "Up to about 3.7 m across.",
+   "xm": "Sehingga kira-kira 3.7 m."
+  },
+  {
+   "k": "aw2-135",
+   "t": "MC",
+   "d": "X",
+   "en": "Which is the largest land-living arthropod?",
+   "ms": "Apakah artropod darat terbesar?",
+   "o": [
+    [
+     "Coconut crab",
+     "Ketam kelapa"
+    ],
+    [
+     "Giant centipede",
+     "Lipan gergasi"
+    ],
+    [
+     "Emperor scorpion",
+     "Kala jengking maharaja"
+    ],
+    [
+     "Goliath beetle",
+     "Kumbang Goliath"
+    ]
+   ],
+   "a": 0,
+   "xe": "It can crack coconuts.",
+   "xm": "Ia boleh memecahkan kelapa."
+  },
+  {
+   "k": "aw2-136",
+   "t": "MC",
+   "d": "X",
+   "en": "Which jellyfish can effectively reverse its ageing?",
+   "ms": "Obor-obor manakah boleh membalikkan proses penuaannya?",
+   "o": [
+    [
+     "Moon jellyfish",
+     "Obor-obor bulan"
+    ],
+    [
+     "Turritopsis dohrnii",
+     "Turritopsis dohrnii"
+    ],
+    [
+     "Box jellyfish",
+     "Obor-obor kotak"
+    ],
+    [
+     "Portuguese man o' war",
+     "Portuguese man o' war"
+    ]
+   ],
+   "a": 1,
+   "xe": "Nicknamed the 'immortal jellyfish'.",
+   "xm": "Digelar 'obor-obor abadi'."
+  },
+  {
+   "k": "aw2-137",
+   "t": "MC",
+   "d": "X",
+   "en": "The Portuguese man o' war is not a true jellyfish. What is it?",
+   "ms": "Portuguese man o' war bukan obor-obor sebenar. Apakah ia?",
+   "o": [
+    [
+     "A sea slug",
+     "Siput laut"
+    ],
+    [
+     "A fish",
+     "Ikan"
+    ],
+    [
+     "A squid",
+     "Sotong"
+    ],
+    [
+     "A colony of organisms (siphonophore)",
+     "Koloni organisma (sifonofor)"
+    ]
+   ],
+   "a": 3,
+   "xe": "It is made of many specialised zooids.",
+   "xm": "Ia terdiri daripada banyak zooid khusus."
+  },
+  {
+   "k": "aw2-138",
+   "t": "MC",
+   "d": "X",
+   "en": "Which jellyfish is considered the most venomous marine animal?",
+   "ms": "Obor-obor manakah dianggap haiwan laut paling berbisa?",
+   "o": [
+    [
+     "Comb jelly",
+     "Jeli sikat"
+    ],
+    [
+     "Moon jellyfish",
+     "Obor-obor bulan"
+    ],
+    [
+     "Box jellyfish",
+     "Obor-obor kotak"
+    ],
+    [
+     "Lion's mane jellyfish",
+     "Obor-obor surai singa"
+    ]
+   ],
+   "a": 2,
+   "xe": "Found in Australian and Southeast Asian waters.",
+   "xm": "Ditemui di perairan Australia dan Asia Tenggara."
+  },
+  {
+   "k": "aw2-139",
+   "t": "MC",
+   "d": "X",
+   "en": "Which mollusc can change colour and texture to hide, and has W-shaped pupils?",
+   "ms": "Moluska manakah boleh menukar warna dan tekstur untuk bersembunyi, dan mempunyai anak mata berbentuk W?",
+   "o": [
+    [
+     "Nautilus",
+     "Nautilus"
+    ],
+    [
+     "Cuttlefish",
+     "Sotong katak"
+    ],
+    [
+     "Clam",
+     "Kepah"
+    ],
+    [
+     "Sea slug",
+     "Siput laut"
+    ]
+   ],
+   "a": 1,
+   "xe": "Cuttlefish are masters of camouflage.",
+   "xm": "Sotong katak pakar penyamaran."
+  },
+  {
+   "k": "aw2-140",
+   "t": "MC",
+   "d": "X",
+   "en": "Which shelled relative of the octopus has been called a 'living fossil'?",
+   "ms": "Saudara sotong kurita bercangkerang manakah digelar 'fosil hidup'?",
+   "o": [
+    [
+     "Nautilus",
+     "Nautilus"
+    ],
+    [
+     "Ammonite",
+     "Ammonite"
+    ],
+    [
+     "Cuttlefish",
+     "Sotong katak"
+    ],
+    [
+     "Argonaut",
+     "Argonaut"
+    ]
+   ],
+   "a": 0,
+   "xe": "Its design has changed little in millions of years.",
+   "xm": "Rekaannya sedikit berubah selama berjuta tahun."
+  },
+  {
+   "k": "aw2-141",
+   "t": "MC",
+   "d": "X",
+   "en": "Which fish was thought extinct for 66 million years until found alive in 1938?",
+   "ms": "Ikan manakah disangka pupus 66 juta tahun sehingga ditemui hidup pada 1938?",
+   "o": [
+    [
+     "Lungfish",
+     "Ikan paru-paru"
+    ],
+    [
+     "Arapaima",
+     "Arapaima"
+    ],
+    [
+     "Coelacanth",
+     "Coelacanth"
+    ],
+    [
+     "Sturgeon",
+     "Sturgeon"
+    ]
+   ],
+   "a": 2,
+   "xe": "Caught off South Africa.",
+   "xm": "Ditangkap di luar Afrika Selatan."
+  },
+  {
+   "k": "aw2-142",
+   "t": "MC",
+   "d": "X",
+   "en": "Which is the largest freshwater fish, found in South America, that breathes air?",
+   "ms": "Ikan air tawar terbesar manakah, ditemui di Amerika Selatan, yang bernafas dengan udara?",
+   "o": [
+    [
+     "Beluga sturgeon",
+     "Sturgeon beluga"
+    ],
+    [
+     "Mekong giant catfish",
+     "Ikan keli gergasi Mekong"
+    ],
+    [
+     "Nile perch",
+     "Nile perch"
+    ],
+    [
+     "Arapaima",
+     "Arapaima"
+    ]
+   ],
+   "a": 3,
+   "xe": "It must surface to breathe.",
+   "xm": "Ia mesti timbul untuk bernafas."
+  },
+  {
+   "k": "aw2-143",
+   "t": "MC",
+   "d": "X",
+   "en": "Which fish produces the most eggs at once, hundreds of millions?",
+   "ms": "Ikan manakah menghasilkan telur paling banyak sekali gus, ratusan juta?",
+   "o": [
+    [
+     "Tuna",
+     "Tuna"
+    ],
+    [
+     "Ocean sunfish",
+     "Ikan matahari"
+    ],
+    [
+     "Salmon",
+     "Salmon"
+    ],
+    [
+     "Cod",
+     "Cod"
+    ]
+   ],
+   "a": 1,
+   "xe": "Up to about 300 million eggs.",
+   "xm": "Sehingga kira-kira 300 juta telur."
+  },
+  {
+   "k": "aw2-144",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian freshwater fish is prized and called 'king of river fish'?",
+   "ms": "Ikan air tawar Malaysia manakah sangat bernilai dan digelar 'raja ikan sungai'?",
+   "o": [
+    [
+     "Patin",
+     "Patin"
+    ],
+    [
+     "Empurau",
+     "Empurau"
+    ],
+    [
+     "Keli",
+     "Keli"
+    ],
+    [
+     "Tilapia",
+     "Tilapia"
+    ]
+   ],
+   "a": 1,
+   "xe": "Empurau can sell for over RM1,000 per kg.",
+   "xm": "Empurau boleh dijual melebihi RM1,000 sekilogram."
+  },
+  {
+   "k": "aw2-145",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian fish can 'walk' on mud and climb mangrove roots?",
+   "ms": "Ikan Malaysia manakah boleh 'berjalan' di lumpur dan memanjat akar bakau?",
+   "o": [
+    [
+     "Snakehead",
+     "Ikan haruan"
+    ],
+    [
+     "Mudskipper",
+     "Ikan belacak"
+    ],
+    [
+     "Archerfish",
+     "Ikan sumpit"
+    ],
+    [
+     "Catfish",
+     "Ikan keli"
+    ]
+   ],
+   "a": 1,
+   "xe": "It breathes through its skin and mouth lining.",
+   "xm": "Ia bernafas melalui kulit dan lapisan mulut."
+  },
+  {
+   "k": "aw2-146",
+   "t": "MC",
+   "d": "X",
+   "en": "Which fish shoots jets of water to knock insects off leaves?",
+   "ms": "Ikan manakah menyemburkan air untuk menjatuhkan serangga dari daun?",
+   "o": [
+    [
+     "Mudskipper",
+     "Ikan belacak"
+    ],
+    [
+     "Pufferfish",
+     "Ikan buntal"
+    ],
+    [
+     "Gourami",
+     "Kalui"
+    ],
+    [
+     "Archerfish",
+     "Ikan sumpit"
+    ]
+   ],
+   "a": 3,
+   "xe": "It corrects for light refraction.",
+   "xm": "Ia mengambil kira pembiasan cahaya."
+  },
+  {
+   "k": "aw2-147",
+   "t": "MC",
+   "d": "X",
+   "en": "Which insect is the fastest flier, reaching around 50 km/h?",
+   "ms": "Serangga manakah penerbang terpantas, kira-kira 50 km/j?",
+   "o": [
+    [
+     "Housefly",
+     "Lalat rumah"
+    ],
+    [
+     "Dragonfly",
+     "Pepatung"
+    ],
+    [
+     "Monarch butterfly",
+     "Rama-rama raja"
+    ],
+    [
+     "Honeybee",
+     "Lebah madu"
+    ]
+   ],
+   "a": 1,
+   "xe": "Dragonflies are also expert hunters.",
+   "xm": "Pepatung juga pemburu yang hebat."
+  },
+  {
+   "k": "aw2-148",
+   "t": "MC",
+   "d": "X",
+   "en": "Which insect is one of the strongest relative to its size, lifting over 1,000 times its weight?",
+   "ms": "Serangga manakah antara terkuat berbanding saiz, mampu mengangkat lebih 1,000 kali beratnya?",
+   "o": [
+    [
+     "Mosquito",
+     "Nyamuk"
+    ],
+    [
+     "Horned dung beetle",
+     "Kumbang tahi bertanduk"
+    ],
+    [
+     "Grasshopper",
+     "Belalang"
+    ],
+    [
+     "Honeybee",
+     "Lebah madu"
+    ]
+   ],
+   "a": 1,
+   "xe": "Measured pulling over 1,100 times its mass.",
+   "xm": "Diukur menarik lebih 1,100 kali jisimnya."
+  },
+  {
+   "k": "aw2-149",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian insect looks like a pink flower to catch prey?",
+   "ms": "Serangga Malaysia manakah kelihatan seperti bunga merah jambu untuk menangkap mangsa?",
+   "o": [
+    [
+     "Leaf insect",
+     "Belalang daun"
+    ],
+    [
+     "Stick insect",
+     "Belalang ranting"
+    ],
+    [
+     "Lantern bug",
+     "Riang-riang lampu"
+    ],
+    [
+     "Orchid mantis",
+     "Mentadak orkid"
+    ]
+   ],
+   "a": 3,
+   "xe": "It mimics orchid petals.",
+   "xm": "Ia meniru kelopak orkid."
+  },
+  {
+   "k": "aw2-150",
+   "t": "MC",
+   "d": "X",
+   "en": "Which insect group has members that are among the longest insects, found in Borneo?",
+   "ms": "Kumpulan serangga manakah mempunyai ahli antara serangga terpanjang, ditemui di Borneo?",
+   "o": [
+    [
+     "Moths",
+     "Rama-rama malam"
+    ],
+    [
+     "Dragonflies",
+     "Pepatung"
+    ],
+    [
+     "Stick insects",
+     "Belalang ranting"
+    ],
+    [
+     "Beetles",
+     "Kumbang"
+    ]
+   ],
+   "a": 2,
+   "xe": "Chan's megastick measured over 56 cm.",
+   "xm": "Megastick Chan berukuran lebih 56 cm."
+  },
+  {
+   "k": "aw2-151",
+   "t": "MC",
+   "d": "X",
+   "en": "Which spider spins the strongest known silk, in webs across rivers?",
+   "ms": "Labah-labah manakah memintal sutera terkuat diketahui, dengan sarang merentasi sungai?",
+   "o": [
+    [
+     "Tarantula",
+     "Tarantula"
+    ],
+    [
+     "Black widow",
+     "Balu hitam"
+    ],
+    [
+     "Wolf spider",
+     "Labah-labah serigala"
+    ],
+    [
+     "Darwin's bark spider",
+     "Labah-labah kulit kayu Darwin"
+    ]
+   ],
+   "a": 3,
+   "xe": "From Madagascar.",
+   "xm": "Dari Madagascar."
+  },
+  {
+   "k": "aw2-152",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the term for animals that maintain a constant body temperature internally?",
+   "ms": "Apakah istilah bagi haiwan yang mengekalkan suhu badan tetap secara dalaman?",
+   "o": [
+    [
+     "Endotherms",
+     "Endoterma"
+    ],
+    [
+     "Heterotrophs",
+     "Heterotrof"
+    ],
+    [
+     "Ectotherms",
+     "Ektoterma"
+    ],
+    [
+     "Poikilotherms",
+     "Poikiloterma"
+    ]
+   ],
+   "a": 0,
+   "xe": "Mammals and birds are endotherms.",
+   "xm": "Mamalia dan burung ialah endoterma."
+  },
+  {
+   "k": "aw2-153",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the long winter sleep of animals like bears called?",
+   "ms": "Apakah nama tidur panjang musim sejuk haiwan seperti beruang?",
+   "o": [
+    [
+     "Aestivation",
+     "Estivasi"
+    ],
+    [
+     "Metamorphosis",
+     "Metamorfosis"
+    ],
+    [
+     "Migration",
+     "Migrasi"
+    ],
+    [
+     "Hibernation",
+     "Hibernasi"
+    ]
+   ],
+   "a": 3,
+   "xe": "Aestivation is a summer dormancy.",
+   "xm": "Estivasi ialah dorman musim panas."
+  },
+  {
+   "k": "aw2-154",
+   "t": "MC",
+   "d": "X",
+   "en": "What is it called when an animal's colour warns predators it is dangerous?",
+   "ms": "Apakah nama apabila warna haiwan memberi amaran kepada pemangsa bahawa ia berbahaya?",
+   "o": [
+    [
+     "Camouflage",
+     "Penyamaran"
+    ],
+    [
+     "Countershading",
+     "Bayang balas"
+    ],
+    [
+     "Mimicry",
+     "Mimikri"
+    ],
+    [
+     "Aposematism",
+     "Aposematisme"
+    ]
+   ],
+   "a": 3,
+   "xe": "Like the bright colours of poison dart frogs.",
+   "xm": "Seperti warna terang katak panah beracun."
+  },
+  {
+   "k": "aw2-155",
+   "t": "MC",
+   "d": "X",
+   "en": "What is it called when a harmless animal looks like a dangerous one?",
+   "ms": "Apakah nama apabila haiwan tidak berbahaya kelihatan seperti haiwan berbahaya?",
+   "o": [
+    [
+     "Müllerian mimicry",
+     "Mimikri Müller"
+    ],
+    [
+     "Symbiosis",
+     "Simbiosis"
+    ],
+    [
+     "Camouflage",
+     "Penyamaran"
+    ],
+    [
+     "Batesian mimicry",
+     "Mimikri Bates"
+    ]
+   ],
+   "a": 3,
+   "xe": "Hoverflies look like wasps.",
+   "xm": "Lalat bunga kelihatan seperti tebuan."
+  },
+  {
+   "k": "aw2-156",
+   "t": "MC",
+   "d": "X",
+   "en": "A relationship where both species benefit is called…?",
+   "ms": "Hubungan di mana kedua-dua spesies mendapat manfaat dipanggil…?",
+   "o": [
+    [
+     "Parasitism",
+     "Parasitisme"
+    ],
+    [
+     "Mutualism",
+     "Mutualisme"
+    ],
+    [
+     "Commensalism",
+     "Komensalisme"
+    ],
+    [
+     "Predation",
+     "Pemangsaan"
+    ]
+   ],
+   "a": 1,
+   "xe": "Like clownfish and anemones.",
+   "xm": "Seperti ikan badut dan anemon."
+  },
+  {
+   "k": "aw2-157",
+   "t": "MC",
+   "d": "X",
+   "en": "What do we call an animal species found naturally in only one place?",
+   "ms": "Apakah nama spesies haiwan yang secara semula jadi hanya ditemui di satu tempat?",
+   "o": [
+    [
+     "Migratory",
+     "Migrasi"
+    ],
+    [
+     "Domestic",
+     "Domestik"
+    ],
+    [
+     "Invasive",
+     "Invasif"
+    ],
+    [
+     "Endemic",
+     "Endemik"
+    ]
+   ],
+   "a": 3,
+   "xe": "Many Bornean species are endemic.",
+   "xm": "Banyak spesies Borneo adalah endemik."
+  },
+  {
+   "k": "aw2-158",
+   "t": "MC",
+   "d": "X",
+   "en": "Which IUCN category comes just before 'Extinct in the Wild'?",
+   "ms": "Kategori IUCN manakah sebelum 'Pupus di Alam Liar'?",
+   "o": [
+    [
+     "Critically Endangered",
+     "Sangat Terancam"
+    ],
+    [
+     "Near Threatened",
+     "Hampir Terancam"
+    ],
+    [
+     "Vulnerable",
+     "Terdedah"
+    ],
+    [
+     "Endangered",
+     "Terancam"
+    ]
+   ],
+   "a": 0,
+   "xe": "The Malayan tiger is Critically Endangered.",
+   "xm": "Harimau Malaya Sangat Terancam."
+  },
+  {
+   "k": "aw2-159",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian marine park on the east coast is famous for leatherback turtles historically?",
+   "ms": "Kawasan manakah di pantai timur Malaysia terkenal dengan penyu belimbing suatu ketika dahulu?",
+   "o": [
+    [
+     "Langkawi",
+     "Langkawi"
+    ],
+    [
+     "Port Dickson",
+     "Port Dickson"
+    ],
+    [
+     "Rantau Abang",
+     "Rantau Abang"
+    ],
+    [
+     "Pulau Pinang",
+     "Pulau Pinang"
+    ]
+   ],
+   "a": 2,
+   "xe": "Leatherback nesting there has almost disappeared.",
+   "xm": "Penyu belimbing bertelur di situ hampir lenyap."
+  },
+  {
+   "k": "aw2-160",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the largest species of sea turtle?",
+   "ms": "Apakah spesies penyu laut terbesar?",
+   "o": [
+    [
+     "Olive ridley turtle",
+     "Penyu lipas"
+    ],
+    [
+     "Leatherback turtle",
+     "Penyu belimbing"
+    ],
+    [
+     "Hawksbill turtle",
+     "Penyu karah"
+    ],
+    [
+     "Green turtle",
+     "Penyu agar"
+    ]
+   ],
+   "a": 1,
+   "xe": "It can weigh over 500 kg.",
+   "xm": "Ia boleh melebihi 500 kg."
+  },
+  {
+   "k": "aw2-161",
+   "t": "MC",
+   "d": "X",
+   "en": "Which sea turtle is named for its narrow, pointed beak?",
+   "ms": "Penyu manakah dinamakan sempena paruhnya yang sempit dan tajam?",
+   "o": [
+    [
+     "Loggerhead turtle",
+     "Penyu tempayan"
+    ],
+    [
+     "Leatherback turtle",
+     "Penyu belimbing"
+    ],
+    [
+     "Hawksbill turtle",
+     "Penyu karah"
+    ],
+    [
+     "Green turtle",
+     "Penyu agar"
+    ]
+   ],
+   "a": 2,
+   "xe": "Its shell was used for 'tortoiseshell'.",
+   "xm": "Cangkerangnya digunakan untuk 'kulit penyu'."
+  },
+  {
+   "k": "aw2-162",
+   "t": "MC",
+   "d": "X",
+   "en": "What determines whether sea turtle eggs hatch as males or females?",
+   "ms": "Apakah yang menentukan sama ada telur penyu menetas jantan atau betina?",
+   "o": [
+    [
+     "Moon phase",
+     "Fasa bulan"
+    ],
+    [
+     "Sand temperature",
+     "Suhu pasir"
+    ],
+    [
+     "Mother's age",
+     "Umur ibu"
+    ],
+    [
+     "Egg size",
+     "Saiz telur"
+    ]
+   ],
+   "a": 1,
+   "xe": "Warmer sand produces more females.",
+   "xm": "Pasir lebih panas menghasilkan lebih banyak betina."
+  },
+  {
+   "k": "aw2-163",
+   "t": "MC",
+   "d": "X",
+   "en": "Which bear lives in Malaysian forests and has a pale chest patch?",
+   "ms": "Beruang manakah tinggal di hutan Malaysia dan mempunyai tompok pucat di dada?",
+   "o": [
+    [
+     "Asiatic black bear",
+     "Beruang hitam Asia"
+    ],
+    [
+     "Spectacled bear",
+     "Beruang berkaca mata"
+    ],
+    [
+     "Sun bear",
+     "Beruang madu"
+    ],
+    [
+     "Sloth bear",
+     "Beruang sloth"
+    ]
+   ],
+   "a": 2,
+   "xe": "It has a very long tongue for honey.",
+   "xm": "Ia mempunyai lidah sangat panjang untuk madu."
+  },
+  {
+   "k": "aw2-164",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian wild cattle is the largest wild bovine in the world?",
+   "ms": "Lembu liar Malaysia manakah lembu liar terbesar di dunia?",
+   "o": [
+    [
+     "Banteng (tembadau)",
+     "Tembadau"
+    ],
+    [
+     "Gaur (seladang)",
+     "Seladang"
+    ],
+    [
+     "Yak",
+     "Yak"
+    ],
+    [
+     "Water buffalo",
+     "Kerbau"
+    ]
+   ],
+   "a": 1,
+   "xe": "Males can exceed 1,000 kg.",
+   "xm": "Jantan boleh melebihi 1,000 kg."
+  },
+  {
+   "k": "aw2-165",
+   "t": "MC",
+   "d": "X",
+   "en": "Which deer-like animal in Malaysia is the world's smallest hoofed mammal?",
+   "ms": "Haiwan seperti rusa manakah di Malaysia ialah mamalia berkuku terkecil di dunia?",
+   "o": [
+    [
+     "Sambar deer (rusa)",
+     "Rusa sambar"
+    ],
+    [
+     "Tapir",
+     "Tenuk"
+    ],
+    [
+     "Lesser mouse-deer (kancil)",
+     "Kancil"
+    ],
+    [
+     "Barking deer (kijang)",
+     "Kijang"
+    ]
+   ],
+   "a": 2,
+   "xe": "About 2 kg.",
+   "xm": "Kira-kira 2 kg."
+  },
+  {
+   "k": "aw2-166",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Bornean monkey is famous for its huge nose and pot belly?",
+   "ms": "Monyet Borneo manakah terkenal dengan hidung besar dan perut buncit?",
+   "o": [
+    [
+     "Proboscis monkey",
+     "Monyet belanda"
+    ],
+    [
+     "Pig-tailed macaque",
+     "Beruk"
+    ],
+    [
+     "Slow loris",
+     "Kongkang"
+    ],
+    [
+     "Silvered langur",
+     "Lotong kelabu"
+    ]
+   ],
+   "a": 0,
+   "xe": "Males use the nose to amplify calls.",
+   "xm": "Jantan menggunakan hidung untuk menguatkan bunyi."
+  },
+  {
+   "k": "aw2-167",
+   "t": "MC",
+   "d": "X",
+   "en": "Which large Malaysian monkey is sometimes trained to pick coconuts?",
+   "ms": "Monyet besar Malaysia manakah kadang-kadang dilatih memetik kelapa?",
+   "o": [
+    [
+     "Long-tailed macaque",
+     "Kera"
+    ],
+    [
+     "Siamang",
+     "Siamang"
+    ],
+    [
+     "Pig-tailed macaque (beruk)",
+     "Beruk"
+    ],
+    [
+     "Dusky leaf monkey",
+     "Lotong cenekah"
+    ]
+   ],
+   "a": 2,
+   "xe": "A traditional practice in Kelantan and elsewhere.",
+   "xm": "Amalan tradisional di Kelantan dan tempat lain."
+  },
+  {
+   "k": "aw2-168",
+   "t": "MC",
+   "d": "X",
+   "en": "Which is the largest gibbon, with a throat sac, found in Peninsular Malaysia?",
+   "ms": "Apakah ungka terbesar, dengan kantung tekak, ditemui di Semenanjung Malaysia?",
+   "o": [
+    [
+     "Lar gibbon",
+     "Ungka tangan putih"
+    ],
+    [
+     "Bornean gibbon",
+     "Ungka Borneo"
+    ],
+    [
+     "Agile gibbon",
+     "Ungka tangan hitam"
+    ],
+    [
+     "Siamang",
+     "Siamang"
+    ]
+   ],
+   "a": 3,
+   "xe": "Its calls carry for kilometres.",
+   "xm": "Bunyinya kedengaran berkilometer jauhnya."
+  },
+  {
+   "k": "aw2-169",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian gliding mammal is not a true lemur or bat?",
+   "ms": "Mamalia peluncur Malaysia manakah bukan lemur atau kelawar sebenar?",
+   "o": [
+    [
+     "Flying squirrel",
+     "Tupai terbang"
+    ],
+    [
+     "Sugar glider",
+     "Sugar glider"
+    ],
+    [
+     "Flying fox",
+     "Keluang"
+    ],
+    [
+     "Colugo (flying lemur)",
+     "Kubung"
+    ]
+   ],
+   "a": 3,
+   "xe": "Colugos belong to their own order.",
+   "xm": "Kubung tergolong dalam order tersendiri."
+  },
+  {
+   "k": "aw2-170",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the largest bat species in Malaysia?",
+   "ms": "Apakah spesies kelawar terbesar di Malaysia?",
+   "o": [
+    [
+     "Large flying fox",
+     "Keluang besar"
+    ],
+    [
+     "Horseshoe bat",
+     "Kelawar ladam"
+    ],
+    [
+     "Wrinkle-lipped bat",
+     "Kelawar bibir berkedut"
+    ],
+    [
+     "Fruit bat",
+     "Kelawar buah"
+    ]
+   ],
+   "a": 0,
+   "xe": "Wingspan up to about 1.5 m.",
+   "xm": "Rentang sayap sehingga kira-kira 1.5 m."
+  },
+  {
+   "k": "aw2-171",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Sarawak national park has caves with millions of bats emerging each evening?",
+   "ms": "Taman negara Sarawak manakah mempunyai gua dengan berjuta kelawar keluar setiap petang?",
+   "o": [
+    [
+     "Kubah",
+     "Kubah"
+    ],
+    [
+     "Bako",
+     "Bako"
+    ],
+    [
+     "Niah",
+     "Niah"
+    ],
+    [
+     "Gunung Mulu",
+     "Gunung Mulu"
+    ]
+   ],
+   "a": 3,
+   "xe": "Deer Cave is one of the world's largest cave passages.",
+   "xm": "Gua Rusa antara laluan gua terbesar di dunia."
+  },
+  {
+   "k": "aw2-172",
+   "t": "MC",
+   "d": "X",
+   "en": "Which giant Bornean plant traps insects in pitcher-shaped leaves?",
+   "ms": "Tumbuhan gergasi Borneo manakah memerangkap serangga dalam daun berbentuk periuk?",
+   "o": [
+    [
+     "Sundew",
+     "Jerat matahari"
+    ],
+    [
+     "Nepenthes (pitcher plant)",
+     "Periuk kera"
+    ],
+    [
+     "Rafflesia",
+     "Rafflesia"
+    ],
+    [
+     "Venus flytrap",
+     "Venus flytrap"
+    ]
+   ],
+   "a": 1,
+   "xe": "Some large ones even trap small rodents.",
+   "xm": "Sesetengah yang besar memerangkap tikus kecil."
+  },
+  {
+   "k": "aw2-173",
+   "t": "TF",
+   "d": "X",
+   "en": "Pangolins are the most trafficked mammals in the world.",
+   "ms": "Tenggiling ialah mamalia paling banyak diperdagangkan secara haram di dunia.",
+   "a": true,
+   "xe": "Hunted for scales and meat.",
+   "xm": "Diburu untuk sisik dan daging."
+  },
+  {
+   "k": "aw2-174",
+   "t": "TF",
+   "d": "X",
+   "en": "Giant pandas are classified as carnivores even though they eat bamboo.",
+   "ms": "Panda gergasi dikelaskan sebagai karnivor walaupun memakan buluh.",
+   "a": true,
+   "xe": "They are in the order Carnivora.",
+   "xm": "Ia dalam order Carnivora."
+  },
+  {
+   "k": "aw2-175",
+   "t": "TF",
+   "d": "X",
+   "en": "A cheetah can roar like a lion.",
+   "ms": "Cheetah boleh mengaum seperti singa.",
+   "a": false,
+   "xe": "Cheetahs purr and chirp but cannot roar.",
+   "xm": "Cheetah mendengkur dan berkicau tetapi tidak boleh mengaum."
+  },
+  {
+   "k": "aw2-176",
+   "t": "TF",
+   "d": "X",
+   "en": "Hummingbirds can fly backwards.",
+   "ms": "Burung madu kolibri boleh terbang ke belakang.",
+   "a": true,
+   "xe": "The only birds that truly can.",
+   "xm": "Satu-satunya burung yang benar-benar boleh."
+  },
+  {
+   "k": "aw2-177",
+   "t": "TF",
+   "d": "X",
+   "en": "Elephants can recognise themselves in a mirror.",
+   "ms": "Gajah boleh mengenali diri dalam cermin.",
+   "a": true,
+   "xe": "Shown in mirror tests.",
+   "xm": "Dibuktikan dalam ujian cermin."
+  },
+  {
+   "k": "aw2-178",
+   "t": "TF",
+   "d": "X",
+   "en": "The axolotl is a type of fish.",
+   "ms": "Axolotl ialah sejenis ikan.",
+   "a": false,
+   "xe": "It is a salamander, an amphibian.",
+   "xm": "Ia salamander, sejenis amfibia."
+  },
+  {
+   "k": "aw2-179",
+   "t": "TF",
+   "d": "X",
+   "en": "Seahorses swim upright.",
+   "ms": "Kuda laut berenang secara tegak.",
+   "a": true,
+   "xe": "They are poor swimmers using a small dorsal fin.",
+   "xm": "Ia perenang lemah menggunakan sirip dorsal kecil."
+  },
+  {
+   "k": "aw2-180",
+   "t": "TF",
+   "d": "X",
+   "en": "Rats are unable to vomit.",
+   "ms": "Tikus tidak boleh muntah.",
+   "a": true,
+   "xe": "Their anatomy prevents it.",
+   "xm": "Anatominya menghalang."
+  },
+  {
+   "k": "aw2-181",
+   "t": "TF",
+   "d": "X",
+   "en": "Snakes can hear airborne sounds as well as humans.",
+   "ms": "Ular boleh mendengar bunyi di udara sebaik manusia.",
+   "a": false,
+   "xe": "They mostly sense ground vibrations and low sounds.",
+   "xm": "Kebanyakannya mengesan getaran tanah dan bunyi rendah."
+  },
+  {
+   "k": "aw2-182",
+   "t": "TF",
+   "d": "X",
+   "en": "A flock of crows can remember human faces for years.",
+   "ms": "Burung gagak boleh mengingati wajah manusia selama bertahun-tahun.",
+   "a": true,
+   "xe": "Shown in University of Washington studies.",
+   "xm": "Dibuktikan dalam kajian Universiti Washington."
+  },
+  {
+   "k": "aw2-183",
+   "t": "TF",
+   "d": "X",
+   "en": "Woodpeckers have tongues that wrap around their skulls.",
+   "ms": "Lidah burung belatuk melingkari tengkoraknya.",
+   "a": true,
+   "xe": "The tongue bone (hyoid) curls around the skull.",
+   "xm": "Tulang lidah (hioid) melingkar di tengkorak."
+  },
+  {
+   "k": "aw2-184",
+   "t": "TF",
+   "d": "X",
+   "en": "The Malayan tapir's black-and-white pattern helps it hide in moonlit forest.",
+   "ms": "Corak hitam putih tenuk membantunya bersembunyi dalam hutan bercahaya bulan.",
+   "a": true,
+   "xe": "It breaks up its outline at night.",
+   "xm": "Ia memecahkan bentuk badannya pada waktu malam."
+  },
+  {
+   "k": "aw2-185",
+   "t": "TF",
+   "d": "X",
+   "en": "Sloths can hold their breath longer than dolphins.",
+   "ms": "Sloth boleh menahan nafas lebih lama daripada ikan lumba-lumba.",
+   "a": true,
+   "xe": "Sloths can slow their heart rate and hold their breath up to about 40 minutes.",
+   "xm": "Sloth boleh memperlahankan jantung dan menahan nafas sehingga kira-kira 40 minit."
+  },
+  {
+   "k": "aw2-186",
+   "t": "TF",
+   "d": "X",
+   "en": "Camels originally evolved in North America.",
+   "ms": "Unta asalnya berevolusi di Amerika Utara.",
+   "a": true,
+   "xe": "Their ancestors crossed to Asia millions of years ago.",
+   "xm": "Nenek moyangnya menyeberang ke Asia berjuta tahun dahulu."
+  },
+  {
+   "k": "aw2-187",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many species of sea turtles are there in the world?",
+   "ms": "Berapakah spesies penyu laut di dunia?",
+   "a": 7,
+   "xe": "Four nest in Malaysia.",
+   "xm": "Empat bertelur di Malaysia."
+  },
+  {
+   "k": "aw2-188",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many eyes does a honeybee have?",
+   "ms": "Berapakah mata lebah madu?",
+   "a": 5,
+   "xe": "Two compound eyes and three simple eyes.",
+   "xm": "Dua mata majmuk dan tiga mata ringkas."
+  },
+  {
+   "k": "aw2-189",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many legs does a scorpion have?",
+   "ms": "Berapakah kaki kala jengking?",
+   "a": 8,
+   "xe": "Scorpions are arachnids, plus two pincers.",
+   "xm": "Kala jengking ialah araknida, ditambah dua sepit."
+  },
+  {
+   "k": "aw2-190",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many species of pangolin exist?",
+   "ms": "Berapakah spesies tenggiling yang wujud?",
+   "a": 8,
+   "xe": "Four in Asia and four in Africa.",
+   "xm": "Empat di Asia dan empat di Afrika."
+  },
+  {
+   "k": "aw2-191",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many chambers does a bird's heart have?",
+   "ms": "Berapakah ruang jantung burung?",
+   "a": 4,
+   "xe": "Like mammals, birds have four.",
+   "xm": "Seperti mamalia, burung mempunyai empat."
+  },
+  {
+   "k": "aw2-192",
+   "t": "MC",
+   "d": "X",
+   "en": "What is a group of ravens sometimes called?",
+   "ms": "Apakah nama sekumpulan burung raven kadang-kadang dalam bahasa Inggeris?",
+   "o": [
+    [
+     "Murder",
+     "Murder"
+    ],
+    [
+     "Parliament",
+     "Parliament"
+    ],
+    [
+     "Unkindness",
+     "Unkindness"
+    ],
+    [
+     "Charm",
+     "Charm"
+    ]
+   ],
+   "a": 2,
+   "xe": "An 'unkindness' of ravens.",
+   "xm": "'Unkindness' burung raven."
+  },
+  {
+   "k": "aw2-193",
+   "t": "MC",
+   "d": "X",
+   "en": "What is a group of hummingbirds sometimes called?",
+   "ms": "Apakah nama sekumpulan burung kolibri kadang-kadang dalam bahasa Inggeris?",
+   "o": [
+    [
+     "Gaggle",
+     "Gaggle"
+    ],
+    [
+     "Murder",
+     "Murder"
+    ],
+    [
+     "Pod",
+     "Pod"
+    ],
+    [
+     "Charm",
+     "Charm"
+    ]
+   ],
+   "a": 3,
+   "xe": "A 'charm' of hummingbirds.",
+   "xm": "'Charm' burung kolibri."
+  },
+  {
+   "k": "aw2-194",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Australian bird is famous for mimicking chainsaws and camera shutters?",
+   "ms": "Burung Australia manakah terkenal meniru bunyi gergaji rantai dan pengatup kamera?",
+   "o": [
+    [
+     "Superb lyrebird",
+     "Burung lira"
+    ],
+    [
+     "Kookaburra",
+     "Kookaburra"
+    ],
+    [
+     "Emu",
+     "Emu"
+    ],
+    [
+     "Galah",
+     "Galah"
+    ]
+   ],
+   "a": 0,
+   "xe": "Its tail is shaped like a lyre.",
+   "xm": "Ekornya berbentuk seperti lira."
+  },
+  {
+   "k": "aw2-195",
+   "t": "MC",
+   "d": "X",
+   "en": "Which bird builds the largest tree nests, up to several metres wide?",
+   "ms": "Burung manakah membina sarang pokok terbesar, sehingga beberapa meter lebar?",
+   "o": [
+    [
+     "Albatross",
+     "Albatros"
+    ],
+    [
+     "Weaver bird",
+     "Burung tempua"
+    ],
+    [
+     "Bald eagle",
+     "Helang botak"
+    ],
+    [
+     "Ostrich",
+     "Burung unta"
+    ]
+   ],
+   "a": 2,
+   "xe": "One nest weighed about 2 tonnes.",
+   "xm": "Satu sarang dianggarkan seberat 2 tan."
+  },
+  {
+   "k": "aw2-196",
+   "t": "MC",
+   "d": "X",
+   "en": "Which animal has fingerprints almost identical to humans?",
+   "ms": "Haiwan manakah mempunyai cap jari hampir sama dengan manusia?",
+   "o": [
+    [
+     "Orangutan",
+     "Orangutan"
+    ],
+    [
+     "Gorilla",
+     "Gorilla"
+    ],
+    [
+     "Chimpanzee",
+     "Cimpanzi"
+    ],
+    [
+     "Koala",
+     "Koala"
+    ]
+   ],
+   "a": 3,
+   "xe": "Koala prints are hard to tell apart from ours.",
+   "xm": "Cap jari koala sukar dibezakan daripada kita."
+  },
+  {
+   "k": "aw2-197",
+   "t": "MC",
+   "d": "X",
+   "en": "Which sea creature has no brain, no heart and no blood but still hunts?",
+   "ms": "Makhluk laut manakah tiada otak, jantung dan darah tetapi masih memburu?",
+   "o": [
+    [
+     "Jellyfish",
+     "Obor-obor"
+    ],
+    [
+     "Sponge",
+     "Span"
+    ],
+    [
+     "Starfish",
+     "Bintang laut"
+    ],
+    [
+     "Sea cucumber",
+     "Timun laut"
+    ]
+   ],
+   "a": 0,
+   "xe": "It uses a simple nerve net.",
+   "xm": "Ia menggunakan jaringan saraf ringkas."
+  },
+  {
+   "k": "aw2-198",
+   "t": "MC",
+   "d": "X",
+   "en": "What do we call baby oysters that are swimming larvae?",
+   "ms": "Apakah nama anak tiram yang berenang sebagai larva?",
+   "o": [
+    [
+     "Fingerling",
+     "Fingerling"
+    ],
+    [
+     "Spat",
+     "Spat"
+    ],
+    [
+     "Kit",
+     "Kit"
+    ],
+    [
+     "Fry",
+     "Fry"
+    ]
+   ],
+   "a": 1,
+   "xe": "Spat settle onto hard surfaces.",
+   "xm": "Spat melekat pada permukaan keras."
+  },
+  {
+   "k": "aw2-199",
+   "t": "MC",
+   "d": "X",
+   "en": "Which bird mates for life and is famous for long-distance glides without flapping?",
+   "ms": "Burung manakah berpasangan seumur hidup dan terkenal meluncur jauh tanpa mengepak?",
+   "o": [
+    [
+     "Wandering albatross",
+     "Albatros pengembara"
+    ],
+    [
+     "Pigeon",
+     "Merpati"
+    ],
+    [
+     "Peregrine falcon",
+     "Falko peregrine"
+    ],
+    [
+     "Flamingo",
+     "Flamingo"
+    ]
+   ],
+   "a": 0,
+   "xe": "It has the longest wingspan of any bird.",
+   "xm": "Ia mempunyai rentang sayap terpanjang antara burung."
+  },
+  {
+   "k": "aw2-200",
+   "t": "MC",
+   "d": "X",
+   "en": "Which animal's stripes are unique to each individual, like fingerprints?",
+   "ms": "Belang haiwan manakah unik bagi setiap individu, seperti cap jari?",
+   "o": [
+    [
+     "Zebra and tiger",
+     "Zebra dan harimau"
+    ],
+    [
+     "Leopard only",
+     "Harimau bintang sahaja"
+    ],
+    [
+     "Cheetah only",
+     "Cheetah sahaja"
+    ],
+    [
+     "Horse",
+     "Kuda"
+    ]
+   ],
+   "a": 0,
+   "xe": "No two patterns are the same.",
+   "xm": "Tiada dua corak yang sama."
+  },
+  {
+   "k": "aw2-201",
+   "t": "MC",
+   "d": "X",
+   "en": "Which owl is the largest in the world by some measures?",
+   "ms": "Burung hantu manakah terbesar di dunia mengikut beberapa ukuran?",
+   "o": [
+    [
+     "Elf owl",
+     "Burung hantu elf"
+    ],
+    [
+     "Blakiston's fish owl",
+     "Burung hantu ikan Blakiston"
+    ],
+    [
+     "Barn owl",
+     "Burung hantu jelapang"
+    ],
+    [
+     "Snowy owl",
+     "Burung hantu salji"
+    ]
+   ],
+   "a": 1,
+   "xe": "Rivalled by the Eurasian eagle-owl.",
+   "xm": "Disaingi oleh burung hantu helang Eurasia."
+  },
+  {
+   "k": "aw2-202",
+   "t": "MC",
+   "d": "X",
+   "en": "Which small owl species is among the smallest in the world?",
+   "ms": "Spesies burung hantu kecil manakah antara terkecil di dunia?",
+   "o": [
+    [
+     "Barn owl",
+     "Burung hantu jelapang"
+    ],
+    [
+     "Great horned owl",
+     "Burung hantu bertanduk besar"
+    ],
+    [
+     "Snowy owl",
+     "Burung hantu salji"
+    ],
+    [
+     "Elf owl",
+     "Burung hantu elf"
+    ]
+   ],
+   "a": 3,
+   "xe": "It weighs about 40 g.",
+   "xm": "Beratnya kira-kira 40 g."
+  }
+ ]
+}

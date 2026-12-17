@@ -18,6 +18,7 @@ import type {
   BaseRoomView,
 } from '../../../shared/types';
 import { checkAnswer, correctAnswerText, optionText } from '../questions/answerCheck';
+import { withShuffledOptions } from '../questions/shuffle';
 import type { GameQuestion } from '../questions/types';
 import { calculatePoints, rankPlayers } from '../scoring/scoring';
 import { nicknameKey } from '../rooms/nickname';
@@ -341,7 +342,8 @@ export class Room {
     if (questions.length === 0)
       throw new GameError('NO_QUESTIONS', 'No approved questions match these settings. Try other categories or difficulties.');
 
-    this.questions = questions;
+    // Mix up answer positions every game so the correct option isn't predictable.
+    this.questions = questions.map((q) => withShuffledOptions(q));
     for (const q of questions) this.usedQuestionIds.add(q.id);
     this.warning =
       questions.length < this.settings.questionCount

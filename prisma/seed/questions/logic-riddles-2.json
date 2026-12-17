@@ -1,0 +1,3886 @@
+{
+ "category": "logic-riddles",
+ "status": "A",
+ "questions": [
+  {
+   "t": "NUM",
+   "en": "What comes next: 10, 59, 17, 68, 24, 77, 31, …?",
+   "ms": "Apakah seterusnya: 10, 59, 17, 68, 24, 77, 31, …?",
+   "a": 86,
+   "xe": "Two sequences alternate: one goes up by 7, the other goes up by 9. Next is 86.",
+   "xm": "Dua jujukan berselang: satu naik 7, satu lagi naik 9. Seterusnya 86.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h001"
+  },
+  {
+   "t": "MC",
+   "en": "At a party of 7 people, everyone shakes hands once with everyone else. How many handshakes are there?",
+   "ms": "Di sebuah majlis 7 orang, setiap orang berjabat tangan sekali dengan semua orang lain. Berapakah jumlah jabat tangan?",
+   "a": 1,
+   "xe": "7 × 6 ÷ 2 = 21.",
+   "xm": "7 × 6 ÷ 2 = 21.",
+   "d": "H",
+   "o": [
+    [
+     "25",
+     "25"
+    ],
+    [
+     "21",
+     "21"
+    ],
+    [
+     "19",
+     "19"
+    ],
+    [
+     "30",
+     "30"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h002"
+  },
+  {
+   "t": "MC",
+   "en": "A train 250 m long goes through a 550 m tunnel at 25 m/s. How many seconds from the front entering to the back leaving?",
+   "ms": "Sebuah kereta api 250 m panjang melalui terowong 550 m pada 25 m/s. Berapa saat dari hadapan masuk hingga belakang keluar?",
+   "a": 3,
+   "xe": "It travels 250 + 550 = 800 m; ÷ 25 = 32 s.",
+   "xm": "Ia bergerak 250 + 550 = 800 m; ÷ 25 = 32 s.",
+   "d": "H",
+   "o": [
+    [
+     "45",
+     "45"
+    ],
+    [
+     "38",
+     "38"
+    ],
+    [
+     "33",
+     "33"
+    ],
+    [
+     "32",
+     "32"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h003"
+  },
+  {
+   "en": "If today is Monday, what day will it be in 27 days?",
+   "ms": "Jika hari ini Isnin, apakah hari selepas 27 hari?",
+   "xe": "27 ÷ 7 leaves remainder 6, so move 6 days on.",
+   "xm": "27 ÷ 7 berbaki 6, jadi maju 6 hari.",
+   "t": "MC",
+   "o": [
+    [
+     "Friday",
+     "Jumaat"
+    ],
+    [
+     "Sunday",
+     "Ahad"
+    ],
+    [
+     "Monday",
+     "Isnin"
+    ],
+    [
+     "Saturday",
+     "Sabtu"
+    ]
+   ],
+   "a": 1,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h004"
+  },
+  {
+   "k": "lr2-h005",
+   "t": "TF",
+   "d": "H",
+   "en": "If Aminah is older than Bala and Bala is older than Chen, then Chen is older than Aminah.",
+   "ms": "Jika Aminah lebih tua daripada Bala dan Bala lebih tua daripada Chen, maka Chen lebih tua daripada Aminah.",
+   "a": false,
+   "xe": "Aminah is the oldest, Chen the youngest.",
+   "xm": "Aminah paling tua, Chen paling muda."
+  },
+  {
+   "t": "MC",
+   "en": "How many squares of any size are in a 5×5 grid?",
+   "ms": "Berapakah jumlah segi empat sama pelbagai saiz dalam grid 5×5?",
+   "a": 2,
+   "xe": "1² + 2² + … + 5² = 55.",
+   "xm": "1² + 2² + … + 5² = 55.",
+   "d": "H",
+   "o": [
+    [
+     "50",
+     "50"
+    ],
+    [
+     "54",
+     "54"
+    ],
+    [
+     "55",
+     "55"
+    ],
+    [
+     "56",
+     "56"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h006"
+  },
+  {
+   "t": "MC",
+   "en": "What is the smaller angle in degrees between the hour and minute hands at 11:00?",
+   "ms": "Berapakah sudut lebih kecil (darjah) antara jarum jam dan jarum minit pada pukul 11:00?",
+   "a": 0,
+   "xe": "Hour hand at 330°, minute hand at 0°, so 30°.",
+   "xm": "Jarum jam pada 330°, jarum minit pada 0°, jadi 30°.",
+   "d": "H",
+   "o": [
+    [
+     "30",
+     "30"
+    ],
+    [
+     "29",
+     "29"
+    ],
+    [
+     "36",
+     "36"
+    ],
+    [
+     "33",
+     "33"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h007"
+  },
+  {
+   "t": "NUM",
+   "en": "A train 250 m long goes through a 300 m tunnel at 10 m/s. How many seconds from the front entering to the back leaving?",
+   "ms": "Sebuah kereta api 250 m panjang melalui terowong 300 m pada 10 m/s. Berapa saat dari hadapan masuk hingga belakang keluar?",
+   "a": 55,
+   "xe": "It travels 250 + 300 = 550 m; ÷ 10 = 55 s.",
+   "xm": "Ia bergerak 250 + 300 = 550 m; ÷ 10 = 55 s.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h008"
+  },
+  {
+   "en": "What is the next letter: F, I, L, O, …?",
+   "ms": "Apakah huruf seterusnya: F, I, L, O, …?",
+   "xe": "The letter gaps follow a pattern; next is R.",
+   "xm": "Jarak huruf mengikut corak; seterusnya R.",
+   "t": "MC",
+   "o": [
+    [
+     "T",
+     "T"
+    ],
+    [
+     "S",
+     "S"
+    ],
+    [
+     "R",
+     "R"
+    ],
+    [
+     "Q",
+     "Q"
+    ]
+   ],
+   "a": 2,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h009"
+  },
+  {
+   "t": "NUM",
+   "en": "At a party of 9 people, everyone shakes hands once with everyone else. How many handshakes are there?",
+   "ms": "Di sebuah majlis 9 orang, setiap orang berjabat tangan sekali dengan semua orang lain. Berapakah jumlah jabat tangan?",
+   "a": 36,
+   "xe": "9 × 8 ÷ 2 = 36.",
+   "xm": "9 × 8 ÷ 2 = 36.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h010"
+  },
+  {
+   "t": "NUM",
+   "en": "What is the smaller angle in degrees between the hour and minute hands at 7:00?",
+   "ms": "Berapakah sudut lebih kecil (darjah) antara jarum jam dan jarum minit pada pukul 7:00?",
+   "a": 150,
+   "xe": "Hour hand at 210°, minute hand at 0°, so 150°.",
+   "xm": "Jarum jam pada 210°, jarum minit pada 0°, jadi 150°.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h011"
+  },
+  {
+   "t": "NUM",
+   "en": "What is the smaller angle in degrees between the hour and minute hands at 8:00?",
+   "ms": "Berapakah sudut lebih kecil (darjah) antara jarum jam dan jarum minit pada pukul 8:00?",
+   "a": 120,
+   "xe": "Hour hand at 240°, minute hand at 0°, so 120°.",
+   "xm": "Jarum jam pada 240°, jarum minit pada 0°, jadi 120°.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h012"
+  },
+  {
+   "k": "lr2-h013",
+   "t": "MC",
+   "d": "H",
+   "en": "Book is to reading as fork is to …?",
+   "ms": "Buku untuk membaca, garpu untuk …?",
+   "o": [
+    [
+     "Cooking",
+     "Memasak"
+    ],
+    [
+     "Spoon",
+     "Sudu"
+    ],
+    [
+     "Kitchen",
+     "Dapur"
+    ],
+    [
+     "Eating",
+     "Makan"
+    ]
+   ],
+   "a": 3,
+   "xe": "You use a fork for eating.",
+   "xm": "Garpu digunakan untuk makan."
+  },
+  {
+   "en": "What is the next letter: B, F, J, N, …?",
+   "ms": "Apakah huruf seterusnya: B, F, J, N, …?",
+   "xe": "The letter gaps follow a pattern; next is R.",
+   "xm": "Jarak huruf mengikut corak; seterusnya R.",
+   "t": "MC",
+   "o": [
+    [
+     "T",
+     "T"
+    ],
+    [
+     "R",
+     "R"
+    ],
+    [
+     "S",
+     "S"
+    ],
+    [
+     "U",
+     "U"
+    ]
+   ],
+   "a": 1,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h014"
+  },
+  {
+   "en": "Which number does not belong: 16, 36, 79, 121?",
+   "ms": "Nombor manakah yang tidak sepadan: 16, 36, 79, 121?",
+   "xe": "79: it is not a square number.",
+   "xm": "79: ia bukan nombor kuasa dua.",
+   "t": "MC",
+   "o": [
+    [
+     "79",
+     "79"
+    ],
+    [
+     "36",
+     "36"
+    ],
+    [
+     "16",
+     "16"
+    ],
+    [
+     "121",
+     "121"
+    ]
+   ],
+   "a": 0,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h015"
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 2, 5, 14, 41, 122, …?",
+   "ms": "Apakah seterusnya: 2, 5, 14, 41, 122, …?",
+   "a": 365,
+   "xe": "Each term is the previous × 3 − 1. Next is 365.",
+   "xm": "Setiap sebutan ialah sebutan sebelumnya × 3 − 1. Seterusnya 365.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h016"
+  },
+  {
+   "t": "NUM",
+   "en": "How many squares of any size are in a 6×6 grid?",
+   "ms": "Berapakah jumlah segi empat sama pelbagai saiz dalam grid 6×6?",
+   "a": 91,
+   "xe": "1² + 2² + … + 6² = 91.",
+   "xm": "1² + 2² + … + 6² = 91.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h017"
+  },
+  {
+   "k": "lr2-h018",
+   "t": "MC",
+   "d": "H",
+   "en": "Hot is to cold as tall is to …?",
+   "ms": "Panas lawannya sejuk, tinggi lawannya …?",
+   "o": [
+    [
+     "Big",
+     "Besar"
+    ],
+    [
+     "Short",
+     "Rendah"
+    ],
+    [
+     "High",
+     "Atas"
+    ],
+    [
+     "Long",
+     "Panjang"
+    ]
+   ],
+   "a": 1,
+   "xe": "Antonyms.",
+   "xm": "Antonim."
+  },
+  {
+   "t": "MC",
+   "en": "What comes next: 11, 43, 13, 49, 15, 55, 17, …?",
+   "ms": "Apakah seterusnya: 11, 43, 13, 49, 15, 55, 17, …?",
+   "a": 3,
+   "xe": "Two sequences alternate: one goes up by 2, the other goes up by 6. Next is 61.",
+   "xm": "Dua jujukan berselang: satu naik 2, satu lagi naik 6. Seterusnya 61.",
+   "d": "H",
+   "o": [
+    [
+     "62",
+     "62"
+    ],
+    [
+     "55",
+     "55"
+    ],
+    [
+     "86",
+     "86"
+    ],
+    [
+     "61",
+     "61"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h019"
+  },
+  {
+   "t": "NUM",
+   "en": "A knockout tournament starts with 22 players. How many matches are needed to find the champion?",
+   "ms": "Sebuah kejohanan kalah mati bermula dengan 22 pemain. Berapakah perlawanan diperlukan untuk menentukan juara?",
+   "a": 21,
+   "xe": "Every match knocks out one player, and 21 must be knocked out.",
+   "xm": "Setiap perlawanan menyingkirkan seorang, dan 21 perlu disingkirkan.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h020"
+  },
+  {
+   "k": "lr2-h021",
+   "t": "MC",
+   "d": "H",
+   "en": "What can fill a room but takes up no space?",
+   "ms": "Apakah yang boleh memenuhi bilik tetapi tidak mengambil ruang?",
+   "o": [
+    [
+     "Air",
+     "Udara"
+    ],
+    [
+     "Light",
+     "Cahaya"
+    ],
+    [
+     "Sound waves",
+     "Gelombang bunyi"
+    ],
+    [
+     "Water",
+     "Air"
+    ]
+   ],
+   "a": 1,
+   "xe": "Light fills a room without taking up space.",
+   "xm": "Cahaya memenuhi bilik tanpa mengambil ruang."
+  },
+  {
+   "en": "What is the next letter: C, H, M, R, …?",
+   "ms": "Apakah huruf seterusnya: C, H, M, R, …?",
+   "xe": "The letter gaps follow a pattern; next is W.",
+   "xm": "Jarak huruf mengikut corak; seterusnya W.",
+   "t": "MC",
+   "o": [
+    [
+     "V",
+     "V"
+    ],
+    [
+     "X",
+     "X"
+    ],
+    [
+     "W",
+     "W"
+    ],
+    [
+     "Y",
+     "Y"
+    ]
+   ],
+   "a": 2,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h022"
+  },
+  {
+   "t": "NUM",
+   "en": "A mother is 5 times as old as her son. In 36 years she will be twice as old as him. How old is the son now?",
+   "ms": "Seorang ibu 5 kali umur anaknya. Dalam 36 tahun lagi, umurnya dua kali umur anaknya. Berapakah umur anak itu sekarang?",
+   "a": 12,
+   "xe": "Son 12, mother 60; in 36 years: 48 and 96.",
+   "xm": "Anak 12, ibu 60; dalam 36 tahun: 48 dan 96.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h023"
+  },
+  {
+   "t": "NUM",
+   "en": "A mother is 5 times as old as her son. In 24 years she will be twice as old as him. How old is the son now?",
+   "ms": "Seorang ibu 5 kali umur anaknya. Dalam 24 tahun lagi, umurnya dua kali umur anaknya. Berapakah umur anak itu sekarang?",
+   "a": 8,
+   "xe": "Son 8, mother 40; in 24 years: 32 and 64.",
+   "xm": "Anak 8, ibu 40; dalam 24 tahun: 32 dan 64.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h024"
+  },
+  {
+   "t": "MC",
+   "en": "A dark drawer holds socks in 3 different colours, many of each. How many must you take to be sure of 2 of the same colour?",
+   "ms": "Laci gelap mengandungi stoking 3 warna berbeza, banyak setiap satu. Berapa banyak perlu diambil untuk pasti mendapat 2 yang sama warna?",
+   "a": 1,
+   "xe": "Worst case you get 1 of each colour (3), so one more guarantees it.",
+   "xm": "Kes terburuk dapat 1 setiap warna (3), jadi satu lagi menjaminnya.",
+   "d": "H",
+   "o": [
+    [
+     "5",
+     "5"
+    ],
+    [
+     "4",
+     "4"
+    ],
+    [
+     "9",
+     "9"
+    ],
+    [
+     "11",
+     "11"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h025"
+  },
+  {
+   "en": "If today is Sunday, what day will it be in 57 days?",
+   "ms": "Jika hari ini Ahad, apakah hari selepas 57 hari?",
+   "xe": "57 ÷ 7 leaves remainder 1, so move 1 days on.",
+   "xm": "57 ÷ 7 berbaki 1, jadi maju 1 hari.",
+   "t": "MC",
+   "o": [
+    [
+     "Sunday",
+     "Ahad"
+    ],
+    [
+     "Thursday",
+     "Khamis"
+    ],
+    [
+     "Monday",
+     "Isnin"
+    ],
+    [
+     "Saturday",
+     "Sabtu"
+    ]
+   ],
+   "a": 2,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h026"
+  },
+  {
+   "t": "NUM",
+   "en": "How many digits are used to number the pages of a book from 1 to 45?",
+   "ms": "Berapakah digit yang digunakan untuk menomborkan halaman buku dari 1 hingga 45?",
+   "a": 81,
+   "xe": "Count 1-digit, 2-digit and 3-digit page numbers: 81.",
+   "xm": "Kira nombor halaman 1, 2 dan 3 digit: 81.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h027"
+  },
+  {
+   "k": "lr2-h028",
+   "t": "TF",
+   "d": "H",
+   "en": "If every Malaysian in the room speaks Malay and Ali is a Malaysian in the room, Ali speaks Malay.",
+   "ms": "Jika setiap rakyat Malaysia dalam bilik bertutur Melayu dan Ali rakyat Malaysia dalam bilik itu, Ali bertutur Melayu.",
+   "a": true,
+   "xe": "A valid deduction.",
+   "xm": "Deduksi yang sah."
+  },
+  {
+   "t": "MC",
+   "en": "A dark drawer holds socks in 4 different colours, many of each. How many must you take to be sure of 2 of the same colour?",
+   "ms": "Laci gelap mengandungi stoking 4 warna berbeza, banyak setiap satu. Berapa banyak perlu diambil untuk pasti mendapat 2 yang sama warna?",
+   "a": 1,
+   "xe": "Worst case you get 1 of each colour (4), so one more guarantees it.",
+   "xm": "Kes terburuk dapat 1 setiap warna (4), jadi satu lagi menjaminnya.",
+   "d": "H",
+   "o": [
+    [
+     "7",
+     "7"
+    ],
+    [
+     "5",
+     "5"
+    ],
+    [
+     "6",
+     "6"
+    ],
+    [
+     "12",
+     "12"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h029"
+  },
+  {
+   "t": "MC",
+   "en": "What comes next: 13, 88, 19, 94, 25, 100, 31, …?",
+   "ms": "Apakah seterusnya: 13, 88, 19, 94, 25, 100, 31, …?",
+   "a": 3,
+   "xe": "Two sequences alternate: one goes up by 6, the other goes up by 6. Next is 106.",
+   "xm": "Dua jujukan berselang: satu naik 6, satu lagi naik 6. Seterusnya 106.",
+   "d": "H",
+   "o": [
+    [
+     "126",
+     "126"
+    ],
+    [
+     "158",
+     "158"
+    ],
+    [
+     "105",
+     "105"
+    ],
+    [
+     "106",
+     "106"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h030"
+  },
+  {
+   "en": "What is the next letter: E, I, M, Q, …?",
+   "ms": "Apakah huruf seterusnya: E, I, M, Q, …?",
+   "xe": "The letter gaps follow a pattern; next is U.",
+   "xm": "Jarak huruf mengikut corak; seterusnya U.",
+   "t": "MC",
+   "o": [
+    [
+     "X",
+     "X"
+    ],
+    [
+     "R",
+     "R"
+    ],
+    [
+     "U",
+     "U"
+    ],
+    [
+     "T",
+     "T"
+    ]
+   ],
+   "a": 2,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h031"
+  },
+  {
+   "t": "NUM",
+   "en": "At a party of 12 people, everyone shakes hands once with everyone else. How many handshakes are there?",
+   "ms": "Di sebuah majlis 12 orang, setiap orang berjabat tangan sekali dengan semua orang lain. Berapakah jumlah jabat tangan?",
+   "a": 66,
+   "xe": "12 × 11 ÷ 2 = 66.",
+   "xm": "12 × 11 ÷ 2 = 66.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h032"
+  },
+  {
+   "en": "Which number does not belong: 28, 35, 84, 100?",
+   "ms": "Nombor manakah yang tidak sepadan: 28, 35, 84, 100?",
+   "xe": "100: the others are multiples of 7.",
+   "xm": "100: yang lain gandaan 7.",
+   "t": "MC",
+   "o": [
+    [
+     "100",
+     "100"
+    ],
+    [
+     "35",
+     "35"
+    ],
+    [
+     "84",
+     "84"
+    ],
+    [
+     "28",
+     "28"
+    ]
+   ],
+   "a": 0,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h033"
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 14, 85, 16, 93, 18, 101, 20, …?",
+   "ms": "Apakah seterusnya: 14, 85, 16, 93, 18, 101, 20, …?",
+   "a": 109,
+   "xe": "Two sequences alternate: one goes up by 2, the other goes up by 8. Next is 109.",
+   "xm": "Dua jujukan berselang: satu naik 2, satu lagi naik 8. Seterusnya 109.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h034"
+  },
+  {
+   "en": "Which number does not belong: 46, 48, 54, 84?",
+   "ms": "Nombor manakah yang tidak sepadan: 46, 48, 54, 84?",
+   "xe": "46: the others are multiples of 6.",
+   "xm": "46: yang lain gandaan 6.",
+   "t": "MC",
+   "o": [
+    [
+     "84",
+     "84"
+    ],
+    [
+     "54",
+     "54"
+    ],
+    [
+     "46",
+     "46"
+    ],
+    [
+     "48",
+     "48"
+    ]
+   ],
+   "a": 2,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h035"
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 6, 20, 62, 188, 566, …?",
+   "ms": "Apakah seterusnya: 6, 20, 62, 188, 566, …?",
+   "a": 1700,
+   "xe": "Each term is the previous × 3 + 2. Next is 1,700.",
+   "xm": "Setiap sebutan ialah sebutan sebelumnya × 3 + 2. Seterusnya 1,700.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h036"
+  },
+  {
+   "t": "NUM",
+   "en": "A train 250 m long goes through a 450 m tunnel at 20 m/s. How many seconds from the front entering to the back leaving?",
+   "ms": "Sebuah kereta api 250 m panjang melalui terowong 450 m pada 20 m/s. Berapa saat dari hadapan masuk hingga belakang keluar?",
+   "a": 35,
+   "xe": "It travels 250 + 450 = 700 m; ÷ 20 = 35 s.",
+   "xm": "Ia bergerak 250 + 450 = 700 m; ÷ 20 = 35 s.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h037"
+  },
+  {
+   "k": "lr2-h038",
+   "t": "MC",
+   "d": "H",
+   "en": "If two's company and three's a crowd, what are four and five?",
+   "ms": "Jika dua itu teman dan tiga itu ramai, apakah empat dan lima?",
+   "o": [
+    [
+     "A team",
+     "Pasukan"
+    ],
+    [
+     "Nine",
+     "Sembilan"
+    ],
+    [
+     "A party",
+     "Parti"
+    ],
+    [
+     "Ten",
+     "Sepuluh"
+    ]
+   ],
+   "a": 1,
+   "xe": "It is a play on words: 4 + 5 = 9.",
+   "xm": "Ia permainan kata: 4 + 5 = 9."
+  },
+  {
+   "t": "MC",
+   "en": "What comes next: 6, 13, 27, 55, 111, …?",
+   "ms": "Apakah seterusnya: 6, 13, 27, 55, 111, …?",
+   "a": 2,
+   "xe": "Each term is the previous × 2 + 1. Next is 223.",
+   "xm": "Setiap sebutan ialah sebutan sebelumnya × 2 + 1. Seterusnya 223.",
+   "d": "H",
+   "o": [
+    [
+     "222",
+     "222"
+    ],
+    [
+     "224",
+     "224"
+    ],
+    [
+     "223",
+     "223"
+    ],
+    [
+     "289",
+     "289"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h039"
+  },
+  {
+   "t": "MC",
+   "en": "How many digits are used to number the pages of a book from 1 to 30?",
+   "ms": "Berapakah digit yang digunakan untuk menomborkan halaman buku dari 1 hingga 30?",
+   "a": 0,
+   "xe": "Count 1-digit, 2-digit and 3-digit page numbers: 51.",
+   "xm": "Kira nombor halaman 1, 2 dan 3 digit: 51.",
+   "d": "H",
+   "o": [
+    [
+     "51",
+     "51"
+    ],
+    [
+     "52",
+     "52"
+    ],
+    [
+     "46",
+     "46"
+    ],
+    [
+     "78",
+     "78"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h040"
+  },
+  {
+   "t": "MC",
+   "en": "A train 150 m long goes through a 550 m tunnel at 10 m/s. How many seconds from the front entering to the back leaving?",
+   "ms": "Sebuah kereta api 150 m panjang melalui terowong 550 m pada 10 m/s. Berapa saat dari hadapan masuk hingga belakang keluar?",
+   "a": 1,
+   "xe": "It travels 150 + 550 = 700 m; ÷ 10 = 70 s.",
+   "xm": "Ia bergerak 150 + 550 = 700 m; ÷ 10 = 70 s.",
+   "d": "H",
+   "o": [
+    [
+     "69",
+     "69"
+    ],
+    [
+     "70",
+     "70"
+    ],
+    [
+     "91",
+     "91"
+    ],
+    [
+     "63",
+     "63"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h041"
+  },
+  {
+   "en": "Which number does not belong: 56, 108, 156, 168?",
+   "ms": "Nombor manakah yang tidak sepadan: 56, 108, 156, 168?",
+   "xe": "56: the others are multiples of 12.",
+   "xm": "56: yang lain gandaan 12.",
+   "t": "MC",
+   "o": [
+    [
+     "108",
+     "108"
+    ],
+    [
+     "156",
+     "156"
+    ],
+    [
+     "56",
+     "56"
+    ],
+    [
+     "168",
+     "168"
+    ]
+   ],
+   "a": 2,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h042"
+  },
+  {
+   "k": "lr2-h043",
+   "t": "MC",
+   "d": "H",
+   "en": "Which is the odd one out: hexagon, octagon, pentagon, cylinder?",
+   "ms": "Manakah yang berlainan: heksagon, oktagon, pentagon, silinder?",
+   "o": [
+    [
+     "Cylinder",
+     "Silinder"
+    ],
+    [
+     "Hexagon",
+     "Heksagon"
+    ],
+    [
+     "Pentagon",
+     "Pentagon"
+    ],
+    [
+     "Octagon",
+     "Oktagon"
+    ]
+   ],
+   "a": 0,
+   "xe": "A cylinder is a 3D solid; the others are flat polygons.",
+   "xm": "Silinder ialah bentuk 3D; yang lain poligon rata."
+  },
+  {
+   "t": "NUM",
+   "en": "Pipe A fills a tank in 3 hours and pipe B in 6 hours. How many hours do they take together?",
+   "ms": "Paip A mengisi tangki dalam 3 jam dan paip B dalam 6 jam. Berapa jam jika kedua-duanya digunakan bersama?",
+   "a": 2,
+   "xe": "1/3 + 1/6 = 1/2 of the tank per hour.",
+   "xm": "1/3 + 1/6 = 1/2 tangki sejam.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h044"
+  },
+  {
+   "t": "NUM",
+   "en": "Cutting a log into 3 pieces takes 10 minutes. At the same rate, how many minutes to cut it into 10 pieces?",
+   "ms": "Memotong sebatang kayu kepada 3 keping mengambil 10 minit. Pada kadar sama, berapa minit untuk memotongnya kepada 10 keping?",
+   "a": 45,
+   "xe": "3 pieces need 2 cuts (5 min each); 10 pieces need 9 cuts.",
+   "xm": "3 keping perlukan 2 potongan (5 minit setiap satu); 10 keping perlukan 9 potongan.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h045"
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 16, 54, 20, 63, 24, 72, 28, …?",
+   "ms": "Apakah seterusnya: 16, 54, 20, 63, 24, 72, 28, …?",
+   "a": 81,
+   "xe": "Two sequences alternate: one goes up by 4, the other goes up by 9. Next is 81.",
+   "xm": "Dua jujukan berselang: satu naik 4, satu lagi naik 9. Seterusnya 81.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h046"
+  },
+  {
+   "t": "NUM",
+   "en": "What is the smaller angle in degrees between the hour and minute hands at 10:00?",
+   "ms": "Berapakah sudut lebih kecil (darjah) antara jarum jam dan jarum minit pada pukul 10:00?",
+   "a": 60,
+   "xe": "Hour hand at 300°, minute hand at 0°, so 60°.",
+   "xm": "Jarum jam pada 300°, jarum minit pada 0°, jadi 60°.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h047"
+  },
+  {
+   "t": "NUM",
+   "en": "A mother is 4 times as old as her son. In 26 years she will be twice as old as him. How old is the son now?",
+   "ms": "Seorang ibu 4 kali umur anaknya. Dalam 26 tahun lagi, umurnya dua kali umur anaknya. Berapakah umur anak itu sekarang?",
+   "a": 13,
+   "xe": "Son 13, mother 52; in 26 years: 39 and 78.",
+   "xm": "Anak 13, ibu 52; dalam 26 tahun: 39 dan 78.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h048"
+  },
+  {
+   "k": "lr2-h049",
+   "t": "TF",
+   "d": "H",
+   "en": "The number of minutes in a day is 1,440.",
+   "ms": "Bilangan minit dalam sehari ialah 1,440.",
+   "a": true,
+   "xe": "24 × 60 = 1,440.",
+   "xm": "24 × 60 = 1,440."
+  },
+  {
+   "t": "MC",
+   "en": "A dark drawer holds socks in 5 different colours, many of each. How many must you take to be sure of 2 of the same colour?",
+   "ms": "Laci gelap mengandungi stoking 5 warna berbeza, banyak setiap satu. Berapa banyak perlu diambil untuk pasti mendapat 2 yang sama warna?",
+   "a": 3,
+   "xe": "Worst case you get 1 of each colour (5), so one more guarantees it.",
+   "xm": "Kes terburuk dapat 1 setiap warna (5), jadi satu lagi menjaminnya.",
+   "d": "H",
+   "o": [
+    [
+     "13",
+     "13"
+    ],
+    [
+     "9",
+     "9"
+    ],
+    [
+     "5",
+     "5"
+    ],
+    [
+     "6",
+     "6"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h050"
+  },
+  {
+   "t": "NUM",
+   "en": "At a party of 13 people, everyone shakes hands once with everyone else. How many handshakes are there?",
+   "ms": "Di sebuah majlis 13 orang, setiap orang berjabat tangan sekali dengan semua orang lain. Berapakah jumlah jabat tangan?",
+   "a": 78,
+   "xe": "13 × 12 ÷ 2 = 78.",
+   "xm": "13 × 12 ÷ 2 = 78.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h051"
+  },
+  {
+   "t": "NUM",
+   "en": "Cutting a log into 4 pieces takes 12 minutes. At the same rate, how many minutes to cut it into 7 pieces?",
+   "ms": "Memotong sebatang kayu kepada 4 keping mengambil 12 minit. Pada kadar sama, berapa minit untuk memotongnya kepada 7 keping?",
+   "a": 24,
+   "xe": "4 pieces need 3 cuts (4 min each); 7 pieces need 6 cuts.",
+   "xm": "4 keping perlukan 3 potongan (4 minit setiap satu); 7 keping perlukan 6 potongan.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h052"
+  },
+  {
+   "k": "lr2-h053",
+   "t": "TF",
+   "d": "H",
+   "en": "A leap year has 365 days.",
+   "ms": "Tahun lompat mempunyai 365 hari.",
+   "a": false,
+   "xe": "It has 366 days.",
+   "xm": "Ia mempunyai 366 hari."
+  },
+  {
+   "en": "If today is Tuesday, what day will it be in 43 days?",
+   "ms": "Jika hari ini Selasa, apakah hari selepas 43 hari?",
+   "xe": "43 ÷ 7 leaves remainder 1, so move 1 days on.",
+   "xm": "43 ÷ 7 berbaki 1, jadi maju 1 hari.",
+   "t": "MC",
+   "o": [
+    [
+     "Wednesday",
+     "Rabu"
+    ],
+    [
+     "Monday",
+     "Isnin"
+    ],
+    [
+     "Friday",
+     "Jumaat"
+    ],
+    [
+     "Sunday",
+     "Ahad"
+    ]
+   ],
+   "a": 0,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h054"
+  },
+  {
+   "t": "NUM",
+   "en": "Cutting a log into 4 pieces takes 15 minutes. At the same rate, how many minutes to cut it into 11 pieces?",
+   "ms": "Memotong sebatang kayu kepada 4 keping mengambil 15 minit. Pada kadar sama, berapa minit untuk memotongnya kepada 11 keping?",
+   "a": 50,
+   "xe": "4 pieces need 3 cuts (5 min each); 11 pieces need 10 cuts.",
+   "xm": "4 keping perlukan 3 potongan (5 minit setiap satu); 11 keping perlukan 10 potongan.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h055"
+  },
+  {
+   "en": "If today is Saturday, what day will it be in 41 days?",
+   "ms": "Jika hari ini Sabtu, apakah hari selepas 41 hari?",
+   "xe": "41 ÷ 7 leaves remainder 6, so move 6 days on.",
+   "xm": "41 ÷ 7 berbaki 6, jadi maju 6 hari.",
+   "t": "MC",
+   "o": [
+    [
+     "Sunday",
+     "Ahad"
+    ],
+    [
+     "Thursday",
+     "Khamis"
+    ],
+    [
+     "Wednesday",
+     "Rabu"
+    ],
+    [
+     "Friday",
+     "Jumaat"
+    ]
+   ],
+   "a": 3,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h056"
+  },
+  {
+   "en": "If today is Sunday, what day will it be in 52 days?",
+   "ms": "Jika hari ini Ahad, apakah hari selepas 52 hari?",
+   "xe": "52 ÷ 7 leaves remainder 3, so move 3 days on.",
+   "xm": "52 ÷ 7 berbaki 3, jadi maju 3 hari.",
+   "t": "MC",
+   "o": [
+    [
+     "Thursday",
+     "Khamis"
+    ],
+    [
+     "Tuesday",
+     "Selasa"
+    ],
+    [
+     "Monday",
+     "Isnin"
+    ],
+    [
+     "Wednesday",
+     "Rabu"
+    ]
+   ],
+   "a": 3,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h057"
+  },
+  {
+   "t": "NUM",
+   "en": "A mother is 3 times as old as her son. In 15 years she will be twice as old as him. How old is the son now?",
+   "ms": "Seorang ibu 3 kali umur anaknya. Dalam 15 tahun lagi, umurnya dua kali umur anaknya. Berapakah umur anak itu sekarang?",
+   "a": 15,
+   "xe": "Son 15, mother 45; in 15 years: 30 and 60.",
+   "xm": "Anak 15, ibu 45; dalam 15 tahun: 30 dan 60.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h058"
+  },
+  {
+   "k": "lr2-h059",
+   "t": "TF",
+   "d": "H",
+   "en": "Turning a 6 upside down gives a 9.",
+   "ms": "Menterbalikkan 6 menghasilkan 9.",
+   "a": true,
+   "xe": "Rotate it 180°.",
+   "xm": "Putar 180°."
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 19, 22, 28, 37, 49, …?",
+   "ms": "Apakah seterusnya: 19, 22, 28, 37, 49, …?",
+   "a": 64,
+   "xe": "The gaps grow by 3 each time. Next is 64.",
+   "xm": "Jaraknya bertambah 3 setiap kali. Seterusnya 64.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h060"
+  },
+  {
+   "t": "NUM",
+   "en": "Cutting a log into 4 pieces takes 18 minutes. At the same rate, how many minutes to cut it into 11 pieces?",
+   "ms": "Memotong sebatang kayu kepada 4 keping mengambil 18 minit. Pada kadar sama, berapa minit untuk memotongnya kepada 11 keping?",
+   "a": 60,
+   "xe": "4 pieces need 3 cuts (6 min each); 11 pieces need 10 cuts.",
+   "xm": "4 keping perlukan 3 potongan (6 minit setiap satu); 11 keping perlukan 10 potongan.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h061"
+  },
+  {
+   "t": "MC",
+   "en": "At a party of 14 people, everyone shakes hands once with everyone else. How many handshakes are there?",
+   "ms": "Di sebuah majlis 14 orang, setiap orang berjabat tangan sekali dengan semua orang lain. Berapakah jumlah jabat tangan?",
+   "a": 0,
+   "xe": "14 × 13 ÷ 2 = 91.",
+   "xm": "14 × 13 ÷ 2 = 91.",
+   "d": "H",
+   "o": [
+    [
+     "91",
+     "91"
+    ],
+    [
+     "90",
+     "90"
+    ],
+    [
+     "118",
+     "118"
+    ],
+    [
+     "128",
+     "128"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h062"
+  },
+  {
+   "en": "If today is Monday, what day will it be in 80 days?",
+   "ms": "Jika hari ini Isnin, apakah hari selepas 80 hari?",
+   "xe": "80 ÷ 7 leaves remainder 3, so move 3 days on.",
+   "xm": "80 ÷ 7 berbaki 3, jadi maju 3 hari.",
+   "t": "MC",
+   "o": [
+    [
+     "Tuesday",
+     "Selasa"
+    ],
+    [
+     "Thursday",
+     "Khamis"
+    ],
+    [
+     "Saturday",
+     "Sabtu"
+    ],
+    [
+     "Wednesday",
+     "Rabu"
+    ]
+   ],
+   "a": 1,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h063"
+  },
+  {
+   "t": "MC",
+   "en": "What comes next: 1, 5, 17, 53, 161, …?",
+   "ms": "Apakah seterusnya: 1, 5, 17, 53, 161, …?",
+   "a": 2,
+   "xe": "Each term is the previous × 3 + 2. Next is 485.",
+   "xm": "Setiap sebutan ialah sebutan sebelumnya × 3 + 2. Seterusnya 485.",
+   "d": "H",
+   "o": [
+    [
+     "533",
+     "533"
+    ],
+    [
+     "727",
+     "727"
+    ],
+    [
+     "485",
+     "485"
+    ],
+    [
+     "486",
+     "486"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h064"
+  },
+  {
+   "t": "NUM",
+   "en": "What is the smaller angle in degrees between the hour and minute hands at 4:00?",
+   "ms": "Berapakah sudut lebih kecil (darjah) antara jarum jam dan jarum minit pada pukul 4:00?",
+   "a": 120,
+   "xe": "Hour hand at 120°, minute hand at 0°, so 120°.",
+   "xm": "Jarum jam pada 120°, jarum minit pada 0°, jadi 120°.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h065"
+  },
+  {
+   "t": "MC",
+   "en": "Cutting a log into 3 pieces takes 12 minutes. At the same rate, how many minutes to cut it into 10 pieces?",
+   "ms": "Memotong sebatang kayu kepada 3 keping mengambil 12 minit. Pada kadar sama, berapa minit untuk memotongnya kepada 10 keping?",
+   "a": 3,
+   "xe": "3 pieces need 2 cuts (6 min each); 10 pieces need 9 cuts.",
+   "xm": "3 keping perlukan 2 potongan (6 minit setiap satu); 10 keping perlukan 9 potongan.",
+   "d": "H",
+   "o": [
+    [
+     "53",
+     "53"
+    ],
+    [
+     "75",
+     "75"
+    ],
+    [
+     "55",
+     "55"
+    ],
+    [
+     "54",
+     "54"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h066"
+  },
+  {
+   "en": "Which number does not belong: 18, 36, 54, 67?",
+   "ms": "Nombor manakah yang tidak sepadan: 18, 36, 54, 67?",
+   "xe": "67: the others are multiples of 6.",
+   "xm": "67: yang lain gandaan 6.",
+   "t": "MC",
+   "o": [
+    [
+     "18",
+     "18"
+    ],
+    [
+     "54",
+     "54"
+    ],
+    [
+     "36",
+     "36"
+    ],
+    [
+     "67",
+     "67"
+    ]
+   ],
+   "a": 3,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h067"
+  },
+  {
+   "t": "NUM",
+   "en": "What is the smaller angle in degrees between the hour and minute hands at 9:00?",
+   "ms": "Berapakah sudut lebih kecil (darjah) antara jarum jam dan jarum minit pada pukul 9:00?",
+   "a": 90,
+   "xe": "Hour hand at 270°, minute hand at 0°, so 90°.",
+   "xm": "Jarum jam pada 270°, jarum minit pada 0°, jadi 90°.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h068"
+  },
+  {
+   "t": "NUM",
+   "en": "A train 100 m long goes through a 450 m tunnel at 10 m/s. How many seconds from the front entering to the back leaving?",
+   "ms": "Sebuah kereta api 100 m panjang melalui terowong 450 m pada 10 m/s. Berapa saat dari hadapan masuk hingga belakang keluar?",
+   "a": 55,
+   "xe": "It travels 100 + 450 = 550 m; ÷ 10 = 55 s.",
+   "xm": "Ia bergerak 100 + 450 = 550 m; ÷ 10 = 55 s.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h069"
+  },
+  {
+   "t": "NUM",
+   "en": "At a party of 8 people, everyone shakes hands once with everyone else. How many handshakes are there?",
+   "ms": "Di sebuah majlis 8 orang, setiap orang berjabat tangan sekali dengan semua orang lain. Berapakah jumlah jabat tangan?",
+   "a": 28,
+   "xe": "8 × 7 ÷ 2 = 28.",
+   "xm": "8 × 7 ÷ 2 = 28.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h070"
+  },
+  {
+   "en": "What is the next letter: B, G, L, Q, …?",
+   "ms": "Apakah huruf seterusnya: B, G, L, Q, …?",
+   "xe": "The letter gaps follow a pattern; next is V.",
+   "xm": "Jarak huruf mengikut corak; seterusnya V.",
+   "t": "MC",
+   "o": [
+    [
+     "Y",
+     "Y"
+    ],
+    [
+     "V",
+     "V"
+    ],
+    [
+     "U",
+     "U"
+    ],
+    [
+     "X",
+     "X"
+    ]
+   ],
+   "a": 1,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h071"
+  },
+  {
+   "t": "NUM",
+   "en": "A train 200 m long goes through a 800 m tunnel at 25 m/s. How many seconds from the front entering to the back leaving?",
+   "ms": "Sebuah kereta api 200 m panjang melalui terowong 800 m pada 25 m/s. Berapa saat dari hadapan masuk hingga belakang keluar?",
+   "a": 40,
+   "xe": "It travels 200 + 800 = 1000 m; ÷ 25 = 40 s.",
+   "xm": "Ia bergerak 200 + 800 = 1000 m; ÷ 25 = 40 s.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h072"
+  },
+  {
+   "t": "MC",
+   "en": "How many digits are used to number the pages of a book from 1 to 75?",
+   "ms": "Berapakah digit yang digunakan untuk menomborkan halaman buku dari 1 hingga 75?",
+   "a": 2,
+   "xe": "Count 1-digit, 2-digit and 3-digit page numbers: 141.",
+   "xm": "Kira nombor halaman 1, 2 dan 3 digit: 141.",
+   "d": "H",
+   "o": [
+    [
+     "183",
+     "183"
+    ],
+    [
+     "169",
+     "169"
+    ],
+    [
+     "141",
+     "141"
+    ],
+    [
+     "198",
+     "198"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h073"
+  },
+  {
+   "k": "lr2-h074",
+   "t": "MC",
+   "d": "H",
+   "en": "What has a bottom at the top?",
+   "ms": "Apakah yang mempunyai bahagian bawah di atas?",
+   "o": [
+    [
+     "A bottle",
+     "Botol"
+    ],
+    [
+     "Your legs",
+     "Kaki anda"
+    ],
+    [
+     "A mountain",
+     "Gunung"
+    ],
+    [
+     "A tree",
+     "Pokok"
+    ]
+   ],
+   "a": 1,
+   "xe": "Your bottom sits at the top of your legs.",
+   "xm": "Punggung berada di atas kaki."
+  },
+  {
+   "k": "lr2-h075",
+   "t": "MC",
+   "d": "H",
+   "en": "What word is spelled the same forwards and backwards and means midday?",
+   "ms": "Perkataan Inggeris manakah dieja sama dari depan dan belakang dan bermaksud tengah hari?",
+   "o": [
+    [
+     "NOUN",
+     "NOUN"
+    ],
+    [
+     "NOON",
+     "NOON"
+    ],
+    [
+     "NONE",
+     "NONE"
+    ],
+    [
+     "MOON",
+     "MOON"
+    ]
+   ],
+   "a": 1,
+   "xe": "NOON is a palindrome.",
+   "xm": "NOON ialah palindrom."
+  },
+  {
+   "t": "NUM",
+   "en": "How many digits are used to number the pages of a book from 1 to 99?",
+   "ms": "Berapakah digit yang digunakan untuk menomborkan halaman buku dari 1 hingga 99?",
+   "a": 189,
+   "xe": "Count 1-digit, 2-digit and 3-digit page numbers: 189.",
+   "xm": "Kira nombor halaman 1, 2 dan 3 digit: 189.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h076"
+  },
+  {
+   "t": "MC",
+   "en": "What comes next: 6, 63, 12, 70, 18, 77, 24, …?",
+   "ms": "Apakah seterusnya: 6, 63, 12, 70, 18, 77, 24, …?",
+   "a": 2,
+   "xe": "Two sequences alternate: one goes up by 6, the other goes up by 7. Next is 84.",
+   "xm": "Dua jujukan berselang: satu naik 6, satu lagi naik 7. Seterusnya 84.",
+   "d": "H",
+   "o": [
+    [
+     "117",
+     "117"
+    ],
+    [
+     "85",
+     "85"
+    ],
+    [
+     "84",
+     "84"
+    ],
+    [
+     "108",
+     "108"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h077"
+  },
+  {
+   "k": "lr2-h078",
+   "t": "MC",
+   "d": "H",
+   "en": "A girl has as many brothers as sisters, but each brother has only half as many brothers as sisters. How many children are in the family?",
+   "ms": "Seorang gadis mempunyai bilangan saudara lelaki dan saudara perempuan yang sama, tetapi setiap lelaki hanya ada separuh bilangan saudara lelaki berbanding saudara perempuan. Berapakah bilangan anak dalam keluarga?",
+   "o": [
+    [
+     "6",
+     "6"
+    ],
+    [
+     "7",
+     "7"
+    ],
+    [
+     "5",
+     "5"
+    ],
+    [
+     "8",
+     "8"
+    ]
+   ],
+   "a": 1,
+   "xe": "4 girls and 3 boys.",
+   "xm": "4 perempuan dan 3 lelaki."
+  },
+  {
+   "t": "NUM",
+   "en": "How many digits are used to number the pages of a book from 1 to 60?",
+   "ms": "Berapakah digit yang digunakan untuk menomborkan halaman buku dari 1 hingga 60?",
+   "a": 111,
+   "xe": "Count 1-digit, 2-digit and 3-digit page numbers: 111.",
+   "xm": "Kira nombor halaman 1, 2 dan 3 digit: 111.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h079"
+  },
+  {
+   "en": "What is the next letter: E, H, K, N, …?",
+   "ms": "Apakah huruf seterusnya: E, H, K, N, …?",
+   "xe": "The letter gaps follow a pattern; next is Q.",
+   "xm": "Jarak huruf mengikut corak; seterusnya Q.",
+   "t": "MC",
+   "o": [
+    [
+     "S",
+     "S"
+    ],
+    [
+     "Q",
+     "Q"
+    ],
+    [
+     "R",
+     "R"
+    ],
+    [
+     "O",
+     "O"
+    ]
+   ],
+   "a": 1,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h080"
+  },
+  {
+   "en": "If today is Monday, what day will it be in 40 days?",
+   "ms": "Jika hari ini Isnin, apakah hari selepas 40 hari?",
+   "xe": "40 ÷ 7 leaves remainder 5, so move 5 days on.",
+   "xm": "40 ÷ 7 berbaki 5, jadi maju 5 hari.",
+   "t": "MC",
+   "o": [
+    [
+     "Tuesday",
+     "Selasa"
+    ],
+    [
+     "Wednesday",
+     "Rabu"
+    ],
+    [
+     "Saturday",
+     "Sabtu"
+    ],
+    [
+     "Sunday",
+     "Ahad"
+    ]
+   ],
+   "a": 2,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h081"
+  },
+  {
+   "k": "lr2-h082",
+   "t": "TF",
+   "d": "H",
+   "en": "If all squares are rectangles and some rectangles are blue, then some squares must be blue.",
+   "ms": "Jika semua segi empat sama ialah segi empat tepat dan sesetengah segi empat tepat berwarna biru, maka sesetengah segi empat sama mesti biru.",
+   "a": false,
+   "xe": "The blue rectangles might not be squares.",
+   "xm": "Segi empat tepat biru itu mungkin bukan segi empat sama."
+  },
+  {
+   "t": "NUM",
+   "en": "At a party of 10 people, everyone shakes hands once with everyone else. How many handshakes are there?",
+   "ms": "Di sebuah majlis 10 orang, setiap orang berjabat tangan sekali dengan semua orang lain. Berapakah jumlah jabat tangan?",
+   "a": 45,
+   "xe": "10 × 9 ÷ 2 = 45.",
+   "xm": "10 × 9 ÷ 2 = 45.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h083"
+  },
+  {
+   "t": "NUM",
+   "en": "A dark drawer holds socks in 6 different colours, many of each. How many must you take to be sure of 2 of the same colour?",
+   "ms": "Laci gelap mengandungi stoking 6 warna berbeza, banyak setiap satu. Berapa banyak perlu diambil untuk pasti mendapat 2 yang sama warna?",
+   "a": 7,
+   "xe": "Worst case you get 1 of each colour (6), so one more guarantees it.",
+   "xm": "Kes terburuk dapat 1 setiap warna (6), jadi satu lagi menjaminnya.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h084"
+  },
+  {
+   "t": "NUM",
+   "en": "A knockout tournament starts with 36 players. How many matches are needed to find the champion?",
+   "ms": "Sebuah kejohanan kalah mati bermula dengan 36 pemain. Berapakah perlawanan diperlukan untuk menentukan juara?",
+   "a": 35,
+   "xe": "Every match knocks out one player, and 35 must be knocked out.",
+   "xm": "Setiap perlawanan menyingkirkan seorang, dan 35 perlu disingkirkan.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h085"
+  },
+  {
+   "t": "MC",
+   "en": "What comes next: 3, 8, 23, 68, 203, …?",
+   "ms": "Apakah seterusnya: 3, 8, 23, 68, 203, …?",
+   "a": 3,
+   "xe": "Each term is the previous × 3 − 1. Next is 608.",
+   "xm": "Setiap sebutan ialah sebutan sebelumnya × 3 − 1. Seterusnya 608.",
+   "d": "H",
+   "o": [
+    [
+     "668",
+     "668"
+    ],
+    [
+     "548",
+     "548"
+    ],
+    [
+     "788",
+     "788"
+    ],
+    [
+     "608",
+     "608"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h086"
+  },
+  {
+   "t": "NUM",
+   "en": "A mother is 4 times as old as her son. In 2 years she will be three times as old as him. How old is the son now?",
+   "ms": "Seorang ibu 4 kali umur anaknya. Dalam 2 tahun lagi, umurnya tiga kali umur anaknya. Berapakah umur anak itu sekarang?",
+   "a": 4,
+   "xe": "Son 4, mother 16; in 2 years: 6 and 18.",
+   "xm": "Anak 4, ibu 16; dalam 2 tahun: 6 dan 18.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h087"
+  },
+  {
+   "t": "MC",
+   "en": "What comes next: 6, 14, 30, 62, 126, …?",
+   "ms": "Apakah seterusnya: 6, 14, 30, 62, 126, …?",
+   "a": 1,
+   "xe": "Each term is the previous × 2 + 2. Next is 254.",
+   "xm": "Setiap sebutan ialah sebutan sebelumnya × 2 + 2. Seterusnya 254.",
+   "d": "H",
+   "o": [
+    [
+     "355",
+     "355"
+    ],
+    [
+     "254",
+     "254"
+    ],
+    [
+     "229",
+     "229"
+    ],
+    [
+     "304",
+     "304"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h088"
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 5, 17, 53, 161, 485, …?",
+   "ms": "Apakah seterusnya: 5, 17, 53, 161, 485, …?",
+   "a": 1457,
+   "xe": "Each term is the previous × 3 + 2. Next is 1,457.",
+   "xm": "Setiap sebutan ialah sebutan sebelumnya × 3 + 2. Seterusnya 1,457.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h089"
+  },
+  {
+   "t": "MC",
+   "en": "What comes next: 5, 48, 7, 53, 9, 58, 11, …?",
+   "ms": "Apakah seterusnya: 5, 48, 7, 53, 9, 58, 11, …?",
+   "a": 3,
+   "xe": "Two sequences alternate: one goes up by 2, the other goes up by 5. Next is 63.",
+   "xm": "Dua jujukan berselang: satu naik 2, satu lagi naik 5. Seterusnya 63.",
+   "d": "H",
+   "o": [
+    [
+     "88",
+     "88"
+    ],
+    [
+     "75",
+     "75"
+    ],
+    [
+     "95",
+     "95"
+    ],
+    [
+     "63",
+     "63"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h090"
+  },
+  {
+   "t": "NUM",
+   "en": "How many digits are used to number the pages of a book from 1 to 120?",
+   "ms": "Berapakah digit yang digunakan untuk menomborkan halaman buku dari 1 hingga 120?",
+   "a": 252,
+   "xe": "Count 1-digit, 2-digit and 3-digit page numbers: 252.",
+   "xm": "Kira nombor halaman 1, 2 dan 3 digit: 252.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h091"
+  },
+  {
+   "k": "lr2-h092",
+   "t": "MC",
+   "d": "H",
+   "en": "Which word comes next: one, three, five, seven, …?",
+   "ms": "Perkataan manakah seterusnya: one, three, five, seven, …?",
+   "o": [
+    [
+     "eleven",
+     "eleven"
+    ],
+    [
+     "nine",
+     "nine"
+    ],
+    [
+     "ten",
+     "ten"
+    ],
+    [
+     "eight",
+     "eight"
+    ]
+   ],
+   "a": 1,
+   "xe": "Odd numbers in English words.",
+   "xm": "Nombor ganjil dalam perkataan Inggeris."
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 16, 22, 30, 40, 52, …?",
+   "ms": "Apakah seterusnya: 16, 22, 30, 40, 52, …?",
+   "a": 66,
+   "xe": "The gaps grow by 2 each time. Next is 66.",
+   "xm": "Jaraknya bertambah 2 setiap kali. Seterusnya 66.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h093"
+  },
+  {
+   "en": "Which number does not belong: 36, 49, 81, 257?",
+   "ms": "Nombor manakah yang tidak sepadan: 36, 49, 81, 257?",
+   "xe": "257: it is not a square number.",
+   "xm": "257: ia bukan nombor kuasa dua.",
+   "t": "MC",
+   "o": [
+    [
+     "49",
+     "49"
+    ],
+    [
+     "36",
+     "36"
+    ],
+    [
+     "81",
+     "81"
+    ],
+    [
+     "257",
+     "257"
+    ]
+   ],
+   "a": 3,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h094"
+  },
+  {
+   "en": "Which number does not belong: 48, 60, 144, 152?",
+   "ms": "Nombor manakah yang tidak sepadan: 48, 60, 144, 152?",
+   "xe": "152: the others are multiples of 12.",
+   "xm": "152: yang lain gandaan 12.",
+   "t": "MC",
+   "o": [
+    [
+     "152",
+     "152"
+    ],
+    [
+     "60",
+     "60"
+    ],
+    [
+     "48",
+     "48"
+    ],
+    [
+     "144",
+     "144"
+    ]
+   ],
+   "a": 0,
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h095"
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 13, 17, 24, 34, 47, …?",
+   "ms": "Apakah seterusnya: 13, 17, 24, 34, 47, …?",
+   "a": 63,
+   "xe": "The gaps grow by 3 each time. Next is 63.",
+   "xm": "Jaraknya bertambah 3 setiap kali. Seterusnya 63.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h096"
+  },
+  {
+   "t": "NUM",
+   "en": "Cutting a log into 4 pieces takes 15 minutes. At the same rate, how many minutes to cut it into 12 pieces?",
+   "ms": "Memotong sebatang kayu kepada 4 keping mengambil 15 minit. Pada kadar sama, berapa minit untuk memotongnya kepada 12 keping?",
+   "a": 55,
+   "xe": "4 pieces need 3 cuts (5 min each); 12 pieces need 11 cuts.",
+   "xm": "4 keping perlukan 3 potongan (5 minit setiap satu); 12 keping perlukan 11 potongan.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h097"
+  },
+  {
+   "t": "NUM",
+   "en": "A train 250 m long goes through a 550 m tunnel at 10 m/s. How many seconds from the front entering to the back leaving?",
+   "ms": "Sebuah kereta api 250 m panjang melalui terowong 550 m pada 10 m/s. Berapa saat dari hadapan masuk hingga belakang keluar?",
+   "a": 80,
+   "xe": "It travels 250 + 550 = 800 m; ÷ 10 = 80 s.",
+   "xm": "Ia bergerak 250 + 550 = 800 m; ÷ 10 = 80 s.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h098"
+  },
+  {
+   "t": "NUM",
+   "en": "Cutting a log into 3 pieces takes 4 minutes. At the same rate, how many minutes to cut it into 5 pieces?",
+   "ms": "Memotong sebatang kayu kepada 3 keping mengambil 4 minit. Pada kadar sama, berapa minit untuk memotongnya kepada 5 keping?",
+   "a": 8,
+   "xe": "3 pieces need 2 cuts (2 min each); 5 pieces need 4 cuts.",
+   "xm": "3 keping perlukan 2 potongan (2 minit setiap satu); 5 keping perlukan 4 potongan.",
+   "d": "H",
+   "tl": 30,
+   "k": "lr2-h099"
+  },
+  {
+   "t": "MC",
+   "en": "How many squares of any size are in a 4×4 grid?",
+   "ms": "Berapakah jumlah segi empat sama pelbagai saiz dalam grid 4×4?",
+   "a": 3,
+   "xe": "1² + 2² + … + 4² = 30.",
+   "xm": "1² + 2² + … + 4² = 30.",
+   "d": "H",
+   "o": [
+    [
+     "33",
+     "33"
+    ],
+    [
+     "27",
+     "27"
+    ],
+    [
+     "39",
+     "39"
+    ],
+    [
+     "30",
+     "30"
+    ]
+   ],
+   "tl": 30,
+   "k": "lr2-h100"
+  },
+  {
+   "t": "MC",
+   "en": "What comes next: 2, 32, 7, 24, 12, 16, 17, …?",
+   "ms": "Apakah seterusnya: 2, 32, 7, 24, 12, 16, 17, …?",
+   "a": 3,
+   "xe": "Two sequences alternate: one goes up by 5, the other goes down by 8. Next is 8.",
+   "xm": "Dua jujukan berselang: satu naik 5, satu lagi turun 8. Seterusnya 8.",
+   "d": "X",
+   "o": [
+    [
+     "10",
+     "10"
+    ],
+    [
+     "7",
+     "7"
+    ],
+    [
+     "13",
+     "13"
+    ],
+    [
+     "8",
+     "8"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x001"
+  },
+  {
+   "t": "NUM",
+   "en": "A mother is 5 times as old as her son. In 4 years she will be three times as old as him. How old is the son now?",
+   "ms": "Seorang ibu 5 kali umur anaknya. Dalam 4 tahun lagi, umurnya tiga kali umur anaknya. Berapakah umur anak itu sekarang?",
+   "a": 4,
+   "xe": "Son 4, mother 20; in 4 years: 8 and 24.",
+   "xm": "Anak 4, ibu 20; dalam 4 tahun: 8 dan 24.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x002"
+  },
+  {
+   "k": "lr2-x003",
+   "t": "TF",
+   "d": "X",
+   "en": "Doubling a number and then halving it always gives a bigger number.",
+   "ms": "Menggandakan nombor kemudian membahagi dua sentiasa memberi nombor lebih besar.",
+   "a": false,
+   "xe": "You always get the original number back.",
+   "xm": "Anda sentiasa mendapat nombor asal."
+  },
+  {
+   "t": "NUM",
+   "en": "A train 200 m long goes through a 300 m tunnel at 10 m/s. How many seconds from the front entering to the back leaving?",
+   "ms": "Sebuah kereta api 200 m panjang melalui terowong 300 m pada 10 m/s. Berapa saat dari hadapan masuk hingga belakang keluar?",
+   "a": 50,
+   "xe": "It travels 200 + 300 = 500 m; ÷ 10 = 50 s.",
+   "xm": "Ia bergerak 200 + 300 = 500 m; ÷ 10 = 50 s.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x004"
+  },
+  {
+   "t": "NUM",
+   "en": "What is the smaller angle in degrees between the hour and minute hands at 6:50?",
+   "ms": "Berapakah sudut lebih kecil (darjah) antara jarum jam dan jarum minit pada pukul 6:50?",
+   "a": 95,
+   "xe": "Hour hand at 205°, minute hand at 300°, so 95°.",
+   "xm": "Jarum jam pada 205°, jarum minit pada 300°, jadi 95°.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x005"
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 4, 11, 25, 53, 109, …?",
+   "ms": "Apakah seterusnya: 4, 11, 25, 53, 109, …?",
+   "a": 221,
+   "xe": "Each term is the previous × 2 + 3. Next is 221.",
+   "xm": "Setiap sebutan ialah sebutan sebelumnya × 2 + 3. Seterusnya 221.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x006"
+  },
+  {
+   "en": "What is the next letter: C, E, H, L, …?",
+   "ms": "Apakah huruf seterusnya: C, E, H, L, …?",
+   "xe": "The letter gaps follow a pattern; next is Q.",
+   "xm": "Jarak huruf mengikut corak; seterusnya Q.",
+   "t": "MC",
+   "o": [
+    [
+     "Q",
+     "Q"
+    ],
+    [
+     "S",
+     "S"
+    ],
+    [
+     "T",
+     "T"
+    ],
+    [
+     "O",
+     "O"
+    ]
+   ],
+   "a": 0,
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x007"
+  },
+  {
+   "en": "If today is Tuesday, what day will it be in 986 days?",
+   "ms": "Jika hari ini Selasa, apakah hari selepas 986 hari?",
+   "xe": "986 ÷ 7 leaves remainder 6, so move 6 days on.",
+   "xm": "986 ÷ 7 berbaki 6, jadi maju 6 hari.",
+   "t": "MC",
+   "o": [
+    [
+     "Monday",
+     "Isnin"
+    ],
+    [
+     "Sunday",
+     "Ahad"
+    ],
+    [
+     "Thursday",
+     "Khamis"
+    ],
+    [
+     "Saturday",
+     "Sabtu"
+    ]
+   ],
+   "a": 0,
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x008"
+  },
+  {
+   "en": "What is the next letter: A, C, F, J, …?",
+   "ms": "Apakah huruf seterusnya: A, C, F, J, …?",
+   "xe": "The letter gaps follow a pattern; next is O.",
+   "xm": "Jarak huruf mengikut corak; seterusnya O.",
+   "t": "MC",
+   "o": [
+    [
+     "R",
+     "R"
+    ],
+    [
+     "O",
+     "O"
+    ],
+    [
+     "Q",
+     "Q"
+    ],
+    [
+     "L",
+     "L"
+    ]
+   ],
+   "a": 1,
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x009"
+  },
+  {
+   "t": "NUM",
+   "en": "At a party of 27 people, everyone shakes hands once with everyone else. How many handshakes are there?",
+   "ms": "Di sebuah majlis 27 orang, setiap orang berjabat tangan sekali dengan semua orang lain. Berapakah jumlah jabat tangan?",
+   "a": 351,
+   "xe": "27 × 26 ÷ 2 = 351.",
+   "xm": "27 × 26 ÷ 2 = 351.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x010"
+  },
+  {
+   "en": "Which number does not belong: 41, 53, 57, 61?",
+   "ms": "Nombor manakah yang tidak sepadan: 41, 53, 57, 61?",
+   "xe": "57: it is not prime.",
+   "xm": "57: ia bukan nombor perdana.",
+   "t": "MC",
+   "o": [
+    [
+     "41",
+     "41"
+    ],
+    [
+     "61",
+     "61"
+    ],
+    [
+     "53",
+     "53"
+    ],
+    [
+     "57",
+     "57"
+    ]
+   ],
+   "a": 3,
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x011"
+  },
+  {
+   "k": "lr2-x012",
+   "t": "MC",
+   "d": "X",
+   "en": "If you are running a race and pass the person in last place, what position are you in?",
+   "ms": "Jika anda berlari dan memotong orang di tempat terakhir, di kedudukan manakah anda?",
+   "o": [
+    [
+     "It's impossible",
+     "Mustahil"
+    ],
+    [
+     "Last",
+     "Terakhir"
+    ],
+    [
+     "First",
+     "Pertama"
+    ],
+    [
+     "Second to last",
+     "Kedua terakhir"
+    ]
+   ],
+   "a": 0,
+   "xe": "You cannot pass someone in last place from behind.",
+   "xm": "Anda tidak boleh memotong orang terakhir dari belakang."
+  },
+  {
+   "en": "Which number does not belong: 27, 64, 121, 729?",
+   "ms": "Nombor manakah yang tidak sepadan: 27, 64, 121, 729?",
+   "xe": "121: it is not a cube number.",
+   "xm": "121: ia bukan nombor kuasa tiga.",
+   "t": "MC",
+   "o": [
+    [
+     "64",
+     "64"
+    ],
+    [
+     "729",
+     "729"
+    ],
+    [
+     "121",
+     "121"
+    ],
+    [
+     "27",
+     "27"
+    ]
+   ],
+   "a": 2,
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x013"
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 5, 18, 57, 174, 525, …?",
+   "ms": "Apakah seterusnya: 5, 18, 57, 174, 525, …?",
+   "a": 1578,
+   "xe": "Each term is the previous × 3 + 3. Next is 1,578.",
+   "xm": "Setiap sebutan ialah sebutan sebelumnya × 3 + 3. Seterusnya 1,578.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x014"
+  },
+  {
+   "t": "MC",
+   "en": "A mother is 4 times as old as her son. In 5 years she will be three times as old as him. How old is the son now?",
+   "ms": "Seorang ibu 4 kali umur anaknya. Dalam 5 tahun lagi, umurnya tiga kali umur anaknya. Berapakah umur anak itu sekarang?",
+   "a": 2,
+   "xe": "Son 10, mother 40; in 5 years: 15 and 45.",
+   "xm": "Anak 10, ibu 40; dalam 5 tahun: 15 dan 45.",
+   "d": "X",
+   "o": [
+    [
+     "11",
+     "11"
+    ],
+    [
+     "15",
+     "15"
+    ],
+    [
+     "10",
+     "10"
+    ],
+    [
+     "12",
+     "12"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x015"
+  },
+  {
+   "t": "MC",
+   "en": "How many digits are used to number the pages of a book from 1 to 300?",
+   "ms": "Berapakah digit yang digunakan untuk menomborkan halaman buku dari 1 hingga 300?",
+   "a": 1,
+   "xe": "Count 1-digit, 2-digit and 3-digit page numbers: 792.",
+   "xm": "Kira nombor halaman 1, 2 dan 3 digit: 792.",
+   "d": "X",
+   "o": [
+    [
+     "793",
+     "793"
+    ],
+    [
+     "792",
+     "792"
+    ],
+    [
+     "1,189",
+     "1,189"
+    ],
+    [
+     "950",
+     "950"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x016"
+  },
+  {
+   "t": "NUM",
+   "en": "A train 150 m long goes through a 300 m tunnel at 50 m/s. How many seconds from the front entering to the back leaving?",
+   "ms": "Sebuah kereta api 150 m panjang melalui terowong 300 m pada 50 m/s. Berapa saat dari hadapan masuk hingga belakang keluar?",
+   "a": 9,
+   "xe": "It travels 150 + 300 = 450 m; ÷ 50 = 9 s.",
+   "xm": "Ia bergerak 150 + 300 = 450 m; ÷ 50 = 9 s.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x017"
+  },
+  {
+   "t": "NUM",
+   "en": "At a party of 36 people, everyone shakes hands once with everyone else. How many handshakes are there?",
+   "ms": "Di sebuah majlis 36 orang, setiap orang berjabat tangan sekali dengan semua orang lain. Berapakah jumlah jabat tangan?",
+   "a": 630,
+   "xe": "36 × 35 ÷ 2 = 630.",
+   "xm": "36 × 35 ÷ 2 = 630.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x018"
+  },
+  {
+   "t": "NUM",
+   "en": "A dark drawer holds socks in 5 different colours, many of each. How many must you take to be sure of 3 of the same colour?",
+   "ms": "Laci gelap mengandungi stoking 5 warna berbeza, banyak setiap satu. Berapa banyak perlu diambil untuk pasti mendapat 3 yang sama warna?",
+   "a": 11,
+   "xe": "Worst case you get 2 of each colour (10), so one more guarantees it.",
+   "xm": "Kes terburuk dapat 2 setiap warna (10), jadi satu lagi menjaminnya.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x019"
+  },
+  {
+   "t": "NUM",
+   "en": "How many digits are used to number the pages of a book from 1 to 200?",
+   "ms": "Berapakah digit yang digunakan untuk menomborkan halaman buku dari 1 hingga 200?",
+   "a": 492,
+   "xe": "Count 1-digit, 2-digit and 3-digit page numbers: 492.",
+   "xm": "Kira nombor halaman 1, 2 dan 3 digit: 492.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x020"
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 12, 20, 33, 51, 74, …?",
+   "ms": "Apakah seterusnya: 12, 20, 33, 51, 74, …?",
+   "a": 102,
+   "xe": "The gaps grow by 5 each time. Next is 102.",
+   "xm": "Jaraknya bertambah 5 setiap kali. Seterusnya 102.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x021"
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 9, 16, 26, 39, 55, …?",
+   "ms": "Apakah seterusnya: 9, 16, 26, 39, 55, …?",
+   "a": 74,
+   "xe": "The gaps grow by 3 each time. Next is 74.",
+   "xm": "Jaraknya bertambah 3 setiap kali. Seterusnya 74.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x022"
+  },
+  {
+   "t": "NUM",
+   "en": "Cutting a log into 3 pieces takes 6 minutes. At the same rate, how many minutes to cut it into 11 pieces?",
+   "ms": "Memotong sebatang kayu kepada 3 keping mengambil 6 minit. Pada kadar sama, berapa minit untuk memotongnya kepada 11 keping?",
+   "a": 30,
+   "xe": "3 pieces need 2 cuts (3 min each); 11 pieces need 10 cuts.",
+   "xm": "3 keping perlukan 2 potongan (3 minit setiap satu); 11 keping perlukan 10 potongan.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x023"
+  },
+  {
+   "t": "MC",
+   "en": "What comes next: 2, 4, 10, 28, 82, …?",
+   "ms": "Apakah seterusnya: 2, 4, 10, 28, 82, …?",
+   "a": 1,
+   "xe": "Each term is the previous × 3 − 2. Next is 244.",
+   "xm": "Setiap sebutan ialah sebutan sebelumnya × 3 − 2. Seterusnya 244.",
+   "d": "X",
+   "o": [
+    [
+     "243",
+     "243"
+    ],
+    [
+     "244",
+     "244"
+    ],
+    [
+     "292",
+     "292"
+    ],
+    [
+     "268",
+     "268"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x024"
+  },
+  {
+   "k": "lr2-x025",
+   "t": "TF",
+   "d": "X",
+   "en": "'Dormitory' is an anagram of 'dirty room'.",
+   "ms": "'Dormitory' ialah anagram 'dirty room'.",
+   "a": true,
+   "xe": "Same letters, rearranged.",
+   "xm": "Huruf yang sama, disusun semula."
+  },
+  {
+   "t": "NUM",
+   "en": "At a party of 50 people, everyone shakes hands once with everyone else. How many handshakes are there?",
+   "ms": "Di sebuah majlis 50 orang, setiap orang berjabat tangan sekali dengan semua orang lain. Berapakah jumlah jabat tangan?",
+   "a": 1225,
+   "xe": "50 × 49 ÷ 2 = 1225.",
+   "xm": "50 × 49 ÷ 2 = 1225.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x026"
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 3, 67, 5, 61, 7, 55, 9, …?",
+   "ms": "Apakah seterusnya: 3, 67, 5, 61, 7, 55, 9, …?",
+   "a": 49,
+   "xe": "Two sequences alternate: one goes up by 2, the other goes down by 6. Next is 49.",
+   "xm": "Dua jujukan berselang: satu naik 2, satu lagi turun 6. Seterusnya 49.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x027"
+  },
+  {
+   "k": "lr2-x028",
+   "t": "TF",
+   "d": "X",
+   "en": "A 4×4×4 painted cube cut into 64 small cubes has 8 cubes with no paint.",
+   "ms": "Kiub bercat 4×4×4 yang dipotong kepada 64 kiub kecil mempunyai 8 kiub tanpa cat.",
+   "a": true,
+   "xe": "The inner 2×2×2 cubes are unpainted.",
+   "xm": "Kiub dalam 2×2×2 tidak bercat."
+  },
+  {
+   "t": "NUM",
+   "en": "A dark drawer holds socks in 8 different colours, many of each. How many must you take to be sure of 3 of the same colour?",
+   "ms": "Laci gelap mengandungi stoking 8 warna berbeza, banyak setiap satu. Berapa banyak perlu diambil untuk pasti mendapat 3 yang sama warna?",
+   "a": 17,
+   "xe": "Worst case you get 2 of each colour (16), so one more guarantees it.",
+   "xm": "Kes terburuk dapat 2 setiap warna (16), jadi satu lagi menjaminnya.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x029"
+  },
+  {
+   "t": "NUM",
+   "en": "A mother is 4 times as old as her son. In 3 years she will be three times as old as him. How old is the son now?",
+   "ms": "Seorang ibu 4 kali umur anaknya. Dalam 3 tahun lagi, umurnya tiga kali umur anaknya. Berapakah umur anak itu sekarang?",
+   "a": 6,
+   "xe": "Son 6, mother 24; in 3 years: 9 and 27.",
+   "xm": "Anak 6, ibu 24; dalam 3 tahun: 9 dan 27.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x030"
+  },
+  {
+   "t": "NUM",
+   "en": "A mother is 4 times as old as her son. In 24 years she will be twice as old as him. How old is the son now?",
+   "ms": "Seorang ibu 4 kali umur anaknya. Dalam 24 tahun lagi, umurnya dua kali umur anaknya. Berapakah umur anak itu sekarang?",
+   "a": 12,
+   "xe": "Son 12, mother 48; in 24 years: 36 and 72.",
+   "xm": "Anak 12, ibu 48; dalam 24 tahun: 36 dan 72.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x031"
+  },
+  {
+   "t": "NUM",
+   "en": "A knockout tournament starts with 118 players. How many matches are needed to find the champion?",
+   "ms": "Sebuah kejohanan kalah mati bermula dengan 118 pemain. Berapakah perlawanan diperlukan untuk menentukan juara?",
+   "a": 117,
+   "xe": "Every match knocks out one player, and 117 must be knocked out.",
+   "xm": "Setiap perlawanan menyingkirkan seorang, dan 117 perlu disingkirkan.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x032"
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 3, 12, 24, 39, 57, …?",
+   "ms": "Apakah seterusnya: 3, 12, 24, 39, 57, …?",
+   "a": 78,
+   "xe": "The gaps grow by 3 each time. Next is 78.",
+   "xm": "Jaraknya bertambah 3 setiap kali. Seterusnya 78.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x033"
+  },
+  {
+   "k": "lr2-x034",
+   "t": "MC",
+   "d": "X",
+   "en": "A man has 53 socks in a drawer: 21 blue, 15 black and 17 red. With the lights off, how many must he take to be sure of a matching black pair?",
+   "ms": "Seorang lelaki ada 53 stoking: 21 biru, 15 hitam dan 17 merah. Dalam gelap, berapa banyak mesti diambil untuk pasti dapat sepasang hitam?",
+   "o": [
+    [
+     "38",
+     "38"
+    ],
+    [
+     "40",
+     "40"
+    ],
+    [
+     "17",
+     "17"
+    ],
+    [
+     "4",
+     "4"
+    ]
+   ],
+   "a": 1,
+   "xe": "Worst case: all 21 blue and 17 red, then 2 black: 21 + 17 + 2 = 40.",
+   "xm": "Kes terburuk: 21 biru dan 17 merah, kemudian 2 hitam: 40."
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 4, 12, 28, 60, 124, …?",
+   "ms": "Apakah seterusnya: 4, 12, 28, 60, 124, …?",
+   "a": 252,
+   "xe": "Each term is the previous × 2 + 4. Next is 252.",
+   "xm": "Setiap sebutan ialah sebutan sebelumnya × 2 + 4. Seterusnya 252.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x035"
+  },
+  {
+   "k": "lr2-x036",
+   "t": "MC",
+   "d": "X",
+   "en": "Which number replaces the question mark: 2 → 5, 3 → 10, 4 → 17, 6 → ?",
+   "ms": "Nombor manakah menggantikan tanda soal: 2 → 5, 3 → 10, 4 → 17, 6 → ?",
+   "o": [
+    [
+     "36",
+     "36"
+    ],
+    [
+     "31",
+     "31"
+    ],
+    [
+     "37",
+     "37"
+    ],
+    [
+     "26",
+     "26"
+    ]
+   ],
+   "a": 2,
+   "xe": "Rule: n² + 1.",
+   "xm": "Petua: n² + 1."
+  },
+  {
+   "k": "lr2-x037",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the next number: 8, 5, 4, 9, 1, 7, 6, …?",
+   "ms": "Apakah nombor seterusnya: 8, 5, 4, 9, 1, 7, 6, …?",
+   "o": [
+    [
+     "10",
+     "10"
+    ],
+    [
+     "0",
+     "0"
+    ],
+    [
+     "3",
+     "3"
+    ],
+    [
+     "2",
+     "2"
+    ]
+   ],
+   "a": 0,
+   "xe": "Numbers 1–10 in alphabetical order in English: eight, five, four, nine, one, seven, six, ten, three, two.",
+   "xm": "Nombor 1–10 disusun mengikut abjad bahasa Inggeris: eight, five, four, nine, one, seven, six, ten, three, two."
+  },
+  {
+   "en": "Which number does not belong: 31, 53, 57, 71?",
+   "ms": "Nombor manakah yang tidak sepadan: 31, 53, 57, 71?",
+   "xe": "57: it is not prime.",
+   "xm": "57: ia bukan nombor perdana.",
+   "t": "MC",
+   "o": [
+    [
+     "57",
+     "57"
+    ],
+    [
+     "53",
+     "53"
+    ],
+    [
+     "71",
+     "71"
+    ],
+    [
+     "31",
+     "31"
+    ]
+   ],
+   "a": 0,
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x038"
+  },
+  {
+   "t": "MC",
+   "en": "What comes next: 20, 28, 38, 50, 64, …?",
+   "ms": "Apakah seterusnya: 20, 28, 38, 50, 64, …?",
+   "a": 1,
+   "xe": "The gaps grow by 2 each time. Next is 80.",
+   "xm": "Jaraknya bertambah 2 setiap kali. Seterusnya 80.",
+   "d": "X",
+   "o": [
+    [
+     "113",
+     "113"
+    ],
+    [
+     "80",
+     "80"
+    ],
+    [
+     "81",
+     "81"
+    ],
+    [
+     "104",
+     "104"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x039"
+  },
+  {
+   "en": "If today is Sunday, what day will it be in 775 days?",
+   "ms": "Jika hari ini Ahad, apakah hari selepas 775 hari?",
+   "xe": "775 ÷ 7 leaves remainder 5, so move 5 days on.",
+   "xm": "775 ÷ 7 berbaki 5, jadi maju 5 hari.",
+   "t": "MC",
+   "o": [
+    [
+     "Monday",
+     "Isnin"
+    ],
+    [
+     "Friday",
+     "Jumaat"
+    ],
+    [
+     "Wednesday",
+     "Rabu"
+    ],
+    [
+     "Tuesday",
+     "Selasa"
+    ]
+   ],
+   "a": 1,
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x040"
+  },
+  {
+   "t": "NUM",
+   "en": "Cutting a log into 4 pieces takes 15 minutes. At the same rate, how many minutes to cut it into 9 pieces?",
+   "ms": "Memotong sebatang kayu kepada 4 keping mengambil 15 minit. Pada kadar sama, berapa minit untuk memotongnya kepada 9 keping?",
+   "a": 40,
+   "xe": "4 pieces need 3 cuts (5 min each); 9 pieces need 8 cuts.",
+   "xm": "4 keping perlukan 3 potongan (5 minit setiap satu); 9 keping perlukan 8 potongan.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x041"
+  },
+  {
+   "t": "MC",
+   "en": "A train 200 m long goes through a 1000 m tunnel at 50 m/s. How many seconds from the front entering to the back leaving?",
+   "ms": "Sebuah kereta api 200 m panjang melalui terowong 1000 m pada 50 m/s. Berapa saat dari hadapan masuk hingga belakang keluar?",
+   "a": 1,
+   "xe": "It travels 200 + 1000 = 1200 m; ÷ 50 = 24 s.",
+   "xm": "Ia bergerak 200 + 1000 = 1200 m; ÷ 50 = 24 s.",
+   "d": "X",
+   "o": [
+    [
+     "33",
+     "33"
+    ],
+    [
+     "24",
+     "24"
+    ],
+    [
+     "22",
+     "22"
+    ],
+    [
+     "23",
+     "23"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x042"
+  },
+  {
+   "t": "NUM",
+   "en": "How many digits are used to number the pages of a book from 1 to 500?",
+   "ms": "Berapakah digit yang digunakan untuk menomborkan halaman buku dari 1 hingga 500?",
+   "a": 1392,
+   "xe": "Count 1-digit, 2-digit and 3-digit page numbers: 1392.",
+   "xm": "Kira nombor halaman 1, 2 dan 3 digit: 1392.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x043"
+  },
+  {
+   "k": "lr2-x044",
+   "t": "TF",
+   "d": "X",
+   "en": "If some doctors are tall and some tall people are runners, then some doctors must be runners.",
+   "ms": "Jika sesetengah doktor tinggi dan sesetengah orang tinggi ialah pelari, maka sesetengah doktor mesti pelari.",
+   "a": false,
+   "xe": "The tall doctors and the tall runners may be different people.",
+   "xm": "Doktor tinggi dan pelari tinggi mungkin orang berbeza."
+  },
+  {
+   "t": "MC",
+   "en": "A knockout tournament starts with 185 players. How many matches are needed to find the champion?",
+   "ms": "Sebuah kejohanan kalah mati bermula dengan 185 pemain. Berapakah perlawanan diperlukan untuk menentukan juara?",
+   "a": 3,
+   "xe": "Every match knocks out one player, and 184 must be knocked out.",
+   "xm": "Setiap perlawanan menyingkirkan seorang, dan 184 perlu disingkirkan.",
+   "d": "X",
+   "o": [
+    [
+     "202",
+     "202"
+    ],
+    [
+     "220",
+     "220"
+    ],
+    [
+     "166",
+     "166"
+    ],
+    [
+     "184",
+     "184"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x045"
+  },
+  {
+   "t": "NUM",
+   "en": "How many squares of any size are in a 10×10 grid?",
+   "ms": "Berapakah jumlah segi empat sama pelbagai saiz dalam grid 10×10?",
+   "a": 385,
+   "xe": "1² + 2² + … + 10² = 385.",
+   "xm": "1² + 2² + … + 10² = 385.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x046"
+  },
+  {
+   "en": "What is the next letter: B, C, E, H, …?",
+   "ms": "Apakah huruf seterusnya: B, C, E, H, …?",
+   "xe": "The letter gaps follow a pattern; next is L.",
+   "xm": "Jarak huruf mengikut corak; seterusnya L.",
+   "t": "MC",
+   "o": [
+    [
+     "N",
+     "N"
+    ],
+    [
+     "J",
+     "J"
+    ],
+    [
+     "K",
+     "K"
+    ],
+    [
+     "L",
+     "L"
+    ]
+   ],
+   "a": 3,
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x047"
+  },
+  {
+   "t": "NUM",
+   "en": "How many squares of any size are in a 9×9 grid?",
+   "ms": "Berapakah jumlah segi empat sama pelbagai saiz dalam grid 9×9?",
+   "a": 285,
+   "xe": "1² + 2² + … + 9² = 285.",
+   "xm": "1² + 2² + … + 9² = 285.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x048"
+  },
+  {
+   "en": "Which number does not belong: 16, 100, 144, 226?",
+   "ms": "Nombor manakah yang tidak sepadan: 16, 100, 144, 226?",
+   "xe": "226: it is not a square number.",
+   "xm": "226: ia bukan nombor kuasa dua.",
+   "t": "MC",
+   "o": [
+    [
+     "226",
+     "226"
+    ],
+    [
+     "100",
+     "100"
+    ],
+    [
+     "144",
+     "144"
+    ],
+    [
+     "16",
+     "16"
+    ]
+   ],
+   "a": 0,
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x049"
+  },
+  {
+   "t": "NUM",
+   "en": "A knockout tournament starts with 180 players. How many matches are needed to find the champion?",
+   "ms": "Sebuah kejohanan kalah mati bermula dengan 180 pemain. Berapakah perlawanan diperlukan untuk menentukan juara?",
+   "a": 179,
+   "xe": "Every match knocks out one player, and 179 must be knocked out.",
+   "xm": "Setiap perlawanan menyingkirkan seorang, dan 179 perlu disingkirkan.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x050"
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 19, 28, 42, 61, 85, …?",
+   "ms": "Apakah seterusnya: 19, 28, 42, 61, 85, …?",
+   "a": 114,
+   "xe": "The gaps grow by 5 each time. Next is 114.",
+   "xm": "Jaraknya bertambah 5 setiap kali. Seterusnya 114.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x051"
+  },
+  {
+   "en": "If today is Monday, what day will it be in 636 days?",
+   "ms": "Jika hari ini Isnin, apakah hari selepas 636 hari?",
+   "xe": "636 ÷ 7 leaves remainder 6, so move 6 days on.",
+   "xm": "636 ÷ 7 berbaki 6, jadi maju 6 hari.",
+   "t": "MC",
+   "o": [
+    [
+     "Friday",
+     "Jumaat"
+    ],
+    [
+     "Thursday",
+     "Khamis"
+    ],
+    [
+     "Sunday",
+     "Ahad"
+    ],
+    [
+     "Tuesday",
+     "Selasa"
+    ]
+   ],
+   "a": 2,
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x052"
+  },
+  {
+   "t": "MC",
+   "en": "At a party of 19 people, everyone shakes hands once with everyone else. How many handshakes are there?",
+   "ms": "Di sebuah majlis 19 orang, setiap orang berjabat tangan sekali dengan semua orang lain. Berapakah jumlah jabat tangan?",
+   "a": 1,
+   "xe": "19 × 18 ÷ 2 = 171.",
+   "xm": "19 × 18 ÷ 2 = 171.",
+   "d": "X",
+   "o": [
+    [
+     "154",
+     "154"
+    ],
+    [
+     "171",
+     "171"
+    ],
+    [
+     "205",
+     "205"
+    ],
+    [
+     "172",
+     "172"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x053"
+  },
+  {
+   "k": "lr2-x054",
+   "t": "MC",
+   "d": "X",
+   "en": "Which number replaces the question mark: 3 → 7, 5 → 11, 8 → 17, 12 → ?",
+   "ms": "Nombor manakah menggantikan tanda soal: 3 → 7, 5 → 11, 8 → 17, 12 → ?",
+   "o": [
+    [
+     "23",
+     "23"
+    ],
+    [
+     "24",
+     "24"
+    ],
+    [
+     "26",
+     "26"
+    ],
+    [
+     "25",
+     "25"
+    ]
+   ],
+   "a": 3,
+   "xe": "Rule: 2n + 1.",
+   "xm": "Petua: 2n + 1."
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 2, 78, 4, 69, 6, 60, 8, …?",
+   "ms": "Apakah seterusnya: 2, 78, 4, 69, 6, 60, 8, …?",
+   "a": 51,
+   "xe": "Two sequences alternate: one goes up by 2, the other goes down by 9. Next is 51.",
+   "xm": "Dua jujukan berselang: satu naik 2, satu lagi turun 9. Seterusnya 51.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x055"
+  },
+  {
+   "t": "MC",
+   "en": "Cutting a log into 4 pieces takes 12 minutes. At the same rate, how many minutes to cut it into 9 pieces?",
+   "ms": "Memotong sebatang kayu kepada 4 keping mengambil 12 minit. Pada kadar sama, berapa minit untuk memotongnya kepada 9 keping?",
+   "a": 3,
+   "xe": "4 pieces need 3 cuts (4 min each); 9 pieces need 8 cuts.",
+   "xm": "4 keping perlukan 3 potongan (4 minit setiap satu); 9 keping perlukan 8 potongan.",
+   "d": "X",
+   "o": [
+    [
+     "29",
+     "29"
+    ],
+    [
+     "49",
+     "49"
+    ],
+    [
+     "45",
+     "45"
+    ],
+    [
+     "32",
+     "32"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x056"
+  },
+  {
+   "t": "NUM",
+   "en": "Cutting a log into 3 pieces takes 6 minutes. At the same rate, how many minutes to cut it into 8 pieces?",
+   "ms": "Memotong sebatang kayu kepada 3 keping mengambil 6 minit. Pada kadar sama, berapa minit untuk memotongnya kepada 8 keping?",
+   "a": 21,
+   "xe": "3 pieces need 2 cuts (3 min each); 8 pieces need 7 cuts.",
+   "xm": "3 keping perlukan 2 potongan (3 minit setiap satu); 8 keping perlukan 7 potongan.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x057"
+  },
+  {
+   "t": "MC",
+   "en": "How many digits are used to number the pages of a book from 1 to 365?",
+   "ms": "Berapakah digit yang digunakan untuk menomborkan halaman buku dari 1 hingga 365?",
+   "a": 3,
+   "xe": "Count 1-digit, 2-digit and 3-digit page numbers: 987.",
+   "xm": "Kira nombor halaman 1, 2 dan 3 digit: 987.",
+   "d": "X",
+   "o": [
+    [
+     "1,085",
+     "1,085"
+    ],
+    [
+     "1,380",
+     "1,380"
+    ],
+    [
+     "988",
+     "988"
+    ],
+    [
+     "987",
+     "987"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x058"
+  },
+  {
+   "k": "lr2-x059",
+   "t": "MC",
+   "d": "X",
+   "en": "Which word completes the set: 'Monday, Tuesday … Friday' are days; 'Mercury, Venus … Mars' are …?",
+   "ms": "Lengkapkan set: 'Isnin, Selasa … Jumaat' ialah hari; 'Utarid, Zuhrah … Marikh' ialah …?",
+   "o": [
+    [
+     "Comets",
+     "Komet"
+    ],
+    [
+     "Planets",
+     "Planet"
+    ],
+    [
+     "Moons",
+     "Bulan"
+    ],
+    [
+     "Stars",
+     "Bintang"
+    ]
+   ],
+   "a": 1,
+   "xe": "The first four planets from the Sun, with Earth missing.",
+   "xm": "Empat planet pertama dari Matahari, tanpa Bumi."
+  },
+  {
+   "t": "MC",
+   "en": "Cutting a log into 5 pieces takes 24 minutes. At the same rate, how many minutes to cut it into 10 pieces?",
+   "ms": "Memotong sebatang kayu kepada 5 keping mengambil 24 minit. Pada kadar sama, berapa minit untuk memotongnya kepada 10 keping?",
+   "a": 1,
+   "xe": "5 pieces need 4 cuts (6 min each); 10 pieces need 9 cuts.",
+   "xm": "5 keping perlukan 4 potongan (6 minit setiap satu); 10 keping perlukan 9 potongan.",
+   "d": "X",
+   "o": [
+    [
+     "55",
+     "55"
+    ],
+    [
+     "54",
+     "54"
+    ],
+    [
+     "81",
+     "81"
+    ],
+    [
+     "69",
+     "69"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x060"
+  },
+  {
+   "t": "NUM",
+   "en": "A train 150 m long goes through a 300 m tunnel at 25 m/s. How many seconds from the front entering to the back leaving?",
+   "ms": "Sebuah kereta api 150 m panjang melalui terowong 300 m pada 25 m/s. Berapa saat dari hadapan masuk hingga belakang keluar?",
+   "a": 18,
+   "xe": "It travels 150 + 300 = 450 m; ÷ 25 = 18 s.",
+   "xm": "Ia bergerak 150 + 300 = 450 m; ÷ 25 = 18 s.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x061"
+  },
+  {
+   "t": "MC",
+   "en": "What comes next: 14, 69, 17, 64, 20, 59, 23, …?",
+   "ms": "Apakah seterusnya: 14, 69, 17, 64, 20, 59, 23, …?",
+   "a": 2,
+   "xe": "Two sequences alternate: one goes up by 3, the other goes down by 5. Next is 54.",
+   "xm": "Dua jujukan berselang: satu naik 3, satu lagi turun 5. Seterusnya 54.",
+   "d": "X",
+   "o": [
+    [
+     "59",
+     "59"
+    ],
+    [
+     "69",
+     "69"
+    ],
+    [
+     "54",
+     "54"
+    ],
+    [
+     "81",
+     "81"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x062"
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 9, 73, 13, 66, 17, 59, 21, …?",
+   "ms": "Apakah seterusnya: 9, 73, 13, 66, 17, 59, 21, …?",
+   "a": 52,
+   "xe": "Two sequences alternate: one goes up by 4, the other goes down by 7. Next is 52.",
+   "xm": "Dua jujukan berselang: satu naik 4, satu lagi turun 7. Seterusnya 52.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x063"
+  },
+  {
+   "en": "Which number does not belong: 25, 62, 196, 289?",
+   "ms": "Nombor manakah yang tidak sepadan: 25, 62, 196, 289?",
+   "xe": "62: it is not a square number.",
+   "xm": "62: ia bukan nombor kuasa dua.",
+   "t": "MC",
+   "o": [
+    [
+     "289",
+     "289"
+    ],
+    [
+     "25",
+     "25"
+    ],
+    [
+     "196",
+     "196"
+    ],
+    [
+     "62",
+     "62"
+    ]
+   ],
+   "a": 3,
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x064"
+  },
+  {
+   "en": "If today is Friday, what day will it be in 512 days?",
+   "ms": "Jika hari ini Jumaat, apakah hari selepas 512 hari?",
+   "xe": "512 ÷ 7 leaves remainder 1, so move 1 days on.",
+   "xm": "512 ÷ 7 berbaki 1, jadi maju 1 hari.",
+   "t": "MC",
+   "o": [
+    [
+     "Saturday",
+     "Sabtu"
+    ],
+    [
+     "Wednesday",
+     "Rabu"
+    ],
+    [
+     "Tuesday",
+     "Selasa"
+    ],
+    [
+     "Thursday",
+     "Khamis"
+    ]
+   ],
+   "a": 0,
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x065"
+  },
+  {
+   "k": "lr2-x066",
+   "t": "MC",
+   "d": "X",
+   "en": "Three boxes are labelled 'Apples', 'Oranges' and 'Mixed', and every label is wrong. Which box should you take one fruit from to relabel all of them?",
+   "ms": "Tiga kotak berlabel 'Epal', 'Oren' dan 'Campur', dan semua label salah. Dari kotak manakah anda patut ambil sebiji buah untuk melabel semula semuanya?",
+   "o": [
+    [
+     "Apples",
+     "Epal"
+    ],
+    [
+     "You need to open two",
+     "Perlu buka dua"
+    ],
+    [
+     "Mixed",
+     "Campur"
+    ],
+    [
+     "Oranges",
+     "Oren"
+    ]
+   ],
+   "a": 2,
+   "xe": "The 'Mixed' box holds only one kind, which unlocks the other two labels.",
+   "xm": "Kotak 'Campur' hanya ada satu jenis, yang membantu menentukan dua label lain."
+  },
+  {
+   "t": "NUM",
+   "en": "How many squares of any size are in a 7×7 grid?",
+   "ms": "Berapakah jumlah segi empat sama pelbagai saiz dalam grid 7×7?",
+   "a": 140,
+   "xe": "1² + 2² + … + 7² = 140.",
+   "xm": "1² + 2² + … + 7² = 140.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x067"
+  },
+  {
+   "t": "NUM",
+   "en": "A train 200 m long goes through a 450 m tunnel at 50 m/s. How many seconds from the front entering to the back leaving?",
+   "ms": "Sebuah kereta api 200 m panjang melalui terowong 450 m pada 50 m/s. Berapa saat dari hadapan masuk hingga belakang keluar?",
+   "a": 13,
+   "xe": "It travels 200 + 450 = 650 m; ÷ 50 = 13 s.",
+   "xm": "Ia bergerak 200 + 450 = 650 m; ÷ 50 = 13 s.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x068"
+  },
+  {
+   "t": "NUM",
+   "en": "What is the smaller angle in degrees between the hour and minute hands at 9:10?",
+   "ms": "Berapakah sudut lebih kecil (darjah) antara jarum jam dan jarum minit pada pukul 9:10?",
+   "a": 145,
+   "xe": "Hour hand at 275°, minute hand at 60°, so 145°.",
+   "xm": "Jarum jam pada 275°, jarum minit pada 60°, jadi 145°.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x069"
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 20, 23, 29, 38, 50, …?",
+   "ms": "Apakah seterusnya: 20, 23, 29, 38, 50, …?",
+   "a": 65,
+   "xe": "The gaps grow by 3 each time. Next is 65.",
+   "xm": "Jaraknya bertambah 3 setiap kali. Seterusnya 65.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x070"
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 5, 19, 61, 187, 565, …?",
+   "ms": "Apakah seterusnya: 5, 19, 61, 187, 565, …?",
+   "a": 1699,
+   "xe": "Each term is the previous × 3 + 4. Next is 1,699.",
+   "xm": "Setiap sebutan ialah sebutan sebelumnya × 3 + 4. Seterusnya 1,699.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x071"
+  },
+  {
+   "t": "MC",
+   "en": "What comes next: 10, 75, 16, 71, 22, 67, 28, …?",
+   "ms": "Apakah seterusnya: 10, 75, 16, 71, 22, 67, 28, …?",
+   "a": 1,
+   "xe": "Two sequences alternate: one goes up by 6, the other goes down by 4. Next is 63.",
+   "xm": "Dua jujukan berselang: satu naik 6, satu lagi turun 4. Seterusnya 63.",
+   "d": "X",
+   "o": [
+    [
+     "62",
+     "62"
+    ],
+    [
+     "63",
+     "63"
+    ],
+    [
+     "69",
+     "69"
+    ],
+    [
+     "81",
+     "81"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x072"
+  },
+  {
+   "k": "lr2-x073",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the next number: 61, 52, 63, 94, 46, …?",
+   "ms": "Apakah nombor seterusnya: 61, 52, 63, 94, 46, …?",
+   "o": [
+    [
+     "81",
+     "81"
+    ],
+    [
+     "18",
+     "18"
+    ],
+    [
+     "64",
+     "64"
+    ],
+    [
+     "36",
+     "36"
+    ]
+   ],
+   "a": 1,
+   "xe": "They are squares 16, 25, 36, 49, 64 written backwards, so 81 becomes 18.",
+   "xm": "Ia kuasa dua 16, 25, 36, 49, 64 yang ditulis terbalik, jadi 81 menjadi 18."
+  },
+  {
+   "t": "NUM",
+   "en": "Cutting a log into 3 pieces takes 10 minutes. At the same rate, how many minutes to cut it into 5 pieces?",
+   "ms": "Memotong sebatang kayu kepada 3 keping mengambil 10 minit. Pada kadar sama, berapa minit untuk memotongnya kepada 5 keping?",
+   "a": 20,
+   "xe": "3 pieces need 2 cuts (5 min each); 5 pieces need 4 cuts.",
+   "xm": "3 keping perlukan 2 potongan (5 minit setiap satu); 5 keping perlukan 4 potongan.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x074"
+  },
+  {
+   "t": "MC",
+   "en": "What comes next: 1, 7, 25, 79, 241, …?",
+   "ms": "Apakah seterusnya: 1, 7, 25, 79, 241, …?",
+   "a": 0,
+   "xe": "Each term is the previous × 3 + 4. Next is 727.",
+   "xm": "Setiap sebutan ialah sebutan sebelumnya × 3 + 4. Seterusnya 727.",
+   "d": "X",
+   "o": [
+    [
+     "727",
+     "727"
+    ],
+    [
+     "871",
+     "871"
+    ],
+    [
+     "943",
+     "943"
+    ],
+    [
+     "1,089",
+     "1,089"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x075"
+  },
+  {
+   "en": "Which number does not belong: 51, 67, 73, 97?",
+   "ms": "Nombor manakah yang tidak sepadan: 51, 67, 73, 97?",
+   "xe": "51: it is not prime.",
+   "xm": "51: ia bukan nombor perdana.",
+   "t": "MC",
+   "o": [
+    [
+     "73",
+     "73"
+    ],
+    [
+     "67",
+     "67"
+    ],
+    [
+     "51",
+     "51"
+    ],
+    [
+     "97",
+     "97"
+    ]
+   ],
+   "a": 2,
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x076"
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 1, 6, 21, 66, 201, …?",
+   "ms": "Apakah seterusnya: 1, 6, 21, 66, 201, …?",
+   "a": 606,
+   "xe": "Each term is the previous × 3 + 3. Next is 606.",
+   "xm": "Setiap sebutan ialah sebutan sebelumnya × 3 + 3. Seterusnya 606.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x077"
+  },
+  {
+   "t": "NUM",
+   "en": "What is the smaller angle in degrees between the hour and minute hands at 9:40?",
+   "ms": "Berapakah sudut lebih kecil (darjah) antara jarum jam dan jarum minit pada pukul 9:40?",
+   "a": 50,
+   "xe": "Hour hand at 290°, minute hand at 240°, so 50°.",
+   "xm": "Jarum jam pada 290°, jarum minit pada 240°, jadi 50°.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x078"
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 9, 17, 28, 42, 59, …?",
+   "ms": "Apakah seterusnya: 9, 17, 28, 42, 59, …?",
+   "a": 79,
+   "xe": "The gaps grow by 3 each time. Next is 79.",
+   "xm": "Jaraknya bertambah 3 setiap kali. Seterusnya 79.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x079"
+  },
+  {
+   "t": "MC",
+   "en": "At a party of 45 people, everyone shakes hands once with everyone else. How many handshakes are there?",
+   "ms": "Di sebuah majlis 45 orang, setiap orang berjabat tangan sekali dengan semua orang lain. Berapakah jumlah jabat tangan?",
+   "a": 3,
+   "xe": "45 × 44 ÷ 2 = 990.",
+   "xm": "45 × 44 ÷ 2 = 990.",
+   "d": "X",
+   "o": [
+    [
+     "1,089",
+     "1,089"
+    ],
+    [
+     "1,487",
+     "1,487"
+    ],
+    [
+     "991",
+     "991"
+    ],
+    [
+     "990",
+     "990"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x080"
+  },
+  {
+   "t": "NUM",
+   "en": "A mother is 3 times as old as her son. In 14 years she will be twice as old as him. How old is the son now?",
+   "ms": "Seorang ibu 3 kali umur anaknya. Dalam 14 tahun lagi, umurnya dua kali umur anaknya. Berapakah umur anak itu sekarang?",
+   "a": 14,
+   "xe": "Son 14, mother 42; in 14 years: 28 and 56.",
+   "xm": "Anak 14, ibu 42; dalam 14 tahun: 28 dan 56.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x081"
+  },
+  {
+   "t": "MC",
+   "en": "At a party of 25 people, everyone shakes hands once with everyone else. How many handshakes are there?",
+   "ms": "Di sebuah majlis 25 orang, setiap orang berjabat tangan sekali dengan semua orang lain. Berapakah jumlah jabat tangan?",
+   "a": 1,
+   "xe": "25 × 24 ÷ 2 = 300.",
+   "xm": "25 × 24 ÷ 2 = 300.",
+   "d": "X",
+   "o": [
+    [
+     "421",
+     "421"
+    ],
+    [
+     "300",
+     "300"
+    ],
+    [
+     "360",
+     "360"
+    ],
+    [
+     "270",
+     "270"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x082"
+  },
+  {
+   "k": "lr2-x083",
+   "t": "TF",
+   "d": "X",
+   "en": "If no reptiles have fur and all snakes are reptiles, then no snakes have fur.",
+   "ms": "Jika tiada reptilia berbulu dan semua ular ialah reptilia, maka tiada ular berbulu.",
+   "a": true,
+   "xe": "A valid syllogism.",
+   "xm": "Silogisme yang sah."
+  },
+  {
+   "t": "NUM",
+   "en": "Cutting a log into 3 pieces takes 4 minutes. At the same rate, how many minutes to cut it into 9 pieces?",
+   "ms": "Memotong sebatang kayu kepada 3 keping mengambil 4 minit. Pada kadar sama, berapa minit untuk memotongnya kepada 9 keping?",
+   "a": 16,
+   "xe": "3 pieces need 2 cuts (2 min each); 9 pieces need 8 cuts.",
+   "xm": "3 keping perlukan 2 potongan (2 minit setiap satu); 9 keping perlukan 8 potongan.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x084"
+  },
+  {
+   "t": "NUM",
+   "en": "A knockout tournament starts with 137 players. How many matches are needed to find the champion?",
+   "ms": "Sebuah kejohanan kalah mati bermula dengan 137 pemain. Berapakah perlawanan diperlukan untuk menentukan juara?",
+   "a": 136,
+   "xe": "Every match knocks out one player, and 136 must be knocked out.",
+   "xm": "Setiap perlawanan menyingkirkan seorang, dan 136 perlu disingkirkan.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x085"
+  },
+  {
+   "t": "MC",
+   "en": "A train 200 m long goes through a 300 m tunnel at 50 m/s. How many seconds from the front entering to the back leaving?",
+   "ms": "Sebuah kereta api 200 m panjang melalui terowong 300 m pada 50 m/s. Berapa saat dari hadapan masuk hingga belakang keluar?",
+   "a": 1,
+   "xe": "It travels 200 + 300 = 500 m; ÷ 50 = 10 s.",
+   "xm": "Ia bergerak 200 + 300 = 500 m; ÷ 50 = 10 s.",
+   "d": "X",
+   "o": [
+    [
+     "12",
+     "12"
+    ],
+    [
+     "10",
+     "10"
+    ],
+    [
+     "15",
+     "15"
+    ],
+    [
+     "17",
+     "17"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x086"
+  },
+  {
+   "t": "MC",
+   "en": "A knockout tournament starts with 143 players. How many matches are needed to find the champion?",
+   "ms": "Sebuah kejohanan kalah mati bermula dengan 143 pemain. Berapakah perlawanan diperlukan untuk menentukan juara?",
+   "a": 1,
+   "xe": "Every match knocks out one player, and 142 must be knocked out.",
+   "xm": "Setiap perlawanan menyingkirkan seorang, dan 142 perlu disingkirkan.",
+   "d": "X",
+   "o": [
+    [
+     "184",
+     "184"
+    ],
+    [
+     "142",
+     "142"
+    ],
+    [
+     "141",
+     "141"
+    ],
+    [
+     "156",
+     "156"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x087"
+  },
+  {
+   "t": "MC",
+   "en": "A dark drawer holds socks in 6 different colours, many of each. How many must you take to be sure of 3 of the same colour?",
+   "ms": "Laci gelap mengandungi stoking 6 warna berbeza, banyak setiap satu. Berapa banyak perlu diambil untuk pasti mendapat 3 yang sama warna?",
+   "a": 2,
+   "xe": "Worst case you get 2 of each colour (12), so one more guarantees it.",
+   "xm": "Kes terburuk dapat 2 setiap warna (12), jadi satu lagi menjaminnya.",
+   "d": "X",
+   "o": [
+    [
+     "18",
+     "18"
+    ],
+    [
+     "12",
+     "12"
+    ],
+    [
+     "13",
+     "13"
+    ],
+    [
+     "16",
+     "16"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x088"
+  },
+  {
+   "k": "lr2-x089",
+   "t": "TF",
+   "d": "X",
+   "en": "In any group of 13 people, at least two share a birth month.",
+   "ms": "Dalam mana-mana kumpulan 13 orang, sekurang-kurangnya dua berkongsi bulan lahir.",
+   "a": true,
+   "xe": "13 people, 12 months: the pigeonhole principle.",
+   "xm": "13 orang, 12 bulan: prinsip sarang merpati."
+  },
+  {
+   "t": "NUM",
+   "en": "A dark drawer holds socks in 9 different colours, many of each. How many must you take to be sure of 3 of the same colour?",
+   "ms": "Laci gelap mengandungi stoking 9 warna berbeza, banyak setiap satu. Berapa banyak perlu diambil untuk pasti mendapat 3 yang sama warna?",
+   "a": 19,
+   "xe": "Worst case you get 2 of each colour (18), so one more guarantees it.",
+   "xm": "Kes terburuk dapat 2 setiap warna (18), jadi satu lagi menjaminnya.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x090"
+  },
+  {
+   "en": "Which number does not belong: 64, 512, 514, 729?",
+   "ms": "Nombor manakah yang tidak sepadan: 64, 512, 514, 729?",
+   "xe": "514: it is not a cube number.",
+   "xm": "514: ia bukan nombor kuasa tiga.",
+   "t": "MC",
+   "o": [
+    [
+     "729",
+     "729"
+    ],
+    [
+     "514",
+     "514"
+    ],
+    [
+     "512",
+     "512"
+    ],
+    [
+     "64",
+     "64"
+    ]
+   ],
+   "a": 1,
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x091"
+  },
+  {
+   "t": "NUM",
+   "en": "At a party of 23 people, everyone shakes hands once with everyone else. How many handshakes are there?",
+   "ms": "Di sebuah majlis 23 orang, setiap orang berjabat tangan sekali dengan semua orang lain. Berapakah jumlah jabat tangan?",
+   "a": 253,
+   "xe": "23 × 22 ÷ 2 = 253.",
+   "xm": "23 × 22 ÷ 2 = 253.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x092"
+  },
+  {
+   "en": "What is the next letter: A, B, D, G, …?",
+   "ms": "Apakah huruf seterusnya: A, B, D, G, …?",
+   "xe": "The letter gaps follow a pattern; next is K.",
+   "xm": "Jarak huruf mengikut corak; seterusnya K.",
+   "t": "MC",
+   "o": [
+    [
+     "J",
+     "J"
+    ],
+    [
+     "K",
+     "K"
+    ],
+    [
+     "L",
+     "L"
+    ],
+    [
+     "H",
+     "H"
+    ]
+   ],
+   "a": 1,
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x093"
+  },
+  {
+   "t": "NUM",
+   "en": "A knockout tournament starts with 187 players. How many matches are needed to find the champion?",
+   "ms": "Sebuah kejohanan kalah mati bermula dengan 187 pemain. Berapakah perlawanan diperlukan untuk menentukan juara?",
+   "a": 186,
+   "xe": "Every match knocks out one player, and 186 must be knocked out.",
+   "xm": "Setiap perlawanan menyingkirkan seorang, dan 186 perlu disingkirkan.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x094"
+  },
+  {
+   "t": "NUM",
+   "en": "What is the smaller angle in degrees between the hour and minute hands at 8:50?",
+   "ms": "Berapakah sudut lebih kecil (darjah) antara jarum jam dan jarum minit pada pukul 8:50?",
+   "a": 35,
+   "xe": "Hour hand at 265°, minute hand at 300°, so 35°.",
+   "xm": "Jarum jam pada 265°, jarum minit pada 300°, jadi 35°.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x095"
+  },
+  {
+   "en": "If today is Monday, what day will it be in 213 days?",
+   "ms": "Jika hari ini Isnin, apakah hari selepas 213 hari?",
+   "xe": "213 ÷ 7 leaves remainder 3, so move 3 days on.",
+   "xm": "213 ÷ 7 berbaki 3, jadi maju 3 hari.",
+   "t": "MC",
+   "o": [
+    [
+     "Monday",
+     "Isnin"
+    ],
+    [
+     "Tuesday",
+     "Selasa"
+    ],
+    [
+     "Sunday",
+     "Ahad"
+    ],
+    [
+     "Thursday",
+     "Khamis"
+    ]
+   ],
+   "a": 3,
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x096"
+  },
+  {
+   "t": "MC",
+   "en": "A knockout tournament starts with 193 players. How many matches are needed to find the champion?",
+   "ms": "Sebuah kejohanan kalah mati bermula dengan 193 pemain. Berapakah perlawanan diperlukan untuk menentukan juara?",
+   "a": 3,
+   "xe": "Every match knocks out one player, and 192 must be knocked out.",
+   "xm": "Setiap perlawanan menyingkirkan seorang, dan 192 perlu disingkirkan.",
+   "d": "X",
+   "o": [
+    [
+     "191",
+     "191"
+    ],
+    [
+     "249",
+     "249"
+    ],
+    [
+     "173",
+     "173"
+    ],
+    [
+     "192",
+     "192"
+    ]
+   ],
+   "tl": 40,
+   "k": "lr2-x097"
+  },
+  {
+   "k": "lr2-x098",
+   "t": "MC",
+   "d": "X",
+   "en": "You have two ropes; each takes exactly 60 minutes to burn but unevenly. How can you measure 45 minutes?",
+   "ms": "Anda ada dua tali; setiap satu terbakar tepat 60 minit tetapi tidak sekata. Bagaimana mengukur 45 minit?",
+   "o": [
+    [
+     "Light rope A at both ends and B at one end; when A finishes, light B's other end",
+     "Nyalakan tali A di kedua-dua hujung dan B di satu hujung; apabila A habis, nyalakan hujung lain B"
+    ],
+    [
+     "Cut each rope into quarters",
+     "Potong setiap tali kepada suku"
+    ],
+    [
+     "It cannot be done",
+     "Tidak boleh dilakukan"
+    ],
+    [
+     "Light both ropes at one end",
+     "Nyalakan kedua-dua tali di satu hujung"
+    ]
+   ],
+   "a": 0,
+   "xe": "A burns out in 30 minutes; B then has 30 minutes left, which halves to 15.",
+   "xm": "A habis dalam 30 minit; B tinggal 30 minit, yang menjadi 15 bila dibakar dari dua hujung."
+  },
+  {
+   "t": "NUM",
+   "en": "What comes next: 20, 67, 25, 58, 30, 49, 35, …?",
+   "ms": "Apakah seterusnya: 20, 67, 25, 58, 30, 49, 35, …?",
+   "a": 40,
+   "xe": "Two sequences alternate: one goes up by 5, the other goes down by 9. Next is 40.",
+   "xm": "Dua jujukan berselang: satu naik 5, satu lagi turun 9. Seterusnya 40.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x099"
+  },
+  {
+   "t": "NUM",
+   "en": "A train 150 m long goes through a 450 m tunnel at 25 m/s. How many seconds from the front entering to the back leaving?",
+   "ms": "Sebuah kereta api 150 m panjang melalui terowong 450 m pada 25 m/s. Berapa saat dari hadapan masuk hingga belakang keluar?",
+   "a": 24,
+   "xe": "It travels 150 + 450 = 600 m; ÷ 25 = 24 s.",
+   "xm": "Ia bergerak 150 + 450 = 600 m; ÷ 25 = 24 s.",
+   "d": "X",
+   "tl": 40,
+   "k": "lr2-x100"
+  }
+ ]
+}

@@ -1,0 +1,4833 @@
+{
+ "category": "general-knowledge",
+ "status": "A",
+ "questions": [
+  {
+   "k": "gk2-001",
+   "t": "MC",
+   "d": "H",
+   "en": "Who wrote 'Macbeth'?",
+   "ms": "Siapakah penulis 'Macbeth'?",
+   "o": [
+    [
+     "Christopher Marlowe",
+     "Christopher Marlowe"
+    ],
+    [
+     "Geoffrey Chaucer",
+     "Geoffrey Chaucer"
+    ],
+    [
+     "William Shakespeare",
+     "William Shakespeare"
+    ],
+    [
+     "Charles Dickens",
+     "Charles Dickens"
+    ]
+   ],
+   "a": 2,
+   "xe": "One of Shakespeare's tragedies.",
+   "xm": "Salah satu tragedi Shakespeare."
+  },
+  {
+   "k": "gk2-002",
+   "t": "MC",
+   "d": "H",
+   "en": "Who wrote 'Oliver Twist'?",
+   "ms": "Siapakah penulis 'Oliver Twist'?",
+   "o": [
+    [
+     "Mark Twain",
+     "Mark Twain"
+    ],
+    [
+     "Charles Dickens",
+     "Charles Dickens"
+    ],
+    [
+     "Thomas Hardy",
+     "Thomas Hardy"
+    ],
+    [
+     "Jane Austen",
+     "Jane Austen"
+    ]
+   ],
+   "a": 1,
+   "xe": "Published 1837–39.",
+   "xm": "Diterbitkan 1837–39."
+  },
+  {
+   "k": "gk2-003",
+   "t": "MC",
+   "d": "H",
+   "en": "Who wrote 'The Adventures of Tom Sawyer'?",
+   "ms": "Siapakah penulis 'The Adventures of Tom Sawyer'?",
+   "o": [
+    [
+     "Jack London",
+     "Jack London"
+    ],
+    [
+     "Mark Twain",
+     "Mark Twain"
+    ],
+    [
+     "Charles Dickens",
+     "Charles Dickens"
+    ],
+    [
+     "Herman Melville",
+     "Herman Melville"
+    ]
+   ],
+   "a": 1,
+   "xe": "Mark Twain was Samuel Clemens.",
+   "xm": "Mark Twain ialah Samuel Clemens."
+  },
+  {
+   "k": "gk2-004",
+   "t": "MC",
+   "d": "H",
+   "en": "Who wrote 'Alice's Adventures in Wonderland'?",
+   "ms": "Siapakah penulis 'Alice's Adventures in Wonderland'?",
+   "o": [
+    [
+     "C. S. Lewis",
+     "C. S. Lewis"
+    ],
+    [
+     "Roald Dahl",
+     "Roald Dahl"
+    ],
+    [
+     "Lewis Carroll",
+     "Lewis Carroll"
+    ],
+    [
+     "J. M. Barrie",
+     "J. M. Barrie"
+    ]
+   ],
+   "a": 2,
+   "xe": "Published in 1865.",
+   "xm": "Diterbitkan pada 1865."
+  },
+  {
+   "k": "gk2-005",
+   "t": "MC",
+   "d": "H",
+   "en": "Who wrote 'Charlie and the Chocolate Factory'?",
+   "ms": "Siapakah penulis 'Charlie and the Chocolate Factory'?",
+   "o": [
+    [
+     "Dr. Seuss",
+     "Dr. Seuss"
+    ],
+    [
+     "Lewis Carroll",
+     "Lewis Carroll"
+    ],
+    [
+     "Roald Dahl",
+     "Roald Dahl"
+    ],
+    [
+     "Enid Blyton",
+     "Enid Blyton"
+    ]
+   ],
+   "a": 2,
+   "xe": "Published in 1964.",
+   "xm": "Diterbitkan pada 1964."
+  },
+  {
+   "k": "gk2-006",
+   "t": "MC",
+   "d": "H",
+   "en": "Who wrote the 'Harry Potter' books?",
+   "ms": "Siapakah penulis buku 'Harry Potter'?",
+   "o": [
+    [
+     "Rick Riordan",
+     "Rick Riordan"
+    ],
+    [
+     "J. K. Rowling",
+     "J. K. Rowling"
+    ],
+    [
+     "Suzanne Collins",
+     "Suzanne Collins"
+    ],
+    [
+     "J. R. R. Tolkien",
+     "J. R. R. Tolkien"
+    ]
+   ],
+   "a": 1,
+   "xe": "The first book came out in 1997.",
+   "xm": "Buku pertama terbit pada 1997."
+  },
+  {
+   "k": "gk2-007",
+   "t": "MC",
+   "d": "H",
+   "en": "Who wrote 'The Hobbit'?",
+   "ms": "Siapakah penulis 'The Hobbit'?",
+   "o": [
+    [
+     "J. K. Rowling",
+     "J. K. Rowling"
+    ],
+    [
+     "C. S. Lewis",
+     "C. S. Lewis"
+    ],
+    [
+     "J. R. R. Tolkien",
+     "J. R. R. Tolkien"
+    ],
+    [
+     "George R. R. Martin",
+     "George R. R. Martin"
+    ]
+   ],
+   "a": 2,
+   "xe": "Published in 1937.",
+   "xm": "Diterbitkan pada 1937."
+  },
+  {
+   "k": "gk2-008",
+   "t": "MC",
+   "d": "H",
+   "en": "Who wrote the 'Sherlock Holmes' stories?",
+   "ms": "Siapakah penulis cerita 'Sherlock Holmes'?",
+   "o": [
+    [
+     "Arthur Conan Doyle",
+     "Arthur Conan Doyle"
+    ],
+    [
+     "Edgar Allan Poe",
+     "Edgar Allan Poe"
+    ],
+    [
+     "Charles Dickens",
+     "Charles Dickens"
+    ],
+    [
+     "Agatha Christie",
+     "Agatha Christie"
+    ]
+   ],
+   "a": 0,
+   "xe": "Holmes first appeared in 1887.",
+   "xm": "Holmes pertama muncul pada 1887."
+  },
+  {
+   "k": "gk2-009",
+   "t": "MC",
+   "d": "H",
+   "en": "Which detective was created by Agatha Christie?",
+   "ms": "Detektif manakah dicipta oleh Agatha Christie?",
+   "o": [
+    [
+     "Sherlock Holmes",
+     "Sherlock Holmes"
+    ],
+    [
+     "Philip Marlowe",
+     "Philip Marlowe"
+    ],
+    [
+     "Inspector Clouseau",
+     "Inspector Clouseau"
+    ],
+    [
+     "Hercule Poirot",
+     "Hercule Poirot"
+    ]
+   ],
+   "a": 3,
+   "xe": "Miss Marple is her other famous sleuth.",
+   "xm": "Miss Marple ialah detektif terkenalnya yang lain."
+  },
+  {
+   "k": "gk2-010",
+   "t": "MC",
+   "d": "H",
+   "en": "Who painted 'The School of Athens'?",
+   "ms": "Siapakah pelukis 'The School of Athens'?",
+   "o": [
+    [
+     "Titian",
+     "Titian"
+    ],
+    [
+     "Raphael",
+     "Raphael"
+    ],
+    [
+     "Michelangelo",
+     "Michelangelo"
+    ],
+    [
+     "Leonardo da Vinci",
+     "Leonardo da Vinci"
+    ]
+   ],
+   "a": 1,
+   "xe": "A fresco in the Vatican.",
+   "xm": "Lukisan dinding di Vatican."
+  },
+  {
+   "k": "gk2-011",
+   "t": "MC",
+   "d": "H",
+   "en": "Who painted 'The Starry Night'?",
+   "ms": "Siapakah pelukis 'The Starry Night'?",
+   "o": [
+    [
+     "Vincent van Gogh",
+     "Vincent van Gogh"
+    ],
+    [
+     "Paul Cézanne",
+     "Paul Cézanne"
+    ],
+    [
+     "Pablo Picasso",
+     "Pablo Picasso"
+    ],
+    [
+     "Claude Monet",
+     "Claude Monet"
+    ]
+   ],
+   "a": 0,
+   "xe": "Painted in 1889.",
+   "xm": "Dilukis pada 1889."
+  },
+  {
+   "k": "gk2-012",
+   "t": "MC",
+   "d": "H",
+   "en": "Which artist is famous for paintings of water lilies?",
+   "ms": "Pelukis manakah terkenal dengan lukisan teratai air?",
+   "o": [
+    [
+     "Vincent van Gogh",
+     "Vincent van Gogh"
+    ],
+    [
+     "Claude Monet",
+     "Claude Monet"
+    ],
+    [
+     "Henri Matisse",
+     "Henri Matisse"
+    ],
+    [
+     "Salvador Dalí",
+     "Salvador Dalí"
+    ]
+   ],
+   "a": 1,
+   "xe": "Painted at his garden in Giverny.",
+   "xm": "Dilukis di tamannya di Giverny."
+  },
+  {
+   "k": "gk2-013",
+   "t": "MC",
+   "d": "H",
+   "en": "Which artist co-founded Cubism?",
+   "ms": "Pelukis manakah mengasaskan Kubisme bersama?",
+   "o": [
+    [
+     "Andy Warhol",
+     "Andy Warhol"
+    ],
+    [
+     "Edvard Munch",
+     "Edvard Munch"
+    ],
+    [
+     "Pablo Picasso",
+     "Pablo Picasso"
+    ],
+    [
+     "Claude Monet",
+     "Claude Monet"
+    ]
+   ],
+   "a": 2,
+   "xe": "With Georges Braque.",
+   "xm": "Bersama Georges Braque."
+  },
+  {
+   "k": "gk2-014",
+   "t": "MC",
+   "d": "H",
+   "en": "Who painted 'The Scream'?",
+   "ms": "Siapakah pelukis 'The Scream'?",
+   "o": [
+    [
+     "Vincent van Gogh",
+     "Vincent van Gogh"
+    ],
+    [
+     "Francisco Goya",
+     "Francisco Goya"
+    ],
+    [
+     "Gustav Klimt",
+     "Gustav Klimt"
+    ],
+    [
+     "Edvard Munch",
+     "Edvard Munch"
+    ]
+   ],
+   "a": 3,
+   "xe": "Munch was Norwegian.",
+   "xm": "Munch berasal dari Norway."
+  },
+  {
+   "k": "gk2-015",
+   "t": "MC",
+   "d": "H",
+   "en": "In which museum is the 'Mona Lisa' displayed?",
+   "ms": "Di muzium manakah 'Mona Lisa' dipamerkan?",
+   "o": [
+    [
+     "Prado Museum",
+     "Muzium Prado"
+    ],
+    [
+     "The Louvre",
+     "Louvre"
+    ],
+    [
+     "British Museum",
+     "Muzium British"
+    ],
+    [
+     "Uffizi Gallery",
+     "Galeri Uffizi"
+    ]
+   ],
+   "a": 1,
+   "xe": "In Paris.",
+   "xm": "Di Paris."
+  },
+  {
+   "k": "gk2-016",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the currency of Vietnam?",
+   "ms": "Apakah mata wang Vietnam?",
+   "o": [
+    [
+     "Kip",
+     "Kip"
+    ],
+    [
+     "Riel",
+     "Riel"
+    ],
+    [
+     "Baht",
+     "Baht"
+    ],
+    [
+     "Dong",
+     "Dong"
+    ]
+   ],
+   "a": 3,
+   "xe": "The Vietnamese đồng.",
+   "xm": "Đồng Vietnam."
+  },
+  {
+   "k": "gk2-017",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the currency of Brunei?",
+   "ms": "Apakah mata wang Brunei?",
+   "o": [
+    [
+     "Ringgit",
+     "Ringgit"
+    ],
+    [
+     "Rupiah",
+     "Rupiah"
+    ],
+    [
+     "Peso",
+     "Peso"
+    ],
+    [
+     "Brunei dollar",
+     "Dolar Brunei"
+    ]
+   ],
+   "a": 3,
+   "xe": "It is pegged 1:1 to the Singapore dollar.",
+   "xm": "Ia ditambat 1:1 dengan dolar Singapura."
+  },
+  {
+   "k": "gk2-018",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the currency of Switzerland?",
+   "ms": "Apakah mata wang Switzerland?",
+   "o": [
+    [
+     "Krone",
+     "Krone"
+    ],
+    [
+     "Euro",
+     "Euro"
+    ],
+    [
+     "Mark",
+     "Mark"
+    ],
+    [
+     "Swiss franc",
+     "Franc Swiss"
+    ]
+   ],
+   "a": 3,
+   "xe": "Switzerland does not use the euro.",
+   "xm": "Switzerland tidak menggunakan euro."
+  },
+  {
+   "k": "gk2-019",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the currency of Saudi Arabia?",
+   "ms": "Apakah mata wang Arab Saudi?",
+   "o": [
+    [
+     "Dirham",
+     "Dirham"
+    ],
+    [
+     "Rial",
+     "Rial"
+    ],
+    [
+     "Riyal",
+     "Riyal"
+    ],
+    [
+     "Dinar",
+     "Dinar"
+    ]
+   ],
+   "a": 2,
+   "xe": "The Saudi riyal.",
+   "xm": "Riyal Saudi."
+  },
+  {
+   "k": "gk2-020",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the currency of the United Arab Emirates?",
+   "ms": "Apakah mata wang Emiriah Arab Bersatu?",
+   "o": [
+    [
+     "Pound",
+     "Paun"
+    ],
+    [
+     "Riyal",
+     "Riyal"
+    ],
+    [
+     "Dinar",
+     "Dinar"
+    ],
+    [
+     "Dirham",
+     "Dirham"
+    ]
+   ],
+   "a": 3,
+   "xe": "The UAE dirham.",
+   "xm": "Dirham UAE."
+  },
+  {
+   "k": "gk2-021",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the currency of Russia?",
+   "ms": "Apakah mata wang Rusia?",
+   "o": [
+    [
+     "Rouble",
+     "Rubel"
+    ],
+    [
+     "Zloty",
+     "Zloty"
+    ],
+    [
+     "Hryvnia",
+     "Hryvnia"
+    ],
+    [
+     "Lira",
+     "Lira"
+    ]
+   ],
+   "a": 0,
+   "xe": "The Russian rouble.",
+   "xm": "Rubel Rusia."
+  },
+  {
+   "k": "gk2-022",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the currency of Mexico?",
+   "ms": "Apakah mata wang Mexico?",
+   "o": [
+    [
+     "Peso",
+     "Peso"
+    ],
+    [
+     "Dollar",
+     "Dolar"
+    ],
+    [
+     "Real",
+     "Real"
+    ],
+    [
+     "Sol",
+     "Sol"
+    ]
+   ],
+   "a": 0,
+   "xe": "The Mexican peso.",
+   "xm": "Peso Mexico."
+  },
+  {
+   "k": "gk2-023",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the currency of Brazil?",
+   "ms": "Apakah mata wang Brazil?",
+   "o": [
+    [
+     "Cruzeiro",
+     "Cruzeiro"
+    ],
+    [
+     "Real",
+     "Real"
+    ],
+    [
+     "Peso",
+     "Peso"
+    ],
+    [
+     "Escudo",
+     "Escudo"
+    ]
+   ],
+   "a": 1,
+   "xe": "The Brazilian real since 1994.",
+   "xm": "Real Brazil sejak 1994."
+  },
+  {
+   "k": "gk2-024",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the Roman numeral for 50?",
+   "ms": "Apakah angka Roman bagi 50?",
+   "o": [
+    [
+     "D",
+     "D"
+    ],
+    [
+     "V",
+     "V"
+    ],
+    [
+     "C",
+     "C"
+    ],
+    [
+     "L",
+     "L"
+    ]
+   ],
+   "a": 3,
+   "xe": "L = 50, C = 100.",
+   "xm": "L = 50, C = 100."
+  },
+  {
+   "k": "gk2-025",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the Roman numeral for 500?",
+   "ms": "Apakah angka Roman bagi 500?",
+   "o": [
+    [
+     "C",
+     "C"
+    ],
+    [
+     "M",
+     "M"
+    ],
+    [
+     "L",
+     "L"
+    ],
+    [
+     "D",
+     "D"
+    ]
+   ],
+   "a": 3,
+   "xe": "D = 500, M = 1,000.",
+   "xm": "D = 500, M = 1,000."
+  },
+  {
+   "k": "gk2-026",
+   "t": "MC",
+   "d": "H",
+   "en": "What number is the Roman numeral 'XL'?",
+   "ms": "Nombor apakah angka Roman 'XL'?",
+   "o": [
+    [
+     "60",
+     "60"
+    ],
+    [
+     "110",
+     "110"
+    ],
+    [
+     "40",
+     "40"
+    ],
+    [
+     "90",
+     "90"
+    ]
+   ],
+   "a": 2,
+   "xe": "50 minus 10.",
+   "xm": "50 tolak 10."
+  },
+  {
+   "k": "gk2-027",
+   "t": "MC",
+   "d": "H",
+   "en": "What number is the Roman numeral 'XC'?",
+   "ms": "Nombor apakah angka Roman 'XC'?",
+   "o": [
+    [
+     "40",
+     "40"
+    ],
+    [
+     "90",
+     "90"
+    ],
+    [
+     "190",
+     "190"
+    ],
+    [
+     "110",
+     "110"
+    ]
+   ],
+   "a": 1,
+   "xe": "100 minus 10.",
+   "xm": "100 tolak 10."
+  },
+  {
+   "k": "gk2-028",
+   "t": "MC",
+   "d": "H",
+   "en": "Which wedding anniversary is traditionally 'silver'?",
+   "ms": "Ulang tahun perkahwinan manakah secara tradisi 'perak'?",
+   "o": [
+    [
+     "40th",
+     "Ke-40"
+    ],
+    [
+     "25th",
+     "Ke-25"
+    ],
+    [
+     "60th",
+     "Ke-60"
+    ],
+    [
+     "10th",
+     "Ke-10"
+    ]
+   ],
+   "a": 1,
+   "xe": "Golden is the 50th.",
+   "xm": "Emas ialah ke-50."
+  },
+  {
+   "k": "gk2-029",
+   "t": "MC",
+   "d": "H",
+   "en": "Which wedding anniversary is traditionally 'diamond'?",
+   "ms": "Ulang tahun perkahwinan manakah secara tradisi 'berlian'?",
+   "o": [
+    [
+     "50th",
+     "Ke-50"
+    ],
+    [
+     "60th",
+     "Ke-60"
+    ],
+    [
+     "75th",
+     "Ke-75"
+    ],
+    [
+     "40th",
+     "Ke-40"
+    ]
+   ],
+   "a": 1,
+   "xe": "Ruby is the 40th.",
+   "xm": "Delima ialah ke-40."
+  },
+  {
+   "k": "gk2-030",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the fear of small, enclosed spaces called?",
+   "ms": "Apakah nama ketakutan terhadap ruang sempit?",
+   "o": [
+    [
+     "Acrophobia",
+     "Akrofobia"
+    ],
+    [
+     "Claustrophobia",
+     "Klaustrofobia"
+    ],
+    [
+     "Agoraphobia",
+     "Agorafobia"
+    ],
+    [
+     "Arachnophobia",
+     "Araknofobia"
+    ]
+   ],
+   "a": 1,
+   "xe": "From Latin 'claustrum', closed place.",
+   "xm": "Daripada Latin 'claustrum', tempat tertutup."
+  },
+  {
+   "k": "gk2-031",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the fear of open or crowded public places called?",
+   "ms": "Apakah nama ketakutan terhadap tempat awam terbuka atau sesak?",
+   "o": [
+    [
+     "Agoraphobia",
+     "Agorafobia"
+    ],
+    [
+     "Hydrophobia",
+     "Hidrofobia"
+    ],
+    [
+     "Claustrophobia",
+     "Klaustrofobia"
+    ],
+    [
+     "Xenophobia",
+     "Xenofobia"
+    ]
+   ],
+   "a": 0,
+   "xe": "From Greek 'agora', marketplace.",
+   "xm": "Daripada Greek 'agora', pasar."
+  },
+  {
+   "k": "gk2-032",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'CEO' stand for?",
+   "ms": "Apakah maksud 'CEO'?",
+   "o": [
+    [
+     "Chief Executive Officer",
+     "Chief Executive Officer"
+    ],
+    [
+     "Chief Economic Officer",
+     "Chief Economic Officer"
+    ],
+    [
+     "Central Executive Office",
+     "Central Executive Office"
+    ],
+    [
+     "Company Executive Owner",
+     "Company Executive Owner"
+    ]
+   ],
+   "a": 0,
+   "xe": "The top executive of a company.",
+   "xm": "Eksekutif tertinggi syarikat."
+  },
+  {
+   "k": "gk2-033",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'ASEAN' stand for?",
+   "ms": "Apakah maksud 'ASEAN'?",
+   "o": [
+    [
+     "Asian States Economic Alliance",
+     "Perikatan Ekonomi Negeri Asia"
+    ],
+    [
+     "Association of South East Asian Neighbours",
+     "Persatuan Jiran Asia Tenggara"
+    ],
+    [
+     "Asia South East Area Network",
+     "Rangkaian Kawasan Asia Tenggara"
+    ],
+    [
+     "Association of Southeast Asian Nations",
+     "Persatuan Negara-Negara Asia Tenggara"
+    ]
+   ],
+   "a": 3,
+   "xe": "Founded in Bangkok in 1967.",
+   "xm": "Ditubuhkan di Bangkok pada 1967."
+  },
+  {
+   "k": "gk2-034",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'NASA' stand for?",
+   "ms": "Apakah maksud 'NASA'?",
+   "o": [
+    [
+     "National Air and Space Agency",
+     "National Air and Space Agency"
+    ],
+    [
+     "National Astronomy and Science Administration",
+     "National Astronomy and Science Administration"
+    ],
+    [
+     "North American Space Agency",
+     "North American Space Agency"
+    ],
+    [
+     "National Aeronautics and Space Administration",
+     "National Aeronautics and Space Administration"
+    ]
+   ],
+   "a": 3,
+   "xe": "Founded in 1958.",
+   "xm": "Ditubuhkan pada 1958."
+  },
+  {
+   "k": "gk2-035",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'UNESCO' focus on?",
+   "ms": "Apakah fokus 'UNESCO'?",
+   "o": [
+    [
+     "Health",
+     "Kesihatan"
+    ],
+    [
+     "Trade",
+     "Perdagangan"
+    ],
+    [
+     "Education, science and culture",
+     "Pendidikan, sains dan kebudayaan"
+    ],
+    [
+     "Children's aid",
+     "Bantuan kanak-kanak"
+    ]
+   ],
+   "a": 2,
+   "xe": "It lists World Heritage Sites.",
+   "xm": "Ia menyenaraikan Tapak Warisan Dunia."
+  },
+  {
+   "k": "gk2-036",
+   "t": "MC",
+   "d": "H",
+   "en": "Which UN agency deals with world health?",
+   "ms": "Agensi PBB manakah menguruskan kesihatan dunia?",
+   "o": [
+    [
+     "WTO",
+     "WTO"
+    ],
+    [
+     "UNESCO",
+     "UNESCO"
+    ],
+    [
+     "WHO",
+     "WHO"
+    ],
+    [
+     "UNICEF",
+     "UNICEF"
+    ]
+   ],
+   "a": 2,
+   "xe": "The World Health Organization, based in Geneva.",
+   "xm": "Pertubuhan Kesihatan Sedunia, berpangkalan di Geneva."
+  },
+  {
+   "k": "gk2-037",
+   "t": "MC",
+   "d": "H",
+   "en": "In which city is the headquarters of the International Olympic Committee?",
+   "ms": "Di bandar manakah ibu pejabat Jawatankuasa Olimpik Antarabangsa?",
+   "o": [
+    [
+     "Geneva",
+     "Geneva"
+    ],
+    [
+     "Paris",
+     "Paris"
+    ],
+    [
+     "Lausanne",
+     "Lausanne"
+    ],
+    [
+     "Athens",
+     "Athens"
+    ]
+   ],
+   "a": 2,
+   "xe": "Lausanne, Switzerland.",
+   "xm": "Lausanne, Switzerland."
+  },
+  {
+   "k": "gk2-038",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a group of geese on the ground called?",
+   "ms": "Apakah nama sekumpulan angsa di darat dalam bahasa Inggeris?",
+   "o": [
+    [
+     "Parliament",
+     "Parliament"
+    ],
+    [
+     "Gaggle",
+     "Gaggle"
+    ],
+    [
+     "Pride",
+     "Pride"
+    ],
+    [
+     "Pod",
+     "Pod"
+    ]
+   ],
+   "a": 1,
+   "xe": "A 'gaggle' of geese.",
+   "xm": "'Gaggle' angsa."
+  },
+  {
+   "k": "gk2-039",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a young hare called?",
+   "ms": "Apakah nama anak arnab liar (hare)?",
+   "o": [
+    [
+     "Fawn",
+     "Fawn"
+    ],
+    [
+     "Kit",
+     "Kit"
+    ],
+    [
+     "Leveret",
+     "Leveret"
+    ],
+    [
+     "Cub",
+     "Cub"
+    ]
+   ],
+   "a": 2,
+   "xe": "A fawn is a young deer.",
+   "xm": "Fawn ialah anak rusa."
+  },
+  {
+   "k": "gk2-040",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a male duck called?",
+   "ms": "Apakah nama itik jantan dalam bahasa Inggeris?",
+   "o": [
+    [
+     "Drake",
+     "Drake"
+    ],
+    [
+     "Gander",
+     "Gander"
+    ],
+    [
+     "Cob",
+     "Cob"
+    ],
+    [
+     "Rooster",
+     "Rooster"
+    ]
+   ],
+   "a": 0,
+   "xe": "A female is called a duck or hen.",
+   "xm": "Betina dipanggil duck atau hen."
+  },
+  {
+   "k": "gk2-041",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Greek god is king of the gods?",
+   "ms": "Dewa Greek manakah raja segala dewa?",
+   "o": [
+    [
+     "Poseidon",
+     "Poseidon"
+    ],
+    [
+     "Hades",
+     "Hades"
+    ],
+    [
+     "Zeus",
+     "Zeus"
+    ],
+    [
+     "Apollo",
+     "Apollo"
+    ]
+   ],
+   "a": 2,
+   "xe": "Zeus ruled from Mount Olympus.",
+   "xm": "Zeus memerintah dari Gunung Olympus."
+  },
+  {
+   "k": "gk2-042",
+   "t": "MC",
+   "d": "H",
+   "en": "Who is the Greek god of the sea?",
+   "ms": "Siapakah dewa laut Greek?",
+   "o": [
+    [
+     "Ares",
+     "Ares"
+    ],
+    [
+     "Hermes",
+     "Hermes"
+    ],
+    [
+     "Zeus",
+     "Zeus"
+    ],
+    [
+     "Poseidon",
+     "Poseidon"
+    ]
+   ],
+   "a": 3,
+   "xe": "Neptune is his Roman counterpart.",
+   "xm": "Neptune ialah padanan Romnya."
+  },
+  {
+   "k": "gk2-043",
+   "t": "MC",
+   "d": "H",
+   "en": "Who is the Roman god of war?",
+   "ms": "Siapakah dewa perang Rom?",
+   "o": [
+    [
+     "Mercury",
+     "Mercury"
+    ],
+    [
+     "Vulcan",
+     "Vulcan"
+    ],
+    [
+     "Mars",
+     "Mars"
+    ],
+    [
+     "Jupiter",
+     "Jupiter"
+    ]
+   ],
+   "a": 2,
+   "xe": "The planet Mars is named after him.",
+   "xm": "Planet Marikh dinamakan sempena namanya."
+  },
+  {
+   "k": "gk2-044",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Greek hero performed twelve labours?",
+   "ms": "Wira Greek manakah melaksanakan dua belas tugas?",
+   "o": [
+    [
+     "Odysseus",
+     "Odysseus"
+    ],
+    [
+     "Perseus",
+     "Perseus"
+    ],
+    [
+     "Achilles",
+     "Achilles"
+    ],
+    [
+     "Heracles (Hercules)",
+     "Heracles (Hercules)"
+    ]
+   ],
+   "a": 3,
+   "xe": "Hercules is the Roman name.",
+   "xm": "Hercules ialah nama Romnya."
+  },
+  {
+   "k": "gk2-045",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Greek hero's only weak spot was his heel?",
+   "ms": "Wira Greek manakah satu-satunya kelemahan ialah tumitnya?",
+   "o": [
+    [
+     "Achilles",
+     "Achilles"
+    ],
+    [
+     "Hector",
+     "Hector"
+    ],
+    [
+     "Ajax",
+     "Ajax"
+    ],
+    [
+     "Jason",
+     "Jason"
+    ]
+   ],
+   "a": 0,
+   "xe": "Hence 'Achilles' heel'.",
+   "xm": "Maka timbul istilah 'tumit Achilles'."
+  },
+  {
+   "k": "gk2-046",
+   "t": "MC",
+   "d": "H",
+   "en": "Which inventor pioneered alternating current (AC) motors?",
+   "ms": "Pencipta manakah memelopori motor arus ulang-alik (AU)?",
+   "o": [
+    [
+     "James Watt",
+     "James Watt"
+    ],
+    [
+     "Thomas Edison",
+     "Thomas Edison"
+    ],
+    [
+     "Alessandro Volta",
+     "Alessandro Volta"
+    ],
+    [
+     "Nikola Tesla",
+     "Nikola Tesla"
+    ]
+   ],
+   "a": 3,
+   "xe": "The SI unit of magnetic flux density is the tesla.",
+   "xm": "Unit SI ketumpatan fluks magnet ialah tesla."
+  },
+  {
+   "k": "gk2-047",
+   "t": "MC",
+   "d": "H",
+   "en": "Who invented the phonograph in 1877?",
+   "ms": "Siapakah mencipta fonograf pada 1877?",
+   "o": [
+    [
+     "Emile Berliner",
+     "Emile Berliner"
+    ],
+    [
+     "Thomas Edison",
+     "Thomas Edison"
+    ],
+    [
+     "Guglielmo Marconi",
+     "Guglielmo Marconi"
+    ],
+    [
+     "Alexander Graham Bell",
+     "Alexander Graham Bell"
+    ]
+   ],
+   "a": 1,
+   "xe": "It recorded and played back sound.",
+   "xm": "Ia merakam dan memainkan semula bunyi."
+  },
+  {
+   "k": "gk2-048",
+   "t": "MC",
+   "d": "H",
+   "en": "Who invented the World Wide Web?",
+   "ms": "Siapakah mencipta World Wide Web?",
+   "o": [
+    [
+     "Tim Berners-Lee",
+     "Tim Berners-Lee"
+    ],
+    [
+     "Vint Cerf",
+     "Vint Cerf"
+    ],
+    [
+     "Steve Jobs",
+     "Steve Jobs"
+    ],
+    [
+     "Bill Gates",
+     "Bill Gates"
+    ]
+   ],
+   "a": 0,
+   "xe": "At CERN in 1989.",
+   "xm": "Di CERN pada 1989."
+  },
+  {
+   "k": "gk2-049",
+   "t": "MC",
+   "d": "H",
+   "en": "Who invented the first electric battery, the voltaic pile?",
+   "ms": "Siapakah mencipta bateri elektrik pertama, longgokan volta?",
+   "o": [
+    [
+     "Benjamin Franklin",
+     "Benjamin Franklin"
+    ],
+    [
+     "Luigi Galvani",
+     "Luigi Galvani"
+    ],
+    [
+     "Alessandro Volta",
+     "Alessandro Volta"
+    ],
+    [
+     "Michael Faraday",
+     "Michael Faraday"
+    ]
+   ],
+   "a": 2,
+   "xe": "Built in 1800.",
+   "xm": "Dibina pada 1800."
+  },
+  {
+   "k": "gk2-050",
+   "t": "MC",
+   "d": "H",
+   "en": "Which sea is the saltiest large body of water, bordering Jordan and Israel?",
+   "ms": "Laut manakah perairan besar paling masin, bersempadan Jordan dan Israel?",
+   "o": [
+    [
+     "Black Sea",
+     "Laut Hitam"
+    ],
+    [
+     "Red Sea",
+     "Laut Merah"
+    ],
+    [
+     "Dead Sea",
+     "Laut Mati"
+    ],
+    [
+     "Caspian Sea",
+     "Laut Kaspia"
+    ]
+   ],
+   "a": 2,
+   "xe": "About ten times saltier than the ocean.",
+   "xm": "Kira-kira sepuluh kali lebih masin daripada lautan."
+  },
+  {
+   "k": "gk2-051",
+   "t": "MC",
+   "d": "H",
+   "en": "Which European microstate is ruled by the Grimaldi family?",
+   "ms": "Negara kecil Eropah manakah diperintah oleh keluarga Grimaldi?",
+   "o": [
+    [
+     "Liechtenstein",
+     "Liechtenstein"
+    ],
+    [
+     "San Marino",
+     "San Marino"
+    ],
+    [
+     "Andorra",
+     "Andorra"
+    ],
+    [
+     "Monaco",
+     "Monaco"
+    ]
+   ],
+   "a": 3,
+   "xe": "Famous for its Grand Prix.",
+   "xm": "Terkenal dengan Grand Prixnya."
+  },
+  {
+   "k": "gk2-052",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country has the largest Muslim population in the world?",
+   "ms": "Negara manakah mempunyai penduduk Islam terbesar di dunia?",
+   "o": [
+    [
+     "Saudi Arabia",
+     "Arab Saudi"
+    ],
+    [
+     "Indonesia",
+     "Indonesia"
+    ],
+    [
+     "India",
+     "India"
+    ],
+    [
+     "Pakistan",
+     "Pakistan"
+    ]
+   ],
+   "a": 1,
+   "xe": "Over 230 million Muslims.",
+   "xm": "Lebih 230 juta orang Islam."
+  },
+  {
+   "k": "gk2-053",
+   "t": "MC",
+   "d": "H",
+   "en": "Which is the most spoken language in the world, including second-language speakers?",
+   "ms": "Bahasa manakah paling banyak dituturkan di dunia, termasuk penutur bahasa kedua?",
+   "o": [
+    [
+     "English",
+     "Inggeris"
+    ],
+    [
+     "Spanish",
+     "Sepanyol"
+    ],
+    [
+     "Mandarin",
+     "Mandarin"
+    ],
+    [
+     "Hindi",
+     "Hindi"
+    ]
+   ],
+   "a": 0,
+   "xe": "Mandarin has the most native speakers.",
+   "xm": "Mandarin mempunyai penutur asli paling ramai.",
+   "s": "R"
+  },
+  {
+   "k": "gk2-054",
+   "t": "MC",
+   "d": "H",
+   "en": "How many players are on a netball team on court?",
+   "ms": "Berapakah pemain bola jaring satu pasukan di gelanggang?",
+   "o": [
+    [
+     "9",
+     "9"
+    ],
+    [
+     "6",
+     "6"
+    ],
+    [
+     "7",
+     "7"
+    ],
+    [
+     "5",
+     "5"
+    ]
+   ],
+   "a": 2,
+   "xe": "Seven players per side.",
+   "xm": "Tujuh pemain setiap pasukan."
+  },
+  {
+   "k": "gk2-055",
+   "t": "MC",
+   "d": "H",
+   "en": "How many sides does a pentagon have?",
+   "ms": "Berapakah sisi pentagon?",
+   "o": [
+    [
+     "7",
+     "7"
+    ],
+    [
+     "6",
+     "6"
+    ],
+    [
+     "8",
+     "8"
+    ],
+    [
+     "5",
+     "5"
+    ]
+   ],
+   "a": 3,
+   "xe": "'Penta' means five.",
+   "xm": "'Penta' bermaksud lima."
+  },
+  {
+   "k": "gk2-056",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name for a 100th anniversary?",
+   "ms": "Apakah nama ulang tahun ke-100?",
+   "o": [
+    [
+     "Jubilee",
+     "Jubli"
+    ],
+    [
+     "Centenary",
+     "Ulang tahun seratus tahun (centenary)"
+    ],
+    [
+     "Bicentenary",
+     "Dua abad"
+    ],
+    [
+     "Millennium",
+     "Alaf"
+    ]
+   ],
+   "a": 1,
+   "xe": "Also called a centennial.",
+   "xm": "Juga dipanggil centennial."
+  },
+  {
+   "k": "gk2-057",
+   "t": "MC",
+   "d": "H",
+   "en": "Which ocean liner was sunk by a German U-boat in 1915?",
+   "ms": "Kapal penumpang manakah ditenggelamkan kapal selam Jerman pada 1915?",
+   "o": [
+    [
+     "Titanic",
+     "Titanic"
+    ],
+    [
+     "Lusitania",
+     "Lusitania"
+    ],
+    [
+     "Britannic",
+     "Britannic"
+    ],
+    [
+     "Mauretania",
+     "Mauretania"
+    ]
+   ],
+   "a": 1,
+   "xe": "Nearly 1,200 people died.",
+   "xm": "Hampir 1,200 orang terkorban."
+  },
+  {
+   "k": "gk2-058",
+   "t": "MC",
+   "d": "H",
+   "en": "Which city is known as 'The Big Apple'?",
+   "ms": "Bandar manakah dikenali sebagai 'The Big Apple'?",
+   "o": [
+    [
+     "London",
+     "London"
+    ],
+    [
+     "Los Angeles",
+     "Los Angeles"
+    ],
+    [
+     "New York City",
+     "New York City"
+    ],
+    [
+     "Chicago",
+     "Chicago"
+    ]
+   ],
+   "a": 2,
+   "xe": "A nickname from the 1920s.",
+   "xm": "Gelaran dari 1920-an."
+  },
+  {
+   "k": "gk2-059",
+   "t": "MC",
+   "d": "H",
+   "en": "Which city, home of the Eiffel Tower, is nicknamed the 'City of Light'?",
+   "ms": "Bandar manakah, tempat Menara Eiffel, digelar 'Kota Cahaya'?",
+   "o": [
+    [
+     "Paris",
+     "Paris"
+    ],
+    [
+     "Vienna",
+     "Vienna"
+    ],
+    [
+     "Rome",
+     "Rome"
+    ],
+    [
+     "Venice",
+     "Venice"
+    ]
+   ],
+   "a": 0,
+   "xe": "Built for the 1889 World's Fair.",
+   "xm": "Dibina untuk Pameran Dunia 1889."
+  },
+  {
+   "k": "gk2-060",
+   "t": "MC",
+   "d": "H",
+   "en": "Which statue overlooks Rio de Janeiro from Corcovado mountain?",
+   "ms": "Patung manakah menghadap Rio de Janeiro dari gunung Corcovado?",
+   "o": [
+    [
+     "Spring Temple Buddha",
+     "Buddha Kuil Musim Bunga"
+    ],
+    [
+     "Statue of Liberty",
+     "Patung Liberty"
+    ],
+    [
+     "The Motherland Calls",
+     "The Motherland Calls"
+    ],
+    [
+     "Christ the Redeemer",
+     "Christ the Redeemer (Kristus Penebus)"
+    ]
+   ],
+   "a": 3,
+   "xe": "Completed in 1931.",
+   "xm": "Siap pada 1931."
+  },
+  {
+   "k": "gk2-061",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the main language spoken in Mexico?",
+   "ms": "Apakah bahasa utama di Mexico?",
+   "o": [
+    [
+     "Portuguese",
+     "Portugis"
+    ],
+    [
+     "French",
+     "Perancis"
+    ],
+    [
+     "Spanish",
+     "Sepanyol"
+    ],
+    [
+     "English",
+     "Inggeris"
+    ]
+   ],
+   "a": 2,
+   "xe": "Mexico has the most Spanish speakers of any country.",
+   "xm": "Mexico mempunyai penutur Sepanyol paling ramai."
+  },
+  {
+   "k": "gk2-062",
+   "t": "MC",
+   "d": "H",
+   "en": "In which country is the city of Marrakesh?",
+   "ms": "Di negara manakah terletaknya bandar Marrakesh?",
+   "o": [
+    [
+     "Algeria",
+     "Algeria"
+    ],
+    [
+     "Tunisia",
+     "Tunisia"
+    ],
+    [
+     "Egypt",
+     "Mesir"
+    ],
+    [
+     "Morocco",
+     "Maghribi"
+    ]
+   ],
+   "a": 3,
+   "xe": "Known for its souks.",
+   "xm": "Terkenal dengan pasarnya."
+  },
+  {
+   "k": "gk2-063",
+   "t": "MC",
+   "d": "H",
+   "en": "Which organ is affected by hepatitis?",
+   "ms": "Organ manakah terjejas akibat hepatitis?",
+   "o": [
+    [
+     "Heart",
+     "Jantung"
+    ],
+    [
+     "Liver",
+     "Hati"
+    ],
+    [
+     "Lungs",
+     "Paru-paru"
+    ],
+    [
+     "Kidneys",
+     "Buah pinggang"
+    ]
+   ],
+   "a": 1,
+   "xe": "'Hepat' refers to the liver.",
+   "xm": "'Hepat' merujuk kepada hati."
+  },
+  {
+   "k": "gk2-064",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of the line at 0° longitude?",
+   "ms": "Apakah nama garisan pada longitud 0°?",
+   "o": [
+    [
+     "Prime Meridian",
+     "Meridian Utama"
+    ],
+    [
+     "Tropic of Cancer",
+     "Garisan Sartan"
+    ],
+    [
+     "Equator",
+     "Khatulistiwa"
+    ],
+    [
+     "International Date Line",
+     "Garisan Tarikh Antarabangsa"
+    ]
+   ],
+   "a": 0,
+   "xe": "It passes through Greenwich, London.",
+   "xm": "Ia melalui Greenwich, London."
+  },
+  {
+   "k": "gk2-065",
+   "t": "MC",
+   "d": "H",
+   "en": "Which imaginary line circles Earth at about 66.5° North?",
+   "ms": "Garisan khayalan manakah mengelilingi Bumi pada kira-kira 66.5° Utara?",
+   "o": [
+    [
+     "Arctic Circle",
+     "Bulatan Artik"
+    ],
+    [
+     "Antarctic Circle",
+     "Bulatan Antartik"
+    ],
+    [
+     "Tropic of Cancer",
+     "Garisan Sartan"
+    ],
+    [
+     "Equator",
+     "Khatulistiwa"
+    ]
+   ],
+   "a": 0,
+   "xe": "North of it the Sun can stay up all day in summer.",
+   "xm": "Di utaranya Matahari boleh kekal sepanjang hari pada musim panas."
+  },
+  {
+   "k": "gk2-066",
+   "t": "MC",
+   "d": "H",
+   "en": "Which colour is made by mixing blue and red?",
+   "ms": "Warna apakah terhasil daripada campuran biru dan merah?",
+   "o": [
+    [
+     "Orange",
+     "Jingga"
+    ],
+    [
+     "Green",
+     "Hijau"
+    ],
+    [
+     "Purple",
+     "Ungu"
+    ],
+    [
+     "Brown",
+     "Coklat"
+    ]
+   ],
+   "a": 2,
+   "xe": "A secondary colour.",
+   "xm": "Warna sekunder."
+  },
+  {
+   "k": "gk2-067",
+   "t": "MC",
+   "d": "H",
+   "en": "What are the three primary colours of light?",
+   "ms": "Apakah tiga warna primer cahaya?",
+   "o": [
+    [
+     "Red, green, blue",
+     "Merah, hijau, biru"
+    ],
+    [
+     "Red, orange, yellow",
+     "Merah, jingga, kuning"
+    ],
+    [
+     "Cyan, magenta, yellow",
+     "Sian, magenta, kuning"
+    ],
+    [
+     "Red, yellow, blue",
+     "Merah, kuning, biru"
+    ]
+   ],
+   "a": 0,
+   "xe": "Screens mix RGB.",
+   "xm": "Skrin mencampurkan RGB."
+  },
+  {
+   "k": "gk2-068",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of the Japanese art of paper folding?",
+   "ms": "Apakah nama seni lipatan kertas Jepun?",
+   "o": [
+    [
+     "Kirigami",
+     "Kirigami"
+    ],
+    [
+     "Ikebana",
+     "Ikebana"
+    ],
+    [
+     "Bonsai",
+     "Bonsai"
+    ],
+    [
+     "Origami",
+     "Origami"
+    ]
+   ],
+   "a": 3,
+   "xe": "Ikebana is flower arranging.",
+   "xm": "Ikebana ialah gubahan bunga."
+  },
+  {
+   "k": "gk2-069",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of the Japanese art of growing miniature trees?",
+   "ms": "Apakah nama seni menanam pokok mini Jepun?",
+   "o": [
+    [
+     "Origami",
+     "Origami"
+    ],
+    [
+     "Bonsai",
+     "Bonsai"
+    ],
+    [
+     "Karesansui",
+     "Karesansui"
+    ],
+    [
+     "Ikebana",
+     "Ikebana"
+    ]
+   ],
+   "a": 1,
+   "xe": "Bonsai trees can live for centuries.",
+   "xm": "Pokok bonsai boleh hidup berabad-abad."
+  },
+  {
+   "k": "gk2-070",
+   "t": "MC",
+   "d": "H",
+   "en": "Which musical instrument has 88 keys?",
+   "ms": "Alat muzik manakah mempunyai 88 kekunci?",
+   "o": [
+    [
+     "Accordion",
+     "Akordion"
+    ],
+    [
+     "Organ",
+     "Organ"
+    ],
+    [
+     "Piano",
+     "Piano"
+    ],
+    [
+     "Harpsichord",
+     "Harpsichord"
+    ]
+   ],
+   "a": 2,
+   "xe": "52 white and 36 black keys.",
+   "xm": "52 kekunci putih dan 36 hitam."
+  },
+  {
+   "k": "gk2-071",
+   "t": "MC",
+   "d": "H",
+   "en": "How many holes does a standard tenpin bowling ball usually have?",
+   "ms": "Berapakah lubang pada bola boling biasa?",
+   "o": [
+    [
+     "4",
+     "4"
+    ],
+    [
+     "3",
+     "3"
+    ],
+    [
+     "5",
+     "5"
+    ],
+    [
+     "2",
+     "2"
+    ]
+   ],
+   "a": 1,
+   "xe": "Two fingers and a thumb.",
+   "xm": "Dua jari dan ibu jari."
+  },
+  {
+   "k": "gk2-072",
+   "t": "MC",
+   "d": "H",
+   "en": "Which planet is named after the Roman king of the gods?",
+   "ms": "Planet manakah dinamakan sempena raja dewa Rom?",
+   "o": [
+    [
+     "Saturn",
+     "Zuhal"
+    ],
+    [
+     "Mars",
+     "Marikh"
+    ],
+    [
+     "Jupiter",
+     "Musytari"
+    ],
+    [
+     "Mercury",
+     "Utarid"
+    ]
+   ],
+   "a": 2,
+   "xe": "Jupiter is the Roman Zeus.",
+   "xm": "Jupiter ialah Zeus versi Rom."
+  },
+  {
+   "k": "gk2-073",
+   "t": "MC",
+   "d": "H",
+   "en": "Which day of the week is named after the Norse god Thor?",
+   "ms": "Hari manakah dalam bahasa Inggeris dinamakan sempena dewa Norse Thor?",
+   "o": [
+    [
+     "Friday",
+     "Friday"
+    ],
+    [
+     "Thursday",
+     "Thursday"
+    ],
+    [
+     "Wednesday",
+     "Wednesday"
+    ],
+    [
+     "Tuesday",
+     "Tuesday"
+    ]
+   ],
+   "a": 1,
+   "xe": "Thor's day.",
+   "xm": "Hari Thor."
+  },
+  {
+   "k": "gk2-074",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'haiku'?",
+   "ms": "Apakah 'haiku'?",
+   "o": [
+    [
+     "A martial art",
+     "Seni mempertahankan diri"
+    ],
+    [
+     "A Japanese dish",
+     "Hidangan Jepun"
+    ],
+    [
+     "A sword",
+     "Pedang"
+    ],
+    [
+     "A short Japanese poem",
+     "Puisi pendek Jepun"
+    ]
+   ],
+   "a": 3,
+   "xe": "Three lines of 5, 7 and 5 syllables.",
+   "xm": "Tiga baris 5, 7 dan 5 suku kata."
+  },
+  {
+   "k": "gk2-075",
+   "t": "MC",
+   "d": "H",
+   "en": "What does a lexicographer write?",
+   "ms": "Apakah yang ditulis oleh seorang leksikografer?",
+   "o": [
+    [
+     "Laws",
+     "Undang-undang"
+    ],
+    [
+     "Maps",
+     "Peta"
+    ],
+    [
+     "Music",
+     "Muzik"
+    ],
+    [
+     "Dictionaries",
+     "Kamus"
+    ]
+   ],
+   "a": 3,
+   "xe": "Lexicography is dictionary making.",
+   "xm": "Leksikografi ialah penyusunan kamus."
+  },
+  {
+   "k": "gk2-076",
+   "t": "MC",
+   "d": "H",
+   "en": "What does a cartographer make?",
+   "ms": "Apakah yang dihasilkan oleh kartografer?",
+   "o": [
+    [
+     "Carpets",
+     "Permaidani"
+    ],
+    [
+     "Cards",
+     "Kad"
+    ],
+    [
+     "Cars",
+     "Kereta"
+    ],
+    [
+     "Maps",
+     "Peta"
+    ]
+   ],
+   "a": 3,
+   "xe": "Cartography is map-making.",
+   "xm": "Kartografi ialah pembuatan peta."
+  },
+  {
+   "k": "gk2-077",
+   "t": "MC",
+   "d": "H",
+   "en": "What does an ornithologist study?",
+   "ms": "Apakah yang dikaji oleh ahli ornitologi?",
+   "o": [
+    [
+     "Birds",
+     "Burung"
+    ],
+    [
+     "Fish",
+     "Ikan"
+    ],
+    [
+     "Rocks",
+     "Batu"
+    ],
+    [
+     "Insects",
+     "Serangga"
+    ]
+   ],
+   "a": 0,
+   "xe": "Ornithology is the study of birds.",
+   "xm": "Ornitologi ialah kajian burung."
+  },
+  {
+   "k": "gk2-078",
+   "t": "MC",
+   "d": "H",
+   "en": "What does an entomologist study?",
+   "ms": "Apakah yang dikaji oleh ahli entomologi?",
+   "o": [
+    [
+     "Words",
+     "Perkataan"
+    ],
+    [
+     "Insects",
+     "Serangga"
+    ],
+    [
+     "Birds",
+     "Burung"
+    ],
+    [
+     "Ancient ruins",
+     "Runtuhan purba"
+    ]
+   ],
+   "a": 1,
+   "xe": "Entomology is the study of insects.",
+   "xm": "Entomologi ialah kajian serangga."
+  },
+  {
+   "k": "gk2-079",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of a person who studies the past through ancient objects?",
+   "ms": "Apakah nama orang yang mengkaji masa lalu melalui objek purba?",
+   "o": [
+    [
+     "Palaeontologist",
+     "Ahli paleontologi"
+    ],
+    [
+     "Archaeologist",
+     "Ahli arkeologi"
+    ],
+    [
+     "Anthropologist",
+     "Ahli antropologi"
+    ],
+    [
+     "Historian",
+     "Ahli sejarah"
+    ]
+   ],
+   "a": 1,
+   "xe": "Palaeontologists study fossils.",
+   "xm": "Ahli paleontologi mengkaji fosil."
+  },
+  {
+   "k": "gk2-080",
+   "t": "TF",
+   "d": "H",
+   "en": "The Mona Lisa has no visible eyebrows.",
+   "ms": "Mona Lisa tidak mempunyai kening yang kelihatan.",
+   "a": true,
+   "xe": "Her eyebrows are barely visible or absent.",
+   "xm": "Keningnya hampir tidak kelihatan atau tiada."
+  },
+  {
+   "k": "gk2-081",
+   "t": "TF",
+   "d": "H",
+   "en": "Braille is read by touch.",
+   "ms": "Braille dibaca dengan sentuhan.",
+   "a": true,
+   "xe": "Raised dots represent letters.",
+   "xm": "Titik timbul mewakili huruf."
+  },
+  {
+   "k": "gk2-082",
+   "t": "TF",
+   "d": "H",
+   "en": "Charles Dickens wrote 'A Christmas Carol'.",
+   "ms": "Charles Dickens menulis 'A Christmas Carol'.",
+   "a": true,
+   "xe": "Published in 1843.",
+   "xm": "Diterbitkan pada 1843."
+  },
+  {
+   "k": "gk2-083",
+   "t": "TF",
+   "d": "H",
+   "en": "Leonardo da Vinci painted 'The Last Supper'.",
+   "ms": "Leonardo da Vinci melukis 'The Last Supper'.",
+   "a": true,
+   "xe": "It is in Milan.",
+   "xm": "Ia berada di Milan."
+  },
+  {
+   "k": "gk2-084",
+   "t": "TF",
+   "d": "H",
+   "en": "Goldfish are a type of carp.",
+   "ms": "Ikan emas ialah sejenis ikan kap.",
+   "a": true,
+   "xe": "They were bred from wild carp in China.",
+   "xm": "Ia dibiakkan daripada ikan kap liar di China."
+  },
+  {
+   "k": "gk2-085",
+   "t": "TF",
+   "d": "H",
+   "en": "Bulls get angry at the colour red.",
+   "ms": "Lembu jantan marah kerana warna merah.",
+   "a": false,
+   "xe": "Bulls are red-green colour-blind; they react to movement.",
+   "xm": "Lembu jantan buta warna merah-hijau; ia bertindak balas kepada pergerakan."
+  },
+  {
+   "k": "gk2-086",
+   "t": "TF",
+   "d": "H",
+   "en": "Toronto is the capital of Canada.",
+   "ms": "Toronto ialah ibu negara Kanada.",
+   "a": false,
+   "xe": "The capital is Ottawa.",
+   "xm": "Ibu negaranya Ottawa."
+  },
+  {
+   "k": "gk2-087",
+   "t": "TF",
+   "d": "H",
+   "en": "Napoleon was unusually short for his time.",
+   "ms": "Napoleon luar biasa rendah untuk zamannya.",
+   "a": false,
+   "xe": "He was about average height for a Frenchman of his era.",
+   "xm": "Dia lebih kurang tinggi purata lelaki Perancis zamannya."
+  },
+  {
+   "k": "gk2-088",
+   "t": "TF",
+   "d": "H",
+   "en": "The Olympic flame is lit at Olympia in Greece.",
+   "ms": "Api Olimpik dinyalakan di Olympia, Greece.",
+   "a": true,
+   "xe": "Using sunlight and a curved mirror.",
+   "xm": "Menggunakan cahaya matahari dan cermin lengkung."
+  },
+  {
+   "k": "gk2-089",
+   "t": "TF",
+   "d": "H",
+   "en": "Chess originated in Japan.",
+   "ms": "Catur berasal dari Jepun.",
+   "a": false,
+   "xe": "Chess traces back to India (chaturanga).",
+   "xm": "Catur berasal dari India (chaturanga)."
+  },
+  {
+   "k": "gk2-090",
+   "t": "TF",
+   "d": "H",
+   "en": "The 'Venus de Milo' statue is missing its arms.",
+   "ms": "Patung 'Venus de Milo' tiada lengan.",
+   "a": true,
+   "xe": "It is displayed in the Louvre.",
+   "xm": "Ia dipamerkan di Louvre."
+  },
+  {
+   "k": "gk2-091",
+   "t": "TF",
+   "d": "H",
+   "en": "A triathlon combines swimming, cycling and running.",
+   "ms": "Triatlon menggabungkan renang, berbasikal dan larian.",
+   "a": true,
+   "xe": "In that order.",
+   "xm": "Mengikut urutan itu."
+  },
+  {
+   "k": "gk2-092",
+   "t": "TF",
+   "d": "H",
+   "en": "Mount Fuji is the highest mountain in Japan.",
+   "ms": "Gunung Fuji ialah gunung tertinggi di Jepun.",
+   "a": true,
+   "xe": "It is 3,776 m tall.",
+   "xm": "Ketinggiannya 3,776 m."
+  },
+  {
+   "k": "gk2-093",
+   "t": "TF",
+   "d": "H",
+   "en": "The Amazon is the longest river in Africa.",
+   "ms": "Amazon ialah sungai terpanjang di Afrika.",
+   "a": false,
+   "xe": "The Amazon is in South America; the Nile is Africa's longest.",
+   "xm": "Amazon di Amerika Selatan; Nil ialah sungai terpanjang Afrika."
+  },
+  {
+   "k": "gk2-094",
+   "t": "TF",
+   "d": "H",
+   "en": "Pluto is larger than Earth's Moon.",
+   "ms": "Pluto lebih besar daripada Bulan Bumi.",
+   "a": false,
+   "xe": "Pluto is smaller than our Moon.",
+   "xm": "Pluto lebih kecil daripada Bulan kita."
+  },
+  {
+   "k": "gk2-095",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many players are on a basketball team on the court?",
+   "ms": "Berapakah pemain bola keranjang satu pasukan di gelanggang?",
+   "a": 5,
+   "xe": "Five per team.",
+   "xm": "Lima setiap pasukan."
+  },
+  {
+   "k": "gk2-096",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many hours are in two days?",
+   "ms": "Berapakah jam dalam dua hari?",
+   "a": 48,
+   "xe": "2 × 24 = 48.",
+   "xm": "2 × 24 = 48."
+  },
+  {
+   "k": "gk2-097",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many sides does a hexagon have?",
+   "ms": "Berapakah sisi heksagon?",
+   "a": 6,
+   "xe": "Honeycomb cells are hexagons.",
+   "xm": "Sel sarang lebah berbentuk heksagon."
+  },
+  {
+   "k": "gk2-098",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many zeros are in one million?",
+   "ms": "Berapakah sifar dalam satu juta?",
+   "a": 6,
+   "xe": "1,000,000.",
+   "xm": "1,000,000."
+  },
+  {
+   "k": "gk2-099",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many years are in a quarter-century?",
+   "ms": "Berapakah tahun dalam suku abad?",
+   "a": 25,
+   "xe": "100 ÷ 4 = 25.",
+   "xm": "100 ÷ 4 = 25."
+  },
+  {
+   "k": "gk2-100",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many sides does a nonagon have?",
+   "ms": "Berapakah sisi nonagon?",
+   "a": 9,
+   "xe": "'Nona' means nine.",
+   "xm": "'Nona' bermaksud sembilan."
+  },
+  {
+   "k": "gk2-101",
+   "t": "MC",
+   "d": "X",
+   "en": "Who wrote 'One Hundred Years of Solitude'?",
+   "ms": "Siapakah penulis 'One Hundred Years of Solitude'?",
+   "o": [
+    [
+     "Isabel Allende",
+     "Isabel Allende"
+    ],
+    [
+     "Jorge Luis Borges",
+     "Jorge Luis Borges"
+    ],
+    [
+     "Gabriel García Márquez",
+     "Gabriel García Márquez"
+    ],
+    [
+     "Pablo Neruda",
+     "Pablo Neruda"
+    ]
+   ],
+   "a": 2,
+   "xe": "Nobel laureate from Colombia.",
+   "xm": "Pemenang Nobel dari Colombia."
+  },
+  {
+   "k": "gk2-102",
+   "t": "MC",
+   "d": "X",
+   "en": "Who wrote 'Crime and Punishment'?",
+   "ms": "Siapakah penulis 'Crime and Punishment'?",
+   "o": [
+    [
+     "Ivan Turgenev",
+     "Ivan Turgenev"
+    ],
+    [
+     "Fyodor Dostoevsky",
+     "Fyodor Dostoevsky"
+    ],
+    [
+     "Anton Chekhov",
+     "Anton Chekhov"
+    ],
+    [
+     "Leo Tolstoy",
+     "Leo Tolstoy"
+    ]
+   ],
+   "a": 1,
+   "xe": "Published in 1866.",
+   "xm": "Diterbitkan pada 1866."
+  },
+  {
+   "k": "gk2-103",
+   "t": "MC",
+   "d": "X",
+   "en": "Who wrote 'The Divine Comedy'?",
+   "ms": "Siapakah penulis 'The Divine Comedy'?",
+   "o": [
+    [
+     "Petrarch",
+     "Petrarch"
+    ],
+    [
+     "Dante Alighieri",
+     "Dante Alighieri"
+    ],
+    [
+     "Giovanni Boccaccio",
+     "Giovanni Boccaccio"
+    ],
+    [
+     "Virgil",
+     "Virgil"
+    ]
+   ],
+   "a": 1,
+   "xe": "Inferno, Purgatorio and Paradiso.",
+   "xm": "Inferno, Purgatorio dan Paradiso."
+  },
+  {
+   "k": "gk2-104",
+   "t": "MC",
+   "d": "X",
+   "en": "Who wrote 'Don Quixote'?",
+   "ms": "Siapakah penulis 'Don Quixote'?",
+   "o": [
+    [
+     "Federico García Lorca",
+     "Federico García Lorca"
+    ],
+    [
+     "Gabriel García Márquez",
+     "Gabriel García Márquez"
+    ],
+    [
+     "Miguel de Cervantes",
+     "Miguel de Cervantes"
+    ],
+    [
+     "Lope de Vega",
+     "Lope de Vega"
+    ]
+   ],
+   "a": 2,
+   "xe": "Published in two parts, 1605 and 1615.",
+   "xm": "Diterbitkan dua bahagian, 1605 dan 1615."
+  },
+  {
+   "k": "gk2-105",
+   "t": "MC",
+   "d": "X",
+   "en": "Who wrote 'The Odyssey'?",
+   "ms": "Siapakah penulis 'The Odyssey'?",
+   "o": [
+    [
+     "Homer",
+     "Homer"
+    ],
+    [
+     "Ovid",
+     "Ovid"
+    ],
+    [
+     "Virgil",
+     "Virgil"
+    ],
+    [
+     "Sophocles",
+     "Sophocles"
+    ]
+   ],
+   "a": 0,
+   "xe": "Homer also wrote 'The Iliad'.",
+   "xm": "Homer juga menulis 'The Iliad'."
+  },
+  {
+   "k": "gk2-106",
+   "t": "MC",
+   "d": "X",
+   "en": "Who wrote 'The Great Gatsby'?",
+   "ms": "Siapakah penulis 'The Great Gatsby'?",
+   "o": [
+    [
+     "William Faulkner",
+     "William Faulkner"
+    ],
+    [
+     "F. Scott Fitzgerald",
+     "F. Scott Fitzgerald"
+    ],
+    [
+     "John Steinbeck",
+     "John Steinbeck"
+    ],
+    [
+     "Ernest Hemingway",
+     "Ernest Hemingway"
+    ]
+   ],
+   "a": 1,
+   "xe": "Published in 1925.",
+   "xm": "Diterbitkan pada 1925."
+  },
+  {
+   "k": "gk2-107",
+   "t": "MC",
+   "d": "X",
+   "en": "Who wrote 'The Old Man and the Sea'?",
+   "ms": "Siapakah penulis 'The Old Man and the Sea'?",
+   "o": [
+    [
+     "Jack London",
+     "Jack London"
+    ],
+    [
+     "Herman Melville",
+     "Herman Melville"
+    ],
+    [
+     "Ernest Hemingway",
+     "Ernest Hemingway"
+    ],
+    [
+     "John Steinbeck",
+     "John Steinbeck"
+    ]
+   ],
+   "a": 2,
+   "xe": "It won the Pulitzer Prize in 1953.",
+   "xm": "Ia memenangi Hadiah Pulitzer pada 1953."
+  },
+  {
+   "k": "gk2-108",
+   "t": "MC",
+   "d": "X",
+   "en": "Who wrote 'Frankenstein'?",
+   "ms": "Siapakah penulis 'Frankenstein'?",
+   "o": [
+    [
+     "Emily Brontë",
+     "Emily Brontë"
+    ],
+    [
+     "Mary Shelley",
+     "Mary Shelley"
+    ],
+    [
+     "Edgar Allan Poe",
+     "Edgar Allan Poe"
+    ],
+    [
+     "Bram Stoker",
+     "Bram Stoker"
+    ]
+   ],
+   "a": 1,
+   "xe": "Published in 1818.",
+   "xm": "Diterbitkan pada 1818."
+  },
+  {
+   "k": "gk2-109",
+   "t": "MC",
+   "d": "X",
+   "en": "Who wrote 'Dracula'?",
+   "ms": "Siapakah penulis 'Dracula'?",
+   "o": [
+    [
+     "Oscar Wilde",
+     "Oscar Wilde"
+    ],
+    [
+     "Mary Shelley",
+     "Mary Shelley"
+    ],
+    [
+     "Bram Stoker",
+     "Bram Stoker"
+    ],
+    [
+     "Robert Louis Stevenson",
+     "Robert Louis Stevenson"
+    ]
+   ],
+   "a": 2,
+   "xe": "Published in 1897.",
+   "xm": "Diterbitkan pada 1897."
+  },
+  {
+   "k": "gk2-110",
+   "t": "MC",
+   "d": "X",
+   "en": "Who wrote 'Jane Eyre'?",
+   "ms": "Siapakah penulis 'Jane Eyre'?",
+   "o": [
+    [
+     "Jane Austen",
+     "Jane Austen"
+    ],
+    [
+     "Emily Brontë",
+     "Emily Brontë"
+    ],
+    [
+     "Charlotte Brontë",
+     "Charlotte Brontë"
+    ],
+    [
+     "George Eliot",
+     "George Eliot"
+    ]
+   ],
+   "a": 2,
+   "xe": "Emily wrote 'Wuthering Heights'.",
+   "xm": "Emily menulis 'Wuthering Heights'."
+  },
+  {
+   "k": "gk2-111",
+   "t": "MC",
+   "d": "X",
+   "en": "Who wrote 'The Little Prince'?",
+   "ms": "Siapakah penulis 'The Little Prince'?",
+   "o": [
+    [
+     "Jules Verne",
+     "Jules Verne"
+    ],
+    [
+     "Victor Hugo",
+     "Victor Hugo"
+    ],
+    [
+     "Antoine de Saint-Exupéry",
+     "Antoine de Saint-Exupéry"
+    ],
+    [
+     "Albert Camus",
+     "Albert Camus"
+    ]
+   ],
+   "a": 2,
+   "xe": "Published in 1943.",
+   "xm": "Diterbitkan pada 1943."
+  },
+  {
+   "k": "gk2-112",
+   "t": "MC",
+   "d": "X",
+   "en": "Who wrote 'Les Misérables'?",
+   "ms": "Siapakah penulis 'Les Misérables'?",
+   "o": [
+    [
+     "Émile Zola",
+     "Émile Zola"
+    ],
+    [
+     "Victor Hugo",
+     "Victor Hugo"
+    ],
+    [
+     "Gustave Flaubert",
+     "Gustave Flaubert"
+    ],
+    [
+     "Alexandre Dumas",
+     "Alexandre Dumas"
+    ]
+   ],
+   "a": 1,
+   "xe": "Published in 1862.",
+   "xm": "Diterbitkan pada 1862."
+  },
+  {
+   "k": "gk2-113",
+   "t": "MC",
+   "d": "X",
+   "en": "Who wrote 'Twenty Thousand Leagues Under the Seas'?",
+   "ms": "Siapakah penulis 'Twenty Thousand Leagues Under the Seas'?",
+   "o": [
+    [
+     "H. G. Wells",
+     "H. G. Wells"
+    ],
+    [
+     "Alexandre Dumas",
+     "Alexandre Dumas"
+    ],
+    [
+     "Jules Verne",
+     "Jules Verne"
+    ],
+    [
+     "Victor Hugo",
+     "Victor Hugo"
+    ]
+   ],
+   "a": 2,
+   "xe": "Featuring Captain Nemo.",
+   "xm": "Menampilkan Kapten Nemo."
+  },
+  {
+   "k": "gk2-114",
+   "t": "MC",
+   "d": "X",
+   "en": "Who wrote 'The Art of War'?",
+   "ms": "Siapakah penulis 'The Art of War'?",
+   "o": [
+    [
+     "Sun Tzu",
+     "Sun Tzu"
+    ],
+    [
+     "Laozi",
+     "Laozi"
+    ],
+    [
+     "Mencius",
+     "Mencius"
+    ],
+    [
+     "Confucius",
+     "Confucius"
+    ]
+   ],
+   "a": 0,
+   "xe": "An ancient Chinese military text.",
+   "xm": "Teks ketenteraan China purba."
+  },
+  {
+   "k": "gk2-115",
+   "t": "MC",
+   "d": "X",
+   "en": "Who wrote 'The Prince' (1532)?",
+   "ms": "Siapakah penulis 'The Prince' (1532)?",
+   "o": [
+    [
+     "Thomas More",
+     "Thomas More"
+    ],
+    [
+     "Dante Alighieri",
+     "Dante Alighieri"
+    ],
+    [
+     "Thomas Hobbes",
+     "Thomas Hobbes"
+    ],
+    [
+     "Niccolò Machiavelli",
+     "Niccolò Machiavelli"
+    ]
+   ],
+   "a": 3,
+   "xe": "Source of the word 'Machiavellian'.",
+   "xm": "Asal perkataan 'Machiavellian'."
+  },
+  {
+   "k": "gk2-116",
+   "t": "MC",
+   "d": "X",
+   "en": "Who wrote 'Utopia' (1516)?",
+   "ms": "Siapakah penulis 'Utopia' (1516)?",
+   "o": [
+    [
+     "Thomas More",
+     "Thomas More"
+    ],
+    [
+     "Thomas Hobbes",
+     "Thomas Hobbes"
+    ],
+    [
+     "Francis Bacon",
+     "Francis Bacon"
+    ],
+    [
+     "John Locke",
+     "John Locke"
+    ]
+   ],
+   "a": 0,
+   "xe": "He coined the word 'utopia'.",
+   "xm": "Beliau mencipta perkataan 'utopia'."
+  },
+  {
+   "k": "gk2-117",
+   "t": "MC",
+   "d": "X",
+   "en": "Which artist painted 'The Persistence of Memory' with melting clocks?",
+   "ms": "Pelukis manakah melukis 'The Persistence of Memory' dengan jam cair?",
+   "o": [
+    [
+     "Joan Miró",
+     "Joan Miró"
+    ],
+    [
+     "René Magritte",
+     "René Magritte"
+    ],
+    [
+     "Max Ernst",
+     "Max Ernst"
+    ],
+    [
+     "Salvador Dalí",
+     "Salvador Dalí"
+    ]
+   ],
+   "a": 3,
+   "xe": "A Surrealist work from 1931.",
+   "xm": "Karya Surealis dari 1931."
+  },
+  {
+   "k": "gk2-118",
+   "t": "MC",
+   "d": "X",
+   "en": "Which artist painted 'Girl with a Pearl Earring'?",
+   "ms": "Pelukis manakah melukis 'Girl with a Pearl Earring'?",
+   "o": [
+    [
+     "Rembrandt",
+     "Rembrandt"
+    ],
+    [
+     "Johannes Vermeer",
+     "Johannes Vermeer"
+    ],
+    [
+     "Frans Hals",
+     "Frans Hals"
+    ],
+    [
+     "Jan van Eyck",
+     "Jan van Eyck"
+    ]
+   ],
+   "a": 1,
+   "xe": "Dutch Golden Age, around 1665.",
+   "xm": "Zaman Keemasan Belanda, sekitar 1665."
+  },
+  {
+   "k": "gk2-119",
+   "t": "MC",
+   "d": "X",
+   "en": "Which artist painted 'The Night Watch'?",
+   "ms": "Pelukis manakah melukis 'The Night Watch'?",
+   "o": [
+    [
+     "Rembrandt",
+     "Rembrandt"
+    ],
+    [
+     "Van Dyck",
+     "Van Dyck"
+    ],
+    [
+     "Rubens",
+     "Rubens"
+    ],
+    [
+     "Vermeer",
+     "Vermeer"
+    ]
+   ],
+   "a": 0,
+   "xe": "It hangs in the Rijksmuseum, Amsterdam.",
+   "xm": "Ia tergantung di Rijksmuseum, Amsterdam."
+  },
+  {
+   "k": "gk2-120",
+   "t": "MC",
+   "d": "X",
+   "en": "Which artist painted 'The Birth of Venus'?",
+   "ms": "Pelukis manakah melukis 'The Birth of Venus'?",
+   "o": [
+    [
+     "Titian",
+     "Titian"
+    ],
+    [
+     "Sandro Botticelli",
+     "Sandro Botticelli"
+    ],
+    [
+     "Caravaggio",
+     "Caravaggio"
+    ],
+    [
+     "Raphael",
+     "Raphael"
+    ]
+   ],
+   "a": 1,
+   "xe": "In the Uffizi, Florence.",
+   "xm": "Di Uffizi, Florence."
+  },
+  {
+   "k": "gk2-121",
+   "t": "MC",
+   "d": "X",
+   "en": "Which artist painted 'Guernica'?",
+   "ms": "Pelukis manakah melukis 'Guernica'?",
+   "o": [
+    [
+     "Salvador Dalí",
+     "Salvador Dalí"
+    ],
+    [
+     "Joan Miró",
+     "Joan Miró"
+    ],
+    [
+     "Francisco Goya",
+     "Francisco Goya"
+    ],
+    [
+     "Pablo Picasso",
+     "Pablo Picasso"
+    ]
+   ],
+   "a": 3,
+   "xe": "About the 1937 bombing of a Basque town.",
+   "xm": "Tentang pengeboman sebuah pekan Basque pada 1937."
+  },
+  {
+   "k": "gk2-122",
+   "t": "MC",
+   "d": "X",
+   "en": "Which artist is famous for 'Campbell's Soup Cans'?",
+   "ms": "Pelukis manakah terkenal dengan 'Campbell's Soup Cans'?",
+   "o": [
+    [
+     "Keith Haring",
+     "Keith Haring"
+    ],
+    [
+     "Roy Lichtenstein",
+     "Roy Lichtenstein"
+    ],
+    [
+     "Jackson Pollock",
+     "Jackson Pollock"
+    ],
+    [
+     "Andy Warhol",
+     "Andy Warhol"
+    ]
+   ],
+   "a": 3,
+   "xe": "A leader of Pop Art.",
+   "xm": "Peneraju Pop Art."
+  },
+  {
+   "k": "gk2-123",
+   "t": "MC",
+   "d": "X",
+   "en": "Who sculpted 'David' (1501–1504) in Florence?",
+   "ms": "Siapakah mengukir 'David' (1501–1504) di Florence?",
+   "o": [
+    [
+     "Rodin",
+     "Rodin"
+    ],
+    [
+     "Donatello",
+     "Donatello"
+    ],
+    [
+     "Bernini",
+     "Bernini"
+    ],
+    [
+     "Michelangelo",
+     "Michelangelo"
+    ]
+   ],
+   "a": 3,
+   "xe": "Carved from a single block of marble.",
+   "xm": "Diukir daripada satu blok marmar."
+  },
+  {
+   "k": "gk2-124",
+   "t": "MC",
+   "d": "X",
+   "en": "Who sculpted 'The Thinker'?",
+   "ms": "Siapakah mengukir 'The Thinker'?",
+   "o": [
+    [
+     "Constantin Brâncuși",
+     "Constantin Brâncuși"
+    ],
+    [
+     "Michelangelo",
+     "Michelangelo"
+    ],
+    [
+     "Auguste Rodin",
+     "Auguste Rodin"
+    ],
+    [
+     "Henry Moore",
+     "Henry Moore"
+    ]
+   ],
+   "a": 2,
+   "xe": "Originally part of 'The Gates of Hell'.",
+   "xm": "Asalnya sebahagian 'The Gates of Hell'."
+  },
+  {
+   "k": "gk2-125",
+   "t": "MC",
+   "d": "X",
+   "en": "Which architect designed the Sagrada Família in Barcelona?",
+   "ms": "Arkitek manakah mereka bentuk Sagrada Família di Barcelona?",
+   "o": [
+    [
+     "Le Corbusier",
+     "Le Corbusier"
+    ],
+    [
+     "Frank Lloyd Wright",
+     "Frank Lloyd Wright"
+    ],
+    [
+     "Antoni Gaudí",
+     "Antoni Gaudí"
+    ],
+    [
+     "Santiago Calatrava",
+     "Santiago Calatrava"
+    ]
+   ],
+   "a": 2,
+   "xe": "Construction began in 1882.",
+   "xm": "Pembinaan bermula pada 1882."
+  },
+  {
+   "k": "gk2-126",
+   "t": "MC",
+   "d": "X",
+   "en": "Which architect designed the glass pyramid at the Louvre?",
+   "ms": "Arkitek manakah mereka bentuk piramid kaca di Louvre?",
+   "o": [
+    [
+     "Frank Gehry",
+     "Frank Gehry"
+    ],
+    [
+     "I. M. Pei",
+     "I. M. Pei"
+    ],
+    [
+     "Zaha Hadid",
+     "Zaha Hadid"
+    ],
+    [
+     "Norman Foster",
+     "Norman Foster"
+    ]
+   ],
+   "a": 1,
+   "xe": "Completed in 1989.",
+   "xm": "Siap pada 1989."
+  },
+  {
+   "k": "gk2-127",
+   "t": "MC",
+   "d": "X",
+   "en": "Which architect designed the Petronas Twin Towers?",
+   "ms": "Arkitek manakah mereka bentuk Menara Berkembar Petronas?",
+   "o": [
+    [
+     "Renzo Piano",
+     "Renzo Piano"
+    ],
+    [
+     "I. M. Pei",
+     "I. M. Pei"
+    ],
+    [
+     "Zaha Hadid",
+     "Zaha Hadid"
+    ],
+    [
+     "César Pelli",
+     "César Pelli"
+    ]
+   ],
+   "a": 3,
+   "xe": "Completed in 1998–99.",
+   "xm": "Siap pada 1998–99."
+  },
+  {
+   "k": "gk2-128",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer wrote 'The Creation' and is called the 'Father of the Symphony'?",
+   "ms": "Komposer manakah menggubah 'The Creation' dan digelar 'Bapa Simfoni'?",
+   "o": [
+    [
+     "Joseph Haydn",
+     "Joseph Haydn"
+    ],
+    [
+     "Antonio Vivaldi",
+     "Antonio Vivaldi"
+    ],
+    [
+     "Johann Sebastian Bach",
+     "Johann Sebastian Bach"
+    ],
+    [
+     "Franz Liszt",
+     "Franz Liszt"
+    ]
+   ],
+   "a": 0,
+   "xe": "He wrote over 100 symphonies.",
+   "xm": "Beliau menggubah lebih 100 simfoni."
+  },
+  {
+   "k": "gk2-129",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer kept composing after going deaf and wrote the 'Ode to Joy' symphony?",
+   "ms": "Komposer manakah terus menggubah selepas pekak dan menulis simfoni 'Ode to Joy'?",
+   "o": [
+    [
+     "Franz Schubert",
+     "Franz Schubert"
+    ],
+    [
+     "Wolfgang Amadeus Mozart",
+     "Wolfgang Amadeus Mozart"
+    ],
+    [
+     "Ludwig van Beethoven",
+     "Ludwig van Beethoven"
+    ],
+    [
+     "Johannes Brahms",
+     "Johannes Brahms"
+    ]
+   ],
+   "a": 2,
+   "xe": "His Ninth Symphony.",
+   "xm": "Simfoni Kesembilannya."
+  },
+  {
+   "k": "gk2-130",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer wrote the opera 'The Magic Flute'?",
+   "ms": "Komposer manakah menggubah opera 'The Magic Flute'?",
+   "o": [
+    [
+     "Giuseppe Verdi",
+     "Giuseppe Verdi"
+    ],
+    [
+     "Richard Wagner",
+     "Richard Wagner"
+    ],
+    [
+     "Giacomo Puccini",
+     "Giacomo Puccini"
+    ],
+    [
+     "Wolfgang Amadeus Mozart",
+     "Wolfgang Amadeus Mozart"
+    ]
+   ],
+   "a": 3,
+   "xe": "Premiered in 1791.",
+   "xm": "Ditayangkan pertama pada 1791."
+  },
+  {
+   "k": "gk2-131",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer wrote the ballet 'Swan Lake'?",
+   "ms": "Komposer manakah menggubah balet 'Swan Lake'?",
+   "o": [
+    [
+     "Claude Debussy",
+     "Claude Debussy"
+    ],
+    [
+     "Pyotr Ilyich Tchaikovsky",
+     "Pyotr Ilyich Tchaikovsky"
+    ],
+    [
+     "Igor Stravinsky",
+     "Igor Stravinsky"
+    ],
+    [
+     "Sergei Prokofiev",
+     "Sergei Prokofiev"
+    ]
+   ],
+   "a": 1,
+   "xe": "He also wrote 'The Nutcracker'.",
+   "xm": "Beliau juga menggubah 'The Nutcracker'."
+  },
+  {
+   "k": "gk2-132",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of the Greek goddess of wisdom?",
+   "ms": "Siapakah dewi kebijaksanaan Greek?",
+   "o": [
+    [
+     "Athena",
+     "Athena"
+    ],
+    [
+     "Artemis",
+     "Artemis"
+    ],
+    [
+     "Hera",
+     "Hera"
+    ],
+    [
+     "Aphrodite",
+     "Aphrodite"
+    ]
+   ],
+   "a": 0,
+   "xe": "Athens is named after her.",
+   "xm": "Athens dinamakan sempena namanya."
+  },
+  {
+   "k": "gk2-133",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Norse god is the all-father?",
+   "ms": "Dewa Norse manakah digelar bapa segala-galanya?",
+   "o": [
+    [
+     "Thor",
+     "Thor"
+    ],
+    [
+     "Odin",
+     "Odin"
+    ],
+    [
+     "Freyr",
+     "Freyr"
+    ],
+    [
+     "Loki",
+     "Loki"
+    ]
+   ],
+   "a": 1,
+   "xe": "He gave an eye for wisdom.",
+   "xm": "Dia mengorbankan sebelah mata demi kebijaksanaan."
+  },
+  {
+   "k": "gk2-134",
+   "t": "MC",
+   "d": "X",
+   "en": "In Egyptian mythology, who is the god of the dead with a jackal's head?",
+   "ms": "Dalam mitologi Mesir, siapakah dewa kematian berkepala serigala?",
+   "o": [
+    [
+     "Ra",
+     "Ra"
+    ],
+    [
+     "Horus",
+     "Horus"
+    ],
+    [
+     "Anubis",
+     "Anubis"
+    ],
+    [
+     "Osiris",
+     "Osiris"
+    ]
+   ],
+   "a": 2,
+   "xe": "Anubis guarded tombs.",
+   "xm": "Anubis menjaga makam."
+  },
+  {
+   "k": "gk2-135",
+   "t": "MC",
+   "d": "X",
+   "en": "Which creature in Greek myth had snakes for hair?",
+   "ms": "Makhluk manakah dalam mitos Greek berambut ular?",
+   "o": [
+    [
+     "Hydra",
+     "Hydra"
+    ],
+    [
+     "Medusa",
+     "Medusa"
+    ],
+    [
+     "Siren",
+     "Siren"
+    ],
+    [
+     "Chimera",
+     "Chimera"
+    ]
+   ],
+   "a": 1,
+   "xe": "Her gaze turned people to stone.",
+   "xm": "Pandangannya menukar orang menjadi batu."
+  },
+  {
+   "k": "gk2-136",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Greek god is the messenger, with winged sandals?",
+   "ms": "Dewa Greek manakah utusan dengan sandal bersayap?",
+   "o": [
+    [
+     "Dionysus",
+     "Dionysus"
+    ],
+    [
+     "Hermes",
+     "Hermes"
+    ],
+    [
+     "Apollo",
+     "Apollo"
+    ],
+    [
+     "Ares",
+     "Ares"
+    ]
+   ],
+   "a": 1,
+   "xe": "Mercury is his Roman counterpart.",
+   "xm": "Mercury ialah padanan Romnya."
+  },
+  {
+   "k": "gk2-137",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of the Greek letter that looks like 'Σ'?",
+   "ms": "Apakah nama huruf Greek yang berbentuk 'Σ'?",
+   "o": [
+    [
+     "Omega",
+     "Omega"
+    ],
+    [
+     "Sigma",
+     "Sigma"
+    ],
+    [
+     "Delta",
+     "Delta"
+    ],
+    [
+     "Epsilon",
+     "Epsilon"
+    ]
+   ],
+   "a": 1,
+   "xe": "Used for 'sum' in maths.",
+   "xm": "Digunakan untuk 'hasil tambah' dalam matematik."
+  },
+  {
+   "k": "gk2-138",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of the Greek letter 'Δ'?",
+   "ms": "Apakah nama huruf Greek 'Δ'?",
+   "o": [
+    [
+     "Lambda",
+     "Lambda"
+    ],
+    [
+     "Delta",
+     "Delta"
+    ],
+    [
+     "Gamma",
+     "Gamma"
+    ],
+    [
+     "Alpha",
+     "Alpha"
+    ]
+   ],
+   "a": 1,
+   "xe": "Used for 'change' in science.",
+   "xm": "Digunakan untuk 'perubahan' dalam sains."
+  },
+  {
+   "k": "gk2-139",
+   "t": "MC",
+   "d": "X",
+   "en": "Which alphabet is used to write Russian?",
+   "ms": "Abjad manakah digunakan untuk menulis bahasa Rusia?",
+   "o": [
+    [
+     "Greek",
+     "Greek"
+    ],
+    [
+     "Georgian",
+     "Georgia"
+    ],
+    [
+     "Latin",
+     "Latin"
+    ],
+    [
+     "Cyrillic",
+     "Cyril"
+    ]
+   ],
+   "a": 3,
+   "xe": "Named after Saint Cyril.",
+   "xm": "Dinamakan sempena Saint Cyril."
+  },
+  {
+   "k": "gk2-140",
+   "t": "MC",
+   "d": "X",
+   "en": "Which script was traditionally used to write Malay before the Latin alphabet became standard?",
+   "ms": "Tulisan manakah digunakan secara tradisi untuk menulis bahasa Melayu sebelum tulisan Rumi menjadi standard?",
+   "o": [
+    [
+     "Pallava",
+     "Pallava"
+    ],
+    [
+     "Kawi",
+     "Kawi"
+    ],
+    [
+     "Devanagari",
+     "Devanagari"
+    ],
+    [
+     "Jawi",
+     "Jawi"
+    ]
+   ],
+   "a": 3,
+   "xe": "Jawi is based on Arabic script.",
+   "xm": "Jawi berasaskan tulisan Arab."
+  },
+  {
+   "k": "gk2-141",
+   "t": "MC",
+   "d": "X",
+   "en": "Which language has the most words borrowed into English from the Norman conquest?",
+   "ms": "Bahasa manakah paling banyak menyumbang perkataan kepada Inggeris selepas penaklukan Norman?",
+   "o": [
+    [
+     "German",
+     "Jerman"
+    ],
+    [
+     "Latin",
+     "Latin"
+    ],
+    [
+     "French",
+     "Perancis"
+    ],
+    [
+     "Dutch",
+     "Belanda"
+    ]
+   ],
+   "a": 2,
+   "xe": "Norman French influenced English after 1066.",
+   "xm": "Perancis Norman mempengaruhi Inggeris selepas 1066."
+  },
+  {
+   "k": "gk2-142",
+   "t": "MC",
+   "d": "X",
+   "en": "How many official languages does the United Nations have?",
+   "ms": "Berapakah bahasa rasmi Pertubuhan Bangsa-Bangsa Bersatu?",
+   "o": [
+    [
+     "5",
+     "5"
+    ],
+    [
+     "4",
+     "4"
+    ],
+    [
+     "6",
+     "6"
+    ],
+    [
+     "8",
+     "8"
+    ]
+   ],
+   "a": 2,
+   "xe": "Arabic, Chinese, English, French, Russian, Spanish.",
+   "xm": "Arab, Cina, Inggeris, Perancis, Rusia, Sepanyol."
+  },
+  {
+   "k": "gk2-143",
+   "t": "MC",
+   "d": "X",
+   "en": "How many permanent members does the UN Security Council have?",
+   "ms": "Berapakah anggota tetap Majlis Keselamatan PBB?",
+   "o": [
+    [
+     "15",
+     "15"
+    ],
+    [
+     "5",
+     "5"
+    ],
+    [
+     "10",
+     "10"
+    ],
+    [
+     "7",
+     "7"
+    ]
+   ],
+   "a": 1,
+   "xe": "China, France, Russia, the UK and the US.",
+   "xm": "China, Perancis, Rusia, UK dan AS."
+  },
+  {
+   "k": "gk2-144",
+   "t": "MC",
+   "d": "X",
+   "en": "In which city is the International Court of Justice?",
+   "ms": "Di bandar manakah terletaknya Mahkamah Keadilan Antarabangsa?",
+   "o": [
+    [
+     "Geneva",
+     "Geneva"
+    ],
+    [
+     "The Hague",
+     "The Hague"
+    ],
+    [
+     "Brussels",
+     "Brussels"
+    ],
+    [
+     "Vienna",
+     "Vienna"
+    ]
+   ],
+   "a": 1,
+   "xe": "In the Netherlands.",
+   "xm": "Di Belanda."
+  },
+  {
+   "k": "gk2-145",
+   "t": "MC",
+   "d": "X",
+   "en": "In which city is the headquarters of the World Trade Organization?",
+   "ms": "Di bandar manakah ibu pejabat Pertubuhan Perdagangan Dunia?",
+   "o": [
+    [
+     "Brussels",
+     "Brussels"
+    ],
+    [
+     "Geneva",
+     "Geneva"
+    ],
+    [
+     "New York",
+     "New York"
+    ],
+    [
+     "Washington, D.C.",
+     "Washington, D.C."
+    ]
+   ],
+   "a": 1,
+   "xe": "In Switzerland.",
+   "xm": "Di Switzerland."
+  },
+  {
+   "k": "gk2-146",
+   "t": "MC",
+   "d": "X",
+   "en": "Which city hosts the headquarters of ASEAN's secretariat?",
+   "ms": "Bandar manakah menempatkan sekretariat ASEAN?",
+   "o": [
+    [
+     "Kuala Lumpur",
+     "Kuala Lumpur"
+    ],
+    [
+     "Jakarta",
+     "Jakarta"
+    ],
+    [
+     "Singapore",
+     "Singapura"
+    ],
+    [
+     "Bangkok",
+     "Bangkok"
+    ]
+   ],
+   "a": 1,
+   "xe": "Indonesia's capital.",
+   "xm": "Ibu negara Indonesia."
+  },
+  {
+   "k": "gk2-147",
+   "t": "MC",
+   "d": "X",
+   "en": "In which city is the European Parliament's official seat?",
+   "ms": "Di bandar manakah kedudukan rasmi Parlimen Eropah?",
+   "o": [
+    [
+     "Geneva",
+     "Geneva"
+    ],
+    [
+     "Strasbourg",
+     "Strasbourg"
+    ],
+    [
+     "Luxembourg",
+     "Luxembourg"
+    ],
+    [
+     "Brussels",
+     "Brussels"
+    ]
+   ],
+   "a": 1,
+   "xe": "It also meets in Brussels.",
+   "xm": "Ia juga bersidang di Brussels."
+  },
+  {
+   "k": "gk2-148",
+   "t": "MC",
+   "d": "X",
+   "en": "Which prize is awarded in Oslo rather than Stockholm?",
+   "ms": "Hadiah manakah dianugerahkan di Oslo, bukan Stockholm?",
+   "o": [
+    [
+     "Nobel Peace Prize",
+     "Hadiah Nobel Keamanan"
+    ],
+    [
+     "Nobel Prize in Medicine",
+     "Hadiah Nobel Perubatan"
+    ],
+    [
+     "Nobel Prize in Literature",
+     "Hadiah Nobel Kesusasteraan"
+    ],
+    [
+     "Nobel Prize in Physics",
+     "Hadiah Nobel Fizik"
+    ]
+   ],
+   "a": 0,
+   "xe": "As Alfred Nobel's will specified.",
+   "xm": "Seperti yang dinyatakan dalam wasiat Alfred Nobel."
+  },
+  {
+   "k": "gk2-149",
+   "t": "MC",
+   "d": "X",
+   "en": "Which invention is Alfred Nobel best known for?",
+   "ms": "Ciptaan apakah Alfred Nobel paling dikenali?",
+   "o": [
+    [
+     "Telephone",
+     "Telefon"
+    ],
+    [
+     "Radio",
+     "Radio"
+    ],
+    [
+     "Steam engine",
+     "Enjin wap"
+    ],
+    [
+     "Dynamite",
+     "Dinamit"
+    ]
+   ],
+   "a": 3,
+   "xe": "Patented in 1867.",
+   "xm": "Dipatenkan pada 1867."
+  },
+  {
+   "k": "gk2-150",
+   "t": "MC",
+   "d": "X",
+   "en": "Who invented the printing press with movable type in Europe around 1440?",
+   "ms": "Siapakah mencipta mesin cetak dengan huruf alih di Eropah sekitar 1440?",
+   "o": [
+    [
+     "Galileo Galilei",
+     "Galileo Galilei"
+    ],
+    [
+     "William Caxton",
+     "William Caxton"
+    ],
+    [
+     "Johannes Gutenberg",
+     "Johannes Gutenberg"
+    ],
+    [
+     "Leonardo da Vinci",
+     "Leonardo da Vinci"
+    ]
+   ],
+   "a": 2,
+   "xe": "The Gutenberg Bible followed in the 1450s.",
+   "xm": "Bible Gutenberg menyusul pada 1450-an."
+  },
+  {
+   "k": "gk2-151",
+   "t": "MC",
+   "d": "X",
+   "en": "Who invented the first practical steam engine improvements that powered the Industrial Revolution?",
+   "ms": "Siapakah membuat penambahbaikan enjin wap yang menggerakkan Revolusi Perindustrian?",
+   "o": [
+    [
+     "James Watt",
+     "James Watt"
+    ],
+    [
+     "George Stephenson",
+     "George Stephenson"
+    ],
+    [
+     "Richard Trevithick",
+     "Richard Trevithick"
+    ],
+    [
+     "Thomas Newcomen",
+     "Thomas Newcomen"
+    ]
+   ],
+   "a": 0,
+   "xe": "The watt is named after him.",
+   "xm": "Unit watt dinamakan sempena namanya."
+  },
+  {
+   "k": "gk2-152",
+   "t": "MC",
+   "d": "X",
+   "en": "Who invented the radio-telegraph and sent the first transatlantic radio signal?",
+   "ms": "Siapakah mencipta radio-telegraf dan menghantar isyarat radio merentas Atlantik pertama?",
+   "o": [
+    [
+     "Samuel Morse",
+     "Samuel Morse"
+    ],
+    [
+     "Heinrich Hertz",
+     "Heinrich Hertz"
+    ],
+    [
+     "Guglielmo Marconi",
+     "Guglielmo Marconi"
+    ],
+    [
+     "Nikola Tesla",
+     "Nikola Tesla"
+    ]
+   ],
+   "a": 2,
+   "xe": "In 1901.",
+   "xm": "Pada 1901."
+  },
+  {
+   "k": "gk2-153",
+   "t": "MC",
+   "d": "X",
+   "en": "Who invented the code of dots and dashes for telegraphs?",
+   "ms": "Siapakah mencipta kod titik dan sengkang untuk telegraf?",
+   "o": [
+    [
+     "Thomas Edison",
+     "Thomas Edison"
+    ],
+    [
+     "Samuel Morse",
+     "Samuel Morse"
+    ],
+    [
+     "Alexander Graham Bell",
+     "Alexander Graham Bell"
+    ],
+    [
+     "Charles Babbage",
+     "Charles Babbage"
+    ]
+   ],
+   "a": 1,
+   "xe": "Morse code.",
+   "xm": "Kod Morse."
+  },
+  {
+   "k": "gk2-154",
+   "t": "MC",
+   "d": "X",
+   "en": "Which company made the first commercially successful mass-produced car, the Model T?",
+   "ms": "Syarikat manakah menghasilkan kereta keluaran besar-besaran pertama yang berjaya, Model T?",
+   "o": [
+    [
+     "Fiat",
+     "Fiat"
+    ],
+    [
+     "Mercedes-Benz",
+     "Mercedes-Benz"
+    ],
+    [
+     "Ford",
+     "Ford"
+    ],
+    [
+     "General Motors",
+     "General Motors"
+    ]
+   ],
+   "a": 2,
+   "xe": "Introduced in 1908.",
+   "xm": "Diperkenalkan pada 1908."
+  },
+  {
+   "k": "gk2-155",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of the world's oldest continuously operating university, in Fez?",
+   "ms": "Apakah nama universiti tertua yang beroperasi berterusan di dunia, di Fez?",
+   "o": [
+    [
+     "Al-Qarawiyyin",
+     "Al-Qarawiyyin"
+    ],
+    [
+     "Al-Azhar",
+     "Al-Azhar"
+    ],
+    [
+     "University of Bologna",
+     "Universiti Bologna"
+    ],
+    [
+     "Oxford University",
+     "Universiti Oxford"
+    ]
+   ],
+   "a": 0,
+   "xe": "Founded by Fatima al-Fihri in 859.",
+   "xm": "Diasaskan oleh Fatima al-Fihri pada 859."
+  },
+  {
+   "k": "gk2-156",
+   "t": "MC",
+   "d": "X",
+   "en": "Which famous library of the ancient world was in Egypt?",
+   "ms": "Perpustakaan purba terkenal manakah terletak di Mesir?",
+   "o": [
+    [
+     "Library of Pergamum",
+     "Perpustakaan Pergamum"
+    ],
+    [
+     "House of Wisdom",
+     "Baitul Hikmah"
+    ],
+    [
+     "Library of Celsus",
+     "Perpustakaan Celsus"
+    ],
+    [
+     "Library of Alexandria",
+     "Perpustakaan Iskandariah"
+    ]
+   ],
+   "a": 3,
+   "xe": "Founded under the Ptolemies.",
+   "xm": "Diasaskan zaman Ptolemy."
+  },
+  {
+   "k": "gk2-157",
+   "t": "MC",
+   "d": "X",
+   "en": "Which city was home to the 'House of Wisdom' in the Islamic Golden Age?",
+   "ms": "Bandar manakah menempatkan 'Baitul Hikmah' pada Zaman Keemasan Islam?",
+   "o": [
+    [
+     "Baghdad",
+     "Baghdad"
+    ],
+    [
+     "Damascus",
+     "Damascus"
+    ],
+    [
+     "Córdoba",
+     "Córdoba"
+    ],
+    [
+     "Cairo",
+     "Kaherah"
+    ]
+   ],
+   "a": 0,
+   "xe": "Under the Abbasid caliphs.",
+   "xm": "Di bawah khalifah Abbasiyah."
+  },
+  {
+   "k": "gk2-158",
+   "t": "MC",
+   "d": "X",
+   "en": "Which mathematician gave his name to the word 'algorithm'?",
+   "ms": "Ahli matematik manakah namanya menjadi asal perkataan 'algoritma'?",
+   "o": [
+    [
+     "Al-Khwarizmi",
+     "Al-Khwarizmi"
+    ],
+    [
+     "Omar Khayyam",
+     "Omar Khayyam"
+    ],
+    [
+     "Euclid",
+     "Euclid"
+    ],
+    [
+     "Ibn Sina",
+     "Ibn Sina"
+    ]
+   ],
+   "a": 0,
+   "xe": "'Algebra' also comes from his book.",
+   "xm": "'Algebra' juga berasal daripada bukunya."
+  },
+  {
+   "k": "gk2-159",
+   "t": "MC",
+   "d": "X",
+   "en": "Which physician wrote 'The Canon of Medicine'?",
+   "ms": "Doktor manakah menulis 'The Canon of Medicine' (Al-Qanun fi al-Tibb)?",
+   "o": [
+    [
+     "Ibn Rushd",
+     "Ibn Rushd"
+    ],
+    [
+     "Galen",
+     "Galen"
+    ],
+    [
+     "Ibn Sina (Avicenna)",
+     "Ibn Sina (Avicenna)"
+    ],
+    [
+     "Al-Razi",
+     "Al-Razi"
+    ]
+   ],
+   "a": 2,
+   "xe": "Used in Europe for centuries.",
+   "xm": "Digunakan di Eropah selama berabad-abad."
+  },
+  {
+   "k": "gk2-160",
+   "t": "MC",
+   "d": "X",
+   "en": "Which explorer's travels across Asia were recorded in 'The Rihla'?",
+   "ms": "Pengembara manakah perjalanannya di Asia direkodkan dalam 'Al-Rihlah'?",
+   "o": [
+    [
+     "Vasco da Gama",
+     "Vasco da Gama"
+    ],
+    [
+     "Marco Polo",
+     "Marco Polo"
+    ],
+    [
+     "Ibn Battuta",
+     "Ibn Battuta"
+    ],
+    [
+     "Zheng He",
+     "Zheng He"
+    ]
+   ],
+   "a": 2,
+   "xe": "He travelled for nearly 30 years from 1325.",
+   "xm": "Beliau mengembara hampir 30 tahun dari 1325."
+  },
+  {
+   "k": "gk2-161",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the word for a word formed from the first letters of other words, like 'NATO'?",
+   "ms": "Apakah istilah bagi perkataan yang dibentuk daripada huruf awal perkataan lain, seperti 'NATO'?",
+   "o": [
+    [
+     "Homonym",
+     "Homonim"
+    ],
+    [
+     "Palindrome",
+     "Palindrom"
+    ],
+    [
+     "Acronym",
+     "Akronim"
+    ],
+    [
+     "Anagram",
+     "Anagram"
+    ]
+   ],
+   "a": 2,
+   "xe": "NATO is pronounced as a word.",
+   "xm": "NATO disebut sebagai satu perkataan."
+  },
+  {
+   "k": "gk2-162",
+   "t": "MC",
+   "d": "X",
+   "en": "What is a word that sounds like the thing it describes, like 'buzz'?",
+   "ms": "Apakah istilah bagi perkataan yang berbunyi seperti benda yang digambarkan, seperti 'buzz'?",
+   "o": [
+    [
+     "Oxymoron",
+     "Oksimoron"
+    ],
+    [
+     "Metaphor",
+     "Metafora"
+    ],
+    [
+     "Onomatopoeia",
+     "Onomatopia"
+    ],
+    [
+     "Alliteration",
+     "Aliterasi"
+    ]
+   ],
+   "a": 2,
+   "xe": "Like 'meow' or 'bang'.",
+   "xm": "Seperti 'meow' atau 'bang'."
+  },
+  {
+   "k": "gk2-163",
+   "t": "MC",
+   "d": "X",
+   "en": "What is a phrase that combines contradictory words, like 'deafening silence'?",
+   "ms": "Apakah istilah bagi frasa yang menggabungkan perkataan bercanggah, seperti 'deafening silence'?",
+   "o": [
+    [
+     "Hyperbole",
+     "Hiperbola"
+    ],
+    [
+     "Simile",
+     "Simile"
+    ],
+    [
+     "Oxymoron",
+     "Oksimoron"
+    ],
+    [
+     "Euphemism",
+     "Eufemisme"
+    ]
+   ],
+   "a": 2,
+   "xe": "From Greek for 'pointedly foolish'.",
+   "xm": "Daripada Greek bermaksud 'bodoh tajam'."
+  },
+  {
+   "k": "gk2-164",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the longest word in this list?",
+   "ms": "Perkataan manakah paling panjang dalam senarai ini?",
+   "o": [
+    [
+     "Counterrevolutionary",
+     "Counterrevolutionary"
+    ],
+    [
+     "Uncharacteristically",
+     "Uncharacteristically"
+    ],
+    [
+     "Incomprehensibilities",
+     "Incomprehensibilities"
+    ],
+    [
+     "Internationalisation",
+     "Internationalisation"
+    ]
+   ],
+   "a": 2,
+   "xe": "'Incomprehensibilities' has 21 letters.",
+   "xm": "'Incomprehensibilities' mempunyai 21 huruf."
+  },
+  {
+   "k": "gk2-165",
+   "t": "MC",
+   "d": "X",
+   "en": "What does the abbreviation 'e.g.' stand for?",
+   "ms": "Apakah maksud singkatan 'e.g.'?",
+   "o": [
+    [
+     "Exempli gratia",
+     "Exempli gratia"
+    ],
+    [
+     "Ergo",
+     "Ergo"
+    ],
+    [
+     "Et cetera",
+     "Et cetera"
+    ],
+    [
+     "Id est",
+     "Id est"
+    ]
+   ],
+   "a": 0,
+   "xe": "Latin for 'for example'.",
+   "xm": "Latin untuk 'sebagai contoh'."
+  },
+  {
+   "k": "gk2-166",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'i.e.' stand for?",
+   "ms": "Apakah maksud 'i.e.'?",
+   "o": [
+    [
+     "In essence",
+     "In essence"
+    ],
+    [
+     "Exempli gratia",
+     "Exempli gratia"
+    ],
+    [
+     "Id est",
+     "Id est"
+    ],
+    [
+     "Ibidem",
+     "Ibidem"
+    ]
+   ],
+   "a": 2,
+   "xe": "Latin for 'that is'.",
+   "xm": "Latin untuk 'iaitu'."
+  },
+  {
+   "k": "gk2-167",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'RSVP' on an invitation ask you to do?",
+   "ms": "Apakah yang diminta oleh 'RSVP' pada kad jemputan?",
+   "o": [
+    [
+     "Reply",
+     "Membalas"
+    ],
+    [
+     "Bring a gift",
+     "Membawa hadiah"
+    ],
+    [
+     "Arrive early",
+     "Datang awal"
+    ],
+    [
+     "Dress formally",
+     "Berpakaian formal"
+    ]
+   ],
+   "a": 0,
+   "xe": "From French 'répondez s'il vous plaît'.",
+   "xm": "Daripada Perancis 'répondez s'il vous plaît'."
+  },
+  {
+   "k": "gk2-168",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the plural of 'cactus' in traditional English?",
+   "ms": "Apakah bentuk jamak 'cactus' dalam bahasa Inggeris tradisional?",
+   "o": [
+    [
+     "Cactii",
+     "Cactii"
+    ],
+    [
+     "Cactae",
+     "Cactae"
+    ],
+    [
+     "Cactuses only",
+     "Cactuses sahaja"
+    ],
+    [
+     "Cacti",
+     "Cacti"
+    ]
+   ],
+   "a": 3,
+   "xe": "'Cactuses' is also accepted.",
+   "xm": "'Cactuses' juga diterima."
+  },
+  {
+   "k": "gk2-169",
+   "t": "MC",
+   "d": "X",
+   "en": "Which is the most common letter in English text?",
+   "ms": "Huruf manakah paling kerap dalam teks bahasa Inggeris?",
+   "o": [
+    [
+     "S",
+     "S"
+    ],
+    [
+     "E",
+     "E"
+    ],
+    [
+     "A",
+     "A"
+    ],
+    [
+     "T",
+     "T"
+    ]
+   ],
+   "a": 1,
+   "xe": "E is followed by T and A.",
+   "xm": "E diikuti T dan A."
+  },
+  {
+   "k": "gk2-170",
+   "t": "TF",
+   "d": "X",
+   "en": "'The Iliad' tells the story of the Trojan War.",
+   "ms": "'The Iliad' mengisahkan Perang Troy.",
+   "a": true,
+   "xe": "Attributed to Homer.",
+   "xm": "Dikaitkan dengan Homer."
+  },
+  {
+   "k": "gk2-171",
+   "t": "TF",
+   "d": "X",
+   "en": "George Orwell's real name was Eric Arthur Blair.",
+   "ms": "Nama sebenar George Orwell ialah Eric Arthur Blair.",
+   "a": true,
+   "xe": "He wrote '1984' and 'Animal Farm'.",
+   "xm": "Beliau menulis '1984' dan 'Animal Farm'."
+  },
+  {
+   "k": "gk2-172",
+   "t": "TF",
+   "d": "X",
+   "en": "Mark Twain wrote 'Moby-Dick'.",
+   "ms": "Mark Twain menulis 'Moby-Dick'.",
+   "a": false,
+   "xe": "Herman Melville wrote it in 1851.",
+   "xm": "Herman Melville menulisnya pada 1851."
+  },
+  {
+   "k": "gk2-173",
+   "t": "TF",
+   "d": "X",
+   "en": "Van Gogh sold hundreds of paintings during his lifetime.",
+   "ms": "Van Gogh menjual ratusan lukisan sepanjang hayatnya.",
+   "a": false,
+   "xe": "He is thought to have sold very few.",
+   "xm": "Beliau dipercayai menjual sangat sedikit."
+  },
+  {
+   "k": "gk2-174",
+   "t": "TF",
+   "d": "X",
+   "en": "The Nobel Prize in Economics was one of the original five Nobel Prizes.",
+   "ms": "Hadiah Nobel Ekonomi adalah antara lima Hadiah Nobel asal.",
+   "a": false,
+   "xe": "It was added in 1968 by Sweden's central bank.",
+   "xm": "Ia ditambah pada 1968 oleh bank pusat Sweden."
+  },
+  {
+   "k": "gk2-175",
+   "t": "TF",
+   "d": "X",
+   "en": "Esperanto is a constructed language.",
+   "ms": "Esperanto ialah bahasa ciptaan.",
+   "a": true,
+   "xe": "Created by L. L. Zamenhof in 1887.",
+   "xm": "Dicipta oleh L. L. Zamenhof pada 1887."
+  },
+  {
+   "k": "gk2-176",
+   "t": "TF",
+   "d": "X",
+   "en": "The Rosetta Stone helped scholars decode Egyptian hieroglyphs.",
+   "ms": "Batu Rosetta membantu sarjana mentafsir hieroglif Mesir.",
+   "a": true,
+   "xe": "It has the same text in three scripts.",
+   "xm": "Ia mempunyai teks sama dalam tiga tulisan."
+  },
+  {
+   "k": "gk2-177",
+   "t": "TF",
+   "d": "X",
+   "en": "The Taj Mahal is a palace built for a living king.",
+   "ms": "Taj Mahal ialah istana yang dibina untuk raja yang masih hidup.",
+   "a": false,
+   "xe": "It is a mausoleum for Mumtaz Mahal.",
+   "xm": "Ia makam untuk Mumtaz Mahal."
+  },
+  {
+   "k": "gk2-178",
+   "t": "TF",
+   "d": "X",
+   "en": "The Leaning Tower of Pisa was designed to lean.",
+   "ms": "Menara Condong Pisa direka untuk condong.",
+   "a": false,
+   "xe": "It leans because of soft ground.",
+   "xm": "Ia condong kerana tanah lembut."
+  },
+  {
+   "k": "gk2-179",
+   "t": "TF",
+   "d": "X",
+   "en": "Arabic numerals originated in India.",
+   "ms": "Angka Arab berasal dari India.",
+   "a": true,
+   "xe": "They reached Europe through the Arab world.",
+   "xm": "Ia sampai ke Eropah melalui dunia Arab."
+  },
+  {
+   "k": "gk2-180",
+   "t": "TF",
+   "d": "X",
+   "en": "'Sushi' means raw fish in Japanese.",
+   "ms": "'Sushi' bermaksud ikan mentah dalam bahasa Jepun.",
+   "a": false,
+   "xe": "Sushi refers to vinegared rice; raw fish alone is sashimi.",
+   "xm": "Sushi merujuk kepada nasi bercuka; ikan mentah sahaja ialah sashimi."
+  },
+  {
+   "k": "gk2-181",
+   "t": "TF",
+   "d": "X",
+   "en": "The QWERTY keyboard layout was first used on typewriters.",
+   "ms": "Susun atur papan kekunci QWERTY mula digunakan pada mesin taip.",
+   "a": true,
+   "xe": "Designed in the 1870s.",
+   "xm": "Direka pada 1870-an."
+  },
+  {
+   "k": "gk2-182",
+   "t": "TF",
+   "d": "X",
+   "en": "The Statue of Liberty was originally copper-coloured before turning green.",
+   "ms": "Patung Liberty asalnya berwarna tembaga sebelum menjadi hijau.",
+   "a": true,
+   "xe": "The green is a patina from weathering.",
+   "xm": "Warna hijau ialah patina akibat cuaca."
+  },
+  {
+   "k": "gk2-183",
+   "t": "TF",
+   "d": "X",
+   "en": "Shakespeare was born in London.",
+   "ms": "Shakespeare dilahirkan di London.",
+   "a": false,
+   "xe": "He was born in Stratford-upon-Avon.",
+   "xm": "Beliau dilahirkan di Stratford-upon-Avon."
+  },
+  {
+   "k": "gk2-184",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many plays is William Shakespeare usually credited with (about)?",
+   "ms": "Berapakah drama yang biasanya dikreditkan kepada William Shakespeare (lebih kurang)?",
+   "a": 37,
+   "xe": "About 37–39 depending on the count.",
+   "xm": "Kira-kira 37–39 bergantung kepada kiraan."
+  },
+  {
+   "k": "gk2-185",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many lines are in a sonnet?",
+   "ms": "Berapakah baris dalam soneta?",
+   "a": 14,
+   "xe": "Shakespearean sonnets have 14 lines.",
+   "xm": "Soneta Shakespeare mempunyai 14 baris."
+  },
+  {
+   "k": "gk2-186",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many syllables are in a traditional haiku?",
+   "ms": "Berapakah suku kata dalam haiku tradisional?",
+   "a": 17,
+   "xe": "5 + 7 + 5.",
+   "xm": "5 + 7 + 5."
+  },
+  {
+   "k": "gk2-187",
+   "t": "NUM",
+   "d": "X",
+   "en": "What number is the Roman numeral 'MCMXCIX'?",
+   "ms": "Nombor apakah angka Roman 'MCMXCIX'?",
+   "a": 1999,
+   "xe": "M + CM + XC + IX = 1999.",
+   "xm": "M + CM + XC + IX = 1999."
+  },
+  {
+   "k": "gk2-188",
+   "t": "NUM",
+   "d": "X",
+   "en": "What number is the Roman numeral 'CDXLIV'?",
+   "ms": "Nombor apakah angka Roman 'CDXLIV'?",
+   "a": 444,
+   "xe": "CD + XL + IV = 444.",
+   "xm": "CD + XL + IV = 444."
+  },
+  {
+   "k": "gk2-189",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many edges does a cube have?",
+   "ms": "Berapakah tepi sebuah kubus?",
+   "a": 12,
+   "xe": "A cube has 6 faces, 8 corners and 12 edges.",
+   "xm": "Kubus mempunyai 6 muka, 8 bucu dan 12 tepi."
+  },
+  {
+   "k": "gk2-190",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many dots are on a standard six-sided die in total?",
+   "ms": "Berapakah jumlah titik pada dadu enam muka biasa?",
+   "a": 21,
+   "xe": "1 + 2 + 3 + 4 + 5 + 6 = 21.",
+   "xm": "1 + 2 + 3 + 4 + 5 + 6 = 21."
+  },
+  {
+   "k": "gk2-191",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many black keys are on a standard piano?",
+   "ms": "Berapakah kekunci hitam pada piano biasa?",
+   "a": 36,
+   "xe": "88 keys: 52 white and 36 black.",
+   "xm": "88 kekunci: 52 putih dan 36 hitam."
+  },
+  {
+   "k": "gk2-192",
+   "t": "MC",
+   "d": "X",
+   "en": "Who wrote 'Things Fall Apart'?",
+   "ms": "Siapakah penulis 'Things Fall Apart'?",
+   "o": [
+    [
+     "Wole Soyinka",
+     "Wole Soyinka"
+    ],
+    [
+     "Ben Okri",
+     "Ben Okri"
+    ],
+    [
+     "Chinua Achebe",
+     "Chinua Achebe"
+    ],
+    [
+     "Ngũgĩ wa Thiong'o",
+     "Ngũgĩ wa Thiong'o"
+    ]
+   ],
+   "a": 2,
+   "xe": "A Nigerian classic from 1958.",
+   "xm": "Karya klasik Nigeria dari 1958."
+  },
+  {
+   "k": "gk2-193",
+   "t": "MC",
+   "d": "X",
+   "en": "Who wrote 'The Tale of Genji', often called the first novel?",
+   "ms": "Siapakah penulis 'The Tale of Genji', sering digelar novel pertama?",
+   "o": [
+    [
+     "Sei Shōnagon",
+     "Sei Shōnagon"
+    ],
+    [
+     "Matsuo Bashō",
+     "Matsuo Bashō"
+    ],
+    [
+     "Yukio Mishima",
+     "Yukio Mishima"
+    ],
+    [
+     "Murasaki Shikibu",
+     "Murasaki Shikibu"
+    ]
+   ],
+   "a": 3,
+   "xe": "Written in 11th-century Japan.",
+   "xm": "Ditulis di Jepun abad ke-11."
+  },
+  {
+   "k": "gk2-194",
+   "t": "MC",
+   "d": "X",
+   "en": "Which poet wrote the 'Rubaiyat'?",
+   "ms": "Penyair manakah menulis 'Rubaiyat'?",
+   "o": [
+    [
+     "Rumi",
+     "Rumi"
+    ],
+    [
+     "Omar Khayyam",
+     "Omar Khayyam"
+    ],
+    [
+     "Saadi",
+     "Saadi"
+    ],
+    [
+     "Hafez",
+     "Hafez"
+    ]
+   ],
+   "a": 1,
+   "xe": "Famously translated by Edward FitzGerald.",
+   "xm": "Terkenal melalui terjemahan Edward FitzGerald."
+  },
+  {
+   "k": "gk2-195",
+   "t": "MC",
+   "d": "X",
+   "en": "Who painted 'The Kiss' (1907–08) covered in gold leaf?",
+   "ms": "Siapakah melukis 'The Kiss' (1907–08) bersalut daun emas?",
+   "o": [
+    [
+     "Edvard Munch",
+     "Edvard Munch"
+    ],
+    [
+     "Henri Matisse",
+     "Henri Matisse"
+    ],
+    [
+     "Egon Schiele",
+     "Egon Schiele"
+    ],
+    [
+     "Gustav Klimt",
+     "Gustav Klimt"
+    ]
+   ],
+   "a": 3,
+   "xe": "An Austrian Art Nouveau painter.",
+   "xm": "Pelukis Art Nouveau Austria."
+  },
+  {
+   "k": "gk2-196",
+   "t": "MC",
+   "d": "X",
+   "en": "Which artist cut off part of his own ear in 1888?",
+   "ms": "Pelukis manakah memotong sebahagian telinganya pada 1888?",
+   "o": [
+    [
+     "Édouard Manet",
+     "Édouard Manet"
+    ],
+    [
+     "Claude Monet",
+     "Claude Monet"
+    ],
+    [
+     "Paul Gauguin",
+     "Paul Gauguin"
+    ],
+    [
+     "Vincent van Gogh",
+     "Vincent van Gogh"
+    ]
+   ],
+   "a": 3,
+   "xe": "It happened in Arles, France.",
+   "xm": "Ia berlaku di Arles, Perancis."
+  },
+  {
+   "k": "gk2-197",
+   "t": "MC",
+   "d": "X",
+   "en": "In which city is the Prado Museum?",
+   "ms": "Di bandar manakah terletaknya Muzium Prado?",
+   "o": [
+    [
+     "Barcelona",
+     "Barcelona"
+    ],
+    [
+     "Madrid",
+     "Madrid"
+    ],
+    [
+     "Lisbon",
+     "Lisbon"
+    ],
+    [
+     "Seville",
+     "Seville"
+    ]
+   ],
+   "a": 1,
+   "xe": "Spain's main art museum.",
+   "xm": "Muzium seni utama Sepanyol."
+  },
+  {
+   "k": "gk2-198",
+   "t": "MC",
+   "d": "X",
+   "en": "In which city is the Hermitage Museum?",
+   "ms": "Di bandar manakah terletaknya Muzium Hermitage?",
+   "o": [
+    [
+     "Vienna",
+     "Vienna"
+    ],
+    [
+     "Berlin",
+     "Berlin"
+    ],
+    [
+     "Moscow",
+     "Moscow"
+    ],
+    [
+     "Saint Petersburg",
+     "Saint Petersburg"
+    ]
+   ],
+   "a": 3,
+   "xe": "Housed partly in the Winter Palace.",
+   "xm": "Sebahagiannya di Istana Musim Sejuk."
+  },
+  {
+   "k": "gk2-199",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of the Japanese poetry form with 5-7-5-7-7 syllables?",
+   "ms": "Apakah nama bentuk puisi Jepun dengan suku kata 5-7-5-7-7?",
+   "o": [
+    [
+     "Tanka",
+     "Tanka"
+    ],
+    [
+     "Renga",
+     "Renga"
+    ],
+    [
+     "Senryu",
+     "Senryu"
+    ],
+    [
+     "Haiku",
+     "Haiku"
+    ]
+   ],
+   "a": 0,
+   "xe": "Longer than a haiku.",
+   "xm": "Lebih panjang daripada haiku."
+  },
+  {
+   "k": "gk2-200",
+   "t": "MC",
+   "d": "X",
+   "en": "Which famous gurindam was written by Raja Ali Haji in 1847?",
+   "ms": "Gurindam terkenal manakah ditulis oleh Raja Ali Haji pada 1847?",
+   "o": [
+    [
+     "Hikayat Hang Tuah",
+     "Hikayat Hang Tuah"
+    ],
+    [
+     "Sejarah Melayu",
+     "Sejarah Melayu"
+    ],
+    [
+     "Syair Siti Zubaidah",
+     "Syair Siti Zubaidah"
+    ],
+    [
+     "Gurindam Dua Belas",
+     "Gurindam Dua Belas"
+    ]
+   ],
+   "a": 3,
+   "xe": "It has twelve sections of advice.",
+   "xm": "Ia mempunyai dua belas fasal nasihat."
+  }
+ ]
+}

@@ -1,0 +1,5796 @@
+{
+ "category": "movies-entertainment",
+ "status": "A",
+ "questions": [
+  {
+   "k": "me2-001",
+   "t": "MC",
+   "d": "E",
+   "en": "Which superhero shoots webs and swings between buildings?",
+   "ms": "Wira super manakah menembak jaring dan berayun antara bangunan?",
+   "o": [
+    [
+     "Hawkeye",
+     "Hawkeye"
+    ],
+    [
+     "Batman",
+     "Batman"
+    ],
+    [
+     "Spider-Man",
+     "Spider-Man"
+    ],
+    [
+     "Ant-Man",
+     "Ant-Man"
+    ]
+   ],
+   "a": 2,
+   "xe": "Spider-Man's web-shooters let him swing across New York.",
+   "xm": "Penembak jaring Spider-Man membolehkannya berayun merentasi New York."
+  },
+  {
+   "k": "me2-002",
+   "t": "MC",
+   "d": "E",
+   "en": "Which superhero is known as the Dark Knight?",
+   "ms": "Wira super manakah dikenali sebagai Dark Knight?",
+   "o": [
+    [
+     "Iron Man",
+     "Iron Man"
+    ],
+    [
+     "Superman",
+     "Superman"
+    ],
+    [
+     "Batman",
+     "Batman"
+    ],
+    [
+     "Captain America",
+     "Captain America"
+    ]
+   ],
+   "a": 2,
+   "xe": "Batman is DC's Dark Knight of Gotham.",
+   "xm": "Batman ialah Dark Knight dari Gotham dalam DC."
+  },
+  {
+   "k": "me2-003",
+   "t": "MC",
+   "d": "E",
+   "en": "Which DC hero is known as the fastest man alive?",
+   "ms": "Wira DC manakah dikenali sebagai manusia terpantas?",
+   "o": [
+    [
+     "Cyborg",
+     "Cyborg"
+    ],
+    [
+     "The Flash",
+     "The Flash"
+    ],
+    [
+     "Aquaman",
+     "Aquaman"
+    ],
+    [
+     "Superman",
+     "Superman"
+    ]
+   ],
+   "a": 1,
+   "xe": "The Flash taps into the Speed Force.",
+   "xm": "The Flash menggunakan Speed Force."
+  },
+  {
+   "k": "me2-004",
+   "t": "MC",
+   "d": "E",
+   "en": "Which green giant smashes things when he gets angry?",
+   "ms": "Gergasi hijau manakah merempuh segala-galanya apabila marah?",
+   "o": [
+    [
+     "Shrek",
+     "Shrek"
+    ],
+    [
+     "Thing",
+     "Thing"
+    ],
+    [
+     "Groot",
+     "Groot"
+    ],
+    [
+     "Hulk",
+     "Hulk"
+    ]
+   ],
+   "a": 3,
+   "xe": "'Hulk smash!'",
+   "xm": "'Hulk smash!'"
+  },
+  {
+   "k": "me2-005",
+   "t": "MC",
+   "d": "E",
+   "en": "Which superhero talks to sea creatures and lives under the sea?",
+   "ms": "Wira super manakah bercakap dengan hidupan laut dan tinggal di bawah laut?",
+   "o": [
+    [
+     "The Flash",
+     "The Flash"
+    ],
+    [
+     "Green Arrow",
+     "Green Arrow"
+    ],
+    [
+     "Aquaman",
+     "Aquaman"
+    ],
+    [
+     "Superman",
+     "Superman"
+    ]
+   ],
+   "a": 2,
+   "xe": "Aquaman is king of Atlantis.",
+   "xm": "Aquaman ialah raja Atlantis."
+  },
+  {
+   "k": "me2-006",
+   "t": "MC",
+   "d": "E",
+   "en": "Which Marvel hero wears a red and gold armoured suit?",
+   "ms": "Wira Marvel manakah memakai sut perisai merah dan emas?",
+   "o": [
+    [
+     "Thor",
+     "Thor"
+    ],
+    [
+     "Captain America",
+     "Captain America"
+    ],
+    [
+     "Spider-Man",
+     "Spider-Man"
+    ],
+    [
+     "Iron Man",
+     "Iron Man"
+    ]
+   ],
+   "a": 3,
+   "xe": "Tony Stark built the Iron Man suits.",
+   "xm": "Tony Stark membina sut Iron Man."
+  },
+  {
+   "k": "me2-007",
+   "t": "MC",
+   "d": "E",
+   "en": "Which superhero carries a round shield with a star on it?",
+   "ms": "Wira super manakah membawa perisai bulat berbintang?",
+   "o": [
+    [
+     "Black Panther",
+     "Black Panther"
+    ],
+    [
+     "Iron Man",
+     "Iron Man"
+    ],
+    [
+     "Hawkeye",
+     "Hawkeye"
+    ],
+    [
+     "Captain America",
+     "Captain America"
+    ]
+   ],
+   "a": 3,
+   "xe": "Captain America's shield has a white star in the middle.",
+   "xm": "Perisai Captain America ada bintang putih di tengah."
+  },
+  {
+   "k": "me2-008",
+   "t": "MC",
+   "d": "E",
+   "en": "Which Amazon warrior princess is a member of the Justice League?",
+   "ms": "Puteri pahlawan Amazon manakah ahli Justice League?",
+   "o": [
+    [
+     "Supergirl",
+     "Supergirl"
+    ],
+    [
+     "Wonder Woman",
+     "Wonder Woman"
+    ],
+    [
+     "Storm",
+     "Storm"
+    ],
+    [
+     "Black Widow",
+     "Black Widow"
+    ]
+   ],
+   "a": 1,
+   "xe": "Wonder Woman, Diana of Themyscira.",
+   "xm": "Wonder Woman, Diana dari Themyscira."
+  },
+  {
+   "k": "me2-009",
+   "t": "TF",
+   "d": "E",
+   "en": "Iron Man's real name is Tony Stark.",
+   "ms": "Nama sebenar Iron Man ialah Tony Stark.",
+   "a": true,
+   "xe": "Tony Stark is the genius inventor inside the armour.",
+   "xm": "Tony Stark ialah pencipta genius di dalam baju besi itu."
+  },
+  {
+   "k": "me2-010",
+   "t": "TF",
+   "d": "E",
+   "en": "The Flash is famous for his super strength rather than speed.",
+   "ms": "The Flash terkenal dengan kekuatan luar biasa, bukan kelajuan.",
+   "a": false,
+   "xe": "The Flash is the fastest man alive.",
+   "xm": "The Flash ialah manusia terpantas di dunia."
+  },
+  {
+   "k": "me2-011",
+   "t": "MC",
+   "d": "E",
+   "en": "What is the name of Batman's butler?",
+   "ms": "Siapakah nama pembantu rumah Batman?",
+   "o": [
+    [
+     "Jarvis",
+     "Jarvis"
+    ],
+    [
+     "Alfred",
+     "Alfred"
+    ],
+    [
+     "Lucius",
+     "Lucius"
+    ],
+    [
+     "Gordon",
+     "Gordon"
+    ]
+   ],
+   "a": 1,
+   "xe": "Alfred Pennyworth raised Bruce Wayne.",
+   "xm": "Alfred Pennyworth membesarkan Bruce Wayne."
+  },
+  {
+   "k": "me2-012",
+   "t": "MC",
+   "d": "E",
+   "en": "Which superhero team includes Iron Man, Thor and Captain America?",
+   "ms": "Pasukan wira super manakah termasuk Iron Man, Thor dan Captain America?",
+   "o": [
+    [
+     "X-Men",
+     "X-Men"
+    ],
+    [
+     "Teen Titans",
+     "Teen Titans"
+    ],
+    [
+     "Justice League",
+     "Justice League"
+    ],
+    [
+     "The Avengers",
+     "The Avengers"
+    ]
+   ],
+   "a": 3,
+   "xe": "Earth's Mightiest Heroes.",
+   "xm": "Wira Terkuat Bumi."
+  },
+  {
+   "k": "me2-013",
+   "t": "MC",
+   "d": "N",
+   "en": "Who is Batman's most famous enemy, known as the Clown Prince of Crime?",
+   "ms": "Siapakah musuh paling terkenal Batman, digelar Clown Prince of Crime?",
+   "o": [
+    [
+     "Penguin",
+     "Penguin"
+    ],
+    [
+     "The Joker",
+     "The Joker"
+    ],
+    [
+     "The Riddler",
+     "The Riddler"
+    ],
+    [
+     "Bane",
+     "Bane"
+    ]
+   ],
+   "a": 1,
+   "xe": "The Joker is Batman's archenemy.",
+   "xm": "Joker ialah musuh ketat Batman."
+  },
+  {
+   "k": "me2-014",
+   "t": "MC",
+   "d": "N",
+   "en": "What is the name of the team of heroes led by Nick Fury in the MCU?",
+   "ms": "Apakah nama pasukan wira yang dikumpul oleh Nick Fury dalam MCU?",
+   "o": [
+    [
+     "Justice League",
+     "Justice League"
+    ],
+    [
+     "X-Men",
+     "X-Men"
+    ],
+    [
+     "Fantastic Four",
+     "Fantastic Four"
+    ],
+    [
+     "The Avengers",
+     "The Avengers"
+    ]
+   ],
+   "a": 3,
+   "xe": "Nick Fury assembles the Avengers.",
+   "xm": "Nick Fury mengumpulkan Avengers."
+  },
+  {
+   "k": "me2-015",
+   "t": "MC",
+   "d": "N",
+   "en": "Which actor played Black Widow in the MCU?",
+   "ms": "Pelakon manakah memegang watak Black Widow dalam MCU?",
+   "o": [
+    [
+     "Scarlett Johansson",
+     "Scarlett Johansson"
+    ],
+    [
+     "Elizabeth Olsen",
+     "Elizabeth Olsen"
+    ],
+    [
+     "Brie Larson",
+     "Brie Larson"
+    ],
+    [
+     "Karen Gillan",
+     "Karen Gillan"
+    ]
+   ],
+   "a": 0,
+   "xe": "Scarlett Johansson led 'Black Widow' (2021).",
+   "xm": "Scarlett Johansson membintangi 'Black Widow' (2021)."
+  },
+  {
+   "k": "me2-016",
+   "t": "MC",
+   "d": "N",
+   "en": "Which actor played Captain America in the MCU?",
+   "ms": "Pelakon manakah memegang watak Captain America dalam MCU?",
+   "o": [
+    [
+     "Sebastian Stan",
+     "Sebastian Stan"
+    ],
+    [
+     "Chris Hemsworth",
+     "Chris Hemsworth"
+    ],
+    [
+     "Chris Evans",
+     "Chris Evans"
+    ],
+    [
+     "Chris Pratt",
+     "Chris Pratt"
+    ]
+   ],
+   "a": 2,
+   "xe": "Chris Evans played Steve Rogers.",
+   "xm": "Chris Evans memegang watak Steve Rogers."
+  },
+  {
+   "k": "me2-017",
+   "t": "MC",
+   "d": "N",
+   "en": "What is the name of Superman's newspaper, where Clark Kent works?",
+   "ms": "Apakah nama akhbar tempat Clark Kent bekerja?",
+   "o": [
+    [
+     "Daily Planet",
+     "Daily Planet"
+    ],
+    [
+     "Daily Bugle",
+     "Daily Bugle"
+    ],
+    [
+     "New York Times",
+     "New York Times"
+    ],
+    [
+     "Gotham Gazette",
+     "Gotham Gazette"
+    ]
+   ],
+   "a": 0,
+   "xe": "Clark Kent and Lois Lane work at the Daily Planet.",
+   "xm": "Clark Kent dan Lois Lane bekerja di Daily Planet."
+  },
+  {
+   "k": "me2-018",
+   "t": "MC",
+   "d": "N",
+   "en": "Which newspaper does Peter Parker sell photos to?",
+   "ms": "Kepada akhbar manakah Peter Parker menjual gambarnya?",
+   "o": [
+    [
+     "Daily Bugle",
+     "Daily Bugle"
+    ],
+    [
+     "Daily Planet",
+     "Daily Planet"
+    ],
+    [
+     "Gotham Gazette",
+     "Gotham Gazette"
+    ],
+    [
+     "Daily Star",
+     "Daily Star"
+    ]
+   ],
+   "a": 0,
+   "xe": "J. Jonah Jameson runs the Daily Bugle.",
+   "xm": "J. Jonah Jameson mengendalikan Daily Bugle."
+  },
+  {
+   "k": "me2-019",
+   "t": "MC",
+   "d": "N",
+   "en": "What is the name of Batman's high-tech car?",
+   "ms": "Apakah nama kereta canggih Batman?",
+   "o": [
+    [
+     "Batwing",
+     "Batwing"
+    ],
+    [
+     "Batcycle",
+     "Batcycle"
+    ],
+    [
+     "Batpod",
+     "Batpod"
+    ],
+    [
+     "Batmobile",
+     "Batmobile"
+    ]
+   ],
+   "a": 3,
+   "xe": "The Batmobile.",
+   "xm": "Batmobile."
+  },
+  {
+   "k": "me2-020",
+   "t": "MC",
+   "d": "N",
+   "en": "What is Wonder Woman's magical rope called?",
+   "ms": "Apakah nama tali ajaib Wonder Woman?",
+   "o": [
+    [
+     "Lasso of Truth",
+     "Lasso of Truth (Tali Kebenaran)"
+    ],
+    [
+     "Whip of Justice",
+     "Whip of Justice"
+    ],
+    [
+     "Chain of Hera",
+     "Chain of Hera"
+    ],
+    [
+     "Rope of Power",
+     "Rope of Power"
+    ]
+   ],
+   "a": 0,
+   "xe": "The Lasso of Truth forces people to tell the truth.",
+   "xm": "Lasso of Truth memaksa orang bercakap benar."
+  },
+  {
+   "k": "me2-021",
+   "t": "MC",
+   "d": "N",
+   "en": "What is Superman's main weakness?",
+   "ms": "Apakah kelemahan utama Superman?",
+   "o": [
+    [
+     "Water",
+     "Air"
+    ],
+    [
+     "Silver",
+     "Perak"
+    ],
+    [
+     "Kryptonite",
+     "Kryptonite"
+    ],
+    [
+     "Magic fire",
+     "Api ajaib"
+    ]
+   ],
+   "a": 2,
+   "xe": "Kryptonite, fragments of his home planet.",
+   "xm": "Kryptonite, serpihan planet asalnya."
+  },
+  {
+   "k": "me2-022",
+   "t": "MC",
+   "d": "N",
+   "en": "Which Marvel hero can shrink to the size of an insect?",
+   "ms": "Wira Marvel manakah boleh mengecil sebesar serangga?",
+   "o": [
+    [
+     "Ant-Man",
+     "Ant-Man"
+    ],
+    [
+     "Wasp-Man",
+     "Wasp-Man"
+    ],
+    [
+     "Hawkeye",
+     "Hawkeye"
+    ],
+    [
+     "Vision",
+     "Vision"
+    ]
+   ],
+   "a": 0,
+   "xe": "Ant-Man uses Pym Particles to shrink.",
+   "xm": "Ant-Man menggunakan Zarah Pym untuk mengecil."
+  },
+  {
+   "k": "me2-023",
+   "t": "TF",
+   "d": "N",
+   "en": "Groot can only say 'I am Groot'.",
+   "ms": "Groot hanya boleh berkata 'I am Groot'.",
+   "a": true,
+   "xe": "His species' language sounds like 'I am Groot' to most people.",
+   "xm": "Bahasanya kedengaran seperti 'I am Groot' kepada kebanyakan orang."
+  },
+  {
+   "k": "me2-024",
+   "t": "TF",
+   "d": "N",
+   "en": "Aquaman is a Marvel character.",
+   "ms": "Aquaman ialah watak Marvel.",
+   "a": false,
+   "xe": "Aquaman is a DC hero; Namor is Marvel's undersea king.",
+   "xm": "Aquaman ialah wira DC; Namor ialah raja laut Marvel."
+  },
+  {
+   "k": "me2-025",
+   "t": "TF",
+   "d": "N",
+   "en": "Gal Gadot played Wonder Woman in the DC films.",
+   "ms": "Gal Gadot memegang watak Wonder Woman dalam filem DC.",
+   "a": true,
+   "xe": "She first appeared as Diana in 2016's 'Batman v Superman'.",
+   "xm": "Dia muncul pertama kali sebagai Diana dalam 'Batman v Superman' (2016)."
+  },
+  {
+   "k": "me2-026",
+   "t": "MC",
+   "d": "N",
+   "en": "Which Avenger is a master archer?",
+   "ms": "Ahli Avengers manakah pemanah handal?",
+   "o": [
+    [
+     "Falcon",
+     "Falcon"
+    ],
+    [
+     "Hawkeye",
+     "Hawkeye"
+    ],
+    [
+     "Black Widow",
+     "Black Widow"
+    ],
+    [
+     "Winter Soldier",
+     "Winter Soldier"
+    ]
+   ],
+   "a": 1,
+   "xe": "Clint Barton is Hawkeye.",
+   "xm": "Clint Barton ialah Hawkeye."
+  },
+  {
+   "k": "me2-027",
+   "t": "MC",
+   "d": "N",
+   "en": "What is the real name of the Hulk?",
+   "ms": "Apakah nama sebenar Hulk?",
+   "o": [
+    [
+     "Steve Rogers",
+     "Steve Rogers"
+    ],
+    [
+     "Bruce Banner",
+     "Bruce Banner"
+    ],
+    [
+     "Bruce Wayne",
+     "Bruce Wayne"
+    ],
+    [
+     "Stephen Strange",
+     "Stephen Strange"
+    ]
+   ],
+   "a": 1,
+   "xe": "Dr Bruce Banner turns into the Hulk.",
+   "xm": "Dr Bruce Banner bertukar menjadi Hulk."
+  },
+  {
+   "k": "me2-028",
+   "t": "MC",
+   "d": "N",
+   "en": "Which DC hero uses a power ring fuelled by willpower?",
+   "ms": "Wira DC manakah menggunakan cincin kuasa yang digerakkan oleh tekad?",
+   "o": [
+    [
+     "Green Lantern",
+     "Green Lantern"
+    ],
+    [
+     "Cyborg",
+     "Cyborg"
+    ],
+    [
+     "Martian Manhunter",
+     "Martian Manhunter"
+    ],
+    [
+     "Green Arrow",
+     "Green Arrow"
+    ]
+   ],
+   "a": 0,
+   "xe": "Green Lantern rings run on willpower.",
+   "xm": "Cincin Green Lantern dikuasakan oleh tekad."
+  },
+  {
+   "k": "me2-029",
+   "t": "MC",
+   "d": "N",
+   "en": "Which X-Men character has adamantium claws?",
+   "ms": "Watak X-Men manakah mempunyai kuku adamantium?",
+   "o": [
+    [
+     "Wolverine",
+     "Wolverine"
+    ],
+    [
+     "Beast",
+     "Beast"
+    ],
+    [
+     "Storm",
+     "Storm"
+    ],
+    [
+     "Cyclops",
+     "Cyclops"
+    ]
+   ],
+   "a": 0,
+   "xe": "Wolverine's skeleton and claws are laced with adamantium.",
+   "xm": "Rangka dan kuku Wolverine disalut adamantium."
+  },
+  {
+   "k": "me2-030",
+   "t": "MC",
+   "d": "N",
+   "en": "Who played Thor in the MCU?",
+   "ms": "Siapakah yang memegang watak Thor dalam MCU?",
+   "o": [
+    [
+     "Tom Hiddleston",
+     "Tom Hiddleston"
+    ],
+    [
+     "Chris Evans",
+     "Chris Evans"
+    ],
+    [
+     "Chris Hemsworth",
+     "Chris Hemsworth"
+    ],
+    [
+     "Liam Hemsworth",
+     "Liam Hemsworth"
+    ]
+   ],
+   "a": 2,
+   "xe": "Tom Hiddleston played his brother Loki.",
+   "xm": "Tom Hiddleston memegang watak adiknya, Loki."
+  },
+  {
+   "k": "me2-031",
+   "t": "MC",
+   "d": "N",
+   "en": "Which Marvel hero is a former surgeon who became Sorcerer Supreme?",
+   "ms": "Wira Marvel manakah bekas pakar bedah yang menjadi Sorcerer Supreme?",
+   "o": [
+    [
+     "Doctor Banner",
+     "Doctor Banner"
+    ],
+    [
+     "Doctor Octopus",
+     "Doctor Octopus"
+    ],
+    [
+     "Doctor Doom",
+     "Doctor Doom"
+    ],
+    [
+     "Doctor Strange",
+     "Doctor Strange"
+    ]
+   ],
+   "a": 3,
+   "xe": "Stephen Strange turned to magic after a car crash ruined his hands.",
+   "xm": "Stephen Strange beralih kepada sihir selepas tangannya cedera dalam kemalangan."
+  },
+  {
+   "k": "me2-032",
+   "t": "MC",
+   "d": "N",
+   "en": "What is Black Widow's real name?",
+   "ms": "Apakah nama sebenar Black Widow?",
+   "o": [
+    [
+     "Carol Danvers",
+     "Carol Danvers"
+    ],
+    [
+     "Natasha Romanoff",
+     "Natasha Romanoff"
+    ],
+    [
+     "Pepper Potts",
+     "Pepper Potts"
+    ],
+    [
+     "Wanda Maximoff",
+     "Wanda Maximoff"
+    ]
+   ],
+   "a": 1,
+   "xe": "Scarlett Johansson played Natasha Romanoff.",
+   "xm": "Scarlett Johansson memegang watak Natasha Romanoff."
+  },
+  {
+   "k": "me2-033",
+   "t": "MC",
+   "d": "N",
+   "en": "Which fast-talking mercenary is known as the 'Merc with a Mouth'?",
+   "ms": "Askar upahan manakah digelar 'Merc with a Mouth'?",
+   "o": [
+    [
+     "Punisher",
+     "Punisher"
+    ],
+    [
+     "Deadpool",
+     "Deadpool"
+    ],
+    [
+     "Bullseye",
+     "Bullseye"
+    ],
+    [
+     "Deathstroke",
+     "Deathstroke"
+    ]
+   ],
+   "a": 1,
+   "xe": "Ryan Reynolds plays Deadpool.",
+   "xm": "Ryan Reynolds memegang watak Deadpool."
+  },
+  {
+   "k": "me2-034",
+   "t": "TF",
+   "d": "N",
+   "en": "Batman has no superpowers.",
+   "ms": "Batman tidak mempunyai kuasa luar biasa.",
+   "a": true,
+   "xe": "He relies on training, intellect, gadgets and wealth.",
+   "xm": "Dia bergantung pada latihan, kepintaran, gajet dan kekayaan."
+  },
+  {
+   "k": "me2-035",
+   "t": "TF",
+   "d": "N",
+   "en": "Captain Marvel and Shazam are the same Marvel Studios character.",
+   "ms": "Captain Marvel dan Shazam ialah watak yang sama dari Marvel Studios.",
+   "a": false,
+   "xe": "Shazam is DC; Carol Danvers is Marvel's Captain Marvel.",
+   "xm": "Shazam ialah DC; Carol Danvers ialah Captain Marvel dari Marvel."
+  },
+  {
+   "k": "me2-036",
+   "t": "MC",
+   "d": "N",
+   "en": "Which team of mutants is led by Professor X?",
+   "ms": "Pasukan mutan manakah dipimpin oleh Professor X?",
+   "o": [
+    [
+     "Inhumans",
+     "Inhumans"
+    ],
+    [
+     "Avengers",
+     "Avengers"
+    ],
+    [
+     "Eternals",
+     "Eternals"
+    ],
+    [
+     "X-Men",
+     "X-Men"
+    ]
+   ],
+   "a": 3,
+   "xe": "Charles Xavier founded the X-Men.",
+   "xm": "Charles Xavier mengasaskan X-Men."
+  },
+  {
+   "k": "me2-037",
+   "t": "MC",
+   "d": "N",
+   "en": "Which raccoon is a member of the Guardians of the Galaxy?",
+   "ms": "Rakun manakah ahli Guardians of the Galaxy?",
+   "o": [
+    [
+     "Yondu",
+     "Yondu"
+    ],
+    [
+     "Groot",
+     "Groot"
+    ],
+    [
+     "Rocket",
+     "Rocket"
+    ],
+    [
+     "Drax",
+     "Drax"
+    ]
+   ],
+   "a": 2,
+   "xe": "Rocket was voiced by Bradley Cooper.",
+   "xm": "Rocket disuarakan oleh Bradley Cooper."
+  },
+  {
+   "k": "me2-038",
+   "t": "MC",
+   "d": "H",
+   "en": "Which 2012 film first brought the Avengers together on screen?",
+   "ms": "Filem 2012 manakah pertama kali menyatukan Avengers di layar?",
+   "o": [
+    [
+     "Infinity War",
+     "Infinity War"
+    ],
+    [
+     "Civil War",
+     "Civil War"
+    ],
+    [
+     "Age of Ultron",
+     "Age of Ultron"
+    ],
+    [
+     "The Avengers",
+     "The Avengers"
+    ]
+   ],
+   "a": 3,
+   "xe": "Joss Whedon's 'The Avengers' (2012).",
+   "xm": "'The Avengers' (2012) arahan Joss Whedon."
+  },
+  {
+   "k": "me2-039",
+   "t": "MC",
+   "d": "H",
+   "en": "Which actor played Thanos in the MCU?",
+   "ms": "Pelakon manakah memegang watak Thanos dalam MCU?",
+   "o": [
+    [
+     "Mark Ruffalo",
+     "Mark Ruffalo"
+    ],
+    [
+     "Idris Elba",
+     "Idris Elba"
+    ],
+    [
+     "Dave Bautista",
+     "Dave Bautista"
+    ],
+    [
+     "Josh Brolin",
+     "Josh Brolin"
+    ]
+   ],
+   "a": 3,
+   "xe": "Josh Brolin played Thanos through motion capture.",
+   "xm": "Josh Brolin memegang watak Thanos melalui tangkapan gerakan."
+  },
+  {
+   "k": "me2-040",
+   "t": "MC",
+   "d": "H",
+   "en": "In the MCU, which Infinity Stone is hidden on Vormir?",
+   "ms": "Dalam MCU, Batu Infiniti manakah tersembunyi di Vormir?",
+   "o": [
+    [
+     "Soul Stone",
+     "Batu Jiwa"
+    ],
+    [
+     "Space Stone",
+     "Batu Ruang"
+    ],
+    [
+     "Time Stone",
+     "Batu Masa"
+    ],
+    [
+     "Mind Stone",
+     "Batu Minda"
+    ]
+   ],
+   "a": 0,
+   "xe": "The Soul Stone demands a sacrifice of someone you love.",
+   "xm": "Batu Jiwa menuntut pengorbanan orang yang disayangi."
+  },
+  {
+   "k": "me2-041",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Infinity Stone sits in Doctor Strange's Eye of Agamotto?",
+   "ms": "Batu Infiniti manakah berada dalam Eye of Agamotto milik Doctor Strange?",
+   "o": [
+    [
+     "Power Stone",
+     "Batu Kuasa"
+    ],
+    [
+     "Soul Stone",
+     "Batu Jiwa"
+    ],
+    [
+     "Time Stone",
+     "Batu Masa"
+    ],
+    [
+     "Reality Stone",
+     "Batu Realiti"
+    ]
+   ],
+   "a": 2,
+   "xe": "The Time Stone lets Strange manipulate time.",
+   "xm": "Batu Masa membolehkan Strange memanipulasi masa."
+  },
+  {
+   "k": "me2-042",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Infinity Stone was inside Loki's sceptre and later powered Vision?",
+   "ms": "Batu Infiniti manakah dalam tongkat Loki dan kemudian menghidupkan Vision?",
+   "o": [
+    [
+     "Soul Stone",
+     "Batu Jiwa"
+    ],
+    [
+     "Mind Stone",
+     "Batu Minda"
+    ],
+    [
+     "Space Stone",
+     "Batu Ruang"
+    ],
+    [
+     "Power Stone",
+     "Batu Kuasa"
+    ]
+   ],
+   "a": 1,
+   "xe": "The Mind Stone sat in Vision's forehead.",
+   "xm": "Batu Minda terletak di dahi Vision."
+  },
+  {
+   "k": "me2-043",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Infinity Stone is housed in the Tesseract?",
+   "ms": "Batu Infiniti manakah tersimpan dalam Tesseract?",
+   "o": [
+    [
+     "Mind Stone",
+     "Batu Minda"
+    ],
+    [
+     "Time Stone",
+     "Batu Masa"
+    ],
+    [
+     "Space Stone",
+     "Batu Ruang"
+    ],
+    [
+     "Reality Stone",
+     "Batu Realiti"
+    ]
+   ],
+   "a": 2,
+   "xe": "The Tesseract contains the Space Stone.",
+   "xm": "Tesseract mengandungi Batu Ruang."
+  },
+  {
+   "k": "me2-044",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of the metal in Captain America's shield in the MCU?",
+   "ms": "Apakah nama logam perisai Captain America dalam MCU?",
+   "o": [
+    [
+     "Uru",
+     "Uru"
+    ],
+    [
+     "Vibranium",
+     "Vibranium"
+    ],
+    [
+     "Nth metal",
+     "Nth metal"
+    ],
+    [
+     "Adamantium",
+     "Adamantium"
+    ]
+   ],
+   "a": 1,
+   "xe": "Howard Stark made the shield from Wakandan vibranium.",
+   "xm": "Howard Stark membuat perisai itu daripada vibranium Wakanda."
+  },
+  {
+   "k": "me2-045",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of Tony Stark's first AI assistant in the MCU?",
+   "ms": "Apakah nama pembantu AI pertama Tony Stark dalam MCU?",
+   "o": [
+    [
+     "E.D.I.T.H.",
+     "E.D.I.T.H."
+    ],
+    [
+     "Ultron",
+     "Ultron"
+    ],
+    [
+     "J.A.R.V.I.S.",
+     "J.A.R.V.I.S."
+    ],
+    [
+     "F.R.I.D.A.Y.",
+     "F.R.I.D.A.Y."
+    ]
+   ],
+   "a": 2,
+   "xe": "J.A.R.V.I.S. later became part of Vision.",
+   "xm": "J.A.R.V.I.S. kemudian menjadi sebahagian Vision."
+  },
+  {
+   "k": "me2-046",
+   "t": "MC",
+   "d": "H",
+   "en": "Which actor played Black Panther in the 2018 film?",
+   "ms": "Pelakon manakah memegang watak Black Panther dalam filem 2018?",
+   "o": [
+    [
+     "Daniel Kaluuya",
+     "Daniel Kaluuya"
+    ],
+    [
+     "Chadwick Boseman",
+     "Chadwick Boseman"
+    ],
+    [
+     "Michael B. Jordan",
+     "Michael B. Jordan"
+    ],
+    [
+     "Winston Duke",
+     "Winston Duke"
+    ]
+   ],
+   "a": 1,
+   "xe": "Chadwick Boseman starred as T'Challa.",
+   "xm": "Chadwick Boseman membintangi watak T'Challa."
+  },
+  {
+   "k": "me2-047",
+   "t": "MC",
+   "d": "H",
+   "en": "Who played the villain Killmonger in 'Black Panther' (2018)?",
+   "ms": "Siapakah memegang watak penjahat Killmonger dalam 'Black Panther' (2018)?",
+   "o": [
+    [
+     "Michael B. Jordan",
+     "Michael B. Jordan"
+    ],
+    [
+     "Chadwick Boseman",
+     "Chadwick Boseman"
+    ],
+    [
+     "Sterling K. Brown",
+     "Sterling K. Brown"
+    ],
+    [
+     "Andy Serkis",
+     "Andy Serkis"
+    ]
+   ],
+   "a": 0,
+   "xe": "Michael B. Jordan played Erik Killmonger.",
+   "xm": "Michael B. Jordan memegang watak Erik Killmonger."
+  },
+  {
+   "k": "me2-048",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Avenger did Mark Ruffalo play?",
+   "ms": "Ahli Avengers manakah dilakonkan oleh Mark Ruffalo?",
+   "o": [
+    [
+     "Vision",
+     "Vision"
+    ],
+    [
+     "Hulk",
+     "Hulk"
+    ],
+    [
+     "Falcon",
+     "Falcon"
+    ],
+    [
+     "Hawkeye",
+     "Hawkeye"
+    ]
+   ],
+   "a": 1,
+   "xe": "Ruffalo took over the role of Bruce Banner in 2012.",
+   "xm": "Ruffalo mengambil alih watak Bruce Banner pada 2012."
+  },
+  {
+   "k": "me2-049",
+   "t": "MC",
+   "d": "H",
+   "en": "Which actor plays Doctor Strange in the MCU?",
+   "ms": "Pelakon manakah memegang watak Doctor Strange dalam MCU?",
+   "o": [
+    [
+     "Benedict Cumberbatch",
+     "Benedict Cumberbatch"
+    ],
+    [
+     "Tom Hiddleston",
+     "Tom Hiddleston"
+    ],
+    [
+     "Chiwetel Ejiofor",
+     "Chiwetel Ejiofor"
+    ],
+    [
+     "Benedict Wong",
+     "Benedict Wong"
+    ]
+   ],
+   "a": 0,
+   "xe": "Benedict Wong plays his friend Wong.",
+   "xm": "Benedict Wong memegang watak rakannya, Wong."
+  },
+  {
+   "k": "me2-050",
+   "t": "MC",
+   "d": "H",
+   "en": "Which actor played Spider-Man in 'Spider-Man' (2002) directed by Sam Raimi?",
+   "ms": "Pelakon manakah memegang watak Spider-Man dalam 'Spider-Man' (2002) arahan Sam Raimi?",
+   "o": [
+    [
+     "James Franco",
+     "James Franco"
+    ],
+    [
+     "Tom Holland",
+     "Tom Holland"
+    ],
+    [
+     "Tobey Maguire",
+     "Tobey Maguire"
+    ],
+    [
+     "Andrew Garfield",
+     "Andrew Garfield"
+    ]
+   ],
+   "a": 2,
+   "xe": "James Franco played Harry Osborn.",
+   "xm": "James Franco memegang watak Harry Osborn."
+  },
+  {
+   "k": "me2-051",
+   "t": "MC",
+   "d": "H",
+   "en": "Which film brought three live-action Spider-Men together in 2021?",
+   "ms": "Filem manakah menyatukan tiga Spider-Man aksi langsung pada 2021?",
+   "o": [
+    [
+     "Spider-Man: Far From Home",
+     "Spider-Man: Far From Home"
+    ],
+    [
+     "Across the Spider-Verse",
+     "Across the Spider-Verse"
+    ],
+    [
+     "Into the Spider-Verse",
+     "Into the Spider-Verse"
+    ],
+    [
+     "Spider-Man: No Way Home",
+     "Spider-Man: No Way Home"
+    ]
+   ],
+   "a": 3,
+   "xe": "Holland, Maguire and Garfield all appeared.",
+   "xm": "Holland, Maguire dan Garfield semuanya muncul."
+  },
+  {
+   "k": "me2-052",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Spider-Man film won the Oscar for Best Animated Feature?",
+   "ms": "Filem Spider-Man manakah memenangi Oscar Filem Animasi Terbaik?",
+   "o": [
+    [
+     "Homecoming",
+     "Homecoming"
+    ],
+    [
+     "Into the Spider-Verse",
+     "Into the Spider-Verse"
+    ],
+    [
+     "Spider-Man 2",
+     "Spider-Man 2"
+    ],
+    [
+     "Across the Spider-Verse",
+     "Across the Spider-Verse"
+    ]
+   ],
+   "a": 1,
+   "xe": "'Spider-Man: Into the Spider-Verse' won in 2019.",
+   "xm": "'Spider-Man: Into the Spider-Verse' menang pada 2019."
+  },
+  {
+   "k": "me2-053",
+   "t": "MC",
+   "d": "H",
+   "en": "Who is the main Spider-Man in 'Into the Spider-Verse'?",
+   "ms": "Siapakah Spider-Man utama dalam 'Into the Spider-Verse'?",
+   "o": [
+    [
+     "Miguel O'Hara",
+     "Miguel O'Hara"
+    ],
+    [
+     "Miles Morales",
+     "Miles Morales"
+    ],
+    [
+     "Ben Reilly",
+     "Ben Reilly"
+    ],
+    [
+     "Peter Parker",
+     "Peter Parker"
+    ]
+   ],
+   "a": 1,
+   "xe": "Miles Morales takes on the mantle.",
+   "xm": "Miles Morales mengambil alih gelaran itu."
+  },
+  {
+   "k": "me2-054",
+   "t": "MC",
+   "d": "H",
+   "en": "What is Spider-Man's famous lesson: 'With great power comes great...'?",
+   "ms": "Apakah pengajaran terkenal Spider-Man: 'With great power comes great...'?",
+   "o": [
+    [
+     "Glory",
+     "Glory (kemuliaan)"
+    ],
+    [
+     "Danger",
+     "Danger (bahaya)"
+    ],
+    [
+     "Responsibility",
+     "Responsibility (tanggungjawab)"
+    ],
+    [
+     "Fortune",
+     "Fortune (tuah)"
+    ]
+   ],
+   "a": 2,
+   "xe": "The line is tied to Uncle Ben.",
+   "xm": "Ungkapan ini dikaitkan dengan Uncle Ben."
+  },
+  {
+   "k": "me2-055",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Guardians of the Galaxy member is Thanos's adopted daughter and Gamora's sister?",
+   "ms": "Ahli Guardians of the Galaxy manakah anak angkat Thanos dan adik Gamora?",
+   "o": [
+    [
+     "Proxima Midnight",
+     "Proxima Midnight"
+    ],
+    [
+     "Ayesha",
+     "Ayesha"
+    ],
+    [
+     "Nebula",
+     "Nebula"
+    ],
+    [
+     "Mantis",
+     "Mantis"
+    ]
+   ],
+   "a": 2,
+   "xe": "Nebula, played by Karen Gillan.",
+   "xm": "Nebula, dilakonkan oleh Karen Gillan."
+  },
+  {
+   "k": "me2-056",
+   "t": "MC",
+   "d": "H",
+   "en": "What is Star-Lord's real name?",
+   "ms": "Apakah nama sebenar Star-Lord?",
+   "o": [
+    [
+     "Peter Parker",
+     "Peter Parker"
+    ],
+    [
+     "Sam Wilson",
+     "Sam Wilson"
+    ],
+    [
+     "Scott Lang",
+     "Scott Lang"
+    ],
+    [
+     "Peter Quill",
+     "Peter Quill"
+    ]
+   ],
+   "a": 3,
+   "xe": "Chris Pratt plays Peter Quill.",
+   "xm": "Chris Pratt memegang watak Peter Quill."
+  },
+  {
+   "k": "me2-057",
+   "t": "MC",
+   "d": "H",
+   "en": "What does Star-Lord listen to on his Walkman in 'Guardians of the Galaxy'?",
+   "ms": "Apakah yang Star-Lord dengar pada Walkman dalam 'Guardians of the Galaxy'?",
+   "o": [
+    [
+     "Space Tunes",
+     "Space Tunes"
+    ],
+    [
+     "Awesome Mix Vol. 1",
+     "Awesome Mix Vol. 1"
+    ],
+    [
+     "Mum's Mixtape",
+     "Mum's Mixtape"
+    ],
+    [
+     "Greatest Hits 1977",
+     "Greatest Hits 1977"
+    ]
+   ],
+   "a": 1,
+   "xe": "A cassette of 1970s songs from his mother.",
+   "xm": "Kaset lagu 1970-an daripada ibunya."
+  },
+  {
+   "k": "me2-058",
+   "t": "MC",
+   "d": "H",
+   "en": "Which hero is Sam Wilson before he takes up Captain America's shield?",
+   "ms": "Siapakah Sam Wilson sebelum mengambil perisai Captain America?",
+   "o": [
+    [
+     "Winter Soldier",
+     "Winter Soldier"
+    ],
+    [
+     "Hawkeye",
+     "Hawkeye"
+    ],
+    [
+     "Falcon",
+     "Falcon"
+    ],
+    [
+     "War Machine",
+     "War Machine"
+    ]
+   ],
+   "a": 2,
+   "xe": "Sam Wilson was the Falcon.",
+   "xm": "Sam Wilson ialah Falcon."
+  },
+  {
+   "k": "me2-059",
+   "t": "MC",
+   "d": "H",
+   "en": "Who is the Winter Soldier?",
+   "ms": "Siapakah Winter Soldier?",
+   "o": [
+    [
+     "John Walker",
+     "John Walker"
+    ],
+    [
+     "Brock Rumlow",
+     "Brock Rumlow"
+    ],
+    [
+     "Sam Wilson",
+     "Sam Wilson"
+    ],
+    [
+     "Bucky Barnes",
+     "Bucky Barnes"
+    ]
+   ],
+   "a": 3,
+   "xe": "Steve Rogers's old friend Bucky, brainwashed by Hydra.",
+   "xm": "Rakan lama Steve Rogers, Bucky, yang dicuci otak oleh Hydra."
+  },
+  {
+   "k": "me2-060",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of the evil organisation hidden inside S.H.I.E.L.D.?",
+   "ms": "Apakah nama organisasi jahat yang tersembunyi dalam S.H.I.E.L.D.?",
+   "o": [
+    [
+     "The Hand",
+     "The Hand"
+    ],
+    [
+     "Ten Rings",
+     "Ten Rings"
+    ],
+    [
+     "A.I.M.",
+     "A.I.M."
+    ],
+    [
+     "Hydra",
+     "Hydra"
+    ]
+   ],
+   "a": 3,
+   "xe": "Revealed in 'The Winter Soldier' (2014).",
+   "xm": "Didedahkan dalam 'The Winter Soldier' (2014)."
+  },
+  {
+   "k": "me2-061",
+   "t": "MC",
+   "d": "H",
+   "en": "Which 2019 MCU film features Carol Danvers in the 1990s?",
+   "ms": "Filem MCU 2019 manakah menampilkan Carol Danvers pada 1990-an?",
+   "o": [
+    [
+     "The Marvels",
+     "The Marvels"
+    ],
+    [
+     "Captain Marvel",
+     "Captain Marvel"
+    ],
+    [
+     "Ant-Man and the Wasp",
+     "Ant-Man and the Wasp"
+    ],
+    [
+     "Black Widow",
+     "Black Widow"
+    ]
+   ],
+   "a": 1,
+   "xe": "Brie Larson starred in 'Captain Marvel'.",
+   "xm": "Brie Larson membintangi 'Captain Marvel'."
+  },
+  {
+   "k": "me2-062",
+   "t": "MC",
+   "d": "H",
+   "en": "In 'Captain Marvel', what is the name of the cat that is actually a Flerken?",
+   "ms": "Dalam 'Captain Marvel', apakah nama kucing yang sebenarnya Flerken?",
+   "o": [
+    [
+     "Maverick",
+     "Maverick"
+    ],
+    [
+     "Goose",
+     "Goose"
+    ],
+    [
+     "Jonesy",
+     "Jonesy"
+    ],
+    [
+     "Chewie",
+     "Chewie"
+    ]
+   ],
+   "a": 1,
+   "xe": "Goose swallows the Tesseract.",
+   "xm": "Goose menelan Tesseract."
+  },
+  {
+   "k": "me2-063",
+   "t": "MC",
+   "d": "H",
+   "en": "Which planet is Thor's home realm?",
+   "ms": "Alam manakah tempat asal Thor?",
+   "o": [
+    [
+     "Asgard",
+     "Asgard"
+    ],
+    [
+     "Xandar",
+     "Xandar"
+    ],
+    [
+     "Midgard",
+     "Midgard"
+    ],
+    [
+     "Jotunheim",
+     "Jotunheim"
+    ]
+   ],
+   "a": 0,
+   "xe": "Midgard is Earth in Norse myth.",
+   "xm": "Midgard ialah Bumi dalam mitos Norse."
+  },
+  {
+   "k": "me2-064",
+   "t": "MC",
+   "d": "H",
+   "en": "Which goddess of death is Thor's sister in 'Thor: Ragnarok'?",
+   "ms": "Dewi kematian manakah kakak Thor dalam 'Thor: Ragnarok'?",
+   "o": [
+    [
+     "Hela",
+     "Hela"
+    ],
+    [
+     "Sif",
+     "Sif"
+    ],
+    [
+     "Valkyrie",
+     "Valkyrie"
+    ],
+    [
+     "Frigga",
+     "Frigga"
+    ]
+   ],
+   "a": 0,
+   "xe": "Cate Blanchett played Hela.",
+   "xm": "Cate Blanchett memegang watak Hela."
+  },
+  {
+   "k": "me2-065",
+   "t": "MC",
+   "d": "H",
+   "en": "Who directed 'Thor: Ragnarok' (2017)?",
+   "ms": "Siapakah pengarah 'Thor: Ragnarok' (2017)?",
+   "o": [
+    [
+     "Ryan Coogler",
+     "Ryan Coogler"
+    ],
+    [
+     "Taika Waititi",
+     "Taika Waititi"
+    ],
+    [
+     "Jon Favreau",
+     "Jon Favreau"
+    ],
+    [
+     "James Gunn",
+     "James Gunn"
+    ]
+   ],
+   "a": 1,
+   "xe": "Waititi also voiced Korg.",
+   "xm": "Waititi juga menyuarakan Korg."
+  },
+  {
+   "k": "me2-066",
+   "t": "MC",
+   "d": "H",
+   "en": "Who directed 'Guardians of the Galaxy' (2014) and later DC's 'Superman' (2025)?",
+   "ms": "Siapakah pengarah 'Guardians of the Galaxy' (2014) dan kemudian 'Superman' (2025) DC?",
+   "o": [
+    [
+     "Zack Snyder",
+     "Zack Snyder"
+    ],
+    [
+     "Matt Reeves",
+     "Matt Reeves"
+    ],
+    [
+     "James Gunn",
+     "James Gunn"
+    ],
+    [
+     "Taika Waititi",
+     "Taika Waititi"
+    ]
+   ],
+   "a": 2,
+   "xe": "James Gunn became co-head of DC Studios.",
+   "xm": "James Gunn menjadi pengetua bersama DC Studios."
+  },
+  {
+   "k": "me2-067",
+   "t": "MC",
+   "d": "H",
+   "en": "Who directed the first 'Iron Man' film and played Happy Hogan?",
+   "ms": "Siapakah mengarah filem 'Iron Man' pertama dan memegang watak Happy Hogan?",
+   "o": [
+    [
+     "Kevin Feige",
+     "Kevin Feige"
+    ],
+    [
+     "Joss Whedon",
+     "Joss Whedon"
+    ],
+    [
+     "Shane Black",
+     "Shane Black"
+    ],
+    [
+     "Jon Favreau",
+     "Jon Favreau"
+    ]
+   ],
+   "a": 3,
+   "xe": "Jon Favreau did both.",
+   "xm": "Jon Favreau melakukan kedua-duanya."
+  },
+  {
+   "k": "me2-068",
+   "t": "MC",
+   "d": "H",
+   "en": "Who directed 'Avengers: Infinity War' and 'Endgame'?",
+   "ms": "Siapakah pengarah 'Avengers: Infinity War' dan 'Endgame'?",
+   "o": [
+    [
+     "James Gunn",
+     "James Gunn"
+    ],
+    [
+     "Joss Whedon",
+     "Joss Whedon"
+    ],
+    [
+     "The Russo brothers",
+     "Adik-beradik Russo"
+    ],
+    [
+     "The Wachowskis",
+     "Adik-beradik Wachowski"
+    ]
+   ],
+   "a": 2,
+   "xe": "Anthony and Joe Russo.",
+   "xm": "Anthony dan Joe Russo."
+  },
+  {
+   "k": "me2-069",
+   "t": "TF",
+   "d": "H",
+   "en": "In 'Avengers: Endgame', Tony Stark says 'I am Iron Man' as he snaps his fingers.",
+   "ms": "Dalam 'Avengers: Endgame', Tony Stark berkata 'I am Iron Man' ketika memetik jarinya.",
+   "a": true,
+   "xe": "It echoes the last line of 'Iron Man' (2008).",
+   "xm": "Ia menggemakan baris terakhir 'Iron Man' (2008)."
+  },
+  {
+   "k": "me2-070",
+   "t": "TF",
+   "d": "H",
+   "en": "Black Widow sacrifices herself on Vormir in 'Avengers: Endgame'.",
+   "ms": "Black Widow mengorbankan dirinya di Vormir dalam 'Avengers: Endgame'.",
+   "a": true,
+   "xe": "She gives her life for the Soul Stone.",
+   "xm": "Dia mengorbankan nyawa demi Batu Jiwa."
+  },
+  {
+   "k": "me2-071",
+   "t": "TF",
+   "d": "H",
+   "en": "Hawkeye appears in 'Avengers: Infinity War'.",
+   "ms": "Hawkeye muncul dalam 'Avengers: Infinity War'.",
+   "a": false,
+   "xe": "He sat out 'Infinity War' under house arrest and returned in 'Endgame'.",
+   "xm": "Dia tidak muncul kerana tahanan rumah dan kembali dalam 'Endgame'."
+  },
+  {
+   "k": "me2-072",
+   "t": "TF",
+   "d": "H",
+   "en": "Loki is Thor's biological brother.",
+   "ms": "Loki ialah adik kandung Thor.",
+   "a": false,
+   "xe": "Loki is a Frost Giant adopted by Odin.",
+   "xm": "Loki ialah Gergasi Fros yang diambil sebagai anak angkat oleh Odin."
+  },
+  {
+   "k": "me2-073",
+   "t": "TF",
+   "d": "H",
+   "en": "Wakanda is a real African country.",
+   "ms": "Wakanda ialah negara sebenar di Afrika.",
+   "a": false,
+   "xe": "Wakanda is fictional.",
+   "xm": "Wakanda ialah negara rekaan."
+  },
+  {
+   "k": "me2-074",
+   "t": "TF",
+   "d": "H",
+   "en": "'Deadpool & Wolverine' (2024) brought Hugh Jackman back as Wolverine.",
+   "ms": "'Deadpool & Wolverine' (2024) membawa kembali Hugh Jackman sebagai Wolverine.",
+   "a": true,
+   "xe": "Jackman returned after 'Logan' (2017).",
+   "xm": "Jackman kembali selepas 'Logan' (2017)."
+  },
+  {
+   "k": "me2-075",
+   "t": "MC",
+   "d": "H",
+   "en": "Which actor has played Wolverine in the X-Men films since 2000?",
+   "ms": "Pelakon manakah memegang watak Wolverine dalam filem X-Men sejak 2000?",
+   "o": [
+    [
+     "Russell Crowe",
+     "Russell Crowe"
+    ],
+    [
+     "Hugh Jackman",
+     "Hugh Jackman"
+    ],
+    [
+     "James Marsden",
+     "James Marsden"
+    ],
+    [
+     "Ryan Reynolds",
+     "Ryan Reynolds"
+    ]
+   ],
+   "a": 1,
+   "xe": "Hugh Jackman played Logan for over two decades.",
+   "xm": "Hugh Jackman memegang watak Logan lebih dua dekad."
+  },
+  {
+   "k": "me2-076",
+   "t": "MC",
+   "d": "H",
+   "en": "Who is Professor X's old friend and rival who controls magnetism?",
+   "ms": "Siapakah rakan lama dan pesaing Professor X yang mengawal kemagnetan?",
+   "o": [
+    [
+     "Juggernaut",
+     "Juggernaut"
+    ],
+    [
+     "Apocalypse",
+     "Apocalypse"
+    ],
+    [
+     "Magneto",
+     "Magneto"
+    ],
+    [
+     "Mystique",
+     "Mystique"
+    ]
+   ],
+   "a": 2,
+   "xe": "Magneto, Erik Lehnsherr.",
+   "xm": "Magneto, Erik Lehnsherr."
+  },
+  {
+   "k": "me2-077",
+   "t": "MC",
+   "d": "H",
+   "en": "Which X-Men member can control the weather?",
+   "ms": "Ahli X-Men manakah boleh mengawal cuaca?",
+   "o": [
+    [
+     "Rogue",
+     "Rogue"
+    ],
+    [
+     "Storm",
+     "Storm"
+    ],
+    [
+     "Iceman",
+     "Iceman"
+    ],
+    [
+     "Jean Grey",
+     "Jean Grey"
+    ]
+   ],
+   "a": 1,
+   "xe": "Ororo Munroe is Storm.",
+   "xm": "Ororo Munroe ialah Storm."
+  },
+  {
+   "k": "me2-078",
+   "t": "MC",
+   "d": "H",
+   "en": "Who plays Bruce Wayne in 'The Batman' (2022)?",
+   "ms": "Siapakah memegang watak Bruce Wayne dalam 'The Batman' (2022)?",
+   "o": [
+    [
+     "Ben Affleck",
+     "Ben Affleck"
+    ],
+    [
+     "Christian Bale",
+     "Christian Bale"
+    ],
+    [
+     "Michael Keaton",
+     "Michael Keaton"
+    ],
+    [
+     "Robert Pattinson",
+     "Robert Pattinson"
+    ]
+   ],
+   "a": 3,
+   "xe": "Matt Reeves directed Robert Pattinson.",
+   "xm": "Matt Reeves mengarah Robert Pattinson."
+  },
+  {
+   "k": "me2-079",
+   "t": "MC",
+   "d": "H",
+   "en": "Which actor played Batman in Christopher Nolan's Dark Knight trilogy?",
+   "ms": "Pelakon manakah memegang watak Batman dalam trilogi Dark Knight Christopher Nolan?",
+   "o": [
+    [
+     "George Clooney",
+     "George Clooney"
+    ],
+    [
+     "Ben Affleck",
+     "Ben Affleck"
+    ],
+    [
+     "Val Kilmer",
+     "Val Kilmer"
+    ],
+    [
+     "Christian Bale",
+     "Christian Bale"
+    ]
+   ],
+   "a": 3,
+   "xe": "Christian Bale, 2005 to 2012.",
+   "xm": "Christian Bale, 2005 hingga 2012."
+  },
+  {
+   "k": "me2-080",
+   "t": "MC",
+   "d": "H",
+   "en": "Which villain does Tom Hardy play in 'The Dark Knight Rises'?",
+   "ms": "Penjahat manakah dilakonkan oleh Tom Hardy dalam 'The Dark Knight Rises'?",
+   "o": [
+    [
+     "Ra's al Ghul",
+     "Ra's al Ghul"
+    ],
+    [
+     "Bane",
+     "Bane"
+    ],
+    [
+     "Two-Face",
+     "Two-Face"
+    ],
+    [
+     "Scarecrow",
+     "Scarecrow"
+    ]
+   ],
+   "a": 1,
+   "xe": "Bane breaks Batman's back.",
+   "xm": "Bane mematahkan belakang Batman."
+  },
+  {
+   "k": "me2-081",
+   "t": "MC",
+   "d": "H",
+   "en": "Which actor played Superman in 'Man of Steel' (2013)?",
+   "ms": "Pelakon manakah memegang watak Superman dalam 'Man of Steel' (2013)?",
+   "o": [
+    [
+     "Brandon Routh",
+     "Brandon Routh"
+    ],
+    [
+     "Tom Welling",
+     "Tom Welling"
+    ],
+    [
+     "Christopher Reeve",
+     "Christopher Reeve"
+    ],
+    [
+     "Henry Cavill",
+     "Henry Cavill"
+    ]
+   ],
+   "a": 3,
+   "xe": "Henry Cavill played Superman until 2022.",
+   "xm": "Henry Cavill memegang watak Superman hingga 2022."
+  },
+  {
+   "k": "me2-082",
+   "t": "MC",
+   "d": "H",
+   "en": "Which actor played Superman in the 1978 film?",
+   "ms": "Pelakon manakah memegang watak Superman dalam filem 1978?",
+   "o": [
+    [
+     "Dean Cain",
+     "Dean Cain"
+    ],
+    [
+     "Christopher Reeve",
+     "Christopher Reeve"
+    ],
+    [
+     "Henry Cavill",
+     "Henry Cavill"
+    ],
+    [
+     "George Reeves",
+     "George Reeves"
+    ]
+   ],
+   "a": 1,
+   "xe": "Christopher Reeve starred in four Superman films.",
+   "xm": "Christopher Reeve membintangi empat filem Superman."
+  },
+  {
+   "k": "me2-083",
+   "t": "MC",
+   "d": "H",
+   "en": "Which actor plays Superman in James Gunn's 'Superman' (2025)?",
+   "ms": "Pelakon manakah memegang watak Superman dalam 'Superman' (2025) arahan James Gunn?",
+   "o": [
+    [
+     "David Corenswet",
+     "David Corenswet"
+    ],
+    [
+     "Henry Cavill",
+     "Henry Cavill"
+    ],
+    [
+     "Jacob Elordi",
+     "Jacob Elordi"
+    ],
+    [
+     "Nicholas Hoult",
+     "Nicholas Hoult"
+    ]
+   ],
+   "a": 0,
+   "xe": "Nicholas Hoult plays Lex Luthor.",
+   "xm": "Nicholas Hoult memegang watak Lex Luthor."
+  },
+  {
+   "k": "me2-084",
+   "t": "MC",
+   "d": "H",
+   "en": "Who is Superman's bald archenemy?",
+   "ms": "Siapakah musuh ketat Superman yang botak?",
+   "o": [
+    [
+     "Brainiac",
+     "Brainiac"
+    ],
+    [
+     "Darkseid",
+     "Darkseid"
+    ],
+    [
+     "General Zod",
+     "General Zod"
+    ],
+    [
+     "Lex Luthor",
+     "Lex Luthor"
+    ]
+   ],
+   "a": 3,
+   "xe": "Lex Luthor is a billionaire genius.",
+   "xm": "Lex Luthor ialah jutawan genius."
+  },
+  {
+   "k": "me2-085",
+   "t": "MC",
+   "d": "H",
+   "en": "What is Superman's Kryptonian birth name?",
+   "ms": "Apakah nama Krypton Superman semasa lahir?",
+   "o": [
+    [
+     "Jor-El",
+     "Jor-El"
+    ],
+    [
+     "Zod",
+     "Zod"
+    ],
+    [
+     "Kara Zor-El",
+     "Kara Zor-El"
+    ],
+    [
+     "Kal-El",
+     "Kal-El"
+    ]
+   ],
+   "a": 3,
+   "xe": "Jor-El is his father; Kara is his cousin Supergirl.",
+   "xm": "Jor-El ialah bapanya; Kara ialah sepupunya Supergirl."
+  },
+  {
+   "k": "me2-086",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of Wonder Woman's home island?",
+   "ms": "Apakah nama pulau asal Wonder Woman?",
+   "o": [
+    [
+     "Apokolips",
+     "Apokolips"
+    ],
+    [
+     "Themyscira",
+     "Themyscira"
+    ],
+    [
+     "Oa",
+     "Oa"
+    ],
+    [
+     "Atlantis",
+     "Atlantis"
+    ]
+   ],
+   "a": 1,
+   "xe": "An island of Amazons.",
+   "xm": "Sebuah pulau kaum Amazon."
+  },
+  {
+   "k": "me2-087",
+   "t": "MC",
+   "d": "H",
+   "en": "Which actor played Aquaman in the DC films?",
+   "ms": "Pelakon manakah memegang watak Aquaman dalam filem DC?",
+   "o": [
+    [
+     "Dwayne Johnson",
+     "Dwayne Johnson"
+    ],
+    [
+     "Jason Momoa",
+     "Jason Momoa"
+    ],
+    [
+     "Henry Cavill",
+     "Henry Cavill"
+    ],
+    [
+     "Ray Fisher",
+     "Ray Fisher"
+    ]
+   ],
+   "a": 1,
+   "xe": "Jason Momoa played Arthur Curry.",
+   "xm": "Jason Momoa memegang watak Arthur Curry."
+  },
+  {
+   "k": "me2-088",
+   "t": "MC",
+   "d": "H",
+   "en": "Which DC villain did Margot Robbie play?",
+   "ms": "Penjahat DC manakah dilakonkan oleh Margot Robbie?",
+   "o": [
+    [
+     "Harley Quinn",
+     "Harley Quinn"
+    ],
+    [
+     "Catwoman",
+     "Catwoman"
+    ],
+    [
+     "Poison Ivy",
+     "Poison Ivy"
+    ],
+    [
+     "Killer Frost",
+     "Killer Frost"
+    ]
+   ],
+   "a": 0,
+   "xe": "First in 'Suicide Squad' (2016).",
+   "xm": "Pertama dalam 'Suicide Squad' (2016)."
+  },
+  {
+   "k": "me2-089",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the Flash's real name in the DC films?",
+   "ms": "Apakah nama sebenar Flash dalam filem DC?",
+   "o": [
+    [
+     "Wally West",
+     "Wally West"
+    ],
+    [
+     "Oliver Queen",
+     "Oliver Queen"
+    ],
+    [
+     "Barry Allen",
+     "Barry Allen"
+    ],
+    [
+     "Hal Jordan",
+     "Hal Jordan"
+    ]
+   ],
+   "a": 2,
+   "xe": "Ezra Miller played Barry Allen.",
+   "xm": "Ezra Miller memegang watak Barry Allen."
+  },
+  {
+   "k": "me2-090",
+   "t": "MC",
+   "d": "H",
+   "en": "Which teenage boy turns into an adult superhero by saying a magic word?",
+   "ms": "Budak remaja manakah bertukar menjadi wira dewasa dengan menyebut perkataan ajaib?",
+   "o": [
+    [
+     "Shazam",
+     "Shazam"
+    ],
+    [
+     "Robin",
+     "Robin"
+    ],
+    [
+     "Cyborg",
+     "Cyborg"
+    ],
+    [
+     "Blue Beetle",
+     "Blue Beetle"
+    ]
+   ],
+   "a": 0,
+   "xe": "Billy Batson says 'Shazam!'.",
+   "xm": "Billy Batson menyebut 'Shazam!'."
+  },
+  {
+   "k": "me2-091",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Batman villain is known for asking puzzles?",
+   "ms": "Penjahat Batman manakah terkenal dengan teka-teki?",
+   "o": [
+    [
+     "The Penguin",
+     "The Penguin"
+    ],
+    [
+     "The Riddler",
+     "The Riddler"
+    ],
+    [
+     "Hush",
+     "Hush"
+    ],
+    [
+     "Mad Hatter",
+     "Mad Hatter"
+    ]
+   ],
+   "a": 1,
+   "xe": "Paul Dano played him in 'The Batman'.",
+   "xm": "Paul Dano memegang wataknya dalam 'The Batman'."
+  },
+  {
+   "k": "me2-092",
+   "t": "MC",
+   "d": "H",
+   "en": "Who is Batman's first and most famous sidekick?",
+   "ms": "Siapakah pembantu pertama dan paling terkenal Batman?",
+   "o": [
+    [
+     "Robin",
+     "Robin"
+    ],
+    [
+     "Alfred",
+     "Alfred"
+    ],
+    [
+     "Nightwing",
+     "Nightwing"
+    ],
+    [
+     "Batgirl",
+     "Batgirl"
+    ]
+   ],
+   "a": 0,
+   "xe": "Dick Grayson was the first Robin.",
+   "xm": "Dick Grayson ialah Robin pertama."
+  },
+  {
+   "k": "me2-093",
+   "t": "TF",
+   "d": "H",
+   "en": "Catwoman's real name is Selina Kyle.",
+   "ms": "Nama sebenar Catwoman ialah Selina Kyle.",
+   "a": true,
+   "xe": "Selina Kyle is Gotham's cat burglar.",
+   "xm": "Selina Kyle ialah pencuri kucing Gotham."
+  },
+  {
+   "k": "me2-094",
+   "t": "TF",
+   "d": "H",
+   "en": "'Joker' (2019) was directed by Christopher Nolan.",
+   "ms": "'Joker' (2019) diarahkan oleh Christopher Nolan.",
+   "a": false,
+   "xe": "Todd Phillips directed it.",
+   "xm": "Todd Phillips mengarahkannya."
+  },
+  {
+   "k": "me2-095",
+   "t": "TF",
+   "d": "H",
+   "en": "Heath Ledger won a posthumous Oscar for playing the Joker.",
+   "ms": "Heath Ledger memenangi Oscar selepas kematiannya kerana memegang watak Joker.",
+   "a": true,
+   "xe": "He won Best Supporting Actor for 'The Dark Knight'.",
+   "xm": "Dia memenangi Pelakon Pembantu Lelaki Terbaik untuk 'The Dark Knight'."
+  },
+  {
+   "k": "me2-096",
+   "t": "TF",
+   "d": "H",
+   "en": "The Justice League film was released before 'The Avengers' (2012).",
+   "ms": "Filem Justice League ditayangkan sebelum 'The Avengers' (2012).",
+   "a": false,
+   "xe": "'Justice League' came out in 2017.",
+   "xm": "'Justice League' ditayangkan pada 2017."
+  },
+  {
+   "k": "me2-097",
+   "t": "TF",
+   "d": "H",
+   "en": "Ryan Reynolds played Green Lantern before Deadpool.",
+   "ms": "Ryan Reynolds memegang watak Green Lantern sebelum Deadpool.",
+   "a": true,
+   "xe": "'Green Lantern' (2011) came before 'Deadpool' (2016).",
+   "xm": "'Green Lantern' (2011) sebelum 'Deadpool' (2016)."
+  },
+  {
+   "k": "me2-098",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Marvel villain is played by Tom Hiddleston?",
+   "ms": "Penjahat Marvel manakah dilakonkan oleh Tom Hiddleston?",
+   "o": [
+    [
+     "Red Skull",
+     "Red Skull"
+    ],
+    [
+     "Ultron",
+     "Ultron"
+    ],
+    [
+     "Loki",
+     "Loki"
+    ],
+    [
+     "Malekith",
+     "Malekith"
+    ]
+   ],
+   "a": 2,
+   "xe": "Loki later got his own Disney+ series.",
+   "xm": "Loki kemudian mendapat siri Disney+ sendiri."
+  },
+  {
+   "k": "me2-099",
+   "t": "NUM",
+   "d": "H",
+   "en": "In which year was 'Guardians of the Galaxy' first released?",
+   "ms": "Pada tahun berapakah 'Guardians of the Galaxy' pertama kali ditayangkan?",
+   "a": 2014,
+   "xe": "August 2014.",
+   "xm": "Ogos 2014."
+  },
+  {
+   "k": "me2-100",
+   "t": "NUM",
+   "d": "H",
+   "en": "In which year was 'Black Panther' released?",
+   "ms": "Pada tahun berapakah 'Black Panther' ditayangkan?",
+   "a": 2018,
+   "xe": "February 2018.",
+   "xm": "Februari 2018."
+  },
+  {
+   "k": "me2-101",
+   "t": "NUM",
+   "d": "H",
+   "en": "In which year was 'The Dark Knight' released?",
+   "ms": "Pada tahun berapakah 'The Dark Knight' ditayangkan?",
+   "a": 2008,
+   "xe": "July 2008, the same year as 'Iron Man'.",
+   "xm": "Julai 2008, tahun yang sama dengan 'Iron Man'."
+  },
+  {
+   "k": "me2-102",
+   "t": "MC",
+   "d": "H",
+   "en": "Who directed 'Django Unchained'?",
+   "ms": "Siapakah pengarah 'Django Unchained'?",
+   "o": [
+    [
+     "Martin Scorsese",
+     "Martin Scorsese"
+    ],
+    [
+     "Quentin Tarantino",
+     "Quentin Tarantino"
+    ],
+    [
+     "Guy Ritchie",
+     "Guy Ritchie"
+    ],
+    [
+     "Spike Lee",
+     "Spike Lee"
+    ]
+   ],
+   "a": 1,
+   "xe": "Tarantino won Best Original Screenplay for it.",
+   "xm": "Tarantino memenangi Lakon Layar Asal Terbaik untuknya."
+  },
+  {
+   "k": "me2-103",
+   "t": "MC",
+   "d": "H",
+   "en": "Who directed 'Goodfellas' and 'The Departed'?",
+   "ms": "Siapakah pengarah 'Goodfellas' dan 'The Departed'?",
+   "o": [
+    [
+     "Brian De Palma",
+     "Brian De Palma"
+    ],
+    [
+     "Martin Scorsese",
+     "Martin Scorsese"
+    ],
+    [
+     "Francis Ford Coppola",
+     "Francis Ford Coppola"
+    ],
+    [
+     "Quentin Tarantino",
+     "Quentin Tarantino"
+    ]
+   ],
+   "a": 1,
+   "xe": "'The Departed' won Best Picture in 2007.",
+   "xm": "'The Departed' memenangi Filem Terbaik pada 2007."
+  },
+  {
+   "k": "me2-104",
+   "t": "MC",
+   "d": "H",
+   "en": "Who directed 'The Godfather' (1972)?",
+   "ms": "Siapakah pengarah 'The Godfather' (1972)?",
+   "o": [
+    [
+     "Sergio Leone",
+     "Sergio Leone"
+    ],
+    [
+     "Martin Scorsese",
+     "Martin Scorsese"
+    ],
+    [
+     "Francis Ford Coppola",
+     "Francis Ford Coppola"
+    ],
+    [
+     "Stanley Kubrick",
+     "Stanley Kubrick"
+    ]
+   ],
+   "a": 2,
+   "xe": "Coppola also directed 'Apocalypse Now'.",
+   "xm": "Coppola juga mengarah 'Apocalypse Now'."
+  },
+  {
+   "k": "me2-105",
+   "t": "MC",
+   "d": "H",
+   "en": "Who directed 'Gladiator' (2000) and 'Alien' (1979)?",
+   "ms": "Siapakah pengarah 'Gladiator' (2000) dan 'Alien' (1979)?",
+   "o": [
+    [
+     "Ridley Scott",
+     "Ridley Scott"
+    ],
+    [
+     "David Fincher",
+     "David Fincher"
+    ],
+    [
+     "James Cameron",
+     "James Cameron"
+    ],
+    [
+     "Tony Scott",
+     "Tony Scott"
+    ]
+   ],
+   "a": 0,
+   "xe": "Ridley Scott.",
+   "xm": "Ridley Scott."
+  },
+  {
+   "k": "me2-106",
+   "t": "MC",
+   "d": "H",
+   "en": "Which actor played Captain Barbossa in 'Pirates of the Caribbean'?",
+   "ms": "Pelakon manakah memegang watak Kapten Barbossa dalam 'Pirates of the Caribbean'?",
+   "o": [
+    [
+     "Bill Nighy",
+     "Bill Nighy"
+    ],
+    [
+     "Orlando Bloom",
+     "Orlando Bloom"
+    ],
+    [
+     "Geoffrey Rush",
+     "Geoffrey Rush"
+    ],
+    [
+     "Javier Bardem",
+     "Javier Bardem"
+    ]
+   ],
+   "a": 2,
+   "xe": "Bill Nighy played Davy Jones.",
+   "xm": "Bill Nighy memegang watak Davy Jones."
+  },
+  {
+   "k": "me2-107",
+   "t": "MC",
+   "d": "H",
+   "en": "Which actor played Neo in 'The Matrix'?",
+   "ms": "Pelakon manakah memegang watak Neo dalam 'The Matrix'?",
+   "o": [
+    [
+     "Laurence Fishburne",
+     "Laurence Fishburne"
+    ],
+    [
+     "Hugo Weaving",
+     "Hugo Weaving"
+    ],
+    [
+     "Keanu Reeves",
+     "Keanu Reeves"
+    ],
+    [
+     "Will Smith",
+     "Will Smith"
+    ]
+   ],
+   "a": 2,
+   "xe": "Fishburne played Morpheus.",
+   "xm": "Fishburne memegang watak Morpheus."
+  },
+  {
+   "k": "me2-108",
+   "t": "MC",
+   "d": "H",
+   "en": "Which actor played Morpheus in 'The Matrix'?",
+   "ms": "Pelakon manakah memegang watak Morpheus dalam 'The Matrix'?",
+   "o": [
+    [
+     "Laurence Fishburne",
+     "Laurence Fishburne"
+    ],
+    [
+     "Keanu Reeves",
+     "Keanu Reeves"
+    ],
+    [
+     "Hugo Weaving",
+     "Hugo Weaving"
+    ],
+    [
+     "Samuel L. Jackson",
+     "Samuel L. Jackson"
+    ]
+   ],
+   "a": 0,
+   "xe": "Hugo Weaving played Agent Smith.",
+   "xm": "Hugo Weaving memegang watak Agent Smith."
+  },
+  {
+   "k": "me2-109",
+   "t": "MC",
+   "d": "H",
+   "en": "Which actor played Forrest Gump?",
+   "ms": "Pelakon manakah memegang watak Forrest Gump?",
+   "o": [
+    [
+     "Kevin Costner",
+     "Kevin Costner"
+    ],
+    [
+     "Tom Hanks",
+     "Tom Hanks"
+    ],
+    [
+     "Tom Cruise",
+     "Tom Cruise"
+    ],
+    [
+     "Robin Williams",
+     "Robin Williams"
+    ]
+   ],
+   "a": 1,
+   "xe": "Hanks won Best Actor for it.",
+   "xm": "Hanks memenangi Pelakon Terbaik untuknya."
+  },
+  {
+   "k": "me2-110",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Pixar film is about a lonely robot cleaning up an abandoned Earth?",
+   "ms": "Filem Pixar manakah tentang robot kesepian yang membersihkan Bumi yang ditinggalkan?",
+   "o": [
+    [
+     "Robots",
+     "Robots"
+    ],
+    [
+     "Big Hero 6",
+     "Big Hero 6"
+    ],
+    [
+     "Bolt",
+     "Bolt"
+    ],
+    [
+     "WALL-E",
+     "WALL-E"
+    ]
+   ],
+   "a": 3,
+   "xe": "He falls in love with EVE.",
+   "xm": "Dia jatuh cinta dengan EVE."
+  },
+  {
+   "k": "me2-111",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Pixar film features an old man who flies his house with balloons?",
+   "ms": "Filem Pixar manakah menampilkan lelaki tua yang menerbangkan rumahnya dengan belon?",
+   "o": [
+    [
+     "Soul",
+     "Soul"
+    ],
+    [
+     "Up",
+     "Up"
+    ],
+    [
+     "Luca",
+     "Luca"
+    ],
+    [
+     "Onward",
+     "Onward"
+    ]
+   ],
+   "a": 1,
+   "xe": "Carl Fredricksen and Russell.",
+   "xm": "Carl Fredricksen dan Russell."
+  },
+  {
+   "k": "me2-112",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Pixar film follows a jazz musician whose soul gets separated from his body?",
+   "ms": "Filem Pixar manakah mengisahkan pemuzik jazz yang jiwanya terpisah dari tubuh?",
+   "o": [
+    [
+     "Soul",
+     "Soul"
+    ],
+    [
+     "Coco",
+     "Coco"
+    ],
+    [
+     "Up",
+     "Up"
+    ],
+    [
+     "Inside Out",
+     "Inside Out"
+    ]
+   ],
+   "a": 0,
+   "xe": "Joe Gardner in 'Soul' (2020).",
+   "xm": "Joe Gardner dalam 'Soul' (2020)."
+  },
+  {
+   "k": "me2-113",
+   "t": "MC",
+   "d": "H",
+   "en": "Which TV series features a dark parallel world called the Upside Down?",
+   "ms": "Siri TV manakah menampilkan dunia selari gelap bernama Upside Down?",
+   "o": [
+    [
+     "Wednesday",
+     "Wednesday"
+    ],
+    [
+     "Stranger Things",
+     "Stranger Things"
+    ],
+    [
+     "The OA",
+     "The OA"
+    ],
+    [
+     "Dark",
+     "Dark"
+    ]
+   ],
+   "a": 1,
+   "xe": "Set in Hawkins, Indiana.",
+   "xm": "Berlatar di Hawkins, Indiana."
+  },
+  {
+   "k": "me2-114",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Netflix series features a deadly version of children's games in South Korea?",
+   "ms": "Siri Netflix manakah menampilkan versi maut permainan kanak-kanak di Korea Selatan?",
+   "o": [
+    [
+     "Squid Game",
+     "Squid Game"
+    ],
+    [
+     "Kingdom",
+     "Kingdom"
+    ],
+    [
+     "Alice in Borderland",
+     "Alice in Borderland"
+    ],
+    [
+     "All of Us Are Dead",
+     "All of Us Are Dead"
+    ]
+   ],
+   "a": 0,
+   "xe": "'Squid Game' became a global hit in 2021.",
+   "xm": "'Squid Game' menjadi fenomena global pada 2021."
+  },
+  {
+   "k": "me2-115",
+   "t": "MC",
+   "d": "H",
+   "en": "In 'Harry Potter', what position does Harry play in Quidditch?",
+   "ms": "Dalam 'Harry Potter', apakah posisi Harry dalam Quidditch?",
+   "o": [
+    [
+     "Beater",
+     "Beater"
+    ],
+    [
+     "Chaser",
+     "Chaser"
+    ],
+    [
+     "Seeker",
+     "Seeker"
+    ],
+    [
+     "Keeper",
+     "Keeper"
+    ]
+   ],
+   "a": 2,
+   "xe": "The Seeker catches the Golden Snitch.",
+   "xm": "Seeker menangkap Golden Snitch."
+  },
+  {
+   "k": "me2-116",
+   "t": "MC",
+   "d": "H",
+   "en": "In 'Harry Potter', which house is Luna Lovegood in?",
+   "ms": "Dalam 'Harry Potter', Luna Lovegood dalam rumah manakah?",
+   "o": [
+    [
+     "Ravenclaw",
+     "Ravenclaw"
+    ],
+    [
+     "Gryffindor",
+     "Gryffindor"
+    ],
+    [
+     "Slytherin",
+     "Slytherin"
+    ],
+    [
+     "Hufflepuff",
+     "Hufflepuff"
+    ]
+   ],
+   "a": 0,
+   "xe": "Luna is a Ravenclaw.",
+   "xm": "Luna ialah Ravenclaw."
+  },
+  {
+   "k": "me2-117",
+   "t": "MC",
+   "d": "H",
+   "en": "Which film franchise features the character Dominic Toretto?",
+   "ms": "Francais filem manakah menampilkan watak Dominic Toretto?",
+   "o": [
+    [
+     "Fast & Furious",
+     "Fast & Furious"
+    ],
+    [
+     "The Expendables",
+     "The Expendables"
+    ],
+    [
+     "Mission: Impossible",
+     "Mission: Impossible"
+    ],
+    [
+     "Transformers",
+     "Transformers"
+    ]
+   ],
+   "a": 0,
+   "xe": "Vin Diesel plays Dom.",
+   "xm": "Vin Diesel memegang watak Dom."
+  },
+  {
+   "k": "me2-118",
+   "t": "MC",
+   "d": "H",
+   "en": "Which actor plays Ethan Hunt in 'Mission: Impossible'?",
+   "ms": "Pelakon manakah memegang watak Ethan Hunt dalam 'Mission: Impossible'?",
+   "o": [
+    [
+     "Brad Pitt",
+     "Brad Pitt"
+    ],
+    [
+     "Jeremy Renner",
+     "Jeremy Renner"
+    ],
+    [
+     "Matt Damon",
+     "Matt Damon"
+    ],
+    [
+     "Tom Cruise",
+     "Tom Cruise"
+    ]
+   ],
+   "a": 3,
+   "xe": "Tom Cruise since 1996.",
+   "xm": "Tom Cruise sejak 1996."
+  },
+  {
+   "k": "me2-119",
+   "t": "MC",
+   "d": "H",
+   "en": "Which spy is known as 'Agent 007'?",
+   "ms": "Perisik manakah dikenali sebagai 'Ejen 007'?",
+   "o": [
+    [
+     "Ethan Hunt",
+     "Ethan Hunt"
+    ],
+    [
+     "James Bond",
+     "James Bond"
+    ],
+    [
+     "Jason Bourne",
+     "Jason Bourne"
+    ],
+    [
+     "Jack Ryan",
+     "Jack Ryan"
+    ]
+   ],
+   "a": 1,
+   "xe": "Created by Ian Fleming.",
+   "xm": "Dicipta oleh Ian Fleming."
+  },
+  {
+   "k": "me2-120",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Disney film features a robot named Baymax?",
+   "ms": "Filem manakah menampilkan robot bernama Baymax?",
+   "o": [
+    [
+     "Bolt",
+     "Bolt"
+    ],
+    [
+     "Big Hero 6",
+     "Big Hero 6"
+    ],
+    [
+     "WALL-E",
+     "WALL-E"
+    ],
+    [
+     "Meet the Robinsons",
+     "Meet the Robinsons"
+    ]
+   ],
+   "a": 1,
+   "xe": "Set in San Fransokyo.",
+   "xm": "Berlatar di San Fransokyo."
+  },
+  {
+   "k": "me2-121",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Disney film features the song 'How Far I'll Go'?",
+   "ms": "Filem Disney manakah menampilkan lagu 'How Far I'll Go'?",
+   "o": [
+    [
+     "Moana",
+     "Moana"
+    ],
+    [
+     "Tangled",
+     "Tangled"
+    ],
+    [
+     "Encanto",
+     "Encanto"
+    ],
+    [
+     "Frozen",
+     "Frozen"
+    ]
+   ],
+   "a": 0,
+   "xe": "Written by Lin-Manuel Miranda.",
+   "xm": "Ditulis oleh Lin-Manuel Miranda."
+  },
+  {
+   "k": "me2-122",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Disney film features the song 'We Don't Talk About Bruno'?",
+   "ms": "Filem Disney manakah menampilkan lagu 'We Don't Talk About Bruno'?",
+   "o": [
+    [
+     "Moana",
+     "Moana"
+    ],
+    [
+     "Wish",
+     "Wish"
+    ],
+    [
+     "Coco",
+     "Coco"
+    ],
+    [
+     "Encanto",
+     "Encanto"
+    ]
+   ],
+   "a": 3,
+   "xe": "From 'Encanto' (2021).",
+   "xm": "Daripada 'Encanto' (2021)."
+  },
+  {
+   "k": "me2-123",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Disney film features a kingdom called Arendelle?",
+   "ms": "Filem Disney manakah menampilkan kerajaan bernama Arendelle?",
+   "o": [
+    [
+     "Tangled",
+     "Tangled"
+    ],
+    [
+     "Brave",
+     "Brave"
+    ],
+    [
+     "Frozen",
+     "Frozen"
+    ],
+    [
+     "Wish",
+     "Wish"
+    ]
+   ],
+   "a": 2,
+   "xe": "Elsa and Anna's home.",
+   "xm": "Tempat tinggal Elsa dan Anna."
+  },
+  {
+   "k": "me2-124",
+   "t": "TF",
+   "d": "H",
+   "en": "'Oppenheimer' won the Oscar for Best Picture.",
+   "ms": "'Oppenheimer' memenangi Oscar Filem Terbaik.",
+   "a": true,
+   "xe": "It won at the 2024 Oscars.",
+   "xm": "Ia menang di Oscar 2024."
+  },
+  {
+   "k": "me2-125",
+   "t": "TF",
+   "d": "H",
+   "en": "'Avatar' is set on the planet Pandora.",
+   "ms": "'Avatar' berlatar di planet Pandora.",
+   "a": false,
+   "xe": "Pandora is a moon, not a planet.",
+   "xm": "Pandora ialah bulan, bukan planet."
+  },
+  {
+   "k": "me2-126",
+   "t": "TF",
+   "d": "H",
+   "en": "Gandalf is played by Ian McKellen in 'The Lord of the Rings'.",
+   "ms": "Gandalf dilakonkan oleh Ian McKellen dalam 'The Lord of the Rings'.",
+   "a": true,
+   "xe": "He also played Magneto.",
+   "xm": "Dia juga memegang watak Magneto."
+  },
+  {
+   "k": "me2-127",
+   "t": "TF",
+   "d": "H",
+   "en": "'Up' opens with a scene set at the North Pole.",
+   "ms": "'Up' dibuka dengan babak di Kutub Utara.",
+   "a": false,
+   "xe": "It opens with Carl and Ellie's life story.",
+   "xm": "Ia dibuka dengan kisah hidup Carl dan Ellie."
+  },
+  {
+   "k": "me2-128",
+   "t": "TF",
+   "d": "H",
+   "en": "'Frozen II' won the Oscar for Best Animated Feature.",
+   "ms": "'Frozen II' memenangi Oscar Filem Animasi Terbaik.",
+   "a": false,
+   "xe": "'Toy Story 4' won that year; the first 'Frozen' won in 2014.",
+   "xm": "'Toy Story 4' menang tahun itu; 'Frozen' pertama menang pada 2014."
+  },
+  {
+   "k": "me2-129",
+   "t": "TF",
+   "d": "H",
+   "en": "Obi-Wan Kenobi trained Luke Skywalker before Yoda did.",
+   "ms": "Obi-Wan Kenobi melatih Luke Skywalker sebelum Yoda.",
+   "a": true,
+   "xe": "Obi-Wan first taught Luke in 'A New Hope'.",
+   "xm": "Obi-Wan mula mengajar Luke dalam 'A New Hope'."
+  },
+  {
+   "k": "me2-130",
+   "t": "TF",
+   "d": "H",
+   "en": "'Shrek' won the first ever Oscar for Best Animated Feature.",
+   "ms": "'Shrek' memenangi Oscar Filem Animasi Terbaik yang pertama.",
+   "a": true,
+   "xe": "The category began at the 2002 ceremony.",
+   "xm": "Kategori itu bermula di majlis 2002."
+  },
+  {
+   "k": "me2-131",
+   "t": "TF",
+   "d": "H",
+   "en": "Han Solo's ship is called the Millennium Eagle.",
+   "ms": "Kapal Han Solo bernama Millennium Eagle.",
+   "a": false,
+   "xe": "It is the Millennium Falcon.",
+   "xm": "Ia ialah Millennium Falcon."
+  },
+  {
+   "k": "me2-132",
+   "t": "TF",
+   "d": "H",
+   "en": "Studio Ghibli is based in South Korea.",
+   "ms": "Studio Ghibli berpangkalan di Korea Selatan.",
+   "a": false,
+   "xe": "Studio Ghibli is Japanese.",
+   "xm": "Studio Ghibli dari Jepun."
+  },
+  {
+   "k": "me2-133",
+   "t": "MC",
+   "d": "H",
+   "en": "Which 2005 film began Christopher Nolan's Batman trilogy?",
+   "ms": "Filem 2005 manakah memulakan trilogi Batman Christopher Nolan?",
+   "o": [
+    [
+     "The Dark Knight",
+     "The Dark Knight"
+    ],
+    [
+     "Batman Forever",
+     "Batman Forever"
+    ],
+    [
+     "Batman Returns",
+     "Batman Returns"
+    ],
+    [
+     "Batman Begins",
+     "Batman Begins"
+    ]
+   ],
+   "a": 3,
+   "xe": "'Batman Begins' was followed by 'The Dark Knight' (2008).",
+   "xm": "'Batman Begins' diikuti oleh 'The Dark Knight' (2008)."
+  },
+  {
+   "k": "me2-134",
+   "t": "MC",
+   "d": "H",
+   "en": "Which actor played Ultron's voice in 'Avengers: Age of Ultron'?",
+   "ms": "Pelakon manakah menyuarakan Ultron dalam 'Avengers: Age of Ultron'?",
+   "o": [
+    [
+     "Jeff Goldblum",
+     "Jeff Goldblum"
+    ],
+    [
+     "James Spader",
+     "James Spader"
+    ],
+    [
+     "Josh Brolin",
+     "Josh Brolin"
+    ],
+    [
+     "Paul Bettany",
+     "Paul Bettany"
+    ]
+   ],
+   "a": 1,
+   "xe": "Paul Bettany played Vision.",
+   "xm": "Paul Bettany memegang watak Vision."
+  },
+  {
+   "k": "me2-135",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Marvel hero is played by Paul Rudd?",
+   "ms": "Wira Marvel manakah dilakonkan oleh Paul Rudd?",
+   "o": [
+    [
+     "Hawkeye",
+     "Hawkeye"
+    ],
+    [
+     "Quicksilver",
+     "Quicksilver"
+    ],
+    [
+     "Star-Lord",
+     "Star-Lord"
+    ],
+    [
+     "Ant-Man",
+     "Ant-Man"
+    ]
+   ],
+   "a": 3,
+   "xe": "Scott Lang.",
+   "xm": "Scott Lang."
+  },
+  {
+   "k": "me2-136",
+   "t": "MC",
+   "d": "H",
+   "en": "Which MCU hero is played by Elizabeth Olsen?",
+   "ms": "Wira MCU manakah dilakonkan oleh Elizabeth Olsen?",
+   "o": [
+    [
+     "Scarlet Witch",
+     "Scarlet Witch"
+    ],
+    [
+     "Wasp",
+     "Wasp"
+    ],
+    [
+     "Black Widow",
+     "Black Widow"
+    ],
+    [
+     "Captain Marvel",
+     "Captain Marvel"
+    ]
+   ],
+   "a": 0,
+   "xe": "Wanda Maximoff.",
+   "xm": "Wanda Maximoff."
+  },
+  {
+   "k": "me2-137",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Disney+ series sees Wanda and Vision living in a sitcom world?",
+   "ms": "Siri Disney+ manakah memaparkan Wanda dan Vision hidup dalam dunia sitkom?",
+   "o": [
+    [
+     "Moon Knight",
+     "Moon Knight"
+    ],
+    [
+     "Loki",
+     "Loki"
+    ],
+    [
+     "WandaVision",
+     "WandaVision"
+    ],
+    [
+     "Hawkeye",
+     "Hawkeye"
+    ]
+   ],
+   "a": 2,
+   "xe": "'WandaVision' (2021).",
+   "xm": "'WandaVision' (2021)."
+  },
+  {
+   "k": "me2-138",
+   "t": "MC",
+   "d": "X",
+   "en": "Which comic book first introduced Superman in 1938?",
+   "ms": "Komik manakah pertama memperkenalkan Superman pada 1938?",
+   "o": [
+    [
+     "All-Star Comics #8",
+     "All-Star Comics #8"
+    ],
+    [
+     "Amazing Fantasy #15",
+     "Amazing Fantasy #15"
+    ],
+    [
+     "Action Comics #1",
+     "Action Comics #1"
+    ],
+    [
+     "Detective Comics #27",
+     "Detective Comics #27"
+    ]
+   ],
+   "a": 2,
+   "xe": "Batman debuted in Detective Comics #27 (1939).",
+   "xm": "Batman muncul pertama dalam Detective Comics #27 (1939)."
+  },
+  {
+   "k": "me2-139",
+   "t": "MC",
+   "d": "X",
+   "en": "Which comic book first introduced Spider-Man in 1962?",
+   "ms": "Komik manakah pertama memperkenalkan Spider-Man pada 1962?",
+   "o": [
+    [
+     "Fantastic Four #1",
+     "Fantastic Four #1"
+    ],
+    [
+     "Journey into Mystery #83",
+     "Journey into Mystery #83"
+    ],
+    [
+     "Tales of Suspense #39",
+     "Tales of Suspense #39"
+    ],
+    [
+     "Amazing Fantasy #15",
+     "Amazing Fantasy #15"
+    ]
+   ],
+   "a": 3,
+   "xe": "Created by Stan Lee and Steve Ditko.",
+   "xm": "Dicipta oleh Stan Lee dan Steve Ditko."
+  },
+  {
+   "k": "me2-140",
+   "t": "MC",
+   "d": "X",
+   "en": "Which comic book first introduced Batman in 1939?",
+   "ms": "Komik manakah pertama memperkenalkan Batman pada 1939?",
+   "o": [
+    [
+     "Action Comics #1",
+     "Action Comics #1"
+    ],
+    [
+     "Batman #1",
+     "Batman #1"
+    ],
+    [
+     "Detective Comics #27",
+     "Detective Comics #27"
+    ],
+    [
+     "Showcase #4",
+     "Showcase #4"
+    ]
+   ],
+   "a": 2,
+   "xe": "'DC' itself comes from Detective Comics.",
+   "xm": "Nama 'DC' berasal daripada Detective Comics."
+  },
+  {
+   "k": "me2-141",
+   "t": "MC",
+   "d": "X",
+   "en": "Which artist co-created Spider-Man with Stan Lee?",
+   "ms": "Pelukis manakah mencipta Spider-Man bersama Stan Lee?",
+   "o": [
+    [
+     "John Romita Sr.",
+     "John Romita Sr."
+    ],
+    [
+     "Jack Kirby",
+     "Jack Kirby"
+    ],
+    [
+     "Steve Ditko",
+     "Steve Ditko"
+    ],
+    [
+     "Todd McFarlane",
+     "Todd McFarlane"
+    ]
+   ],
+   "a": 2,
+   "xe": "Ditko also co-created Doctor Strange.",
+   "xm": "Ditko juga mencipta Doctor Strange bersama."
+  },
+  {
+   "k": "me2-142",
+   "t": "MC",
+   "d": "X",
+   "en": "Who co-created Batman with Bob Kane?",
+   "ms": "Siapakah mencipta Batman bersama Bob Kane?",
+   "o": [
+    [
+     "Stan Lee",
+     "Stan Lee"
+    ],
+    [
+     "Jerry Siegel",
+     "Jerry Siegel"
+    ],
+    [
+     "Bill Finger",
+     "Bill Finger"
+    ],
+    [
+     "Joe Shuster",
+     "Joe Shuster"
+    ]
+   ],
+   "a": 2,
+   "xe": "Bill Finger received official credit only in 2015.",
+   "xm": "Bill Finger hanya diberi kredit rasmi pada 2015."
+  },
+  {
+   "k": "me2-143",
+   "t": "MC",
+   "d": "X",
+   "en": "Which two creators made Superman?",
+   "ms": "Dua pencipta manakah mencipta Superman?",
+   "o": [
+    [
+     "Bob Kane and Bill Finger",
+     "Bob Kane dan Bill Finger"
+    ],
+    [
+     "Stan Lee and Jack Kirby",
+     "Stan Lee dan Jack Kirby"
+    ],
+    [
+     "Gardner Fox and Harry Lampert",
+     "Gardner Fox dan Harry Lampert"
+    ],
+    [
+     "Jerry Siegel and Joe Shuster",
+     "Jerry Siegel dan Joe Shuster"
+    ]
+   ],
+   "a": 3,
+   "xe": "Two teenagers from Cleveland.",
+   "xm": "Dua remaja dari Cleveland."
+  },
+  {
+   "k": "me2-144",
+   "t": "MC",
+   "d": "X",
+   "en": "Who created Wonder Woman?",
+   "ms": "Siapakah pencipta Wonder Woman?",
+   "o": [
+    [
+     "Jack Kirby",
+     "Jack Kirby"
+    ],
+    [
+     "Bob Kane",
+     "Bob Kane"
+    ],
+    [
+     "Gardner Fox",
+     "Gardner Fox"
+    ],
+    [
+     "William Moulton Marston",
+     "William Moulton Marston"
+    ]
+   ],
+   "a": 3,
+   "xe": "Marston also worked on an early lie detector.",
+   "xm": "Marston juga terlibat dengan alat pengesan bohong awal."
+  },
+  {
+   "k": "me2-145",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Marvel team did Stan Lee and Jack Kirby launch in 1961, starting the 'Marvel Age'?",
+   "ms": "Pasukan Marvel manakah dilancarkan oleh Stan Lee dan Jack Kirby pada 1961?",
+   "o": [
+    [
+     "Avengers",
+     "Avengers"
+    ],
+    [
+     "Inhumans",
+     "Inhumans"
+    ],
+    [
+     "Fantastic Four",
+     "Fantastic Four"
+    ],
+    [
+     "X-Men",
+     "X-Men"
+    ]
+   ],
+   "a": 2,
+   "xe": "Fantastic Four #1 came out in November 1961.",
+   "xm": "Fantastic Four #1 terbit November 1961."
+  },
+  {
+   "k": "me2-146",
+   "t": "MC",
+   "d": "X",
+   "en": "What was Marvel Comics called when it was founded in 1939?",
+   "ms": "Apakah nama Marvel Comics ketika diasaskan pada 1939?",
+   "o": [
+    [
+     "Fawcett Comics",
+     "Fawcett Comics"
+    ],
+    [
+     "Timely Comics",
+     "Timely Comics"
+    ],
+    [
+     "Atlas Comics",
+     "Atlas Comics"
+    ],
+    [
+     "National Comics",
+     "National Comics"
+    ]
+   ],
+   "a": 1,
+   "xe": "It became Atlas in the 1950s and Marvel in the 1960s.",
+   "xm": "Ia menjadi Atlas pada 1950-an dan Marvel pada 1960-an."
+  },
+  {
+   "k": "me2-147",
+   "t": "MC",
+   "d": "X",
+   "en": "Which company acquired Marvel Entertainment in 2009?",
+   "ms": "Syarikat manakah membeli Marvel Entertainment pada 2009?",
+   "o": [
+    [
+     "Sony",
+     "Sony"
+    ],
+    [
+     "Warner Bros.",
+     "Warner Bros."
+    ],
+    [
+     "Universal",
+     "Universal"
+    ],
+    [
+     "Disney",
+     "Disney"
+    ]
+   ],
+   "a": 3,
+   "xe": "Disney paid about US$4 billion.",
+   "xm": "Disney membayar kira-kira AS$4 bilion."
+  },
+  {
+   "k": "me2-148",
+   "t": "MC",
+   "d": "X",
+   "en": "Which studio still holds the film rights to Spider-Man?",
+   "ms": "Studio manakah masih memegang hak filem Spider-Man?",
+   "o": [
+    [
+     "20th Century Fox",
+     "20th Century Fox"
+    ],
+    [
+     "Paramount",
+     "Paramount"
+    ],
+    [
+     "Sony Pictures",
+     "Sony Pictures"
+    ],
+    [
+     "Universal",
+     "Universal"
+    ]
+   ],
+   "a": 2,
+   "xe": "Sony and Marvel Studios share Tom Holland's Spider-Man.",
+   "xm": "Sony dan Marvel Studios berkongsi Spider-Man lakonan Tom Holland."
+  },
+  {
+   "k": "me2-149",
+   "t": "MC",
+   "d": "X",
+   "en": "Who is the long-time president of Marvel Studios?",
+   "ms": "Siapakah presiden lama Marvel Studios?",
+   "o": [
+    [
+     "Ike Perlmutter",
+     "Ike Perlmutter"
+    ],
+    [
+     "Kevin Feige",
+     "Kevin Feige"
+    ],
+    [
+     "Avi Arad",
+     "Avi Arad"
+    ],
+    [
+     "Bob Iger",
+     "Bob Iger"
+    ]
+   ],
+   "a": 1,
+   "xe": "Feige has led Marvel Studios since 2007.",
+   "xm": "Feige memimpin Marvel Studios sejak 2007."
+  },
+  {
+   "k": "me2-150",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of Doctor Strange's mentor in 'Doctor Strange' (2016)?",
+   "ms": "Siapakah guru Doctor Strange dalam 'Doctor Strange' (2016)?",
+   "o": [
+    [
+     "Karl Mordo",
+     "Karl Mordo"
+    ],
+    [
+     "Kaecilius",
+     "Kaecilius"
+    ],
+    [
+     "Wong",
+     "Wong"
+    ],
+    [
+     "The Ancient One",
+     "The Ancient One"
+    ]
+   ],
+   "a": 3,
+   "xe": "Tilda Swinton played the Ancient One.",
+   "xm": "Tilda Swinton memegang watak The Ancient One."
+  },
+  {
+   "k": "me2-151",
+   "t": "MC",
+   "d": "X",
+   "en": "Which dark dimension's ruler does Doctor Strange bargain with?",
+   "ms": "Pemerintah dimensi gelap manakah yang dirunding oleh Doctor Strange?",
+   "o": [
+    [
+     "Nightmare",
+     "Nightmare"
+    ],
+    [
+     "Mephisto",
+     "Mephisto"
+    ],
+    [
+     "Shuma-Gorath",
+     "Shuma-Gorath"
+    ],
+    [
+     "Dormammu",
+     "Dormammu"
+    ]
+   ],
+   "a": 3,
+   "xe": "'Dormammu, I've come to bargain.'",
+   "xm": "'Dormammu, I've come to bargain.'"
+  },
+  {
+   "k": "me2-152",
+   "t": "MC",
+   "d": "X",
+   "en": "In 'Infinity War', how many possible futures does Doctor Strange view?",
+   "ms": "Dalam 'Infinity War', berapa banyak masa depan yang dilihat oleh Doctor Strange?",
+   "o": [
+    [
+     "14,000,000",
+     "14,000,000"
+    ],
+    [
+     "1,000,000",
+     "1,000,000"
+    ],
+    [
+     "14,000,605",
+     "14,000,605"
+    ],
+    [
+     "1,400,605",
+     "1,400,605"
+    ]
+   ],
+   "a": 2,
+   "xe": "They win in only one.",
+   "xm": "Mereka menang dalam satu sahaja."
+  },
+  {
+   "k": "me2-153",
+   "t": "MC",
+   "d": "X",
+   "en": "Who forged Stormbreaker for Thor in 'Infinity War'?",
+   "ms": "Siapakah menempa Stormbreaker untuk Thor dalam 'Infinity War'?",
+   "o": [
+    [
+     "Odin",
+     "Odin"
+    ],
+    [
+     "Eitri",
+     "Eitri"
+    ],
+    [
+     "Heimdall",
+     "Heimdall"
+    ],
+    [
+     "Surtur",
+     "Surtur"
+    ]
+   ],
+   "a": 1,
+   "xe": "Peter Dinklage played the dwarf Eitri on Nidavellir.",
+   "xm": "Peter Dinklage memegang watak kerdil Eitri di Nidavellir."
+  },
+  {
+   "k": "me2-154",
+   "t": "MC",
+   "d": "X",
+   "en": "In which realm was Stormbreaker forged?",
+   "ms": "Di alam manakah Stormbreaker ditempa?",
+   "o": [
+    [
+     "Muspelheim",
+     "Muspelheim"
+    ],
+    [
+     "Nidavellir",
+     "Nidavellir"
+    ],
+    [
+     "Svartalfheim",
+     "Svartalfheim"
+    ],
+    [
+     "Vanaheim",
+     "Vanaheim"
+    ]
+   ],
+   "a": 1,
+   "xe": "The dwarven forge powered by a neutron star.",
+   "xm": "Tempaan kerdil yang dikuasakan bintang neutron."
+  },
+  {
+   "k": "me2-155",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of the elf villain in 'Thor: The Dark World'?",
+   "ms": "Apakah nama penjahat bunian dalam 'Thor: The Dark World'?",
+   "o": [
+    [
+     "Kurse",
+     "Kurse"
+    ],
+    [
+     "Malekith",
+     "Malekith"
+    ],
+    [
+     "Laufey",
+     "Laufey"
+    ],
+    [
+     "Surtur",
+     "Surtur"
+    ]
+   ],
+   "a": 1,
+   "xe": "Malekith seeks the Aether (Reality Stone).",
+   "xm": "Malekith mencari Aether (Batu Realiti)."
+  },
+  {
+   "k": "me2-156",
+   "t": "MC",
+   "d": "X",
+   "en": "In the MCU, what form does the Reality Stone take in 'Thor: The Dark World'?",
+   "ms": "Dalam MCU, apakah bentuk Batu Realiti dalam 'Thor: The Dark World'?",
+   "o": [
+    [
+     "The Aether",
+     "The Aether"
+    ],
+    [
+     "The Sceptre",
+     "The Sceptre"
+    ],
+    [
+     "The Tesseract",
+     "The Tesseract"
+    ],
+    [
+     "The Orb",
+     "The Orb"
+    ]
+   ],
+   "a": 0,
+   "xe": "The Orb holds the Power Stone.",
+   "xm": "Orb menyimpan Batu Kuasa."
+  },
+  {
+   "k": "me2-157",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Infinity Stone is in the Orb in 'Guardians of the Galaxy'?",
+   "ms": "Batu Infiniti manakah dalam Orb dalam 'Guardians of the Galaxy'?",
+   "o": [
+    [
+     "Power Stone",
+     "Batu Kuasa"
+    ],
+    [
+     "Space Stone",
+     "Batu Ruang"
+    ],
+    [
+     "Soul Stone",
+     "Batu Jiwa"
+    ],
+    [
+     "Reality Stone",
+     "Batu Realiti"
+    ]
+   ],
+   "a": 0,
+   "xe": "Ronan wields it before the Guardians stop him.",
+   "xm": "Ronan menggunakannya sebelum Guardians menghalangnya."
+  },
+  {
+   "k": "me2-158",
+   "t": "MC",
+   "d": "X",
+   "en": "Who guards the Soul Stone on Vormir in 'Infinity War'?",
+   "ms": "Siapakah penjaga Batu Jiwa di Vormir dalam 'Infinity War'?",
+   "o": [
+    [
+     "The Collector",
+     "The Collector"
+    ],
+    [
+     "Red Skull",
+     "Red Skull"
+    ],
+    [
+     "Ebony Maw",
+     "Ebony Maw"
+    ],
+    [
+     "Heimdall",
+     "Heimdall"
+    ]
+   ],
+   "a": 1,
+   "xe": "Red Skull became the Stonekeeper.",
+   "xm": "Red Skull menjadi Penjaga Batu."
+  },
+  {
+   "k": "me2-159",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of the Elder of the Universe who keeps a museum of rare items?",
+   "ms": "Siapakah Elder of the Universe yang menyimpan muzium barang langka?",
+   "o": [
+    [
+     "Ego",
+     "Ego"
+    ],
+    [
+     "The Collector",
+     "The Collector"
+    ],
+    [
+     "The Grandmaster",
+     "The Grandmaster"
+    ],
+    [
+     "The Watcher",
+     "The Watcher"
+    ]
+   ],
+   "a": 1,
+   "xe": "Benicio del Toro plays the Collector.",
+   "xm": "Benicio del Toro memegang watak The Collector."
+  },
+  {
+   "k": "me2-160",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Celestial is Star-Lord's father in 'Guardians of the Galaxy Vol. 2'?",
+   "ms": "Celestial manakah bapa Star-Lord dalam 'Guardians of the Galaxy Vol. 2'?",
+   "o": [
+    [
+     "Eson",
+     "Eson"
+    ],
+    [
+     "Arishem",
+     "Arishem"
+    ],
+    [
+     "Ego",
+     "Ego"
+    ],
+    [
+     "Tiamut",
+     "Tiamut"
+    ]
+   ],
+   "a": 2,
+   "xe": "Kurt Russell plays Ego, the Living Planet.",
+   "xm": "Kurt Russell memegang watak Ego, Planet Hidup."
+  },
+  {
+   "k": "me2-161",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Ravager raised Peter Quill?",
+   "ms": "Ravager manakah membesarkan Peter Quill?",
+   "o": [
+    [
+     "Yondu",
+     "Yondu"
+    ],
+    [
+     "Taserface",
+     "Taserface"
+    ],
+    [
+     "Stakar",
+     "Stakar"
+    ],
+    [
+     "Kraglin",
+     "Kraglin"
+    ]
+   ],
+   "a": 0,
+   "xe": "'He may have been your father, boy, but he wasn't your daddy.'",
+   "xm": "Yondu membesarkannya."
+  },
+  {
+   "k": "me2-162",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of Thanos's band of children, including Ebony Maw?",
+   "ms": "Apakah nama kumpulan anak-anak Thanos, termasuk Ebony Maw?",
+   "o": [
+    [
+     "The Kree Accusers",
+     "The Kree Accusers"
+    ],
+    [
+     "The Black Order",
+     "The Black Order"
+    ],
+    [
+     "The Outriders",
+     "The Outriders"
+    ],
+    [
+     "The Chitauri",
+     "The Chitauri"
+    ]
+   ],
+   "a": 1,
+   "xe": "Also called the Children of Thanos.",
+   "xm": "Juga dipanggil Children of Thanos."
+  },
+  {
+   "k": "me2-163",
+   "t": "MC",
+   "d": "X",
+   "en": "Which alien army attacks New York in 'The Avengers' (2012)?",
+   "ms": "Tentera makhluk asing manakah menyerang New York dalam 'The Avengers' (2012)?",
+   "o": [
+    [
+     "The Kree",
+     "The Kree"
+    ],
+    [
+     "The Skrulls",
+     "The Skrulls"
+    ],
+    [
+     "The Chitauri",
+     "The Chitauri"
+    ],
+    [
+     "The Badoon",
+     "The Badoon"
+    ]
+   ],
+   "a": 2,
+   "xe": "Loki leads the Chitauri through a portal.",
+   "xm": "Loki memimpin Chitauri melalui portal."
+  },
+  {
+   "k": "me2-164",
+   "t": "MC",
+   "d": "X",
+   "en": "Which shape-shifting aliens appear in 'Captain Marvel'?",
+   "ms": "Makhluk asing pengubah bentuk manakah muncul dalam 'Captain Marvel'?",
+   "o": [
+    [
+     "Skrulls",
+     "Skrulls"
+    ],
+    [
+     "Chitauri",
+     "Chitauri"
+    ],
+    [
+     "Sakaarans",
+     "Sakaarans"
+    ],
+    [
+     "Kree",
+     "Kree"
+    ]
+   ],
+   "a": 0,
+   "xe": "Talos is a Skrull leader.",
+   "xm": "Talos ialah pemimpin Skrull."
+  },
+  {
+   "k": "me2-165",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of the space-time quantum dimension used for the 'time heist' in 'Endgame'?",
+   "ms": "Apakah nama alam kuantum yang digunakan untuk 'time heist' dalam 'Endgame'?",
+   "o": [
+    [
+     "Dark Dimension",
+     "Dimensi Gelap"
+    ],
+    [
+     "Soul World",
+     "Dunia Jiwa"
+    ],
+    [
+     "Negative Zone",
+     "Zon Negatif"
+    ],
+    [
+     "Quantum Realm",
+     "Alam Kuantum"
+    ]
+   ],
+   "a": 3,
+   "xe": "Scott Lang returns from the Quantum Realm.",
+   "xm": "Scott Lang kembali dari Alam Kuantum."
+  },
+  {
+   "k": "me2-166",
+   "t": "MC",
+   "d": "X",
+   "en": "In 'Endgame', which year do Steve, Tony and Scott travel to in New York first?",
+   "ms": "Dalam 'Endgame', ke tahun manakah Steve, Tony dan Scott pergi dahulu di New York?",
+   "o": [
+    [
+     "1970",
+     "1970"
+    ],
+    [
+     "2013",
+     "2013"
+    ],
+    [
+     "2012",
+     "2012"
+    ],
+    [
+     "2014",
+     "2014"
+    ]
+   ],
+   "a": 2,
+   "xe": "They retrieve stones during the Battle of New York.",
+   "xm": "Mereka mengambil batu semasa Pertempuran New York."
+  },
+  {
+   "k": "me2-167",
+   "t": "MC",
+   "d": "X",
+   "en": "Who wields Captain America's shield and Mjolnir together in 'Endgame'?",
+   "ms": "Siapakah memegang perisai Captain America dan Mjolnir bersama dalam 'Endgame'?",
+   "o": [
+    [
+     "Steve Rogers",
+     "Steve Rogers"
+    ],
+    [
+     "Bucky Barnes",
+     "Bucky Barnes"
+    ],
+    [
+     "Sam Wilson",
+     "Sam Wilson"
+    ],
+    [
+     "Thor",
+     "Thor"
+    ]
+   ],
+   "a": 0,
+   "xe": "Steve proves worthy of Mjolnir.",
+   "xm": "Steve terbukti layak mengangkat Mjolnir."
+  },
+  {
+   "k": "me2-168",
+   "t": "MC",
+   "d": "X",
+   "en": "In 'Iron Man', which terrorist group kidnaps Tony Stark?",
+   "ms": "Dalam 'Iron Man', kumpulan pengganas manakah menculik Tony Stark?",
+   "o": [
+    [
+     "Hydra",
+     "Hydra"
+    ],
+    [
+     "The Hand",
+     "The Hand"
+    ],
+    [
+     "A.I.M.",
+     "A.I.M."
+    ],
+    [
+     "Ten Rings",
+     "Ten Rings"
+    ]
+   ],
+   "a": 3,
+   "xe": "Later explored in 'Shang-Chi'.",
+   "xm": "Dikembangkan lagi dalam 'Shang-Chi'."
+  },
+  {
+   "k": "me2-169",
+   "t": "MC",
+   "d": "X",
+   "en": "Which actor plays Wenwu, Shang-Chi's father?",
+   "ms": "Pelakon manakah memegang watak Wenwu, bapa Shang-Chi?",
+   "o": [
+    [
+     "Donnie Yen",
+     "Donnie Yen"
+    ],
+    [
+     "Jet Li",
+     "Jet Li"
+    ],
+    [
+     "Andy Lau",
+     "Andy Lau"
+    ],
+    [
+     "Tony Leung",
+     "Tony Leung"
+    ]
+   ],
+   "a": 3,
+   "xe": "Hong Kong star Tony Leung Chiu-wai.",
+   "xm": "Bintang Hong Kong, Tony Leung Chiu-wai."
+  },
+  {
+   "k": "me2-170",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian-born actress starred in 'Shang-Chi' as Ying Nan?",
+   "ms": "Pelakon wanita kelahiran Malaysia manakah membintangi 'Shang-Chi' sebagai Ying Nan?",
+   "o": [
+    [
+     "Fala Chen",
+     "Fala Chen"
+    ],
+    [
+     "Gemma Chan",
+     "Gemma Chan"
+    ],
+    [
+     "Awkwafina",
+     "Awkwafina"
+    ],
+    [
+     "Michelle Yeoh",
+     "Michelle Yeoh"
+    ]
+   ],
+   "a": 3,
+   "xe": "Michelle Yeoh was born in Ipoh.",
+   "xm": "Michelle Yeoh dilahirkan di Ipoh."
+  },
+  {
+   "k": "me2-171",
+   "t": "MC",
+   "d": "X",
+   "en": "Which actor first played Bruce Banner in the MCU, in 'The Incredible Hulk' (2008)?",
+   "ms": "Pelakon manakah pertama memegang watak Bruce Banner dalam MCU, dalam 'The Incredible Hulk' (2008)?",
+   "o": [
+    [
+     "Mark Ruffalo",
+     "Mark Ruffalo"
+    ],
+    [
+     "Edward Norton",
+     "Edward Norton"
+    ],
+    [
+     "Eric Bana",
+     "Eric Bana"
+    ],
+    [
+     "Lou Ferrigno",
+     "Lou Ferrigno"
+    ]
+   ],
+   "a": 1,
+   "xe": "Eric Bana played Banner in Ang Lee's 2003 'Hulk'.",
+   "xm": "Eric Bana memegang watak Banner dalam 'Hulk' (2003) arahan Ang Lee."
+  },
+  {
+   "k": "me2-172",
+   "t": "MC",
+   "d": "X",
+   "en": "Which actor played War Machine in 'Iron Man' (2008) before Don Cheadle took over?",
+   "ms": "Pelakon manakah memegang watak James Rhodes dalam 'Iron Man' (2008) sebelum Don Cheadle?",
+   "o": [
+    [
+     "Terrence Howard",
+     "Terrence Howard"
+    ],
+    [
+     "Anthony Mackie",
+     "Anthony Mackie"
+    ],
+    [
+     "Sam Rockwell",
+     "Sam Rockwell"
+    ],
+    [
+     "Jeff Bridges",
+     "Jeff Bridges"
+    ]
+   ],
+   "a": 0,
+   "xe": "Terrence Howard played Rhodey in the first film.",
+   "xm": "Terrence Howard memegang watak Rhodey dalam filem pertama."
+  },
+  {
+   "k": "me2-173",
+   "t": "MC",
+   "d": "X",
+   "en": "Who played Obadiah Stane in 'Iron Man' (2008)?",
+   "ms": "Siapakah memegang watak Obadiah Stane dalam 'Iron Man' (2008)?",
+   "o": [
+    [
+     "Guy Pearce",
+     "Guy Pearce"
+    ],
+    [
+     "Mickey Rourke",
+     "Mickey Rourke"
+    ],
+    [
+     "Jeff Bridges",
+     "Jeff Bridges"
+    ],
+    [
+     "Sam Rockwell",
+     "Sam Rockwell"
+    ]
+   ],
+   "a": 2,
+   "xe": "Stane became Iron Monger.",
+   "xm": "Stane menjadi Iron Monger."
+  },
+  {
+   "k": "me2-174",
+   "t": "MC",
+   "d": "X",
+   "en": "Which villain is played by Mickey Rourke in 'Iron Man 2'?",
+   "ms": "Penjahat manakah dilakonkan oleh Mickey Rourke dalam 'Iron Man 2'?",
+   "o": [
+    [
+     "Justin Hammer",
+     "Justin Hammer"
+    ],
+    [
+     "Iron Monger",
+     "Iron Monger"
+    ],
+    [
+     "Whiplash",
+     "Whiplash"
+    ],
+    [
+     "The Mandarin",
+     "The Mandarin"
+    ]
+   ],
+   "a": 2,
+   "xe": "Ivan Vanko, alias Whiplash.",
+   "xm": "Ivan Vanko, atau Whiplash."
+  },
+  {
+   "k": "me2-175",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Spider-Man villain does Michael Keaton play in 'Homecoming'?",
+   "ms": "Penjahat Spider-Man manakah dilakonkan oleh Michael Keaton dalam 'Homecoming'?",
+   "o": [
+    [
+     "Vulture",
+     "Vulture"
+    ],
+    [
+     "Shocker",
+     "Shocker"
+    ],
+    [
+     "Scorpion",
+     "Scorpion"
+    ],
+    [
+     "Mysterio",
+     "Mysterio"
+    ]
+   ],
+   "a": 0,
+   "xe": "Keaton earlier played Batman in 1989.",
+   "xm": "Keaton pernah memegang watak Batman pada 1989."
+  },
+  {
+   "k": "me2-176",
+   "t": "MC",
+   "d": "X",
+   "en": "Which villain does Jake Gyllenhaal play in 'Spider-Man: Far From Home'?",
+   "ms": "Penjahat manakah dilakonkan oleh Jake Gyllenhaal dalam 'Spider-Man: Far From Home'?",
+   "o": [
+    [
+     "Kraven",
+     "Kraven"
+    ],
+    [
+     "Mysterio",
+     "Mysterio"
+    ],
+    [
+     "Vulture",
+     "Vulture"
+    ],
+    [
+     "Chameleon",
+     "Chameleon"
+    ]
+   ],
+   "a": 1,
+   "xe": "Quentin Beck uses illusions.",
+   "xm": "Quentin Beck menggunakan ilusi."
+  },
+  {
+   "k": "me2-177",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Spider-Man villain did Willem Dafoe play?",
+   "ms": "Penjahat Spider-Man manakah dilakonkan oleh Willem Dafoe?",
+   "o": [
+    [
+     "Electro",
+     "Electro"
+    ],
+    [
+     "Sandman",
+     "Sandman"
+    ],
+    [
+     "Green Goblin",
+     "Green Goblin"
+    ],
+    [
+     "Doctor Octopus",
+     "Doctor Octopus"
+    ]
+   ],
+   "a": 2,
+   "xe": "Norman Osborn, in 2002 and 2021.",
+   "xm": "Norman Osborn, pada 2002 dan 2021."
+  },
+  {
+   "k": "me2-178",
+   "t": "MC",
+   "d": "X",
+   "en": "Which actor played Doctor Octopus in 'Spider-Man 2' (2004)?",
+   "ms": "Pelakon manakah memegang watak Doctor Octopus dalam 'Spider-Man 2' (2004)?",
+   "o": [
+    [
+     "Jamie Foxx",
+     "Jamie Foxx"
+    ],
+    [
+     "Thomas Haden Church",
+     "Thomas Haden Church"
+    ],
+    [
+     "Alfred Molina",
+     "Alfred Molina"
+    ],
+    [
+     "Willem Dafoe",
+     "Willem Dafoe"
+    ]
+   ],
+   "a": 2,
+   "xe": "Molina returned in 'No Way Home'.",
+   "xm": "Molina kembali dalam 'No Way Home'."
+  },
+  {
+   "k": "me2-179",
+   "t": "MC",
+   "d": "X",
+   "en": "Who directed 'Batman' (1989), starring Michael Keaton?",
+   "ms": "Siapakah pengarah 'Batman' (1989)?",
+   "o": [
+    [
+     "Sam Raimi",
+     "Sam Raimi"
+    ],
+    [
+     "Tim Burton",
+     "Tim Burton"
+    ],
+    [
+     "Joel Schumacher",
+     "Joel Schumacher"
+    ],
+    [
+     "Richard Donner",
+     "Richard Donner"
+    ]
+   ],
+   "a": 1,
+   "xe": "Michael Keaton starred; Jack Nicholson was the Joker.",
+   "xm": "Michael Keaton membintangi; Jack Nicholson sebagai Joker."
+  },
+  {
+   "k": "me2-180",
+   "t": "MC",
+   "d": "X",
+   "en": "Who played the Joker in Tim Burton's 'Batman' (1989)?",
+   "ms": "Siapakah memegang watak Joker dalam 'Batman' (1989) arahan Tim Burton?",
+   "o": [
+    [
+     "Mark Hamill",
+     "Mark Hamill"
+    ],
+    [
+     "Cesar Romero",
+     "Cesar Romero"
+    ],
+    [
+     "Jared Leto",
+     "Jared Leto"
+    ],
+    [
+     "Jack Nicholson",
+     "Jack Nicholson"
+    ]
+   ],
+   "a": 3,
+   "xe": "Cesar Romero played him in the 1960s TV show.",
+   "xm": "Cesar Romero memegang wataknya dalam siri TV 1960-an."
+  },
+  {
+   "k": "me2-181",
+   "t": "MC",
+   "d": "X",
+   "en": "Which actor has voiced the Joker in many animated series and the Arkham games?",
+   "ms": "Pelakon manakah menyuarakan Joker dalam banyak siri animasi dan permainan Arkham?",
+   "o": [
+    [
+     "John DiMaggio",
+     "John DiMaggio"
+    ],
+    [
+     "Mark Hamill",
+     "Mark Hamill"
+    ],
+    [
+     "Troy Baker",
+     "Troy Baker"
+    ],
+    [
+     "Kevin Conroy",
+     "Kevin Conroy"
+    ]
+   ],
+   "a": 1,
+   "xe": "Mark Hamill is also Luke Skywalker.",
+   "xm": "Mark Hamill juga ialah Luke Skywalker."
+  },
+  {
+   "k": "me2-182",
+   "t": "MC",
+   "d": "X",
+   "en": "Which actor was the long-time voice of Batman in 'Batman: The Animated Series'?",
+   "ms": "Pelakon manakah lama menyuarakan Batman dalam 'Batman: The Animated Series'?",
+   "o": [
+    [
+     "Mark Hamill",
+     "Mark Hamill"
+    ],
+    [
+     "Adam West",
+     "Adam West"
+    ],
+    [
+     "Will Arnett",
+     "Will Arnett"
+    ],
+    [
+     "Kevin Conroy",
+     "Kevin Conroy"
+    ]
+   ],
+   "a": 3,
+   "xe": "Kevin Conroy voiced Batman for about 30 years.",
+   "xm": "Kevin Conroy menyuarakan Batman kira-kira 30 tahun."
+  },
+  {
+   "k": "me2-183",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Batman villain was created for 'Batman: The Animated Series' before joining the comics?",
+   "ms": "Penjahat Batman manakah dicipta untuk 'Batman: The Animated Series' sebelum masuk komik?",
+   "o": [
+    [
+     "Scarecrow",
+     "Scarecrow"
+    ],
+    [
+     "Poison Ivy",
+     "Poison Ivy"
+    ],
+    [
+     "Two-Face",
+     "Two-Face"
+    ],
+    [
+     "Harley Quinn",
+     "Harley Quinn"
+    ]
+   ],
+   "a": 3,
+   "xe": "Harley Quinn debuted in 1992.",
+   "xm": "Harley Quinn muncul pertama pada 1992."
+  },
+  {
+   "k": "me2-184",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of the ruler of Apokolips, a major DC villain?",
+   "ms": "Siapakah pemerintah Apokolips, penjahat utama DC?",
+   "o": [
+    [
+     "Darkseid",
+     "Darkseid"
+    ],
+    [
+     "Brainiac",
+     "Brainiac"
+    ],
+    [
+     "Doomsday",
+     "Doomsday"
+    ],
+    [
+     "Steppenwolf",
+     "Steppenwolf"
+    ]
+   ],
+   "a": 0,
+   "xe": "Darkseid seeks the Anti-Life Equation.",
+   "xm": "Darkseid mencari Anti-Life Equation."
+  },
+  {
+   "k": "me2-185",
+   "t": "MC",
+   "d": "X",
+   "en": "Which monster famously killed Superman in the 1992 comic storyline?",
+   "ms": "Raksasa manakah terkenal membunuh Superman dalam cerita komik 1992?",
+   "o": [
+    [
+     "Bizarro",
+     "Bizarro"
+    ],
+    [
+     "Darkseid",
+     "Darkseid"
+    ],
+    [
+     "Parasite",
+     "Parasite"
+    ],
+    [
+     "Doomsday",
+     "Doomsday"
+    ]
+   ],
+   "a": 3,
+   "xe": "'The Death of Superman'.",
+   "xm": "'The Death of Superman'."
+  },
+  {
+   "k": "me2-186",
+   "t": "MC",
+   "d": "X",
+   "en": "Who is the 'Man of Tomorrow's' Kryptonian enemy in 'Man of Steel'?",
+   "ms": "Siapakah musuh Krypton Superman dalam 'Man of Steel'?",
+   "o": [
+    [
+     "Non",
+     "Non"
+    ],
+    [
+     "General Zod",
+     "General Zod"
+    ],
+    [
+     "Brainiac",
+     "Brainiac"
+    ],
+    [
+     "Faora",
+     "Faora"
+    ]
+   ],
+   "a": 1,
+   "xe": "Michael Shannon played Zod.",
+   "xm": "Michael Shannon memegang watak Zod."
+  },
+  {
+   "k": "me2-187",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of Green Lantern Hal Jordan's corps' home planet?",
+   "ms": "Apakah nama planet pangkalan Green Lantern Corps?",
+   "o": [
+    [
+     "Rann",
+     "Rann"
+    ],
+    [
+     "Krypton",
+     "Krypton"
+    ],
+    [
+     "Thanagar",
+     "Thanagar"
+    ],
+    [
+     "Oa",
+     "Oa"
+    ]
+   ],
+   "a": 3,
+   "xe": "The Guardians of the Universe live on Oa.",
+   "xm": "Guardians of the Universe tinggal di Oa."
+  },
+  {
+   "k": "me2-188",
+   "t": "MC",
+   "d": "X",
+   "en": "Which city does the Flash (Barry Allen) protect?",
+   "ms": "Bandar manakah dilindungi oleh Flash (Barry Allen)?",
+   "o": [
+    [
+     "Star City",
+     "Star City"
+    ],
+    [
+     "Keystone City",
+     "Keystone City"
+    ],
+    [
+     "Coast City",
+     "Coast City"
+    ],
+    [
+     "Central City",
+     "Central City"
+    ]
+   ],
+   "a": 3,
+   "xe": "Wally West's Flash is linked to Keystone City.",
+   "xm": "Flash Wally West dikaitkan dengan Keystone City."
+  },
+  {
+   "k": "me2-189",
+   "t": "MC",
+   "d": "X",
+   "en": "Which city does Green Arrow protect?",
+   "ms": "Bandar manakah dilindungi oleh Green Arrow?",
+   "o": [
+    [
+     "Gotham City",
+     "Gotham City"
+    ],
+    [
+     "Bludhaven",
+     "Bludhaven"
+    ],
+    [
+     "Central City",
+     "Central City"
+    ],
+    [
+     "Star City",
+     "Star City"
+    ]
+   ],
+   "a": 3,
+   "xe": "In the TV series 'Arrow' it was first called Starling City.",
+   "xm": "Dalam siri 'Arrow' ia mula-mula dipanggil Starling City."
+  },
+  {
+   "k": "me2-190",
+   "t": "MC",
+   "d": "X",
+   "en": "What name does Dick Grayson take after leaving the Robin role?",
+   "ms": "Nama apakah yang digunakan Dick Grayson selepas meninggalkan peranan Robin?",
+   "o": [
+    [
+     "Nightwing",
+     "Nightwing"
+    ],
+    [
+     "Red Hood",
+     "Red Hood"
+    ],
+    [
+     "Azrael",
+     "Azrael"
+    ],
+    [
+     "Red Robin",
+     "Red Robin"
+    ]
+   ],
+   "a": 0,
+   "xe": "He operates in Bludhaven.",
+   "xm": "Dia beroperasi di Bludhaven."
+  },
+  {
+   "k": "me2-191",
+   "t": "MC",
+   "d": "X",
+   "en": "Which former Robin returned as the Red Hood?",
+   "ms": "Bekas Robin manakah kembali sebagai Red Hood?",
+   "o": [
+    [
+     "Tim Drake",
+     "Tim Drake"
+    ],
+    [
+     "Jason Todd",
+     "Jason Todd"
+    ],
+    [
+     "Damian Wayne",
+     "Damian Wayne"
+    ],
+    [
+     "Dick Grayson",
+     "Dick Grayson"
+    ]
+   ],
+   "a": 1,
+   "xe": "Jason Todd was killed by the Joker, then revived.",
+   "xm": "Jason Todd dibunuh Joker, kemudian dihidupkan semula."
+  },
+  {
+   "k": "me2-192",
+   "t": "MC",
+   "d": "X",
+   "en": "Who is Batman's son, trained by the League of Assassins?",
+   "ms": "Siapakah anak lelaki Batman yang dilatih League of Assassins?",
+   "o": [
+    [
+     "Terry McGinnis",
+     "Terry McGinnis"
+    ],
+    [
+     "Tim Drake",
+     "Tim Drake"
+    ],
+    [
+     "Damian Wayne",
+     "Damian Wayne"
+    ],
+    [
+     "Duke Thomas",
+     "Duke Thomas"
+    ]
+   ],
+   "a": 2,
+   "xe": "His mother is Talia al Ghul.",
+   "xm": "Ibunya ialah Talia al Ghul."
+  },
+  {
+   "k": "me2-193",
+   "t": "MC",
+   "d": "X",
+   "en": "Which actor played Ra's al Ghul in 'Batman Begins'?",
+   "ms": "Pelakon manakah memegang watak Ra's al Ghul dalam 'Batman Begins'?",
+   "o": [
+    [
+     "Gary Oldman",
+     "Gary Oldman"
+    ],
+    [
+     "Cillian Murphy",
+     "Cillian Murphy"
+    ],
+    [
+     "Ken Watanabe",
+     "Ken Watanabe"
+    ],
+    [
+     "Liam Neeson",
+     "Liam Neeson"
+    ]
+   ],
+   "a": 3,
+   "xe": "Cillian Murphy played Scarecrow.",
+   "xm": "Cillian Murphy memegang watak Scarecrow."
+  },
+  {
+   "k": "me2-194",
+   "t": "MC",
+   "d": "X",
+   "en": "Who played Commissioner Gordon in the Dark Knight trilogy?",
+   "ms": "Siapakah memegang watak Commissioner Gordon dalam trilogi Dark Knight?",
+   "o": [
+    [
+     "Morgan Freeman",
+     "Morgan Freeman"
+    ],
+    [
+     "J.K. Simmons",
+     "J.K. Simmons"
+    ],
+    [
+     "Michael Caine",
+     "Michael Caine"
+    ],
+    [
+     "Gary Oldman",
+     "Gary Oldman"
+    ]
+   ],
+   "a": 3,
+   "xe": "Michael Caine played Alfred.",
+   "xm": "Michael Caine memegang watak Alfred."
+  },
+  {
+   "k": "me2-195",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Gotham asylum holds many of Batman's villains?",
+   "ms": "Rumah sakit jiwa Gotham manakah menempatkan ramai penjahat Batman?",
+   "o": [
+    [
+     "Stryker's Asylum",
+     "Stryker's Asylum"
+    ],
+    [
+     "Belle Reve",
+     "Belle Reve"
+    ],
+    [
+     "Blackgate Asylum",
+     "Blackgate Asylum"
+    ],
+    [
+     "Arkham Asylum",
+     "Arkham Asylum"
+    ]
+   ],
+   "a": 3,
+   "xe": "Blackgate is a prison; Belle Reve houses the Suicide Squad.",
+   "xm": "Blackgate ialah penjara; Belle Reve menempatkan Suicide Squad."
+  },
+  {
+   "k": "me2-196",
+   "t": "MC",
+   "d": "X",
+   "en": "Who leads the Suicide Squad's government programme, Task Force X?",
+   "ms": "Siapakah mengetuai program kerajaan Suicide Squad, Task Force X?",
+   "o": [
+    [
+     "Rick Flag",
+     "Rick Flag"
+    ],
+    [
+     "Amanda Waller",
+     "Amanda Waller"
+    ],
+    [
+     "Maxwell Lord",
+     "Maxwell Lord"
+    ],
+    [
+     "Lois Lane",
+     "Lois Lane"
+    ]
+   ],
+   "a": 1,
+   "xe": "Viola Davis plays Amanda Waller.",
+   "xm": "Viola Davis memegang watak Amanda Waller."
+  },
+  {
+   "k": "me2-197",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Marvel character is the alter ego of Matt Murdock?",
+   "ms": "Watak Marvel manakah merupakan identiti Matt Murdock?",
+   "o": [
+    [
+     "Iron Fist",
+     "Iron Fist"
+    ],
+    [
+     "Moon Knight",
+     "Moon Knight"
+    ],
+    [
+     "Daredevil",
+     "Daredevil"
+    ],
+    [
+     "Punisher",
+     "Punisher"
+    ]
+   ],
+   "a": 2,
+   "xe": "A blind lawyer from Hell's Kitchen.",
+   "xm": "Peguam buta dari Hell's Kitchen."
+  },
+  {
+   "k": "me2-198",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Marvel hero has multiple personalities including Marc Spector and Steven Grant?",
+   "ms": "Wira Marvel manakah mempunyai pelbagai personaliti termasuk Marc Spector dan Steven Grant?",
+   "o": [
+    [
+     "Moon Knight",
+     "Moon Knight"
+    ],
+    [
+     "Ghost Rider",
+     "Ghost Rider"
+    ],
+    [
+     "Legion",
+     "Legion"
+    ],
+    [
+     "Sentry",
+     "Sentry"
+    ]
+   ],
+   "a": 0,
+   "xe": "Oscar Isaac played him in 2022.",
+   "xm": "Oscar Isaac memegang wataknya pada 2022."
+  },
+  {
+   "k": "me2-199",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Marvel mutant was played by Evan Peters in 'X-Men: Days of Future Past'?",
+   "ms": "Mutan Marvel manakah dilakonkan oleh Evan Peters dalam 'X-Men: Days of Future Past'?",
+   "o": [
+    [
+     "Cyclops",
+     "Cyclops"
+    ],
+    [
+     "Quicksilver",
+     "Quicksilver"
+    ],
+    [
+     "Nightcrawler",
+     "Nightcrawler"
+    ],
+    [
+     "Iceman",
+     "Iceman"
+    ]
+   ],
+   "a": 1,
+   "xe": "Aaron Taylor-Johnson played the MCU Quicksilver.",
+   "xm": "Aaron Taylor-Johnson memegang watak Quicksilver MCU."
+  },
+  {
+   "k": "me2-200",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of Professor X's mutant-finding machine?",
+   "ms": "Apakah nama mesin pencari mutan Professor X?",
+   "o": [
+    [
+     "Danger Room",
+     "Danger Room"
+    ],
+    [
+     "Blackbird",
+     "Blackbird"
+    ],
+    [
+     "Cerebro",
+     "Cerebro"
+    ],
+    [
+     "Sentinel",
+     "Sentinel"
+    ]
+   ],
+   "a": 2,
+   "xe": "The Danger Room is a training area.",
+   "xm": "Danger Room ialah kawasan latihan."
+  },
+  {
+   "k": "me2-201",
+   "t": "MC",
+   "d": "X",
+   "en": "Which X-Men character becomes the Phoenix?",
+   "ms": "Watak X-Men manakah menjadi Phoenix?",
+   "o": [
+    [
+     "Emma Frost",
+     "Emma Frost"
+    ],
+    [
+     "Storm",
+     "Storm"
+    ],
+    [
+     "Jean Grey",
+     "Jean Grey"
+    ],
+    [
+     "Rogue",
+     "Rogue"
+    ]
+   ],
+   "a": 2,
+   "xe": "'The Dark Phoenix Saga' is a classic story.",
+   "xm": "'The Dark Phoenix Saga' ialah cerita klasik."
+  },
+  {
+   "k": "me2-202",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 2017 film was billed as Hugh Jackman's farewell as Wolverine?",
+   "ms": "Filem 2017 manakah dianggap perpisahan Hugh Jackman sebagai Wolverine?",
+   "o": [
+    [
+     "The Wolverine",
+     "The Wolverine"
+    ],
+    [
+     "X-Men: Apocalypse",
+     "X-Men: Apocalypse"
+    ],
+    [
+     "Logan",
+     "Logan"
+    ],
+    [
+     "Dark Phoenix",
+     "Dark Phoenix"
+    ]
+   ],
+   "a": 2,
+   "xe": "'Logan' earned an Oscar screenplay nomination.",
+   "xm": "'Logan' dicalonkan Oscar untuk lakon layar."
+  },
+  {
+   "k": "me2-203",
+   "t": "MC",
+   "d": "X",
+   "en": "Which designer won Oscars for costume design on both 'Black Panther' films?",
+   "ms": "Pereka manakah memenangi Oscar reka bentuk kostum untuk kedua-dua filem 'Black Panther'?",
+   "o": [
+    [
+     "Jenny Beavan",
+     "Jenny Beavan"
+    ],
+    [
+     "Ruth E. Carter",
+     "Ruth E. Carter"
+    ],
+    [
+     "Colleen Atwood",
+     "Colleen Atwood"
+    ],
+    [
+     "Sandy Powell",
+     "Sandy Powell"
+    ]
+   ],
+   "a": 1,
+   "xe": "Ruth E. Carter won for both 'Black Panther' films.",
+   "xm": "Ruth E. Carter menang untuk kedua-dua filem 'Black Panther'."
+  },
+  {
+   "k": "me2-204",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer wrote the Oscar-winning score for 'Black Panther'?",
+   "ms": "Komposer manakah menulis skor 'Black Panther' yang memenangi Oscar?",
+   "o": [
+    [
+     "Ludwig Göransson",
+     "Ludwig Göransson"
+    ],
+    [
+     "Michael Giacchino",
+     "Michael Giacchino"
+    ],
+    [
+     "Hans Zimmer",
+     "Hans Zimmer"
+    ],
+    [
+     "Alan Silvestri",
+     "Alan Silvestri"
+    ]
+   ],
+   "a": 0,
+   "xe": "Göransson later also won for 'Oppenheimer'.",
+   "xm": "Göransson kemudian turut menang untuk 'Oppenheimer'."
+  },
+  {
+   "k": "me2-205",
+   "t": "MC",
+   "d": "X",
+   "en": "Who composed the main 'Avengers' theme heard in the MCU films?",
+   "ms": "Siapakah mengarang tema utama 'Avengers' dalam filem MCU?",
+   "o": [
+    [
+     "Alan Silvestri",
+     "Alan Silvestri"
+    ],
+    [
+     "Brian Tyler",
+     "Brian Tyler"
+    ],
+    [
+     "Danny Elfman",
+     "Danny Elfman"
+    ],
+    [
+     "John Williams",
+     "John Williams"
+    ]
+   ],
+   "a": 0,
+   "xe": "Silvestri also scored 'Back to the Future'.",
+   "xm": "Silvestri juga menggubah 'Back to the Future'."
+  },
+  {
+   "k": "me2-206",
+   "t": "MC",
+   "d": "X",
+   "en": "Which film won the Oscar for Best Original Song with 'Naatu Naatu'?",
+   "ms": "Filem manakah memenangi Oscar Lagu Asal Terbaik dengan 'Naatu Naatu'?",
+   "o": [
+    [
+     "RRR",
+     "RRR"
+    ],
+    [
+     "Jawan",
+     "Jawan"
+    ],
+    [
+     "Baahubali",
+     "Baahubali"
+    ],
+    [
+     "Pathaan",
+     "Pathaan"
+    ]
+   ],
+   "a": 0,
+   "xe": "The Telugu film by S. S. Rajamouli.",
+   "xm": "Filem Telugu arahan S. S. Rajamouli."
+  },
+  {
+   "k": "me2-207",
+   "t": "MC",
+   "d": "X",
+   "en": "Which film won Best Picture at the 2020 Oscars as the first non-English-language winner?",
+   "ms": "Filem manakah memenangi Filem Terbaik di Oscar 2020 sebagai pemenang bukan bahasa Inggeris pertama?",
+   "o": [
+    [
+     "1917",
+     "1917"
+    ],
+    [
+     "Roma",
+     "Roma"
+    ],
+    [
+     "Joker",
+     "Joker"
+    ],
+    [
+     "Parasite",
+     "Parasite"
+    ]
+   ],
+   "a": 3,
+   "xe": "Bong Joon-ho's 'Parasite'.",
+   "xm": "'Parasite' arahan Bong Joon-ho."
+  },
+  {
+   "k": "me2-208",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian-born actress won the Best Actress Oscar for 'Everything Everywhere All at Once'?",
+   "ms": "Pelakon kelahiran Malaysia manakah memenangi Oscar Pelakon Wanita Terbaik untuk 'Everything Everywhere All at Once'?",
+   "o": [
+    [
+     "Michelle Yeoh",
+     "Michelle Yeoh"
+    ],
+    [
+     "Gemma Chan",
+     "Gemma Chan"
+    ],
+    [
+     "Zhang Ziyi",
+     "Zhang Ziyi"
+    ],
+    [
+     "Gong Li",
+     "Gong Li"
+    ]
+   ],
+   "a": 0,
+   "xe": "She became the first Asian Best Actress winner in 2023.",
+   "xm": "Beliau menjadi pemenang Asia pertama pada 2023."
+  },
+  {
+   "k": "me2-209",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Japanese director made 'Seven Samurai' and 'Rashomon'?",
+   "ms": "Pengarah Jepun manakah mengarah 'Seven Samurai' dan 'Rashomon'?",
+   "o": [
+    [
+     "Yasujiro Ozu",
+     "Yasujiro Ozu"
+    ],
+    [
+     "Hayao Miyazaki",
+     "Hayao Miyazaki"
+    ],
+    [
+     "Takeshi Kitano",
+     "Takeshi Kitano"
+    ],
+    [
+     "Akira Kurosawa",
+     "Akira Kurosawa"
+    ]
+   ],
+   "a": 3,
+   "xe": "Kurosawa is one of cinema's most influential directors.",
+   "xm": "Kurosawa antara pengarah paling berpengaruh."
+  },
+  {
+   "k": "me2-210",
+   "t": "MC",
+   "d": "X",
+   "en": "Which director made 'Pan's Labyrinth' and 'The Shape of Water'?",
+   "ms": "Pengarah manakah membuat 'Pan's Labyrinth' dan 'The Shape of Water'?",
+   "o": [
+    [
+     "Alejandro G. Iñárritu",
+     "Alejandro G. Iñárritu"
+    ],
+    [
+     "Alfonso Cuarón",
+     "Alfonso Cuarón"
+    ],
+    [
+     "Pedro Almodóvar",
+     "Pedro Almodóvar"
+    ],
+    [
+     "Guillermo del Toro",
+     "Guillermo del Toro"
+    ]
+   ],
+   "a": 3,
+   "xe": "'The Shape of Water' won Best Picture in 2018.",
+   "xm": "'The Shape of Water' memenangi Filem Terbaik pada 2018."
+  },
+  {
+   "k": "me2-211",
+   "t": "MC",
+   "d": "X",
+   "en": "Which director won back-to-back Best Director Oscars for 'Birdman' and 'The Revenant'?",
+   "ms": "Pengarah manakah memenangi Pengarah Terbaik berturut-turut untuk 'Birdman' dan 'The Revenant'?",
+   "o": [
+    [
+     "Alejandro G. Iñárritu",
+     "Alejandro G. Iñárritu"
+    ],
+    [
+     "Guillermo del Toro",
+     "Guillermo del Toro"
+    ],
+    [
+     "Alfonso Cuarón",
+     "Alfonso Cuarón"
+    ],
+    [
+     "Damien Chazelle",
+     "Damien Chazelle"
+    ]
+   ],
+   "a": 0,
+   "xe": "He won in 2015 and 2016.",
+   "xm": "Beliau menang pada 2015 dan 2016."
+  },
+  {
+   "k": "me2-212",
+   "t": "MC",
+   "d": "X",
+   "en": "Who became the youngest Best Director winner, for 'La La Land'?",
+   "ms": "Siapakah pemenang Pengarah Terbaik paling muda, untuk 'La La Land'?",
+   "o": [
+    [
+     "Barry Jenkins",
+     "Barry Jenkins"
+    ],
+    [
+     "Damien Chazelle",
+     "Damien Chazelle"
+    ],
+    [
+     "Jordan Peele",
+     "Jordan Peele"
+    ],
+    [
+     "Greta Gerwig",
+     "Greta Gerwig"
+    ]
+   ],
+   "a": 1,
+   "xe": "He was 32.",
+   "xm": "Beliau berumur 32 tahun."
+  },
+  {
+   "k": "me2-213",
+   "t": "MC",
+   "d": "X",
+   "en": "Which film was mistakenly announced as Best Picture in 2017 instead of 'Moonlight'?",
+   "ms": "Filem manakah tersilap diumumkan sebagai Filem Terbaik pada 2017 menggantikan 'Moonlight'?",
+   "o": [
+    [
+     "Arrival",
+     "Arrival"
+    ],
+    [
+     "Hidden Figures",
+     "Hidden Figures"
+    ],
+    [
+     "La La Land",
+     "La La Land"
+    ],
+    [
+     "Manchester by the Sea",
+     "Manchester by the Sea"
+    ]
+   ],
+   "a": 2,
+   "xe": "An envelope mix-up at the ceremony.",
+   "xm": "Sampul surat tertukar semasa majlis."
+  },
+  {
+   "k": "me2-214",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Stanley Kubrick film is set in the Overlook Hotel?",
+   "ms": "Filem Stanley Kubrick manakah berlatar di Overlook Hotel?",
+   "o": [
+    [
+     "Eyes Wide Shut",
+     "Eyes Wide Shut"
+    ],
+    [
+     "The Shining",
+     "The Shining"
+    ],
+    [
+     "A Clockwork Orange",
+     "A Clockwork Orange"
+    ],
+    [
+     "Barry Lyndon",
+     "Barry Lyndon"
+    ]
+   ],
+   "a": 1,
+   "xe": "Based on Stephen King's novel.",
+   "xm": "Berdasarkan novel Stephen King."
+  },
+  {
+   "k": "me2-215",
+   "t": "MC",
+   "d": "X",
+   "en": "In 'Back to the Future', what speed must the DeLorean reach to time travel?",
+   "ms": "Dalam 'Back to the Future', apakah kelajuan yang mesti dicapai DeLorean untuk mengembara masa?",
+   "o": [
+    [
+     "66 mph",
+     "66 batu sejam"
+    ],
+    [
+     "121 mph",
+     "121 batu sejam"
+    ],
+    [
+     "99 mph",
+     "99 batu sejam"
+    ],
+    [
+     "88 mph",
+     "88 batu sejam"
+    ]
+   ],
+   "a": 3,
+   "xe": "It also needs 1.21 gigawatts.",
+   "xm": "Ia juga memerlukan 1.21 gigawatt."
+  },
+  {
+   "k": "me2-216",
+   "t": "MC",
+   "d": "X",
+   "en": "In 'The Lord of the Rings', what is the name of Aragorn's reforged sword?",
+   "ms": "Dalam 'The Lord of the Rings', apakah nama pedang Aragorn yang ditempa semula?",
+   "o": [
+    [
+     "Narsil",
+     "Narsil"
+    ],
+    [
+     "Sting",
+     "Sting"
+    ],
+    [
+     "Glamdring",
+     "Glamdring"
+    ],
+    [
+     "Andúril",
+     "Andúril"
+    ]
+   ],
+   "a": 3,
+   "xe": "Andúril is forged from the shards of Narsil.",
+   "xm": "Andúril ditempa daripada serpihan Narsil."
+  },
+  {
+   "k": "me2-217",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of Bilbo's sword, later given to Frodo?",
+   "ms": "Apakah nama pedang Bilbo yang kemudian diberi kepada Frodo?",
+   "o": [
+    [
+     "Glamdring",
+     "Glamdring"
+    ],
+    [
+     "Sting",
+     "Sting"
+    ],
+    [
+     "Andúril",
+     "Andúril"
+    ],
+    [
+     "Orcrist",
+     "Orcrist"
+    ]
+   ],
+   "a": 1,
+   "xe": "It glows blue when orcs are near.",
+   "xm": "Ia bercahaya biru apabila orc berdekatan."
+  },
+  {
+   "k": "me2-218",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 'Star Wars' film first introduced Yoda?",
+   "ms": "Filem 'Star Wars' manakah pertama memperkenalkan Yoda?",
+   "o": [
+    [
+     "The Empire Strikes Back",
+     "The Empire Strikes Back"
+    ],
+    [
+     "Return of the Jedi",
+     "Return of the Jedi"
+    ],
+    [
+     "A New Hope",
+     "A New Hope"
+    ],
+    [
+     "The Phantom Menace",
+     "The Phantom Menace"
+    ]
+   ],
+   "a": 0,
+   "xe": "Released in 1980.",
+   "xm": "Ditayangkan pada 1980."
+  },
+  {
+   "k": "me2-219",
+   "t": "MC",
+   "d": "X",
+   "en": "In 'Star Wars', what is the name of the Wookiee co-pilot of the Millennium Falcon?",
+   "ms": "Dalam 'Star Wars', apakah nama Wookiee pembantu juruterbang Millennium Falcon?",
+   "o": [
+    [
+     "Greedo",
+     "Greedo"
+    ],
+    [
+     "Tarfful",
+     "Tarfful"
+    ],
+    [
+     "Chewbacca",
+     "Chewbacca"
+    ],
+    [
+     "Wicket",
+     "Wicket"
+    ]
+   ],
+   "a": 2,
+   "xe": "Chewie is over 200 years old.",
+   "xm": "Chewie berumur lebih 200 tahun."
+  },
+  {
+   "k": "me2-220",
+   "t": "TF",
+   "d": "X",
+   "en": "Stan Lee co-created the X-Men with Jack Kirby.",
+   "ms": "Stan Lee mencipta X-Men bersama Jack Kirby.",
+   "a": true,
+   "xe": "The X-Men debuted in 1963.",
+   "xm": "X-Men muncul pertama pada 1963."
+  },
+  {
+   "k": "me2-221",
+   "t": "TF",
+   "d": "X",
+   "en": "Superman first appeared in comics after Batman.",
+   "ms": "Superman muncul dalam komik selepas Batman.",
+   "a": false,
+   "xe": "Superman came first (1938); Batman followed in 1939.",
+   "xm": "Superman dahulu (1938); Batman pada 1939."
+  },
+  {
+   "k": "me2-222",
+   "t": "TF",
+   "d": "X",
+   "en": "Wolverine first appeared in an issue of 'The Incredible Hulk'.",
+   "ms": "Wolverine pertama kali muncul dalam satu terbitan 'The Incredible Hulk'.",
+   "a": true,
+   "xe": "He debuted in The Incredible Hulk #180–181 (1974).",
+   "xm": "Dia muncul dalam The Incredible Hulk #180–181 (1974)."
+  },
+  {
+   "k": "me2-223",
+   "t": "TF",
+   "d": "X",
+   "en": "Thanos was created by Jim Starlin.",
+   "ms": "Thanos dicipta oleh Jim Starlin.",
+   "a": true,
+   "xe": "He first appeared in Iron Man #55 (1973).",
+   "xm": "Dia muncul pertama dalam Iron Man #55 (1973)."
+  },
+  {
+   "k": "me2-224",
+   "t": "TF",
+   "d": "X",
+   "en": "Venom first appeared in the comics as a Fantastic Four villain.",
+   "ms": "Venom pertama kali muncul dalam komik sebagai penjahat Fantastic Four.",
+   "a": false,
+   "xe": "Venom is a Spider-Man villain, debuting in 1988.",
+   "xm": "Venom ialah penjahat Spider-Man, muncul pada 1988."
+  },
+  {
+   "k": "me2-225",
+   "t": "TF",
+   "d": "X",
+   "en": "Tom Holland's first appearance as Spider-Man was in 'Captain America: Civil War'.",
+   "ms": "Penampilan pertama Tom Holland sebagai Spider-Man adalah dalam 'Captain America: Civil War'.",
+   "a": true,
+   "xe": "That 2016 film came before 'Homecoming' (2017).",
+   "xm": "Filem 2016 itu sebelum 'Homecoming' (2017)."
+  },
+  {
+   "k": "me2-226",
+   "t": "TF",
+   "d": "X",
+   "en": "Nick Fury lost his eye to a Skrull.",
+   "ms": "Nick Fury kehilangan matanya kerana Skrull.",
+   "a": false,
+   "xe": "In 'Captain Marvel' it was the Flerken cat, Goose.",
+   "xm": "Dalam 'Captain Marvel' ia ialah kucing Flerken, Goose."
+  },
+  {
+   "k": "me2-227",
+   "t": "TF",
+   "d": "X",
+   "en": "'Black Panther' was the first superhero film nominated for Best Picture.",
+   "ms": "'Black Panther' ialah filem wira super pertama dicalonkan untuk Filem Terbaik.",
+   "a": true,
+   "xe": "It was nominated at the 2019 Oscars.",
+   "xm": "Ia dicalonkan di Oscar 2019."
+  },
+  {
+   "k": "me2-228",
+   "t": "TF",
+   "d": "X",
+   "en": "Joaquin Phoenix's 'Joker' was the first R-rated film to make US$1 billion.",
+   "ms": "'Joker' lakonan Joaquin Phoenix ialah filem R pertama mencecah AS$1 bilion.",
+   "a": true,
+   "xe": "'Joker' (2019) passed US$1 billion worldwide.",
+   "xm": "'Joker' (2019) melepasi AS$1 bilion di seluruh dunia."
+  },
+  {
+   "k": "me2-229",
+   "t": "TF",
+   "d": "X",
+   "en": "Hal Jordan is the only human Green Lantern.",
+   "ms": "Hal Jordan ialah satu-satunya Green Lantern manusia.",
+   "a": false,
+   "xe": "John Stewart, Guy Gardner, Kyle Rayner and others are human Lanterns too.",
+   "xm": "John Stewart, Guy Gardner, Kyle Rayner dan lain-lain juga Lantern manusia."
+  },
+  {
+   "k": "me2-230",
+   "t": "TF",
+   "d": "X",
+   "en": "The Teen Titans include Robin, Starfire and Raven.",
+   "ms": "Teen Titans termasuk Robin, Starfire dan Raven.",
+   "a": true,
+   "xe": "Also Beast Boy and Cyborg.",
+   "xm": "Juga Beast Boy dan Cyborg."
+  },
+  {
+   "k": "me2-231",
+   "t": "TF",
+   "d": "X",
+   "en": "Ben Affleck played Daredevil before playing Batman.",
+   "ms": "Ben Affleck memegang watak Daredevil sebelum Batman.",
+   "a": true,
+   "xe": "'Daredevil' (2003), then Batman from 2016.",
+   "xm": "'Daredevil' (2003), kemudian Batman dari 2016."
+  },
+  {
+   "k": "me2-232",
+   "t": "TF",
+   "d": "X",
+   "en": "Christopher Reeve and Henry Cavill both played Superman in films directed by Zack Snyder.",
+   "ms": "Christopher Reeve dan Henry Cavill sama-sama memegang watak Superman dalam filem arahan Zack Snyder.",
+   "a": false,
+   "xe": "Reeve's films were directed by Richard Donner and others.",
+   "xm": "Filem Reeve diarahkan oleh Richard Donner dan lain-lain."
+  },
+  {
+   "k": "me2-233",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many films make up the MCU's 'Infinity Saga' (Phases One to Three)?",
+   "ms": "Berapakah bilangan filem dalam 'Infinity Saga' MCU (Fasa Satu hingga Tiga)?",
+   "a": 23,
+   "xe": "From 'Iron Man' (2008) to 'Far From Home' (2019).",
+   "xm": "Dari 'Iron Man' (2008) hingga 'Far From Home' (2019)."
+  },
+  {
+   "k": "me2-234",
+   "t": "NUM",
+   "d": "X",
+   "en": "In which year did Spider-Man first appear in comics?",
+   "ms": "Pada tahun berapakah Spider-Man pertama muncul dalam komik?",
+   "a": 1962,
+   "xe": "Amazing Fantasy #15, August 1962.",
+   "xm": "Amazing Fantasy #15, Ogos 1962."
+  },
+  {
+   "k": "me2-235",
+   "t": "NUM",
+   "d": "X",
+   "en": "In which year did Superman first appear in comics?",
+   "ms": "Pada tahun berapakah Superman pertama muncul dalam komik?",
+   "a": 1938,
+   "xe": "Action Comics #1.",
+   "xm": "Action Comics #1."
+  },
+  {
+   "k": "me2-236",
+   "t": "NUM",
+   "d": "X",
+   "en": "In which year was the first 'Iron Man' film released?",
+   "ms": "Pada tahun berapakah filem 'Iron Man' pertama ditayangkan?",
+   "a": 2008,
+   "xe": "It launched the MCU.",
+   "xm": "Ia melancarkan MCU."
+  },
+  {
+   "k": "me2-237",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of Thor's axe-like weapon forged in 'Infinity War'?",
+   "ms": "Apakah nama senjata kapak Thor yang ditempa dalam 'Infinity War'?",
+   "o": [
+    [
+     "Gungnir",
+     "Gungnir"
+    ],
+    [
+     "Hofund",
+     "Hofund"
+    ],
+    [
+     "Jarnbjorn",
+     "Jarnbjorn"
+    ],
+    [
+     "Stormbreaker",
+     "Stormbreaker"
+    ]
+   ],
+   "a": 3,
+   "xe": "Its handle was made from Groot's arm.",
+   "xm": "Pemegangnya diperbuat daripada lengan Groot."
+  }
+ ]
+}

@@ -1,0 +1,4999 @@
+{
+ "category": "sports-gaming",
+ "status": "A",
+ "questions": [
+  {
+   "k": "sg2-001",
+   "t": "MC",
+   "d": "H",
+   "en": "In which sport is the Davis Cup contested?",
+   "ms": "Dalam sukan manakah Piala Davis dipertandingkan?",
+   "o": [
+    [
+     "Badminton",
+     "Badminton"
+    ],
+    [
+     "Squash",
+     "Squash"
+    ],
+    [
+     "Golf",
+     "Golf"
+    ],
+    [
+     "Tennis",
+     "Tenis"
+    ]
+   ],
+   "a": 3,
+   "xe": "A men's international team event.",
+   "xm": "Acara pasukan antarabangsa lelaki."
+  },
+  {
+   "k": "sg2-002",
+   "t": "MC",
+   "d": "H",
+   "en": "In which sport is the Uber Cup contested?",
+   "ms": "Dalam sukan manakah Piala Uber dipertandingkan?",
+   "o": [
+    [
+     "Squash",
+     "Squash"
+    ],
+    [
+     "Tennis",
+     "Tenis"
+    ],
+    [
+     "Table tennis",
+     "Ping pong"
+    ],
+    [
+     "Badminton",
+     "Badminton"
+    ]
+   ],
+   "a": 3,
+   "xe": "The women's world team championship.",
+   "xm": "Kejohanan pasukan dunia wanita."
+  },
+  {
+   "k": "sg2-003",
+   "t": "MC",
+   "d": "H",
+   "en": "Which sport is the Sudirman Cup for?",
+   "ms": "Untuk sukan manakah Piala Sudirman?",
+   "o": [
+    [
+     "Squash",
+     "Squash"
+    ],
+    [
+     "Sepak takraw",
+     "Sepak takraw"
+    ],
+    [
+     "Badminton",
+     "Badminton"
+    ],
+    [
+     "Table tennis",
+     "Ping pong"
+    ]
+   ],
+   "a": 2,
+   "xe": "A mixed team badminton event.",
+   "xm": "Acara pasukan campuran badminton."
+  },
+  {
+   "k": "sg2-004",
+   "t": "MC",
+   "d": "H",
+   "en": "In which sport is the America's Cup contested?",
+   "ms": "Dalam sukan manakah Piala America dipertandingkan?",
+   "o": [
+    [
+     "Polo",
+     "Polo"
+    ],
+    [
+     "Sailing",
+     "Belayar"
+    ],
+    [
+     "Golf",
+     "Golf"
+    ],
+    [
+     "Rowing",
+     "Mendayung"
+    ]
+   ],
+   "a": 1,
+   "xe": "The oldest trophy in international sport.",
+   "xm": "Trofi tertua dalam sukan antarabangsa."
+  },
+  {
+   "k": "sg2-005",
+   "t": "MC",
+   "d": "H",
+   "en": "In which sport do teams compete for the Webb Ellis Cup?",
+   "ms": "Dalam sukan manakah pasukan bersaing untuk Piala Webb Ellis?",
+   "o": [
+    [
+     "Hockey",
+     "Hoki"
+    ],
+    [
+     "Football",
+     "Bola sepak"
+    ],
+    [
+     "Rugby union",
+     "Ragbi kesatuan"
+    ],
+    [
+     "Cricket",
+     "Kriket"
+    ]
+   ],
+   "a": 2,
+   "xe": "The Rugby World Cup trophy.",
+   "xm": "Trofi Piala Dunia Ragbi."
+  },
+  {
+   "k": "sg2-006",
+   "t": "MC",
+   "d": "H",
+   "en": "In which sport do players compete for the Claret Jug at The Open?",
+   "ms": "Dalam sukan manakah pemain bersaing untuk Claret Jug di The Open?",
+   "o": [
+    [
+     "Golf",
+     "Golf"
+    ],
+    [
+     "Horse racing",
+     "Lumba kuda"
+    ],
+    [
+     "Tennis",
+     "Tenis"
+    ],
+    [
+     "Snooker",
+     "Snooker"
+    ]
+   ],
+   "a": 0,
+   "xe": "The oldest golf major.",
+   "xm": "Kejohanan utama golf tertua."
+  },
+  {
+   "k": "sg2-007",
+   "t": "MC",
+   "d": "H",
+   "en": "Which golf major is played every year at Augusta National?",
+   "ms": "Kejohanan utama golf manakah dimainkan setiap tahun di Augusta National?",
+   "o": [
+    [
+     "US Open",
+     "US Open"
+    ],
+    [
+     "The Masters",
+     "The Masters"
+    ],
+    [
+     "PGA Championship",
+     "PGA Championship"
+    ],
+    [
+     "The Open",
+     "The Open"
+    ]
+   ],
+   "a": 1,
+   "xe": "Winners receive a green jacket.",
+   "xm": "Pemenang menerima jaket hijau."
+  },
+  {
+   "k": "sg2-008",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a score of three under par on a golf hole called?",
+   "ms": "Apakah nama skor tiga bawah par pada satu lubang golf?",
+   "o": [
+    [
+     "Condor",
+     "Condor"
+    ],
+    [
+     "Eagle",
+     "Helang"
+    ],
+    [
+     "Albatross (double eagle)",
+     "Albatros"
+    ],
+    [
+     "Birdie",
+     "Birdie"
+    ]
+   ],
+   "a": 2,
+   "xe": "Very rare.",
+   "xm": "Sangat jarang."
+  },
+  {
+   "k": "sg2-009",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'hole in one' in golf?",
+   "ms": "Apakah 'hole in one' dalam golf?",
+   "o": [
+    [
+     "Losing the ball",
+     "Kehilangan bola"
+    ],
+    [
+     "A penalty shot",
+     "Pukulan penalti"
+    ],
+    [
+     "Getting the ball in with the first shot",
+     "Memasukkan bola dengan pukulan pertama"
+    ],
+    [
+     "Hitting a tree",
+     "Mengena pokok"
+    ]
+   ],
+   "a": 2,
+   "xe": "Also called an ace.",
+   "xm": "Juga dipanggil ace."
+  },
+  {
+   "k": "sg2-010",
+   "t": "MC",
+   "d": "H",
+   "en": "In tennis, what is it called when the server wins a point without the receiver touching the ball?",
+   "ms": "Dalam tenis, apakah nama apabila pembuat servis memenangi mata tanpa bola disentuh penerima?",
+   "o": [
+    [
+     "Deuce",
+     "Deuce"
+    ],
+    [
+     "Fault",
+     "Fault"
+    ],
+    [
+     "Let",
+     "Let"
+    ],
+    [
+     "Ace",
+     "Ace"
+    ]
+   ],
+   "a": 3,
+   "xe": "A 'let' is a replayed serve.",
+   "xm": "'Let' ialah servis yang diulang."
+  },
+  {
+   "k": "sg2-011",
+   "t": "MC",
+   "d": "H",
+   "en": "In tennis, what is the term for two faults in a row?",
+   "ms": "Dalam tenis, apakah istilah dua kesalahan servis berturut-turut?",
+   "o": [
+    [
+     "Let",
+     "Let"
+    ],
+    [
+     "Ace",
+     "Ace"
+    ],
+    [
+     "Double fault",
+     "Kesalahan berganda"
+    ],
+    [
+     "Break",
+     "Break"
+    ]
+   ],
+   "a": 2,
+   "xe": "The server loses the point.",
+   "xm": "Pembuat servis kehilangan mata."
+  },
+  {
+   "k": "sg2-012",
+   "t": "MC",
+   "d": "H",
+   "en": "Which tennis Grand Slam is played on hard courts in Melbourne?",
+   "ms": "Grand Slam tenis manakah dimainkan di gelanggang keras di Melbourne?",
+   "o": [
+    [
+     "French Open",
+     "Terbuka Perancis"
+    ],
+    [
+     "Wimbledon",
+     "Wimbledon"
+    ],
+    [
+     "Australian Open",
+     "Terbuka Australia"
+    ],
+    [
+     "US Open",
+     "Terbuka AS"
+    ]
+   ],
+   "a": 2,
+   "xe": "Held every January.",
+   "xm": "Diadakan setiap Januari."
+  },
+  {
+   "k": "sg2-013",
+   "t": "MC",
+   "d": "H",
+   "en": "In badminton, how many points are needed to win a game (standard rules)?",
+   "ms": "Dalam badminton, berapakah mata diperlukan untuk memenangi satu set (peraturan biasa)?",
+   "o": [
+    [
+     "25",
+     "25"
+    ],
+    [
+     "11",
+     "11"
+    ],
+    [
+     "21",
+     "21"
+    ],
+    [
+     "15",
+     "15"
+    ]
+   ],
+   "a": 2,
+   "xe": "With a two-point lead, capped at 30.",
+   "xm": "Dengan kelebihan dua mata, maksimum 30."
+  },
+  {
+   "k": "sg2-014",
+   "t": "MC",
+   "d": "H",
+   "en": "In table tennis, how many points win a game?",
+   "ms": "Dalam ping pong, berapakah mata untuk memenangi satu set?",
+   "o": [
+    [
+     "21",
+     "21"
+    ],
+    [
+     "15",
+     "15"
+    ],
+    [
+     "10",
+     "10"
+    ],
+    [
+     "11",
+     "11"
+    ]
+   ],
+   "a": 3,
+   "xe": "Changed from 21 in 2001.",
+   "xm": "Ditukar daripada 21 pada 2001."
+  },
+  {
+   "k": "sg2-015",
+   "t": "MC",
+   "d": "H",
+   "en": "In squash, what is the area at the front wall bottom called that is out of play?",
+   "ms": "Dalam skuasy, apakah nama kawasan di bahagian bawah dinding hadapan yang di luar permainan?",
+   "o": [
+    [
+     "The box",
+     "Kotak"
+    ],
+    [
+     "The board line",
+     "Garisan papan"
+    ],
+    [
+     "The tin",
+     "Tin"
+    ],
+    [
+     "The T",
+     "T"
+    ]
+   ],
+   "a": 2,
+   "xe": "Hitting the tin loses the rally.",
+   "xm": "Mengena tin bermaksud kalah rali."
+  },
+  {
+   "k": "sg2-016",
+   "t": "MC",
+   "d": "H",
+   "en": "In basketball, how many points is a shot from beyond the arc worth?",
+   "ms": "Dalam bola keranjang, berapakah mata untuk jaringan dari luar garisan lengkung?",
+   "o": [
+    [
+     "2",
+     "2"
+    ],
+    [
+     "4",
+     "4"
+    ],
+    [
+     "1",
+     "1"
+    ],
+    [
+     "3",
+     "3"
+    ]
+   ],
+   "a": 3,
+   "xe": "The three-point line.",
+   "xm": "Garisan tiga mata."
+  },
+  {
+   "k": "sg2-017",
+   "t": "MC",
+   "d": "H",
+   "en": "In basketball, how many points is a free throw worth?",
+   "ms": "Dalam bola keranjang, berapakah mata untuk lontaran bebas?",
+   "o": [
+    [
+     "2",
+     "2"
+    ],
+    [
+     "0",
+     "0"
+    ],
+    [
+     "1",
+     "1"
+    ],
+    [
+     "3",
+     "3"
+    ]
+   ],
+   "a": 2,
+   "xe": "Taken from the foul line.",
+   "xm": "Diambil dari garisan kekasaran."
+  },
+  {
+   "k": "sg2-018",
+   "t": "MC",
+   "d": "H",
+   "en": "Which NBA player was nicknamed 'Air Jordan'?",
+   "ms": "Pemain NBA manakah digelar 'Air Jordan'?",
+   "o": [
+    [
+     "Michael Jordan",
+     "Michael Jordan"
+    ],
+    [
+     "Scottie Pippen",
+     "Scottie Pippen"
+    ],
+    [
+     "Kobe Bryant",
+     "Kobe Bryant"
+    ],
+    [
+     "LeBron James",
+     "LeBron James"
+    ]
+   ],
+   "a": 0,
+   "xe": "Also the name of his Nike shoes.",
+   "xm": "Juga nama kasut Nike miliknya."
+  },
+  {
+   "k": "sg2-019",
+   "t": "MC",
+   "d": "H",
+   "en": "Which NBA star was nicknamed 'Black Mamba'?",
+   "ms": "Bintang NBA manakah digelar 'Black Mamba'?",
+   "o": [
+    [
+     "Kobe Bryant",
+     "Kobe Bryant"
+    ],
+    [
+     "Michael Jordan",
+     "Michael Jordan"
+    ],
+    [
+     "Kevin Durant",
+     "Kevin Durant"
+    ],
+    [
+     "Shaquille O'Neal",
+     "Shaquille O'Neal"
+    ]
+   ],
+   "a": 0,
+   "xe": "He played his whole career for the Lakers.",
+   "xm": "Beliau bermain sepanjang kerjaya untuk Lakers."
+  },
+  {
+   "k": "sg2-020",
+   "t": "MC",
+   "d": "H",
+   "en": "Which NBA player is famous for long-range three-pointers with the Golden State Warriors?",
+   "ms": "Pemain NBA manakah terkenal dengan jaringan tiga mata jarak jauh bersama Golden State Warriors?",
+   "o": [
+    [
+     "Stephen Curry",
+     "Stephen Curry"
+    ],
+    [
+     "Damian Lillard",
+     "Damian Lillard"
+    ],
+    [
+     "James Harden",
+     "James Harden"
+    ],
+    [
+     "Kevin Durant",
+     "Kevin Durant"
+    ]
+   ],
+   "a": 0,
+   "xe": "He holds the NBA record for career threes.",
+   "xm": "Beliau memegang rekod NBA jaringan tiga mata kerjaya."
+  },
+  {
+   "k": "sg2-021",
+   "t": "MC",
+   "d": "H",
+   "en": "In American football, how many points is a field goal worth?",
+   "ms": "Dalam bola sepak Amerika, berapakah mata untuk gol padang?",
+   "o": [
+    [
+     "2",
+     "2"
+    ],
+    [
+     "3",
+     "3"
+    ],
+    [
+     "6",
+     "6"
+    ],
+    [
+     "1",
+     "1"
+    ]
+   ],
+   "a": 1,
+   "xe": "A touchdown is worth 6.",
+   "xm": "Touchdown bernilai 6."
+  },
+  {
+   "k": "sg2-022",
+   "t": "MC",
+   "d": "H",
+   "en": "In ice hockey, how many players per team are on the ice, including the goalie?",
+   "ms": "Dalam hoki ais, berapakah pemain setiap pasukan di atas ais termasuk penjaga gol?",
+   "o": [
+    [
+     "11",
+     "11"
+    ],
+    [
+     "7",
+     "7"
+    ],
+    [
+     "6",
+     "6"
+    ],
+    [
+     "5",
+     "5"
+    ]
+   ],
+   "a": 2,
+   "xe": "Five skaters and a goalie.",
+   "xm": "Lima pemain dan seorang penjaga gol."
+  },
+  {
+   "k": "sg2-023",
+   "t": "MC",
+   "d": "H",
+   "en": "In baseball, how many strikes make an out?",
+   "ms": "Dalam besbol, berapakah 'strike' untuk satu 'out'?",
+   "o": [
+    [
+     "4",
+     "4"
+    ],
+    [
+     "3",
+     "3"
+    ],
+    [
+     "5",
+     "5"
+    ],
+    [
+     "2",
+     "2"
+    ]
+   ],
+   "a": 1,
+   "xe": "'Three strikes and you're out'.",
+   "xm": "'Three strikes and you're out'."
+  },
+  {
+   "k": "sg2-024",
+   "t": "MC",
+   "d": "H",
+   "en": "In baseball, how many balls give the batter a walk?",
+   "ms": "Dalam besbol, berapakah 'ball' untuk pemukul berjalan ke bes?",
+   "o": [
+    [
+     "4",
+     "4"
+    ],
+    [
+     "2",
+     "2"
+    ],
+    [
+     "3",
+     "3"
+    ],
+    [
+     "5",
+     "5"
+    ]
+   ],
+   "a": 0,
+   "xe": "Called a 'base on balls'.",
+   "xm": "Dipanggil 'base on balls'."
+  },
+  {
+   "k": "sg2-025",
+   "t": "MC",
+   "d": "H",
+   "en": "In cricket, what is it called when a batter scores 100 runs?",
+   "ms": "Dalam kriket, apakah nama apabila pemukul mencatat 100 larian?",
+   "o": [
+    [
+     "A century",
+     "Century (abad)"
+    ],
+    [
+     "A maiden",
+     "Maiden"
+    ],
+    [
+     "A double",
+     "Berganda"
+    ],
+    [
+     "A ton-up",
+     "Ton-up"
+    ]
+   ],
+   "a": 0,
+   "xe": "Also called a 'ton'.",
+   "xm": "Juga dipanggil 'ton'."
+  },
+  {
+   "k": "sg2-026",
+   "t": "MC",
+   "d": "H",
+   "en": "In cricket, what is an over with no runs conceded called?",
+   "ms": "Dalam kriket, apakah nama over tanpa larian?",
+   "o": [
+    [
+     "Wicket over",
+     "Over wiket"
+    ],
+    [
+     "Dead over",
+     "Over mati"
+    ],
+    [
+     "Duck",
+     "Itik (duck)"
+    ],
+    [
+     "Maiden over",
+     "Maiden over"
+    ]
+   ],
+   "a": 3,
+   "xe": "A batter out for zero scores a 'duck'.",
+   "xm": "Pemukul keluar dengan kosong dapat 'duck'."
+  },
+  {
+   "k": "sg2-027",
+   "t": "MC",
+   "d": "H",
+   "en": "In cricket, how many runs is a ball hit over the boundary without bouncing?",
+   "ms": "Dalam kriket, berapakah larian untuk bola dipukul melepasi sempadan tanpa melantun?",
+   "o": [
+    [
+     "5",
+     "5"
+    ],
+    [
+     "6",
+     "6"
+    ],
+    [
+     "8",
+     "8"
+    ],
+    [
+     "4",
+     "4"
+    ]
+   ],
+   "a": 1,
+   "xe": "A boundary along the ground is 4.",
+   "xm": "Sempadan di atas tanah ialah 4."
+  },
+  {
+   "k": "sg2-028",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country has won the most men's Cricket World Cups?",
+   "ms": "Negara manakah paling banyak memenangi Piala Dunia Kriket lelaki?",
+   "o": [
+    [
+     "Australia",
+     "Australia"
+    ],
+    [
+     "England",
+     "England"
+    ],
+    [
+     "West Indies",
+     "Hindia Barat"
+    ],
+    [
+     "India",
+     "India"
+    ]
+   ],
+   "a": 0,
+   "xe": "Six titles as of 2023.",
+   "xm": "Enam gelaran setakat 2023.",
+   "s": "R"
+  },
+  {
+   "k": "sg2-029",
+   "t": "MC",
+   "d": "H",
+   "en": "In rugby, how many points is a try worth in rugby union?",
+   "ms": "Dalam ragbi kesatuan, berapakah mata untuk satu 'try'?",
+   "o": [
+    [
+     "7",
+     "7"
+    ],
+    [
+     "4",
+     "4"
+    ],
+    [
+     "3",
+     "3"
+    ],
+    [
+     "5",
+     "5"
+    ]
+   ],
+   "a": 3,
+   "xe": "A conversion adds 2.",
+   "xm": "Penukaran menambah 2."
+  },
+  {
+   "k": "sg2-030",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the traditional Māori war dance performed by New Zealand's rugby team?",
+   "ms": "Apakah tarian perang tradisional Māori yang dipersembahkan pasukan ragbi New Zealand?",
+   "o": [
+    [
+     "Kapa",
+     "Kapa"
+    ],
+    [
+     "Haka",
+     "Haka"
+    ],
+    [
+     "Sipi Tau",
+     "Sipi Tau"
+    ],
+    [
+     "Siva Tau",
+     "Siva Tau"
+    ]
+   ],
+   "a": 1,
+   "xe": "The All Blacks perform it before matches.",
+   "xm": "All Blacks mempersembahkannya sebelum perlawanan."
+  },
+  {
+   "k": "sg2-031",
+   "t": "MC",
+   "d": "H",
+   "en": "In football, what is the maximum number of substitutes normally allowed in a match since 2022?",
+   "ms": "Dalam bola sepak, berapakah bilangan maksimum pemain gantian biasanya dibenarkan sejak 2022?",
+   "o": [
+    [
+     "5",
+     "5"
+    ],
+    [
+     "6",
+     "6"
+    ],
+    [
+     "3",
+     "3"
+    ],
+    [
+     "4",
+     "4"
+    ]
+   ],
+   "a": 0,
+   "xe": "Made permanent by IFAB in 2022.",
+   "xm": "Dijadikan kekal oleh IFAB pada 2022."
+  },
+  {
+   "k": "sg2-032",
+   "t": "MC",
+   "d": "H",
+   "en": "In football, what does a red card mean?",
+   "ms": "Dalam bola sepak, apakah maksud kad merah?",
+   "o": [
+    [
+     "A warning",
+     "Amaran"
+    ],
+    [
+     "A penalty kick",
+     "Sepakan penalti"
+    ],
+    [
+     "A goal is cancelled",
+     "Gol dibatalkan"
+    ],
+    [
+     "The player is sent off",
+     "Pemain dibuang padang"
+    ]
+   ],
+   "a": 3,
+   "xe": "Two yellow cards also make a red.",
+   "xm": "Dua kad kuning juga menjadi kad merah."
+  },
+  {
+   "k": "sg2-033",
+   "t": "MC",
+   "d": "H",
+   "en": "In football, what is the 'offside' rule about?",
+   "ms": "Dalam bola sepak, apakah tujuan peraturan 'ofsaid'?",
+   "o": [
+    [
+     "Tackling from behind",
+     "Terjahan dari belakang"
+    ],
+    [
+     "Being behind the last defender when the ball is played",
+     "Berada di belakang pertahanan terakhir semasa bola dihantar"
+    ],
+    [
+     "Touching the ball with hands",
+     "Menyentuh bola dengan tangan"
+    ],
+    [
+     "Kicking the ball out",
+     "Menendang bola keluar"
+    ]
+   ],
+   "a": 1,
+   "xe": "It stops players waiting near goal.",
+   "xm": "Ia menghalang pemain menunggu berhampiran gol."
+  },
+  {
+   "k": "sg2-034",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country hosted the 2014 FIFA World Cup?",
+   "ms": "Negara manakah menjadi tuan rumah Piala Dunia FIFA 2014?",
+   "o": [
+    [
+     "Brazil",
+     "Brazil"
+    ],
+    [
+     "South Africa",
+     "Afrika Selatan"
+    ],
+    [
+     "Russia",
+     "Rusia"
+    ],
+    [
+     "Germany",
+     "Jerman"
+    ]
+   ],
+   "a": 0,
+   "xe": "Germany won the final in Rio.",
+   "xm": "Jerman menang perlawanan akhir di Rio."
+  },
+  {
+   "k": "sg2-035",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country won the 2022 FIFA World Cup?",
+   "ms": "Negara manakah memenangi Piala Dunia FIFA 2022?",
+   "o": [
+    [
+     "France",
+     "Perancis"
+    ],
+    [
+     "Brazil",
+     "Brazil"
+    ],
+    [
+     "Argentina",
+     "Argentina"
+    ],
+    [
+     "Croatia",
+     "Croatia"
+    ]
+   ],
+   "a": 2,
+   "xe": "They beat France on penalties.",
+   "xm": "Mereka menewaskan Perancis melalui penalti."
+  },
+  {
+   "k": "sg2-036",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country hosted the 2018 FIFA World Cup?",
+   "ms": "Negara manakah menjadi tuan rumah Piala Dunia FIFA 2018?",
+   "o": [
+    [
+     "Germany",
+     "Jerman"
+    ],
+    [
+     "Brazil",
+     "Brazil"
+    ],
+    [
+     "Qatar",
+     "Qatar"
+    ],
+    [
+     "Russia",
+     "Rusia"
+    ]
+   ],
+   "a": 3,
+   "xe": "France won the trophy.",
+   "xm": "Perancis memenangi trofi."
+  },
+  {
+   "k": "sg2-037",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Italian club is nicknamed 'The Old Lady'?",
+   "ms": "Kelab Itali manakah digelar 'The Old Lady'?",
+   "o": [
+    [
+     "AC Milan",
+     "AC Milan"
+    ],
+    [
+     "Juventus",
+     "Juventus"
+    ],
+    [
+     "AS Roma",
+     "AS Roma"
+    ],
+    [
+     "Inter Milan",
+     "Inter Milan"
+    ]
+   ],
+   "a": 1,
+   "xe": "'La Vecchia Signora' in Italian.",
+   "xm": "'La Vecchia Signora' dalam bahasa Itali."
+  },
+  {
+   "k": "sg2-038",
+   "t": "MC",
+   "d": "H",
+   "en": "Which German club has won the most Bundesliga titles?",
+   "ms": "Kelab Jerman manakah paling banyak memenangi gelaran Bundesliga?",
+   "o": [
+    [
+     "Borussia Dortmund",
+     "Borussia Dortmund"
+    ],
+    [
+     "Bayern Munich",
+     "Bayern Munich"
+    ],
+    [
+     "Schalke 04",
+     "Schalke 04"
+    ],
+    [
+     "Hamburg",
+     "Hamburg"
+    ]
+   ],
+   "a": 1,
+   "xe": "They have over 30 titles.",
+   "xm": "Mereka mempunyai lebih 30 gelaran."
+  },
+  {
+   "k": "sg2-039",
+   "t": "MC",
+   "d": "H",
+   "en": "Which French club is based in the capital and plays at the Parc des Princes?",
+   "ms": "Kelab Perancis manakah berpangkalan di ibu negara dan bermain di Parc des Princes?",
+   "o": [
+    [
+     "Paris Saint-Germain",
+     "Paris Saint-Germain"
+    ],
+    [
+     "Olympique de Marseille",
+     "Olympique de Marseille"
+    ],
+    [
+     "AS Monaco",
+     "AS Monaco"
+    ],
+    [
+     "Olympique Lyonnais",
+     "Olympique Lyonnais"
+    ]
+   ],
+   "a": 0,
+   "xe": "Known as PSG.",
+   "xm": "Dikenali sebagai PSG."
+  },
+  {
+   "k": "sg2-040",
+   "t": "MC",
+   "d": "H",
+   "en": "Which English club plays at Stamford Bridge?",
+   "ms": "Kelab Inggeris manakah bermain di Stamford Bridge?",
+   "o": [
+    [
+     "Arsenal",
+     "Arsenal"
+    ],
+    [
+     "Chelsea",
+     "Chelsea"
+    ],
+    [
+     "Tottenham Hotspur",
+     "Tottenham Hotspur"
+    ],
+    [
+     "Fulham",
+     "Fulham"
+    ]
+   ],
+   "a": 1,
+   "xe": "In west London.",
+   "xm": "Di barat London."
+  },
+  {
+   "k": "sg2-041",
+   "t": "MC",
+   "d": "H",
+   "en": "Which English club plays at the Etihad Stadium?",
+   "ms": "Kelab Inggeris manakah bermain di Stadium Etihad?",
+   "o": [
+    [
+     "Manchester United",
+     "Manchester United"
+    ],
+    [
+     "Manchester City",
+     "Manchester City"
+    ],
+    [
+     "Newcastle United",
+     "Newcastle United"
+    ],
+    [
+     "Aston Villa",
+     "Aston Villa"
+    ]
+   ],
+   "a": 1,
+   "xe": "Nicknamed 'The Citizens'.",
+   "xm": "Digelar 'The Citizens'."
+  },
+  {
+   "k": "sg2-042",
+   "t": "MC",
+   "d": "H",
+   "en": "Which English club plays at Old Trafford?",
+   "ms": "Kelab Inggeris manakah bermain di Old Trafford?",
+   "o": [
+    [
+     "Manchester United",
+     "Manchester United"
+    ],
+    [
+     "Liverpool",
+     "Liverpool"
+    ],
+    [
+     "Manchester City",
+     "Manchester City"
+    ],
+    [
+     "Everton",
+     "Everton"
+    ]
+   ],
+   "a": 0,
+   "xe": "Called 'The Theatre of Dreams'.",
+   "xm": "Digelar 'The Theatre of Dreams'."
+  },
+  {
+   "k": "sg2-043",
+   "t": "MC",
+   "d": "H",
+   "en": "Which footballer is nicknamed 'CR7'?",
+   "ms": "Pemain bola sepak manakah digelar 'CR7'?",
+   "o": [
+    [
+     "Ronaldo Nazário",
+     "Ronaldo Nazário"
+    ],
+    [
+     "Ronaldinho",
+     "Ronaldinho"
+    ],
+    [
+     "Cristiano Ronaldo",
+     "Cristiano Ronaldo"
+    ],
+    [
+     "Neymar",
+     "Neymar"
+    ]
+   ],
+   "a": 2,
+   "xe": "Seven is his shirt number.",
+   "xm": "Tujuh nombor bajunya."
+  },
+  {
+   "k": "sg2-044",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Norwegian striker set a Premier League single-season scoring record in 2022–23?",
+   "ms": "Penyerang Norway manakah mencipta rekod jaringan semusim Liga Perdana pada 2022–23?",
+   "o": [
+    [
+     "Alexander Sørloth",
+     "Alexander Sørloth"
+    ],
+    [
+     "Martin Ødegaard",
+     "Martin Ødegaard"
+    ],
+    [
+     "Erling Haaland",
+     "Erling Haaland"
+    ],
+    [
+     "Ole Gunnar Solskjær",
+     "Ole Gunnar Solskjær"
+    ]
+   ],
+   "a": 2,
+   "xe": "He scored 36 league goals.",
+   "xm": "Beliau menjaringkan 36 gol liga."
+  },
+  {
+   "k": "sg2-045",
+   "t": "MC",
+   "d": "H",
+   "en": "Which French forward won the 2018 World Cup aged 19?",
+   "ms": "Penyerang Perancis manakah memenangi Piala Dunia 2018 pada usia 19 tahun?",
+   "o": [
+    [
+     "Olivier Giroud",
+     "Olivier Giroud"
+    ],
+    [
+     "Karim Benzema",
+     "Karim Benzema"
+    ],
+    [
+     "Kylian Mbappé",
+     "Kylian Mbappé"
+    ],
+    [
+     "Antoine Griezmann",
+     "Antoine Griezmann"
+    ]
+   ],
+   "a": 2,
+   "xe": "He also scored a hat-trick in the 2022 final.",
+   "xm": "Beliau juga menjaringkan hatrik dalam final 2022."
+  },
+  {
+   "k": "sg2-046",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Egyptian winger is a star for Liverpool?",
+   "ms": "Pemain sayap Mesir manakah bintang Liverpool?",
+   "o": [
+    [
+     "Riyad Mahrez",
+     "Riyad Mahrez"
+    ],
+    [
+     "Achraf Hakimi",
+     "Achraf Hakimi"
+    ],
+    [
+     "Mohamed Salah",
+     "Mohamed Salah"
+    ],
+    [
+     "Sadio Mané",
+     "Sadio Mané"
+    ]
+   ],
+   "a": 2,
+   "xe": "Nicknamed 'The Egyptian King'.",
+   "xm": "Digelar 'The Egyptian King'."
+  },
+  {
+   "k": "sg2-047",
+   "t": "MC",
+   "d": "H",
+   "en": "Which sprinter is nicknamed 'Lightning Bolt'?",
+   "ms": "Pelari pecut manakah digelar 'Lightning Bolt'?",
+   "o": [
+    [
+     "Tyson Gay",
+     "Tyson Gay"
+    ],
+    [
+     "Usain Bolt",
+     "Usain Bolt"
+    ],
+    [
+     "Justin Gatlin",
+     "Justin Gatlin"
+    ],
+    [
+     "Yohan Blake",
+     "Yohan Blake"
+    ]
+   ],
+   "a": 1,
+   "xe": "Famous for his lightning pose.",
+   "xm": "Terkenal dengan gaya kilatnya."
+  },
+  {
+   "k": "sg2-048",
+   "t": "MC",
+   "d": "H",
+   "en": "In athletics, how many hurdles are in a 110 m hurdles race?",
+   "ms": "Dalam olahraga, berapakah pagar dalam lumba lari berpagar 110 m?",
+   "o": [
+    [
+     "8",
+     "8"
+    ],
+    [
+     "12",
+     "12"
+    ],
+    [
+     "6",
+     "6"
+    ],
+    [
+     "10",
+     "10"
+    ]
+   ],
+   "a": 3,
+   "xe": "Ten hurdles.",
+   "xm": "Sepuluh pagar."
+  },
+  {
+   "k": "sg2-049",
+   "t": "MC",
+   "d": "H",
+   "en": "How many events are in a decathlon?",
+   "ms": "Berapakah acara dalam dekatlon?",
+   "o": [
+    [
+     "8",
+     "8"
+    ],
+    [
+     "7",
+     "7"
+    ],
+    [
+     "10",
+     "10"
+    ],
+    [
+     "5",
+     "5"
+    ]
+   ],
+   "a": 2,
+   "xe": "'Deca' means ten.",
+   "xm": "'Deca' bermaksud sepuluh."
+  },
+  {
+   "k": "sg2-050",
+   "t": "MC",
+   "d": "H",
+   "en": "How many events are in a women's heptathlon?",
+   "ms": "Berapakah acara dalam heptatlon wanita?",
+   "o": [
+    [
+     "7",
+     "7"
+    ],
+    [
+     "5",
+     "5"
+    ],
+    [
+     "6",
+     "6"
+    ],
+    [
+     "10",
+     "10"
+    ]
+   ],
+   "a": 0,
+   "xe": "'Hepta' means seven.",
+   "xm": "'Hepta' bermaksud tujuh."
+  },
+  {
+   "k": "sg2-051",
+   "t": "MC",
+   "d": "H",
+   "en": "In which event do athletes use a pole to clear a high bar?",
+   "ms": "Dalam acara manakah atlet menggunakan galah untuk melepasi palang tinggi?",
+   "o": [
+    [
+     "High jump",
+     "Lompat tinggi"
+    ],
+    [
+     "Pole vault",
+     "Lompat bergalah"
+    ],
+    [
+     "Long jump",
+     "Lompat jauh"
+    ],
+    [
+     "Triple jump",
+     "Lompat kijang"
+    ]
+   ],
+   "a": 1,
+   "xe": "Armand Duplantis holds the world record.",
+   "xm": "Armand Duplantis memegang rekod dunia."
+  },
+  {
+   "k": "sg2-052",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of the high jump technique of going over backwards?",
+   "ms": "Apakah nama teknik lompat tinggi melepasi palang secara terlentang?",
+   "o": [
+    [
+     "Straddle",
+     "Straddle"
+    ],
+    [
+     "Scissors",
+     "Gunting"
+    ],
+    [
+     "Western roll",
+     "Gulingan barat"
+    ],
+    [
+     "Fosbury Flop",
+     "Fosbury Flop"
+    ]
+   ],
+   "a": 3,
+   "xe": "Named after Dick Fosbury, 1968.",
+   "xm": "Dinamakan sempena Dick Fosbury, 1968."
+  },
+  {
+   "k": "sg2-053",
+   "t": "MC",
+   "d": "H",
+   "en": "In swimming, which stroke is usually the fastest?",
+   "ms": "Dalam renang, gaya manakah biasanya paling laju?",
+   "o": [
+    [
+     "Breaststroke",
+     "Gaya kuak dada"
+    ],
+    [
+     "Butterfly",
+     "Kupu-kupu"
+    ],
+    [
+     "Freestyle (front crawl)",
+     "Gaya bebas"
+    ],
+    [
+     "Backstroke",
+     "Gaya kuak lentang"
+    ]
+   ],
+   "a": 2,
+   "xe": "Front crawl is the fastest stroke.",
+   "xm": "Kuak depan paling laju."
+  },
+  {
+   "k": "sg2-054",
+   "t": "MC",
+   "d": "H",
+   "en": "In an individual medley swimming race, which stroke comes first?",
+   "ms": "Dalam acara renang medley individu, gaya manakah yang pertama?",
+   "o": [
+    [
+     "Breaststroke",
+     "Kuak dada"
+    ],
+    [
+     "Freestyle",
+     "Gaya bebas"
+    ],
+    [
+     "Backstroke",
+     "Kuak lentang"
+    ],
+    [
+     "Butterfly",
+     "Kupu-kupu"
+    ]
+   ],
+   "a": 3,
+   "xe": "Order: fly, back, breast, free.",
+   "xm": "Susunan: kupu-kupu, lentang, dada, bebas."
+  },
+  {
+   "k": "sg2-055",
+   "t": "MC",
+   "d": "H",
+   "en": "In which sport might you perform a 'triple axel'?",
+   "ms": "Dalam sukan manakah anda mungkin melakukan 'triple axel'?",
+   "o": [
+    [
+     "Gymnastics",
+     "Gimnastik"
+    ],
+    [
+     "Snowboarding",
+     "Papan salji"
+    ],
+    [
+     "Diving",
+     "Terjun"
+    ],
+    [
+     "Figure skating",
+     "Luncur ais berirama"
+    ]
+   ],
+   "a": 3,
+   "xe": "A jump with three and a half turns.",
+   "xm": "Lompatan tiga setengah pusingan."
+  },
+  {
+   "k": "sg2-056",
+   "t": "MC",
+   "d": "H",
+   "en": "In gymnastics, which apparatus is used only by men: rings or beam?",
+   "ms": "Dalam gimnastik, radas manakah hanya digunakan lelaki: gelang atau palang imbangan?",
+   "o": [
+    [
+     "Floor",
+     "Lantai"
+    ],
+    [
+     "Vault",
+     "Lompat kuda"
+    ],
+    [
+     "Beam",
+     "Palang imbangan"
+    ],
+    [
+     "Rings",
+     "Gelang"
+    ]
+   ],
+   "a": 3,
+   "xe": "The balance beam is women-only.",
+   "xm": "Palang imbangan untuk wanita sahaja."
+  },
+  {
+   "k": "sg2-057",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Winter Olympic sport combines cross-country skiing and rifle shooting?",
+   "ms": "Sukan Olimpik Musim Sejuk manakah menggabungkan ski merentas desa dan menembak?",
+   "o": [
+    [
+     "Biathlon",
+     "Biathlon"
+    ],
+    [
+     "Curling",
+     "Curling"
+    ],
+    [
+     "Nordic combined",
+     "Nordic gabungan"
+    ],
+    [
+     "Skeleton",
+     "Skeleton"
+    ]
+   ],
+   "a": 0,
+   "xe": "Athletes ski and shoot targets.",
+   "xm": "Atlet bermain ski dan menembak sasaran."
+  },
+  {
+   "k": "sg2-058",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Winter Olympic sport involves sliding stones on ice towards a target?",
+   "ms": "Sukan Olimpik Musim Sejuk manakah melibatkan menggelongsor batu di atas ais ke sasaran?",
+   "o": [
+    [
+     "Luge",
+     "Luge"
+    ],
+    [
+     "Bobsleigh",
+     "Bobsleigh"
+    ],
+    [
+     "Curling",
+     "Curling"
+    ],
+    [
+     "Biathlon",
+     "Biathlon"
+    ]
+   ],
+   "a": 2,
+   "xe": "Team-mates sweep the ice.",
+   "xm": "Rakan sepasukan menyapu ais."
+  },
+  {
+   "k": "sg2-059",
+   "t": "MC",
+   "d": "H",
+   "en": "In which sport do riders lie on their backs, feet first, on a small sled?",
+   "ms": "Dalam sukan manakah penunggang berbaring terlentang, kaki dahulu, di atas kereta luncur kecil?",
+   "o": [
+    [
+     "Bobsleigh",
+     "Bobsleigh"
+    ],
+    [
+     "Luge",
+     "Luge"
+    ],
+    [
+     "Skeleton",
+     "Skeleton"
+    ],
+    [
+     "Curling",
+     "Curling"
+    ]
+   ],
+   "a": 1,
+   "xe": "In skeleton, riders go head first.",
+   "xm": "Dalam skeleton, penunggang meluncur kepala dahulu."
+  },
+  {
+   "k": "sg2-060",
+   "t": "MC",
+   "d": "H",
+   "en": "Which martial art means 'the gentle way' in Japanese?",
+   "ms": "Seni bela diri manakah bermaksud 'cara lembut' dalam bahasa Jepun?",
+   "o": [
+    [
+     "Kendo",
+     "Kendo"
+    ],
+    [
+     "Aikido",
+     "Aikido"
+    ],
+    [
+     "Judo",
+     "Judo"
+    ],
+    [
+     "Karate",
+     "Karate"
+    ]
+   ],
+   "a": 2,
+   "xe": "Founded by Kanō Jigorō in 1882.",
+   "xm": "Diasaskan oleh Kanō Jigorō pada 1882."
+  },
+  {
+   "k": "sg2-061",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Japanese martial art uses bamboo swords?",
+   "ms": "Seni bela diri Jepun manakah menggunakan pedang buluh?",
+   "o": [
+    [
+     "Judo",
+     "Judo"
+    ],
+    [
+     "Karate",
+     "Karate"
+    ],
+    [
+     "Sumo",
+     "Sumo"
+    ],
+    [
+     "Kendo",
+     "Kendo"
+    ]
+   ],
+   "a": 3,
+   "xe": "The swords are called shinai.",
+   "xm": "Pedangnya dipanggil shinai."
+  },
+  {
+   "k": "sg2-062",
+   "t": "MC",
+   "d": "H",
+   "en": "In which sport do wrestlers try to push opponents out of a ring called a dohyō?",
+   "ms": "Dalam sukan manakah ahli gusti cuba menolak lawan keluar dari gelanggang dohyō?",
+   "o": [
+    [
+     "Karate",
+     "Karate"
+    ],
+    [
+     "Sumo",
+     "Sumo"
+    ],
+    [
+     "Judo",
+     "Judo"
+    ],
+    [
+     "Kendo",
+     "Kendo"
+    ]
+   ],
+   "a": 1,
+   "xe": "Japan's national sport.",
+   "xm": "Sukan kebangsaan Jepun."
+  },
+  {
+   "k": "sg2-063",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the highest rank in sumo wrestling?",
+   "ms": "Apakah pangkat tertinggi dalam gusti sumo?",
+   "o": [
+    [
+     "Sekiwake",
+     "Sekiwake"
+    ],
+    [
+     "Komusubi",
+     "Komusubi"
+    ],
+    [
+     "Yokozuna",
+     "Yokozuna"
+    ],
+    [
+     "Ōzeki",
+     "Ōzeki"
+    ]
+   ],
+   "a": 2,
+   "xe": "Literally 'horizontal rope'.",
+   "xm": "Secara harfiah 'tali mendatar'."
+  },
+  {
+   "k": "sg2-064",
+   "t": "MC",
+   "d": "H",
+   "en": "What colour belt is usually the highest beginner-to-expert step in karate?",
+   "ms": "Warna tali pinggang manakah biasanya tahap tertinggi dari pemula ke pakar dalam karate?",
+   "o": [
+    [
+     "White",
+     "Putih"
+    ],
+    [
+     "Red",
+     "Merah"
+    ],
+    [
+     "Brown",
+     "Coklat"
+    ],
+    [
+     "Black",
+     "Hitam"
+    ]
+   ],
+   "a": 3,
+   "xe": "White is the beginner belt.",
+   "xm": "Putih untuk pemula."
+  },
+  {
+   "k": "sg2-065",
+   "t": "MC",
+   "d": "H",
+   "en": "In boxing, what does 'KO' stand for?",
+   "ms": "Dalam tinju, apakah maksud 'KO'?",
+   "o": [
+    [
+     "Kill off",
+     "Kill off"
+    ],
+    [
+     "Kick out",
+     "Kick out"
+    ],
+    [
+     "Knockout",
+     "Knockout"
+    ],
+    [
+     "Keep off",
+     "Keep off"
+    ]
+   ],
+   "a": 2,
+   "xe": "When a boxer cannot rise by the count of ten.",
+   "xm": "Apabila peninju tidak bangun sebelum kiraan sepuluh."
+  },
+  {
+   "k": "sg2-066",
+   "t": "MC",
+   "d": "H",
+   "en": "Which sport is played on horseback with mallets?",
+   "ms": "Sukan manakah dimainkan di atas kuda dengan tukul kayu?",
+   "o": [
+    [
+     "Polo",
+     "Polo"
+    ],
+    [
+     "Croquet",
+     "Croquet"
+    ],
+    [
+     "Hurling",
+     "Hurling"
+    ],
+    [
+     "Lacrosse",
+     "Lacrosse"
+    ]
+   ],
+   "a": 0,
+   "xe": "Played in chukkas.",
+   "xm": "Dimainkan dalam chukka."
+  },
+  {
+   "k": "sg2-067",
+   "t": "MC",
+   "d": "H",
+   "en": "Which sport uses a stick with a net pocket and originated with Indigenous North Americans?",
+   "ms": "Sukan manakah menggunakan kayu berpoket jaring dan berasal daripada Orang Asli Amerika Utara?",
+   "o": [
+    [
+     "Hurling",
+     "Hurling"
+    ],
+    [
+     "Lacrosse",
+     "Lacrosse"
+    ],
+    [
+     "Hockey",
+     "Hoki"
+    ],
+    [
+     "Polo",
+     "Polo"
+    ]
+   ],
+   "a": 1,
+   "xe": "Canada's national summer sport.",
+   "xm": "Sukan musim panas kebangsaan Kanada."
+  },
+  {
+   "k": "sg2-068",
+   "t": "MC",
+   "d": "H",
+   "en": "How long is a standard Olympic athletics track lap?",
+   "ms": "Berapakah panjang satu pusingan trek olahraga Olimpik biasa?",
+   "o": [
+    [
+     "500 m",
+     "500 m"
+    ],
+    [
+     "800 m",
+     "800 m"
+    ],
+    [
+     "200 m",
+     "200 m"
+    ],
+    [
+     "400 m",
+     "400 m"
+    ]
+   ],
+   "a": 3,
+   "xe": "Measured in lane 1.",
+   "xm": "Diukur di lorong 1."
+  },
+  {
+   "k": "sg2-069",
+   "t": "MC",
+   "d": "H",
+   "en": "In the 4 × 100 m relay, what do runners pass to each other?",
+   "ms": "Dalam acara 4 × 100 m berganti-ganti, apakah yang diserahkan antara pelari?",
+   "o": [
+    [
+     "A flag",
+     "Bendera"
+    ],
+    [
+     "A ribbon",
+     "Reben"
+    ],
+    [
+     "A baton",
+     "Baton"
+    ],
+    [
+     "A ball",
+     "Bola"
+    ]
+   ],
+   "a": 2,
+   "xe": "It must be passed within a zone.",
+   "xm": "Ia mesti diserahkan dalam zon."
+  },
+  {
+   "k": "sg2-070",
+   "t": "MC",
+   "d": "H",
+   "en": "Which video game company makes the 'Call of Duty' series?",
+   "ms": "Syarikat permainan video manakah membuat siri 'Call of Duty'?",
+   "o": [
+    [
+     "Epic Games",
+     "Epic Games"
+    ],
+    [
+     "Electronic Arts",
+     "Electronic Arts"
+    ],
+    [
+     "Activision",
+     "Activision"
+    ],
+    [
+     "Ubisoft",
+     "Ubisoft"
+    ]
+   ],
+   "a": 2,
+   "xe": "Now owned by Microsoft.",
+   "xm": "Kini dimiliki Microsoft."
+  },
+  {
+   "k": "sg2-071",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company makes the 'Assassin's Creed' series?",
+   "ms": "Syarikat manakah membuat siri 'Assassin's Creed'?",
+   "o": [
+    [
+     "Ubisoft",
+     "Ubisoft"
+    ],
+    [
+     "Square Enix",
+     "Square Enix"
+    ],
+    [
+     "Activision",
+     "Activision"
+    ],
+    [
+     "Capcom",
+     "Capcom"
+    ]
+   ],
+   "a": 0,
+   "xe": "A French publisher.",
+   "xm": "Penerbit Perancis."
+  },
+  {
+   "k": "sg2-072",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company makes the 'EA Sports FC' football games?",
+   "ms": "Syarikat manakah membuat permainan bola sepak 'EA Sports FC'?",
+   "o": [
+    [
+     "Ubisoft",
+     "Ubisoft"
+    ],
+    [
+     "2K Games",
+     "2K Games"
+    ],
+    [
+     "Electronic Arts",
+     "Electronic Arts"
+    ],
+    [
+     "Konami",
+     "Konami"
+    ]
+   ],
+   "a": 2,
+   "xe": "Formerly called FIFA.",
+   "xm": "Dahulunya dipanggil FIFA."
+  },
+  {
+   "k": "sg2-073",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Japanese company makes 'Resident Evil' and 'Monster Hunter'?",
+   "ms": "Syarikat Jepun manakah membuat 'Resident Evil' dan 'Monster Hunter'?",
+   "o": [
+    [
+     "Konami",
+     "Konami"
+    ],
+    [
+     "Sega",
+     "Sega"
+    ],
+    [
+     "Bandai Namco",
+     "Bandai Namco"
+    ],
+    [
+     "Capcom",
+     "Capcom"
+    ]
+   ],
+   "a": 3,
+   "xe": "Based in Osaka.",
+   "xm": "Berpangkalan di Osaka."
+  },
+  {
+   "k": "sg2-074",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company makes 'Elden Ring' and 'Dark Souls'?",
+   "ms": "Syarikat manakah membuat 'Elden Ring' dan 'Dark Souls'?",
+   "o": [
+    [
+     "Square Enix",
+     "Square Enix"
+    ],
+    [
+     "PlatinumGames",
+     "PlatinumGames"
+    ],
+    [
+     "Capcom",
+     "Capcom"
+    ],
+    [
+     "FromSoftware",
+     "FromSoftware"
+    ]
+   ],
+   "a": 3,
+   "xe": "Directed by Hidetaka Miyazaki.",
+   "xm": "Diarahkan oleh Hidetaka Miyazaki."
+  },
+  {
+   "k": "sg2-075",
+   "t": "MC",
+   "d": "H",
+   "en": "In 'The Legend of Zelda', what is the name of the hero?",
+   "ms": "Dalam 'The Legend of Zelda', siapakah nama wiranya?",
+   "o": [
+    [
+     "Ganon",
+     "Ganon"
+    ],
+    [
+     "Zelda",
+     "Zelda"
+    ],
+    [
+     "Epona",
+     "Epona"
+    ],
+    [
+     "Link",
+     "Link"
+    ]
+   ],
+   "a": 3,
+   "xe": "Many people think he is called Zelda.",
+   "xm": "Ramai menyangka namanya Zelda."
+  },
+  {
+   "k": "sg2-076",
+   "t": "MC",
+   "d": "H",
+   "en": "In 'Minecraft', which green creature explodes near players?",
+   "ms": "Dalam 'Minecraft', makhluk hijau manakah meletup berhampiran pemain?",
+   "o": [
+    [
+     "Enderman",
+     "Enderman"
+    ],
+    [
+     "Zombie",
+     "Zombie"
+    ],
+    [
+     "Ghast",
+     "Ghast"
+    ],
+    [
+     "Creeper",
+     "Creeper"
+    ]
+   ],
+   "a": 3,
+   "xe": "Creepers hiss before exploding.",
+   "xm": "Creeper berdesis sebelum meletup."
+  },
+  {
+   "k": "sg2-077",
+   "t": "MC",
+   "d": "H",
+   "en": "In 'Minecraft', what is the name of the final boss dragon?",
+   "ms": "Dalam 'Minecraft', apakah nama naga bos terakhir?",
+   "o": [
+    [
+     "Elder Guardian",
+     "Elder Guardian"
+    ],
+    [
+     "Warden",
+     "Warden"
+    ],
+    [
+     "Wither",
+     "Wither"
+    ],
+    [
+     "Ender Dragon",
+     "Ender Dragon"
+    ]
+   ],
+   "a": 3,
+   "xe": "Found in The End dimension.",
+   "xm": "Ditemui dalam dimensi The End."
+  },
+  {
+   "k": "sg2-078",
+   "t": "MC",
+   "d": "H",
+   "en": "Which survival horror game features animatronics at a pizzeria?",
+   "ms": "Permainan seram manakah menampilkan animatronik di sebuah restoran piza?",
+   "o": [
+    [
+     "Poppy Playtime",
+     "Poppy Playtime"
+    ],
+    [
+     "Bendy and the Ink Machine",
+     "Bendy and the Ink Machine"
+    ],
+    [
+     "Hello Neighbor",
+     "Hello Neighbor"
+    ],
+    [
+     "Five Nights at Freddy's",
+     "Five Nights at Freddy's"
+    ]
+   ],
+   "a": 3,
+   "xe": "Released in 2014.",
+   "xm": "Dikeluarkan pada 2014."
+  },
+  {
+   "k": "sg2-079",
+   "t": "MC",
+   "d": "H",
+   "en": "Which mobile MOBA game is hugely popular in Malaysia and Indonesia?",
+   "ms": "Permainan MOBA mudah alih manakah sangat popular di Malaysia dan Indonesia?",
+   "o": [
+    [
+     "Pokémon Unite",
+     "Pokémon Unite"
+    ],
+    [
+     "Brawl Stars",
+     "Brawl Stars"
+    ],
+    [
+     "Clash Royale",
+     "Clash Royale"
+    ],
+    [
+     "Mobile Legends: Bang Bang",
+     "Mobile Legends: Bang Bang"
+    ]
+   ],
+   "a": 3,
+   "xe": "Made by Moonton.",
+   "xm": "Dihasilkan oleh Moonton."
+  },
+  {
+   "k": "sg2-080",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company made 'Clash of Clans'?",
+   "ms": "Syarikat manakah membuat 'Clash of Clans'?",
+   "o": [
+    [
+     "Supercell",
+     "Supercell"
+    ],
+    [
+     "Zynga",
+     "Zynga"
+    ],
+    [
+     "Rovio",
+     "Rovio"
+    ],
+    [
+     "King",
+     "King"
+    ]
+   ],
+   "a": 0,
+   "xe": "A Finnish company.",
+   "xm": "Syarikat Finland."
+  },
+  {
+   "k": "sg2-081",
+   "t": "MC",
+   "d": "H",
+   "en": "Which game publisher made 'Candy Crush Saga'?",
+   "ms": "Penerbit permainan manakah membuat 'Candy Crush Saga'?",
+   "o": [
+    [
+     "King",
+     "King"
+    ],
+    [
+     "Zynga",
+     "Zynga"
+    ],
+    [
+     "Supercell",
+     "Supercell"
+    ],
+    [
+     "Rovio",
+     "Rovio"
+    ]
+   ],
+   "a": 0,
+   "xe": "Now part of Microsoft.",
+   "xm": "Kini sebahagian Microsoft."
+  },
+  {
+   "k": "sg2-082",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of the Nintendo handheld that had two screens, released in 2004?",
+   "ms": "Apakah nama konsol pegang tangan Nintendo dengan dua skrin, dikeluarkan pada 2004?",
+   "o": [
+    [
+     "Nintendo 3DS",
+     "Nintendo 3DS"
+    ],
+    [
+     "Game Boy Advance",
+     "Game Boy Advance"
+    ],
+    [
+     "Virtual Boy",
+     "Virtual Boy"
+    ],
+    [
+     "Nintendo DS",
+     "Nintendo DS"
+    ]
+   ],
+   "a": 3,
+   "xe": "The lower screen was a touchscreen.",
+   "xm": "Skrin bawah ialah skrin sentuh."
+  },
+  {
+   "k": "sg2-083",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Nintendo console used motion-sensing remotes, released in 2006?",
+   "ms": "Konsol Nintendo manakah menggunakan alat kawalan pengesan gerakan, dikeluarkan pada 2006?",
+   "o": [
+    [
+     "GameCube",
+     "GameCube"
+    ],
+    [
+     "Wii U",
+     "Wii U"
+    ],
+    [
+     "Switch",
+     "Switch"
+    ],
+    [
+     "Wii",
+     "Wii"
+    ]
+   ],
+   "a": 3,
+   "xe": "'Wii Sports' came bundled with it.",
+   "xm": "'Wii Sports' disertakan bersamanya."
+  },
+  {
+   "k": "sg2-084",
+   "t": "TF",
+   "d": "H",
+   "en": "Esports featured as a medal event at the 2022 Asian Games.",
+   "ms": "Esukan menjadi acara pingat di Sukan Asia 2022.",
+   "a": true,
+   "xe": "Held in Hangzhou in 2023.",
+   "xm": "Diadakan di Hangzhou pada 2023."
+  },
+  {
+   "k": "sg2-085",
+   "t": "TF",
+   "d": "H",
+   "en": "The Paralympic Games are held in the same city as the Olympics.",
+   "ms": "Sukan Paralimpik diadakan di bandar yang sama dengan Sukan Olimpik.",
+   "a": true,
+   "xe": "Usually shortly after the Olympics.",
+   "xm": "Biasanya tidak lama selepas Olimpik."
+  },
+  {
+   "k": "sg2-086",
+   "t": "TF",
+   "d": "H",
+   "en": "Rugby sevens is an Olympic sport.",
+   "ms": "Ragbi tujuh sepasukan ialah sukan Olimpik.",
+   "a": true,
+   "xe": "Since Rio 2016.",
+   "xm": "Sejak Rio 2016."
+  },
+  {
+   "k": "sg2-087",
+   "t": "TF",
+   "d": "H",
+   "en": "In tennis, 'deuce' means the score is 30–30.",
+   "ms": "Dalam tenis, 'deuce' bermaksud skor 30–30.",
+   "a": false,
+   "xe": "Deuce is 40–40.",
+   "xm": "Deuce ialah 40–40."
+  },
+  {
+   "k": "sg2-088",
+   "t": "TF",
+   "d": "H",
+   "en": "A football goal must be scored with the feet only.",
+   "ms": "Gol bola sepak mesti dijaringkan dengan kaki sahaja.",
+   "a": false,
+   "xe": "Headers and other body parts (not hands or arms) also count.",
+   "xm": "Tandukan dan anggota lain (bukan tangan atau lengan) juga dikira."
+  },
+  {
+   "k": "sg2-089",
+   "t": "TF",
+   "d": "H",
+   "en": "The Tour de France usually lasts about three weeks.",
+   "ms": "Tour de France biasanya berlangsung kira-kira tiga minggu.",
+   "a": true,
+   "xe": "21 stages.",
+   "xm": "21 peringkat."
+  },
+  {
+   "k": "sg2-090",
+   "t": "TF",
+   "d": "H",
+   "en": "Golf has been played on the Moon.",
+   "ms": "Golf pernah dimainkan di Bulan.",
+   "a": true,
+   "xe": "Alan Shepard hit golf balls on Apollo 14 in 1971.",
+   "xm": "Alan Shepard memukul bola golf semasa Apollo 14 pada 1971."
+  },
+  {
+   "k": "sg2-091",
+   "t": "TF",
+   "d": "H",
+   "en": "Lionel Messi has never won the Ballon d'Or.",
+   "ms": "Lionel Messi tidak pernah memenangi Ballon d'Or.",
+   "a": false,
+   "xe": "He has won it a record eight times.",
+   "xm": "Beliau memenanginya rekod lapan kali."
+  },
+  {
+   "k": "sg2-092",
+   "t": "TF",
+   "d": "H",
+   "en": "The Olympic marathon was first run in 1896.",
+   "ms": "Maraton Olimpik pertama kali dilari pada 1896.",
+   "a": true,
+   "xe": "At the first modern Games in Athens.",
+   "xm": "Di Sukan moden pertama di Athens."
+  },
+  {
+   "k": "sg2-093",
+   "t": "TF",
+   "d": "H",
+   "en": "Sumo wrestlers are divided into weight classes.",
+   "ms": "Ahli gusti sumo dibahagikan mengikut kelas berat.",
+   "a": false,
+   "xe": "Professional sumo has no weight classes.",
+   "xm": "Sumo profesional tiada kelas berat."
+  },
+  {
+   "k": "sg2-094",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many players are on a water polo team in the pool, including the goalkeeper?",
+   "ms": "Berapakah pemain polo air satu pasukan di dalam kolam termasuk penjaga gol?",
+   "a": 7,
+   "xe": "Six field players and a goalkeeper.",
+   "xm": "Enam pemain dan seorang penjaga gol."
+  },
+  {
+   "k": "sg2-095",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many players are on a field hockey team on the pitch?",
+   "ms": "Berapakah pemain hoki padang satu pasukan di padang?",
+   "a": 11,
+   "xe": "Including the goalkeeper.",
+   "xm": "Termasuk penjaga gol."
+  },
+  {
+   "k": "sg2-096",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many players are on a baseball team on the field when defending?",
+   "ms": "Berapakah pemain besbol satu pasukan di padang ketika bertahan?",
+   "a": 9,
+   "xe": "Nine fielders.",
+   "xm": "Sembilan pemain padang."
+  },
+  {
+   "k": "sg2-097",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many minutes is each quarter in an NBA game?",
+   "ms": "Berapakah minit setiap suku dalam perlawanan NBA?",
+   "a": 12,
+   "xe": "FIBA quarters are 10 minutes.",
+   "xm": "Suku FIBA ialah 10 minit."
+  },
+  {
+   "k": "sg2-098",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many players are on a volleyball beach team (beach volleyball) per side?",
+   "ms": "Berapakah pemain bola tampar pantai setiap pasukan?",
+   "a": 2,
+   "xe": "Beach volleyball is played in pairs.",
+   "xm": "Bola tampar pantai dimainkan secara berpasangan."
+  },
+  {
+   "k": "sg2-099",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many rounds can a world championship boxing bout last at most today?",
+   "ms": "Berapakah pusingan maksimum perlawanan tinju kejuaraan dunia hari ini?",
+   "a": 12,
+   "xe": "Reduced from 15 in the 1980s.",
+   "xm": "Dikurangkan daripada 15 pada 1980-an."
+  },
+  {
+   "k": "sg2-100",
+   "t": "MC",
+   "d": "H",
+   "en": "Which badminton stroke is a powerful downward smash's opposite: a soft shot just over the net?",
+   "ms": "Pukulan badminton manakah pukulan lembut melepasi jaring?",
+   "o": [
+    [
+     "Drop shot",
+     "Pukulan dropshot"
+    ],
+    [
+     "Clear",
+     "Pukulan lob"
+    ],
+    [
+     "Drive",
+     "Pukulan pandu"
+    ],
+    [
+     "Smash",
+     "Rejaman"
+    ]
+   ],
+   "a": 0,
+   "xe": "It lands close to the net.",
+   "xm": "Ia jatuh dekat jaring."
+  },
+  {
+   "k": "sg2-101",
+   "t": "MC",
+   "d": "X",
+   "en": "Which city hosted the first modern Olympic Games in 1896?",
+   "ms": "Bandar manakah menjadi tuan rumah Sukan Olimpik moden pertama pada 1896?",
+   "o": [
+    [
+     "Paris",
+     "Paris"
+    ],
+    [
+     "Olympia",
+     "Olympia"
+    ],
+    [
+     "Athens",
+     "Athens"
+    ],
+    [
+     "London",
+     "London"
+    ]
+   ],
+   "a": 2,
+   "xe": "14 nations took part.",
+   "xm": "14 negara mengambil bahagian."
+  },
+  {
+   "k": "sg2-102",
+   "t": "MC",
+   "d": "X",
+   "en": "Which city hosted the Summer Olympics in 1900, 1924 and 2024?",
+   "ms": "Bandar manakah menjadi tuan rumah Olimpik Musim Panas pada 1900, 1924 dan 2024?",
+   "o": [
+    [
+     "Los Angeles",
+     "Los Angeles"
+    ],
+    [
+     "Paris",
+     "Paris"
+    ],
+    [
+     "Athens",
+     "Athens"
+    ],
+    [
+     "London",
+     "London"
+    ]
+   ],
+   "a": 1,
+   "xe": "London also hosted three times (1908, 1948, 2012).",
+   "xm": "London juga tiga kali (1908, 1948, 2012)."
+  },
+  {
+   "k": "sg2-103",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country hosted the first Winter Olympics in 1924?",
+   "ms": "Negara manakah menjadi tuan rumah Olimpik Musim Sejuk pertama pada 1924?",
+   "o": [
+    [
+     "Switzerland",
+     "Switzerland"
+    ],
+    [
+     "Norway",
+     "Norway"
+    ],
+    [
+     "France",
+     "Perancis"
+    ],
+    [
+     "Austria",
+     "Austria"
+    ]
+   ],
+   "a": 2,
+   "xe": "Held in Chamonix.",
+   "xm": "Diadakan di Chamonix."
+  },
+  {
+   "k": "sg2-104",
+   "t": "MC",
+   "d": "X",
+   "en": "Which city hosted the 1980 Summer Olympics that many countries boycotted?",
+   "ms": "Bandar manakah menjadi tuan rumah Olimpik 1980 yang diboikot banyak negara?",
+   "o": [
+    [
+     "Los Angeles",
+     "Los Angeles"
+    ],
+    [
+     "Montreal",
+     "Montreal"
+    ],
+    [
+     "Seoul",
+     "Seoul"
+    ],
+    [
+     "Moscow",
+     "Moscow"
+    ]
+   ],
+   "a": 3,
+   "xe": "Malaysia also joined the boycott.",
+   "xm": "Malaysia turut menyertai boikot."
+  },
+  {
+   "k": "sg2-105",
+   "t": "MC",
+   "d": "X",
+   "en": "Which city hosted the 2016 Summer Olympics?",
+   "ms": "Bandar manakah menjadi tuan rumah Olimpik Musim Panas 2016?",
+   "o": [
+    [
+     "Beijing",
+     "Beijing"
+    ],
+    [
+     "London",
+     "London"
+    ],
+    [
+     "Rio de Janeiro",
+     "Rio de Janeiro"
+    ],
+    [
+     "Tokyo",
+     "Tokyo"
+    ]
+   ],
+   "a": 2,
+   "xe": "The first in South America.",
+   "xm": "Yang pertama di Amerika Selatan."
+  },
+  {
+   "k": "sg2-106",
+   "t": "MC",
+   "d": "X",
+   "en": "Which city hosted the 2020 Summer Olympics, held in 2021?",
+   "ms": "Bandar manakah menjadi tuan rumah Olimpik 2020, yang diadakan pada 2021?",
+   "o": [
+    [
+     "Seoul",
+     "Seoul"
+    ],
+    [
+     "Paris",
+     "Paris"
+    ],
+    [
+     "Tokyo",
+     "Tokyo"
+    ],
+    [
+     "Beijing",
+     "Beijing"
+    ]
+   ],
+   "a": 2,
+   "xe": "Postponed due to COVID-19.",
+   "xm": "Ditangguhkan kerana COVID-19."
+  },
+  {
+   "k": "sg2-107",
+   "t": "MC",
+   "d": "X",
+   "en": "Which city will host the 2032 Summer Olympics?",
+   "ms": "Bandar manakah akan menjadi tuan rumah Olimpik Musim Panas 2032?",
+   "o": [
+    [
+     "Doha",
+     "Doha"
+    ],
+    [
+     "Madrid",
+     "Madrid"
+    ],
+    [
+     "Jakarta",
+     "Jakarta"
+    ],
+    [
+     "Brisbane",
+     "Brisbane"
+    ]
+   ],
+   "a": 3,
+   "xe": "In Queensland, Australia.",
+   "xm": "Di Queensland, Australia."
+  },
+  {
+   "k": "sg2-108",
+   "t": "MC",
+   "d": "X",
+   "en": "Which athlete has won the most Olympic medals overall?",
+   "ms": "Atlet manakah memenangi pingat Olimpik paling banyak keseluruhannya?",
+   "o": [
+    [
+     "Larisa Latynina",
+     "Larisa Latynina"
+    ],
+    [
+     "Usain Bolt",
+     "Usain Bolt"
+    ],
+    [
+     "Paavo Nurmi",
+     "Paavo Nurmi"
+    ],
+    [
+     "Michael Phelps",
+     "Michael Phelps"
+    ]
+   ],
+   "a": 3,
+   "xe": "28 medals.",
+   "xm": "28 pingat."
+  },
+  {
+   "k": "sg2-109",
+   "t": "MC",
+   "d": "X",
+   "en": "Which gymnast won the most Olympic medals before Michael Phelps?",
+   "ms": "Ahli gimnastik manakah memenangi pingat Olimpik paling banyak sebelum Michael Phelps?",
+   "o": [
+    [
+     "Nadia Comăneci",
+     "Nadia Comăneci"
+    ],
+    [
+     "Simone Biles",
+     "Simone Biles"
+    ],
+    [
+     "Larisa Latynina",
+     "Larisa Latynina"
+    ],
+    [
+     "Věra Čáslavská",
+     "Věra Čáslavská"
+    ]
+   ],
+   "a": 2,
+   "xe": "She won 18 medals for the Soviet Union.",
+   "xm": "Beliau memenangi 18 pingat untuk Kesatuan Soviet."
+  },
+  {
+   "k": "sg2-110",
+   "t": "MC",
+   "d": "X",
+   "en": "Which sprinter won 100 m gold at three straight Olympics?",
+   "ms": "Pelari pecut manakah memenangi emas 100 m di tiga Olimpik berturut-turut?",
+   "o": [
+    [
+     "Usain Bolt",
+     "Usain Bolt"
+    ],
+    [
+     "Justin Gatlin",
+     "Justin Gatlin"
+    ],
+    [
+     "Maurice Greene",
+     "Maurice Greene"
+    ],
+    [
+     "Carl Lewis",
+     "Carl Lewis"
+    ]
+   ],
+   "a": 0,
+   "xe": "2008, 2012 and 2016.",
+   "xm": "2008, 2012 dan 2016."
+  },
+  {
+   "k": "sg2-111",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Kenyan holds the official men's marathon world record set in 2023 (2:00:35)?",
+   "ms": "Pelari Kenya manakah memegang rekod dunia maraton lelaki rasmi pada 2023 (2:00:35)?",
+   "o": [
+    [
+     "Kelvin Kiptum",
+     "Kelvin Kiptum"
+    ],
+    [
+     "Eliud Kipchoge",
+     "Eliud Kipchoge"
+    ],
+    [
+     "Geoffrey Mutai",
+     "Geoffrey Mutai"
+    ],
+    [
+     "Kenenisa Bekele",
+     "Kenenisa Bekele"
+    ]
+   ],
+   "a": 0,
+   "xe": "Set in Chicago in October 2023.",
+   "xm": "Dicatat di Chicago pada Oktober 2023.",
+   "s": "R"
+  },
+  {
+   "k": "sg2-112",
+   "t": "MC",
+   "d": "X",
+   "en": "Who invented basketball in 1891?",
+   "ms": "Siapakah mencipta bola keranjang pada 1891?",
+   "o": [
+    [
+     "James Naismith",
+     "James Naismith"
+    ],
+    [
+     "Abner Doubleday",
+     "Abner Doubleday"
+    ],
+    [
+     "Walter Camp",
+     "Walter Camp"
+    ],
+    [
+     "William G. Morgan",
+     "William G. Morgan"
+    ]
+   ],
+   "a": 0,
+   "xe": "He was Canadian, working in Massachusetts.",
+   "xm": "Beliau rakyat Kanada yang bekerja di Massachusetts."
+  },
+  {
+   "k": "sg2-113",
+   "t": "MC",
+   "d": "X",
+   "en": "Who invented volleyball in 1895?",
+   "ms": "Siapakah mencipta bola tampar pada 1895?",
+   "o": [
+    [
+     "James Naismith",
+     "James Naismith"
+    ],
+    [
+     "William G. Morgan",
+     "William G. Morgan"
+    ],
+    [
+     "Pierre de Coubertin",
+     "Pierre de Coubertin"
+    ],
+    [
+     "Walter Camp",
+     "Walter Camp"
+    ]
+   ],
+   "a": 1,
+   "xe": "Originally called 'mintonette'.",
+   "xm": "Asalnya dipanggil 'mintonette'."
+  },
+  {
+   "k": "sg2-114",
+   "t": "MC",
+   "d": "X",
+   "en": "In which country did badminton get its name, from a country estate?",
+   "ms": "Di negara manakah badminton mendapat namanya, sempena sebuah estet?",
+   "o": [
+    [
+     "India",
+     "India"
+    ],
+    [
+     "Denmark",
+     "Denmark"
+    ],
+    [
+     "England",
+     "England"
+    ],
+    [
+     "China",
+     "China"
+    ]
+   ],
+   "a": 2,
+   "xe": "Badminton House in Gloucestershire.",
+   "xm": "Badminton House di Gloucestershire."
+  },
+  {
+   "k": "sg2-115",
+   "t": "MC",
+   "d": "X",
+   "en": "Which school is credited as the birthplace of rugby?",
+   "ms": "Sekolah manakah dianggap tempat lahir ragbi?",
+   "o": [
+    [
+     "Eton College",
+     "Eton College"
+    ],
+    [
+     "Winchester College",
+     "Winchester College"
+    ],
+    [
+     "Harrow School",
+     "Harrow School"
+    ],
+    [
+     "Rugby School",
+     "Rugby School"
+    ]
+   ],
+   "a": 3,
+   "xe": "Legend credits William Webb Ellis in 1823.",
+   "xm": "Legenda mengaitkan William Webb Ellis pada 1823."
+  },
+  {
+   "k": "sg2-116",
+   "t": "MC",
+   "d": "X",
+   "en": "Which nation won the first FIFA Women's World Cup in 1991?",
+   "ms": "Negara manakah memenangi Piala Dunia Wanita FIFA pertama pada 1991?",
+   "o": [
+    [
+     "Germany",
+     "Jerman"
+    ],
+    [
+     "Norway",
+     "Norway"
+    ],
+    [
+     "United States",
+     "Amerika Syarikat"
+    ],
+    [
+     "China",
+     "China"
+    ]
+   ],
+   "a": 2,
+   "xe": "Held in China.",
+   "xm": "Diadakan di China."
+  },
+  {
+   "k": "sg2-117",
+   "t": "MC",
+   "d": "X",
+   "en": "Which player won the Golden Ball at the 2022 World Cup?",
+   "ms": "Pemain manakah memenangi Bola Emas di Piala Dunia 2022?",
+   "o": [
+    [
+     "Lionel Messi",
+     "Lionel Messi"
+    ],
+    [
+     "Luka Modrić",
+     "Luka Modrić"
+    ],
+    [
+     "Kylian Mbappé",
+     "Kylian Mbappé"
+    ],
+    [
+     "Julián Álvarez",
+     "Julián Álvarez"
+    ]
+   ],
+   "a": 0,
+   "xe": "He also won it in 2014.",
+   "xm": "Beliau juga memenanginya pada 2014."
+  },
+  {
+   "k": "sg2-118",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country has appeared in the most World Cup finals without winning?",
+   "ms": "Negara manakah paling banyak muncul di final Piala Dunia tanpa menang?",
+   "o": [
+    [
+     "Hungary",
+     "Hungary"
+    ],
+    [
+     "Croatia",
+     "Croatia"
+    ],
+    [
+     "Sweden",
+     "Sweden"
+    ],
+    [
+     "Netherlands",
+     "Belanda"
+    ]
+   ],
+   "a": 3,
+   "xe": "Lost the 1974, 1978 and 2010 finals.",
+   "xm": "Kalah final 1974, 1978 dan 2010."
+  },
+  {
+   "k": "sg2-119",
+   "t": "MC",
+   "d": "X",
+   "en": "Which goalkeeper won the 1963 Ballon d'Or, the only keeper to do so?",
+   "ms": "Penjaga gol manakah memenangi Ballon d'Or 1963, satu-satunya penjaga gol?",
+   "o": [
+    [
+     "Gianluigi Buffon",
+     "Gianluigi Buffon"
+    ],
+    [
+     "Lev Yashin",
+     "Lev Yashin"
+    ],
+    [
+     "Dino Zoff",
+     "Dino Zoff"
+    ],
+    [
+     "Gordon Banks",
+     "Gordon Banks"
+    ]
+   ],
+   "a": 1,
+   "xe": "Nicknamed 'The Black Spider'.",
+   "xm": "Digelar 'Labah-labah Hitam'."
+  },
+  {
+   "k": "sg2-120",
+   "t": "MC",
+   "d": "X",
+   "en": "Which club won the first European Cup in 1956?",
+   "ms": "Kelab manakah memenangi Piala Eropah pertama pada 1956?",
+   "o": [
+    [
+     "Barcelona",
+     "Barcelona"
+    ],
+    [
+     "Real Madrid",
+     "Real Madrid"
+    ],
+    [
+     "AC Milan",
+     "AC Milan"
+    ],
+    [
+     "Benfica",
+     "Benfica"
+    ]
+   ],
+   "a": 1,
+   "xe": "They won the first five.",
+   "xm": "Mereka memenangi lima yang pertama."
+  },
+  {
+   "k": "sg2-121",
+   "t": "MC",
+   "d": "X",
+   "en": "Which club completed an unbeaten Premier League season in 2003–04?",
+   "ms": "Kelab manakah melengkapkan musim Liga Perdana tanpa kalah pada 2003–04?",
+   "o": [
+    [
+     "Manchester United",
+     "Manchester United"
+    ],
+    [
+     "Chelsea",
+     "Chelsea"
+    ],
+    [
+     "Arsenal",
+     "Arsenal"
+    ],
+    [
+     "Liverpool",
+     "Liverpool"
+    ]
+   ],
+   "a": 2,
+   "xe": "Known as 'The Invincibles'.",
+   "xm": "Dikenali sebagai 'The Invincibles'."
+  },
+  {
+   "k": "sg2-122",
+   "t": "MC",
+   "d": "X",
+   "en": "Which club won the Premier League in 2015–16 at 5000–1 odds?",
+   "ms": "Kelab manakah memenangi Liga Perdana 2015–16 dengan peluang 5000–1?",
+   "o": [
+    [
+     "Everton",
+     "Everton"
+    ],
+    [
+     "Southampton",
+     "Southampton"
+    ],
+    [
+     "Leicester City",
+     "Leicester City"
+    ],
+    [
+     "West Ham United",
+     "West Ham United"
+    ]
+   ],
+   "a": 2,
+   "xe": "Managed by Claudio Ranieri.",
+   "xm": "Diurus oleh Claudio Ranieri."
+  },
+  {
+   "k": "sg2-123",
+   "t": "MC",
+   "d": "X",
+   "en": "Which manager led Manchester United for 26 years until 2013?",
+   "ms": "Pengurus manakah memimpin Manchester United selama 26 tahun hingga 2013?",
+   "o": [
+    [
+     "Sir Matt Busby",
+     "Sir Matt Busby"
+    ],
+    [
+     "Sir Alex Ferguson",
+     "Sir Alex Ferguson"
+    ],
+    [
+     "José Mourinho",
+     "José Mourinho"
+    ],
+    [
+     "Arsène Wenger",
+     "Arsène Wenger"
+    ]
+   ],
+   "a": 1,
+   "xe": "He won 13 league titles with them.",
+   "xm": "Beliau memenangi 13 gelaran liga bersama mereka."
+  },
+  {
+   "k": "sg2-124",
+   "t": "MC",
+   "d": "X",
+   "en": "Which manager led Arsenal from 1996 to 2018?",
+   "ms": "Pengurus manakah memimpin Arsenal dari 1996 hingga 2018?",
+   "o": [
+    [
+     "Arsène Wenger",
+     "Arsène Wenger"
+    ],
+    [
+     "Unai Emery",
+     "Unai Emery"
+    ],
+    [
+     "Mikel Arteta",
+     "Mikel Arteta"
+    ],
+    [
+     "George Graham",
+     "George Graham"
+    ]
+   ],
+   "a": 0,
+   "xe": "The longest-serving Arsenal manager.",
+   "xm": "Pengurus Arsenal paling lama."
+  },
+  {
+   "k": "sg2-125",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Spanish manager won a treble with Barcelona in 2009 and with Manchester City in 2023?",
+   "ms": "Pengurus Sepanyol manakah memenangi treble bersama Barcelona pada 2009 dan Manchester City pada 2023?",
+   "o": [
+    [
+     "Pep Guardiola",
+     "Pep Guardiola"
+    ],
+    [
+     "Luis Enrique",
+     "Luis Enrique"
+    ],
+    [
+     "Xavi Hernández",
+     "Xavi Hernández"
+    ],
+    [
+     "Rafael Benítez",
+     "Rafael Benítez"
+    ]
+   ],
+   "a": 0,
+   "xe": "A rare double treble.",
+   "xm": "Treble berganda yang jarang."
+  },
+  {
+   "k": "sg2-126",
+   "t": "MC",
+   "d": "X",
+   "en": "Which player has made the most appearances for Barcelona?",
+   "ms": "Pemain manakah paling banyak beraksi untuk Barcelona?",
+   "o": [
+    [
+     "Sergio Busquets",
+     "Sergio Busquets"
+    ],
+    [
+     "Xavi",
+     "Xavi"
+    ],
+    [
+     "Andrés Iniesta",
+     "Andrés Iniesta"
+    ],
+    [
+     "Lionel Messi",
+     "Lionel Messi"
+    ]
+   ],
+   "a": 3,
+   "xe": "Messi played 778 matches.",
+   "xm": "Messi bermain 778 perlawanan."
+  },
+  {
+   "k": "sg2-127",
+   "t": "MC",
+   "d": "X",
+   "en": "Which tennis player has won the most men's Wimbledon singles titles?",
+   "ms": "Pemain tenis manakah paling banyak memenangi gelaran perseorangan lelaki Wimbledon?",
+   "o": [
+    [
+     "Björn Borg",
+     "Björn Borg"
+    ],
+    [
+     "Pete Sampras",
+     "Pete Sampras"
+    ],
+    [
+     "Novak Djokovic",
+     "Novak Djokovic"
+    ],
+    [
+     "Roger Federer",
+     "Roger Federer"
+    ]
+   ],
+   "a": 3,
+   "xe": "Eight titles.",
+   "xm": "Lapan gelaran."
+  },
+  {
+   "k": "sg2-128",
+   "t": "MC",
+   "d": "X",
+   "en": "Which player has won the most French Open men's singles titles?",
+   "ms": "Pemain manakah paling banyak memenangi gelaran perseorangan lelaki Terbuka Perancis?",
+   "o": [
+    [
+     "Björn Borg",
+     "Björn Borg"
+    ],
+    [
+     "Rafael Nadal",
+     "Rafael Nadal"
+    ],
+    [
+     "Gustavo Kuerten",
+     "Gustavo Kuerten"
+    ],
+    [
+     "Novak Djokovic",
+     "Novak Djokovic"
+    ]
+   ],
+   "a": 1,
+   "xe": "14 titles, nicknamed 'King of Clay'.",
+   "xm": "14 gelaran, digelar 'Raja Tanah Liat'."
+  },
+  {
+   "k": "sg2-129",
+   "t": "MC",
+   "d": "X",
+   "en": "Which woman has won the most Wimbledon singles titles?",
+   "ms": "Wanita manakah paling banyak memenangi gelaran perseorangan Wimbledon?",
+   "o": [
+    [
+     "Martina Navratilova",
+     "Martina Navratilova"
+    ],
+    [
+     "Steffi Graf",
+     "Steffi Graf"
+    ],
+    [
+     "Billie Jean King",
+     "Billie Jean King"
+    ],
+    [
+     "Serena Williams",
+     "Serena Williams"
+    ]
+   ],
+   "a": 0,
+   "xe": "Nine titles.",
+   "xm": "Sembilan gelaran."
+  },
+  {
+   "k": "sg2-130",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Swiss player won 20 Grand Slam singles titles and retired in 2022?",
+   "ms": "Pemain Switzerland manakah memenangi 20 gelaran perseorangan Grand Slam dan bersara pada 2022?",
+   "o": [
+    [
+     "Martina Hingis",
+     "Martina Hingis"
+    ],
+    [
+     "Stan Wawrinka",
+     "Stan Wawrinka"
+    ],
+    [
+     "Roger Federer",
+     "Roger Federer"
+    ],
+    [
+     "Marc Rosset",
+     "Marc Rosset"
+    ]
+   ],
+   "a": 2,
+   "xe": "Including eight Wimbledon titles.",
+   "xm": "Termasuk lapan gelaran Wimbledon."
+  },
+  {
+   "k": "sg2-131",
+   "t": "MC",
+   "d": "X",
+   "en": "Which golfer has won the most men's major championships?",
+   "ms": "Pemain golf manakah memenangi kejohanan utama lelaki paling banyak?",
+   "o": [
+    [
+     "Tiger Woods",
+     "Tiger Woods"
+    ],
+    [
+     "Jack Nicklaus",
+     "Jack Nicklaus"
+    ],
+    [
+     "Walter Hagen",
+     "Walter Hagen"
+    ],
+    [
+     "Ben Hogan",
+     "Ben Hogan"
+    ]
+   ],
+   "a": 1,
+   "xe": "18 majors; Tiger Woods has 15.",
+   "xm": "18 kejohanan utama; Tiger Woods mempunyai 15."
+  },
+  {
+   "k": "sg2-132",
+   "t": "MC",
+   "d": "X",
+   "en": "Which F1 driver won seven world titles with Ferrari and Benetton?",
+   "ms": "Pemandu F1 manakah memenangi tujuh gelaran dunia bersama Ferrari dan Benetton?",
+   "o": [
+    [
+     "Lewis Hamilton",
+     "Lewis Hamilton"
+    ],
+    [
+     "Michael Schumacher",
+     "Michael Schumacher"
+    ],
+    [
+     "Alain Prost",
+     "Alain Prost"
+    ],
+    [
+     "Ayrton Senna",
+     "Ayrton Senna"
+    ]
+   ],
+   "a": 1,
+   "xe": "Five of them with Ferrari.",
+   "xm": "Lima daripadanya bersama Ferrari."
+  },
+  {
+   "k": "sg2-133",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Dutch driver won four straight F1 world titles from 2021 to 2024?",
+   "ms": "Pemandu Belanda manakah memenangi empat gelaran dunia F1 berturut-turut dari 2021 hingga 2024?",
+   "o": [
+    [
+     "Max Verstappen",
+     "Max Verstappen"
+    ],
+    [
+     "Lando Norris",
+     "Lando Norris"
+    ],
+    [
+     "Charles Leclerc",
+     "Charles Leclerc"
+    ],
+    [
+     "Nico Rosberg",
+     "Nico Rosberg"
+    ]
+   ],
+   "a": 0,
+   "xe": "Driving for Red Bull.",
+   "xm": "Memandu untuk Red Bull."
+  },
+  {
+   "k": "sg2-134",
+   "t": "MC",
+   "d": "X",
+   "en": "Which F1 circuit is famous for the Eau Rouge corner?",
+   "ms": "Litar F1 manakah terkenal dengan selekoh Eau Rouge?",
+   "o": [
+    [
+     "Spa-Francorchamps",
+     "Spa-Francorchamps"
+    ],
+    [
+     "Suzuka",
+     "Suzuka"
+    ],
+    [
+     "Monza",
+     "Monza"
+    ],
+    [
+     "Silverstone",
+     "Silverstone"
+    ]
+   ],
+   "a": 0,
+   "xe": "In Belgium.",
+   "xm": "Di Belgium."
+  },
+  {
+   "k": "sg2-135",
+   "t": "MC",
+   "d": "X",
+   "en": "Which F1 circuit is called the 'Temple of Speed'?",
+   "ms": "Litar F1 manakah digelar 'Kuil Kelajuan'?",
+   "o": [
+    [
+     "Monaco",
+     "Monaco"
+    ],
+    [
+     "Imola",
+     "Imola"
+    ],
+    [
+     "Monza",
+     "Monza"
+    ],
+    [
+     "Spa-Francorchamps",
+     "Spa-Francorchamps"
+    ]
+   ],
+   "a": 2,
+   "xe": "In Italy, home of Ferrari fans.",
+   "xm": "Di Itali, rumah peminat Ferrari."
+  },
+  {
+   "k": "sg2-136",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Asian circuit uses a unique figure-of-eight layout?",
+   "ms": "Litar Asia manakah mempunyai susun atur angka lapan yang unik?",
+   "o": [
+    [
+     "Marina Bay",
+     "Marina Bay"
+    ],
+    [
+     "Shanghai",
+     "Shanghai"
+    ],
+    [
+     "Sepang",
+     "Sepang"
+    ],
+    [
+     "Suzuka",
+     "Suzuka"
+    ]
+   ],
+   "a": 3,
+   "xe": "Suzuka is in Japan.",
+   "xm": "Suzuka di Jepun."
+  },
+  {
+   "k": "sg2-137",
+   "t": "MC",
+   "d": "X",
+   "en": "Which F1 race was the first held at night under floodlights, in 2008?",
+   "ms": "Perlumbaan F1 manakah pertama diadakan pada waktu malam di bawah lampu limpah, pada 2008?",
+   "o": [
+    [
+     "Abu Dhabi Grand Prix",
+     "Grand Prix Abu Dhabi"
+    ],
+    [
+     "Bahrain Grand Prix",
+     "Grand Prix Bahrain"
+    ],
+    [
+     "Malaysian Grand Prix",
+     "Grand Prix Malaysia"
+    ],
+    [
+     "Singapore Grand Prix",
+     "Grand Prix Singapura"
+    ]
+   ],
+   "a": 3,
+   "xe": "At Marina Bay.",
+   "xm": "Di Marina Bay."
+  },
+  {
+   "k": "sg2-138",
+   "t": "MC",
+   "d": "X",
+   "en": "Which motorcycle racer won nine world titles and is nicknamed 'The Doctor'?",
+   "ms": "Pelumba motosikal manakah memenangi sembilan gelaran dunia dan digelar 'The Doctor'?",
+   "o": [
+    [
+     "Jorge Lorenzo",
+     "Jorge Lorenzo"
+    ],
+    [
+     "Marc Márquez",
+     "Marc Márquez"
+    ],
+    [
+     "Valentino Rossi",
+     "Valentino Rossi"
+    ],
+    [
+     "Casey Stoner",
+     "Casey Stoner"
+    ]
+   ],
+   "a": 2,
+   "xe": "Seven in the premier class.",
+   "xm": "Tujuh dalam kelas utama."
+  },
+  {
+   "k": "sg2-139",
+   "t": "MC",
+   "d": "X",
+   "en": "Which boxer was undefeated in 50 professional fights?",
+   "ms": "Peninju manakah tidak pernah kalah dalam 50 perlawanan profesional?",
+   "o": [
+    [
+     "Mike Tyson",
+     "Mike Tyson"
+    ],
+    [
+     "Floyd Mayweather Jr.",
+     "Floyd Mayweather Jr."
+    ],
+    [
+     "Muhammad Ali",
+     "Muhammad Ali"
+    ],
+    [
+     "Rocky Marciano",
+     "Rocky Marciano"
+    ]
+   ],
+   "a": 1,
+   "xe": "Retired 50–0 in 2017.",
+   "xm": "Bersara 50–0 pada 2017."
+  },
+  {
+   "k": "sg2-140",
+   "t": "MC",
+   "d": "X",
+   "en": "Which heavyweight retired undefeated at 49–0 in 1956?",
+   "ms": "Peninju heavyweight manakah bersara tanpa kalah 49–0 pada 1956?",
+   "o": [
+    [
+     "Jack Dempsey",
+     "Jack Dempsey"
+    ],
+    [
+     "Rocky Marciano",
+     "Rocky Marciano"
+    ],
+    [
+     "Joe Louis",
+     "Joe Louis"
+    ],
+    [
+     "George Foreman",
+     "George Foreman"
+    ]
+   ],
+   "a": 1,
+   "xe": "The only heavyweight champion to retire unbeaten.",
+   "xm": "Satu-satunya juara heavyweight bersara tanpa kalah."
+  },
+  {
+   "k": "sg2-141",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Filipino boxer won world titles in eight weight divisions?",
+   "ms": "Peninju Filipina manakah memenangi gelaran dunia dalam lapan kategori berat?",
+   "o": [
+    [
+     "Gabriel Elorde",
+     "Gabriel Elorde"
+    ],
+    [
+     "Manny Pacquiao",
+     "Manny Pacquiao"
+    ],
+    [
+     "Flash Elorde Jr.",
+     "Flash Elorde Jr."
+    ],
+    [
+     "Nonito Donaire",
+     "Nonito Donaire"
+    ]
+   ],
+   "a": 1,
+   "xe": "Also became a senator.",
+   "xm": "Juga menjadi senator."
+  },
+  {
+   "k": "sg2-142",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1974 fight in Zaire was called 'The Rumble in the Jungle'?",
+   "ms": "Perlawanan 1974 di Zaire manakah digelar 'The Rumble in the Jungle'?",
+   "o": [
+    [
+     "Ali vs Foreman",
+     "Ali vs Foreman"
+    ],
+    [
+     "Tyson vs Holyfield",
+     "Tyson vs Holyfield"
+    ],
+    [
+     "Ali vs Frazier",
+     "Ali vs Frazier"
+    ],
+    [
+     "Leonard vs Hagler",
+     "Leonard vs Hagler"
+    ]
+   ],
+   "a": 0,
+   "xe": "Ali used his 'rope-a-dope'.",
+   "xm": "Ali menggunakan taktik 'rope-a-dope'."
+  },
+  {
+   "k": "sg2-143",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1975 Ali fight was held in Manila?",
+   "ms": "Perlawanan Ali 1975 manakah diadakan di Manila?",
+   "o": [
+    [
+     "Thrilla in Manila (vs Frazier)",
+     "Thrilla in Manila (lawan Frazier)"
+    ],
+    [
+     "Fight of the Century",
+     "Fight of the Century"
+    ],
+    [
+     "Ali vs Liston",
+     "Ali lawan Liston"
+    ],
+    [
+     "Rumble in the Jungle",
+     "Rumble in the Jungle"
+    ]
+   ],
+   "a": 0,
+   "xe": "Their third fight.",
+   "xm": "Perlawanan ketiga mereka."
+  },
+  {
+   "k": "sg2-144",
+   "t": "MC",
+   "d": "X",
+   "en": "Which American gymnast has the most World Championship medals?",
+   "ms": "Ahli gimnastik Amerika manakah memiliki pingat Kejohanan Dunia paling banyak?",
+   "o": [
+    [
+     "Simone Biles",
+     "Simone Biles"
+    ],
+    [
+     "Aly Raisman",
+     "Aly Raisman"
+    ],
+    [
+     "Shannon Miller",
+     "Shannon Miller"
+    ],
+    [
+     "Gabby Douglas",
+     "Gabby Douglas"
+    ]
+   ],
+   "a": 0,
+   "xe": "Over 30 World medals.",
+   "xm": "Lebih 30 pingat Dunia."
+  },
+  {
+   "k": "sg2-145",
+   "t": "MC",
+   "d": "X",
+   "en": "Which swimmer won eight golds at the 2008 Beijing Olympics?",
+   "ms": "Perenang manakah memenangi lapan emas di Olimpik Beijing 2008?",
+   "o": [
+    [
+     "Ryan Lochte",
+     "Ryan Lochte"
+    ],
+    [
+     "Michael Phelps",
+     "Michael Phelps"
+    ],
+    [
+     "Mark Spitz",
+     "Mark Spitz"
+    ],
+    [
+     "Ian Thorpe",
+     "Ian Thorpe"
+    ]
+   ],
+   "a": 1,
+   "xe": "Breaking Mark Spitz's record of seven.",
+   "xm": "Memecahkan rekod tujuh Mark Spitz."
+  },
+  {
+   "k": "sg2-146",
+   "t": "MC",
+   "d": "X",
+   "en": "Which swimmer won seven golds at the 1972 Munich Olympics?",
+   "ms": "Perenang manakah memenangi tujuh emas di Olimpik Munich 1972?",
+   "o": [
+    [
+     "Matt Biondi",
+     "Matt Biondi"
+    ],
+    [
+     "Johnny Weissmuller",
+     "Johnny Weissmuller"
+    ],
+    [
+     "Michael Phelps",
+     "Michael Phelps"
+    ],
+    [
+     "Mark Spitz",
+     "Mark Spitz"
+    ]
+   ],
+   "a": 3,
+   "xe": "All in world-record times.",
+   "xm": "Semua dengan masa rekod dunia."
+  },
+  {
+   "k": "sg2-147",
+   "t": "MC",
+   "d": "X",
+   "en": "Which athlete is the only one to win Olympic gold in both 200 m and 400 m at the same Games (men, 1996)?",
+   "ms": "Atlet manakah satu-satunya lelaki memenangi emas 200 m dan 400 m di Sukan yang sama (1996)?",
+   "o": [
+    [
+     "Michael Johnson",
+     "Michael Johnson"
+    ],
+    [
+     "Usain Bolt",
+     "Usain Bolt"
+    ],
+    [
+     "Wayde van Niekerk",
+     "Wayde van Niekerk"
+    ],
+    [
+     "Carl Lewis",
+     "Carl Lewis"
+    ]
+   ],
+   "a": 0,
+   "xe": "In Atlanta, wearing golden shoes.",
+   "xm": "Di Atlanta, memakai kasut emas."
+  },
+  {
+   "k": "sg2-148",
+   "t": "MC",
+   "d": "X",
+   "en": "Which South African holds the men's 400 m world record (43.03)?",
+   "ms": "Atlet Afrika Selatan manakah memegang rekod dunia 400 m lelaki (43.03)?",
+   "o": [
+    [
+     "Wayde van Niekerk",
+     "Wayde van Niekerk"
+    ],
+    [
+     "LaShawn Merritt",
+     "LaShawn Merritt"
+    ],
+    [
+     "Kirani James",
+     "Kirani James"
+    ],
+    [
+     "Michael Johnson",
+     "Michael Johnson"
+    ]
+   ],
+   "a": 0,
+   "xe": "Set at Rio 2016 from lane 8.",
+   "xm": "Dicatat di Rio 2016 dari lorong 8."
+  },
+  {
+   "k": "sg2-149",
+   "t": "MC",
+   "d": "X",
+   "en": "Who holds the women's 100 m world record (10.49 s), set in 1988?",
+   "ms": "Siapakah memegang rekod dunia 100 m wanita (10.49 s), dicatat pada 1988?",
+   "o": [
+    [
+     "Florence Griffith-Joyner",
+     "Florence Griffith-Joyner"
+    ],
+    [
+     "Elaine Thompson-Herah",
+     "Elaine Thompson-Herah"
+    ],
+    [
+     "Marion Jones",
+     "Marion Jones"
+    ],
+    [
+     "Shelly-Ann Fraser-Pryce",
+     "Shelly-Ann Fraser-Pryce"
+    ]
+   ],
+   "a": 0,
+   "xe": "Known as 'Flo-Jo'.",
+   "xm": "Dikenali sebagai 'Flo-Jo'."
+  },
+  {
+   "k": "sg2-150",
+   "t": "MC",
+   "d": "X",
+   "en": "Which long jumper's 8.90 m leap in 1968 stood as a record for 23 years?",
+   "ms": "Lompatan 8.90 m pelompat jauh manakah pada 1968 kekal rekod selama 23 tahun?",
+   "o": [
+    [
+     "Bob Beamon",
+     "Bob Beamon"
+    ],
+    [
+     "Jesse Owens",
+     "Jesse Owens"
+    ],
+    [
+     "Carl Lewis",
+     "Carl Lewis"
+    ],
+    [
+     "Mike Powell",
+     "Mike Powell"
+    ]
+   ],
+   "a": 0,
+   "xe": "Set at high-altitude Mexico City.",
+   "xm": "Dicatat di Mexico City yang tinggi."
+  },
+  {
+   "k": "sg2-151",
+   "t": "MC",
+   "d": "X",
+   "en": "Who holds the men's long jump world record of 8.95 m?",
+   "ms": "Siapakah memegang rekod dunia lompat jauh lelaki 8.95 m?",
+   "o": [
+    [
+     "Ivan Pedroso",
+     "Ivan Pedroso"
+    ],
+    [
+     "Bob Beamon",
+     "Bob Beamon"
+    ],
+    [
+     "Carl Lewis",
+     "Carl Lewis"
+    ],
+    [
+     "Mike Powell",
+     "Mike Powell"
+    ]
+   ],
+   "a": 3,
+   "xe": "Set in Tokyo in 1991.",
+   "xm": "Dicatat di Tokyo pada 1991."
+  },
+  {
+   "k": "sg2-152",
+   "t": "MC",
+   "d": "X",
+   "en": "Which chess world champion was the first from the United States, winning in 1972?",
+   "ms": "Juara dunia catur manakah yang pertama dari Amerika Syarikat, menang pada 1972?",
+   "o": [
+    [
+     "Bobby Fischer",
+     "Bobby Fischer"
+    ],
+    [
+     "Fabiano Caruana",
+     "Fabiano Caruana"
+    ],
+    [
+     "Hikaru Nakamura",
+     "Hikaru Nakamura"
+    ],
+    [
+     "Paul Morphy",
+     "Paul Morphy"
+    ]
+   ],
+   "a": 0,
+   "xe": "He beat Boris Spassky in Reykjavík.",
+   "xm": "Beliau menewaskan Boris Spassky di Reykjavík."
+  },
+  {
+   "k": "sg2-153",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Indian chess player became world champion in 2024 at age 18?",
+   "ms": "Pemain catur India manakah menjadi juara dunia pada 2024 pada usia 18 tahun?",
+   "o": [
+    [
+     "Praggnanandhaa",
+     "Praggnanandhaa"
+    ],
+    [
+     "Arjun Erigaisi",
+     "Arjun Erigaisi"
+    ],
+    [
+     "Gukesh Dommaraju",
+     "Gukesh Dommaraju"
+    ],
+    [
+     "Viswanathan Anand",
+     "Viswanathan Anand"
+    ]
+   ],
+   "a": 2,
+   "xe": "The youngest undisputed world champion.",
+   "xm": "Juara dunia tidak dipertikaikan paling muda."
+  },
+  {
+   "k": "sg2-154",
+   "t": "MC",
+   "d": "X",
+   "en": "In chess, what is a draw called when the player to move has no legal moves but is not in check?",
+   "ms": "Dalam catur, apakah nama seri apabila pemain tiada langkah sah tetapi tidak dalam 'check'?",
+   "o": [
+    [
+     "Checkmate",
+     "Checkmate"
+    ],
+    [
+     "Zugzwang",
+     "Zugzwang"
+    ],
+    [
+     "Stalemate",
+     "Stalemate"
+    ],
+    [
+     "En passant",
+     "En passant"
+    ]
+   ],
+   "a": 2,
+   "xe": "It ends the game as a draw.",
+   "xm": "Ia menamatkan permainan secara seri."
+  },
+  {
+   "k": "sg2-155",
+   "t": "MC",
+   "d": "X",
+   "en": "Which special chess move lets a pawn capture another pawn that just moved two squares past it?",
+   "ms": "Langkah catur khas manakah membolehkan bidak menangkap bidak lain yang baru bergerak dua petak melepasinya?",
+   "o": [
+    [
+     "Castling",
+     "Castling"
+    ],
+    [
+     "Fianchetto",
+     "Fianchetto"
+    ],
+    [
+     "En passant",
+     "En passant"
+    ],
+    [
+     "Promotion",
+     "Promotion"
+    ]
+   ],
+   "a": 2,
+   "xe": "French for 'in passing'.",
+   "xm": "Bahasa Perancis untuk 'semasa melintas'."
+  },
+  {
+   "k": "sg2-156",
+   "t": "MC",
+   "d": "X",
+   "en": "Which company developed 'Minecraft' before Microsoft bought it in 2014?",
+   "ms": "Syarikat manakah membangunkan 'Minecraft' sebelum Microsoft membelinya pada 2014?",
+   "o": [
+    [
+     "Mojang",
+     "Mojang"
+    ],
+    [
+     "Valve",
+     "Valve"
+    ],
+    [
+     "Rare",
+     "Rare"
+    ],
+    [
+     "Bethesda",
+     "Bethesda"
+    ]
+   ],
+   "a": 0,
+   "xe": "Microsoft paid US$2.5 billion.",
+   "xm": "Microsoft membayar AS$2.5 bilion."
+  },
+  {
+   "k": "sg2-157",
+   "t": "MC",
+   "d": "X",
+   "en": "Which game studio made 'The Witcher 3' and 'Cyberpunk 2077'?",
+   "ms": "Studio permainan manakah membuat 'The Witcher 3' dan 'Cyberpunk 2077'?",
+   "o": [
+    [
+     "BioWare",
+     "BioWare"
+    ],
+    [
+     "Rockstar Games",
+     "Rockstar Games"
+    ],
+    [
+     "CD Projekt Red",
+     "CD Projekt Red"
+    ],
+    [
+     "Bethesda",
+     "Bethesda"
+    ]
+   ],
+   "a": 2,
+   "xe": "A Polish studio.",
+   "xm": "Studio Poland."
+  },
+  {
+   "k": "sg2-158",
+   "t": "MC",
+   "d": "X",
+   "en": "Which studio created 'The Elder Scrolls V: Skyrim' and 'Fallout 4'?",
+   "ms": "Studio manakah mencipta 'The Elder Scrolls V: Skyrim' dan 'Fallout 4'?",
+   "o": [
+    [
+     "BioWare",
+     "BioWare"
+    ],
+    [
+     "Obsidian",
+     "Obsidian"
+    ],
+    [
+     "Bethesda Game Studios",
+     "Bethesda Game Studios"
+    ],
+    [
+     "CD Projekt Red",
+     "CD Projekt Red"
+    ]
+   ],
+   "a": 2,
+   "xe": "Owned by Microsoft since 2021.",
+   "xm": "Dimiliki Microsoft sejak 2021."
+  },
+  {
+   "k": "sg2-159",
+   "t": "MC",
+   "d": "X",
+   "en": "Which studio made 'The Last of Us'?",
+   "ms": "Studio manakah membuat 'The Last of Us'?",
+   "o": [
+    [
+     "Insomniac Games",
+     "Insomniac Games"
+    ],
+    [
+     "Santa Monica Studio",
+     "Santa Monica Studio"
+    ],
+    [
+     "Naughty Dog",
+     "Naughty Dog"
+    ],
+    [
+     "Guerrilla Games",
+     "Guerrilla Games"
+    ]
+   ],
+   "a": 2,
+   "xe": "Also made 'Uncharted'.",
+   "xm": "Juga membuat 'Uncharted'."
+  },
+  {
+   "k": "sg2-160",
+   "t": "MC",
+   "d": "X",
+   "en": "Which studio made 'Marvel's Spider-Man' (2018) for PlayStation?",
+   "ms": "Studio manakah membuat 'Marvel's Spider-Man' (2018) untuk PlayStation?",
+   "o": [
+    [
+     "Bungie",
+     "Bungie"
+    ],
+    [
+     "Insomniac Games",
+     "Insomniac Games"
+    ],
+    [
+     "Naughty Dog",
+     "Naughty Dog"
+    ],
+    [
+     "Sucker Punch",
+     "Sucker Punch"
+    ]
+   ],
+   "a": 1,
+   "xe": "Also makes 'Ratchet & Clank'.",
+   "xm": "Juga membuat 'Ratchet & Clank'."
+  },
+  {
+   "k": "sg2-161",
+   "t": "MC",
+   "d": "X",
+   "en": "Which studio created 'Halo' before moving on to 'Destiny'?",
+   "ms": "Studio manakah mencipta 'Halo' sebelum beralih kepada 'Destiny'?",
+   "o": [
+    [
+     "Valve",
+     "Valve"
+    ],
+    [
+     "343 Industries",
+     "343 Industries"
+    ],
+    [
+     "Bungie",
+     "Bungie"
+    ],
+    [
+     "Respawn",
+     "Respawn"
+    ]
+   ],
+   "a": 2,
+   "xe": "Sony bought Bungie in 2022.",
+   "xm": "Sony membeli Bungie pada 2022."
+  },
+  {
+   "k": "sg2-162",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Valve game series features Gordon Freeman?",
+   "ms": "Siri permainan Valve manakah menampilkan Gordon Freeman?",
+   "o": [
+    [
+     "Half-Life",
+     "Half-Life"
+    ],
+    [
+     "Team Fortress",
+     "Team Fortress"
+    ],
+    [
+     "Left 4 Dead",
+     "Left 4 Dead"
+    ],
+    [
+     "Portal",
+     "Portal"
+    ]
+   ],
+   "a": 0,
+   "xe": "A silent physicist hero.",
+   "xm": "Wira ahli fizik yang senyap."
+  },
+  {
+   "k": "sg2-163",
+   "t": "MC",
+   "d": "X",
+   "en": "Which game features the AI villain GLaDOS?",
+   "ms": "Permainan manakah menampilkan penjahat AI GLaDOS?",
+   "o": [
+    [
+     "Portal",
+     "Portal"
+    ],
+    [
+     "Half-Life 2",
+     "Half-Life 2"
+    ],
+    [
+     "System Shock",
+     "System Shock"
+    ],
+    [
+     "BioShock",
+     "BioShock"
+    ]
+   ],
+   "a": 0,
+   "xe": "'The cake is a lie.'",
+   "xm": "'The cake is a lie.'"
+  },
+  {
+   "k": "sg2-164",
+   "t": "MC",
+   "d": "X",
+   "en": "What was the first commercially successful home video game console, released in 1972?",
+   "ms": "Apakah konsol permainan video rumah pertama yang berjaya secara komersial, dikeluarkan pada 1972?",
+   "o": [
+    [
+     "Fairchild Channel F",
+     "Fairchild Channel F"
+    ],
+    [
+     "Atari 2600",
+     "Atari 2600"
+    ],
+    [
+     "Magnavox Odyssey",
+     "Magnavox Odyssey"
+    ],
+    [
+     "ColecoVision",
+     "ColecoVision"
+    ]
+   ],
+   "a": 2,
+   "xe": "Designed by Ralph Baer.",
+   "xm": "Direka oleh Ralph Baer."
+  },
+  {
+   "k": "sg2-165",
+   "t": "MC",
+   "d": "X",
+   "en": "Which 1983 event caused a big collapse of the US video game industry?",
+   "ms": "Peristiwa 1983 manakah menyebabkan kejatuhan besar industri permainan video AS?",
+   "o": [
+    [
+     "The video game crash",
+     "Kejatuhan permainan video"
+    ],
+    [
+     "The arcade ban",
+     "Larangan arked"
+    ],
+    [
+     "Release of the NES",
+     "Pelancaran NES"
+    ],
+    [
+     "The PC boom",
+     "Ledakan PC"
+    ]
+   ],
+   "a": 0,
+   "xe": "'E.T.' for Atari became a symbol of it.",
+   "xm": "'E.T.' untuk Atari menjadi simbolnya."
+  },
+  {
+   "k": "sg2-166",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Sega console released in 1998 was its last home console?",
+   "ms": "Konsol Sega manakah dikeluarkan pada 1998 ialah konsol rumah terakhirnya?",
+   "o": [
+    [
+     "Mega Drive",
+     "Mega Drive"
+    ],
+    [
+     "Master System",
+     "Master System"
+    ],
+    [
+     "Dreamcast",
+     "Dreamcast"
+    ],
+    [
+     "Saturn",
+     "Saturn"
+    ]
+   ],
+   "a": 2,
+   "xe": "Sega left the console business in 2001.",
+   "xm": "Sega meninggalkan perniagaan konsol pada 2001."
+  },
+  {
+   "k": "sg2-167",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of Nintendo's 2025 successor to the Switch?",
+   "ms": "Apakah nama pengganti Switch oleh Nintendo pada 2025?",
+   "o": [
+    [
+     "Nintendo Switch Pro",
+     "Nintendo Switch Pro"
+    ],
+    [
+     "Nintendo Ultra",
+     "Nintendo Ultra"
+    ],
+    [
+     "Nintendo Switch 2",
+     "Nintendo Switch 2"
+    ],
+    [
+     "Nintendo NX",
+     "Nintendo NX"
+    ]
+   ],
+   "a": 2,
+   "xe": "Launched in June 2025.",
+   "xm": "Dilancarkan pada Jun 2025.",
+   "s": "R"
+  },
+  {
+   "k": "sg2-168",
+   "t": "MC",
+   "d": "X",
+   "en": "In 'Street Fighter', which character's famous move is the 'Hadouken'?",
+   "ms": "Dalam 'Street Fighter', watak manakah terkenal dengan gerakan 'Hadouken'?",
+   "o": [
+    [
+     "Chun-Li",
+     "Chun-Li"
+    ],
+    [
+     "Blanka",
+     "Blanka"
+    ],
+    [
+     "Guile",
+     "Guile"
+    ],
+    [
+     "Ryu",
+     "Ryu"
+    ]
+   ],
+   "a": 3,
+   "xe": "Ken also uses it.",
+   "xm": "Ken juga menggunakannya."
+  },
+  {
+   "k": "sg2-169",
+   "t": "MC",
+   "d": "X",
+   "en": "Which fighting game series is known for 'Fatalities'?",
+   "ms": "Siri permainan pertarungan manakah terkenal dengan 'Fatality'?",
+   "o": [
+    [
+     "Street Fighter",
+     "Street Fighter"
+    ],
+    [
+     "Mortal Kombat",
+     "Mortal Kombat"
+    ],
+    [
+     "Tekken",
+     "Tekken"
+    ],
+    [
+     "Soulcalibur",
+     "Soulcalibur"
+    ]
+   ],
+   "a": 1,
+   "xe": "Debuted in 1992.",
+   "xm": "Muncul pertama pada 1992."
+  },
+  {
+   "k": "sg2-170",
+   "t": "MC",
+   "d": "X",
+   "en": "Which esports game hosts 'The International', once famous for record prize pools?",
+   "ms": "Permainan esukan manakah menganjurkan 'The International', terkenal dengan hadiah rekod?",
+   "o": [
+    [
+     "Valorant",
+     "Valorant"
+    ],
+    [
+     "League of Legends",
+     "League of Legends"
+    ],
+    [
+     "Counter-Strike 2",
+     "Counter-Strike 2"
+    ],
+    [
+     "Dota 2",
+     "Dota 2"
+    ]
+   ],
+   "a": 3,
+   "xe": "Prize pools passed US$40 million in 2021.",
+   "xm": "Hadiah melebihi AS$40 juta pada 2021."
+  },
+  {
+   "k": "sg2-171",
+   "t": "MC",
+   "d": "X",
+   "en": "Which South Korean player is widely considered the greatest 'League of Legends' player?",
+   "ms": "Pemain Korea Selatan manakah dianggap pemain 'League of Legends' terhebat?",
+   "o": [
+    [
+     "Rookie",
+     "Rookie"
+    ],
+    [
+     "Faker",
+     "Faker"
+    ],
+    [
+     "Caps",
+     "Caps"
+    ],
+    [
+     "Uzi",
+     "Uzi"
+    ]
+   ],
+   "a": 1,
+   "xe": "Lee Sang-hyeok, with T1.",
+   "xm": "Lee Sang-hyeok, bersama T1."
+  },
+  {
+   "k": "sg2-172",
+   "t": "MC",
+   "d": "X",
+   "en": "In speedrunning, what does 'any%' mean?",
+   "ms": "Dalam speedrunning, apakah maksud 'any%'?",
+   "o": [
+    [
+     "Collect everything",
+     "Kumpul semua"
+    ],
+    [
+     "Finish the game by any means",
+     "Tamatkan permainan dengan apa cara sekalipun"
+    ],
+    [
+     "Low score",
+     "Skor rendah"
+    ],
+    [
+     "No glitches",
+     "Tanpa glic"
+    ]
+   ],
+   "a": 1,
+   "xe": "100% means collecting everything.",
+   "xm": "100% bermaksud mengumpul semua."
+  },
+  {
+   "k": "sg2-173",
+   "t": "TF",
+   "d": "X",
+   "en": "The first Asian Games were held in New Delhi in 1951.",
+   "ms": "Sukan Asia pertama diadakan di New Delhi pada 1951.",
+   "a": true,
+   "xe": "Eleven nations took part.",
+   "xm": "Sebelas negara mengambil bahagian."
+  },
+  {
+   "k": "sg2-174",
+   "t": "TF",
+   "d": "X",
+   "en": "Tug of war was once an Olympic event.",
+   "ms": "Tarik tali pernah menjadi acara Olimpik.",
+   "a": true,
+   "xe": "From 1900 to 1920.",
+   "xm": "Dari 1900 hingga 1920."
+  },
+  {
+   "k": "sg2-175",
+   "t": "TF",
+   "d": "X",
+   "en": "Women competed in the 1896 Olympics.",
+   "ms": "Wanita bertanding dalam Olimpik 1896.",
+   "a": false,
+   "xe": "Women first competed in 1900.",
+   "xm": "Wanita mula bertanding pada 1900."
+  },
+  {
+   "k": "sg2-176",
+   "t": "TF",
+   "d": "X",
+   "en": "Michael Jordan also played professional baseball.",
+   "ms": "Michael Jordan juga pernah bermain besbol profesional.",
+   "a": true,
+   "xe": "In the minor leagues in 1994.",
+   "xm": "Dalam liga kecil pada 1994."
+  },
+  {
+   "k": "sg2-177",
+   "t": "TF",
+   "d": "X",
+   "en": "Pelé scored over 1,000 career goals by his own count.",
+   "ms": "Pelé menjaringkan lebih 1,000 gol kerjaya mengikut kiraannya.",
+   "a": true,
+   "xe": "He claimed 1,279 including friendlies.",
+   "xm": "Beliau mendakwa 1,279 termasuk perlawanan persahabatan."
+  },
+  {
+   "k": "sg2-178",
+   "t": "TF",
+   "d": "X",
+   "en": "The Ballon d'Or was first awarded in 1956.",
+   "ms": "Ballon d'Or pertama kali dianugerahkan pada 1956.",
+   "a": true,
+   "xe": "Stanley Matthews was the first winner.",
+   "xm": "Stanley Matthews pemenang pertama."
+  },
+  {
+   "k": "sg2-179",
+   "t": "TF",
+   "d": "X",
+   "en": "Golf balls usually have around 300 to 400 dimples.",
+   "ms": "Bola golf biasanya mempunyai kira-kira 300 hingga 400 lekuk.",
+   "a": true,
+   "xe": "Dimples reduce drag.",
+   "xm": "Lekuk mengurangkan seretan."
+  },
+  {
+   "k": "sg2-180",
+   "t": "TF",
+   "d": "X",
+   "en": "Breaking (breakdancing) made its Olympic debut in Tokyo 2020.",
+   "ms": "Breaking (tarian break) membuat penampilan sulung Olimpik di Tokyo 2020.",
+   "a": false,
+   "xe": "It debuted at Paris 2024.",
+   "xm": "Ia muncul pertama di Paris 2024."
+  },
+  {
+   "k": "sg2-181",
+   "t": "TF",
+   "d": "X",
+   "en": "A standard football is size 5.",
+   "ms": "Bola sepak standard bersaiz 5.",
+   "a": true,
+   "xe": "Used by players aged 12 and over.",
+   "xm": "Digunakan pemain berumur 12 tahun ke atas."
+  },
+  {
+   "k": "sg2-182",
+   "t": "TF",
+   "d": "X",
+   "en": "The PlayStation 2 is the best-selling home console of all time.",
+   "ms": "PlayStation 2 ialah konsol rumah terlaris sepanjang zaman.",
+   "a": true,
+   "xe": "Over 160 million units.",
+   "xm": "Lebih 160 juta unit.",
+   "s": "R"
+  },
+  {
+   "k": "sg2-183",
+   "t": "TF",
+   "d": "X",
+   "en": "Tetris was first developed in Japan.",
+   "ms": "Tetris mula dibangunkan di Jepun.",
+   "a": false,
+   "xe": "It was created in the Soviet Union.",
+   "xm": "Ia dicipta di Kesatuan Soviet."
+  },
+  {
+   "k": "sg2-184",
+   "t": "TF",
+   "d": "X",
+   "en": "Sonic the Hedgehog first appeared in 1991.",
+   "ms": "Sonic the Hedgehog pertama kali muncul pada 1991.",
+   "a": true,
+   "xe": "On the Sega Mega Drive.",
+   "xm": "Di Sega Mega Drive."
+  },
+  {
+   "k": "sg2-185",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many players are on a rugby league team on the field?",
+   "ms": "Berapakah pemain ragbi liga satu pasukan di padang?",
+   "a": 13,
+   "xe": "Rugby union has 15.",
+   "xm": "Ragbi kesatuan mempunyai 15."
+  },
+  {
+   "k": "sg2-186",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many players are on an Australian rules football team on the field?",
+   "ms": "Berapakah pemain bola sepak Australia satu pasukan di padang?",
+   "a": 18,
+   "xe": "Played on an oval field.",
+   "xm": "Dimainkan di padang bujur."
+  },
+  {
+   "k": "sg2-187",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many balls are on a snooker table at the start of a frame, including the cue ball?",
+   "ms": "Berapakah bola di atas meja snuker pada permulaan frame, termasuk bola putih?",
+   "a": 22,
+   "xe": "15 reds, 6 colours and the cue ball.",
+   "xm": "15 merah, 6 berwarna dan bola putih."
+  },
+  {
+   "k": "sg2-188",
+   "t": "NUM",
+   "d": "X",
+   "en": "What is the highest possible score with a single dart?",
+   "ms": "Apakah skor tertinggi dengan satu damak?",
+   "a": 60,
+   "xe": "Treble 20.",
+   "xm": "Treble 20."
+  },
+  {
+   "k": "sg2-189",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many feet high is a regulation basketball hoop?",
+   "ms": "Berapa kaki tinggi gelung bola keranjang?",
+   "a": 10,
+   "xe": "About 3.05 m.",
+   "xm": "Kira-kira 3.05 m."
+  },
+  {
+   "k": "sg2-190",
+   "t": "NUM",
+   "d": "X",
+   "en": "In which year were the first Winter Olympics held?",
+   "ms": "Pada tahun berapakah Olimpik Musim Sejuk pertama diadakan?",
+   "a": 1924,
+   "xe": "In Chamonix, France.",
+   "xm": "Di Chamonix, Perancis."
+  },
+  {
+   "k": "sg2-191",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country won the most medals at the 2024 Paris Olympics?",
+   "ms": "Negara manakah memenangi pingat paling banyak di Olimpik Paris 2024?",
+   "o": [
+    [
+     "United States",
+     "Amerika Syarikat"
+    ],
+    [
+     "Great Britain",
+     "Great Britain"
+    ],
+    [
+     "China",
+     "China"
+    ],
+    [
+     "France",
+     "Perancis"
+    ]
+   ],
+   "a": 0,
+   "xe": "The US and China tied on 40 golds.",
+   "xm": "AS dan China seri dengan 40 emas."
+  },
+  {
+   "k": "sg2-192",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country topped the medal table at the 2008 Beijing Olympics by gold medals?",
+   "ms": "Negara manakah mendahului jadual pingat Olimpik Beijing 2008 mengikut emas?",
+   "o": [
+    [
+     "Great Britain",
+     "Great Britain"
+    ],
+    [
+     "United States",
+     "Amerika Syarikat"
+    ],
+    [
+     "China",
+     "China"
+    ],
+    [
+     "Russia",
+     "Rusia"
+    ]
+   ],
+   "a": 2,
+   "xe": "China won 48 golds at home.",
+   "xm": "China memenangi 48 emas di tanah air."
+  },
+  {
+   "k": "sg2-193",
+   "t": "MC",
+   "d": "X",
+   "en": "Which NBA team has won the most championships along with the Lakers?",
+   "ms": "Pasukan NBA manakah memenangi kejuaraan paling banyak bersama Lakers?",
+   "o": [
+    [
+     "Boston Celtics",
+     "Boston Celtics"
+    ],
+    [
+     "San Antonio Spurs",
+     "San Antonio Spurs"
+    ],
+    [
+     "Golden State Warriors",
+     "Golden State Warriors"
+    ],
+    [
+     "Chicago Bulls",
+     "Chicago Bulls"
+    ]
+   ],
+   "a": 0,
+   "xe": "Both have 17 or more titles.",
+   "xm": "Kedua-duanya mempunyai 17 gelaran atau lebih.",
+   "s": "R"
+  },
+  {
+   "k": "sg2-194",
+   "t": "MC",
+   "d": "X",
+   "en": "Which NBA player holds the record for most career points?",
+   "ms": "Pemain NBA manakah memegang rekod mata kerjaya paling banyak?",
+   "o": [
+    [
+     "Michael Jordan",
+     "Michael Jordan"
+    ],
+    [
+     "LeBron James",
+     "LeBron James"
+    ],
+    [
+     "Karl Malone",
+     "Karl Malone"
+    ],
+    [
+     "Kareem Abdul-Jabbar",
+     "Kareem Abdul-Jabbar"
+    ]
+   ],
+   "a": 1,
+   "xe": "He passed Kareem in 2023.",
+   "xm": "Beliau mengatasi Kareem pada 2023."
+  },
+  {
+   "k": "sg2-195",
+   "t": "MC",
+   "d": "X",
+   "en": "Which NBA player scored 100 points in a single game in 1962?",
+   "ms": "Pemain NBA manakah menjaringkan 100 mata dalam satu perlawanan pada 1962?",
+   "o": [
+    [
+     "Kobe Bryant",
+     "Kobe Bryant"
+    ],
+    [
+     "Wilt Chamberlain",
+     "Wilt Chamberlain"
+    ],
+    [
+     "Elgin Baylor",
+     "Elgin Baylor"
+    ],
+    [
+     "Bill Russell",
+     "Bill Russell"
+    ]
+   ],
+   "a": 1,
+   "xe": "Still the NBA record.",
+   "xm": "Masih rekod NBA."
+  },
+  {
+   "k": "sg2-196",
+   "t": "MC",
+   "d": "X",
+   "en": "Which baseball player broke the MLB colour barrier in 1947?",
+   "ms": "Pemain besbol manakah memecahkan halangan warna kulit MLB pada 1947?",
+   "o": [
+    [
+     "Babe Ruth",
+     "Babe Ruth"
+    ],
+    [
+     "Hank Aaron",
+     "Hank Aaron"
+    ],
+    [
+     "Jackie Robinson",
+     "Jackie Robinson"
+    ],
+    [
+     "Willie Mays",
+     "Willie Mays"
+    ]
+   ],
+   "a": 2,
+   "xe": "Every player wears 42 on Jackie Robinson Day.",
+   "xm": "Semua pemain memakai nombor 42 pada Hari Jackie Robinson."
+  },
+  {
+   "k": "sg2-197",
+   "t": "MC",
+   "d": "X",
+   "en": "Which baseball legend was nicknamed 'The Bambino'?",
+   "ms": "Legenda besbol manakah digelar 'The Bambino'?",
+   "o": [
+    [
+     "Lou Gehrig",
+     "Lou Gehrig"
+    ],
+    [
+     "Joe DiMaggio",
+     "Joe DiMaggio"
+    ],
+    [
+     "Babe Ruth",
+     "Babe Ruth"
+    ],
+    [
+     "Ty Cobb",
+     "Ty Cobb"
+    ]
+   ],
+   "a": 2,
+   "xe": "Famous with the New York Yankees.",
+   "xm": "Terkenal bersama New York Yankees."
+  },
+  {
+   "k": "sg2-198",
+   "t": "MC",
+   "d": "X",
+   "en": "Which cricketer has scored the most Test runs?",
+   "ms": "Pemain kriket manakah menjaringkan larian Ujian paling banyak?",
+   "o": [
+    [
+     "Ricky Ponting",
+     "Ricky Ponting"
+    ],
+    [
+     "Brian Lara",
+     "Brian Lara"
+    ],
+    [
+     "Alastair Cook",
+     "Alastair Cook"
+    ],
+    [
+     "Sachin Tendulkar",
+     "Sachin Tendulkar"
+    ]
+   ],
+   "a": 3,
+   "xe": "Over 15,900 Test runs.",
+   "xm": "Lebih 15,900 larian Ujian."
+  },
+  {
+   "k": "sg2-199",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Australian cricketer had a Test batting average of 99.94?",
+   "ms": "Pemain kriket Australia manakah mempunyai purata pukulan Ujian 99.94?",
+   "o": [
+    [
+     "Don Bradman",
+     "Don Bradman"
+    ],
+    [
+     "Shane Warne",
+     "Shane Warne"
+    ],
+    [
+     "Ricky Ponting",
+     "Ricky Ponting"
+    ],
+    [
+     "Steve Smith",
+     "Steve Smith"
+    ]
+   ],
+   "a": 0,
+   "xe": "Needing just 4 runs in his last innings for 100.",
+   "xm": "Hanya memerlukan 4 larian pada inning terakhir untuk 100."
+  },
+  {
+   "k": "sg2-200",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Sri Lankan bowler took 800 Test wickets?",
+   "ms": "Pemain boling Sri Lanka manakah mengambil 800 wiket Ujian?",
+   "o": [
+    [
+     "Shane Warne",
+     "Shane Warne"
+    ],
+    [
+     "Muttiah Muralitharan",
+     "Muttiah Muralitharan"
+    ],
+    [
+     "Anil Kumble",
+     "Anil Kumble"
+    ],
+    [
+     "Chaminda Vaas",
+     "Chaminda Vaas"
+    ]
+   ],
+   "a": 1,
+   "xe": "The most in Test history.",
+   "xm": "Paling banyak dalam sejarah Ujian."
+  }
+ ]
+}

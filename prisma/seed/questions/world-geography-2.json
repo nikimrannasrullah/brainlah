@@ -1,0 +1,5444 @@
+{
+ "category": "world-geography",
+ "status": "A",
+ "questions": [
+  {
+   "k": "wg2-001",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Austria?",
+   "ms": "Apakah ibu negara Austria?",
+   "o": [
+    [
+     "Innsbruck",
+     "Innsbruck"
+    ],
+    [
+     "Salzburg",
+     "Salzburg"
+    ],
+    [
+     "Graz",
+     "Graz"
+    ],
+    [
+     "Vienna",
+     "Wina"
+    ]
+   ],
+   "a": 3,
+   "xe": "Home of the Habsburg palaces.",
+   "xm": "Tempat istana Habsburg."
+  },
+  {
+   "k": "wg2-002",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Belgium?",
+   "ms": "Apakah ibu negara Belgium?",
+   "o": [
+    [
+     "Brussels",
+     "Brussels"
+    ],
+    [
+     "Ghent",
+     "Ghent"
+    ],
+    [
+     "Bruges",
+     "Bruges"
+    ],
+    [
+     "Antwerp",
+     "Antwerp"
+    ]
+   ],
+   "a": 0,
+   "xe": "Also home to EU headquarters.",
+   "xm": "Juga ibu pejabat EU."
+  },
+  {
+   "k": "wg2-003",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Denmark?",
+   "ms": "Apakah ibu negara Denmark?",
+   "o": [
+    [
+     "Odense",
+     "Odense"
+    ],
+    [
+     "Copenhagen",
+     "Copenhagen"
+    ],
+    [
+     "Oslo",
+     "Oslo"
+    ],
+    [
+     "Aarhus",
+     "Aarhus"
+    ]
+   ],
+   "a": 1,
+   "xe": "Home of the Little Mermaid statue.",
+   "xm": "Tempat patung Little Mermaid."
+  },
+  {
+   "k": "wg2-004",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Ireland?",
+   "ms": "Apakah ibu negara Ireland?",
+   "o": [
+    [
+     "Galway",
+     "Galway"
+    ],
+    [
+     "Cork",
+     "Cork"
+    ],
+    [
+     "Dublin",
+     "Dublin"
+    ],
+    [
+     "Belfast",
+     "Belfast"
+    ]
+   ],
+   "a": 2,
+   "xe": "On the River Liffey.",
+   "xm": "Di Sungai Liffey."
+  },
+  {
+   "k": "wg2-005",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Serbia?",
+   "ms": "Apakah ibu negara Serbia?",
+   "o": [
+    [
+     "Novi Sad",
+     "Novi Sad"
+    ],
+    [
+     "Belgrade",
+     "Belgrade"
+    ],
+    [
+     "Sarajevo",
+     "Sarajevo"
+    ],
+    [
+     "Zagreb",
+     "Zagreb"
+    ]
+   ],
+   "a": 1,
+   "xe": "Where the Sava meets the Danube.",
+   "xm": "Tempat Sava bertemu Danube."
+  },
+  {
+   "k": "wg2-006",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Bulgaria?",
+   "ms": "Apakah ibu negara Bulgaria?",
+   "o": [
+    [
+     "Sofia",
+     "Sofia"
+    ],
+    [
+     "Plovdiv",
+     "Plovdiv"
+    ],
+    [
+     "Bucharest",
+     "Bucharest"
+    ],
+    [
+     "Varna",
+     "Varna"
+    ]
+   ],
+   "a": 0,
+   "xe": "Near Vitosha mountain.",
+   "xm": "Berhampiran gunung Vitosha."
+  },
+  {
+   "k": "wg2-007",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Slovakia?",
+   "ms": "Apakah ibu negara Slovakia?",
+   "o": [
+    [
+     "Bratislava",
+     "Bratislava"
+    ],
+    [
+     "Prague",
+     "Prague"
+    ],
+    [
+     "Ljubljana",
+     "Ljubljana"
+    ],
+    [
+     "Košice",
+     "Košice"
+    ]
+   ],
+   "a": 0,
+   "xe": "It borders both Austria and Hungary.",
+   "xm": "Ia bersempadan dengan Austria dan Hungary."
+  },
+  {
+   "k": "wg2-008",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Slovenia?",
+   "ms": "Apakah ibu negara Slovenia?",
+   "o": [
+    [
+     "Ljubljana",
+     "Ljubljana"
+    ],
+    [
+     "Bratislava",
+     "Bratislava"
+    ],
+    [
+     "Maribor",
+     "Maribor"
+    ],
+    [
+     "Zagreb",
+     "Zagreb"
+    ]
+   ],
+   "a": 0,
+   "xe": "Its symbol is a dragon.",
+   "xm": "Simbolnya ialah naga."
+  },
+  {
+   "k": "wg2-009",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Lithuania?",
+   "ms": "Apakah ibu negara Lithuania?",
+   "o": [
+    [
+     "Tallinn",
+     "Tallinn"
+    ],
+    [
+     "Riga",
+     "Riga"
+    ],
+    [
+     "Vilnius",
+     "Vilnius"
+    ],
+    [
+     "Kaunas",
+     "Kaunas"
+    ]
+   ],
+   "a": 2,
+   "xe": "The southernmost Baltic capital.",
+   "xm": "Ibu negara Baltik paling selatan."
+  },
+  {
+   "k": "wg2-010",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Latvia?",
+   "ms": "Apakah ibu negara Latvia?",
+   "o": [
+    [
+     "Vilnius",
+     "Vilnius"
+    ],
+    [
+     "Tallinn",
+     "Tallinn"
+    ],
+    [
+     "Riga",
+     "Riga"
+    ],
+    [
+     "Daugavpils",
+     "Daugavpils"
+    ]
+   ],
+   "a": 2,
+   "xe": "Famous for Art Nouveau buildings.",
+   "xm": "Terkenal dengan bangunan Art Nouveau."
+  },
+  {
+   "k": "wg2-011",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Estonia?",
+   "ms": "Apakah ibu negara Estonia?",
+   "o": [
+    [
+     "Riga",
+     "Riga"
+    ],
+    [
+     "Helsinki",
+     "Helsinki"
+    ],
+    [
+     "Tallinn",
+     "Tallinn"
+    ],
+    [
+     "Tartu",
+     "Tartu"
+    ]
+   ],
+   "a": 2,
+   "xe": "Its old town is a UNESCO site.",
+   "xm": "Bandar lamanya tapak UNESCO."
+  },
+  {
+   "k": "wg2-012",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Afghanistan?",
+   "ms": "Apakah ibu negara Afghanistan?",
+   "o": [
+    [
+     "Islamabad",
+     "Islamabad"
+    ],
+    [
+     "Kabul",
+     "Kabul"
+    ],
+    [
+     "Kandahar",
+     "Kandahar"
+    ],
+    [
+     "Herat",
+     "Herat"
+    ]
+   ],
+   "a": 1,
+   "xe": "Lies in a valley of the Hindu Kush.",
+   "xm": "Terletak di lembah Hindu Kush."
+  },
+  {
+   "k": "wg2-013",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Iraq?",
+   "ms": "Apakah ibu negara Iraq?",
+   "o": [
+    [
+     "Mosul",
+     "Mosul"
+    ],
+    [
+     "Baghdad",
+     "Baghdad"
+    ],
+    [
+     "Basra",
+     "Basra"
+    ],
+    [
+     "Tehran",
+     "Tehran"
+    ]
+   ],
+   "a": 1,
+   "xe": "Founded in the 8th century.",
+   "xm": "Diasaskan pada abad ke-8."
+  },
+  {
+   "k": "wg2-014",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Syria?",
+   "ms": "Apakah ibu negara Syria?",
+   "o": [
+    [
+     "Aleppo",
+     "Aleppo"
+    ],
+    [
+     "Beirut",
+     "Beirut"
+    ],
+    [
+     "Damascus",
+     "Damascus"
+    ],
+    [
+     "Homs",
+     "Homs"
+    ]
+   ],
+   "a": 2,
+   "xe": "One of the oldest continuously inhabited cities.",
+   "xm": "Antara bandar tertua yang sentiasa didiami."
+  },
+  {
+   "k": "wg2-015",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Lebanon?",
+   "ms": "Apakah ibu negara Lubnan?",
+   "o": [
+    [
+     "Sidon",
+     "Sidon"
+    ],
+    [
+     "Beirut",
+     "Beirut"
+    ],
+    [
+     "Damascus",
+     "Damascus"
+    ],
+    [
+     "Tripoli",
+     "Tripoli"
+    ]
+   ],
+   "a": 1,
+   "xe": "On the Mediterranean coast.",
+   "xm": "Di pantai Mediterranean."
+  },
+  {
+   "k": "wg2-016",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Oman?",
+   "ms": "Apakah ibu negara Oman?",
+   "o": [
+    [
+     "Doha",
+     "Doha"
+    ],
+    [
+     "Salalah",
+     "Salalah"
+    ],
+    [
+     "Muscat",
+     "Muscat"
+    ],
+    [
+     "Manama",
+     "Manama"
+    ]
+   ],
+   "a": 2,
+   "xe": "On the Gulf of Oman.",
+   "xm": "Di Teluk Oman."
+  },
+  {
+   "k": "wg2-017",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Qatar?",
+   "ms": "Apakah ibu negara Qatar?",
+   "o": [
+    [
+     "Abu Dhabi",
+     "Abu Dhabi"
+    ],
+    [
+     "Kuwait City",
+     "Kuwait City"
+    ],
+    [
+     "Manama",
+     "Manama"
+    ],
+    [
+     "Doha",
+     "Doha"
+    ]
+   ],
+   "a": 3,
+   "xe": "Hosted the 2022 FIFA World Cup.",
+   "xm": "Tuan rumah Piala Dunia FIFA 2022."
+  },
+  {
+   "k": "wg2-018",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Bahrain?",
+   "ms": "Apakah ibu negara Bahrain?",
+   "o": [
+    [
+     "Muscat",
+     "Muscat"
+    ],
+    [
+     "Doha",
+     "Doha"
+    ],
+    [
+     "Riyadh",
+     "Riyadh"
+    ],
+    [
+     "Manama",
+     "Manama"
+    ]
+   ],
+   "a": 3,
+   "xe": "Bahrain is an island country.",
+   "xm": "Bahrain ialah negara pulau."
+  },
+  {
+   "k": "wg2-019",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Kuwait?",
+   "ms": "Apakah ibu negara Kuwait?",
+   "o": [
+    [
+     "Riyadh",
+     "Riyadh"
+    ],
+    [
+     "Kuwait City",
+     "Bandar Kuwait"
+    ],
+    [
+     "Basra",
+     "Basra"
+    ],
+    [
+     "Doha",
+     "Doha"
+    ]
+   ],
+   "a": 1,
+   "xe": "Known for the Kuwait Towers.",
+   "xm": "Terkenal dengan Menara Kuwait."
+  },
+  {
+   "k": "wg2-020",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Yemen, recognised internationally?",
+   "ms": "Apakah ibu negara Yaman yang diiktiraf antarabangsa?",
+   "o": [
+    [
+     "Riyadh",
+     "Riyadh"
+    ],
+    [
+     "Aden",
+     "Aden"
+    ],
+    [
+     "Sana'a",
+     "Sana'a"
+    ],
+    [
+     "Muscat",
+     "Muscat"
+    ]
+   ],
+   "a": 2,
+   "xe": "Its old city has mud-brick tower houses.",
+   "xm": "Bandar lamanya ada rumah menara bata lumpur."
+  },
+  {
+   "k": "wg2-021",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Uzbekistan?",
+   "ms": "Apakah ibu negara Uzbekistan?",
+   "o": [
+    [
+     "Bukhara",
+     "Bukhara"
+    ],
+    [
+     "Samarkand",
+     "Samarkand"
+    ],
+    [
+     "Almaty",
+     "Almaty"
+    ],
+    [
+     "Tashkent",
+     "Tashkent"
+    ]
+   ],
+   "a": 3,
+   "xe": "The largest city in Central Asia.",
+   "xm": "Bandar terbesar di Asia Tengah."
+  },
+  {
+   "k": "wg2-022",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Sri Lanka's parliament?",
+   "ms": "Apakah ibu negara parlimen Sri Lanka?",
+   "o": [
+    [
+     "Sri Jayawardenepura Kotte",
+     "Sri Jayawardenepura Kotte"
+    ],
+    [
+     "Kandy",
+     "Kandy"
+    ],
+    [
+     "Colombo",
+     "Colombo"
+    ],
+    [
+     "Galle",
+     "Galle"
+    ]
+   ],
+   "a": 0,
+   "xe": "Colombo is the commercial capital.",
+   "xm": "Colombo ialah ibu kota komersial."
+  },
+  {
+   "k": "wg2-023",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of the Maldives?",
+   "ms": "Apakah ibu negara Maldives?",
+   "o": [
+    [
+     "Victoria",
+     "Victoria"
+    ],
+    [
+     "Addu",
+     "Addu"
+    ],
+    [
+     "Colombo",
+     "Colombo"
+    ],
+    [
+     "Malé",
+     "Malé"
+    ]
+   ],
+   "a": 3,
+   "xe": "One of the most densely populated cities.",
+   "xm": "Antara bandar paling padat."
+  },
+  {
+   "k": "wg2-024",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Taiwan?",
+   "ms": "Apakah ibu kota Taiwan?",
+   "o": [
+    [
+     "Taipei",
+     "Taipei"
+    ],
+    [
+     "Taichung",
+     "Taichung"
+    ],
+    [
+     "Kaohsiung",
+     "Kaohsiung"
+    ],
+    [
+     "Tainan",
+     "Tainan"
+    ]
+   ],
+   "a": 0,
+   "xe": "Home of the Taipei 101 tower.",
+   "xm": "Tempat menara Taipei 101."
+  },
+  {
+   "k": "wg2-025",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of North Korea?",
+   "ms": "Apakah ibu negara Korea Utara?",
+   "o": [
+    [
+     "Seoul",
+     "Seoul"
+    ],
+    [
+     "Pyongyang",
+     "Pyongyang"
+    ],
+    [
+     "Kaesong",
+     "Kaesong"
+    ],
+    [
+     "Wonsan",
+     "Wonsan"
+    ]
+   ],
+   "a": 1,
+   "xe": "On the Taedong River.",
+   "xm": "Di Sungai Taedong."
+  },
+  {
+   "k": "wg2-026",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Ghana?",
+   "ms": "Apakah ibu negara Ghana?",
+   "o": [
+    [
+     "Lagos",
+     "Lagos"
+    ],
+    [
+     "Accra",
+     "Accra"
+    ],
+    [
+     "Lomé",
+     "Lomé"
+    ],
+    [
+     "Kumasi",
+     "Kumasi"
+    ]
+   ],
+   "a": 1,
+   "xe": "On the Gulf of Guinea.",
+   "xm": "Di Teluk Guinea."
+  },
+  {
+   "k": "wg2-027",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Senegal?",
+   "ms": "Apakah ibu negara Senegal?",
+   "o": [
+    [
+     "Bamako",
+     "Bamako"
+    ],
+    [
+     "Dakar",
+     "Dakar"
+    ],
+    [
+     "Conakry",
+     "Conakry"
+    ],
+    [
+     "Banjul",
+     "Banjul"
+    ]
+   ],
+   "a": 1,
+   "xe": "The westernmost city of mainland Africa.",
+   "xm": "Bandar paling barat di tanah besar Afrika."
+  },
+  {
+   "k": "wg2-028",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Uganda?",
+   "ms": "Apakah ibu negara Uganda?",
+   "o": [
+    [
+     "Kampala",
+     "Kampala"
+    ],
+    [
+     "Entebbe",
+     "Entebbe"
+    ],
+    [
+     "Nairobi",
+     "Nairobi"
+    ],
+    [
+     "Kigali",
+     "Kigali"
+    ]
+   ],
+   "a": 0,
+   "xe": "Built on several hills.",
+   "xm": "Dibina di atas beberapa bukit."
+  },
+  {
+   "k": "wg2-029",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Rwanda?",
+   "ms": "Apakah ibu negara Rwanda?",
+   "o": [
+    [
+     "Kigali",
+     "Kigali"
+    ],
+    [
+     "Kampala",
+     "Kampala"
+    ],
+    [
+     "Goma",
+     "Goma"
+    ],
+    [
+     "Bujumbura",
+     "Bujumbura"
+    ]
+   ],
+   "a": 0,
+   "xe": "Known as one of Africa's cleanest cities.",
+   "xm": "Dikenali sebagai antara bandar terbersih Afrika."
+  },
+  {
+   "k": "wg2-030",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Zimbabwe?",
+   "ms": "Apakah ibu negara Zimbabwe?",
+   "o": [
+    [
+     "Lusaka",
+     "Lusaka"
+    ],
+    [
+     "Gaborone",
+     "Gaborone"
+    ],
+    [
+     "Harare",
+     "Harare"
+    ],
+    [
+     "Bulawayo",
+     "Bulawayo"
+    ]
+   ],
+   "a": 2,
+   "xe": "Formerly Salisbury.",
+   "xm": "Dahulunya Salisbury."
+  },
+  {
+   "k": "wg2-031",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Zambia?",
+   "ms": "Apakah ibu negara Zambia?",
+   "o": [
+    [
+     "Harare",
+     "Harare"
+    ],
+    [
+     "Lilongwe",
+     "Lilongwe"
+    ],
+    [
+     "Lusaka",
+     "Lusaka"
+    ],
+    [
+     "Ndola",
+     "Ndola"
+    ]
+   ],
+   "a": 2,
+   "xe": "Zambia is landlocked.",
+   "xm": "Zambia terkurung daratan."
+  },
+  {
+   "k": "wg2-032",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Angola?",
+   "ms": "Apakah ibu negara Angola?",
+   "o": [
+    [
+     "Maputo",
+     "Maputo"
+    ],
+    [
+     "Kinshasa",
+     "Kinshasa"
+    ],
+    [
+     "Windhoek",
+     "Windhoek"
+    ],
+    [
+     "Luanda",
+     "Luanda"
+    ]
+   ],
+   "a": 3,
+   "xe": "A former Portuguese colony.",
+   "xm": "Bekas tanah jajahan Portugal."
+  },
+  {
+   "k": "wg2-033",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Algeria?",
+   "ms": "Apakah ibu negara Algeria?",
+   "o": [
+    [
+     "Oran",
+     "Oran"
+    ],
+    [
+     "Tunis",
+     "Tunis"
+    ],
+    [
+     "Rabat",
+     "Rabat"
+    ],
+    [
+     "Algiers",
+     "Algiers"
+    ]
+   ],
+   "a": 3,
+   "xe": "Algeria is Africa's largest country.",
+   "xm": "Algeria negara terbesar Afrika."
+  },
+  {
+   "k": "wg2-034",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Tunisia?",
+   "ms": "Apakah ibu negara Tunisia?",
+   "o": [
+    [
+     "Tripoli",
+     "Tripoli"
+    ],
+    [
+     "Algiers",
+     "Algiers"
+    ],
+    [
+     "Carthage",
+     "Carthage"
+    ],
+    [
+     "Tunis",
+     "Tunis"
+    ]
+   ],
+   "a": 3,
+   "xe": "Near the ruins of ancient Carthage.",
+   "xm": "Berhampiran runtuhan Carthage purba."
+  },
+  {
+   "k": "wg2-035",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Libya?",
+   "ms": "Apakah ibu negara Libya?",
+   "o": [
+    [
+     "Tunis",
+     "Tunis"
+    ],
+    [
+     "Tripoli",
+     "Tripoli"
+    ],
+    [
+     "Cairo",
+     "Cairo"
+    ],
+    [
+     "Benghazi",
+     "Benghazi"
+    ]
+   ],
+   "a": 1,
+   "xe": "On the Mediterranean.",
+   "xm": "Di Mediterranean."
+  },
+  {
+   "k": "wg2-036",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Sudan?",
+   "ms": "Apakah ibu negara Sudan?",
+   "o": [
+    [
+     "Khartoum",
+     "Khartoum"
+    ],
+    [
+     "Addis Ababa",
+     "Addis Ababa"
+    ],
+    [
+     "Cairo",
+     "Cairo"
+    ],
+    [
+     "Juba",
+     "Juba"
+    ]
+   ],
+   "a": 0,
+   "xe": "Where the Blue and White Nile meet.",
+   "xm": "Tempat Nil Biru dan Nil Putih bertemu."
+  },
+  {
+   "k": "wg2-037",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Cuba?",
+   "ms": "Apakah ibu negara Cuba?",
+   "o": [
+    [
+     "Kingston",
+     "Kingston"
+    ],
+    [
+     "Havana",
+     "Havana"
+    ],
+    [
+     "Santiago de Cuba",
+     "Santiago de Cuba"
+    ],
+    [
+     "San Juan",
+     "San Juan"
+    ]
+   ],
+   "a": 1,
+   "xe": "Famous for its classic cars.",
+   "xm": "Terkenal dengan kereta klasik."
+  },
+  {
+   "k": "wg2-038",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Jamaica?",
+   "ms": "Apakah ibu negara Jamaica?",
+   "o": [
+    [
+     "Nassau",
+     "Nassau"
+    ],
+    [
+     "Havana",
+     "Havana"
+    ],
+    [
+     "Kingston",
+     "Kingston"
+    ],
+    [
+     "Montego Bay",
+     "Montego Bay"
+    ]
+   ],
+   "a": 2,
+   "xe": "Home of the Bob Marley Museum.",
+   "xm": "Tempat Muzium Bob Marley."
+  },
+  {
+   "k": "wg2-039",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Panama?",
+   "ms": "Apakah ibu negara Panama?",
+   "o": [
+    [
+     "Managua",
+     "Managua"
+    ],
+    [
+     "Panama City",
+     "Bandar Panama"
+    ],
+    [
+     "San José",
+     "San José"
+    ],
+    [
+     "Colón",
+     "Colón"
+    ]
+   ],
+   "a": 1,
+   "xe": "Near the Pacific end of the canal.",
+   "xm": "Berhampiran hujung Pasifik terusan."
+  },
+  {
+   "k": "wg2-040",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Costa Rica?",
+   "ms": "Apakah ibu negara Costa Rica?",
+   "o": [
+    [
+     "Managua",
+     "Managua"
+    ],
+    [
+     "Tegucigalpa",
+     "Tegucigalpa"
+    ],
+    [
+     "San José",
+     "San José"
+    ],
+    [
+     "Panama City",
+     "Panama City"
+    ]
+   ],
+   "a": 2,
+   "xe": "Costa Rica has no army.",
+   "xm": "Costa Rica tiada tentera."
+  },
+  {
+   "k": "wg2-041",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Guatemala?",
+   "ms": "Apakah ibu negara Guatemala?",
+   "o": [
+    [
+     "Guatemala City",
+     "Bandar Guatemala"
+    ],
+    [
+     "San Salvador",
+     "San Salvador"
+    ],
+    [
+     "Belmopan",
+     "Belmopan"
+    ],
+    [
+     "Antigua",
+     "Antigua"
+    ]
+   ],
+   "a": 0,
+   "xe": "The largest city in Central America.",
+   "xm": "Bandar terbesar di Amerika Tengah."
+  },
+  {
+   "k": "wg2-042",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Samoa?",
+   "ms": "Apakah ibu negara Samoa?",
+   "o": [
+    [
+     "Port Vila",
+     "Port Vila"
+    ],
+    [
+     "Suva",
+     "Suva"
+    ],
+    [
+     "Apia",
+     "Apia"
+    ],
+    [
+     "Nuku'alofa",
+     "Nuku'alofa"
+    ]
+   ],
+   "a": 2,
+   "xe": "On the island of Upolu.",
+   "xm": "Di pulau Upolu."
+  },
+  {
+   "k": "wg2-043",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the capital of Tonga?",
+   "ms": "Apakah ibu negara Tonga?",
+   "o": [
+    [
+     "Honiara",
+     "Honiara"
+    ],
+    [
+     "Apia",
+     "Apia"
+    ],
+    [
+     "Nuku'alofa",
+     "Nuku'alofa"
+    ],
+    [
+     "Suva",
+     "Suva"
+    ]
+   ],
+   "a": 2,
+   "xe": "Tonga is a Pacific kingdom.",
+   "xm": "Tonga ialah kerajaan Pasifik."
+  },
+  {
+   "k": "wg2-044",
+   "t": "MC",
+   "d": "H",
+   "en": "Which river flows through Cairo?",
+   "ms": "Sungai manakah mengalir melalui Kaherah?",
+   "o": [
+    [
+     "Euphrates",
+     "Euphrates"
+    ],
+    [
+     "Jordan",
+     "Jordan"
+    ],
+    [
+     "Nile",
+     "Nil"
+    ],
+    [
+     "Tigris",
+     "Tigris"
+    ]
+   ],
+   "a": 2,
+   "xe": "Cairo lies near the start of the Nile Delta.",
+   "xm": "Kaherah berhampiran permulaan Delta Nil."
+  },
+  {
+   "k": "wg2-045",
+   "t": "MC",
+   "d": "H",
+   "en": "Which river flows through Rome?",
+   "ms": "Sungai manakah mengalir melalui Rom?",
+   "o": [
+    [
+     "Danube",
+     "Danube"
+    ],
+    [
+     "Arno",
+     "Arno"
+    ],
+    [
+     "Tiber",
+     "Tiber"
+    ],
+    [
+     "Po",
+     "Po"
+    ]
+   ],
+   "a": 2,
+   "xe": "Legend says Romulus and Remus were found by it.",
+   "xm": "Lagenda menyatakan Romulus dan Remus ditemui di tebingnya."
+  },
+  {
+   "k": "wg2-046",
+   "t": "MC",
+   "d": "H",
+   "en": "Which river flows through Florence?",
+   "ms": "Sungai manakah mengalir melalui Florence?",
+   "o": [
+    [
+     "Adige",
+     "Adige"
+    ],
+    [
+     "Arno",
+     "Arno"
+    ],
+    [
+     "Po",
+     "Po"
+    ],
+    [
+     "Tiber",
+     "Tiber"
+    ]
+   ],
+   "a": 1,
+   "xe": "Crossed by the Ponte Vecchio.",
+   "xm": "Dilalui oleh Ponte Vecchio."
+  },
+  {
+   "k": "wg2-047",
+   "t": "MC",
+   "d": "H",
+   "en": "Which river flows through Berlin?",
+   "ms": "Sungai manakah mengalir melalui Berlin?",
+   "o": [
+    [
+     "Elbe",
+     "Elbe"
+    ],
+    [
+     "Rhine",
+     "Rhine"
+    ],
+    [
+     "Spree",
+     "Spree"
+    ],
+    [
+     "Main",
+     "Main"
+    ]
+   ],
+   "a": 2,
+   "xe": "Museum Island sits in it.",
+   "xm": "Pulau Muzium terletak di dalamnya."
+  },
+  {
+   "k": "wg2-048",
+   "t": "MC",
+   "d": "H",
+   "en": "Which river flows through Prague?",
+   "ms": "Sungai manakah mengalir melalui Prague?",
+   "o": [
+    [
+     "Vltava",
+     "Vltava"
+    ],
+    [
+     "Danube",
+     "Danube"
+    ],
+    [
+     "Elbe",
+     "Elbe"
+    ],
+    [
+     "Oder",
+     "Oder"
+    ]
+   ],
+   "a": 0,
+   "xe": "Crossed by the Charles Bridge.",
+   "xm": "Dilalui oleh Jambatan Charles."
+  },
+  {
+   "k": "wg2-049",
+   "t": "MC",
+   "d": "H",
+   "en": "Which river flows through Moscow?",
+   "ms": "Sungai manakah mengalir melalui Moscow?",
+   "o": [
+    [
+     "Volga",
+     "Volga"
+    ],
+    [
+     "Don",
+     "Don"
+    ],
+    [
+     "Moskva",
+     "Moskva"
+    ],
+    [
+     "Neva",
+     "Neva"
+    ]
+   ],
+   "a": 2,
+   "xe": "The city is named after it.",
+   "xm": "Bandar dinamakan sempenanya."
+  },
+  {
+   "k": "wg2-050",
+   "t": "MC",
+   "d": "H",
+   "en": "Which river flows through St Petersburg?",
+   "ms": "Sungai manakah mengalir melalui St Petersburg?",
+   "o": [
+    [
+     "Volga",
+     "Volga"
+    ],
+    [
+     "Dnieper",
+     "Dnieper"
+    ],
+    [
+     "Neva",
+     "Neva"
+    ],
+    [
+     "Moskva",
+     "Moskva"
+    ]
+   ],
+   "a": 2,
+   "xe": "Short but wide, flowing from Lake Ladoga.",
+   "xm": "Pendek tetapi lebar, mengalir dari Tasik Ladoga."
+  },
+  {
+   "k": "wg2-051",
+   "t": "MC",
+   "d": "H",
+   "en": "Which river flows through Bangkok?",
+   "ms": "Sungai manakah mengalir melalui Bangkok?",
+   "o": [
+    [
+     "Mekong",
+     "Mekong"
+    ],
+    [
+     "Salween",
+     "Salween"
+    ],
+    [
+     "Irrawaddy",
+     "Irrawaddy"
+    ],
+    [
+     "Chao Phraya",
+     "Chao Phraya"
+    ]
+   ],
+   "a": 3,
+   "xe": "Called the 'River of Kings'.",
+   "xm": "Digelar 'Sungai Raja-raja'."
+  },
+  {
+   "k": "wg2-052",
+   "t": "MC",
+   "d": "H",
+   "en": "Which river flows through Yangon and most of Myanmar?",
+   "ms": "Sungai manakah mengalir melalui sebahagian besar Myanmar?",
+   "o": [
+    [
+     "Salween",
+     "Salween"
+    ],
+    [
+     "Irrawaddy",
+     "Irrawaddy"
+    ],
+    [
+     "Mekong",
+     "Mekong"
+    ],
+    [
+     "Chao Phraya",
+     "Chao Phraya"
+    ]
+   ],
+   "a": 1,
+   "xe": "Myanmar's most important waterway.",
+   "xm": "Laluan air terpenting Myanmar."
+  },
+  {
+   "k": "wg2-053",
+   "t": "MC",
+   "d": "H",
+   "en": "Which river flows through Phnom Penh and Vientiane?",
+   "ms": "Sungai manakah mengalir melalui Phnom Penh dan Vientiane?",
+   "o": [
+    [
+     "Irrawaddy",
+     "Irrawaddy"
+    ],
+    [
+     "Red River",
+     "Sungai Merah"
+    ],
+    [
+     "Chao Phraya",
+     "Chao Phraya"
+    ],
+    [
+     "Mekong",
+     "Mekong"
+    ]
+   ],
+   "a": 3,
+   "xe": "It flows through six countries.",
+   "xm": "Ia mengalir melalui enam negara."
+  },
+  {
+   "k": "wg2-054",
+   "t": "MC",
+   "d": "H",
+   "en": "Which river flows through Shanghai?",
+   "ms": "Sungai manakah mengalir melalui Shanghai?",
+   "o": [
+    [
+     "Huangpu",
+     "Huangpu"
+    ],
+    [
+     "Li River",
+     "Sungai Li"
+    ],
+    [
+     "Yellow River",
+     "Sungai Kuning"
+    ],
+    [
+     "Pearl River",
+     "Sungai Mutiara"
+    ]
+   ],
+   "a": 0,
+   "xe": "The Bund lines its west bank.",
+   "xm": "The Bund di tebing baratnya."
+  },
+  {
+   "k": "wg2-055",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Chinese river is called 'China's Sorrow' because of its floods?",
+   "ms": "Sungai China manakah digelar 'Kesedihan China' kerana banjirnya?",
+   "o": [
+    [
+     "Huai River",
+     "Sungai Huai"
+    ],
+    [
+     "Pearl River",
+     "Sungai Mutiara"
+    ],
+    [
+     "Yangtze",
+     "Yangtze"
+    ],
+    [
+     "Yellow River",
+     "Sungai Kuning"
+    ]
+   ],
+   "a": 3,
+   "xe": "Its silt gives it a yellow colour.",
+   "xm": "Kelodaknya memberi warna kuning."
+  },
+  {
+   "k": "wg2-056",
+   "t": "MC",
+   "d": "H",
+   "en": "Which river is considered sacred by Hindus?",
+   "ms": "Sungai manakah dianggap suci oleh penganut Hindu?",
+   "o": [
+    [
+     "Ganges",
+     "Ganges"
+    ],
+    [
+     "Indus",
+     "Indus"
+    ],
+    [
+     "Yamuna",
+     "Yamuna"
+    ],
+    [
+     "Brahmaputra",
+     "Brahmaputra"
+    ]
+   ],
+   "a": 0,
+   "xe": "Varanasi lies on its banks.",
+   "xm": "Varanasi terletak di tebingnya."
+  },
+  {
+   "k": "wg2-057",
+   "t": "MC",
+   "d": "H",
+   "en": "Which river gave its name to India?",
+   "ms": "Sungai manakah memberi nama kepada India?",
+   "o": [
+    [
+     "Indus",
+     "Indus"
+    ],
+    [
+     "Ganges",
+     "Ganges"
+    ],
+    [
+     "Brahmaputra",
+     "Brahmaputra"
+    ],
+    [
+     "Narmada",
+     "Narmada"
+    ]
+   ],
+   "a": 0,
+   "xe": "It now flows mostly through Pakistan.",
+   "xm": "Kini kebanyakannya mengalir di Pakistan."
+  },
+  {
+   "k": "wg2-058",
+   "t": "MC",
+   "d": "H",
+   "en": "Which two rivers defined ancient Mesopotamia?",
+   "ms": "Dua sungai manakah menentukan Mesopotamia purba?",
+   "o": [
+    [
+     "Tigris and Euphrates",
+     "Tigris dan Euphrates"
+    ],
+    [
+     "Nile and Jordan",
+     "Nil dan Jordan"
+    ],
+    [
+     "Danube and Rhine",
+     "Danube dan Rhine"
+    ],
+    [
+     "Indus and Ganges",
+     "Indus dan Ganges"
+    ]
+   ],
+   "a": 0,
+   "xe": "Mesopotamia means 'between rivers'.",
+   "xm": "Mesopotamia bermaksud 'antara sungai'."
+  },
+  {
+   "k": "wg2-059",
+   "t": "MC",
+   "d": "H",
+   "en": "Which river flows into the Dead Sea?",
+   "ms": "Sungai manakah mengalir ke Laut Mati?",
+   "o": [
+    [
+     "Euphrates",
+     "Euphrates"
+    ],
+    [
+     "Jordan",
+     "Jordan"
+    ],
+    [
+     "Litani",
+     "Litani"
+    ],
+    [
+     "Nile",
+     "Nil"
+    ]
+   ],
+   "a": 1,
+   "xe": "The Dead Sea has no outlet.",
+   "xm": "Laut Mati tiada saluran keluar."
+  },
+  {
+   "k": "wg2-060",
+   "t": "MC",
+   "d": "H",
+   "en": "Which river is the longest in Australia?",
+   "ms": "Sungai manakah terpanjang di Australia?",
+   "o": [
+    [
+     "Yarra",
+     "Yarra"
+    ],
+    [
+     "Murray",
+     "Murray"
+    ],
+    [
+     "Darling",
+     "Darling"
+    ],
+    [
+     "Murrumbidgee",
+     "Murrumbidgee"
+    ]
+   ],
+   "a": 1,
+   "xe": "It meets the sea in South Australia.",
+   "xm": "Ia bertemu laut di Australia Selatan."
+  },
+  {
+   "k": "wg2-061",
+   "t": "MC",
+   "d": "H",
+   "en": "Which river did Lewis and Clark follow westward?",
+   "ms": "Sungai manakah diikuti Lewis dan Clark ke barat?",
+   "o": [
+    [
+     "Missouri",
+     "Missouri"
+    ],
+    [
+     "Colorado",
+     "Colorado"
+    ],
+    [
+     "Ohio",
+     "Ohio"
+    ],
+    [
+     "Mississippi",
+     "Mississippi"
+    ]
+   ],
+   "a": 0,
+   "xe": "Its source is in Montana.",
+   "xm": "Puncanya di Montana."
+  },
+  {
+   "k": "wg2-062",
+   "t": "MC",
+   "d": "H",
+   "en": "Which river carved the Grand Canyon?",
+   "ms": "Sungai manakah mengukir Grand Canyon?",
+   "o": [
+    [
+     "Rio Grande",
+     "Rio Grande"
+    ],
+    [
+     "Columbia",
+     "Columbia"
+    ],
+    [
+     "Colorado",
+     "Colorado"
+    ],
+    [
+     "Mississippi",
+     "Mississippi"
+    ]
+   ],
+   "a": 2,
+   "xe": "Over millions of years.",
+   "xm": "Selama berjuta-juta tahun."
+  },
+  {
+   "k": "wg2-063",
+   "t": "MC",
+   "d": "H",
+   "en": "Which mountain range contains Mount Everest?",
+   "ms": "Banjaran manakah mempunyai Gunung Everest?",
+   "o": [
+    [
+     "Karakoram",
+     "Karakoram"
+    ],
+    [
+     "Hindu Kush",
+     "Hindu Kush"
+    ],
+    [
+     "Pamirs",
+     "Pamirs"
+    ],
+    [
+     "Himalayas",
+     "Himalaya"
+    ]
+   ],
+   "a": 3,
+   "xe": "It also contains Kangchenjunga.",
+   "xm": "Ia juga mempunyai Kangchenjunga."
+  },
+  {
+   "k": "wg2-064",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country has the most of the Alps?",
+   "ms": "Negara manakah mempunyai bahagian Alps terbesar?",
+   "o": [
+    [
+     "Austria",
+     "Austria"
+    ],
+    [
+     "France",
+     "Perancis"
+    ],
+    [
+     "Switzerland",
+     "Switzerland"
+    ],
+    [
+     "Italy",
+     "Itali"
+    ]
+   ],
+   "a": 0,
+   "xe": "About 28% of the Alps are in Austria.",
+   "xm": "Kira-kira 28% Alps di Austria."
+  },
+  {
+   "k": "wg2-065",
+   "t": "MC",
+   "d": "H",
+   "en": "Which mountain range separates France and Spain?",
+   "ms": "Banjaran manakah memisahkan Perancis dan Sepanyol?",
+   "o": [
+    [
+     "Apennines",
+     "Apennines"
+    ],
+    [
+     "Alps",
+     "Alps"
+    ],
+    [
+     "Pyrenees",
+     "Pyrenees"
+    ],
+    [
+     "Carpathians",
+     "Carpathians"
+    ]
+   ],
+   "a": 2,
+   "xe": "Andorra lies within it.",
+   "xm": "Andorra terletak di dalamnya."
+  },
+  {
+   "k": "wg2-066",
+   "t": "MC",
+   "d": "H",
+   "en": "Which mountain range runs down the spine of Italy?",
+   "ms": "Banjaran manakah merentasi tulang belakang Itali?",
+   "o": [
+    [
+     "Dolomites",
+     "Dolomites"
+    ],
+    [
+     "Alps",
+     "Alps"
+    ],
+    [
+     "Apennines",
+     "Apennines"
+    ],
+    [
+     "Pyrenees",
+     "Pyrenees"
+    ]
+   ],
+   "a": 2,
+   "xe": "About 1,200 km long.",
+   "xm": "Kira-kira 1,200 km panjang."
+  },
+  {
+   "k": "wg2-067",
+   "t": "MC",
+   "d": "H",
+   "en": "Which mountain range curves through Romania, forming an arc?",
+   "ms": "Banjaran manakah melengkung melalui Romania?",
+   "o": [
+    [
+     "Carpathians",
+     "Carpathians"
+    ],
+    [
+     "Urals",
+     "Urals"
+    ],
+    [
+     "Balkans",
+     "Balkans"
+    ],
+    [
+     "Alps",
+     "Alps"
+    ]
+   ],
+   "a": 0,
+   "xe": "Home to Transylvania.",
+   "xm": "Tempat Transylvania."
+  },
+  {
+   "k": "wg2-068",
+   "t": "MC",
+   "d": "H",
+   "en": "Which mountain range runs along the east of the United States?",
+   "ms": "Banjaran manakah merentasi timur Amerika Syarikat?",
+   "o": [
+    [
+     "Sierra Nevada",
+     "Sierra Nevada"
+    ],
+    [
+     "Rockies",
+     "Rockies"
+    ],
+    [
+     "Cascades",
+     "Cascades"
+    ],
+    [
+     "Appalachians",
+     "Appalachians"
+    ]
+   ],
+   "a": 3,
+   "xe": "A famous hiking trail follows it.",
+   "xm": "Laluan mendaki terkenal mengikutinya."
+  },
+  {
+   "k": "wg2-069",
+   "t": "MC",
+   "d": "H",
+   "en": "Which mountain range is the backbone of western North America?",
+   "ms": "Banjaran manakah tulang belakang barat Amerika Utara?",
+   "o": [
+    [
+     "Andes",
+     "Andes"
+    ],
+    [
+     "Appalachians",
+     "Appalachians"
+    ],
+    [
+     "Alps",
+     "Alps"
+    ],
+    [
+     "Rocky Mountains",
+     "Banjaran Rocky"
+    ]
+   ],
+   "a": 3,
+   "xe": "Stretches from Canada to New Mexico.",
+   "xm": "Merentang dari Kanada ke New Mexico."
+  },
+  {
+   "k": "wg2-070",
+   "t": "MC",
+   "d": "H",
+   "en": "Which mountain range separates Peninsular Malaysia into east and west?",
+   "ms": "Banjaran manakah membahagikan Semenanjung Malaysia kepada timur dan barat?",
+   "o": [
+    [
+     "Titiwangsa",
+     "Titiwangsa"
+    ],
+    [
+     "Crocker",
+     "Crocker"
+    ],
+    [
+     "Iran",
+     "Iran"
+    ],
+    [
+     "Bintang",
+     "Bintang"
+    ]
+   ],
+   "a": 0,
+   "xe": "Also called the Main Range.",
+   "xm": "Juga dipanggil Banjaran Besar."
+  },
+  {
+   "k": "wg2-071",
+   "t": "MC",
+   "d": "H",
+   "en": "Which small Italian volcano island is called the 'Lighthouse of the Mediterranean'?",
+   "ms": "Pulau gunung berapi kecil Itali manakah digelar 'Rumah Api Mediterranean'?",
+   "o": [
+    [
+     "Ischia",
+     "Ischia"
+    ],
+    [
+     "Etna",
+     "Etna"
+    ],
+    [
+     "Stromboli",
+     "Stromboli"
+    ],
+    [
+     "Vesuvius",
+     "Vesuvius"
+    ]
+   ],
+   "a": 2,
+   "xe": "It has erupted almost constantly for 2,000 years.",
+   "xm": "Ia meletus hampir berterusan selama 2,000 tahun."
+  },
+  {
+   "k": "wg2-072",
+   "t": "MC",
+   "d": "H",
+   "en": "Which is Europe's tallest active volcano, on Sicily?",
+   "ms": "Manakah gunung berapi aktif tertinggi Eropah, di Sicily?",
+   "o": [
+    [
+     "Etna",
+     "Etna"
+    ],
+    [
+     "Stromboli",
+     "Stromboli"
+    ],
+    [
+     "Teide",
+     "Teide"
+    ],
+    [
+     "Vesuvius",
+     "Vesuvius"
+    ]
+   ],
+   "a": 0,
+   "xe": "It erupts frequently.",
+   "xm": "Ia kerap meletus."
+  },
+  {
+   "k": "wg2-073",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country's highest point is Mount Teide?",
+   "ms": "Titik tertinggi negara manakah Gunung Teide?",
+   "o": [
+    [
+     "Portugal",
+     "Portugal"
+    ],
+    [
+     "Italy",
+     "Itali"
+    ],
+    [
+     "Spain",
+     "Sepanyol"
+    ],
+    [
+     "Greece",
+     "Greece"
+    ]
+   ],
+   "a": 2,
+   "xe": "On Tenerife in the Canary Islands.",
+   "xm": "Di Tenerife, Kepulauan Canary."
+  },
+  {
+   "k": "wg2-074",
+   "t": "MC",
+   "d": "H",
+   "en": "Which volcano erupted in 1991 in the Philippines, cooling global temperatures?",
+   "ms": "Gunung berapi manakah meletus pada 1991 di Filipina, menyejukkan suhu global?",
+   "o": [
+    [
+     "Pinatubo",
+     "Pinatubo"
+    ],
+    [
+     "Mayon",
+     "Mayon"
+    ],
+    [
+     "Taal",
+     "Taal"
+    ],
+    [
+     "Apo",
+     "Apo"
+    ]
+   ],
+   "a": 0,
+   "xe": "The second-largest eruption of the 20th century.",
+   "xm": "Letusan kedua terbesar abad ke-20."
+  },
+  {
+   "k": "wg2-075",
+   "t": "MC",
+   "d": "H",
+   "en": "Which volcano in Indonesia had the largest recorded eruption in history in 1815?",
+   "ms": "Gunung berapi manakah di Indonesia mencatat letusan terbesar dalam sejarah pada 1815?",
+   "o": [
+    [
+     "Bromo",
+     "Bromo"
+    ],
+    [
+     "Tambora",
+     "Tambora"
+    ],
+    [
+     "Merapi",
+     "Merapi"
+    ],
+    [
+     "Krakatoa",
+     "Krakatoa"
+    ]
+   ],
+   "a": 1,
+   "xe": "It caused the 'Year Without a Summer'.",
+   "xm": "Ia menyebabkan 'Tahun Tanpa Musim Panas'."
+  },
+  {
+   "k": "wg2-076",
+   "t": "MC",
+   "d": "H",
+   "en": "Which volcano is Japan's highest mountain?",
+   "ms": "Gunung berapi manakah gunung tertinggi Jepun?",
+   "o": [
+    [
+     "Mount Aso",
+     "Gunung Aso"
+    ],
+    [
+     "Sakurajima",
+     "Sakurajima"
+    ],
+    [
+     "Mount Fuji",
+     "Gunung Fuji"
+    ],
+    [
+     "Mount Ontake",
+     "Gunung Ontake"
+    ]
+   ],
+   "a": 2,
+   "xe": "3,776 metres tall.",
+   "xm": "Setinggi 3,776 meter."
+  },
+  {
+   "k": "wg2-077",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Hawaiian volcano is the largest active volcano on Earth by volume?",
+   "ms": "Gunung berapi Hawaii manakah gunung berapi aktif terbesar di Bumi mengikut isipadu?",
+   "o": [
+    [
+     "Mauna Kea",
+     "Mauna Kea"
+    ],
+    [
+     "Kilauea",
+     "Kilauea"
+    ],
+    [
+     "Haleakala",
+     "Haleakala"
+    ],
+    [
+     "Mauna Loa",
+     "Mauna Loa"
+    ]
+   ],
+   "a": 3,
+   "xe": "It covers half of the Big Island.",
+   "xm": "Ia meliputi separuh Pulau Besar."
+  },
+  {
+   "k": "wg2-078",
+   "t": "MC",
+   "d": "H",
+   "en": "Which sea lies between Saudi Arabia and Africa?",
+   "ms": "Laut manakah terletak antara Arab Saudi dan Afrika?",
+   "o": [
+    [
+     "Arabian Sea",
+     "Laut Arab"
+    ],
+    [
+     "Mediterranean",
+     "Mediterranean"
+    ],
+    [
+     "Black Sea",
+     "Laut Hitam"
+    ],
+    [
+     "Red Sea",
+     "Laut Merah"
+    ]
+   ],
+   "a": 3,
+   "xe": "Connected to the Suez Canal.",
+   "xm": "Bersambung dengan Terusan Suez."
+  },
+  {
+   "k": "wg2-079",
+   "t": "MC",
+   "d": "H",
+   "en": "Which sea lies between Turkey and Ukraine?",
+   "ms": "Laut manakah terletak antara Turki dan Ukraine?",
+   "o": [
+    [
+     "Red Sea",
+     "Laut Merah"
+    ],
+    [
+     "Aegean Sea",
+     "Laut Aegean"
+    ],
+    [
+     "Caspian Sea",
+     "Laut Kaspia"
+    ],
+    [
+     "Black Sea",
+     "Laut Hitam"
+    ]
+   ],
+   "a": 3,
+   "xe": "Linked to the Mediterranean by the Bosphorus.",
+   "xm": "Disambung ke Mediterranean oleh Bosphorus."
+  },
+  {
+   "k": "wg2-080",
+   "t": "MC",
+   "d": "H",
+   "en": "Which sea lies between Scandinavia and the Baltic states?",
+   "ms": "Laut manakah terletak antara Scandinavia dan negara Baltik?",
+   "o": [
+    [
+     "Barents Sea",
+     "Laut Barents"
+    ],
+    [
+     "North Sea",
+     "Laut Utara"
+    ],
+    [
+     "Baltic Sea",
+     "Laut Baltik"
+    ],
+    [
+     "Norwegian Sea",
+     "Laut Norway"
+    ]
+   ],
+   "a": 2,
+   "xe": "It has low salinity.",
+   "xm": "Ia mempunyai kemasinan rendah."
+  },
+  {
+   "k": "wg2-081",
+   "t": "MC",
+   "d": "H",
+   "en": "Which sea separates the UK from Norway?",
+   "ms": "Laut manakah memisahkan UK dari Norway?",
+   "o": [
+    [
+     "Celtic Sea",
+     "Laut Celtic"
+    ],
+    [
+     "Baltic Sea",
+     "Laut Baltik"
+    ],
+    [
+     "Irish Sea",
+     "Laut Ireland"
+    ],
+    [
+     "North Sea",
+     "Laut Utara"
+    ]
+   ],
+   "a": 3,
+   "xe": "Known for its oil fields.",
+   "xm": "Terkenal dengan medan minyak."
+  },
+  {
+   "k": "wg2-082",
+   "t": "MC",
+   "d": "H",
+   "en": "Which sea is bordered by Vietnam, the Philippines and Malaysia?",
+   "ms": "Laut manakah bersempadan dengan Vietnam, Filipina dan Malaysia?",
+   "o": [
+    [
+     "Java Sea",
+     "Laut Jawa"
+    ],
+    [
+     "Andaman Sea",
+     "Laut Andaman"
+    ],
+    [
+     "South China Sea",
+     "Laut China Selatan"
+    ],
+    [
+     "Sulu Sea",
+     "Laut Sulu"
+    ]
+   ],
+   "a": 2,
+   "xe": "One of the busiest shipping routes.",
+   "xm": "Antara laluan perkapalan paling sibuk."
+  },
+  {
+   "k": "wg2-083",
+   "t": "MC",
+   "d": "H",
+   "en": "Which sea lies west of Thailand and Myanmar?",
+   "ms": "Laut manakah terletak di barat Thailand dan Myanmar?",
+   "o": [
+    [
+     "Java Sea",
+     "Laut Jawa"
+    ],
+    [
+     "Andaman Sea",
+     "Laut Andaman"
+    ],
+    [
+     "Arabian Sea",
+     "Laut Arab"
+    ],
+    [
+     "South China Sea",
+     "Laut China Selatan"
+    ]
+   ],
+   "a": 1,
+   "xe": "Phuket lies on it.",
+   "xm": "Phuket terletak di tepinya."
+  },
+  {
+   "k": "wg2-084",
+   "t": "MC",
+   "d": "H",
+   "en": "Which sea lies between Korea and Japan?",
+   "ms": "Laut manakah terletak antara Korea dan Jepun?",
+   "o": [
+    [
+     "Yellow Sea",
+     "Laut Kuning"
+    ],
+    [
+     "Philippine Sea",
+     "Laut Filipina"
+    ],
+    [
+     "Sea of Japan (East Sea)",
+     "Laut Jepun (Laut Timur)"
+    ],
+    [
+     "East China Sea",
+     "Laut China Timur"
+    ]
+   ],
+   "a": 2,
+   "xe": "Its name is disputed.",
+   "xm": "Namanya dipertikaikan."
+  },
+  {
+   "k": "wg2-085",
+   "t": "MC",
+   "d": "H",
+   "en": "Which gulf lies between Iran and the Arabian Peninsula?",
+   "ms": "Teluk manakah terletak antara Iran dan Semenanjung Arab?",
+   "o": [
+    [
+     "Red Sea",
+     "Laut Merah"
+    ],
+    [
+     "Gulf of Aden",
+     "Teluk Aden"
+    ],
+    [
+     "Gulf of Oman",
+     "Teluk Oman"
+    ],
+    [
+     "Persian Gulf",
+     "Teluk Parsi"
+    ]
+   ],
+   "a": 3,
+   "xe": "Also called the Arabian Gulf.",
+   "xm": "Juga dipanggil Teluk Arab."
+  },
+  {
+   "k": "wg2-086",
+   "t": "MC",
+   "d": "H",
+   "en": "Which strait connects the Persian Gulf to the open ocean?",
+   "ms": "Selat manakah menghubungkan Teluk Parsi ke lautan terbuka?",
+   "o": [
+    [
+     "Bab-el-Mandeb",
+     "Bab-el-Mandeb"
+    ],
+    [
+     "Strait of Malacca",
+     "Selat Melaka"
+    ],
+    [
+     "Strait of Hormuz",
+     "Selat Hormuz"
+    ],
+    [
+     "Bosphorus",
+     "Bosphorus"
+    ]
+   ],
+   "a": 2,
+   "xe": "A key oil shipping route.",
+   "xm": "Laluan penghantaran minyak utama."
+  },
+  {
+   "k": "wg2-087",
+   "t": "MC",
+   "d": "H",
+   "en": "Which strait links the Red Sea and the Gulf of Aden?",
+   "ms": "Selat manakah menghubungkan Laut Merah dan Teluk Aden?",
+   "o": [
+    [
+     "Strait of Hormuz",
+     "Selat Hormuz"
+    ],
+    [
+     "Suez",
+     "Suez"
+    ],
+    [
+     "Bab-el-Mandeb",
+     "Bab-el-Mandeb"
+    ],
+    [
+     "Strait of Gibraltar",
+     "Selat Gibraltar"
+    ]
+   ],
+   "a": 2,
+   "xe": "Means 'Gate of Tears'.",
+   "xm": "Bermaksud 'Gerbang Air Mata'."
+  },
+  {
+   "k": "wg2-088",
+   "t": "MC",
+   "d": "H",
+   "en": "Which strait divides Istanbul?",
+   "ms": "Selat manakah membahagikan Istanbul?",
+   "o": [
+    [
+     "Bosphorus",
+     "Bosphorus"
+    ],
+    [
+     "Strait of Gibraltar",
+     "Selat Gibraltar"
+    ],
+    [
+     "Dardanelles",
+     "Dardanelles"
+    ],
+    [
+     "Strait of Messina",
+     "Selat Messina"
+    ]
+   ],
+   "a": 0,
+   "xe": "It links the Black Sea to the Sea of Marmara.",
+   "xm": "Ia menghubungkan Laut Hitam ke Laut Marmara."
+  },
+  {
+   "k": "wg2-089",
+   "t": "MC",
+   "d": "H",
+   "en": "Which channel separates England and France?",
+   "ms": "Selat manakah memisahkan England dan Perancis?",
+   "o": [
+    [
+     "English Channel",
+     "Selat Inggeris"
+    ],
+    [
+     "Bay of Biscay",
+     "Teluk Biscay"
+    ],
+    [
+     "North Sea",
+     "Laut Utara"
+    ],
+    [
+     "Irish Sea",
+     "Laut Ireland"
+    ]
+   ],
+   "a": 0,
+   "xe": "The Channel Tunnel runs under it.",
+   "xm": "Terowong Selat melaluinya di bawah."
+  },
+  {
+   "k": "wg2-090",
+   "t": "MC",
+   "d": "H",
+   "en": "Which strait separates Australia from Tasmania?",
+   "ms": "Selat manakah memisahkan Australia dari Tasmania?",
+   "o": [
+    [
+     "Strait of Magellan",
+     "Selat Magellan"
+    ],
+    [
+     "Bass Strait",
+     "Selat Bass"
+    ],
+    [
+     "Cook Strait",
+     "Selat Cook"
+    ],
+    [
+     "Torres Strait",
+     "Selat Torres"
+    ]
+   ],
+   "a": 1,
+   "xe": "Named after explorer George Bass.",
+   "xm": "Dinamakan sempena penjelajah George Bass."
+  },
+  {
+   "k": "wg2-091",
+   "t": "MC",
+   "d": "H",
+   "en": "Which strait separates New Zealand's North and South Islands?",
+   "ms": "Selat manakah memisahkan Pulau Utara dan Selatan New Zealand?",
+   "o": [
+    [
+     "Bass Strait",
+     "Selat Bass"
+    ],
+    [
+     "Torres Strait",
+     "Selat Torres"
+    ],
+    [
+     "Cook Strait",
+     "Selat Cook"
+    ],
+    [
+     "Foveaux Strait",
+     "Selat Foveaux"
+    ]
+   ],
+   "a": 2,
+   "xe": "Named after James Cook.",
+   "xm": "Dinamakan sempena James Cook."
+  },
+  {
+   "k": "wg2-092",
+   "t": "MC",
+   "d": "H",
+   "en": "Which is the largest island in the Mediterranean?",
+   "ms": "Pulau manakah terbesar di Mediterranean?",
+   "o": [
+    [
+     "Cyprus",
+     "Cyprus"
+    ],
+    [
+     "Sicily",
+     "Sicily"
+    ],
+    [
+     "Sardinia",
+     "Sardinia"
+    ],
+    [
+     "Crete",
+     "Crete"
+    ]
+   ],
+   "a": 1,
+   "xe": "Part of Italy.",
+   "xm": "Sebahagian Itali."
+  },
+  {
+   "k": "wg2-093",
+   "t": "MC",
+   "d": "H",
+   "en": "Which is the largest island of Greece?",
+   "ms": "Pulau manakah terbesar di Greece?",
+   "o": [
+    [
+     "Crete",
+     "Crete"
+    ],
+    [
+     "Rhodes",
+     "Rhodes"
+    ],
+    [
+     "Corfu",
+     "Corfu"
+    ],
+    [
+     "Santorini",
+     "Santorini"
+    ]
+   ],
+   "a": 0,
+   "xe": "Home of the Minoan civilisation.",
+   "xm": "Tempat tamadun Minoan."
+  },
+  {
+   "k": "wg2-094",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country is the island of Bali part of?",
+   "ms": "Pulau Bali sebahagian negara manakah?",
+   "o": [
+    [
+     "Indonesia",
+     "Indonesia"
+    ],
+    [
+     "Thailand",
+     "Thailand"
+    ],
+    [
+     "Malaysia",
+     "Malaysia"
+    ],
+    [
+     "Philippines",
+     "Filipina"
+    ]
+   ],
+   "a": 0,
+   "xe": "Mostly Hindu.",
+   "xm": "Kebanyakannya beragama Hindu."
+  },
+  {
+   "k": "wg2-095",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country is Phuket part of?",
+   "ms": "Phuket sebahagian negara manakah?",
+   "o": [
+    [
+     "Malaysia",
+     "Malaysia"
+    ],
+    [
+     "Thailand",
+     "Thailand"
+    ],
+    [
+     "Indonesia",
+     "Indonesia"
+    ],
+    [
+     "Myanmar",
+     "Myanmar"
+    ]
+   ],
+   "a": 1,
+   "xe": "Thailand's largest island.",
+   "xm": "Pulau terbesar Thailand."
+  },
+  {
+   "k": "wg2-096",
+   "t": "MC",
+   "d": "H",
+   "en": "Which is Japan's largest island?",
+   "ms": "Pulau manakah terbesar di Jepun?",
+   "o": [
+    [
+     "Hokkaido",
+     "Hokkaido"
+    ],
+    [
+     "Honshu",
+     "Honshu"
+    ],
+    [
+     "Shikoku",
+     "Shikoku"
+    ],
+    [
+     "Kyushu",
+     "Kyushu"
+    ]
+   ],
+   "a": 1,
+   "xe": "Tokyo and Osaka are on it.",
+   "xm": "Tokyo dan Osaka di atasnya."
+  },
+  {
+   "k": "wg2-097",
+   "t": "MC",
+   "d": "H",
+   "en": "Which is the largest island of the Philippines?",
+   "ms": "Pulau manakah terbesar di Filipina?",
+   "o": [
+    [
+     "Mindanao",
+     "Mindanao"
+    ],
+    [
+     "Luzon",
+     "Luzon"
+    ],
+    [
+     "Cebu",
+     "Cebu"
+    ],
+    [
+     "Palawan",
+     "Palawan"
+    ]
+   ],
+   "a": 1,
+   "xe": "Manila is on it.",
+   "xm": "Manila di atasnya."
+  },
+  {
+   "k": "wg2-098",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country owns the island of Sumatra?",
+   "ms": "Negara manakah memiliki pulau Sumatera?",
+   "o": [
+    [
+     "Indonesia",
+     "Indonesia"
+    ],
+    [
+     "Malaysia",
+     "Malaysia"
+    ],
+    [
+     "Thailand",
+     "Thailand"
+    ],
+    [
+     "Singapore",
+     "Singapore"
+    ]
+   ],
+   "a": 0,
+   "xe": "The sixth-largest island in the world.",
+   "xm": "Pulau keenam terbesar di dunia."
+  },
+  {
+   "k": "wg2-099",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does Sardinia belong to?",
+   "ms": "Sardinia milik negara manakah?",
+   "o": [
+    [
+     "Greece",
+     "Greece"
+    ],
+    [
+     "Spain",
+     "Sepanyol"
+    ],
+    [
+     "France",
+     "Perancis"
+    ],
+    [
+     "Italy",
+     "Itali"
+    ]
+   ],
+   "a": 3,
+   "xe": "Corsica, just north, belongs to France.",
+   "xm": "Corsica, di utaranya, milik Perancis."
+  },
+  {
+   "k": "wg2-100",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does Corsica belong to?",
+   "ms": "Corsica milik negara manakah?",
+   "o": [
+    [
+     "Spain",
+     "Sepanyol"
+    ],
+    [
+     "Malta",
+     "Malta"
+    ],
+    [
+     "France",
+     "Perancis"
+    ],
+    [
+     "Italy",
+     "Itali"
+    ]
+   ],
+   "a": 2,
+   "xe": "Birthplace of Napoleon.",
+   "xm": "Tempat lahir Napoleon."
+  },
+  {
+   "k": "wg2-101",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Kyrgyzstan?",
+   "ms": "Apakah ibu negara Kyrgyzstan?",
+   "o": [
+    [
+     "Dushanbe",
+     "Dushanbe"
+    ],
+    [
+     "Almaty",
+     "Almaty"
+    ],
+    [
+     "Bishkek",
+     "Bishkek"
+    ],
+    [
+     "Tashkent",
+     "Tashkent"
+    ]
+   ],
+   "a": 2,
+   "xe": "Surrounded by the Tian Shan mountains.",
+   "xm": "Dikelilingi pergunungan Tian Shan."
+  },
+  {
+   "k": "wg2-102",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Tajikistan?",
+   "ms": "Apakah ibu negara Tajikistan?",
+   "o": [
+    [
+     "Bishkek",
+     "Bishkek"
+    ],
+    [
+     "Kabul",
+     "Kabul"
+    ],
+    [
+     "Dushanbe",
+     "Dushanbe"
+    ],
+    [
+     "Ashgabat",
+     "Ashgabat"
+    ]
+   ],
+   "a": 2,
+   "xe": "The name means 'Monday', after a market day.",
+   "xm": "Namanya bermaksud 'Isnin', sempena hari pasar."
+  },
+  {
+   "k": "wg2-103",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Turkmenistan?",
+   "ms": "Apakah ibu negara Turkmenistan?",
+   "o": [
+    [
+     "Baku",
+     "Baku"
+    ],
+    [
+     "Dushanbe",
+     "Dushanbe"
+    ],
+    [
+     "Tashkent",
+     "Tashkent"
+    ],
+    [
+     "Ashgabat",
+     "Ashgabat"
+    ]
+   ],
+   "a": 3,
+   "xe": "Known for its white marble buildings.",
+   "xm": "Terkenal dengan bangunan marmar putih."
+  },
+  {
+   "k": "wg2-104",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Azerbaijan?",
+   "ms": "Apakah ibu negara Azerbaijan?",
+   "o": [
+    [
+     "Tbilisi",
+     "Tbilisi"
+    ],
+    [
+     "Baku",
+     "Baku"
+    ],
+    [
+     "Ashgabat",
+     "Ashgabat"
+    ],
+    [
+     "Yerevan",
+     "Yerevan"
+    ]
+   ],
+   "a": 1,
+   "xe": "On the Caspian Sea, below sea level.",
+   "xm": "Di Laut Kaspia, di bawah paras laut."
+  },
+  {
+   "k": "wg2-105",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Georgia (the country)?",
+   "ms": "Apakah ibu negara Georgia (negara)?",
+   "o": [
+    [
+     "Yerevan",
+     "Yerevan"
+    ],
+    [
+     "Baku",
+     "Baku"
+    ],
+    [
+     "Batumi",
+     "Batumi"
+    ],
+    [
+     "Tbilisi",
+     "Tbilisi"
+    ]
+   ],
+   "a": 3,
+   "xe": "Famous for sulphur baths.",
+   "xm": "Terkenal dengan mandian sulfur."
+  },
+  {
+   "k": "wg2-106",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Armenia?",
+   "ms": "Apakah ibu negara Armenia?",
+   "o": [
+    [
+     "Gyumri",
+     "Gyumri"
+    ],
+    [
+     "Tbilisi",
+     "Tbilisi"
+    ],
+    [
+     "Baku",
+     "Baku"
+    ],
+    [
+     "Yerevan",
+     "Yerevan"
+    ]
+   ],
+   "a": 3,
+   "xe": "Mount Ararat can be seen from it.",
+   "xm": "Gunung Ararat boleh dilihat dari situ."
+  },
+  {
+   "k": "wg2-107",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Moldova?",
+   "ms": "Apakah ibu negara Moldova?",
+   "o": [
+    [
+     "Tiraspol",
+     "Tiraspol"
+    ],
+    [
+     "Odesa",
+     "Odesa"
+    ],
+    [
+     "Bucharest",
+     "Bucharest"
+    ],
+    [
+     "Chișinău",
+     "Chișinău"
+    ]
+   ],
+   "a": 3,
+   "xe": "Known for its huge wine cellars.",
+   "xm": "Terkenal dengan bilik bawah tanah yang besar."
+  },
+  {
+   "k": "wg2-108",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Belarus?",
+   "ms": "Apakah ibu negara Belarus?",
+   "o": [
+    [
+     "Kyiv",
+     "Kyiv"
+    ],
+    [
+     "Vilnius",
+     "Vilnius"
+    ],
+    [
+     "Brest",
+     "Brest"
+    ],
+    [
+     "Minsk",
+     "Minsk"
+    ]
+   ],
+   "a": 3,
+   "xe": "Rebuilt after World War II.",
+   "xm": "Dibina semula selepas Perang Dunia II."
+  },
+  {
+   "k": "wg2-109",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of North Macedonia?",
+   "ms": "Apakah ibu negara Macedonia Utara?",
+   "o": [
+    [
+     "Ohrid",
+     "Ohrid"
+    ],
+    [
+     "Skopje",
+     "Skopje"
+    ],
+    [
+     "Sofia",
+     "Sofia"
+    ],
+    [
+     "Tirana",
+     "Tirana"
+    ]
+   ],
+   "a": 1,
+   "xe": "Birthplace of Mother Teresa.",
+   "xm": "Tempat lahir Mother Teresa."
+  },
+  {
+   "k": "wg2-110",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Albania?",
+   "ms": "Apakah ibu negara Albania?",
+   "o": [
+    [
+     "Podgorica",
+     "Podgorica"
+    ],
+    [
+     "Tirana",
+     "Tirana"
+    ],
+    [
+     "Skopje",
+     "Skopje"
+    ],
+    [
+     "Durrës",
+     "Durrës"
+    ]
+   ],
+   "a": 1,
+   "xe": "Known for colourful painted buildings.",
+   "xm": "Terkenal dengan bangunan berwarna-warni."
+  },
+  {
+   "k": "wg2-111",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Montenegro?",
+   "ms": "Apakah ibu negara Montenegro?",
+   "o": [
+    [
+     "Podgorica",
+     "Podgorica"
+    ],
+    [
+     "Sarajevo",
+     "Sarajevo"
+    ],
+    [
+     "Tirana",
+     "Tirana"
+    ],
+    [
+     "Kotor",
+     "Kotor"
+    ]
+   ],
+   "a": 0,
+   "xe": "Formerly called Titograd.",
+   "xm": "Dahulunya dipanggil Titograd."
+  },
+  {
+   "k": "wg2-112",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Bosnia and Herzegovina?",
+   "ms": "Apakah ibu negara Bosnia dan Herzegovina?",
+   "o": [
+    [
+     "Mostar",
+     "Mostar"
+    ],
+    [
+     "Zagreb",
+     "Zagreb"
+    ],
+    [
+     "Sarajevo",
+     "Sarajevo"
+    ],
+    [
+     "Banja Luka",
+     "Banja Luka"
+    ]
+   ],
+   "a": 2,
+   "xe": "Hosted the 1984 Winter Olympics.",
+   "xm": "Tuan rumah Olimpik Musim Sejuk 1984."
+  },
+  {
+   "k": "wg2-113",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Luxembourg?",
+   "ms": "Apakah ibu negara Luxembourg?",
+   "o": [
+    [
+     "Esch-sur-Alzette",
+     "Esch-sur-Alzette"
+    ],
+    [
+     "Luxembourg City",
+     "Bandar Luxembourg"
+    ],
+    [
+     "Strasbourg",
+     "Strasbourg"
+    ],
+    [
+     "Brussels",
+     "Brussels"
+    ]
+   ],
+   "a": 1,
+   "xe": "Built on cliffs and gorges.",
+   "xm": "Dibina di atas tebing dan gaung."
+  },
+  {
+   "k": "wg2-114",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Malta?",
+   "ms": "Apakah ibu negara Malta?",
+   "o": [
+    [
+     "Nicosia",
+     "Nicosia"
+    ],
+    [
+     "Sliema",
+     "Sliema"
+    ],
+    [
+     "Valletta",
+     "Valletta"
+    ],
+    [
+     "Mdina",
+     "Mdina"
+    ]
+   ],
+   "a": 2,
+   "xe": "One of Europe's smallest capitals.",
+   "xm": "Antara ibu negara terkecil Eropah."
+  },
+  {
+   "k": "wg2-115",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Cyprus?",
+   "ms": "Apakah ibu negara Cyprus?",
+   "o": [
+    [
+     "Larnaca",
+     "Larnaca"
+    ],
+    [
+     "Limassol",
+     "Limassol"
+    ],
+    [
+     "Nicosia",
+     "Nicosia"
+    ],
+    [
+     "Valletta",
+     "Valletta"
+    ]
+   ],
+   "a": 2,
+   "xe": "A divided capital.",
+   "xm": "Ibu negara yang terbahagi."
+  },
+  {
+   "k": "wg2-116",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Eritrea?",
+   "ms": "Apakah ibu negara Eritrea?",
+   "o": [
+    [
+     "Massawa",
+     "Massawa"
+    ],
+    [
+     "Asmara",
+     "Asmara"
+    ],
+    [
+     "Addis Ababa",
+     "Addis Ababa"
+    ],
+    [
+     "Djibouti",
+     "Djibouti"
+    ]
+   ],
+   "a": 1,
+   "xe": "Famous for Italian modernist architecture.",
+   "xm": "Terkenal dengan seni bina moden Itali."
+  },
+  {
+   "k": "wg2-117",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Somalia?",
+   "ms": "Apakah ibu negara Somalia?",
+   "o": [
+    [
+     "Nairobi",
+     "Nairobi"
+    ],
+    [
+     "Mogadishu",
+     "Mogadishu"
+    ],
+    [
+     "Hargeisa",
+     "Hargeisa"
+    ],
+    [
+     "Djibouti",
+     "Djibouti"
+    ]
+   ],
+   "a": 1,
+   "xe": "On the Indian Ocean coast.",
+   "xm": "Di pantai Lautan Hindi."
+  },
+  {
+   "k": "wg2-118",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Mozambique?",
+   "ms": "Apakah ibu negara Mozambique?",
+   "o": [
+    [
+     "Beira",
+     "Beira"
+    ],
+    [
+     "Luanda",
+     "Luanda"
+    ],
+    [
+     "Harare",
+     "Harare"
+    ],
+    [
+     "Maputo",
+     "Maputo"
+    ]
+   ],
+   "a": 3,
+   "xe": "Formerly Lourenço Marques.",
+   "xm": "Dahulunya Lourenço Marques."
+  },
+  {
+   "k": "wg2-119",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Madagascar?",
+   "ms": "Apakah ibu negara Madagascar?",
+   "o": [
+    [
+     "Moroni",
+     "Moroni"
+    ],
+    [
+     "Toamasina",
+     "Toamasina"
+    ],
+    [
+     "Port Louis",
+     "Port Louis"
+    ],
+    [
+     "Antananarivo",
+     "Antananarivo"
+    ]
+   ],
+   "a": 3,
+   "xe": "Often shortened to 'Tana'.",
+   "xm": "Sering dipendekkan sebagai 'Tana'."
+  },
+  {
+   "k": "wg2-120",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Mauritius?",
+   "ms": "Apakah ibu negara Mauritius?",
+   "o": [
+    [
+     "Port Louis",
+     "Port Louis"
+    ],
+    [
+     "Antananarivo",
+     "Antananarivo"
+    ],
+    [
+     "Saint-Denis",
+     "Saint-Denis"
+    ],
+    [
+     "Victoria",
+     "Victoria"
+    ]
+   ],
+   "a": 0,
+   "xe": "A busy Indian Ocean port.",
+   "xm": "Pelabuhan sibuk Lautan Hindi."
+  },
+  {
+   "k": "wg2-121",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Namibia?",
+   "ms": "Apakah ibu negara Namibia?",
+   "o": [
+    [
+     "Luanda",
+     "Luanda"
+    ],
+    [
+     "Walvis Bay",
+     "Walvis Bay"
+    ],
+    [
+     "Gaborone",
+     "Gaborone"
+    ],
+    [
+     "Windhoek",
+     "Windhoek"
+    ]
+   ],
+   "a": 3,
+   "xe": "Near the centre of the country.",
+   "xm": "Berhampiran pusat negara."
+  },
+  {
+   "k": "wg2-122",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Botswana?",
+   "ms": "Apakah ibu negara Botswana?",
+   "o": [
+    [
+     "Windhoek",
+     "Windhoek"
+    ],
+    [
+     "Gaborone",
+     "Gaborone"
+    ],
+    [
+     "Maseru",
+     "Maseru"
+    ],
+    [
+     "Francistown",
+     "Francistown"
+    ]
+   ],
+   "a": 1,
+   "xe": "Close to the South African border.",
+   "xm": "Berhampiran sempadan Afrika Selatan."
+  },
+  {
+   "k": "wg2-123",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Mali?",
+   "ms": "Apakah ibu negara Mali?",
+   "o": [
+    [
+     "Bamako",
+     "Bamako"
+    ],
+    [
+     "Timbuktu",
+     "Timbuktu"
+    ],
+    [
+     "Ouagadougou",
+     "Ouagadougou"
+    ],
+    [
+     "Niamey",
+     "Niamey"
+    ]
+   ],
+   "a": 0,
+   "xe": "On the Niger River.",
+   "xm": "Di Sungai Niger."
+  },
+  {
+   "k": "wg2-124",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Burkina Faso?",
+   "ms": "Apakah ibu negara Burkina Faso?",
+   "o": [
+    [
+     "Bamako",
+     "Bamako"
+    ],
+    [
+     "Niamey",
+     "Niamey"
+    ],
+    [
+     "Accra",
+     "Accra"
+    ],
+    [
+     "Ouagadougou",
+     "Ouagadougou"
+    ]
+   ],
+   "a": 3,
+   "xe": "Hosts Africa's biggest film festival, FESPACO.",
+   "xm": "Tuan rumah festival filem terbesar Afrika, FESPACO."
+  },
+  {
+   "k": "wg2-125",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Niger?",
+   "ms": "Apakah ibu negara Niger?",
+   "o": [
+    [
+     "N'Djamena",
+     "N'Djamena"
+    ],
+    [
+     "Bamako",
+     "Bamako"
+    ],
+    [
+     "Abuja",
+     "Abuja"
+    ],
+    [
+     "Niamey",
+     "Niamey"
+    ]
+   ],
+   "a": 3,
+   "xe": "On the Niger River.",
+   "xm": "Di Sungai Niger."
+  },
+  {
+   "k": "wg2-126",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Chad?",
+   "ms": "Apakah ibu negara Chad?",
+   "o": [
+    [
+     "Niamey",
+     "Niamey"
+    ],
+    [
+     "Khartoum",
+     "Khartoum"
+    ],
+    [
+     "N'Djamena",
+     "N'Djamena"
+    ],
+    [
+     "Bangui",
+     "Bangui"
+    ]
+   ],
+   "a": 2,
+   "xe": "Named after a Chadian village.",
+   "xm": "Dinamakan sempena sebuah kampung di Chad."
+  },
+  {
+   "k": "wg2-127",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Cameroon?",
+   "ms": "Apakah ibu negara Cameroon?",
+   "o": [
+    [
+     "Yaoundé",
+     "Yaoundé"
+    ],
+    [
+     "Libreville",
+     "Libreville"
+    ],
+    [
+     "Lagos",
+     "Lagos"
+    ],
+    [
+     "Douala",
+     "Douala"
+    ]
+   ],
+   "a": 0,
+   "xe": "Douala is the largest city.",
+   "xm": "Douala ialah bandar terbesar."
+  },
+  {
+   "k": "wg2-128",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Gabon?",
+   "ms": "Apakah ibu negara Gabon?",
+   "o": [
+    [
+     "Port-Gentil",
+     "Port-Gentil"
+    ],
+    [
+     "Libreville",
+     "Libreville"
+    ],
+    [
+     "Malabo",
+     "Malabo"
+    ],
+    [
+     "Brazzaville",
+     "Brazzaville"
+    ]
+   ],
+   "a": 1,
+   "xe": "The name means 'free town'.",
+   "xm": "Namanya bermaksud 'bandar bebas'."
+  },
+  {
+   "k": "wg2-129",
+   "t": "MC",
+   "d": "X",
+   "en": "Which two capital cities are closest to each other, across the Congo River?",
+   "ms": "Dua ibu negara manakah paling dekat antara satu sama lain, merentasi Sungai Congo?",
+   "o": [
+    [
+     "Lagos and Abuja",
+     "Lagos dan Abuja"
+    ],
+    [
+     "Rome and Vatican City",
+     "Rom dan Kota Vatican"
+    ],
+    [
+     "Vienna and Bratislava",
+     "Wina dan Bratislava"
+    ],
+    [
+     "Kinshasa and Brazzaville",
+     "Kinshasa dan Brazzaville"
+    ]
+   ],
+   "a": 3,
+   "xe": "Excluding Rome and Vatican City.",
+   "xm": "Tidak termasuk Rom dan Kota Vatican."
+  },
+  {
+   "k": "wg2-130",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Haiti?",
+   "ms": "Apakah ibu negara Haiti?",
+   "o": [
+    [
+     "Port-au-Prince",
+     "Port-au-Prince"
+    ],
+    [
+     "Santo Domingo",
+     "Santo Domingo"
+    ],
+    [
+     "Kingston",
+     "Kingston"
+    ],
+    [
+     "Havana",
+     "Havana"
+    ]
+   ],
+   "a": 0,
+   "xe": "Haiti shares an island with the Dominican Republic.",
+   "xm": "Haiti berkongsi pulau dengan Republik Dominika."
+  },
+  {
+   "k": "wg2-131",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of the Dominican Republic?",
+   "ms": "Apakah ibu negara Republik Dominika?",
+   "o": [
+    [
+     "San Juan",
+     "San Juan"
+    ],
+    [
+     "Santo Domingo",
+     "Santo Domingo"
+    ],
+    [
+     "Port-au-Prince",
+     "Port-au-Prince"
+    ],
+    [
+     "Havana",
+     "Havana"
+    ]
+   ],
+   "a": 1,
+   "xe": "The oldest European city in the Americas.",
+   "xm": "Bandar Eropah tertua di Amerika."
+  },
+  {
+   "k": "wg2-132",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Honduras?",
+   "ms": "Apakah ibu negara Honduras?",
+   "o": [
+    [
+     "Managua",
+     "Managua"
+    ],
+    [
+     "San Pedro Sula",
+     "San Pedro Sula"
+    ],
+    [
+     "Tegucigalpa",
+     "Tegucigalpa"
+    ],
+    [
+     "San Salvador",
+     "San Salvador"
+    ]
+   ],
+   "a": 2,
+   "xe": "Set in a mountain valley.",
+   "xm": "Terletak di lembah gunung."
+  },
+  {
+   "k": "wg2-133",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Nicaragua?",
+   "ms": "Apakah ibu negara Nicaragua?",
+   "o": [
+    [
+     "León",
+     "León"
+    ],
+    [
+     "Tegucigalpa",
+     "Tegucigalpa"
+    ],
+    [
+     "Managua",
+     "Managua"
+    ],
+    [
+     "San José",
+     "San José"
+    ]
+   ],
+   "a": 2,
+   "xe": "On the shore of Lake Managua.",
+   "xm": "Di tepi Tasik Managua."
+  },
+  {
+   "k": "wg2-134",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Belize?",
+   "ms": "Apakah ibu negara Belize?",
+   "o": [
+    [
+     "Guatemala City",
+     "Guatemala City"
+    ],
+    [
+     "Tegucigalpa",
+     "Tegucigalpa"
+    ],
+    [
+     "Belize City",
+     "Bandar Belize"
+    ],
+    [
+     "Belmopan",
+     "Belmopan"
+    ]
+   ],
+   "a": 3,
+   "xe": "One of the smallest capitals in the Americas.",
+   "xm": "Antara ibu negara terkecil di Amerika."
+  },
+  {
+   "k": "wg2-135",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Suriname?",
+   "ms": "Apakah ibu negara Suriname?",
+   "o": [
+    [
+     "Caracas",
+     "Caracas"
+    ],
+    [
+     "Georgetown",
+     "Georgetown"
+    ],
+    [
+     "Paramaribo",
+     "Paramaribo"
+    ],
+    [
+     "Cayenne",
+     "Cayenne"
+    ]
+   ],
+   "a": 2,
+   "xe": "Dutch is the official language.",
+   "xm": "Bahasa rasminya Belanda."
+  },
+  {
+   "k": "wg2-136",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Guyana?",
+   "ms": "Apakah ibu negara Guyana?",
+   "o": [
+    [
+     "Paramaribo",
+     "Paramaribo"
+    ],
+    [
+     "Georgetown",
+     "Georgetown"
+    ],
+    [
+     "Caracas",
+     "Caracas"
+    ],
+    [
+     "Bridgetown",
+     "Bridgetown"
+    ]
+   ],
+   "a": 1,
+   "xe": "The only English-speaking country in South America.",
+   "xm": "Satu-satunya negara berbahasa Inggeris di Amerika Selatan."
+  },
+  {
+   "k": "wg2-137",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of Vanuatu?",
+   "ms": "Apakah ibu negara Vanuatu?",
+   "o": [
+    [
+     "Port Vila",
+     "Port Vila"
+    ],
+    [
+     "Nouméa",
+     "Nouméa"
+    ],
+    [
+     "Suva",
+     "Suva"
+    ],
+    [
+     "Honiara",
+     "Honiara"
+    ]
+   ],
+   "a": 0,
+   "xe": "On the island of Efate.",
+   "xm": "Di pulau Efate."
+  },
+  {
+   "k": "wg2-138",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the capital of the Solomon Islands?",
+   "ms": "Apakah ibu negara Kepulauan Solomon?",
+   "o": [
+    [
+     "Apia",
+     "Apia"
+    ],
+    [
+     "Port Moresby",
+     "Port Moresby"
+    ],
+    [
+     "Port Vila",
+     "Port Vila"
+    ],
+    [
+     "Honiara",
+     "Honiara"
+    ]
+   ],
+   "a": 3,
+   "xe": "On Guadalcanal.",
+   "xm": "Di Guadalcanal."
+  },
+  {
+   "k": "wg2-139",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country moved its capital from Rio de Janeiro to a planned city in 1960?",
+   "ms": "Negara manakah memindahkan ibu negaranya dari Rio de Janeiro ke bandar terancang pada 1960?",
+   "o": [
+    [
+     "Argentina",
+     "Argentina"
+    ],
+    [
+     "Portugal",
+     "Portugal"
+    ],
+    [
+     "Chile",
+     "Chile"
+    ],
+    [
+     "Brazil",
+     "Brazil"
+    ]
+   ],
+   "a": 3,
+   "xe": "Brasília was designed by Oscar Niemeyer and Lúcio Costa.",
+   "xm": "Brasília direka oleh Oscar Niemeyer dan Lúcio Costa."
+  },
+  {
+   "k": "wg2-140",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country moved its capital from Lagos to Abuja in 1991?",
+   "ms": "Negara manakah memindahkan ibu negaranya dari Lagos ke Abuja pada 1991?",
+   "o": [
+    [
+     "Ghana",
+     "Ghana"
+    ],
+    [
+     "Cameroon",
+     "Cameroon"
+    ],
+    [
+     "Nigeria",
+     "Nigeria"
+    ],
+    [
+     "Kenya",
+     "Kenya"
+    ]
+   ],
+   "a": 2,
+   "xe": "Abuja is in the centre of the country.",
+   "xm": "Abuja di tengah negara."
+  },
+  {
+   "k": "wg2-141",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country moved its capital from Almaty to Astana in 1997?",
+   "ms": "Negara manakah memindahkan ibu negaranya dari Almaty ke Astana pada 1997?",
+   "o": [
+    [
+     "Kazakhstan",
+     "Kazakhstan"
+    ],
+    [
+     "Kyrgyzstan",
+     "Kyrgyzstan"
+    ],
+    [
+     "Uzbekistan",
+     "Uzbekistan"
+    ],
+    [
+     "Mongolia",
+     "Mongolia"
+    ]
+   ],
+   "a": 0,
+   "xe": "Astana was briefly renamed Nur-Sultan.",
+   "xm": "Astana pernah dinamakan Nur-Sultan seketika."
+  },
+  {
+   "k": "wg2-142",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country moved its capital to Naypyidaw in 2005?",
+   "ms": "Negara manakah memindahkan ibu negaranya ke Naypyidaw pada 2005?",
+   "o": [
+    [
+     "Laos",
+     "Laos"
+    ],
+    [
+     "Thailand",
+     "Thailand"
+    ],
+    [
+     "Cambodia",
+     "Cambodia"
+    ],
+    [
+     "Myanmar",
+     "Myanmar"
+    ]
+   ],
+   "a": 3,
+   "xe": "Replacing Yangon.",
+   "xm": "Menggantikan Yangon."
+  },
+  {
+   "k": "wg2-143",
+   "t": "MC",
+   "d": "X",
+   "en": "Which mountain is the highest in Antarctica?",
+   "ms": "Gunung manakah tertinggi di Antartika?",
+   "o": [
+    [
+     "Mount Kirkpatrick",
+     "Gunung Kirkpatrick"
+    ],
+    [
+     "Mount Erebus",
+     "Gunung Erebus"
+    ],
+    [
+     "Mount Elbrus",
+     "Gunung Elbrus"
+    ],
+    [
+     "Vinson Massif",
+     "Vinson Massif"
+    ]
+   ],
+   "a": 3,
+   "xe": "About 4,892 metres.",
+   "xm": "Kira-kira 4,892 meter."
+  },
+  {
+   "k": "wg2-144",
+   "t": "MC",
+   "d": "X",
+   "en": "Which mountain in the Caucasus is often called Europe's highest?",
+   "ms": "Gunung manakah di Caucasus sering digelar tertinggi di Eropah?",
+   "o": [
+    [
+     "Kazbek",
+     "Kazbek"
+    ],
+    [
+     "Mount Ararat",
+     "Gunung Ararat"
+    ],
+    [
+     "Mount Elbrus",
+     "Gunung Elbrus"
+    ],
+    [
+     "Mont Blanc",
+     "Mont Blanc"
+    ]
+   ],
+   "a": 2,
+   "xe": "A dormant volcano in Russia, 5,642 m.",
+   "xm": "Gunung berapi tidur di Rusia, 5,642 m."
+  },
+  {
+   "k": "wg2-145",
+   "t": "MC",
+   "d": "X",
+   "en": "Which mountain is New Zealand's highest?",
+   "ms": "Gunung manakah tertinggi di New Zealand?",
+   "o": [
+    [
+     "Mount Taranaki",
+     "Gunung Taranaki"
+    ],
+    [
+     "Mount Tasman",
+     "Gunung Tasman"
+    ],
+    [
+     "Mount Ruapehu",
+     "Gunung Ruapehu"
+    ],
+    [
+     "Aoraki / Mount Cook",
+     "Aoraki / Gunung Cook"
+    ]
+   ],
+   "a": 3,
+   "xe": "In the Southern Alps.",
+   "xm": "Di Alps Selatan."
+  },
+  {
+   "k": "wg2-146",
+   "t": "MC",
+   "d": "X",
+   "en": "Which mountain is the world's third-highest?",
+   "ms": "Gunung manakah ketiga tertinggi di dunia?",
+   "o": [
+    [
+     "Kangchenjunga",
+     "Kangchenjunga"
+    ],
+    [
+     "K2",
+     "K2"
+    ],
+    [
+     "Lhotse",
+     "Lhotse"
+    ],
+    [
+     "Makalu",
+     "Makalu"
+    ]
+   ],
+   "a": 0,
+   "xe": "On the Nepal–India border.",
+   "xm": "Di sempadan Nepal–India."
+  },
+  {
+   "k": "wg2-147",
+   "t": "MC",
+   "d": "X",
+   "en": "Which peak is the farthest point from Earth's centre, due to the equatorial bulge?",
+   "ms": "Puncak manakah titik paling jauh dari pusat Bumi, kerana bonjolan khatulistiwa?",
+   "o": [
+    [
+     "Kilimanjaro",
+     "Kilimanjaro"
+    ],
+    [
+     "Aconcagua",
+     "Aconcagua"
+    ],
+    [
+     "Everest",
+     "Everest"
+    ],
+    [
+     "Chimborazo",
+     "Chimborazo"
+    ]
+   ],
+   "a": 3,
+   "xe": "In Ecuador.",
+   "xm": "Di Ecuador."
+  },
+  {
+   "k": "wg2-148",
+   "t": "MC",
+   "d": "X",
+   "en": "Which mountain is the tallest from base to peak, including the part underwater?",
+   "ms": "Gunung manakah paling tinggi dari dasar ke puncak, termasuk bahagian bawah air?",
+   "o": [
+    [
+     "Everest",
+     "Everest"
+    ],
+    [
+     "Mauna Kea",
+     "Mauna Kea"
+    ],
+    [
+     "Denali",
+     "Denali"
+    ],
+    [
+     "K2",
+     "K2"
+    ]
+   ],
+   "a": 1,
+   "xe": "Over 10,000 metres from the sea floor.",
+   "xm": "Lebih 10,000 meter dari dasar laut."
+  },
+  {
+   "k": "wg2-149",
+   "t": "MC",
+   "d": "X",
+   "en": "Which is the largest coral reef system after the Great Barrier Reef, off Belize?",
+   "ms": "Sistem terumbu karang manakah terbesar selepas Great Barrier Reef, di luar Belize?",
+   "o": [
+    [
+     "Tubbataha Reef",
+     "Terumbu Tubbataha"
+    ],
+    [
+     "Coral Triangle",
+     "Segi Tiga Terumbu Karang"
+    ],
+    [
+     "Red Sea Reef",
+     "Terumbu Laut Merah"
+    ],
+    [
+     "Mesoamerican Barrier Reef",
+     "Terumbu Penghalang Mesoamerika"
+    ]
+   ],
+   "a": 3,
+   "xe": "It stretches from Mexico to Honduras.",
+   "xm": "Ia merentang dari Mexico ke Honduras."
+  },
+  {
+   "k": "wg2-150",
+   "t": "MC",
+   "d": "X",
+   "en": "Which marine area between Malaysia, Indonesia and the Philippines has the world's richest coral diversity?",
+   "ms": "Kawasan laut manakah antara Malaysia, Indonesia dan Filipina mempunyai kepelbagaian karang terkaya di dunia?",
+   "o": [
+    [
+     "Coral Triangle",
+     "Segi Tiga Terumbu Karang"
+    ],
+    [
+     "Bermuda Triangle",
+     "Segi Tiga Bermuda"
+    ],
+    [
+     "Sargasso Sea",
+     "Laut Sargasso"
+    ],
+    [
+     "Great Barrier Reef",
+     "Great Barrier Reef"
+    ]
+   ],
+   "a": 0,
+   "xe": "Home to about 76% of coral species.",
+   "xm": "Tempat kira-kira 76% spesies karang."
+  },
+  {
+   "k": "wg2-151",
+   "t": "MC",
+   "d": "X",
+   "en": "Which sea has no coastline?",
+   "ms": "Laut manakah tiada pantai?",
+   "o": [
+    [
+     "Coral Sea",
+     "Laut Karang"
+    ],
+    [
+     "Caspian Sea",
+     "Laut Kaspia"
+    ],
+    [
+     "Sargasso Sea",
+     "Laut Sargasso"
+    ],
+    [
+     "Dead Sea",
+     "Laut Mati"
+    ]
+   ],
+   "a": 2,
+   "xe": "It is bounded by ocean currents.",
+   "xm": "Ia dibatasi oleh arus lautan."
+  },
+  {
+   "k": "wg2-152",
+   "t": "MC",
+   "d": "X",
+   "en": "Which warm ocean current flows from the Gulf of Mexico across the Atlantic?",
+   "ms": "Arus lautan panas manakah mengalir dari Teluk Mexico merentasi Atlantik?",
+   "o": [
+    [
+     "Gulf Stream",
+     "Arus Teluk"
+    ],
+    [
+     "Kuroshio",
+     "Kuroshio"
+    ],
+    [
+     "Agulhas Current",
+     "Arus Agulhas"
+    ],
+    [
+     "Humboldt Current",
+     "Arus Humboldt"
+    ]
+   ],
+   "a": 0,
+   "xe": "It keeps western Europe mild.",
+   "xm": "Ia mengekalkan Eropah barat sederhana."
+  },
+  {
+   "k": "wg2-153",
+   "t": "MC",
+   "d": "X",
+   "en": "Which cold current flows north along the coast of Chile and Peru?",
+   "ms": "Arus sejuk manakah mengalir ke utara di sepanjang pantai Chile dan Peru?",
+   "o": [
+    [
+     "Kuroshio",
+     "Kuroshio"
+    ],
+    [
+     "Gulf Stream",
+     "Arus Teluk"
+    ],
+    [
+     "Humboldt Current",
+     "Arus Humboldt"
+    ],
+    [
+     "Benguela Current",
+     "Arus Benguela"
+    ]
+   ],
+   "a": 2,
+   "xe": "Supports rich fisheries.",
+   "xm": "Menyokong perikanan yang kaya."
+  },
+  {
+   "k": "wg2-154",
+   "t": "MC",
+   "d": "X",
+   "en": "Which weather pattern warms the eastern Pacific every few years?",
+   "ms": "Corak cuaca manakah memanaskan Pasifik timur setiap beberapa tahun?",
+   "o": [
+    [
+     "La Niña",
+     "La Niña"
+    ],
+    [
+     "Jet stream",
+     "Aliran jet"
+    ],
+    [
+     "Monsoon",
+     "Monsun"
+    ],
+    [
+     "El Niño",
+     "El Niño"
+    ]
+   ],
+   "a": 3,
+   "xe": "Spanish for 'the boy'.",
+   "xm": "Bahasa Sepanyol untuk 'budak lelaki'."
+  },
+  {
+   "k": "wg2-155",
+   "t": "MC",
+   "d": "X",
+   "en": "Which is the world's largest river delta?",
+   "ms": "Manakah delta sungai terbesar di dunia?",
+   "o": [
+    [
+     "Ganges–Brahmaputra Delta",
+     "Ganges–Brahmaputra Delta"
+    ],
+    [
+     "Mekong Delta",
+     "Mekong Delta"
+    ],
+    [
+     "Nile Delta",
+     "Delta Nil"
+    ],
+    [
+     "Mississippi Delta",
+     "Mississippi Delta"
+    ]
+   ],
+   "a": 0,
+   "xe": "Shared by India and Bangladesh.",
+   "xm": "Dikongsi oleh India dan Bangladesh."
+  },
+  {
+   "k": "wg2-156",
+   "t": "MC",
+   "d": "X",
+   "en": "Which mangrove forest is the largest in the world?",
+   "ms": "Hutan bakau manakah terbesar di dunia?",
+   "o": [
+    [
+     "Bhitarkanika",
+     "Bhitarkanika"
+    ],
+    [
+     "Everglades",
+     "Everglades"
+    ],
+    [
+     "Sundarbans",
+     "Sundarbans"
+    ],
+    [
+     "Matang",
+     "Matang"
+    ]
+   ],
+   "a": 2,
+   "xe": "Home of the Bengal tiger.",
+   "xm": "Habitat harimau Bengal."
+  },
+  {
+   "k": "wg2-157",
+   "t": "MC",
+   "d": "X",
+   "en": "Which is the world's largest inland delta, in Botswana?",
+   "ms": "Manakah delta pedalaman terbesar di dunia, di Botswana?",
+   "o": [
+    [
+     "Okavango Delta",
+     "Okavango Delta"
+    ],
+    [
+     "Nile Delta",
+     "Nile Delta"
+    ],
+    [
+     "Niger Inland Delta",
+     "Niger Inland Delta"
+    ],
+    [
+     "Zambezi Delta",
+     "Zambezi Delta"
+    ]
+   ],
+   "a": 0,
+   "xe": "It never reaches the sea.",
+   "xm": "Ia tidak pernah sampai ke laut."
+  },
+  {
+   "k": "wg2-158",
+   "t": "MC",
+   "d": "X",
+   "en": "Which river is the second-longest in Africa?",
+   "ms": "Sungai manakah kedua terpanjang di Afrika?",
+   "o": [
+    [
+     "Niger",
+     "Niger"
+    ],
+    [
+     "Congo",
+     "Congo"
+    ],
+    [
+     "Zambezi",
+     "Zambezi"
+    ],
+    [
+     "Orange",
+     "Orange"
+    ]
+   ],
+   "a": 1,
+   "xe": "Also the world's deepest river.",
+   "xm": "Juga sungai terdalam di dunia."
+  },
+  {
+   "k": "wg2-159",
+   "t": "MC",
+   "d": "X",
+   "en": "Which river crosses the equator twice?",
+   "ms": "Sungai manakah merentasi khatulistiwa dua kali?",
+   "o": [
+    [
+     "Congo",
+     "Congo"
+    ],
+    [
+     "Niger",
+     "Niger"
+    ],
+    [
+     "Nile",
+     "Nil"
+    ],
+    [
+     "Amazon",
+     "Amazon"
+    ]
+   ],
+   "a": 0,
+   "xe": "It flows in a big arc.",
+   "xm": "Ia mengalir dalam lengkungan besar."
+  },
+  {
+   "k": "wg2-160",
+   "t": "MC",
+   "d": "X",
+   "en": "Which African river flows in a boomerang shape through Mali and Nigeria?",
+   "ms": "Sungai Afrika manakah mengalir berbentuk bumerang melalui Mali dan Nigeria?",
+   "o": [
+    [
+     "Volta",
+     "Volta"
+    ],
+    [
+     "Senegal",
+     "Senegal"
+    ],
+    [
+     "Niger",
+     "Niger"
+    ],
+    [
+     "Congo",
+     "Congo"
+    ]
+   ],
+   "a": 2,
+   "xe": "It starts only 240 km from the Atlantic.",
+   "xm": "Ia bermula hanya 240 km dari Atlantik."
+  },
+  {
+   "k": "wg2-161",
+   "t": "MC",
+   "d": "X",
+   "en": "Which lake is the largest man-made reservoir by surface area?",
+   "ms": "Tasik manakah takungan buatan manusia terbesar mengikut keluasan?",
+   "o": [
+    [
+     "Lake Volta",
+     "Tasik Volta"
+    ],
+    [
+     "Lake Nasser",
+     "Tasik Nasser"
+    ],
+    [
+     "Lake Kariba",
+     "Tasik Kariba"
+    ],
+    [
+     "Lake Mead",
+     "Tasik Mead"
+    ]
+   ],
+   "a": 0,
+   "xe": "In Ghana.",
+   "xm": "Di Ghana."
+  },
+  {
+   "k": "wg2-162",
+   "t": "MC",
+   "d": "X",
+   "en": "Which reservoir was created by Egypt's Aswan High Dam?",
+   "ms": "Takungan manakah dihasilkan oleh Empangan Tinggi Aswan Mesir?",
+   "o": [
+    [
+     "Lake Victoria",
+     "Tasik Victoria"
+    ],
+    [
+     "Lake Nasser",
+     "Tasik Nasser"
+    ],
+    [
+     "Lake Tana",
+     "Tasik Tana"
+    ],
+    [
+     "Lake Volta",
+     "Tasik Volta"
+    ]
+   ],
+   "a": 1,
+   "xe": "The temples of Abu Simbel were moved to escape it.",
+   "xm": "Kuil Abu Simbel dipindahkan untuk mengelakkannya."
+  },
+  {
+   "k": "wg2-163",
+   "t": "MC",
+   "d": "X",
+   "en": "Which is the world's largest hydroelectric dam by capacity?",
+   "ms": "Manakah empangan hidroelektrik terbesar di dunia mengikut kapasiti?",
+   "o": [
+    [
+     "Hoover Dam",
+     "Empangan Hoover"
+    ],
+    [
+     "Aswan High Dam",
+     "Empangan Tinggi Aswan"
+    ],
+    [
+     "Three Gorges Dam",
+     "Empangan Tiga Ngarai"
+    ],
+    [
+     "Itaipu Dam",
+     "Empangan Itaipu"
+    ]
+   ],
+   "a": 2,
+   "xe": "On the Yangtze in China.",
+   "xm": "Di Sungai Yangtze, China."
+  },
+  {
+   "k": "wg2-164",
+   "t": "MC",
+   "d": "X",
+   "en": "Which is the highest lake navigable by large ships?",
+   "ms": "Tasik manakah paling tinggi yang boleh dilayari kapal besar?",
+   "o": [
+    [
+     "Lake Baikal",
+     "Tasik Baikal"
+    ],
+    [
+     "Lake Malawi",
+     "Tasik Malawi"
+    ],
+    [
+     "Lake Titicaca",
+     "Tasik Titicaca"
+    ],
+    [
+     "Lake Tahoe",
+     "Tasik Tahoe"
+    ]
+   ],
+   "a": 2,
+   "xe": "Shared by Peru and Bolivia.",
+   "xm": "Dikongsi oleh Peru dan Bolivia."
+  },
+  {
+   "k": "wg2-165",
+   "t": "MC",
+   "d": "X",
+   "en": "Which is the largest salt flat in the world?",
+   "ms": "Manakah dataran garam terbesar di dunia?",
+   "o": [
+    [
+     "Lake Eyre",
+     "Lake Eyre"
+    ],
+    [
+     "Etosha Pan",
+     "Etosha Pan"
+    ],
+    [
+     "Bonneville Salt Flats",
+     "Bonneville Salt Flats"
+    ],
+    [
+     "Salar de Uyuni",
+     "Salar de Uyuni"
+    ]
+   ],
+   "a": 3,
+   "xe": "In Bolivia, it holds huge lithium reserves.",
+   "xm": "Di Bolivia, ia menyimpan rizab litium yang besar."
+  },
+  {
+   "k": "wg2-166",
+   "t": "MC",
+   "d": "X",
+   "en": "Which lake is Australia's largest, usually a dry salt pan?",
+   "ms": "Tasik manakah terbesar di Australia, biasanya dataran garam kering?",
+   "o": [
+    [
+     "Kati Thanda–Lake Eyre",
+     "Kati Thanda–Lake Eyre"
+    ],
+    [
+     "Lake Argyle",
+     "Lake Argyle"
+    ],
+    [
+     "Lake Gairdner",
+     "Lake Gairdner"
+    ],
+    [
+     "Lake Torrens",
+     "Lake Torrens"
+    ]
+   ],
+   "a": 0,
+   "xe": "It fills only rarely.",
+   "xm": "Ia jarang dipenuhi air."
+  },
+  {
+   "k": "wg2-167",
+   "t": "MC",
+   "d": "X",
+   "en": "Which is the lowest point on dry land on Earth?",
+   "ms": "Manakah titik terendah di daratan Bumi?",
+   "o": [
+    [
+     "Danakil Depression",
+     "Lekukan Danakil"
+    ],
+    [
+     "Shores of the Dead Sea",
+     "Tepi Laut Mati"
+    ],
+    [
+     "Death Valley",
+     "Death Valley"
+    ],
+    [
+     "Turpan Depression",
+     "Lekukan Turpan"
+    ]
+   ],
+   "a": 1,
+   "xe": "About 430 metres below sea level.",
+   "xm": "Kira-kira 430 meter di bawah paras laut."
+  },
+  {
+   "k": "wg2-168",
+   "t": "MC",
+   "d": "X",
+   "en": "Which US valley holds the record for the highest air temperature ever recorded?",
+   "ms": "Lembah AS manakah memegang rekod suhu udara tertinggi pernah dicatat?",
+   "o": [
+    [
+     "Yosemite Valley",
+     "Yosemite Valley"
+    ],
+    [
+     "Death Valley",
+     "Death Valley"
+    ],
+    [
+     "Monument Valley",
+     "Monument Valley"
+    ],
+    [
+     "Napa Valley",
+     "Napa Valley"
+    ]
+   ],
+   "a": 1,
+   "xe": "56.7 °C in 1913.",
+   "xm": "56.7 °C pada 1913."
+  },
+  {
+   "k": "wg2-169",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Antarctic station recorded the lowest natural air temperature, about −89 °C?",
+   "ms": "Stesen Antartika manakah mencatat suhu udara semula jadi terendah, kira-kira −89 °C?",
+   "o": [
+    [
+     "Vostok Station",
+     "Stesen Vostok"
+    ],
+    [
+     "Amundsen–Scott Station",
+     "Stesen Amundsen–Scott"
+    ],
+    [
+     "Halley Station",
+     "Stesen Halley"
+    ],
+    [
+     "McMurdo Station",
+     "Stesen McMurdo"
+    ]
+   ],
+   "a": 0,
+   "xe": "Recorded in 1983.",
+   "xm": "Dicatat pada 1983."
+  },
+  {
+   "k": "wg2-170",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Indian town is often cited as one of the wettest places on Earth?",
+   "ms": "Pekan India manakah sering disebut antara tempat paling basah di Bumi?",
+   "o": [
+    [
+     "Darjeeling",
+     "Darjeeling"
+    ],
+    [
+     "Shimla",
+     "Shimla"
+    ],
+    [
+     "Munnar",
+     "Munnar"
+    ],
+    [
+     "Mawsynram",
+     "Mawsynram"
+    ]
+   ],
+   "a": 3,
+   "xe": "In Meghalaya state.",
+   "xm": "Di negeri Meghalaya."
+  },
+  {
+   "k": "wg2-171",
+   "t": "MC",
+   "d": "X",
+   "en": "Which is the largest country entirely in the Southern Hemisphere?",
+   "ms": "Manakah negara terbesar yang sepenuhnya di Hemisfera Selatan?",
+   "o": [
+    [
+     "South Africa",
+     "Afrika Selatan"
+    ],
+    [
+     "Argentina",
+     "Argentina"
+    ],
+    [
+     "Australia",
+     "Australia"
+    ],
+    [
+     "Brazil",
+     "Brazil"
+    ]
+   ],
+   "a": 2,
+   "xe": "Brazil crosses the equator.",
+   "xm": "Brazil merentasi khatulistiwa."
+  },
+  {
+   "k": "wg2-172",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country lies in all four hemispheres?",
+   "ms": "Negara manakah terletak di keempat-empat hemisfera?",
+   "o": [
+    [
+     "Kiribati",
+     "Kiribati"
+    ],
+    [
+     "Indonesia",
+     "Indonesia"
+    ],
+    [
+     "Ecuador",
+     "Ecuador"
+    ],
+    [
+     "Kenya",
+     "Kenya"
+    ]
+   ],
+   "a": 0,
+   "xe": "It straddles both the equator and the 180° meridian.",
+   "xm": "Ia merentasi khatulistiwa dan meridian 180°."
+  },
+  {
+   "k": "wg2-173",
+   "t": "MC",
+   "d": "X",
+   "en": "Which large country uses only one time zone despite spanning five geographically?",
+   "ms": "Negara besar manakah menggunakan satu zon waktu walaupun merentasi lima secara geografi?",
+   "o": [
+    [
+     "Australia",
+     "Australia"
+    ],
+    [
+     "India",
+     "India"
+    ],
+    [
+     "China",
+     "China"
+    ],
+    [
+     "Brazil",
+     "Brazil"
+    ]
+   ],
+   "a": 2,
+   "xe": "Beijing Time is used everywhere.",
+   "xm": "Waktu Beijing digunakan di mana-mana."
+  },
+  {
+   "k": "wg2-174",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country has the longest land border with Malaysia?",
+   "ms": "Negara manakah mempunyai sempadan darat terpanjang dengan Malaysia?",
+   "o": [
+    [
+     "Indonesia",
+     "Indonesia"
+    ],
+    [
+     "Brunei",
+     "Brunei"
+    ],
+    [
+     "Singapore",
+     "Singapore"
+    ],
+    [
+     "Thailand",
+     "Thailand"
+    ]
+   ],
+   "a": 0,
+   "xe": "Along Borneo.",
+   "xm": "Di sepanjang Borneo."
+  },
+  {
+   "k": "wg2-175",
+   "t": "MC",
+   "d": "X",
+   "en": "Which two countries share the world's longest international border?",
+   "ms": "Dua negara manakah berkongsi sempadan antarabangsa terpanjang di dunia?",
+   "o": [
+    [
+     "Russia and Kazakhstan",
+     "Rusia dan Kazakhstan"
+    ],
+    [
+     "Chile and Argentina",
+     "Chile dan Argentina"
+    ],
+    [
+     "Canada and the USA",
+     "Kanada dan AS"
+    ],
+    [
+     "Russia and China",
+     "Rusia dan China"
+    ]
+   ],
+   "a": 2,
+   "xe": "About 8,890 km.",
+   "xm": "Kira-kira 8,890 km."
+  },
+  {
+   "k": "wg2-176",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country is the longest north to south?",
+   "ms": "Negara manakah paling panjang dari utara ke selatan?",
+   "o": [
+    [
+     "Chile",
+     "Chile"
+    ],
+    [
+     "Argentina",
+     "Argentina"
+    ],
+    [
+     "Norway",
+     "Norway"
+    ],
+    [
+     "Brazil",
+     "Brazil"
+    ]
+   ],
+   "a": 0,
+   "xe": "About 4,300 km long but only 177 km wide on average.",
+   "xm": "Kira-kira 4,300 km panjang tetapi hanya 177 km lebar secara purata."
+  },
+  {
+   "k": "wg2-177",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country is the most densely populated sovereign state?",
+   "ms": "Negara berdaulat manakah paling padat penduduk?",
+   "o": [
+    [
+     "Monaco",
+     "Monaco"
+    ],
+    [
+     "Bangladesh",
+     "Bangladesh"
+    ],
+    [
+     "Malta",
+     "Malta"
+    ],
+    [
+     "Singapore",
+     "Singapore"
+    ]
+   ],
+   "a": 0,
+   "xe": "About 26,000 people per km².",
+   "xm": "Kira-kira 26,000 orang setiap km²."
+  },
+  {
+   "k": "wg2-178",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country is the least densely populated?",
+   "ms": "Negara manakah paling kurang padat penduduk?",
+   "o": [
+    [
+     "Australia",
+     "Australia"
+    ],
+    [
+     "Namibia",
+     "Namibia"
+    ],
+    [
+     "Canada",
+     "Canada"
+    ],
+    [
+     "Mongolia",
+     "Mongolia"
+    ]
+   ],
+   "a": 3,
+   "xe": "About 2 people per km².",
+   "xm": "Kira-kira 2 orang setiap km²."
+  },
+  {
+   "k": "wg2-179",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Norwegian archipelago in the Arctic is home to a global seed vault?",
+   "ms": "Kepulauan Norway manakah di Artik menempatkan bilik kebal benih global?",
+   "o": [
+    [
+     "Svalbard",
+     "Svalbard"
+    ],
+    [
+     "Faroe Islands",
+     "Kepulauan Faroe"
+    ],
+    [
+     "Lofoten",
+     "Lofoten"
+    ],
+    [
+     "Jan Mayen",
+     "Jan Mayen"
+    ]
+   ],
+   "a": 0,
+   "xe": "Polar bears outnumber people there.",
+   "xm": "Beruang kutub lebih ramai daripada manusia di sana."
+  },
+  {
+   "k": "wg2-180",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country is made of two main islands called North and South Island?",
+   "ms": "Negara manakah terdiri daripada dua pulau utama bernama Pulau Utara dan Selatan?",
+   "o": [
+    [
+     "Philippines",
+     "Filipina"
+    ],
+    [
+     "New Zealand",
+     "New Zealand"
+    ],
+    [
+     "Japan",
+     "Jepun"
+    ],
+    [
+     "Fiji",
+     "Fiji"
+    ]
+   ],
+   "a": 1,
+   "xe": "Plus over 600 smaller islands.",
+   "xm": "Ditambah lebih 600 pulau kecil."
+  },
+  {
+   "k": "wg2-181",
+   "t": "MC",
+   "d": "X",
+   "en": "Which is the second-largest island in the world?",
+   "ms": "Manakah pulau kedua terbesar di dunia?",
+   "o": [
+    [
+     "Baffin Island",
+     "Pulau Baffin"
+    ],
+    [
+     "New Guinea",
+     "New Guinea"
+    ],
+    [
+     "Madagascar",
+     "Madagascar"
+    ],
+    [
+     "Borneo",
+     "Borneo"
+    ]
+   ],
+   "a": 1,
+   "xe": "Shared by Indonesia and Papua New Guinea.",
+   "xm": "Dikongsi oleh Indonesia dan Papua New Guinea."
+  },
+  {
+   "k": "wg2-182",
+   "t": "MC",
+   "d": "X",
+   "en": "Which is the largest country with no permanent rivers?",
+   "ms": "Manakah negara terbesar tanpa sungai kekal?",
+   "o": [
+    [
+     "Yemen",
+     "Yaman"
+    ],
+    [
+     "Oman",
+     "Oman"
+    ],
+    [
+     "Saudi Arabia",
+     "Arab Saudi"
+    ],
+    [
+     "Libya",
+     "Libya"
+    ]
+   ],
+   "a": 2,
+   "xe": "It relies on desalination and aquifers.",
+   "xm": "Ia bergantung pada penyahgaraman dan akuifer."
+  },
+  {
+   "k": "wg2-183",
+   "t": "MC",
+   "d": "X",
+   "en": "Which British territory sits at the southern tip of Spain?",
+   "ms": "Wilayah British manakah terletak di hujung selatan Sepanyol?",
+   "o": [
+    [
+     "Ceuta",
+     "Ceuta"
+    ],
+    [
+     "Malta",
+     "Malta"
+    ],
+    [
+     "Andorra",
+     "Andorra"
+    ],
+    [
+     "Gibraltar",
+     "Gibraltar"
+    ]
+   ],
+   "a": 3,
+   "xe": "Famous for its rock and Barbary macaques.",
+   "xm": "Terkenal dengan batunya dan kera Barbary."
+  },
+  {
+   "k": "wg2-184",
+   "t": "MC",
+   "d": "X",
+   "en": "Which two Spanish cities lie on the north coast of Africa?",
+   "ms": "Dua bandar Sepanyol manakah terletak di pantai utara Afrika?",
+   "o": [
+    [
+     "Ceuta and Melilla",
+     "Ceuta dan Melilla"
+    ],
+    [
+     "Tunis and Tripoli",
+     "Tunis dan Tripoli"
+    ],
+    [
+     "Oran and Algiers",
+     "Oran dan Algiers"
+    ],
+    [
+     "Tangier and Rabat",
+     "Tangier dan Rabat"
+    ]
+   ],
+   "a": 0,
+   "xe": "They border Morocco.",
+   "xm": "Ia bersempadan dengan Maghribi."
+  },
+  {
+   "k": "wg2-185",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Russian region is separated from the rest of Russia, between Poland and Lithuania?",
+   "ms": "Wilayah Rusia manakah terpisah daripada Rusia yang lain, antara Poland dan Lithuania?",
+   "o": [
+    [
+     "Chechnya",
+     "Chechnya"
+    ],
+    [
+     "Crimea",
+     "Crimea"
+    ],
+    [
+     "Kaliningrad",
+     "Kaliningrad"
+    ],
+    [
+     "Karelia",
+     "Karelia"
+    ]
+   ],
+   "a": 2,
+   "xe": "An exclave on the Baltic Sea.",
+   "xm": "Eksklaf di Laut Baltik."
+  },
+  {
+   "k": "wg2-186",
+   "t": "MC",
+   "d": "X",
+   "en": "Which US state is separated from the rest by Canada?",
+   "ms": "Negeri AS manakah terpisah daripada yang lain oleh Kanada?",
+   "o": [
+    [
+     "Washington",
+     "Washington"
+    ],
+    [
+     "Hawaii",
+     "Hawaii"
+    ],
+    [
+     "Maine",
+     "Maine"
+    ],
+    [
+     "Alaska",
+     "Alaska"
+    ]
+   ],
+   "a": 3,
+   "xe": "Bought from Russia in 1867.",
+   "xm": "Dibeli dari Rusia pada 1867."
+  },
+  {
+   "k": "wg2-187",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country is enclosed by Senegal except for its coastline?",
+   "ms": "Negara manakah dikelilingi Senegal kecuali pantainya?",
+   "o": [
+    [
+     "Mauritania",
+     "Mauritania"
+    ],
+    [
+     "Guinea-Bissau",
+     "Guinea-Bissau"
+    ],
+    [
+     "Sierra Leone",
+     "Sierra Leone"
+    ],
+    [
+     "The Gambia",
+     "The Gambia"
+    ]
+   ],
+   "a": 3,
+   "xe": "The smallest country on mainland Africa.",
+   "xm": "Negara terkecil di tanah besar Afrika."
+  },
+  {
+   "k": "wg2-188",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country is entirely surrounded by France except for its coastline?",
+   "ms": "Negara manakah dikelilingi sepenuhnya oleh Perancis kecuali pantainya?",
+   "o": [
+    [
+     "Luxembourg",
+     "Luxembourg"
+    ],
+    [
+     "Monaco",
+     "Monaco"
+    ],
+    [
+     "San Marino",
+     "San Marino"
+    ],
+    [
+     "Andorra",
+     "Andorra"
+    ]
+   ],
+   "a": 1,
+   "xe": "Famous for its casino and Grand Prix.",
+   "xm": "Terkenal dengan kasino dan Grand Prix."
+  },
+  {
+   "k": "wg2-189",
+   "t": "MC",
+   "d": "X",
+   "en": "Which microstate is surrounded entirely by Italy, apart from the Vatican?",
+   "ms": "Negara mikro manakah dikelilingi sepenuhnya oleh Itali, selain Vatican?",
+   "o": [
+    [
+     "Andorra",
+     "Andorra"
+    ],
+    [
+     "San Marino",
+     "San Marino"
+    ],
+    [
+     "Liechtenstein",
+     "Liechtenstein"
+    ],
+    [
+     "Monaco",
+     "Monaco"
+    ]
+   ],
+   "a": 1,
+   "xe": "One of the world's oldest republics.",
+   "xm": "Antara republik tertua di dunia."
+  },
+  {
+   "k": "wg2-190",
+   "t": "MC",
+   "d": "X",
+   "en": "Which microstate lies between Switzerland and Austria?",
+   "ms": "Negara mikro manakah terletak antara Switzerland dan Austria?",
+   "o": [
+    [
+     "Monaco",
+     "Monaco"
+    ],
+    [
+     "Liechtenstein",
+     "Liechtenstein"
+    ],
+    [
+     "Andorra",
+     "Andorra"
+    ],
+    [
+     "Luxembourg",
+     "Luxembourg"
+    ]
+   ],
+   "a": 1,
+   "xe": "It is doubly landlocked.",
+   "xm": "Ia terkurung daratan berganda."
+  },
+  {
+   "k": "wg2-191",
+   "t": "MC",
+   "d": "X",
+   "en": "Which microstate lies between France and Spain in the Pyrenees?",
+   "ms": "Negara mikro manakah terletak antara Perancis dan Sepanyol di Pyrenees?",
+   "o": [
+    [
+     "Monaco",
+     "Monaco"
+    ],
+    [
+     "San Marino",
+     "San Marino"
+    ],
+    [
+     "Andorra",
+     "Andorra"
+    ],
+    [
+     "Liechtenstein",
+     "Liechtenstein"
+    ]
+   ],
+   "a": 2,
+   "xe": "Its capital is Andorra la Vella.",
+   "xm": "Ibu negaranya Andorra la Vella."
+  },
+  {
+   "k": "wg2-192",
+   "t": "TF",
+   "d": "X",
+   "en": "Canberra was purpose-built as Australia's capital.",
+   "ms": "Canberra dibina khas sebagai ibu negara Australia.",
+   "a": true,
+   "xe": "As a compromise between Sydney and Melbourne.",
+   "xm": "Sebagai kompromi antara Sydney dan Melbourne."
+  },
+  {
+   "k": "wg2-193",
+   "t": "TF",
+   "d": "X",
+   "en": "The Nile flows from south to north.",
+   "ms": "Sungai Nil mengalir dari selatan ke utara.",
+   "a": true,
+   "xe": "It flows into the Mediterranean.",
+   "xm": "Ia mengalir ke Mediterranean."
+  },
+  {
+   "k": "wg2-194",
+   "t": "TF",
+   "d": "X",
+   "en": "Africa is crossed by both the Tropic of Cancer and the Tropic of Capricorn.",
+   "ms": "Afrika dilalui oleh Garisan Sartan dan Garisan Jadi.",
+   "a": true,
+   "xe": "It is the only continent crossed by both tropics and the equator.",
+   "xm": "Satu-satunya benua dilalui kedua-dua garisan dan khatulistiwa."
+  },
+  {
+   "k": "wg2-195",
+   "t": "TF",
+   "d": "X",
+   "en": "Lake Victoria is the source of the Blue Nile.",
+   "ms": "Tasik Victoria ialah punca Nil Biru.",
+   "a": false,
+   "xe": "It feeds the White Nile; the Blue Nile starts at Lake Tana.",
+   "xm": "Ia membekalkan Nil Putih; Nil Biru bermula di Tasik Tana."
+  },
+  {
+   "k": "wg2-196",
+   "t": "TF",
+   "d": "X",
+   "en": "Turkey's capital is Istanbul.",
+   "ms": "Ibu negara Turki ialah Istanbul.",
+   "a": false,
+   "xe": "It is Ankara.",
+   "xm": "Ia ialah Ankara."
+  },
+  {
+   "k": "wg2-197",
+   "t": "TF",
+   "d": "X",
+   "en": "Mount Everest lies on the border of Nepal and China.",
+   "ms": "Gunung Everest terletak di sempadan Nepal dan China.",
+   "a": true,
+   "xe": "Its summit is on the border with Tibet.",
+   "xm": "Puncaknya di sempadan dengan Tibet."
+  },
+  {
+   "k": "wg2-198",
+   "t": "TF",
+   "d": "X",
+   "en": "Paraguay is landlocked.",
+   "ms": "Paraguay terkurung daratan.",
+   "a": true,
+   "xe": "South America has two landlocked countries: Paraguay and Bolivia.",
+   "xm": "Amerika Selatan ada dua negara terkurung daratan: Paraguay dan Bolivia."
+  },
+  {
+   "k": "wg2-199",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many countries does Brazil border?",
+   "ms": "Brazil bersempadan dengan berapa negara?",
+   "a": 10,
+   "xe": "Every South American country except Chile and Ecuador.",
+   "xm": "Setiap negara Amerika Selatan kecuali Chile dan Ecuador."
+  },
+  {
+   "k": "wg2-200",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many countries does China border by land?",
+   "ms": "China bersempadan darat dengan berapa negara?",
+   "a": 14,
+   "xe": "Tied with Russia for the most.",
+   "xm": "Seri dengan Rusia sebagai paling banyak."
+  }
+ ]
+}
