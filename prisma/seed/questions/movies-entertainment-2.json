@@ -2426,11 +2426,11 @@
    "k": "me2-099",
    "t": "NUM",
    "d": "H",
-   "en": "In which year was 'Avengers: Endgame' released?",
-   "ms": "Pada tahun berapakah 'Avengers: Endgame' ditayangkan?",
-   "a": 2019,
-   "xe": "April 2019.",
-   "xm": "April 2019."
+   "en": "In which year was 'Guardians of the Galaxy' first released?",
+   "ms": "Pada tahun berapakah 'Guardians of the Galaxy' pertama kali ditayangkan?",
+   "a": 2014,
+   "xe": "August 2014.",
+   "xm": "Ogos 2014."
   },
   {
    "k": "me2-100",
@@ -2988,29 +2988,29 @@
    "k": "me2-121",
    "t": "MC",
    "d": "H",
-   "en": "Which film features the song 'Let It Go'?",
-   "ms": "Filem manakah menampilkan lagu 'Let It Go'?",
+   "en": "Which Disney film features the song 'How Far I'll Go'?",
+   "ms": "Filem Disney manakah menampilkan lagu 'How Far I'll Go'?",
    "o": [
     [
-     "Frozen",
-     "Frozen"
-    ],
-    [
-     "Encanto",
-     "Encanto"
+     "Moana",
+     "Moana"
     ],
     [
      "Tangled",
      "Tangled"
     ],
     [
-     "Moana",
-     "Moana"
+     "Encanto",
+     "Encanto"
+    ],
+    [
+     "Frozen",
+     "Frozen"
     ]
    ],
    "a": 0,
-   "xe": "Sung by Elsa (Idina Menzel).",
-   "xm": "Dinyanyikan oleh Elsa (Idina Menzel)."
+   "xe": "Written by Lin-Manuel Miranda.",
+   "xm": "Ditulis oleh Lin-Manuel Miranda."
   },
   {
    "k": "me2-122",
@@ -3122,11 +3122,11 @@
    "k": "me2-129",
    "t": "TF",
    "d": "H",
-   "en": "Princess Leia is Luke Skywalker's twin sister.",
-   "ms": "Puteri Leia ialah kembar Luke Skywalker.",
+   "en": "Obi-Wan Kenobi trained Luke Skywalker before Yoda did.",
+   "ms": "Obi-Wan Kenobi melatih Luke Skywalker sebelum Yoda.",
    "a": true,
-   "xe": "Revealed in 'Return of the Jedi'.",
-   "xm": "Didedahkan dalam 'Return of the Jedi'."
+   "xe": "Obi-Wan first taught Luke in 'A New Hope'.",
+   "xm": "Obi-Wan mula mengajar Luke dalam 'A New Hope'."
   },
   {
    "k": "me2-130",
