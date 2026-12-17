@@ -1,0 +1,5480 @@
+{
+ "category": "malaysian-lifestyle",
+ "status": "A",
+ "questions": [
+  {
+   "k": "ml2-001",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'gempak' mean in Malaysian slang?",
+   "ms": "Apakah maksud 'gempak' dalam slanga Malaysia?",
+   "o": [
+    [
+     "Hungry",
+     "Lapar"
+    ],
+    [
+     "Broken",
+     "Rosak"
+    ],
+    [
+     "Awesome or spectacular",
+     "Hebat atau mengagumkan"
+    ],
+    [
+     "Boring",
+     "Membosankan"
+    ]
+   ],
+   "a": 2,
+   "xe": "'Konsert itu gempak!'",
+   "xm": "'Konsert itu gempak!'"
+  },
+  {
+   "k": "ml2-002",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'mantap' mean in casual Malaysian speech?",
+   "ms": "Apakah maksud 'mantap' dalam percakapan santai Malaysia?",
+   "o": [
+    [
+     "Tired",
+     "Penat"
+    ],
+    [
+     "Late",
+     "Lewat"
+    ],
+    [
+     "Expensive",
+     "Mahal"
+    ],
+    [
+     "Excellent or solid",
+     "Hebat atau mantap"
+    ]
+   ],
+   "a": 3,
+   "xe": "Often said about tasty food.",
+   "xm": "Sering diucap tentang makanan sedap."
+  },
+  {
+   "k": "ml2-003",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'sempoi' mean?",
+   "ms": "Apakah maksud 'sempoi'?",
+   "o": [
+    [
+     "Very rich",
+     "Sangat kaya"
+    ],
+    [
+     "Very angry",
+     "Sangat marah"
+    ],
+    [
+     "Simple and cool, laid-back",
+     "Ringkas dan santai"
+    ],
+    [
+     "Very fast",
+     "Sangat laju"
+    ]
+   ],
+   "a": 2,
+   "xe": "Used for people, places or outfits.",
+   "xm": "Digunakan untuk orang, tempat atau pakaian."
+  },
+  {
+   "k": "ml2-004",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'ponteng' mean?",
+   "ms": "Apakah maksud 'ponteng'?",
+   "o": [
+    [
+     "To sing",
+     "Menyanyi"
+    ],
+    [
+     "To skip school or work",
+     "Tidak hadir ke sekolah atau kerja"
+    ],
+    [
+     "To pay",
+     "Membayar"
+    ],
+    [
+     "To queue",
+     "Beratur"
+    ]
+   ],
+   "a": 1,
+   "xe": "'Ponteng sekolah' is a common phrase.",
+   "xm": "'Ponteng sekolah' frasa biasa."
+  },
+  {
+   "k": "ml2-005",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'kautim' mean in Malaysian slang?",
+   "ms": "Apakah maksud 'kautim' dalam slanga Malaysia?",
+   "o": [
+    [
+     "Broken",
+     "Rosak"
+    ],
+    [
+     "Settled or sorted out",
+     "Selesai atau beres"
+    ],
+    [
+     "Too loud",
+     "Terlalu bising"
+    ],
+    [
+     "Overcooked",
+     "Terlebih masak"
+    ]
+   ],
+   "a": 1,
+   "xe": "From Cantonese.",
+   "xm": "Daripada bahasa Kantonis."
+  },
+  {
+   "k": "ml2-006",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'sien' express in Malaysian slang?",
+   "ms": "Apakah yang dinyatakan oleh 'sien' dalam slanga Malaysia?",
+   "o": [
+    [
+     "Boredom or being fed up",
+     "Bosan atau jemu"
+    ],
+    [
+     "Excitement",
+     "Teruja"
+    ],
+    [
+     "Fear",
+     "Takut"
+    ],
+    [
+     "Hunger",
+     "Lapar"
+    ]
+   ],
+   "a": 0,
+   "xe": "From Hokkien.",
+   "xm": "Daripada bahasa Hokkien."
+  },
+  {
+   "k": "ml2-007",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'ngam' mean in Malaysian slang?",
+   "ms": "Apakah maksud 'ngam' dalam slanga Malaysia?",
+   "o": [
+    [
+     "Too spicy",
+     "Terlalu pedas"
+    ],
+    [
+     "Very expensive",
+     "Sangat mahal"
+    ],
+    [
+     "Very far",
+     "Sangat jauh"
+    ],
+    [
+     "Just right, a good fit",
+     "Ngam-ngam, sesuai"
+    ]
+   ],
+   "a": 3,
+   "xe": "'Ngam-ngam' means exactly enough.",
+   "xm": "'Ngam-ngam' bermaksud cukup-cukup."
+  },
+  {
+   "k": "ml2-008",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'walao eh' express?",
+   "ms": "Apakah yang dinyatakan oleh 'walao eh'?",
+   "o": [
+    [
+     "Agreement",
+     "Setuju"
+    ],
+    [
+     "Goodbye",
+     "Selamat tinggal"
+    ],
+    [
+     "Thanks",
+     "Terima kasih"
+    ],
+    [
+     "Surprise or exasperation",
+     "Terkejut atau geram"
+    ]
+   ],
+   "a": 3,
+   "xe": "A Hokkien-origin exclamation.",
+   "xm": "Seruan berasal dari Hokkien."
+  },
+  {
+   "k": "ml2-009",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'aiyoh' usually express?",
+   "ms": "Apakah yang biasanya dinyatakan oleh 'aiyoh'?",
+   "o": [
+    [
+     "Pride",
+     "Bangga"
+    ],
+    [
+     "Joy",
+     "Gembira"
+    ],
+    [
+     "Dismay or annoyance",
+     "Kecewa atau kesal"
+    ],
+    [
+     "Hunger",
+     "Lapar"
+    ]
+   ],
+   "a": 2,
+   "xe": "Heard in many Malaysian communities.",
+   "xm": "Didengar dalam banyak komuniti Malaysia."
+  },
+  {
+   "k": "ml2-010",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'kipas' mean when used about a person in slang?",
+   "ms": "Apakah maksud 'kipas' apabila digunakan tentang seseorang dalam slanga?",
+   "o": [
+    [
+     "A fast runner",
+     "Pelari laju"
+    ],
+    [
+     "A bootlicker who flatters the boss",
+     "Pengampu yang memuji bos"
+    ],
+    [
+     "A cool person",
+     "Orang yang tenang"
+    ],
+    [
+     "A sports fan",
+     "Peminat sukan"
+    ]
+   ],
+   "a": 1,
+   "xe": "Literally 'fan', as in a blowing fan.",
+   "xm": "Secara literal kipas angin."
+  },
+  {
+   "k": "ml2-011",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'mak cik bawang' in online slang?",
+   "ms": "Apakah 'mak cik bawang' dalam slanga dalam talian?",
+   "o": [
+    [
+     "A strict teacher",
+     "Guru garang"
+    ],
+    [
+     "A nosy gossip",
+     "Penyibuk yang suka bergosip"
+    ],
+    [
+     "A good cook",
+     "Tukang masak yang baik"
+    ],
+    [
+     "A vegetable seller",
+     "Penjual sayur"
+    ]
+   ],
+   "a": 1,
+   "xe": "'Bawang' gossip spreads layer by layer.",
+   "xm": "Gosip 'bawang' tersebar lapis demi lapis."
+  },
+  {
+   "k": "ml2-012",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'kaw' mean when ordering a drink, as in 'teh kaw'?",
+   "ms": "Apakah maksud 'kaw' semasa memesan minuman, seperti 'teh kaw'?",
+   "o": [
+    [
+     "Without milk",
+     "Tanpa susu"
+    ],
+    [
+     "Extra sweet",
+     "Lebih manis"
+    ],
+    [
+     "Extra strong",
+     "Lebih pekat"
+    ],
+    [
+     "Iced",
+     "Berais"
+    ]
+   ],
+   "a": 2,
+   "xe": "The opposite is 'cair' (weak).",
+   "xm": "Lawannya 'cair'."
+  },
+  {
+   "k": "ml2-013",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'kurang manis' mean when ordering a drink?",
+   "ms": "Apakah maksud 'kurang manis' semasa memesan minuman?",
+   "o": [
+    [
+     "Takeaway",
+     "Bungkus"
+    ],
+    [
+     "Extra milk",
+     "Lebih susu"
+    ],
+    [
+     "Less sugar",
+     "Gula sedikit"
+    ],
+    [
+     "No ice",
+     "Tanpa ais"
+    ]
+   ],
+   "a": 2,
+   "xe": "A common healthier request.",
+   "xm": "Permintaan sihat yang biasa."
+  },
+  {
+   "k": "ml2-014",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'ikat tepi' mean at a drink stall?",
+   "ms": "Apakah maksud 'ikat tepi' di gerai minuman?",
+   "o": [
+    [
+     "Tie the bag at the top",
+     "Ikat beg di atas"
+    ],
+    [
+     "A large cup",
+     "Cawan besar"
+    ],
+    [
+     "Extra ice",
+     "Lebih ais"
+    ],
+    [
+     "Sugar or syrup packed separately",
+     "Gula atau sirap dibungkus berasingan"
+    ]
+   ],
+   "a": 3,
+   "xe": "Common with teh tarik bungkus.",
+   "xm": "Biasa dengan teh tarik bungkus."
+  },
+  {
+   "k": "ml2-015",
+   "t": "MC",
+   "d": "H",
+   "en": "In Malaysian English, what does 'on the light' mean?",
+   "ms": "Dalam bahasa Inggeris Malaysia, apakah maksud 'on the light'?",
+   "o": [
+    [
+     "Switch on the light",
+     "Hidupkan lampu"
+    ],
+    [
+     "Sit on the light",
+     "Duduk atas lampu"
+    ],
+    [
+     "The light is broken",
+     "Lampu rosak"
+    ],
+    [
+     "Buy a light",
+     "Beli lampu"
+    ]
+   ],
+   "a": 0,
+   "xe": "Also 'off the fan'.",
+   "xm": "Juga 'off the fan'."
+  },
+  {
+   "k": "ml2-016",
+   "t": "MC",
+   "d": "H",
+   "en": "In Malaysian English, what does 'send me to the airport' usually mean?",
+   "ms": "Dalam bahasa Inggeris Malaysia, apakah biasanya maksud 'send me to the airport'?",
+   "o": [
+    [
+     "Book me a flight",
+     "Tempah penerbangan"
+    ],
+    [
+     "Post me a letter",
+     "Poskan surat"
+    ],
+    [
+     "Drive me to the airport",
+     "Hantar saya ke lapangan terbang"
+    ],
+    [
+     "Call the airport",
+     "Telefon lapangan terbang"
+    ]
+   ],
+   "a": 2,
+   "xe": "From Malay 'hantar'.",
+   "xm": "Daripada 'hantar' dalam bahasa Melayu."
+  },
+  {
+   "k": "ml2-017",
+   "t": "MC",
+   "d": "H",
+   "en": "In Malaysian English, what does 'last time' often mean?",
+   "ms": "Dalam bahasa Inggeris Malaysia, apakah maksud 'last time' selalunya?",
+   "o": [
+    [
+     "The final time",
+     "Kali terakhir"
+    ],
+    [
+     "Last week only",
+     "Minggu lepas sahaja"
+    ],
+    [
+     "Never",
+     "Tidak pernah"
+    ],
+    [
+     "In the past, formerly",
+     "Dahulu"
+    ]
+   ],
+   "a": 3,
+   "xe": "'Last time this was a padi field.'",
+   "xm": "'Last time this was a padi field.'"
+  },
+  {
+   "k": "ml2-018",
+   "t": "MC",
+   "d": "H",
+   "en": "In Malaysian English, what does 'where got?' mean?",
+   "ms": "Dalam bahasa Inggeris Malaysia, apakah maksud 'where got?'?",
+   "o": [
+    [
+     "Where is it?",
+     "Di mana ia?"
+    ],
+    [
+     "No way, that's not true",
+     "Mana ada, tak betul"
+    ],
+    [
+     "Where did you buy it?",
+     "Di mana beli?"
+    ],
+    [
+     "Who has it?",
+     "Siapa ada?"
+    ]
+   ],
+   "a": 1,
+   "xe": "From Malay 'mana ada'.",
+   "xm": "Daripada 'mana ada'."
+  },
+  {
+   "k": "ml2-019",
+   "t": "MC",
+   "d": "H",
+   "en": "In Malaysian English, what does 'revert' commonly mean in emails?",
+   "ms": "Dalam bahasa Inggeris Malaysia, apakah maksud 'revert' dalam e-mel?",
+   "o": [
+    [
+     "Reply",
+     "Membalas"
+    ],
+    [
+     "Undo",
+     "Buat asal"
+    ],
+    [
+     "Cancel",
+     "Membatalkan"
+    ],
+    [
+     "Forward",
+     "Majukan"
+    ]
+   ],
+   "a": 0,
+   "xe": "'Please revert by Friday.'",
+   "xm": "'Please revert by Friday.'"
+  },
+  {
+   "k": "ml2-020",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'reload' mean for a Malaysian prepaid phone?",
+   "ms": "Apakah maksud 'reload' bagi telefon prabayar Malaysia?",
+   "o": [
+    [
+     "Top up credit",
+     "Tambah nilai kredit"
+    ],
+    [
+     "Charge the battery",
+     "Cas bateri"
+    ],
+    [
+     "Change SIM card",
+     "Tukar kad SIM"
+    ],
+    [
+     "Restart the phone",
+     "Hidupkan semula telefon"
+    ]
+   ],
+   "a": 0,
+   "xe": "Sold at convenience stores.",
+   "xm": "Dijual di kedai serbaneka."
+  },
+  {
+   "k": "ml2-021",
+   "t": "MC",
+   "d": "H",
+   "en": "What do Malaysians commonly call a mobile phone in English?",
+   "ms": "Apakah panggilan biasa rakyat Malaysia untuk telefon mudah alih dalam bahasa Inggeris?",
+   "o": [
+    [
+     "Cell",
+     "Cell"
+    ],
+    [
+     "Mobile box",
+     "Mobile box"
+    ],
+    [
+     "Pocketphone",
+     "Pocketphone"
+    ],
+    [
+     "Handphone",
+     "Handphone"
+    ]
+   ],
+   "a": 3,
+   "xe": "Shortened to 'HP'.",
+   "xm": "Dipendekkan kepada 'HP'."
+  },
+  {
+   "k": "ml2-022",
+   "t": "MC",
+   "d": "H",
+   "en": "What do Malaysians commonly call an air conditioner?",
+   "ms": "Apakah panggilan biasa rakyat Malaysia untuk penghawa dingin?",
+   "o": [
+    [
+     "Freezer",
+     "Freezer"
+    ],
+    [
+     "Aircond",
+     "Aircond"
+    ],
+    [
+     "Fridge",
+     "Fridge"
+    ],
+    [
+     "Cooler",
+     "Cooler"
+    ]
+   ],
+   "a": 1,
+   "xe": "A very common Malaysian English word.",
+   "xm": "Perkataan bahasa Inggeris Malaysia yang biasa."
+  },
+  {
+   "k": "ml2-023",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'die die must try' mean?",
+   "ms": "Apakah maksud 'die die must try'?",
+   "o": [
+    [
+     "It is dangerous",
+     "Ia berbahaya"
+    ],
+    [
+     "Try it before you die",
+     "Cuba sebelum mati"
+    ],
+    [
+     "You absolutely must try it",
+     "Wajib cuba"
+    ],
+    [
+     "It is expired",
+     "Ia tamat tempoh"
+    ]
+   ],
+   "a": 2,
+   "xe": "Usually about food.",
+   "xm": "Biasanya tentang makanan."
+  },
+  {
+   "k": "ml2-024",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'open table' mean among Malaysian friends?",
+   "ms": "Apakah maksud 'open table' antara kawan di Malaysia?",
+   "o": [
+    [
+     "The table is free",
+     "Meja kosong"
+    ],
+    [
+     "A buffet",
+     "Bufet"
+    ],
+    [
+     "Someone is treating everyone",
+     "Seseorang belanja semua"
+    ],
+    [
+     "A meeting",
+     "Mesyuarat"
+    ]
+   ],
+   "a": 2,
+   "xe": "Usually for a celebration.",
+   "xm": "Biasanya untuk meraikan sesuatu."
+  },
+  {
+   "k": "ml2-025",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'belanja' mean when a friend says 'I belanja you'?",
+   "ms": "Apakah maksud 'belanja' apabila kawan berkata 'I belanja you'?",
+   "o": [
+    [
+     "I will meet you",
+     "Saya jumpa awak"
+    ],
+    [
+     "I will owe you",
+     "Saya berhutang"
+    ],
+    [
+     "I will treat you",
+     "Saya bayarkan"
+    ],
+    [
+     "I will call you",
+     "Saya telefon awak"
+    ]
+   ],
+   "a": 2,
+   "xe": "It means paying for someone.",
+   "xm": "Ia bermaksud membayar untuk orang lain."
+  },
+  {
+   "k": "ml2-026",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'kenduri'?",
+   "ms": "Apakah 'kenduri'?",
+   "o": [
+    [
+     "A bus stop",
+     "Perhentian bas"
+    ],
+    [
+     "A school exam",
+     "Peperiksaan sekolah"
+    ],
+    [
+     "A communal feast",
+     "Jamuan beramai-ramai"
+    ],
+    [
+     "A market",
+     "Pasar"
+    ]
+   ],
+   "a": 2,
+   "xe": "Held for weddings and thanksgiving.",
+   "xm": "Diadakan untuk perkahwinan dan kesyukuran."
+  },
+  {
+   "k": "ml2-027",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'gotong-royong'?",
+   "ms": "Apakah 'gotong-royong'?",
+   "o": [
+    [
+     "A traffic jam",
+     "Kesesakan lalu lintas"
+    ],
+    [
+     "Community working together",
+     "Kerja bersama masyarakat"
+    ],
+    [
+     "A sports match",
+     "Perlawanan sukan"
+    ],
+    [
+     "A cooking contest",
+     "Pertandingan memasak"
+    ]
+   ],
+   "a": 1,
+   "xe": "Often to clean the neighbourhood.",
+   "xm": "Selalunya membersihkan kawasan kejiranan."
+  },
+  {
+   "k": "ml2-028",
+   "t": "MC",
+   "d": "H",
+   "en": "What is an 'open house' in Malaysian festive culture?",
+   "ms": "Apakah 'rumah terbuka' dalam budaya perayaan Malaysia?",
+   "o": [
+    [
+     "A festive gathering open to all guests",
+     "Majlis perayaan terbuka kepada semua tetamu"
+    ],
+    [
+     "A house for sale",
+     "Rumah untuk dijual"
+    ],
+    [
+     "A home with no doors",
+     "Rumah tanpa pintu"
+    ],
+    [
+     "A museum day",
+     "Hari muzium"
+    ]
+   ],
+   "a": 0,
+   "xe": "Held for Raya, CNY, Deepavali and more.",
+   "xm": "Diadakan untuk Raya, Tahun Baru Cina, Deepavali dan lain-lain."
+  },
+  {
+   "k": "ml2-029",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'salam' usually involve in Malay greetings?",
+   "ms": "Apakah yang biasanya dilakukan semasa 'salam' dalam ucapan Melayu?",
+   "o": [
+    [
+     "Kissing both cheeks",
+     "Mencium kedua-dua pipi"
+    ],
+    [
+     "High-five",
+     "Tepuk tangan tinggi"
+    ],
+    [
+     "Touching hands, then bringing the hand to the chest",
+     "Bersentuh tangan, kemudian membawa tangan ke dada"
+    ],
+    [
+     "Bowing deeply",
+     "Tunduk dalam"
+    ]
+   ],
+   "a": 2,
+   "xe": "It shows sincerity from the heart.",
+   "xm": "Ia menunjukkan keikhlasan dari hati."
+  },
+  {
+   "k": "ml2-030",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'Maaf zahir dan batin' mean during Hari Raya?",
+   "ms": "Apakah maksud 'Maaf zahir dan batin' semasa Hari Raya?",
+   "o": [
+    [
+     "Let's eat",
+     "Jom makan"
+    ],
+    [
+     "Happy holidays",
+     "Selamat bercuti"
+    ],
+    [
+     "Forgive me, outwardly and inwardly",
+     "Maafkan saya, zahir dan batin"
+    ],
+    [
+     "Welcome home",
+     "Selamat pulang"
+    ]
+   ],
+   "a": 2,
+   "xe": "Said while seeking forgiveness.",
+   "xm": "Diucap semasa memohon maaf."
+  },
+  {
+   "k": "ml2-031",
+   "t": "MC",
+   "d": "H",
+   "en": "What do Malay names 'bin' and 'binti' mean?",
+   "ms": "Apakah maksud 'bin' dan 'binti' dalam nama Melayu?",
+   "o": [
+    [
+     "Born in",
+     "Lahir di"
+    ],
+    [
+     "Married to",
+     "Berkahwin dengan"
+    ],
+    [
+     "Son of and daughter of",
+     "Anak lelaki dan anak perempuan kepada"
+    ],
+    [
+     "Mister and miss",
+     "Encik dan cik"
+    ]
+   ],
+   "a": 2,
+   "xe": "The father's name follows.",
+   "xm": "Nama bapa menyusul."
+  },
+  {
+   "k": "ml2-032",
+   "t": "MC",
+   "d": "H",
+   "en": "What do 'a/l' and 'a/p' mean in Malaysian Indian names?",
+   "ms": "Apakah maksud 'a/l' dan 'a/p' dalam nama India Malaysia?",
+   "o": [
+    [
+     "Alamat and poskod",
+     "Alamat dan poskod"
+    ],
+    [
+     "Abang and adik",
+     "Abang dan adik"
+    ],
+    [
+     "Ahli and pakar",
+     "Ahli dan pakar"
+    ],
+    [
+     "Anak lelaki and anak perempuan (son of, daughter of)",
+     "Anak lelaki dan anak perempuan"
+    ]
+   ],
+   "a": 3,
+   "xe": "Followed by the father's name.",
+   "xm": "Diikuti nama bapa."
+  },
+  {
+   "k": "ml2-033",
+   "t": "MC",
+   "d": "H",
+   "en": "In Malaysian Chinese names like 'Lim Wei Ming', which part is the surname?",
+   "ms": "Dalam nama Cina Malaysia seperti 'Lim Wei Ming', bahagian manakah nama keluarga?",
+   "o": [
+    [
+     "Wei",
+     "Wei"
+    ],
+    [
+     "Lim",
+     "Lim"
+    ],
+    [
+     "Wei Ming",
+     "Wei Ming"
+    ],
+    [
+     "Ming",
+     "Ming"
+    ]
+   ],
+   "a": 1,
+   "xe": "The surname comes first.",
+   "xm": "Nama keluarga di hadapan."
+  },
+  {
+   "k": "ml2-034",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the wife of a 'Datuk' called?",
+   "ms": "Apakah gelaran isteri seorang 'Datuk'?",
+   "o": [
+    [
+     "Toh Puan",
+     "Toh Puan"
+    ],
+    [
+     "Tengku",
+     "Tengku"
+    ],
+    [
+     "Puan Sri",
+     "Puan Sri"
+    ],
+    [
+     "Datin",
+     "Datin"
+    ]
+   ],
+   "a": 3,
+   "xe": "A courtesy title.",
+   "xm": "Gelaran kehormat."
+  },
+  {
+   "k": "ml2-035",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the wife of a 'Tan Sri' called?",
+   "ms": "Apakah gelaran isteri seorang 'Tan Sri'?",
+   "o": [
+    [
+     "Datin",
+     "Datin"
+    ],
+    [
+     "Puan Sri",
+     "Puan Sri"
+    ],
+    [
+     "Cik Puan",
+     "Cik Puan"
+    ],
+    [
+     "Toh Puan",
+     "Toh Puan"
+    ]
+   ],
+   "a": 1,
+   "xe": "Tan Sri is a federal title.",
+   "xm": "Tan Sri gelaran persekutuan."
+  },
+  {
+   "k": "ml2-036",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the highest federal title in Malaysia, held by only a few people?",
+   "ms": "Apakah gelaran persekutuan tertinggi di Malaysia, dipegang segelintir orang?",
+   "o": [
+    [
+     "Datuk",
+     "Datuk"
+    ],
+    [
+     "Tan Sri",
+     "Tan Sri"
+    ],
+    [
+     "Tun",
+     "Tun"
+    ],
+    [
+     "Dato' Seri",
+     "Dato' Seri"
+    ]
+   ],
+   "a": 2,
+   "xe": "Its wife's title is Toh Puan.",
+   "xm": "Gelaran isterinya Toh Puan."
+  },
+  {
+   "k": "ml2-037",
+   "t": "MC",
+   "d": "H",
+   "en": "What title do Muslims who have performed the pilgrimage to Mecca often use?",
+   "ms": "Apakah gelaran yang sering digunakan Muslim yang telah menunaikan haji?",
+   "o": [
+    [
+     "Ustaz or Ustazah",
+     "Ustaz atau Ustazah"
+    ],
+    [
+     "Tun or Toh Puan",
+     "Tun atau Toh Puan"
+    ],
+    [
+     "Haji or Hajah",
+     "Haji atau Hajah"
+    ],
+    [
+     "Imam",
+     "Imam"
+    ]
+   ],
+   "a": 2,
+   "xe": "Hajah is for women.",
+   "xm": "Hajah untuk wanita."
+  },
+  {
+   "k": "ml2-038",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'YB' stand for when addressing elected representatives?",
+   "ms": "Apakah maksud 'YB' semasa memanggil wakil rakyat?",
+   "o": [
+    [
+     "Yang Berbahagia",
+     "Yang Berbahagia"
+    ],
+    [
+     "Yang Berani",
+     "Yang Berani"
+    ],
+    [
+     "Yang Bijaksana",
+     "Yang Bijaksana"
+    ],
+    [
+     "Yang Berhormat",
+     "Yang Berhormat"
+    ]
+   ],
+   "a": 3,
+   "xe": "Used for MPs and state assemblymen.",
+   "xm": "Digunakan untuk Ahli Parlimen dan ADUN."
+  },
+  {
+   "k": "ml2-039",
+   "t": "MC",
+   "d": "H",
+   "en": "What is an 'ADUN'?",
+   "ms": "Apakah 'ADUN'?",
+   "o": [
+    [
+     "A district officer",
+     "Pegawai daerah"
+    ],
+    [
+     "A state assembly member",
+     "Ahli Dewan Undangan Negeri"
+    ],
+    [
+     "A village head",
+     "Ketua kampung"
+    ],
+    [
+     "A senator",
+     "Senator"
+    ]
+   ],
+   "a": 1,
+   "xe": "Elected in state elections.",
+   "xm": "Dipilih dalam pilihan raya negeri."
+  },
+  {
+   "k": "ml2-040",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the head of a state government called in states with a sultan?",
+   "ms": "Apakah gelaran ketua kerajaan negeri bagi negeri yang beraja?",
+   "o": [
+    [
+     "Menteri Besar",
+     "Menteri Besar"
+    ],
+    [
+     "Perdana Menteri",
+     "Perdana Menteri"
+    ],
+    [
+     "Ketua Menteri",
+     "Ketua Menteri"
+    ],
+    [
+     "Gabenor",
+     "Gabenor"
+    ]
+   ],
+   "a": 0,
+   "xe": "States without a ruler have a Ketua Menteri.",
+   "xm": "Negeri tanpa raja ada Ketua Menteri."
+  },
+  {
+   "k": "ml2-041",
+   "t": "MC",
+   "d": "H",
+   "en": "Which states have a Ketua Menteri (Chief Minister) instead of a Menteri Besar?",
+   "ms": "Negeri manakah mempunyai Ketua Menteri dan bukan Menteri Besar?",
+   "o": [
+    [
+     "Johor, Kedah and Perak",
+     "Johor, Kedah dan Perak"
+    ],
+    [
+     "Selangor, Pahang and Perlis",
+     "Selangor, Pahang dan Perlis"
+    ],
+    [
+     "Penang, Melaka and Sabah",
+     "Pulau Pinang, Melaka dan Sabah"
+    ],
+    [
+     "Kelantan, Terengganu and Negeri Sembilan",
+     "Kelantan, Terengganu dan Negeri Sembilan"
+    ]
+   ],
+   "a": 2,
+   "xe": "Sarawak's leader is now called Premier.",
+   "xm": "Ketua Sarawak kini bergelar Premier."
+  },
+  {
+   "k": "ml2-042",
+   "t": "MC",
+   "d": "H",
+   "en": "What is Malaysia's upper house of Parliament called?",
+   "ms": "Apakah nama dewan atasan Parlimen Malaysia?",
+   "o": [
+    [
+     "Dewan Negara",
+     "Dewan Negara"
+    ],
+    [
+     "Dewan Undangan Negeri",
+     "Dewan Undangan Negeri"
+    ],
+    [
+     "Dewan Bahasa",
+     "Dewan Bahasa"
+    ],
+    [
+     "Dewan Rakyat",
+     "Dewan Rakyat"
+    ]
+   ],
+   "a": 0,
+   "xe": "Its members are senators.",
+   "xm": "Ahlinya senator."
+  },
+  {
+   "k": "ml2-043",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'R&R' mean on Malaysian highways?",
+   "ms": "Apakah maksud 'R&R' di lebuh raya Malaysia?",
+   "o": [
+    [
+     "Railway crossing",
+     "Lintasan kereta api"
+    ],
+    [
+     "Road repair",
+     "Pembaikan jalan"
+    ],
+    [
+     "Rest and service area (Rehat dan Rawat)",
+     "Kawasan Rehat dan Rawat"
+    ],
+    [
+     "Radar zone",
+     "Zon radar"
+    ]
+   ],
+   "a": 2,
+   "xe": "Has food, toilets and petrol.",
+   "xm": "Ada makanan, tandas dan minyak."
+  },
+  {
+   "k": "ml2-044",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'saman' in Malaysia?",
+   "ms": "Apakah 'saman' di Malaysia?",
+   "o": [
+    [
+     "A traffic or legal fine notice",
+     "Notis denda trafik atau undang-undang"
+    ],
+    [
+     "A festival",
+     "Perayaan"
+    ],
+    [
+     "A road sign",
+     "Papan tanda jalan"
+    ],
+    [
+     "A kind of bus",
+     "Sejenis bas"
+    ]
+   ],
+   "a": 0,
+   "xe": "Often paid online now.",
+   "xm": "Kini sering dibayar dalam talian."
+  },
+  {
+   "k": "ml2-045",
+   "t": "MC",
+   "d": "H",
+   "en": "What does an 'L' plate on a car mean?",
+   "ms": "Apakah maksud plat 'L' pada kereta?",
+   "o": [
+    [
+     "A licensed taxi",
+     "Teksi berlesen"
+    ],
+    [
+     "A left-hand drive car",
+     "Kereta pemanduan kiri"
+    ],
+    [
+     "A learner driver",
+     "Pelajar memandu"
+    ],
+    [
+     "A luxury car",
+     "Kereta mewah"
+    ]
+   ],
+   "a": 2,
+   "xe": "Learners must be accompanied by a licensed instructor.",
+   "xm": "Pelajar mesti ditemani tenaga pengajar berlesen."
+  },
+  {
+   "k": "ml2-046",
+   "t": "MC",
+   "d": "H",
+   "en": "Which fuel grade is the most common subsidised petrol in Malaysia?",
+   "ms": "Gred bahan api manakah petrol bersubsidi paling biasa di Malaysia?",
+   "o": [
+    [
+     "RON97",
+     "RON97"
+    ],
+    [
+     "RON95",
+     "RON95"
+    ],
+    [
+     "Diesel Euro 5",
+     "Diesel Euro 5"
+    ],
+    [
+     "RON100",
+     "RON100"
+    ]
+   ],
+   "a": 1,
+   "xe": "RON97 is unsubsidised.",
+   "xm": "RON97 tidak bersubsidi."
+  },
+  {
+   "k": "ml2-047",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'banjir' in English?",
+   "ms": "Apakah 'banjir' dalam bahasa Inggeris?",
+   "o": [
+    [
+     "Drought",
+     "Drought"
+    ],
+    [
+     "Flood",
+     "Flood"
+    ],
+    [
+     "Haze",
+     "Haze"
+    ],
+    [
+     "Storm",
+     "Storm"
+    ]
+   ],
+   "a": 1,
+   "xe": "East coast states often face it at year-end.",
+   "xm": "Negeri pantai timur kerap menghadapinya pada hujung tahun."
+  },
+  {
+   "k": "ml2-048",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'hujan panas'?",
+   "ms": "Apakah 'hujan panas'?",
+   "o": [
+    [
+     "A thunderstorm at night",
+     "Ribut petir malam"
+    ],
+    [
+     "Very hot rain",
+     "Hujan yang sangat panas"
+    ],
+    [
+     "Rain falling while the sun shines",
+     "Hujan turun ketika panas terik"
+    ],
+    [
+     "Acid rain",
+     "Hujan asid"
+    ]
+   ],
+   "a": 2,
+   "xe": "Folk belief says to stay indoors.",
+   "xm": "Kepercayaan rakyat menyuruh duduk di dalam rumah."
+  },
+  {
+   "k": "ml2-049",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'kedai dobi'?",
+   "ms": "Apakah 'kedai dobi'?",
+   "o": [
+    [
+     "A barber",
+     "Kedai gunting"
+    ],
+    [
+     "A laundry shop",
+     "Kedai cucian"
+    ],
+    [
+     "A bakery",
+     "Kedai roti"
+    ],
+    [
+     "A pharmacy",
+     "Farmasi"
+    ]
+   ],
+   "a": 1,
+   "xe": "Self-service laundromats are common now.",
+   "xm": "Dobi layan diri kini biasa."
+  },
+  {
+   "k": "ml2-050",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'kedai gunting'?",
+   "ms": "Apakah 'kedai gunting'?",
+   "o": [
+    [
+     "A stationery shop",
+     "Kedai alat tulis"
+    ],
+    [
+     "A tailor",
+     "Tukang jahit"
+    ],
+    [
+     "A barbershop",
+     "Kedai gunting rambut"
+    ],
+    [
+     "A hardware shop",
+     "Kedai perkakasan"
+    ]
+   ],
+   "a": 2,
+   "xe": "'Gunting' means scissors.",
+   "xm": "'Gunting' bermaksud gunting."
+  },
+  {
+   "k": "ml2-051",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'pasar basah'?",
+   "ms": "Apakah 'pasar basah'?",
+   "o": [
+    [
+     "A water park",
+     "Taman air"
+    ],
+    [
+     "A rainy-day market",
+     "Pasar hari hujan"
+    ],
+    [
+     "A wet market selling fresh meat and produce",
+     "Pasar menjual daging dan hasil segar"
+    ],
+    [
+     "A fish farm",
+     "Ladang ikan"
+    ]
+   ],
+   "a": 2,
+   "xe": "Floors are washed often, so they are wet.",
+   "xm": "Lantai sering dibasuh, jadi basah."
+  },
+  {
+   "k": "ml2-052",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'Ar-Rahnu'?",
+   "ms": "Apakah 'Ar-Rahnu'?",
+   "o": [
+    [
+     "Islamic pawnbroking",
+     "Pajak gadai Islam"
+    ],
+    [
+     "An Islamic school",
+     "Sekolah agama"
+    ],
+    [
+     "A prayer time app",
+     "Aplikasi waktu solat"
+    ],
+    [
+     "A charity fund",
+     "Dana kebajikan"
+    ]
+   ],
+   "a": 0,
+   "xe": "Gold is commonly pawned.",
+   "xm": "Emas biasanya digadai."
+  },
+  {
+   "k": "ml2-053",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'pajak gadai'?",
+   "ms": "Apakah 'pajak gadai'?",
+   "o": [
+    [
+     "A post office",
+     "Pejabat pos"
+    ],
+    [
+     "A tax office",
+     "Pejabat cukai"
+    ],
+    [
+     "A pawnshop",
+     "Kedai pajak"
+    ],
+    [
+     "A bank",
+     "Bank"
+    ]
+   ],
+   "a": 2,
+   "xe": "Gold jewellery is often pawned there.",
+   "xm": "Barang kemas emas sering digadai di situ."
+  },
+  {
+   "k": "ml2-054",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'cop' (or 'chop') mean when someone stamps a document in Malaysia?",
+   "ms": "Apakah maksud 'cop' apabila dokumen dicap di Malaysia?",
+   "o": [
+    [
+     "Official stamp",
+     "Cap rasmi"
+    ],
+    [
+     "A police officer",
+     "Pegawai polis"
+    ],
+    [
+     "A meal",
+     "Hidangan"
+    ],
+    [
+     "A cut",
+     "Potongan"
+    ]
+   ],
+   "a": 0,
+   "xe": "Company chops are used on letters.",
+   "xm": "Cop syarikat digunakan pada surat."
+  },
+  {
+   "k": "ml2-055",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'chope' or 'cop tempat' mean?",
+   "ms": "Apakah maksud 'cop tempat'?",
+   "o": [
+    [
+     "To leave early",
+     "Pulang awal"
+    ],
+    [
+     "To cut in line",
+     "Memotong barisan"
+    ],
+    [
+     "To reserve a seat",
+     "Menempah tempat duduk"
+    ],
+    [
+     "To clean a table",
+     "Mengelap meja"
+    ]
+   ],
+   "a": 2,
+   "xe": "Often by leaving a tissue packet.",
+   "xm": "Selalunya dengan meninggalkan paket tisu."
+  },
+  {
+   "k": "ml2-056",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'tusyen' in Malaysian school life?",
+   "ms": "Apakah 'tusyen' dalam kehidupan sekolah Malaysia?",
+   "o": [
+    [
+     "School fees",
+     "Yuran sekolah"
+    ],
+    [
+     "Private tuition classes",
+     "Kelas tuisyen persendirian"
+    ],
+    [
+     "A school bus",
+     "Bas sekolah"
+    ],
+    [
+     "Sports day",
+     "Hari sukan"
+    ]
+   ],
+   "a": 1,
+   "xe": "Very common before major exams.",
+   "xm": "Sangat biasa sebelum peperiksaan besar."
+  },
+  {
+   "k": "ml2-057",
+   "t": "MC",
+   "d": "H",
+   "en": "What does SJKC stand for in Malaysian schools?",
+   "ms": "Apakah maksud SJKC dalam sekolah Malaysia?",
+   "o": [
+    [
+     "Sekolah Jawi Kebangsaan Cina",
+     "Sekolah Jawi Kebangsaan Cina"
+    ],
+    [
+     "Sekolah Jenis Kebangsaan Cina",
+     "Sekolah Jenis Kebangsaan Cina"
+    ],
+    [
+     "Sekolah Jurusan Komputer Cina",
+     "Sekolah Jurusan Komputer Cina"
+    ],
+    [
+     "Sekolah Jabatan Kerajaan Cina",
+     "Sekolah Jabatan Kerajaan Cina"
+    ]
+   ],
+   "a": 1,
+   "xe": "Mandarin-medium primary schools.",
+   "xm": "Sekolah rendah aliran Mandarin."
+  },
+  {
+   "k": "ml2-058",
+   "t": "MC",
+   "d": "H",
+   "en": "What does SJKT stand for?",
+   "ms": "Apakah maksud SJKT?",
+   "o": [
+    [
+     "Sekolah Jenis Kebangsaan Tamil",
+     "Sekolah Jenis Kebangsaan Tamil"
+    ],
+    [
+     "Sekolah Jurusan Kemahiran Teknik",
+     "Sekolah Jurusan Kemahiran Teknik"
+    ],
+    [
+     "Sekolah Jenis Kerajaan Terengganu",
+     "Sekolah Jenis Kerajaan Terengganu"
+    ],
+    [
+     "Sekolah Jabatan Kerajaan Tinggi",
+     "Sekolah Jabatan Kerajaan Tinggi"
+    ]
+   ],
+   "a": 0,
+   "xe": "Tamil-medium primary schools.",
+   "xm": "Sekolah rendah aliran Tamil."
+  },
+  {
+   "k": "ml2-059",
+   "t": "MC",
+   "d": "H",
+   "en": "Which agency runs MRSM boarding schools?",
+   "ms": "Agensi manakah mengendalikan sekolah berasrama MRSM?",
+   "o": [
+    [
+     "FELDA",
+     "FELDA"
+    ],
+    [
+     "JPN",
+     "JPN"
+    ],
+    [
+     "KWSP",
+     "KWSP"
+    ],
+    [
+     "MARA",
+     "MARA"
+    ]
+   ],
+   "a": 3,
+   "xe": "MRSM means Maktab Rendah Sains MARA.",
+   "xm": "MRSM bermaksud Maktab Rendah Sains MARA."
+  },
+  {
+   "k": "ml2-060",
+   "t": "MC",
+   "d": "H",
+   "en": "What is an 'SBP' in Malaysian education?",
+   "ms": "Apakah 'SBP' dalam pendidikan Malaysia?",
+   "o": [
+    [
+     "A private school",
+     "Sekolah swasta"
+    ],
+    [
+     "A sports school",
+     "Sekolah sukan"
+    ],
+    [
+     "A fully residential school",
+     "Sekolah Berasrama Penuh"
+    ],
+    [
+     "A school bus pass",
+     "Pas bas sekolah"
+    ]
+   ],
+   "a": 2,
+   "xe": "For high-achieving students.",
+   "xm": "Untuk pelajar cemerlang."
+  },
+  {
+   "k": "ml2-061",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'KAFA' in Malaysian primary education?",
+   "ms": "Apakah 'KAFA' dalam pendidikan rendah Malaysia?",
+   "o": [
+    [
+     "Afternoon Quran and religious classes",
+     "Kelas al-Quran dan Fardu Ain petang"
+    ],
+    [
+     "A school canteen",
+     "Kantin sekolah"
+    ],
+    [
+     "A science fair",
+     "Pameran sains"
+    ],
+    [
+     "A sports club",
+     "Kelab sukan"
+    ]
+   ],
+   "a": 0,
+   "xe": "Taken by many Muslim pupils.",
+   "xm": "Diikuti ramai murid Muslim."
+  },
+  {
+   "k": "ml2-062",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a school 'pengawas'?",
+   "ms": "Apakah 'pengawas' sekolah?",
+   "o": [
+    [
+     "A school janitor",
+     "Tukang cuci sekolah"
+    ],
+    [
+     "A bus driver",
+     "Pemandu bas"
+    ],
+    [
+     "A school prefect",
+     "Pengawas sekolah"
+    ],
+    [
+     "A principal",
+     "Pengetua"
+    ]
+   ],
+   "a": 2,
+   "xe": "They help keep discipline.",
+   "xm": "Mereka membantu menjaga disiplin."
+  },
+  {
+   "k": "ml2-063",
+   "t": "MC",
+   "d": "H",
+   "en": "What is held at most Malaysian schools on Monday mornings?",
+   "ms": "Apakah yang diadakan di kebanyakan sekolah Malaysia pada pagi Isnin?",
+   "o": [
+    [
+     "Exams",
+     "Peperiksaan"
+    ],
+    [
+     "A day off",
+     "Cuti"
+    ],
+    [
+     "School assembly (perhimpunan)",
+     "Perhimpunan sekolah"
+    ],
+    [
+     "Sports day",
+     "Hari sukan"
+    ]
+   ],
+   "a": 2,
+   "xe": "The national anthem is sung.",
+   "xm": "Lagu kebangsaan dinyanyikan."
+  },
+  {
+   "k": "ml2-064",
+   "t": "MC",
+   "d": "H",
+   "en": "Which exam was abolished at Form 3 level in 2022?",
+   "ms": "Peperiksaan manakah dimansuhkan di peringkat Tingkatan 3 pada 2022?",
+   "o": [
+    [
+     "PT3",
+     "PT3"
+    ],
+    [
+     "STPM",
+     "STPM"
+    ],
+    [
+     "SPM",
+     "SPM"
+    ],
+    [
+     "MUET",
+     "MUET"
+    ]
+   ],
+   "a": 0,
+   "xe": "It replaced PMR in 2014.",
+   "xm": "Ia menggantikan PMR pada 2014."
+  },
+  {
+   "k": "ml2-065",
+   "t": "MC",
+   "d": "H",
+   "en": "Which exam replaced by PT3 was taken by Form 3 students until 2013?",
+   "ms": "Peperiksaan manakah yang digantikan PT3 diambil pelajar Tingkatan 3 hingga 2013?",
+   "o": [
+    [
+     "UPSR",
+     "UPSR"
+    ],
+    [
+     "PMR",
+     "PMR"
+    ],
+    [
+     "SPM",
+     "SPM"
+    ],
+    [
+     "SRP",
+     "SRP"
+    ]
+   ],
+   "a": 1,
+   "xe": "Penilaian Menengah Rendah.",
+   "xm": "Penilaian Menengah Rendah."
+  },
+  {
+   "k": "ml2-066",
+   "t": "MC",
+   "d": "H",
+   "en": "Which English test is needed to enter Malaysian public universities?",
+   "ms": "Ujian bahasa Inggeris manakah diperlukan untuk memasuki universiti awam Malaysia?",
+   "o": [
+    [
+     "MUET",
+     "MUET"
+    ],
+    [
+     "TOEFL",
+     "TOEFL"
+    ],
+    [
+     "SAT",
+     "SAT"
+    ],
+    [
+     "IELTS",
+     "IELTS"
+    ]
+   ],
+   "a": 0,
+   "xe": "Malaysian University English Test.",
+   "xm": "Malaysian University English Test."
+  },
+  {
+   "k": "ml2-067",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'matrikulasi' in Malaysian education?",
+   "ms": "Apakah 'matrikulasi' dalam pendidikan Malaysia?",
+   "o": [
+    [
+     "A one or two-year pre-university programme",
+     "Program pra-universiti satu atau dua tahun"
+    ],
+    [
+     "A driving test",
+     "Ujian memandu"
+    ],
+    [
+     "A teaching licence",
+     "Lesen mengajar"
+    ],
+    [
+     "A primary school",
+     "Sekolah rendah"
+    ]
+   ],
+   "a": 0,
+   "xe": "An alternative to STPM.",
+   "xm": "Alternatif kepada STPM."
+  },
+  {
+   "k": "ml2-068",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of Malaysia's largest public university by student numbers, with many campuses?",
+   "ms": "Apakah nama universiti awam terbesar Malaysia mengikut bilangan pelajar, dengan banyak kampus?",
+   "o": [
+    [
+     "UM",
+     "UM"
+    ],
+    [
+     "UiTM",
+     "UiTM"
+    ],
+    [
+     "USM",
+     "USM"
+    ],
+    [
+     "UKM",
+     "UKM"
+    ]
+   ],
+   "a": 1,
+   "xe": "Universiti Teknologi MARA.",
+   "xm": "Universiti Teknologi MARA."
+  },
+  {
+   "k": "ml2-069",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'taman' in a Malaysian address?",
+   "ms": "Apakah 'taman' dalam alamat Malaysia?",
+   "o": [
+    [
+     "A highway",
+     "Lebuh raya"
+    ],
+    [
+     "A shopping mall",
+     "Pusat beli-belah"
+    ],
+    [
+     "A housing estate",
+     "Kawasan perumahan"
+    ],
+    [
+     "A public park only",
+     "Taman awam sahaja"
+    ]
+   ],
+   "a": 2,
+   "xe": "E.g. Taman Melawati.",
+   "xm": "Contohnya Taman Melawati."
+  },
+  {
+   "k": "ml2-070",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'jaga' at a Malaysian housing area?",
+   "ms": "Apakah 'jaga' di kawasan perumahan Malaysia?",
+   "o": [
+    [
+     "A playground",
+     "Taman permainan"
+    ],
+    [
+     "A security guard",
+     "Pengawal keselamatan"
+    ],
+    [
+     "A dustbin",
+     "Tong sampah"
+    ],
+    [
+     "A swimming pool",
+     "Kolam renang"
+    ]
+   ],
+   "a": 1,
+   "xe": "Guarded communities have guardhouses.",
+   "xm": "Komuniti berpengawal mempunyai pondok pengawal."
+  },
+  {
+   "k": "ml2-071",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company handles sewerage bills for many Malaysian homes?",
+   "ms": "Syarikat manakah mengurus bil pembetungan bagi banyak rumah di Malaysia?",
+   "o": [
+    [
+     "Indah Water Konsortium",
+     "Indah Water Konsortium"
+    ],
+    [
+     "Tenaga Nasional",
+     "Tenaga Nasional"
+    ],
+    [
+     "Air Selangor",
+     "Air Selangor"
+    ],
+    [
+     "Telekom Malaysia",
+     "Telekom Malaysia"
+    ]
+   ],
+   "a": 0,
+   "xe": "Its tanks need regular desludging.",
+   "xm": "Tangkinya perlu dinyahenap cemar secara berkala."
+  },
+  {
+   "k": "ml2-072",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company supplies water in Selangor, KL and Putrajaya?",
+   "ms": "Syarikat manakah membekalkan air di Selangor, KL dan Putrajaya?",
+   "o": [
+    [
+     "Air Selangor",
+     "Air Selangor"
+    ],
+    [
+     "Indah Water",
+     "Indah Water"
+    ],
+    [
+     "PBAPP",
+     "PBAPP"
+    ],
+    [
+     "SAJ",
+     "SAJ"
+    ]
+   ],
+   "a": 0,
+   "xe": "It took over from Syabas in 2019.",
+   "xm": "Ia mengambil alih daripada Syabas pada 2019."
+  },
+  {
+   "k": "ml2-073",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'Rukun Tetangga'?",
+   "ms": "Apakah 'Rukun Tetangga'?",
+   "o": [
+    [
+     "A national principle",
+     "Prinsip kebangsaan"
+    ],
+    [
+     "A sports league",
+     "Liga sukan"
+    ],
+    [
+     "A neighbourhood community and watch scheme",
+     "Skim komuniti dan rondaan kejiranan"
+    ],
+    [
+     "A housing loan",
+     "Pinjaman perumahan"
+    ]
+   ],
+   "a": 2,
+   "xe": "Started in 1975.",
+   "xm": "Dimulakan pada 1975."
+  },
+  {
+   "k": "ml2-074",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'Ketua Kampung'?",
+   "ms": "Apakah 'Ketua Kampung'?",
+   "o": [
+    [
+     "A village head",
+     "Pemimpin kampung"
+    ],
+    [
+     "A mosque imam",
+     "Imam masjid"
+    ],
+    [
+     "A police chief",
+     "Ketua polis"
+    ],
+    [
+     "A school principal",
+     "Pengetua sekolah"
+    ]
+   ],
+   "a": 0,
+   "xe": "Appointed by the state.",
+   "xm": "Dilantik oleh negeri."
+  },
+  {
+   "k": "ml2-075",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'APM' in Malaysia?",
+   "ms": "Apakah 'APM' di Malaysia?",
+   "o": [
+    [
+     "The traffic police",
+     "Polis trafik"
+    ],
+    [
+     "Civil Defence Force (Angkatan Pertahanan Awam)",
+     "Angkatan Pertahanan Awam"
+    ],
+    [
+     "The fire brigade",
+     "Bomba"
+    ],
+    [
+     "The army",
+     "Tentera"
+    ]
+   ],
+   "a": 1,
+   "xe": "It helps in floods and emergencies.",
+   "xm": "Ia membantu semasa banjir dan kecemasan."
+  },
+  {
+   "k": "ml2-076",
+   "t": "MC",
+   "d": "H",
+   "en": "Which body runs Malaysian elections?",
+   "ms": "Badan manakah mengendalikan pilihan raya Malaysia?",
+   "o": [
+    [
+     "SPRM",
+     "SPRM"
+    ],
+    [
+     "JPN",
+     "JPN"
+    ],
+    [
+     "JPJ",
+     "JPJ"
+    ],
+    [
+     "SPR (Election Commission)",
+     "SPR (Suruhanjaya Pilihan Raya)"
+    ]
+   ],
+   "a": 3,
+   "xe": "It draws constituency boundaries too.",
+   "xm": "Ia juga menentukan sempadan kawasan."
+  },
+  {
+   "k": "ml2-077",
+   "t": "MC",
+   "d": "H",
+   "en": "What is SPRM (MACC)?",
+   "ms": "Apakah SPRM?",
+   "o": [
+    [
+     "The human rights commission",
+     "Suhakam"
+    ],
+    [
+     "The election commission",
+     "Suruhanjaya Pilihan Raya"
+    ],
+    [
+     "The police force",
+     "Polis"
+    ],
+    [
+     "The anti-corruption commission",
+     "Suruhanjaya Pencegahan Rasuah"
+    ]
+   ],
+   "a": 3,
+   "xe": "It investigates bribery.",
+   "xm": "Ia menyiasat rasuah."
+  },
+  {
+   "k": "ml2-078",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the Malay word for 'bribe'?",
+   "ms": "Apakah perkataan Melayu untuk 'bribe'?",
+   "o": [
+    [
+     "Saman",
+     "Saman"
+    ],
+    [
+     "Derma",
+     "Derma"
+    ],
+    [
+     "Rasuah",
+     "Rasuah"
+    ],
+    [
+     "Cukai",
+     "Cukai"
+    ]
+   ],
+   "a": 2,
+   "xe": "'Duit kopi' is slang for it.",
+   "xm": "'Duit kopi' ialah slanganya."
+  },
+  {
+   "k": "ml2-079",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'duit kopi' (coffee money) slang refer to?",
+   "ms": "Apakah maksud slanga 'duit kopi'?",
+   "o": [
+    [
+     "A coffee voucher",
+     "Baucar kopi"
+    ],
+    [
+     "A tip for a waiter",
+     "Tip untuk pelayan"
+    ],
+    [
+     "A small bribe",
+     "Rasuah kecil"
+    ],
+    [
+     "Pocket money",
+     "Duit poket"
+    ]
+   ],
+   "a": 2,
+   "xe": "Anti-corruption campaigns target it.",
+   "xm": "Kempen antirasuah menyasarkannya."
+  },
+  {
+   "k": "ml2-080",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Johor–Singapore crossing opened in 1998 as an alternative to the Causeway?",
+   "ms": "Lintasan Johor–Singapura manakah dibuka pada 1998 sebagai alternatif Tambak?",
+   "o": [
+    [
+     "The Penang Bridge",
+     "Jambatan Pulau Pinang"
+    ],
+    [
+     "The Second Link",
+     "Laluan Kedua"
+    ],
+    [
+     "The Coastal Highway",
+     "Lebuhraya Pesisir"
+    ],
+    [
+     "The RTS Link",
+     "Pautan RTS"
+    ]
+   ],
+   "a": 1,
+   "xe": "It connects Gelang Patah and Tuas.",
+   "xm": "Ia menghubungkan Gelang Patah dan Tuas."
+  },
+  {
+   "k": "ml2-081",
+   "t": "MC",
+   "d": "H",
+   "en": "What is TBS in Kuala Lumpur?",
+   "ms": "Apakah TBS di Kuala Lumpur?",
+   "o": [
+    [
+     "A TV station",
+     "Stesen TV"
+    ],
+    [
+     "A train line",
+     "Laluan kereta api"
+    ],
+    [
+     "The southern integrated bus terminal",
+     "Terminal Bersepadu Selatan"
+    ],
+    [
+     "A mall",
+     "Pusat beli-belah"
+    ]
+   ],
+   "a": 2,
+   "xe": "Express buses to the south and east leave from here.",
+   "xm": "Bas ekspres ke selatan dan timur berlepas dari sini."
+  },
+  {
+   "k": "ml2-082",
+   "t": "MC",
+   "d": "H",
+   "en": "Which old KL bus terminal near Chinatown was renamed Pudu Sentral?",
+   "ms": "Terminal bas lama KL manakah berhampiran Chinatown dinamakan semula Pudu Sentral?",
+   "o": [
+    [
+     "Puduraya",
+     "Puduraya"
+    ],
+    [
+     "Pekeliling",
+     "Pekeliling"
+    ],
+    [
+     "Hentian Putra",
+     "Hentian Putra"
+    ],
+    [
+     "Klang Bus Stand",
+     "Klang Bus Stand"
+    ]
+   ],
+   "a": 0,
+   "xe": "It was once the busiest bus station.",
+   "xm": "Ia pernah terminal bas tersibuk."
+  },
+  {
+   "k": "ml2-083",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Johor Bahru bus terminal is the main hub for express buses?",
+   "ms": "Terminal bas Johor Bahru manakah hab utama bas ekspres?",
+   "o": [
+    [
+     "Larkin Sentral",
+     "Larkin Sentral"
+    ],
+    [
+     "Kotaraya",
+     "Kotaraya"
+    ],
+    [
+     "Tebrau",
+     "Tebrau"
+    ],
+    [
+     "JB Sentral",
+     "JB Sentral"
+    ]
+   ],
+   "a": 0,
+   "xe": "JB Sentral is the train and CIQ hub.",
+   "xm": "JB Sentral hab kereta api dan CIQ."
+  },
+  {
+   "k": "ml2-084",
+   "t": "MC",
+   "d": "H",
+   "en": "What is KTM Komuter?",
+   "ms": "Apakah KTM Komuter?",
+   "o": [
+    [
+     "An express bus company",
+     "Syarikat bas ekspres"
+    ],
+    [
+     "A suburban commuter rail service",
+     "Perkhidmatan kereta api komuter pinggir bandar"
+    ],
+    [
+     "A taxi app",
+     "Aplikasi teksi"
+    ],
+    [
+     "A ferry",
+     "Feri"
+    ]
+   ],
+   "a": 1,
+   "xe": "It serves the Klang Valley and the north.",
+   "xm": "Ia berkhidmat di Lembah Klang dan utara."
+  },
+  {
+   "k": "ml2-085",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'Go KL'?",
+   "ms": "Apakah 'Go KL'?",
+   "o": [
+    [
+     "A taxi app",
+     "Aplikasi teksi"
+    ],
+    [
+     "A free city bus service in Kuala Lumpur",
+     "Bas percuma di bandar Kuala Lumpur"
+    ],
+    [
+     "A cycling lane",
+     "Lorong basikal"
+    ],
+    [
+     "A theme park",
+     "Taman tema"
+    ]
+   ],
+   "a": 1,
+   "xe": "Buses run on colour-coded routes.",
+   "xm": "Bas bergerak mengikut laluan berwarna."
+  },
+  {
+   "k": "ml2-086",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the ferry service between Butterworth and George Town?",
+   "ms": "Apakah perkhidmatan feri antara Butterworth dan George Town?",
+   "o": [
+    [
+     "The Langkawi ferry",
+     "Feri Langkawi"
+    ],
+    [
+     "The Labuan ferry",
+     "Feri Labuan"
+    ],
+    [
+     "The Penang ferry",
+     "Feri Pulau Pinang"
+    ],
+    [
+     "The Pangkor ferry",
+     "Feri Pangkor"
+    ]
+   ],
+   "a": 2,
+   "xe": "Running since the 1890s.",
+   "xm": "Beroperasi sejak 1890-an."
+  },
+  {
+   "k": "ml2-087",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'Ops Selamat'?",
+   "ms": "Apakah 'Ops Selamat'?",
+   "o": [
+    [
+     "A flood rescue",
+     "Menyelamat banjir"
+    ],
+    [
+     "A police road safety operation during festive seasons",
+     "Operasi keselamatan jalan raya polis semasa musim perayaan"
+    ],
+    [
+     "A tax amnesty",
+     "Pengampunan cukai"
+    ],
+    [
+     "A health campaign",
+     "Kempen kesihatan"
+    ]
+   ],
+   "a": 1,
+   "xe": "It tracks accidents during balik kampung.",
+   "xm": "Ia memantau kemalangan semasa balik kampung."
+  },
+  {
+   "k": "ml2-088",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the Malay word for a traffic jam?",
+   "ms": "Apakah perkataan Melayu untuk 'traffic jam'?",
+   "o": [
+    [
+     "Persimpangan",
+     "Persimpangan"
+    ],
+    [
+     "Lampu isyarat",
+     "Lampu isyarat"
+    ],
+    [
+     "Bulatan",
+     "Bulatan"
+    ],
+    [
+     "Kesesakan lalu lintas (jem)",
+     "Kesesakan lalu lintas (jem)"
+    ]
+   ],
+   "a": 3,
+   "xe": "Often just called 'jem'.",
+   "xm": "Sering dipanggil 'jem'."
+  },
+  {
+   "k": "ml2-089",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'bulatan' on Malaysian roads?",
+   "ms": "Apakah 'bulatan' di jalan raya Malaysia?",
+   "o": [
+    [
+     "A U-turn",
+     "Pusingan U"
+    ],
+    [
+     "A roundabout",
+     "Bulatan jalan"
+    ],
+    [
+     "A toll plaza",
+     "Plaza tol"
+    ],
+    [
+     "A bridge",
+     "Jambatan"
+    ]
+   ],
+   "a": 1,
+   "xe": "Give way to traffic from the right.",
+   "xm": "Beri laluan kepada kenderaan dari kanan."
+  },
+  {
+   "k": "ml2-090",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'Cuti Sekolah'?",
+   "ms": "Apakah 'Cuti Sekolah'?",
+   "o": [
+    [
+     "School holidays",
+     "Cuti sekolah"
+    ],
+    [
+     "Annual leave",
+     "Cuti tahunan"
+    ],
+    [
+     "Sick leave",
+     "Cuti sakit"
+    ],
+    [
+     "Public holiday",
+     "Cuti umum"
+    ]
+   ],
+   "a": 0,
+   "xe": "Tourist spots get crowded.",
+   "xm": "Tempat pelancongan menjadi sesak."
+  },
+  {
+   "k": "ml2-091",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'cuti ganti'?",
+   "ms": "Apakah 'cuti ganti'?",
+   "o": [
+    [
+     "Maternity leave",
+     "Cuti bersalin"
+    ],
+    [
+     "Sick leave",
+     "Cuti sakit"
+    ],
+    [
+     "Unpaid leave",
+     "Cuti tanpa gaji"
+    ],
+    [
+     "A replacement holiday when a holiday falls on a rest day",
+     "Cuti gantian apabila cuti jatuh pada hari rehat"
+    ]
+   ],
+   "a": 3,
+   "xe": "Usually the next working day.",
+   "xm": "Biasanya hari bekerja berikutnya."
+  },
+  {
+   "k": "ml2-092",
+   "t": "MC",
+   "d": "H",
+   "en": "Which public holiday celebrates the Yang di-Pertuan Agong's official birthday?",
+   "ms": "Cuti umum manakah meraikan hari keputeraan rasmi Yang di-Pertuan Agong?",
+   "o": [
+    [
+     "Hari Keputeraan Agong, the first Monday of June",
+     "Hari Keputeraan Agong, Isnin pertama Jun"
+    ],
+    [
+     "31 August",
+     "31 Ogos"
+    ],
+    [
+     "1 May",
+     "1 Mei"
+    ],
+    [
+     "16 September",
+     "16 September"
+    ]
+   ],
+   "a": 0,
+   "xe": "A national holiday.",
+   "xm": "Cuti kebangsaan."
+  },
+  {
+   "k": "ml2-093",
+   "t": "MC",
+   "d": "H",
+   "en": "Which day is Labour Day in Malaysia?",
+   "ms": "Bilakah Hari Pekerja di Malaysia?",
+   "o": [
+    [
+     "1 June",
+     "1 Jun"
+    ],
+    [
+     "1 May",
+     "1 Mei"
+    ],
+    [
+     "31 August",
+     "31 Ogos"
+    ],
+    [
+     "1 January",
+     "1 Januari"
+    ]
+   ],
+   "a": 1,
+   "xe": "A national holiday.",
+   "xm": "Cuti kebangsaan."
+  },
+  {
+   "k": "ml2-094",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Buddhist holiday is a national public holiday in Malaysia?",
+   "ms": "Cuti Buddha manakah cuti umum kebangsaan di Malaysia?",
+   "o": [
+    [
+     "Qingming",
+     "Qingming"
+    ],
+    [
+     "Hungry Ghost Festival",
+     "Pesta Hantu Lapar"
+    ],
+    [
+     "Wesak Day",
+     "Hari Wesak"
+    ],
+    [
+     "Vesak Eve",
+     "Malam Wesak"
+    ]
+   ],
+   "a": 2,
+   "xe": "Marks Buddha's birth, enlightenment and death.",
+   "xm": "Memperingati kelahiran, pencerahan dan kematian Buddha."
+  },
+  {
+   "k": "ml2-095",
+   "t": "MC",
+   "d": "H",
+   "en": "Which harvest festival is a public holiday in Sarawak on 1–2 June?",
+   "ms": "Pesta menuai manakah cuti umum di Sarawak pada 1–2 Jun?",
+   "o": [
+    [
+     "Kaamatan",
+     "Kaamatan"
+    ],
+    [
+     "Gawai Dayak",
+     "Gawai Dayak"
+    ],
+    [
+     "Wesak",
+     "Wesak"
+    ],
+    [
+     "Thaipusam",
+     "Thaipusam"
+    ]
+   ],
+   "a": 1,
+   "xe": "Celebrated by the Dayak communities.",
+   "xm": "Disambut oleh komuniti Dayak."
+  },
+  {
+   "k": "ml2-096",
+   "t": "MC",
+   "d": "H",
+   "en": "Which harvest festival is a public holiday in Sabah on 30–31 May?",
+   "ms": "Pesta menuai manakah cuti umum di Sabah pada 30–31 Mei?",
+   "o": [
+    [
+     "Ponggal",
+     "Ponggal"
+    ],
+    [
+     "Chap Goh Mei",
+     "Chap Goh Mei"
+    ],
+    [
+     "Kaamatan",
+     "Kaamatan"
+    ],
+    [
+     "Gawai",
+     "Gawai"
+    ]
+   ],
+   "a": 2,
+   "xe": "The Unduk Ngadau pageant is part of it.",
+   "xm": "Pertandingan Unduk Ngadau sebahagiannya."
+  },
+  {
+   "k": "ml2-097",
+   "t": "TF",
+   "d": "H",
+   "en": "Deepavali is a public holiday in every Malaysian state.",
+   "ms": "Deepavali ialah cuti umum di setiap negeri di Malaysia.",
+   "a": false,
+   "xe": "Sarawak does not have it as a public holiday.",
+   "xm": "Sarawak tidak menjadikannya cuti umum."
+  },
+  {
+   "k": "ml2-098",
+   "t": "TF",
+   "d": "H",
+   "en": "Giving and receiving items with the right hand is considered polite in Malaysia.",
+   "ms": "Memberi dan menerima barang dengan tangan kanan dianggap sopan di Malaysia.",
+   "a": true,
+   "xe": "Using both hands is even more respectful.",
+   "xm": "Menggunakan kedua-dua tangan lebih hormat."
+  },
+  {
+   "k": "ml2-099",
+   "t": "TF",
+   "d": "H",
+   "en": "Touching someone's head is considered polite in Malaysia.",
+   "ms": "Menyentuh kepala seseorang dianggap sopan di Malaysia.",
+   "a": false,
+   "xe": "The head is considered sensitive.",
+   "xm": "Kepala dianggap sensitif."
+  },
+  {
+   "k": "ml2-100",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'follow' often mean in Malaysian English, as in 'Can I follow you?'",
+   "ms": "Apakah maksud 'follow' dalam bahasa Inggeris Malaysia, seperti 'Can I follow you?'",
+   "o": [
+    [
+     "Stalk you online",
+     "Mengintip dalam talian"
+    ],
+    [
+     "Copy your work",
+     "Meniru kerja awak"
+    ],
+    [
+     "Come along with you",
+     "Ikut bersama awak"
+    ],
+    [
+     "Obey you",
+     "Mematuhi awak"
+    ]
+   ],
+   "a": 2,
+   "xe": "From Malay 'ikut'.",
+   "xm": "Daripada 'ikut' dalam bahasa Melayu."
+  },
+  {
+   "k": "ml2-101",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'tak boleh blah' mean in Malaysian slang?",
+   "ms": "Apakah maksud 'tak boleh blah' dalam slanga Malaysia?",
+   "o": [
+    [
+     "Cannot leave the room",
+     "Tidak boleh keluar bilik"
+    ],
+    [
+     "Very cheap",
+     "Sangat murah"
+    ],
+    [
+     "Unbearable or ridiculous",
+     "Tak tertahan atau melampau"
+    ],
+    [
+     "Very tasty",
+     "Sangat sedap"
+    ]
+   ],
+   "a": 2,
+   "xe": "Said about silly behaviour.",
+   "xm": "Diucap tentang perangai mengarut."
+  },
+  {
+   "k": "ml2-102",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'kepala batu' describe?",
+   "ms": "Apakah yang digambarkan 'kepala batu'?",
+   "o": [
+    [
+     "A strong person",
+     "Orang kuat"
+    ],
+    [
+     "A clever person",
+     "Orang bijak"
+    ],
+    [
+     "A bald person",
+     "Orang botak"
+    ],
+    [
+     "A stubborn person",
+     "Orang degil"
+    ]
+   ],
+   "a": 3,
+   "xe": "Literally 'stone head'.",
+   "xm": "Secara literal 'kepala batu'."
+  },
+  {
+   "k": "ml2-103",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'pokai' mean in Malaysian slang?",
+   "ms": "Apakah maksud 'pokai' dalam slanga Malaysia?",
+   "o": [
+    [
+     "Lucky",
+     "Bertuah"
+    ],
+    [
+     "Full",
+     "Kenyang"
+    ],
+    [
+     "Broke, out of money",
+     "Tiada duit"
+    ],
+    [
+     "Sleepy",
+     "Mengantuk"
+    ]
+   ],
+   "a": 2,
+   "xe": "From Hokkien.",
+   "xm": "Daripada Hokkien."
+  },
+  {
+   "k": "ml2-104",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'skodeng' mean?",
+   "ms": "Apakah maksud 'skodeng'?",
+   "o": [
+    [
+     "To dance",
+     "Menari"
+    ],
+    [
+     "To peep or spy on someone",
+     "Mengintai seseorang"
+    ],
+    [
+     "To argue",
+     "Bertengkar"
+    ],
+    [
+     "To sneeze",
+     "Bersin"
+    ]
+   ],
+   "a": 1,
+   "xe": "Not a nice habit.",
+   "xm": "Bukan tabiat baik."
+  },
+  {
+   "k": "ml2-105",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'kaki' mean in phrases like 'kaki bola' or 'kaki karaoke'?",
+   "ms": "Apakah maksud 'kaki' dalam frasa seperti 'kaki bola' atau 'kaki karaoke'?",
+   "o": [
+    [
+     "An enthusiast or regular of something",
+     "Peminat tegar sesuatu"
+    ],
+    [
+     "A coach",
+     "Jurulatih"
+    ],
+    [
+     "A judge",
+     "Hakim"
+    ],
+    [
+     "A beginner",
+     "Orang baru"
+    ]
+   ],
+   "a": 0,
+   "xe": "Literally 'leg' or 'foot'.",
+   "xm": "Secara literal kaki."
+  },
+  {
+   "k": "ml2-106",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'abuden' mean in Malaysian slang?",
+   "ms": "Apakah maksud 'abuden' dalam slanga Malaysia?",
+   "o": [
+    [
+     "Maybe later",
+     "Mungkin nanti"
+    ],
+    [
+     "Obviously, what else?",
+     "Habis tu, apa lagi?"
+    ],
+    [
+     "Goodbye",
+     "Selamat tinggal"
+    ],
+    [
+     "I don't know",
+     "Saya tak tahu"
+    ]
+   ],
+   "a": 1,
+   "xe": "A sarcastic reply.",
+   "xm": "Jawapan sinis."
+  },
+  {
+   "k": "ml2-107",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'syok sendiri' mean?",
+   "ms": "Apakah maksud 'syok sendiri'?",
+   "o": [
+    [
+     "Very shy",
+     "Sangat malu"
+    ],
+    [
+     "Self-absorbed or deluded about oneself",
+     "Perasan sendiri"
+    ],
+    [
+     "Very generous",
+     "Sangat pemurah"
+    ],
+    [
+     "Having fun with friends",
+     "Seronok dengan kawan"
+    ]
+   ],
+   "a": 1,
+   "xe": "Like enjoying a joke nobody else gets.",
+   "xm": "Seperti menikmati jenaka yang orang lain tak faham."
+  },
+  {
+   "k": "ml2-108",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'bodek' mean?",
+   "ms": "Apakah maksud 'bodek'?",
+   "o": [
+    [
+     "To steal",
+     "Mencuri"
+    ],
+    [
+     "To sleep",
+     "Tidur"
+    ],
+    [
+     "To flatter or suck up",
+     "Mengampu"
+    ],
+    [
+     "To run away",
+     "Lari"
+    ]
+   ],
+   "a": 2,
+   "xe": "Similar to 'kipas'.",
+   "xm": "Serupa dengan 'kipas'."
+  },
+  {
+   "k": "ml2-109",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'kerek' describe in Malaysian slang?",
+   "ms": "Apakah yang digambarkan 'kerek' dalam slanga Malaysia?",
+   "o": [
+    [
+     "Very kind",
+     "Sangat baik"
+    ],
+    [
+     "Very hungry",
+     "Sangat lapar"
+    ],
+    [
+     "Very poor",
+     "Sangat miskin"
+    ],
+    [
+     "Arrogant or snobbish",
+     "Sombong atau berlagak"
+    ]
+   ],
+   "a": 3,
+   "xe": "Not a compliment.",
+   "xm": "Bukan pujian."
+  },
+  {
+   "k": "ml2-110",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'cokia' mean?",
+   "ms": "Apakah maksud 'cokia'?",
+   "o": [
+    [
+     "New",
+     "Baru"
+    ],
+    [
+     "Delicious",
+     "Sedap"
+    ],
+    [
+     "Lousy or low quality",
+     "Teruk atau rendah kualiti"
+    ],
+    [
+     "Expensive",
+     "Mahal"
+    ]
+   ],
+   "a": 2,
+   "xe": "'Cokia punya barang!'",
+   "xm": "'Cokia punya barang!'"
+  },
+  {
+   "k": "ml2-111",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'usha' mean in Malaysian slang?",
+   "ms": "Apakah maksud 'usha' dalam slanga Malaysia?",
+   "o": [
+    [
+     "To cook",
+     "Memasak"
+    ],
+    [
+     "To check out or eye someone",
+     "Mengintai atau memerhati"
+    ],
+    [
+     "To pray",
+     "Berdoa"
+    ],
+    [
+     "To pay",
+     "Membayar"
+    ]
+   ],
+   "a": 1,
+   "xe": "Often about someone attractive.",
+   "xm": "Selalunya tentang seseorang yang menarik."
+  },
+  {
+   "k": "ml2-112",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'koyak' mean in recent Malaysian slang?",
+   "ms": "Apakah maksud 'koyak' dalam slanga Malaysia terkini?",
+   "o": [
+    [
+     "Very happy",
+     "Sangat gembira"
+    ],
+    [
+     "Rich",
+     "Kaya"
+    ],
+    [
+     "Busy",
+     "Sibuk"
+    ],
+    [
+     "Upset or annoyed after being teased",
+     "Terasa atau marah apabila diusik"
+    ]
+   ],
+   "a": 3,
+   "xe": "Literally 'torn'.",
+   "xm": "Secara literal 'koyak'."
+  },
+  {
+   "k": "ml2-113",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'boleh tahan' mean?",
+   "ms": "Apakah maksud 'boleh tahan'?",
+   "o": [
+    [
+     "Can be stored",
+     "Boleh disimpan"
+    ],
+    [
+     "Can be stopped",
+     "Boleh dihentikan"
+    ],
+    [
+     "Not bad, fairly good",
+     "Agak bagus"
+    ],
+    [
+     "Unbearable",
+     "Tak tertahan"
+    ]
+   ],
+   "a": 2,
+   "xe": "'Masakan dia boleh tahan.'",
+   "xm": "'Masakan dia boleh tahan.'"
+  },
+  {
+   "k": "ml2-114",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'goyang kaki' mean?",
+   "ms": "Apakah maksud 'goyang kaki'?",
+   "o": [
+    [
+     "To kick a ball",
+     "Menendang bola"
+    ],
+    [
+     "To relax and do nothing",
+     "Bersantai tanpa buat apa-apa"
+    ],
+    [
+     "To dance",
+     "Menari"
+    ],
+    [
+     "To be nervous",
+     "Gementar"
+    ]
+   ],
+   "a": 1,
+   "xe": "Literally 'shaking legs'.",
+   "xm": "Secara literal 'goyang kaki'."
+  },
+  {
+   "k": "ml2-115",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'tangkap muat' mean?",
+   "ms": "Apakah maksud 'tangkap muat'?",
+   "o": [
+    [
+     "To catch a thief",
+     "Menangkap pencuri"
+    ],
+    [
+     "To make do with whatever fits",
+     "Ambil sahaja yang muat"
+    ],
+    [
+     "To load a lorry",
+     "Memuat lori"
+    ],
+    [
+     "To fish",
+     "Memancing"
+    ]
+   ],
+   "a": 1,
+   "xe": "Often about choosing a partner or item hastily.",
+   "xm": "Selalunya tentang memilih secara tergesa-gesa."
+  },
+  {
+   "k": "ml2-116",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'otai' mean?",
+   "ms": "Apakah maksud 'otai'?",
+   "o": [
+    [
+     "A thief",
+     "Pencuri"
+    ],
+    [
+     "A veteran or old-timer",
+     "Veteran atau orang lama"
+    ],
+    [
+     "A doctor",
+     "Doktor"
+    ],
+    [
+     "A beginner",
+     "Orang baru"
+    ]
+   ],
+   "a": 1,
+   "xe": "Often used in sports and gaming.",
+   "xm": "Sering digunakan dalam sukan dan permainan."
+  },
+  {
+   "k": "ml2-117",
+   "t": "MC",
+   "d": "X",
+   "en": "What do 'awek' and 'pakwe' mean in Malay slang?",
+   "ms": "Apakah maksud 'awek' dan 'pakwe' dalam slanga Melayu?",
+   "o": [
+    [
+     "Sister and brother",
+     "Kakak dan abang"
+    ],
+    [
+     "Aunt and uncle",
+     "Mak cik dan pak cik"
+    ],
+    [
+     "Girlfriend and boyfriend",
+     "Teman wanita dan teman lelaki"
+    ],
+    [
+     "Teacher and student",
+     "Guru dan murid"
+    ]
+   ],
+   "a": 2,
+   "xe": "Casual, not formal words.",
+   "xm": "Perkataan santai, bukan formal."
+  },
+  {
+   "k": "ml2-118",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'ayam' mean when a gamer calls someone that?",
+   "ms": "Apakah maksud 'ayam' apabila pemain permainan memanggil seseorang begitu?",
+   "o": [
+    [
+     "A spectator",
+     "Penonton"
+    ],
+    [
+     "A weak or unskilled player",
+     "Pemain lemah"
+    ],
+    [
+     "A team captain",
+     "Kapten pasukan"
+    ],
+    [
+     "A cheater",
+     "Penipu"
+    ]
+   ],
+   "a": 1,
+   "xe": "Literally 'chicken'.",
+   "xm": "Secara literal 'ayam'."
+  },
+  {
+   "k": "ml2-119",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'makan gaji' mean?",
+   "ms": "Apakah maksud 'makan gaji'?",
+   "o": [
+    [
+     "To work as a salaried employee",
+     "Bekerja dengan gaji"
+    ],
+    [
+     "To be unemployed",
+     "Menganggur"
+    ],
+    [
+     "To get a bonus",
+     "Mendapat bonus"
+    ],
+    [
+     "To eat at work",
+     "Makan di tempat kerja"
+    ]
+   ],
+   "a": 0,
+   "xe": "The opposite of running your own business.",
+   "xm": "Lawan berniaga sendiri."
+  },
+  {
+   "k": "ml2-120",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'cari makan' mean?",
+   "ms": "Apakah maksud 'cari makan'?",
+   "o": [
+    [
+     "To earn a living",
+     "Mencari rezeki"
+    ],
+    [
+     "To go shopping",
+     "Membeli-belah"
+    ],
+    [
+     "To hunt animals",
+     "Memburu haiwan"
+    ],
+    [
+     "To look for food",
+     "Mencari makanan"
+    ]
+   ],
+   "a": 0,
+   "xe": "'Saya cari makan di KL.'",
+   "xm": "'Saya cari makan di KL.'"
+  },
+  {
+   "k": "ml2-121",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the title of Sarawak's head of government since 2022?",
+   "ms": "Apakah gelaran ketua kerajaan Sarawak sejak 2022?",
+   "o": [
+    [
+     "Menteri Besar",
+     "Menteri Besar"
+    ],
+    [
+     "Ketua Menteri",
+     "Ketua Menteri"
+    ],
+    [
+     "Premier",
+     "Premier"
+    ],
+    [
+     "Governor",
+     "Gabenor"
+    ]
+   ],
+   "a": 2,
+   "xe": "Changed by a state constitutional amendment.",
+   "xm": "Ditukar melalui pindaan perlembagaan negeri."
+  },
+  {
+   "k": "ml2-122",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many members does the Dewan Negara have in total?",
+   "ms": "Berapakah jumlah ahli Dewan Negara?",
+   "a": 70,
+   "xe": "26 are elected by state assemblies.",
+   "xm": "26 dipilih oleh DUN."
+  },
+  {
+   "k": "ml2-123",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many senators does each state assembly elect to the Dewan Negara?",
+   "ms": "Berapakah senator yang dipilih setiap DUN ke Dewan Negara?",
+   "a": 2,
+   "xe": "The rest are appointed by the Agong.",
+   "xm": "Selebihnya dilantik oleh Agong."
+  },
+  {
+   "k": "ml2-124",
+   "t": "NUM",
+   "d": "X",
+   "en": "What is the minimum age to become a senator in Malaysia?",
+   "ms": "Berapakah umur minimum untuk menjadi senator di Malaysia?",
+   "a": 30,
+   "xe": "Senators serve a three-year term.",
+   "xm": "Senator berkhidmat penggal tiga tahun."
+  },
+  {
+   "k": "ml2-125",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many years is one term for a Malaysian senator?",
+   "ms": "Berapakah tahun satu penggal senator Malaysia?",
+   "a": 3,
+   "xe": "They can serve at most two terms.",
+   "xm": "Mereka boleh berkhidmat maksimum dua penggal."
+  },
+  {
+   "k": "ml2-126",
+   "t": "MC",
+   "d": "X",
+   "en": "On a MyKad, which two-digit place-of-birth code represents Selangor?",
+   "ms": "Pada MyKad, kod tempat lahir dua digit manakah mewakili Selangor?",
+   "o": [
+    [
+     "14",
+     "14"
+    ],
+    [
+     "07",
+     "07"
+    ],
+    [
+     "10",
+     "10"
+    ],
+    [
+     "01",
+     "01"
+    ]
+   ],
+   "a": 2,
+   "xe": "14 is Kuala Lumpur.",
+   "xm": "14 ialah Kuala Lumpur."
+  },
+  {
+   "k": "ml2-127",
+   "t": "MC",
+   "d": "X",
+   "en": "On a MyKad, which place-of-birth code represents Kuala Lumpur?",
+   "ms": "Pada MyKad, kod tempat lahir manakah mewakili Kuala Lumpur?",
+   "o": [
+    [
+     "12",
+     "12"
+    ],
+    [
+     "14",
+     "14"
+    ],
+    [
+     "10",
+     "10"
+    ],
+    [
+     "01",
+     "01"
+    ]
+   ],
+   "a": 1,
+   "xe": "Putrajaya is 16.",
+   "xm": "Putrajaya ialah 16."
+  },
+  {
+   "k": "ml2-128",
+   "t": "MC",
+   "d": "X",
+   "en": "On a MyKad, which place-of-birth code represents Johor?",
+   "ms": "Pada MyKad, kod tempat lahir manakah mewakili Johor?",
+   "o": [
+    [
+     "10",
+     "10"
+    ],
+    [
+     "14",
+     "14"
+    ],
+    [
+     "07",
+     "07"
+    ],
+    [
+     "01",
+     "01"
+    ]
+   ],
+   "a": 3,
+   "xe": "Codes 21 to 24 are also Johor.",
+   "xm": "Kod 21 hingga 24 juga Johor."
+  },
+  {
+   "k": "ml2-129",
+   "t": "MC",
+   "d": "X",
+   "en": "Which letter do Malaysian taxi number plates start with?",
+   "ms": "Plat nombor teksi Malaysia bermula dengan huruf apa?",
+   "o": [
+    [
+     "T",
+     "T"
+    ],
+    [
+     "Z",
+     "Z"
+    ],
+    [
+     "X",
+     "X"
+    ],
+    [
+     "H",
+     "H"
+    ]
+   ],
+   "a": 3,
+   "xe": "Taxi plates are black on white.",
+   "xm": "Plat teksi hitam di atas putih."
+  },
+  {
+   "k": "ml2-130",
+   "t": "MC",
+   "d": "X",
+   "en": "Which plate prefix is used for vehicles registered in Langkawi?",
+   "ms": "Awalan plat manakah digunakan untuk kenderaan berdaftar di Langkawi?",
+   "o": [
+    [
+     "LK",
+     "LK"
+    ],
+    [
+     "KV",
+     "KV"
+    ],
+    [
+     "LW",
+     "LW"
+    ],
+    [
+     "L",
+     "L"
+    ]
+   ],
+   "a": 1,
+   "xe": "'K' is for Kedah.",
+   "xm": "'K' untuk Kedah."
+  },
+  {
+   "k": "ml2-131",
+   "t": "MC",
+   "d": "X",
+   "en": "Which plate prefix is used for vehicles from Kuching?",
+   "ms": "Awalan plat manakah digunakan untuk kenderaan dari Kuching?",
+   "o": [
+    [
+     "QA or QK",
+     "QA atau QK"
+    ],
+    [
+     "S",
+     "S"
+    ],
+    [
+     "SK",
+     "SK"
+    ],
+    [
+     "KC",
+     "KC"
+    ]
+   ],
+   "a": 0,
+   "xe": "Sarawak plates start with Q.",
+   "xm": "Plat Sarawak bermula dengan Q."
+  },
+  {
+   "k": "ml2-132",
+   "t": "MC",
+   "d": "X",
+   "en": "Which postcode prefix belongs to Putrajaya?",
+   "ms": "Awalan poskod manakah milik Putrajaya?",
+   "o": [
+    [
+     "50",
+     "50"
+    ],
+    [
+     "40",
+     "40"
+    ],
+    [
+     "10",
+     "10"
+    ],
+    [
+     "62",
+     "62"
+    ]
+   ],
+   "a": 3,
+   "xe": "Cyberjaya next door uses 63.",
+   "xm": "Cyberjaya di sebelahnya menggunakan 63."
+  },
+  {
+   "k": "ml2-133",
+   "t": "MC",
+   "d": "X",
+   "en": "Which landline area code is used in Melaka?",
+   "ms": "Kod kawasan talian tetap manakah digunakan di Melaka?",
+   "o": [
+    [
+     "06",
+     "06"
+    ],
+    [
+     "05",
+     "05"
+    ],
+    [
+     "09",
+     "09"
+    ],
+    [
+     "07",
+     "07"
+    ]
+   ],
+   "a": 0,
+   "xe": "Also used in Negeri Sembilan.",
+   "xm": "Juga digunakan di Negeri Sembilan."
+  },
+  {
+   "k": "ml2-134",
+   "t": "MC",
+   "d": "X",
+   "en": "Which type of electric plug socket is standard in Malaysia?",
+   "ms": "Jenis soket palam elektrik manakah standard di Malaysia?",
+   "o": [
+    [
+     "Type A, two flat pins",
+     "Jenis A, dua pin leper"
+    ],
+    [
+     "Type C, two round pins",
+     "Jenis C, dua pin bulat"
+    ],
+    [
+     "Type I, slanted pins",
+     "Jenis I, pin condong"
+    ],
+    [
+     "Type G, the British three-pin",
+     "Jenis G, tiga pin British"
+    ]
+   ],
+   "a": 3,
+   "xe": "Same as in the UK and Singapore.",
+   "xm": "Sama seperti di UK dan Singapura."
+  },
+  {
+   "k": "ml2-135",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the standard mains voltage in Malaysia?",
+   "ms": "Apakah voltan elektrik utama standard di Malaysia?",
+   "o": [
+    [
+     "120 V",
+     "120 V"
+    ],
+    [
+     "110 V",
+     "110 V"
+    ],
+    [
+     "380 V",
+     "380 V"
+    ],
+    [
+     "240 V",
+     "240 V"
+    ]
+   ],
+   "a": 3,
+   "xe": "At 50 Hz.",
+   "xm": "Pada 50 Hz."
+  },
+  {
+   "k": "ml2-136",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the minimum age to get a motorcycle licence in Malaysia?",
+   "ms": "Berapakah umur minimum untuk mendapat lesen motosikal di Malaysia?",
+   "o": [
+    [
+     "21",
+     "21"
+    ],
+    [
+     "18",
+     "18"
+    ],
+    [
+     "17",
+     "17"
+    ],
+    [
+     "16",
+     "16"
+    ]
+   ],
+   "a": 3,
+   "xe": "Car licences start at 17.",
+   "xm": "Lesen kereta bermula 17."
+  },
+  {
+   "k": "ml2-137",
+   "t": "MC",
+   "d": "X",
+   "en": "What is Malaysia's driving demerit points system called?",
+   "ms": "Apakah nama sistem mata demerit memandu Malaysia?",
+   "o": [
+    [
+     "KEJARA",
+     "KEJARA"
+    ],
+    [
+     "MyEG",
+     "MyEG"
+    ],
+    [
+     "AwAS",
+     "AwAS"
+    ],
+    [
+     "AES",
+     "AES"
+    ]
+   ],
+   "a": 0,
+   "xe": "Too many points can suspend your licence.",
+   "xm": "Terlalu banyak mata boleh menggantung lesen."
+  },
+  {
+   "k": "ml2-138",
+   "t": "MC",
+   "d": "X",
+   "en": "What was the LRT Kelana Jaya Line originally called when it opened?",
+   "ms": "Apakah nama asal LRT Laluan Kelana Jaya semasa dibuka?",
+   "o": [
+    [
+     "STAR LRT",
+     "STAR LRT"
+    ],
+    [
+     "Rapid Rail",
+     "Rapid Rail"
+    ],
+    [
+     "PUTRA LRT",
+     "PUTRA LRT"
+    ],
+    [
+     "KL Metro",
+     "KL Metro"
+    ]
+   ],
+   "a": 2,
+   "xe": "It opened in 1998.",
+   "xm": "Ia dibuka pada 1998."
+  },
+  {
+   "k": "ml2-139",
+   "t": "MC",
+   "d": "X",
+   "en": "What was the LRT Ampang Line originally called?",
+   "ms": "Apakah nama asal LRT Laluan Ampang?",
+   "o": [
+    [
+     "STAR LRT",
+     "STAR LRT"
+    ],
+    [
+     "Komuter",
+     "Komuter"
+    ],
+    [
+     "PUTRA LRT",
+     "PUTRA LRT"
+    ],
+    [
+     "MetroLink",
+     "MetroLink"
+    ]
+   ],
+   "a": 0,
+   "xe": "It was KL's first LRT line.",
+   "xm": "Ia laluan LRT pertama KL."
+  },
+  {
+   "k": "ml2-140",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Selangor township has Malaysia's first elevated Bus Rapid Transit line, opened in 2015?",
+   "ms": "Perbandaran Selangor manakah mempunyai laluan Bas Transit Aliran (BRT) bertingkat pertama Malaysia, dibuka 2015?",
+   "o": [
+    [
+     "Cyberjaya",
+     "Cyberjaya"
+    ],
+    [
+     "Bandar Sunway",
+     "Bandar Sunway"
+    ],
+    [
+     "Puchong",
+     "Puchong"
+    ],
+    [
+     "Shah Alam",
+     "Shah Alam"
+    ]
+   ],
+   "a": 1,
+   "xe": "It runs electric buses.",
+   "xm": "Ia menggunakan bas elektrik."
+  },
+  {
+   "k": "ml2-141",
+   "t": "MC",
+   "d": "X",
+   "en": "Which rail link connects KL Sentral to Subang Airport?",
+   "ms": "Laluan rel manakah menghubungkan KL Sentral ke Lapangan Terbang Subang?",
+   "o": [
+    [
+     "KTM Skypark Link",
+     "KTM Skypark Link"
+    ],
+    [
+     "ERL",
+     "ERL"
+    ],
+    [
+     "KLIA Transit",
+     "KLIA Transit"
+    ],
+    [
+     "Monorail",
+     "Monorail"
+    ]
+   ],
+   "a": 0,
+   "xe": "It opened in 2018.",
+   "xm": "Ia dibuka pada 2018."
+  },
+  {
+   "k": "ml2-142",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the free shuttle bus in central George Town called?",
+   "ms": "Apakah nama bas ulang-alik percuma di tengah George Town?",
+   "o": [
+    [
+     "Rapid Penang Express",
+     "Rapid Penang Express"
+    ],
+    [
+     "Go KL",
+     "Go KL"
+    ],
+    [
+     "CAT (Central Area Transit)",
+     "CAT (Central Area Transit)"
+    ],
+    [
+     "Hop On",
+     "Hop On"
+    ]
+   ],
+   "a": 2,
+   "xe": "Run by Rapid Penang.",
+   "xm": "Dikendalikan Rapid Penang."
+  },
+  {
+   "k": "ml2-143",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the long-distance East Coast railway being built from Kota Bharu to Port Klang called?",
+   "ms": "Apakah nama landasan kereta api jarak jauh Pantai Timur dari Kota Bharu ke Port Klang?",
+   "o": [
+    [
+     "MRT3",
+     "MRT3"
+    ],
+    [
+     "ETS",
+     "ETS"
+    ],
+    [
+     "ECRL",
+     "ECRL"
+    ],
+    [
+     "HSR",
+     "HSR"
+    ]
+   ],
+   "a": 2,
+   "xe": "East Coast Rail Link.",
+   "xm": "East Coast Rail Link."
+  },
+  {
+   "k": "ml2-144",
+   "t": "MC",
+   "d": "X",
+   "en": "Which state switched its weekend back to Saturday–Sunday from 2025?",
+   "ms": "Negeri manakah menukar hujung minggunya kembali kepada Sabtu–Ahad mulai 2025?",
+   "o": [
+    [
+     "Johor",
+     "Johor"
+    ],
+    [
+     "Kedah",
+     "Kedah"
+    ],
+    [
+     "Terengganu",
+     "Terengganu"
+    ],
+    [
+     "Kelantan",
+     "Kelantan"
+    ]
+   ],
+   "a": 0,
+   "xe": "It had used Friday–Saturday since 2014.",
+   "xm": "Ia menggunakan Jumaat–Sabtu sejak 2014."
+  },
+  {
+   "k": "ml2-145",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'zakat fitrah'?",
+   "ms": "Apakah 'zakat fitrah'?",
+   "o": [
+    [
+     "A school fee",
+     "Yuran sekolah"
+    ],
+    [
+     "A property tax",
+     "Cukai harta"
+    ],
+    [
+     "A wedding gift",
+     "Hadiah perkahwinan"
+    ],
+    [
+     "A compulsory alms paid in Ramadan before Hari Raya",
+     "Sedekah wajib dibayar dalam Ramadan sebelum Hari Raya"
+    ]
+   ],
+   "a": 3,
+   "xe": "Its rate is set by each state.",
+   "xm": "Kadarnya ditetapkan setiap negeri."
+  },
+  {
+   "k": "ml2-146",
+   "t": "MC",
+   "d": "X",
+   "en": "What is a 'mufti' in Malaysia?",
+   "ms": "Apakah 'mufti' di Malaysia?",
+   "o": [
+    [
+     "A school principal",
+     "Pengetua"
+    ],
+    [
+     "A royal guard",
+     "Pengawal diraja"
+    ],
+    [
+     "A state's top Islamic legal adviser",
+     "Penasihat hukum Islam tertinggi negeri"
+    ],
+    [
+     "A village head",
+     "Ketua kampung"
+    ]
+   ],
+   "a": 2,
+   "xe": "Issues fatwas.",
+   "xm": "Mengeluarkan fatwa."
+  },
+  {
+   "k": "ml2-147",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'merisik' in a Malay marriage?",
+   "ms": "Apakah 'merisik' dalam perkahwinan Melayu?",
+   "o": [
+    [
+     "A family visit to inquire about a prospective bride",
+     "Lawatan keluarga untuk bertanya tentang bakal pengantin"
+    ],
+    [
+     "The wedding feast",
+     "Kenduri kahwin"
+    ],
+    [
+     "The honeymoon",
+     "Bulan madu"
+    ],
+    [
+     "The henna night",
+     "Malam berinai"
+    ]
+   ],
+   "a": 0,
+   "xe": "It comes before engagement.",
+   "xm": "Ia sebelum pertunangan."
+  },
+  {
+   "k": "ml2-148",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the 'akad nikah'?",
+   "ms": "Apakah 'akad nikah'?",
+   "o": [
+    [
+     "The reception",
+     "Majlis resepsi"
+    ],
+    [
+     "The engagement",
+     "Pertunangan"
+    ],
+    [
+     "The Islamic marriage solemnisation",
+     "Upacara pernikahan Islam"
+    ],
+    [
+     "The dowry",
+     "Mas kahwin"
+    ]
+   ],
+   "a": 2,
+   "xe": "The groom says the 'lafaz' in one breath.",
+   "xm": "Pengantin lelaki melafazkan dalam satu nafas."
+  },
+  {
+   "k": "ml2-149",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'bersanding' in a Malay wedding?",
+   "ms": "Apakah 'bersanding' dalam perkahwinan Melayu?",
+   "o": [
+    [
+     "The couple sitting in state on a dais",
+     "Pasangan duduk di atas pelamin"
+    ],
+    [
+     "Exchanging rings",
+     "Bertukar cincin"
+    ],
+    [
+     "Signing documents",
+     "Menandatangani dokumen"
+    ],
+    [
+     "Cutting the cake",
+     "Memotong kek"
+    ]
+   ],
+   "a": 0,
+   "xe": "Guests bless them with 'merenjis'.",
+   "xm": "Tetamu merenjis mereka."
+  },
+  {
+   "k": "ml2-150",
+   "t": "MC",
+   "d": "X",
+   "en": "What is a 'pelamin'?",
+   "ms": "Apakah 'pelamin'?",
+   "o": [
+    [
+     "The decorated wedding dais",
+     "Pentas perkahwinan berhias"
+    ],
+    [
+     "A wedding car",
+     "Kereta pengantin"
+    ],
+    [
+     "The bride's veil",
+     "Tudung pengantin"
+    ],
+    [
+     "The wedding cake",
+     "Kek kahwin"
+    ]
+   ],
+   "a": 0,
+   "xe": "The couple sit on it.",
+   "xm": "Pasangan duduk di atasnya."
+  },
+  {
+   "k": "ml2-151",
+   "t": "MC",
+   "d": "X",
+   "en": "What are 'hantaran' in a Malay wedding?",
+   "ms": "Apakah 'hantaran' dalam perkahwinan Melayu?",
+   "o": [
+    [
+     "Decorated gift trays exchanged between families",
+     "Dulang hadiah berhias ditukar antara keluarga"
+    ],
+    [
+     "Wedding songs",
+     "Lagu perkahwinan"
+    ],
+    [
+     "Wedding photos",
+     "Gambar perkahwinan"
+    ],
+    [
+     "Wedding invitations",
+     "Kad jemputan"
+    ]
+   ],
+   "a": 0,
+   "xe": "Often odd numbers of trays.",
+   "xm": "Selalunya bilangan dulang ganjil."
+  },
+  {
+   "k": "ml2-152",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'bunga telur' at a Malay wedding?",
+   "ms": "Apakah 'bunga telur' di majlis perkahwinan Melayu?",
+   "o": [
+    [
+     "A flower arrangement",
+     "Gubahan bunga"
+    ],
+    [
+     "A decorated egg gift for guests",
+     "Telur berhias sebagai cenderahati tetamu"
+    ],
+    [
+     "An egg dish",
+     "Hidangan telur"
+    ],
+    [
+     "The bride's bouquet",
+     "Jambak bunga pengantin"
+    ]
+   ],
+   "a": 1,
+   "xe": "Symbolises fertility.",
+   "xm": "Melambangkan kesuburan."
+  },
+  {
+   "k": "ml2-153",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the 'malam berinai'?",
+   "ms": "Apakah 'malam berinai'?",
+   "o": [
+    [
+     "A prayer night",
+     "Malam doa"
+    ],
+    [
+     "The night the bride's hands are decorated with henna",
+     "Malam tangan pengantin dihias inai"
+    ],
+    [
+     "The night before Hari Raya",
+     "Malam raya"
+    ],
+    [
+     "A wedding dinner",
+     "Makan malam kahwin"
+    ]
+   ],
+   "a": 1,
+   "xe": "Held before the wedding day.",
+   "xm": "Diadakan sebelum hari perkahwinan."
+  },
+  {
+   "k": "ml2-154",
+   "t": "MC",
+   "d": "X",
+   "en": "What is a 'thali' in a Hindu wedding?",
+   "ms": "Apakah 'thali' dalam perkahwinan Hindu?",
+   "o": [
+    [
+     "A sacred necklace the groom ties on the bride",
+     "Rantai suci yang diikat pengantin lelaki pada pengantin perempuan"
+    ],
+    [
+     "A wedding plate",
+     "Pinggan kahwin"
+    ],
+    [
+     "A wedding song",
+     "Lagu kahwin"
+    ],
+    [
+     "A henna design",
+     "Corak inai"
+    ]
+   ],
+   "a": 0,
+   "xe": "It marks her as married.",
+   "xm": "Ia menandakan dia telah berkahwin."
+  },
+  {
+   "k": "ml2-155",
+   "t": "MC",
+   "d": "X",
+   "en": "What is a 'majlis tahlil'?",
+   "ms": "Apakah 'majlis tahlil'?",
+   "o": [
+    [
+     "A prayer gathering for the deceased",
+     "Majlis doa untuk arwah"
+    ],
+    [
+     "A graduation",
+     "Konvokesyen"
+    ],
+    [
+     "A business launch",
+     "Pelancaran perniagaan"
+    ],
+    [
+     "A birthday party",
+     "Majlis hari jadi"
+    ]
+   ],
+   "a": 0,
+   "xe": "Often held on several nights after a death.",
+   "xm": "Selalunya diadakan beberapa malam selepas kematian."
+  },
+  {
+   "k": "ml2-156",
+   "t": "MC",
+   "d": "X",
+   "en": "What is a 'Bumi lot' in Malaysian housing?",
+   "ms": "Apakah 'lot Bumi' dalam perumahan Malaysia?",
+   "o": [
+    [
+     "A corner lot",
+     "Lot tepi"
+    ],
+    [
+     "A parking lot",
+     "Petak parkir"
+    ],
+    [
+     "A commercial lot",
+     "Lot komersial"
+    ],
+    [
+     "A unit reserved for Bumiputera buyers, often at a discount",
+     "Unit dikhaskan untuk pembeli Bumiputera, selalunya berdiskaun"
+    ]
+   ],
+   "a": 3,
+   "xe": "Quotas vary by state.",
+   "xm": "Kuota berbeza mengikut negeri."
+  },
+  {
+   "k": "ml2-157",
+   "t": "MC",
+   "d": "X",
+   "en": "How long is a typical Malaysian leasehold property tenure?",
+   "ms": "Berapa lamakah tempoh pajakan biasa hartanah pegangan pajak di Malaysia?",
+   "o": [
+    [
+     "50 years",
+     "50 tahun"
+    ],
+    [
+     "99 years",
+     "99 tahun"
+    ],
+    [
+     "25 years",
+     "25 tahun"
+    ],
+    [
+     "200 years",
+     "200 tahun"
+    ]
+   ],
+   "a": 1,
+   "xe": "Freehold has no expiry.",
+   "xm": "Pegangan bebas tiada tamat tempoh."
+  },
+  {
+   "k": "ml2-158",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'Tanah Rizab Melayu'?",
+   "ms": "Apakah 'Tanah Rizab Melayu'?",
+   "o": [
+    [
+     "Royal land",
+     "Tanah diraja"
+    ],
+    [
+     "Land that can only be owned by Malays",
+     "Tanah yang hanya boleh dimiliki orang Melayu"
+    ],
+    [
+     "Forest reserve",
+     "Hutan simpan"
+    ],
+    [
+     "Military land",
+     "Tanah tentera"
+    ]
+   ],
+   "a": 1,
+   "xe": "Created under colonial-era laws.",
+   "xm": "Diwujudkan di bawah undang-undang era kolonial."
+  },
+  {
+   "k": "ml2-159",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'cukai pintu'?",
+   "ms": "Apakah 'cukai pintu'?",
+   "o": [
+    [
+     "Road tax",
+     "Cukai jalan"
+    ],
+    [
+     "Income tax",
+     "Cukai pendapatan"
+    ],
+    [
+     "Door installation fee",
+     "Yuran pemasangan pintu"
+    ],
+    [
+     "Property assessment tax paid to the local council",
+     "Cukai taksiran harta kepada majlis tempatan"
+    ]
+   ],
+   "a": 3,
+   "xe": "Literally 'door tax'.",
+   "xm": "Secara literal 'cukai pintu'."
+  },
+  {
+   "k": "ml2-160",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'cukai tanah'?",
+   "ms": "Apakah 'cukai tanah'?",
+   "o": [
+    [
+     "A stamp duty",
+     "Duti setem"
+    ],
+    [
+     "Sales tax",
+     "Cukai jualan"
+    ],
+    [
+     "Quit rent paid yearly to the state land office",
+     "Cukai tahunan kepada pejabat tanah negeri"
+    ],
+    [
+     "A toll charge",
+     "Caj tol"
+    ]
+   ],
+   "a": 2,
+   "xe": "Different from cukai pintu.",
+   "xm": "Berbeza daripada cukai pintu."
+  },
+  {
+   "k": "ml2-161",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'PCB' stand for on Malaysian payslips?",
+   "ms": "Apakah maksud 'PCB' pada slip gaji Malaysia?",
+   "o": [
+    [
+     "Pencen Cukai Bersama",
+     "Pencen Cukai Bersama"
+    ],
+    [
+     "Pembayaran Caruman Bulanan",
+     "Pembayaran Caruman Bulanan"
+    ],
+    [
+     "Potongan Cukai Bulanan (monthly tax deduction)",
+     "Potongan Cukai Bulanan"
+    ],
+    [
+     "Pinjaman Cepat Bank",
+     "Pinjaman Cepat Bank"
+    ]
+   ],
+   "a": 2,
+   "xe": "Deducted by employers.",
+   "xm": "Dipotong oleh majikan."
+  },
+  {
+   "k": "ml2-162",
+   "t": "MC",
+   "d": "X",
+   "en": "By default, what is the deadline for individuals without business income to file Malaysian income tax?",
+   "ms": "Secara asasnya, bilakah tarikh akhir bagi individu tanpa pendapatan perniagaan memfailkan cukai pendapatan Malaysia?",
+   "o": [
+    [
+     "31 December",
+     "31 Disember"
+    ],
+    [
+     "30 April",
+     "30 April"
+    ],
+    [
+     "31 March",
+     "31 Mac"
+    ],
+    [
+     "30 June",
+     "30 Jun"
+    ]
+   ],
+   "a": 1,
+   "xe": "Online filing often gets a short extension.",
+   "xm": "Pemfailan dalam talian sering diberi lanjutan pendek."
+  },
+  {
+   "k": "ml2-163",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian coin was withdrawn from circulation in 2005?",
+   "ms": "Syiling Malaysia manakah ditarik balik daripada edaran pada 2005?",
+   "o": [
+    [
+     "The 50 sen coin",
+     "Syiling 50 sen"
+    ],
+    [
+     "The RM1 coin",
+     "Syiling RM1"
+    ],
+    [
+     "The 10 sen coin",
+     "Syiling 10 sen"
+    ],
+    [
+     "The 20 sen coin",
+     "Syiling 20 sen"
+    ]
+   ],
+   "a": 1,
+   "xe": "It had problems with counterfeits.",
+   "xm": "Ia bermasalah dengan pemalsuan."
+  },
+  {
+   "k": "ml2-164",
+   "t": "MC",
+   "d": "X",
+   "en": "How many days of maternity leave are private-sector employees entitled to since 2023?",
+   "ms": "Berapakah hari cuti bersalin yang layak bagi pekerja swasta sejak 2023?",
+   "o": [
+    [
+     "60 days",
+     "60 hari"
+    ],
+    [
+     "90 days",
+     "90 hari"
+    ],
+    [
+     "98 days",
+     "98 hari"
+    ],
+    [
+     "120 days",
+     "120 hari"
+    ]
+   ],
+   "a": 2,
+   "xe": "Increased from 60 days.",
+   "xm": "Dinaikkan daripada 60 hari."
+  },
+  {
+   "k": "ml2-165",
+   "t": "MC",
+   "d": "X",
+   "en": "How many days of paternity leave did private-sector fathers get under the 2023 law change?",
+   "ms": "Berapakah hari cuti paterniti bagi bapa sektor swasta di bawah pindaan undang-undang 2023?",
+   "o": [
+    [
+     "30 days",
+     "30 hari"
+    ],
+    [
+     "14 days",
+     "14 hari"
+    ],
+    [
+     "3 days",
+     "3 hari"
+    ],
+    [
+     "7 days",
+     "7 hari"
+    ]
+   ],
+   "a": 3,
+   "xe": "Previously none was required by law.",
+   "xm": "Sebelum itu tidak diwajibkan undang-undang."
+  },
+  {
+   "k": "ml2-166",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the maximum normal working hours per week under Malaysia's Employment Act since 2023?",
+   "ms": "Berapakah waktu kerja biasa maksimum seminggu di bawah Akta Kerja Malaysia sejak 2023?",
+   "o": [
+    [
+     "48 hours",
+     "48 jam"
+    ],
+    [
+     "40 hours",
+     "40 jam"
+    ],
+    [
+     "50 hours",
+     "50 jam"
+    ],
+    [
+     "45 hours",
+     "45 jam"
+    ]
+   ],
+   "a": 3,
+   "xe": "Reduced from 48 hours.",
+   "xm": "Dikurangkan daripada 48 jam."
+  },
+  {
+   "k": "ml2-167",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the minimum retirement age for private-sector workers in Malaysia?",
+   "ms": "Berapakah umur persaraan minimum bagi pekerja swasta di Malaysia?",
+   "o": [
+    [
+     "55",
+     "55"
+    ],
+    [
+     "65",
+     "65"
+    ],
+    [
+     "60",
+     "60"
+    ],
+    [
+     "58",
+     "58"
+    ]
+   ],
+   "a": 2,
+   "xe": "Set by the Minimum Retirement Age Act 2012.",
+   "xm": "Ditetapkan oleh Akta Umur Persaraan Minimum 2012."
+  },
+  {
+   "k": "ml2-168",
+   "t": "MC",
+   "d": "X",
+   "en": "On which weekday are civil servants encouraged to wear batik?",
+   "ms": "Pada hari bekerja manakah penjawat awam digalakkan memakai batik?",
+   "o": [
+    [
+     "Wednesday",
+     "Rabu"
+    ],
+    [
+     "Friday",
+     "Jumaat"
+    ],
+    [
+     "Thursday",
+     "Khamis"
+    ],
+    [
+     "Monday",
+     "Isnin"
+    ]
+   ],
+   "a": 2,
+   "xe": "It promotes local textiles.",
+   "xm": "Ia mempromosikan tekstil tempatan."
+  },
+  {
+   "k": "ml2-169",
+   "t": "MC",
+   "d": "X",
+   "en": "What were the 1Malaysia clinics renamed?",
+   "ms": "Apakah nama baru Klinik 1Malaysia?",
+   "o": [
+    [
+     "Klinik Kesihatan",
+     "Klinik Kesihatan"
+    ],
+    [
+     "Klinik Rakyat",
+     "Klinik Rakyat"
+    ],
+    [
+     "Klinik Komuniti",
+     "Klinik Komuniti"
+    ],
+    [
+     "Klinik Desa",
+     "Klinik Desa"
+    ]
+   ],
+   "a": 2,
+   "xe": "They were renamed in 2018.",
+   "xm": "Ia dinamakan semula pada 2018."
+  },
+  {
+   "k": "ml2-170",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Penang beach area is famous for its night market and water sports?",
+   "ms": "Kawasan pantai Pulau Pinang manakah terkenal dengan pasar malam dan sukan air?",
+   "o": [
+    [
+     "Teluk Bahang",
+     "Teluk Bahang"
+    ],
+    [
+     "Tanjung Bungah",
+     "Tanjung Bungah"
+    ],
+    [
+     "Gurney Drive",
+     "Gurney Drive"
+    ],
+    [
+     "Batu Ferringhi",
+     "Batu Ferringhi"
+    ]
+   ],
+   "a": 3,
+   "xe": "Stalls open along the main road after dark.",
+   "xm": "Gerai dibuka di sepanjang jalan utama selepas senja."
+  },
+  {
+   "k": "ml2-171",
+   "t": "MC",
+   "d": "X",
+   "en": "Which KL street is famous for Hari Raya shopping for baju kurung and fabrics?",
+   "ms": "Jalan KL manakah terkenal dengan membeli-belah baju kurung dan kain untuk Hari Raya?",
+   "o": [
+    [
+     "Jalan Tuanku Abdul Rahman (Jalan TAR)",
+     "Jalan Tuanku Abdul Rahman (Jalan TAR)"
+    ],
+    [
+     "Jalan Alor",
+     "Jalan Alor"
+    ],
+    [
+     "Jalan Bukit Bintang",
+     "Jalan Bukit Bintang"
+    ],
+    [
+     "Jalan Sultan Ismail",
+     "Jalan Sultan Ismail"
+    ]
+   ],
+   "a": 0,
+   "xe": "Home to the old SOGO and Globe Silk Store.",
+   "xm": "Lokasi SOGO dan Globe Silk Store."
+  },
+  {
+   "k": "ml2-172",
+   "t": "MC",
+   "d": "X",
+   "en": "Which hilltop Hindu temple in Penang, reached by hundreds of steps, is the focus of Thaipusam there?",
+   "ms": "Kuil Hindu di atas bukit manakah di Pulau Pinang, didaki melalui ratusan anak tangga, menjadi tumpuan Thaipusam di sana?",
+   "o": [
+    [
+     "Kek Lok Si",
+     "Kek Lok Si"
+    ],
+    [
+     "Arulmigu Balathandayuthapani (Waterfall Hilltop) Temple",
+     "Kuil Arulmigu Balathandayuthapani (Bukit Air Terjun)"
+    ],
+    [
+     "Sri Mahamariamman Temple",
+     "Kuil Sri Mahamariamman"
+    ],
+    [
+     "Batu Caves",
+     "Gua Batu"
+    ]
+   ],
+   "a": 1,
+   "xe": "Thaipusam crowds climb its steps.",
+   "xm": "Orang ramai Thaipusam mendaki tangganya."
+  },
+  {
+   "k": "ml2-173",
+   "t": "MC",
+   "d": "X",
+   "en": "Which large Buddhist temple complex sits in Air Itam, Penang?",
+   "ms": "Kompleks kuil Buddha besar manakah terletak di Air Itam, Pulau Pinang?",
+   "o": [
+    [
+     "Kek Lok Si",
+     "Kek Lok Si"
+    ],
+    [
+     "Thean Hou",
+     "Thean Hou"
+    ],
+    [
+     "Wat Chayamangkalaram",
+     "Wat Chayamangkalaram"
+    ],
+    [
+     "Dhammikarama",
+     "Dhammikarama"
+    ]
+   ],
+   "a": 0,
+   "xe": "It has a giant bronze statue of Guanyin.",
+   "xm": "Ia mempunyai patung gangsa Guanyin gergasi."
+  },
+  {
+   "k": "ml2-174",
+   "t": "MC",
+   "d": "X",
+   "en": "Which French-themed village resort is in Bukit Tinggi, Pahang?",
+   "ms": "Resort kampung bertema Perancis manakah terletak di Bukit Tinggi, Pahang?",
+   "o": [
+    [
+     "Le Village",
+     "Le Village"
+    ],
+    [
+     "Provence Hill",
+     "Provence Hill"
+    ],
+    [
+     "Colmar Tropicale",
+     "Colmar Tropicale"
+    ],
+    [
+     "Petite France",
+     "Petite France"
+    ]
+   ],
+   "a": 2,
+   "xe": "Modelled on Colmar in Alsace.",
+   "xm": "Berdasarkan Colmar di Alsace."
+  },
+  {
+   "k": "ml2-175",
+   "t": "MC",
+   "d": "X",
+   "en": "Which KL nightlife street near Bukit Bintang is known for bars?",
+   "ms": "Jalan hiburan malam KL manakah berhampiran Bukit Bintang terkenal dengan bar?",
+   "o": [
+    [
+     "Changkat Bukit Bintang",
+     "Changkat Bukit Bintang"
+    ],
+    [
+     "Jalan Petaling",
+     "Jalan Petaling"
+    ],
+    [
+     "Jalan Masjid India",
+     "Jalan Masjid India"
+    ],
+    [
+     "Jalan Alor",
+     "Jalan Alor"
+    ]
+   ],
+   "a": 0,
+   "xe": "Popular with expats.",
+   "xm": "Popular dalam kalangan ekspatriat."
+  },
+  {
+   "k": "ml2-176",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Malaysian hospital is often called the country's largest government hospital?",
+   "ms": "Hospital Malaysia manakah sering disebut hospital kerajaan terbesar negara?",
+   "o": [
+    [
+     "Hospital Pulau Pinang",
+     "Hospital Pulau Pinang"
+    ],
+    [
+     "Hospital Kuala Lumpur",
+     "Hospital Kuala Lumpur"
+    ],
+    [
+     "Hospital Sultanah Aminah",
+     "Hospital Sultanah Aminah"
+    ],
+    [
+     "Hospital Umum Sarawak",
+     "Hospital Umum Sarawak"
+    ]
+   ],
+   "a": 1,
+   "xe": "Commonly called 'HKL'.",
+   "xm": "Biasa dipanggil 'HKL'."
+  },
+  {
+   "k": "ml2-177",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'kedai serbaneka'?",
+   "ms": "Apakah 'kedai serbaneka'?",
+   "o": [
+    [
+     "A restaurant",
+     "Restoran"
+    ],
+    [
+     "A pharmacy",
+     "Farmasi"
+    ],
+    [
+     "A tailor",
+     "Tukang jahit"
+    ],
+    [
+     "A convenience store",
+     "Kedai kecil menjual pelbagai barang"
+    ]
+   ],
+   "a": 3,
+   "xe": "24-hour chains are common.",
+   "xm": "Rangkaian 24 jam biasa."
+  },
+  {
+   "k": "ml2-178",
+   "t": "MC",
+   "d": "X",
+   "en": "In Malaysia, what is a 'pondok polis'?",
+   "ms": "Di Malaysia, apakah 'pondok polis'?",
+   "o": [
+    [
+     "A small police post",
+     "Pos polis kecil"
+    ],
+    [
+     "A police car",
+     "Kereta polis"
+    ],
+    [
+     "A prison",
+     "Penjara"
+    ],
+    [
+     "A police training college",
+     "Maktab latihan polis"
+    ]
+   ],
+   "a": 0,
+   "xe": "Smaller than a balai polis.",
+   "xm": "Lebih kecil daripada balai polis."
+  },
+  {
+   "k": "ml2-179",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'MyEG' used for?",
+   "ms": "Apakah kegunaan 'MyEG'?",
+   "o": [
+    [
+     "Online government services such as road tax renewal",
+     "Perkhidmatan kerajaan dalam talian seperti pembaharuan cukai jalan"
+    ],
+    [
+     "Movie tickets",
+     "Tiket wayang"
+    ],
+    [
+     "Job search",
+     "Mencari kerja"
+    ],
+    [
+     "Online grocery",
+     "Barangan runcit dalam talian"
+    ]
+   ],
+   "a": 0,
+   "xe": "Also used for paying summonses.",
+   "xm": "Juga digunakan untuk membayar saman."
+  },
+  {
+   "k": "ml2-180",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the 'Kad OKU'?",
+   "ms": "Apakah 'Kad OKU'?",
+   "o": [
+    [
+     "A bank card",
+     "Kad bank"
+    ],
+    [
+     "A card for registered persons with disabilities",
+     "Kad untuk orang kurang upaya berdaftar"
+    ],
+    [
+     "A student card",
+     "Kad pelajar"
+    ],
+    [
+     "A senior citizen card",
+     "Kad warga emas"
+    ]
+   ],
+   "a": 1,
+   "xe": "Issued by the Social Welfare Department.",
+   "xm": "Dikeluarkan oleh Jabatan Kebajikan Masyarakat."
+  },
+  {
+   "k": "ml2-181",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'JKM' stand for?",
+   "ms": "Apakah maksud 'JKM'?",
+   "o": [
+    [
+     "Jawatankuasa Kampung Malaysia",
+     "Jawatankuasa Kampung Malaysia"
+    ],
+    [
+     "Jabatan Kerja Malaysia",
+     "Jabatan Kerja Malaysia"
+    ],
+    [
+     "Jabatan Kesihatan Malaysia",
+     "Jabatan Kesihatan Malaysia"
+    ],
+    [
+     "Jabatan Kebajikan Masyarakat (Social Welfare Department)",
+     "Jabatan Kebajikan Masyarakat"
+    ]
+   ],
+   "a": 3,
+   "xe": "It helps the poor, elderly and disabled.",
+   "xm": "Ia membantu golongan miskin, warga emas dan OKU."
+  },
+  {
+   "k": "ml2-182",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'JKKK' in a village?",
+   "ms": "Apakah 'JKKK' di kampung?",
+   "o": [
+    [
+     "A farmers' union",
+     "Kesatuan peladang"
+    ],
+    [
+     "The village development and security committee",
+     "Jawatankuasa Kemajuan dan Keselamatan Kampung"
+    ],
+    [
+     "A mosque fund",
+     "Dana masjid"
+    ],
+    [
+     "A youth football club",
+     "Kelab bola sepak belia"
+    ]
+   ],
+   "a": 1,
+   "xe": "Led by the village head.",
+   "xm": "Diketuai ketua kampung."
+  },
+  {
+   "k": "ml2-183",
+   "t": "MC",
+   "d": "X",
+   "en": "What colour is the MyPR card for permanent residents?",
+   "ms": "Apakah warna kad MyPR untuk penduduk tetap?",
+   "o": [
+    [
+     "Red",
+     "Merah"
+    ],
+    [
+     "Blue",
+     "Biru"
+    ],
+    [
+     "Yellow",
+     "Kuning"
+    ],
+    [
+     "Green",
+     "Hijau"
+    ]
+   ],
+   "a": 0,
+   "xe": "MyKad for citizens is blue-ish.",
+   "xm": "MyKad untuk warganegara kebiruan."
+  },
+  {
+   "k": "ml2-184",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'MyKAS'?",
+   "ms": "Apakah 'MyKAS'?",
+   "o": [
+    [
+     "A driving licence",
+     "Lesen memandu"
+    ],
+    [
+     "A bank card",
+     "Kad bank"
+    ],
+    [
+     "A student ID",
+     "Kad pelajar"
+    ],
+    [
+     "A temporary residence card",
+     "Kad pemastautin sementara"
+    ]
+   ],
+   "a": 3,
+   "xe": "It is green.",
+   "xm": "Ia berwarna hijau."
+  },
+  {
+   "k": "ml2-185",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'MyTentera'?",
+   "ms": "Apakah 'MyTentera'?",
+   "o": [
+    [
+     "An army camp",
+     "Kem tentera"
+    ],
+    [
+     "A recruitment drive",
+     "Kempen pengambilan"
+    ],
+    [
+     "A military app",
+     "Aplikasi tentera"
+    ],
+    [
+     "An identity card for armed forces personnel",
+     "Kad pengenalan anggota tentera"
+    ]
+   ],
+   "a": 3,
+   "xe": "It replaces MyKad for soldiers.",
+   "xm": "Ia menggantikan MyKad untuk tentera."
+  },
+  {
+   "k": "ml2-186",
+   "t": "MC",
+   "d": "X",
+   "en": "At what age must Malaysians replace their MyKad with an updated photo?",
+   "ms": "Pada umur berapakah rakyat Malaysia mesti menukar MyKad dengan gambar terkini?",
+   "o": [
+    [
+     "16",
+     "16"
+    ],
+    [
+     "21",
+     "21"
+    ],
+    [
+     "18",
+     "18"
+    ],
+    [
+     "30",
+     "30"
+    ]
+   ],
+   "a": 2,
+   "xe": "The first MyKad is issued at 12.",
+   "xm": "MyKad pertama dikeluarkan pada umur 12."
+  },
+  {
+   "k": "ml2-187",
+   "t": "MC",
+   "d": "X",
+   "en": "What is a 'surat sumpah'?",
+   "ms": "Apakah 'surat sumpah'?",
+   "o": [
+    [
+     "A statutory declaration (sworn statement)",
+     "Akuan berkanun"
+    ],
+    [
+     "A tax form",
+     "Borang cukai"
+    ],
+    [
+     "A death certificate",
+     "Sijil kematian"
+    ],
+    [
+     "A love letter",
+     "Surat cinta"
+    ]
+   ],
+   "a": 0,
+   "xe": "Signed before a Commissioner for Oaths.",
+   "xm": "Ditandatangani di hadapan Pesuruhjaya Sumpah."
+  },
+  {
+   "k": "ml2-188",
+   "t": "MC",
+   "d": "X",
+   "en": "What is a 'Pesuruhjaya Sumpah'?",
+   "ms": "Apakah 'Pesuruhjaya Sumpah'?",
+   "o": [
+    [
+     "A police officer",
+     "Pegawai polis"
+    ],
+    [
+     "Commissioner for Oaths",
+     "Pesuruhjaya Sumpah"
+    ],
+    [
+     "A judge",
+     "Hakim"
+    ],
+    [
+     "A religious officer",
+     "Pegawai agama"
+    ]
+   ],
+   "a": 1,
+   "xe": "Often found near courts and JPN offices.",
+   "xm": "Sering ditemui berhampiran mahkamah dan pejabat JPN."
+  },
+  {
+   "k": "ml2-189",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'Asasi' in Malaysian universities?",
+   "ms": "Apakah 'Asasi' di universiti Malaysia?",
+   "o": [
+    [
+     "A sports scholarship",
+     "Biasiswa sukan"
+    ],
+    [
+     "A foundation programme before a degree",
+     "Program persediaan sebelum ijazah"
+    ],
+    [
+     "A master's degree",
+     "Ijazah sarjana"
+    ],
+    [
+     "A diploma in arts",
+     "Diploma seni"
+    ]
+   ],
+   "a": 1,
+   "xe": "An alternative pre-university route.",
+   "xm": "Laluan pra-universiti alternatif."
+  },
+  {
+   "k": "ml2-190",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the 'Majlis Perbandaran'?",
+   "ms": "Apakah 'Majlis Perbandaran'?",
+   "o": [
+    [
+     "A municipal council",
+     "Majlis bandaran"
+    ],
+    [
+     "A city council",
+     "Majlis bandaraya"
+    ],
+    [
+     "A district council",
+     "Majlis daerah"
+    ],
+    [
+     "A state assembly",
+     "Dewan undangan negeri"
+    ]
+   ],
+   "a": 0,
+   "xe": "Bigger towns have a Majlis Bandaraya.",
+   "xm": "Bandar lebih besar ada Majlis Bandaraya."
+  },
+  {
+   "k": "ml2-191",
+   "t": "MC",
+   "d": "X",
+   "en": "Which city council manages Petaling Jaya?",
+   "ms": "Majlis bandaraya manakah mengurus Petaling Jaya?",
+   "o": [
+    [
+     "MBSA",
+     "MBSA"
+    ],
+    [
+     "MPSJ",
+     "MPSJ"
+    ],
+    [
+     "MBPJ",
+     "MBPJ"
+    ],
+    [
+     "DBKL",
+     "DBKL"
+    ]
+   ],
+   "a": 2,
+   "xe": "Petaling Jaya became a city in 2006.",
+   "xm": "Petaling Jaya menjadi bandar raya pada 2006."
+  },
+  {
+   "k": "ml2-192",
+   "t": "MC",
+   "d": "X",
+   "en": "Which city council manages Shah Alam?",
+   "ms": "Majlis bandaraya manakah mengurus Shah Alam?",
+   "o": [
+    [
+     "DBKL",
+     "DBKL"
+    ],
+    [
+     "MBSA",
+     "MBSA"
+    ],
+    [
+     "MPKj",
+     "MPKj"
+    ],
+    [
+     "MBPJ",
+     "MBPJ"
+    ]
+   ],
+   "a": 1,
+   "xe": "Shah Alam became a city in 2000.",
+   "xm": "Shah Alam menjadi bandar raya pada 2000."
+  },
+  {
+   "k": "ml2-193",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'kad jemputan'?",
+   "ms": "Apakah 'kad jemputan'?",
+   "o": [
+    [
+     "A loyalty card",
+     "Kad kesetiaan"
+    ],
+    [
+     "A business card",
+     "Kad nama"
+    ],
+    [
+     "A greeting card",
+     "Kad ucapan"
+    ],
+    [
+     "An invitation card",
+     "Kad undangan"
+    ]
+   ],
+   "a": 3,
+   "xe": "Common for weddings.",
+   "xm": "Biasa untuk perkahwinan."
+  },
+  {
+   "k": "ml2-194",
+   "t": "MC",
+   "d": "X",
+   "en": "What is a 'mak andam'?",
+   "ms": "Apakah 'mak andam'?",
+   "o": [
+    [
+     "A traditional bridal beautician",
+     "Juru solek pengantin tradisional"
+    ],
+    [
+     "A matchmaker",
+     "Telangkai"
+    ],
+    [
+     "A midwife",
+     "Bidan"
+    ],
+    [
+     "A cook",
+     "Tukang masak"
+    ]
+   ],
+   "a": 0,
+   "xe": "She dresses and makes up the bride.",
+   "xm": "Dia mendandan pengantin."
+  },
+  {
+   "k": "ml2-195",
+   "t": "MC",
+   "d": "X",
+   "en": "What is a 'bidan' in traditional Malay life?",
+   "ms": "Apakah 'bidan' dalam kehidupan tradisional Melayu?",
+   "o": [
+    [
+     "A healer of bones",
+     "Tukang urut tulang"
+    ],
+    [
+     "A cook",
+     "Tukang masak"
+    ],
+    [
+     "A teacher",
+     "Guru"
+    ],
+    [
+     "A midwife",
+     "Pembantu bersalin"
+    ]
+   ],
+   "a": 3,
+   "xe": "Also gives postnatal massage.",
+   "xm": "Juga memberi urutan selepas bersalin."
+  },
+  {
+   "k": "ml2-196",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'pantang' after childbirth in Malay tradition?",
+   "ms": "Apakah 'pantang' selepas bersalin dalam tradisi Melayu?",
+   "o": [
+    [
+     "A baby shower",
+     "Majlis bayi"
+    ],
+    [
+     "A confinement period of rest and dietary rules",
+     "Tempoh berpantang dengan rehat dan pantang makan"
+    ],
+    [
+     "A naming ceremony",
+     "Majlis menamakan bayi"
+    ],
+    [
+     "A birthday party",
+     "Majlis hari jadi"
+    ]
+   ],
+   "a": 1,
+   "xe": "Usually around 44 days.",
+   "xm": "Biasanya kira-kira 44 hari."
+  },
+  {
+   "k": "ml2-197",
+   "t": "MC",
+   "d": "X",
+   "en": "How long is the traditional Chinese confinement month after childbirth?",
+   "ms": "Berapa lamakah bulan berpantang tradisional Cina selepas bersalin?",
+   "o": [
+    [
+     "1 year",
+     "1 tahun"
+    ],
+    [
+     "100 days",
+     "100 hari"
+    ],
+    [
+     "7 days",
+     "7 hari"
+    ],
+    [
+     "About 30 days",
+     "Kira-kira 30 hari"
+    ]
+   ],
+   "a": 3,
+   "xe": "Special confinement nannies help.",
+   "xm": "Pengasuh pantang khas membantu."
+  },
+  {
+   "k": "ml2-198",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'aqiqah'?",
+   "ms": "Apakah 'aqiqah'?",
+   "o": [
+    [
+     "A funeral rite",
+     "Upacara pengebumian"
+    ],
+    [
+     "A wedding ritual",
+     "Upacara perkahwinan"
+    ],
+    [
+     "Sacrificing an animal to celebrate a baby's birth",
+     "Menyembelih haiwan meraikan kelahiran bayi"
+    ],
+    [
+     "A fasting day",
+     "Hari puasa"
+    ]
+   ],
+   "a": 2,
+   "xe": "The meat is shared.",
+   "xm": "Dagingnya dikongsi."
+  },
+  {
+   "k": "ml2-199",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'cukur jambul'?",
+   "ms": "Apakah 'cukur jambul'?",
+   "o": [
+    [
+     "A baby's first head-shaving ceremony",
+     "Majlis mencukur rambut pertama bayi"
+    ],
+    [
+     "A barbershop",
+     "Kedai gunting"
+    ],
+    [
+     "A haircut for brides",
+     "Potong rambut pengantin"
+    ],
+    [
+     "A hairstyle",
+     "Gaya rambut"
+    ]
+   ],
+   "a": 0,
+   "xe": "Often with marhaban singing.",
+   "xm": "Selalunya dengan nyanyian marhaban."
+  },
+  {
+   "k": "ml2-200",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the 'full moon' celebration for a Chinese baby?",
+   "ms": "Apakah sambutan 'bulan penuh' bagi bayi Cina?",
+   "o": [
+    [
+     "The baby's first birthday",
+     "Hari jadi pertama"
+    ],
+    [
+     "A party when the baby is one month old",
+     "Majlis apabila bayi berusia sebulan"
+    ],
+    [
+     "Mid-Autumn Festival",
+     "Pesta Pertengahan Musim Luruh"
+    ],
+    [
+     "The baby's naming at birth",
+     "Penamaan semasa lahir"
+    ]
+   ],
+   "a": 1,
+   "xe": "Red eggs are given out.",
+   "xm": "Telur merah diedarkan."
+  }
+ ]
+}
