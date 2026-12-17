@@ -1,0 +1,5048 @@
+{
+ "category": "world-food",
+ "status": "A",
+ "questions": [
+  {
+   "k": "wf2-001",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country is famous for 'moussaka'?",
+   "ms": "Negara manakah terkenal dengan 'moussaka'?",
+   "o": [
+    [
+     "Italy",
+     "Itali"
+    ],
+    [
+     "Turkey",
+     "Turki"
+    ],
+    [
+     "Lebanon",
+     "Lubnan"
+    ],
+    [
+     "Greece",
+     "Greece"
+    ]
+   ],
+   "a": 3,
+   "xe": "Layers of aubergine, meat and béchamel.",
+   "xm": "Lapisan terung, daging dan béchamel."
+  },
+  {
+   "k": "wf2-002",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country is 'tabbouleh', a parsley and bulgur salad, from?",
+   "ms": "Dari negara manakah 'tabbouleh', salad pasli dan bulgur?",
+   "o": [
+    [
+     "Morocco",
+     "Maghribi"
+    ],
+    [
+     "India",
+     "India"
+    ],
+    [
+     "Lebanon",
+     "Lubnan"
+    ],
+    [
+     "Greece",
+     "Greece"
+    ]
+   ],
+   "a": 2,
+   "xe": "A Levantine salad.",
+   "xm": "Salad Levant."
+  },
+  {
+   "k": "wf2-003",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country is famous for 'nasi goreng' as a national dish along with Malaysia?",
+   "ms": "Negara manakah selain Malaysia terkenal dengan 'nasi goreng' sebagai hidangan kebangsaan?",
+   "o": [
+    [
+     "Philippines",
+     "Filipina"
+    ],
+    [
+     "Indonesia",
+     "Indonesia"
+    ],
+    [
+     "Vietnam",
+     "Vietnam"
+    ],
+    [
+     "Thailand",
+     "Thailand"
+    ]
+   ],
+   "a": 1,
+   "xe": "It means 'fried rice'.",
+   "xm": "Ia bermaksud nasi yang digoreng."
+  },
+  {
+   "k": "wf2-004",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country is 'rendang' originally from?",
+   "ms": "Dari manakah asal 'rendang'?",
+   "o": [
+    [
+     "Philippines",
+     "Filipina"
+    ],
+    [
+     "Indonesia (Minangkabau)",
+     "Indonesia (Minangkabau)"
+    ],
+    [
+     "India",
+     "India"
+    ],
+    [
+     "Thailand",
+     "Thailand"
+    ]
+   ],
+   "a": 1,
+   "xe": "Also loved in Malaysia, especially Negeri Sembilan.",
+   "xm": "Juga digemari di Malaysia, terutamanya Negeri Sembilan."
+  },
+  {
+   "k": "wf2-005",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country is 'gado-gado', vegetables with peanut sauce, from?",
+   "ms": "Dari negara manakah 'gado-gado', sayur dengan kuah kacang?",
+   "o": [
+    [
+     "Vietnam",
+     "Vietnam"
+    ],
+    [
+     "Philippines",
+     "Filipina"
+    ],
+    [
+     "Cambodia",
+     "Kemboja"
+    ],
+    [
+     "Indonesia",
+     "Indonesia"
+    ]
+   ],
+   "a": 3,
+   "xe": "Similar to Malaysian 'pecal'.",
+   "xm": "Serupa 'pecal' Malaysia."
+  },
+  {
+   "k": "wf2-006",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country is 'lechon', whole roasted pig, a festive dish of?",
+   "ms": "Hidangan perayaan 'lechon' (khinzir panggang) berasal dari negara manakah?",
+   "o": [
+    [
+     "Brazil",
+     "Brazil"
+    ],
+    [
+     "Spain",
+     "Sepanyol"
+    ],
+    [
+     "Philippines",
+     "Filipina"
+    ],
+    [
+     "Mexico",
+     "Mexico"
+    ]
+   ],
+   "a": 2,
+   "xe": "Also popular in Spanish-speaking countries.",
+   "xm": "Juga popular di negara berbahasa Sepanyol."
+  },
+  {
+   "k": "wf2-007",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country is 'amok', fish steamed in banana leaves with curry paste, from?",
+   "ms": "Dari negara manakah 'amok', ikan kukus dalam daun pisang dengan pes kari?",
+   "o": [
+    [
+     "Laos",
+     "Laos"
+    ],
+    [
+     "Vietnam",
+     "Vietnam"
+    ],
+    [
+     "Cambodia",
+     "Kemboja"
+    ],
+    [
+     "Myanmar",
+     "Myanmar"
+    ]
+   ],
+   "a": 2,
+   "xe": "A Khmer national dish.",
+   "xm": "Hidangan kebangsaan Khmer."
+  },
+  {
+   "k": "wf2-008",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country is 'mohinga', a fish noodle soup eaten at breakfast, from?",
+   "ms": "Dari negara manakah 'mohinga', sup mi ikan untuk sarapan?",
+   "o": [
+    [
+     "Laos",
+     "Laos"
+    ],
+    [
+     "Myanmar",
+     "Myanmar"
+    ],
+    [
+     "Thailand",
+     "Thailand"
+    ],
+    [
+     "Bangladesh",
+     "Bangladesh"
+    ]
+   ],
+   "a": 1,
+   "xe": "Often called Myanmar's national dish.",
+   "xm": "Sering dianggap hidangan kebangsaan Myanmar."
+  },
+  {
+   "k": "wf2-009",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country is 'laap' (larb), a minced meat salad, most associated with?",
+   "ms": "Negara manakah paling dikaitkan dengan 'laap' (larb), salad daging cincang?",
+   "o": [
+    [
+     "Korea",
+     "Korea"
+    ],
+    [
+     "Laos",
+     "Laos"
+    ],
+    [
+     "Japan",
+     "Jepun"
+    ],
+    [
+     "India",
+     "India"
+    ]
+   ],
+   "a": 1,
+   "xe": "Also popular in northeast Thailand.",
+   "xm": "Juga popular di timur laut Thailand."
+  },
+  {
+   "k": "wf2-010",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Vietnamese dish is fresh rice paper rolls with shrimp and herbs?",
+   "ms": "Hidangan Vietnam manakah gulungan kertas beras segar dengan udang dan herba?",
+   "o": [
+    [
+     "Bún chả",
+     "Bún chả"
+    ],
+    [
+     "Phở",
+     "Phở"
+    ],
+    [
+     "Gỏi cuốn (summer rolls)",
+     "Gỏi cuốn (popia segar)"
+    ],
+    [
+     "Cơm tấm",
+     "Cơm tấm"
+    ]
+   ],
+   "a": 2,
+   "xe": "Served with peanut or fish sauce dip.",
+   "xm": "Dihidang dengan cicah kacang atau sos ikan."
+  },
+  {
+   "k": "wf2-011",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Vietnamese dish of grilled pork and noodles became famous after a 2016 Obama meal?",
+   "ms": "Hidangan Vietnam manakah, daging panggang dan mi, terkenal selepas makan malam Obama 2016?",
+   "o": [
+    [
+     "Bún chả",
+     "Bún chả"
+    ],
+    [
+     "Bánh xèo",
+     "Bánh xèo"
+    ],
+    [
+     "Phở",
+     "Phở"
+    ],
+    [
+     "Cao lầu",
+     "Cao lầu"
+    ]
+   ],
+   "a": 0,
+   "xe": "Eaten with Anthony Bourdain in Hanoi.",
+   "xm": "Dimakan bersama Anthony Bourdain di Hanoi."
+  },
+  {
+   "k": "wf2-012",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Korean dish is a stew made with kimchi?",
+   "ms": "Hidangan Korea manakah rebusan yang dibuat dengan kimchi?",
+   "o": [
+    [
+     "Kimchi jjigae",
+     "Kimchi jjigae"
+    ],
+    [
+     "Japchae",
+     "Japchae"
+    ],
+    [
+     "Samgyeopsal",
+     "Samgyeopsal"
+    ],
+    [
+     "Bulgogi",
+     "Bulgogi"
+    ]
+   ],
+   "a": 0,
+   "xe": "A homely Korean favourite.",
+   "xm": "Kegemaran rumah Korea."
+  },
+  {
+   "k": "wf2-013",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Korean dish is stir-fried glass noodles with vegetables?",
+   "ms": "Hidangan Korea manakah mi kaca goreng dengan sayur?",
+   "o": [
+    [
+     "Ramyeon",
+     "Ramyeon"
+    ],
+    [
+     "Naengmyeon",
+     "Naengmyeon"
+    ],
+    [
+     "Japchae",
+     "Japchae"
+    ],
+    [
+     "Jajangmyeon",
+     "Jajangmyeon"
+    ]
+   ],
+   "a": 2,
+   "xe": "Made from sweet potato starch noodles.",
+   "xm": "Dibuat daripada mi kanji ubi keledek."
+  },
+  {
+   "k": "wf2-014",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Korean noodle dish has a black bean sauce?",
+   "ms": "Hidangan mi Korea manakah bersos kacang hitam?",
+   "o": [
+    [
+     "Naengmyeon",
+     "Naengmyeon"
+    ],
+    [
+     "Kalguksu",
+     "Kalguksu"
+    ],
+    [
+     "Jajangmyeon",
+     "Jajangmyeon"
+    ],
+    [
+     "Japchae",
+     "Japchae"
+    ]
+   ],
+   "a": 2,
+   "xe": "A Korean-Chinese dish.",
+   "xm": "Hidangan Korea-Cina."
+  },
+  {
+   "k": "wf2-015",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Korean dish is chicken soup with ginseng, eaten in summer?",
+   "ms": "Hidangan Korea manakah sup ayam dengan ginseng, dimakan pada musim panas?",
+   "o": [
+    [
+     "Tteokguk",
+     "Tteokguk"
+    ],
+    [
+     "Budae jjigae",
+     "Budae jjigae"
+    ],
+    [
+     "Samgyetang",
+     "Samgyetang"
+    ],
+    [
+     "Dakgalbi",
+     "Dakgalbi"
+    ]
+   ],
+   "a": 2,
+   "xe": "A whole young chicken stuffed with rice.",
+   "xm": "Ayam muda penuh disumbat beras."
+  },
+  {
+   "k": "wf2-016",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Japanese dish is chicken grilled on skewers?",
+   "ms": "Hidangan Jepun manakah ayam dipanggang dalam cucuk?",
+   "o": [
+    [
+     "Teppanyaki",
+     "Teppanyaki"
+    ],
+    [
+     "Tonkatsu",
+     "Tonkatsu"
+    ],
+    [
+     "Yakitori",
+     "Yakitori"
+    ],
+    [
+     "Karaage",
+     "Karaage"
+    ]
+   ],
+   "a": 2,
+   "xe": "Often cooked over charcoal.",
+   "xm": "Selalunya dimasak atas arang."
+  },
+  {
+   "k": "wf2-017",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Japanese dish is a breaded, deep-fried pork cutlet?",
+   "ms": "Hidangan Jepun manakah potongan daging khinzir bersalut serbuk roti dan digoreng?",
+   "o": [
+    [
+     "Karaage",
+     "Karaage"
+    ],
+    [
+     "Gyoza",
+     "Gyoza"
+    ],
+    [
+     "Tonkatsu",
+     "Tonkatsu"
+    ],
+    [
+     "Tempura",
+     "Tempura"
+    ]
+   ],
+   "a": 2,
+   "xe": "Chicken katsu is a halal-friendly version.",
+   "xm": "Katsu ayam ialah versi mesra halal."
+  },
+  {
+   "k": "wf2-018",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Japanese dish is Japanese-style fried chicken?",
+   "ms": "Hidangan Jepun manakah ayam goreng gaya Jepun?",
+   "o": [
+    [
+     "Teriyaki",
+     "Teriyaki"
+    ],
+    [
+     "Yakitori",
+     "Yakitori"
+    ],
+    [
+     "Karaage",
+     "Karaage"
+    ],
+    [
+     "Tonkatsu",
+     "Tonkatsu"
+    ]
+   ],
+   "a": 2,
+   "xe": "Marinated in soy, ginger and garlic.",
+   "xm": "Diperap dengan kicap, halia dan bawang putih."
+  },
+  {
+   "k": "wf2-019",
+   "t": "MC",
+   "d": "H",
+   "en": "What are Japanese pan-fried dumplings called?",
+   "ms": "Apakah nama ladu goreng kuali Jepun?",
+   "o": [
+    [
+     "Dorayaki",
+     "Dorayaki"
+    ],
+    [
+     "Mochi",
+     "Mochi"
+    ],
+    [
+     "Onigiri",
+     "Onigiri"
+    ],
+    [
+     "Gyoza",
+     "Gyoza"
+    ]
+   ],
+   "a": 3,
+   "xe": "Based on Chinese jiaozi.",
+   "xm": "Berasaskan jiaozi Cina."
+  },
+  {
+   "k": "wf2-020",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a Japanese rice ball wrapped in seaweed called?",
+   "ms": "Apakah nama bebola nasi Jepun yang dibalut rumpai laut?",
+   "o": [
+    [
+     "Mochi",
+     "Mochi"
+    ],
+    [
+     "Bento",
+     "Bento"
+    ],
+    [
+     "Maki",
+     "Maki"
+    ],
+    [
+     "Onigiri",
+     "Onigiri"
+    ]
+   ],
+   "a": 3,
+   "xe": "A popular convenience-store snack.",
+   "xm": "Snek popular di kedai serbaneka."
+  },
+  {
+   "k": "wf2-021",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Japanese sweet is made from pounded glutinous rice?",
+   "ms": "Manisan Jepun manakah dibuat daripada pulut yang ditumbuk?",
+   "o": [
+    [
+     "Dorayaki",
+     "Dorayaki"
+    ],
+    [
+     "Taiyaki",
+     "Taiyaki"
+    ],
+    [
+     "Dango",
+     "Dango"
+    ],
+    [
+     "Mochi",
+     "Mochi"
+    ]
+   ],
+   "a": 3,
+   "xe": "Often eaten at New Year.",
+   "xm": "Sering dimakan pada Tahun Baru."
+  },
+  {
+   "k": "wf2-022",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Japanese snack is a fish-shaped cake filled with red bean paste?",
+   "ms": "Snek Jepun manakah kek berbentuk ikan berinti kacang merah?",
+   "o": [
+    [
+     "Dorayaki",
+     "Dorayaki"
+    ],
+    [
+     "Mochi",
+     "Mochi"
+    ],
+    [
+     "Daifuku",
+     "Daifuku"
+    ],
+    [
+     "Taiyaki",
+     "Taiyaki"
+    ]
+   ],
+   "a": 3,
+   "xe": "'Tai' means sea bream.",
+   "xm": "'Tai' bermaksud ikan siakap merah."
+  },
+  {
+   "k": "wf2-023",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Chinese dish is a famous spicy Sichuan tofu?",
+   "ms": "Hidangan Cina manakah tauhu pedas Sichuan yang terkenal?",
+   "o": [
+    [
+     "Stinky tofu",
+     "Stinky tofu"
+    ],
+    [
+     "Mapo tofu",
+     "Mapo tofu"
+    ],
+    [
+     "Kung pao tofu",
+     "Kung pao tofu"
+    ],
+    [
+     "Dongpo tofu",
+     "Dongpo tofu"
+    ]
+   ],
+   "a": 1,
+   "xe": "Uses Sichuan peppercorns.",
+   "xm": "Menggunakan lada Sichuan."
+  },
+  {
+   "k": "wf2-024",
+   "t": "MC",
+   "d": "H",
+   "en": "Which spice gives Sichuan food a tingly, numbing feeling?",
+   "ms": "Rempah manakah memberi rasa kebas dan menggeletek pada masakan Sichuan?",
+   "o": [
+    [
+     "Cloves",
+     "Cengkih"
+    ],
+    [
+     "Cumin",
+     "Jintan putih"
+    ],
+    [
+     "Sichuan peppercorn",
+     "Lada Sichuan"
+    ],
+    [
+     "Star anise",
+     "Bunga lawang"
+    ]
+   ],
+   "a": 2,
+   "xe": "It is not related to black pepper.",
+   "xm": "Ia tiada kaitan dengan lada hitam."
+  },
+  {
+   "k": "wf2-025",
+   "t": "MC",
+   "d": "H",
+   "en": "What are Chinese soup dumplings from Shanghai called?",
+   "ms": "Apakah nama ladu sup Cina dari Shanghai?",
+   "o": [
+    [
+     "Har gow",
+     "Har gow"
+    ],
+    [
+     "Xiaolongbao",
+     "Xiaolongbao"
+    ],
+    [
+     "Siu mai",
+     "Siu mai"
+    ],
+    [
+     "Baozi",
+     "Baozi"
+    ]
+   ],
+   "a": 1,
+   "xe": "Eat carefully: they are full of hot soup.",
+   "xm": "Makan berhati-hati: ia penuh sup panas."
+  },
+  {
+   "k": "wf2-026",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Cantonese dim sum is a translucent shrimp dumpling?",
+   "ms": "Dim sum Kantonis manakah ladu udang lutsinar?",
+   "o": [
+    [
+     "Har gow",
+     "Har gow"
+    ],
+    [
+     "Siu mai",
+     "Siu mai"
+    ],
+    [
+     "Char siu bao",
+     "Char siu bao"
+    ],
+    [
+     "Cheung fun",
+     "Cheung fun"
+    ]
+   ],
+   "a": 0,
+   "xe": "A classic of dim sum.",
+   "xm": "Klasik dim sum."
+  },
+  {
+   "k": "wf2-027",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Chinese dish is rice porridge?",
+   "ms": "Hidangan Cina manakah bubur nasi?",
+   "o": [
+    [
+     "Fried rice",
+     "Nasi goreng"
+    ],
+    [
+     "Wonton",
+     "Wonton"
+    ],
+    [
+     "Chow mein",
+     "Chow mein"
+    ],
+    [
+     "Congee",
+     "Bubur (congee)"
+    ]
+   ],
+   "a": 3,
+   "xe": "Often eaten for breakfast.",
+   "xm": "Sering dimakan untuk sarapan."
+  },
+  {
+   "k": "wf2-028",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Indian snack is a fried pastry with a savoury potato filling?",
+   "ms": "Snek India manakah pastri goreng berinti kentang?",
+   "o": [
+    [
+     "Pakora",
+     "Pakora"
+    ],
+    [
+     "Samosa",
+     "Samosa"
+    ],
+    [
+     "Vada",
+     "Vada"
+    ],
+    [
+     "Bhaji",
+     "Bhaji"
+    ]
+   ],
+   "a": 1,
+   "xe": "Popular across South Asia.",
+   "xm": "Popular di seluruh Asia Selatan."
+  },
+  {
+   "k": "wf2-029",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Indian sweet is fried milk-dough balls in syrup?",
+   "ms": "Manisan India manakah bebola doh susu goreng dalam sirap?",
+   "o": [
+    [
+     "Gulab jamun",
+     "Gulab jamun"
+    ],
+    [
+     "Ladoo",
+     "Ladoo"
+    ],
+    [
+     "Jalebi",
+     "Jalebi"
+    ],
+    [
+     "Rasgulla",
+     "Rasgulla"
+    ]
+   ],
+   "a": 0,
+   "xe": "Often served at Deepavali.",
+   "xm": "Sering dihidang ketika Deepavali."
+  },
+  {
+   "k": "wf2-030",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Indian bread is flaky and layered, made with ghee?",
+   "ms": "Roti India manakah berlapis dan rangup, dibuat dengan minyak sapi?",
+   "o": [
+    [
+     "Puri",
+     "Puri"
+    ],
+    [
+     "Paratha",
+     "Paratha"
+    ],
+    [
+     "Naan",
+     "Naan"
+    ],
+    [
+     "Chapati",
+     "Chapati"
+    ]
+   ],
+   "a": 1,
+   "xe": "Related to Malaysia's roti canai.",
+   "xm": "Berkait dengan roti canai Malaysia."
+  },
+  {
+   "k": "wf2-031",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Indian dish is spiced lentils?",
+   "ms": "Hidangan India manakah kekacang berempah?",
+   "o": [
+    [
+     "Dal",
+     "Dal"
+    ],
+    [
+     "Pakora",
+     "Pakora"
+    ],
+    [
+     "Raita",
+     "Raita"
+    ],
+    [
+     "Korma",
+     "Korma"
+    ]
+   ],
+   "a": 0,
+   "xe": "A staple across India.",
+   "xm": "Makanan ruji di seluruh India."
+  },
+  {
+   "k": "wf2-032",
+   "t": "MC",
+   "d": "H",
+   "en": "Which yoghurt dish is served cool with Indian curries?",
+   "ms": "Hidangan yogurt manakah dihidang sejuk bersama kari India?",
+   "o": [
+    [
+     "Chutney",
+     "Chutney"
+    ],
+    [
+     "Dal",
+     "Dal"
+    ],
+    [
+     "Lassi",
+     "Lassi"
+    ],
+    [
+     "Raita",
+     "Raita"
+    ]
+   ],
+   "a": 3,
+   "xe": "Often with cucumber.",
+   "xm": "Selalunya dengan timun."
+  },
+  {
+   "k": "wf2-033",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'lassi'?",
+   "ms": "Apakah 'lassi'?",
+   "o": [
+    [
+     "A yoghurt drink",
+     "Minuman yogurt"
+    ],
+    [
+     "A spice mix",
+     "Campuran rempah"
+    ],
+    [
+     "A bread",
+     "Roti"
+    ],
+    [
+     "A rice dish",
+     "Hidangan nasi"
+    ]
+   ],
+   "a": 0,
+   "xe": "Can be sweet, salty or mango-flavoured.",
+   "xm": "Boleh manis, masin atau berperisa mangga."
+  },
+  {
+   "k": "wf2-034",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'garam masala'?",
+   "ms": "Apakah 'garam masala'?",
+   "o": [
+    [
+     "A rice dish",
+     "Hidangan nasi"
+    ],
+    [
+     "A type of salt",
+     "Sejenis garam"
+    ],
+    [
+     "A spice blend",
+     "Campuran rempah"
+    ],
+    [
+     "A sweet",
+     "Manisan"
+    ]
+   ],
+   "a": 2,
+   "xe": "It means 'hot spice mix'.",
+   "xm": "Ia bermaksud 'campuran rempah panas'."
+  },
+  {
+   "k": "wf2-035",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Middle Eastern spread is made from sesame seeds?",
+   "ms": "Sapuan Timur Tengah manakah dibuat daripada bijan?",
+   "o": [
+    [
+     "Hummus",
+     "Hummus"
+    ],
+    [
+     "Tahini",
+     "Tahini"
+    ],
+    [
+     "Labneh",
+     "Labneh"
+    ],
+    [
+     "Baba ganoush",
+     "Baba ganoush"
+    ]
+   ],
+   "a": 1,
+   "xe": "A key ingredient in hummus.",
+   "xm": "Bahan utama hummus."
+  },
+  {
+   "k": "wf2-036",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Middle Eastern dip is made from roasted aubergine?",
+   "ms": "Cicahan Timur Tengah manakah dibuat daripada terung panggang?",
+   "o": [
+    [
+     "Hummus",
+     "Hummus"
+    ],
+    [
+     "Muhammara",
+     "Muhammara"
+    ],
+    [
+     "Tzatziki",
+     "Tzatziki"
+    ],
+    [
+     "Baba ganoush",
+     "Baba ganoush"
+    ]
+   ],
+   "a": 3,
+   "xe": "Often mixed with tahini.",
+   "xm": "Selalunya dicampur tahini."
+  },
+  {
+   "k": "wf2-037",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Middle Eastern dish is meat slow-roasted on a vertical spit and sliced?",
+   "ms": "Hidangan Timur Tengah manakah daging dipanggang perlahan pada pencucuk menegak dan dihiris?",
+   "o": [
+    [
+     "Falafel",
+     "Falafel"
+    ],
+    [
+     "Kibbeh",
+     "Kibbeh"
+    ],
+    [
+     "Kofta",
+     "Kofta"
+    ],
+    [
+     "Shawarma",
+     "Shawarma"
+    ]
+   ],
+   "a": 3,
+   "xe": "The Turkish relative is döner kebab.",
+   "xm": "Saudara Turkinya ialah döner kebab."
+  },
+  {
+   "k": "wf2-038",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Gulf rice dish with spiced meat is popular in Saudi Arabia?",
+   "ms": "Hidangan nasi Teluk manakah dengan daging berempah popular di Arab Saudi?",
+   "o": [
+    [
+     "Maqluba",
+     "Maqluba"
+    ],
+    [
+     "Kabsa",
+     "Kabsa"
+    ],
+    [
+     "Biryani",
+     "Biryani"
+    ],
+    [
+     "Pilaf",
+     "Pilaf"
+    ]
+   ],
+   "a": 1,
+   "xe": "Also similar to 'nasi arab' in Malaysia.",
+   "xm": "Juga serupa 'nasi arab' di Malaysia."
+  },
+  {
+   "k": "wf2-039",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Yemeni dish of slow-cooked meat and rice is popular in Malaysia?",
+   "ms": "Hidangan Yaman manakah, daging dimasak perlahan dengan nasi, popular di Malaysia?",
+   "o": [
+    [
+     "Kabsa",
+     "Kabsa"
+    ],
+    [
+     "Mandi",
+     "Mandi"
+    ],
+    [
+     "Mansaf",
+     "Mansaf"
+    ],
+    [
+     "Harees",
+     "Harees"
+    ]
+   ],
+   "a": 1,
+   "xe": "Traditionally cooked in an underground oven.",
+   "xm": "Secara tradisi dimasak dalam ketuhar bawah tanah."
+  },
+  {
+   "k": "wf2-040",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Jordanian national dish is lamb in fermented yoghurt sauce with rice?",
+   "ms": "Hidangan kebangsaan Jordan manakah kambing dalam sos yogurt diperam dengan nasi?",
+   "o": [
+    [
+     "Mandi",
+     "Mandi"
+    ],
+    [
+     "Kabsa",
+     "Kabsa"
+    ],
+    [
+     "Maqluba",
+     "Maqluba"
+    ],
+    [
+     "Mansaf",
+     "Mansaf"
+    ]
+   ],
+   "a": 3,
+   "xe": "Traditionally eaten by hand.",
+   "xm": "Secara tradisi dimakan dengan tangan."
+  },
+  {
+   "k": "wf2-041",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Middle Eastern dish means 'upside down' and is flipped out of the pot?",
+   "ms": "Hidangan Timur Tengah manakah bermaksud 'terbalik' dan diterbalikkan dari periuk?",
+   "o": [
+    [
+     "Mansaf",
+     "Mansaf"
+    ],
+    [
+     "Maqluba",
+     "Maqluba"
+    ],
+    [
+     "Kabsa",
+     "Kabsa"
+    ],
+    [
+     "Fattoush",
+     "Fattoush"
+    ]
+   ],
+   "a": 1,
+   "xe": "Layers of rice, meat and vegetables.",
+   "xm": "Lapisan nasi, daging dan sayur."
+  },
+  {
+   "k": "wf2-042",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'baklava' traditionally made with?",
+   "ms": "Apakah bahan tradisional 'baklava'?",
+   "o": [
+    [
+     "Cheese and honey only",
+     "Keju dan madu sahaja"
+    ],
+    [
+     "Filo pastry, nuts and syrup",
+     "Pastri filo, kacang dan sirap"
+    ],
+    [
+     "Rice and milk",
+     "Beras dan susu"
+    ],
+    [
+     "Dates and flour",
+     "Kurma dan tepung"
+    ]
+   ],
+   "a": 1,
+   "xe": "Layered and cut into diamonds.",
+   "xm": "Berlapis dan dipotong berbentuk berlian."
+  },
+  {
+   "k": "wf2-043",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Turkish dessert is shredded pastry with cheese and syrup?",
+   "ms": "Pencuci mulut Turki manakah pastri carik dengan keju dan sirap?",
+   "o": [
+    [
+     "Lokum",
+     "Lokum"
+    ],
+    [
+     "Halva",
+     "Halva"
+    ],
+    [
+     "Baklava",
+     "Baklava"
+    ],
+    [
+     "Künefe",
+     "Künefe"
+    ]
+   ],
+   "a": 3,
+   "xe": "Served hot.",
+   "xm": "Dihidang panas."
+  },
+  {
+   "k": "wf2-044",
+   "t": "MC",
+   "d": "H",
+   "en": "Which spicy North African chilli paste is used in many dishes?",
+   "ms": "Pes cili pedas Afrika Utara manakah digunakan dalam banyak hidangan?",
+   "o": [
+    [
+     "Gochujang",
+     "Gochujang"
+    ],
+    [
+     "Sambal",
+     "Sambal"
+    ],
+    [
+     "Harissa",
+     "Harissa"
+    ],
+    [
+     "Sriracha",
+     "Sriracha"
+    ]
+   ],
+   "a": 2,
+   "xe": "Popular in Tunisia.",
+   "xm": "Popular di Tunisia."
+  },
+  {
+   "k": "wf2-045",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Korean chilli paste is fermented with glutinous rice?",
+   "ms": "Pes cili Korea manakah diperam dengan pulut?",
+   "o": [
+    [
+     "Doenjang",
+     "Doenjang"
+    ],
+    [
+     "Harissa",
+     "Harissa"
+    ],
+    [
+     "Ssamjang",
+     "Ssamjang"
+    ],
+    [
+     "Gochujang",
+     "Gochujang"
+    ]
+   ],
+   "a": 3,
+   "xe": "Used in bibimbap and tteokbokki.",
+   "xm": "Digunakan dalam bibimbap dan tteokbokki."
+  },
+  {
+   "k": "wf2-046",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Thai sauce is made from fermented fish?",
+   "ms": "Sos Thai manakah dibuat daripada ikan yang diperam?",
+   "o": [
+    [
+     "Soy sauce",
+     "Kicap"
+    ],
+    [
+     "Hoisin sauce",
+     "Sos hoisin"
+    ],
+    [
+     "Oyster sauce",
+     "Sos tiram"
+    ],
+    [
+     "Fish sauce (nam pla)",
+     "Sos ikan (nam pla)"
+    ]
+   ],
+   "a": 3,
+   "xe": "Similar to Vietnamese nước mắm.",
+   "xm": "Serupa nước mắm Vietnam."
+  },
+  {
+   "k": "wf2-047",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Chinese sauce is sweet and thick, used for Peking duck?",
+   "ms": "Sos Cina manakah manis dan pekat, digunakan untuk itik Peking?",
+   "o": [
+    [
+     "Chilli oil",
+     "Minyak cili"
+    ],
+    [
+     "Hoisin sauce",
+     "Sos hoisin"
+    ],
+    [
+     "Black vinegar",
+     "Cuka hitam"
+    ],
+    [
+     "Oyster sauce",
+     "Sos tiram"
+    ]
+   ],
+   "a": 1,
+   "xe": "Made from fermented soybeans.",
+   "xm": "Dibuat daripada kacang soya diperam."
+  },
+  {
+   "k": "wf2-048",
+   "t": "MC",
+   "d": "H",
+   "en": "Which American sauce is made from fermented chillies, originally in Louisiana?",
+   "ms": "Sos Amerika manakah dibuat daripada cili diperam, asalnya di Louisiana?",
+   "o": [
+    [
+     "Worcestershire",
+     "Worcestershire"
+    ],
+    [
+     "Tabasco",
+     "Tabasco"
+    ],
+    [
+     "Sriracha",
+     "Sriracha"
+    ],
+    [
+     "Ketchup",
+     "Ketchup"
+    ]
+   ],
+   "a": 1,
+   "xe": "Made since 1868.",
+   "xm": "Dibuat sejak 1868."
+  },
+  {
+   "k": "wf2-049",
+   "t": "MC",
+   "d": "H",
+   "en": "Which English sauce contains anchovies and tamarind?",
+   "ms": "Sos Inggeris manakah mengandungi ikan bilis dan asam jawa?",
+   "o": [
+    [
+     "Brown sauce",
+     "Sos perang"
+    ],
+    [
+     "Worcestershire sauce",
+     "Sos Worcestershire"
+    ],
+    [
+     "HP sauce",
+     "Sos HP"
+    ],
+    [
+     "Mint sauce",
+     "Sos pudina"
+    ]
+   ],
+   "a": 1,
+   "xe": "First sold by Lea & Perrins in 1837.",
+   "xm": "Pertama dijual oleh Lea & Perrins pada 1837."
+  },
+  {
+   "k": "wf2-050",
+   "t": "MC",
+   "d": "H",
+   "en": "Which French bread is long and thin with a crisp crust?",
+   "ms": "Roti Perancis manakah panjang dan nipis dengan kerak rangup?",
+   "o": [
+    [
+     "Ciabatta",
+     "Ciabatta"
+    ],
+    [
+     "Brioche",
+     "Brioche"
+    ],
+    [
+     "Focaccia",
+     "Focaccia"
+    ],
+    [
+     "Baguette",
+     "Baguette"
+    ]
+   ],
+   "a": 3,
+   "xe": "Added to UNESCO's heritage list in 2022.",
+   "xm": "Ditambah ke senarai warisan UNESCO pada 2022."
+  },
+  {
+   "k": "wf2-051",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Italian flatbread is oily and topped with herbs?",
+   "ms": "Roti leper Itali manakah berminyak dan bertabur herba?",
+   "o": [
+    [
+     "Pita",
+     "Pita"
+    ],
+    [
+     "Ciabatta",
+     "Ciabatta"
+    ],
+    [
+     "Focaccia",
+     "Focaccia"
+    ],
+    [
+     "Baguette",
+     "Baguette"
+    ]
+   ],
+   "a": 2,
+   "xe": "Often with rosemary.",
+   "xm": "Selalunya dengan rosmeri."
+  },
+  {
+   "k": "wf2-052",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Jewish braided bread is eaten on the Sabbath?",
+   "ms": "Roti tocang Yahudi manakah dimakan pada hari Sabat?",
+   "o": [
+    [
+     "Rye",
+     "Rye"
+    ],
+    [
+     "Challah",
+     "Challah"
+    ],
+    [
+     "Bagel",
+     "Bagel"
+    ],
+    [
+     "Pumpernickel",
+     "Pumpernickel"
+    ]
+   ],
+   "a": 1,
+   "xe": "Enriched with eggs.",
+   "xm": "Diperkaya dengan telur."
+  },
+  {
+   "k": "wf2-053",
+   "t": "MC",
+   "d": "H",
+   "en": "Which dense ring-shaped bread is boiled before baking?",
+   "ms": "Roti padat berbentuk cincin manakah direbus sebelum dibakar?",
+   "o": [
+    [
+     "Doughnut",
+     "Donat"
+    ],
+    [
+     "Croissant",
+     "Croissant"
+    ],
+    [
+     "Bagel",
+     "Bagel"
+    ],
+    [
+     "Pretzel",
+     "Pretzel"
+    ]
+   ],
+   "a": 2,
+   "xe": "Linked to Jewish communities in Poland.",
+   "xm": "Dikaitkan dengan komuniti Yahudi di Poland."
+  },
+  {
+   "k": "wf2-054",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'pita'?",
+   "ms": "Apakah 'pita'?",
+   "o": [
+    [
+     "A cheese",
+     "Keju"
+    ],
+    [
+     "A round pocket flatbread",
+     "Roti leper bulat berpoket"
+    ],
+    [
+     "A dessert",
+     "Pencuci mulut"
+    ],
+    [
+     "A pasta shape",
+     "Bentuk pasta"
+    ]
+   ],
+   "a": 1,
+   "xe": "Common in the Middle East and Greece.",
+   "xm": "Biasa di Timur Tengah dan Greece."
+  },
+  {
+   "k": "wf2-055",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'tortilla' in Mexico?",
+   "ms": "Apakah 'tortilla' di Mexico?",
+   "o": [
+    [
+     "An egg omelette",
+     "Telur dadar"
+    ],
+    [
+     "A sauce",
+     "Sos"
+    ],
+    [
+     "A rice dish",
+     "Hidangan nasi"
+    ],
+    [
+     "A thin flatbread of corn or wheat",
+     "Roti leper nipis daripada jagung atau gandum"
+    ]
+   ],
+   "a": 3,
+   "xe": "In Spain, 'tortilla' is a potato omelette.",
+   "xm": "Di Sepanyol, 'tortilla' ialah telur dadar kentang."
+  },
+  {
+   "k": "wf2-056",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Mexican dish is a tortilla rolled around a filling and covered in sauce?",
+   "ms": "Hidangan Mexico manakah tortilla digulung berinti dan disalut sos?",
+   "o": [
+    [
+     "Enchilada",
+     "Enchilada"
+    ],
+    [
+     "Quesadilla",
+     "Quesadilla"
+    ],
+    [
+     "Burrito",
+     "Burrito"
+    ],
+    [
+     "Tostada",
+     "Tostada"
+    ]
+   ],
+   "a": 0,
+   "xe": "Often baked.",
+   "xm": "Selalunya dibakar."
+  },
+  {
+   "k": "wf2-057",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Mexican dish is masa dough steamed in a corn husk?",
+   "ms": "Hidangan Mexico manakah doh masa dikukus dalam kulit jagung?",
+   "o": [
+    [
+     "Tamale",
+     "Tamale"
+    ],
+    [
+     "Taco",
+     "Taco"
+    ],
+    [
+     "Enchilada",
+     "Enchilada"
+    ],
+    [
+     "Chimichanga",
+     "Chimichanga"
+    ]
+   ],
+   "a": 0,
+   "xe": "Eaten for celebrations.",
+   "xm": "Dimakan ketika perayaan."
+  },
+  {
+   "k": "wf2-058",
+   "t": "MC",
+   "d": "H",
+   "en": "Which spice is made from dried, ground red peppers and is used in Hungarian goulash?",
+   "ms": "Rempah manakah dibuat daripada lada merah kering dikisar dan digunakan dalam goulash Hungary?",
+   "o": [
+    [
+     "Turmeric",
+     "Kunyit"
+    ],
+    [
+     "Cumin",
+     "Jintan putih"
+    ],
+    [
+     "Sumac",
+     "Sumac"
+    ],
+    [
+     "Paprika",
+     "Paprika"
+    ]
+   ],
+   "a": 3,
+   "xe": "Can be sweet, hot or smoked.",
+   "xm": "Boleh manis, pedas atau salai."
+  },
+  {
+   "k": "wf2-059",
+   "t": "MC",
+   "d": "H",
+   "en": "Which spice is used to make Indian 'jeera rice'?",
+   "ms": "Rempah manakah digunakan untuk membuat 'nasi jeera' India?",
+   "o": [
+    [
+     "Mustard seed",
+     "Biji sawi"
+    ],
+    [
+     "Cumin",
+     "Jintan putih"
+    ],
+    [
+     "Fennel",
+     "Jintan manis"
+    ],
+    [
+     "Cardamom",
+     "Buah pelaga"
+    ]
+   ],
+   "a": 1,
+   "xe": "'Jeera' means cumin.",
+   "xm": "'Jeera' bermaksud jintan putih."
+  },
+  {
+   "k": "wf2-060",
+   "t": "MC",
+   "d": "H",
+   "en": "Which spice is called the 'queen of spices' and comes in green pods?",
+   "ms": "Rempah manakah digelar 'ratu rempah' dan datang dalam lenggai hijau?",
+   "o": [
+    [
+     "Star anise",
+     "Bunga lawang"
+    ],
+    [
+     "Clove",
+     "Cengkih"
+    ],
+    [
+     "Saffron",
+     "Kunyit bunga"
+    ],
+    [
+     "Cardamom",
+     "Buah pelaga"
+    ]
+   ],
+   "a": 3,
+   "xe": "Black pepper is the 'king of spices'.",
+   "xm": "Lada hitam ialah 'raja rempah'."
+  },
+  {
+   "k": "wf2-061",
+   "t": "MC",
+   "d": "H",
+   "en": "Which star-shaped spice is used in Chinese five-spice powder?",
+   "ms": "Rempah berbentuk bintang manakah digunakan dalam serbuk lima rempah Cina?",
+   "o": [
+    [
+     "Star anise",
+     "Bunga lawang"
+    ],
+    [
+     "Cardamom",
+     "Buah pelaga"
+    ],
+    [
+     "Nutmeg",
+     "Buah pala"
+    ],
+    [
+     "Clove",
+     "Cengkih"
+    ]
+   ],
+   "a": 0,
+   "xe": "It tastes like liquorice.",
+   "xm": "Rasanya seperti likuoris."
+  },
+  {
+   "k": "wf2-062",
+   "t": "MC",
+   "d": "H",
+   "en": "Which red spice made from a Middle Eastern berry has a lemony taste?",
+   "ms": "Rempah merah manakah daripada buah beri Timur Tengah berasa seperti lemon?",
+   "o": [
+    [
+     "Chilli powder",
+     "Serbuk cili"
+    ],
+    [
+     "Sumac",
+     "Sumac"
+    ],
+    [
+     "Paprika",
+     "Paprika"
+    ],
+    [
+     "Saffron",
+     "Kunyit bunga"
+    ]
+   ],
+   "a": 1,
+   "xe": "Sprinkled on fattoush salad.",
+   "xm": "Ditabur pada salad fattoush."
+  },
+  {
+   "k": "wf2-063",
+   "t": "MC",
+   "d": "H",
+   "en": "Which fruit is the main ingredient in a 'tarte Tatin'?",
+   "ms": "Buah manakah bahan utama 'tarte Tatin'?",
+   "o": [
+    [
+     "Pear",
+     "Pir"
+    ],
+    [
+     "Cherry",
+     "Ceri"
+    ],
+    [
+     "Apple",
+     "Epal"
+    ],
+    [
+     "Plum",
+     "Plum"
+    ]
+   ],
+   "a": 2,
+   "xe": "An upside-down caramelised tart.",
+   "xm": "Tart karamel terbalik."
+  },
+  {
+   "k": "wf2-064",
+   "t": "MC",
+   "d": "H",
+   "en": "Which fruit is used in a classic 'banoffee pie' with toffee?",
+   "ms": "Buah manakah digunakan dalam 'banoffee pie' klasik dengan tofi?",
+   "o": [
+    [
+     "Apple",
+     "Epal"
+    ],
+    [
+     "Mango",
+     "Mangga"
+    ],
+    [
+     "Strawberry",
+     "Strawberi"
+    ],
+    [
+     "Banana",
+     "Pisang"
+    ]
+   ],
+   "a": 3,
+   "xe": "Banana + toffee = banoffee.",
+   "xm": "Pisang + tofi = banoffee."
+  },
+  {
+   "k": "wf2-065",
+   "t": "MC",
+   "d": "H",
+   "en": "Which dessert is a sponge cake rolled with filling, also called a 'Swiss roll'?",
+   "ms": "Pencuci mulut manakah kek span digulung berinti, juga dipanggil 'Swiss roll'?",
+   "o": [
+    [
+     "Pavlova",
+     "Pavlova"
+    ],
+    [
+     "Roll cake",
+     "Kek gulung"
+    ],
+    [
+     "Cheesecake",
+     "Kek keju"
+    ],
+    [
+     "Trifle",
+     "Trifle"
+    ]
+   ],
+   "a": 1,
+   "xe": "Popular in Asian bakeries.",
+   "xm": "Popular di kedai roti Asia."
+  },
+  {
+   "k": "wf2-066",
+   "t": "MC",
+   "d": "H",
+   "en": "Which layered English dessert has sponge, custard, fruit and cream?",
+   "ms": "Pencuci mulut Inggeris berlapis manakah mempunyai span, kastard, buah dan krim?",
+   "o": [
+    [
+     "Crumble",
+     "Crumble"
+    ],
+    [
+     "Trifle",
+     "Trifle"
+    ],
+    [
+     "Eton mess",
+     "Eton mess"
+    ],
+    [
+     "Pavlova",
+     "Pavlova"
+    ]
+   ],
+   "a": 1,
+   "xe": "Served in a glass bowl.",
+   "xm": "Dihidang dalam mangkuk kaca."
+  },
+  {
+   "k": "wf2-067",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Italian dessert is a set cream, meaning 'cooked cream'?",
+   "ms": "Pencuci mulut Itali manakah krim yang dikeraskan, bermaksud 'krim dimasak'?",
+   "o": [
+    [
+     "Cannoli",
+     "Cannoli"
+    ],
+    [
+     "Tiramisu",
+     "Tiramisu"
+    ],
+    [
+     "Panna cotta",
+     "Panna cotta"
+    ],
+    [
+     "Gelato",
+     "Gelato"
+    ]
+   ],
+   "a": 2,
+   "xe": "Set with gelatine.",
+   "xm": "Dikeraskan dengan gelatin."
+  },
+  {
+   "k": "wf2-068",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Sicilian pastry is a fried shell filled with ricotta?",
+   "ms": "Pastri Sicily manakah kulit goreng berinti ricotta?",
+   "o": [
+    [
+     "Biscotti",
+     "Biscotti"
+    ],
+    [
+     "Sfogliatella",
+     "Sfogliatella"
+    ],
+    [
+     "Panettone",
+     "Panettone"
+    ],
+    [
+     "Cannoli",
+     "Cannoli"
+    ]
+   ],
+   "a": 3,
+   "xe": "Made famous worldwide by Italian-American bakeries.",
+   "xm": "Dipopularkan oleh kedai roti Itali-Amerika."
+  },
+  {
+   "k": "wf2-069",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Italian sweet bread is eaten at Christmas?",
+   "ms": "Roti manis Itali manakah dimakan pada Krismas?",
+   "o": [
+    [
+     "Grissini",
+     "Grissini"
+    ],
+    [
+     "Panettone",
+     "Panettone"
+    ],
+    [
+     "Focaccia",
+     "Focaccia"
+    ],
+    [
+     "Ciabatta",
+     "Ciabatta"
+    ]
+   ],
+   "a": 1,
+   "xe": "Originally from Milan.",
+   "xm": "Asalnya dari Milan."
+  },
+  {
+   "k": "wf2-070",
+   "t": "MC",
+   "d": "H",
+   "en": "What is 'gelato'?",
+   "ms": "Apakah 'gelato'?",
+   "o": [
+    [
+     "Italian cheese",
+     "Keju Itali"
+    ],
+    [
+     "Italian ice cream",
+     "Aiskrim Itali"
+    ],
+    [
+     "Italian bread",
+     "Roti Itali"
+    ],
+    [
+     "Italian soup",
+     "Sup Itali"
+    ]
+   ],
+   "a": 1,
+   "xe": "Denser than most ice cream.",
+   "xm": "Lebih padat daripada kebanyakan aiskrim."
+  },
+  {
+   "k": "wf2-071",
+   "t": "MC",
+   "d": "H",
+   "en": "Which cheese is traditionally used in a classic cheesecake in New York style?",
+   "ms": "Keju manakah digunakan secara tradisi dalam kek keju gaya New York?",
+   "o": [
+    [
+     "Brie",
+     "Brie"
+    ],
+    [
+     "Cheddar",
+     "Cheddar"
+    ],
+    [
+     "Cream cheese",
+     "Keju krim"
+    ],
+    [
+     "Parmesan",
+     "Parmesan"
+    ]
+   ],
+   "a": 2,
+   "xe": "Philadelphia brand is famous.",
+   "xm": "Jenama Philadelphia terkenal."
+  },
+  {
+   "k": "wf2-072",
+   "t": "MC",
+   "d": "H",
+   "en": "Which hard English cheese originated in a Somerset village?",
+   "ms": "Keju keras Inggeris manakah berasal dari sebuah kampung di Somerset?",
+   "o": [
+    [
+     "Red Leicester",
+     "Red Leicester"
+    ],
+    [
+     "Stilton",
+     "Stilton"
+    ],
+    [
+     "Wensleydale",
+     "Wensleydale"
+    ],
+    [
+     "Cheddar",
+     "Cheddar"
+    ]
+   ],
+   "a": 3,
+   "xe": "The world's most popular cheese type.",
+   "xm": "Jenis keju paling popular di dunia."
+  },
+  {
+   "k": "wf2-073",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Swiss cheese is famous for its holes?",
+   "ms": "Keju Switzerland manakah terkenal dengan lubangnya?",
+   "o": [
+    [
+     "Appenzeller",
+     "Appenzeller"
+    ],
+    [
+     "Gruyère",
+     "Gruyère"
+    ],
+    [
+     "Raclette",
+     "Raclette"
+    ],
+    [
+     "Emmental",
+     "Emmental"
+    ]
+   ],
+   "a": 3,
+   "xe": "Holes come from gas made by bacteria.",
+   "xm": "Lubang terhasil daripada gas oleh bakteria."
+  },
+  {
+   "k": "wf2-074",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Greek cheese can be grilled without melting?",
+   "ms": "Keju manakah boleh dipanggang tanpa cair?",
+   "o": [
+    [
+     "Ricotta",
+     "Ricotta"
+    ],
+    [
+     "Mozzarella",
+     "Mozzarella"
+    ],
+    [
+     "Halloumi",
+     "Halloumi"
+    ],
+    [
+     "Feta",
+     "Feta"
+    ]
+   ],
+   "a": 2,
+   "xe": "Originally from Cyprus.",
+   "xm": "Asalnya dari Cyprus."
+  },
+  {
+   "k": "wf2-075",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Italian cheese is soft and made from whey?",
+   "ms": "Keju Itali manakah lembut dan dibuat daripada air dadih?",
+   "o": [
+    [
+     "Parmesan",
+     "Parmesan"
+    ],
+    [
+     "Gorgonzola",
+     "Gorgonzola"
+    ],
+    [
+     "Pecorino",
+     "Pecorino"
+    ],
+    [
+     "Ricotta",
+     "Ricotta"
+    ]
+   ],
+   "a": 3,
+   "xe": "'Ricotta' means 're-cooked'.",
+   "xm": "'Ricotta' bermaksud 'dimasak semula'."
+  },
+  {
+   "k": "wf2-076",
+   "t": "MC",
+   "d": "H",
+   "en": "Which blue Italian cheese is named after a town near Milan?",
+   "ms": "Keju biru Itali manakah dinamakan sempena sebuah pekan dekat Milan?",
+   "o": [
+    [
+     "Gorgonzola",
+     "Gorgonzola"
+    ],
+    [
+     "Asiago",
+     "Asiago"
+    ],
+    [
+     "Taleggio",
+     "Taleggio"
+    ],
+    [
+     "Pecorino",
+     "Pecorino"
+    ]
+   ],
+   "a": 0,
+   "xe": "Made from cow's milk.",
+   "xm": "Dibuat daripada susu lembu."
+  },
+  {
+   "k": "wf2-077",
+   "t": "TF",
+   "d": "H",
+   "en": "Pho is usually served with rice noodles.",
+   "ms": "Pho biasanya dihidang dengan mi beras.",
+   "a": true,
+   "xe": "Flat rice noodles called bánh phở.",
+   "xm": "Mi beras leper dipanggil bánh phở."
+  },
+  {
+   "k": "wf2-078",
+   "t": "TF",
+   "d": "H",
+   "en": "Gelato usually has less air than American ice cream.",
+   "ms": "Gelato biasanya kurang udara berbanding aiskrim Amerika.",
+   "a": true,
+   "xe": "It is churned more slowly.",
+   "xm": "Ia dikacau lebih perlahan."
+  },
+  {
+   "k": "wf2-079",
+   "t": "TF",
+   "d": "H",
+   "en": "Naan is traditionally cooked in a frying pan.",
+   "ms": "Naan secara tradisi dimasak dalam kuali.",
+   "a": false,
+   "xe": "It is baked in a tandoor oven.",
+   "xm": "Ia dibakar dalam ketuhar tandoor."
+  },
+  {
+   "k": "wf2-080",
+   "t": "TF",
+   "d": "H",
+   "en": "Basmati rice is short-grain.",
+   "ms": "Beras basmati berbutir pendek.",
+   "a": false,
+   "xe": "Basmati is long-grain.",
+   "xm": "Basmati berbutir panjang."
+  },
+  {
+   "k": "wf2-081",
+   "t": "TF",
+   "d": "H",
+   "en": "Dim sum is traditionally served with tea.",
+   "ms": "Dim sum secara tradisi dihidang bersama teh.",
+   "a": true,
+   "xe": "The meal is called 'yum cha', 'drink tea'.",
+   "xm": "Hidangan ini dipanggil 'yum cha', 'minum teh'."
+  },
+  {
+   "k": "wf2-082",
+   "t": "TF",
+   "d": "H",
+   "en": "Kimchi is usually eaten fresh without fermenting.",
+   "ms": "Kimchi biasanya dimakan segar tanpa diperam.",
+   "a": false,
+   "xe": "Kimchi is fermented.",
+   "xm": "Kimchi diperam."
+  },
+  {
+   "k": "wf2-083",
+   "t": "TF",
+   "d": "H",
+   "en": "Ketchup was once sold as a medicine.",
+   "ms": "Sos tomato pernah dijual sebagai ubat.",
+   "a": true,
+   "xe": "In the 1830s in the United States.",
+   "xm": "Pada 1830-an di Amerika Syarikat."
+  },
+  {
+   "k": "wf2-084",
+   "t": "TF",
+   "d": "H",
+   "en": "White chocolate contains cocoa solids.",
+   "ms": "Coklat putih mengandungi pepejal koko.",
+   "a": false,
+   "xe": "It contains cocoa butter but no cocoa solids.",
+   "xm": "Ia mengandungi mentega koko tetapi tiada pepejal koko."
+  },
+  {
+   "k": "wf2-085",
+   "t": "TF",
+   "d": "H",
+   "en": "Strawberries have seeds on the outside.",
+   "ms": "Strawberi mempunyai biji di luar.",
+   "a": true,
+   "xe": "About 200 per berry.",
+   "xm": "Kira-kira 200 sebiji."
+  },
+  {
+   "k": "wf2-086",
+   "t": "TF",
+   "d": "H",
+   "en": "Avocados ripen faster in a paper bag.",
+   "ms": "Avokado masak lebih cepat dalam beg kertas.",
+   "a": true,
+   "xe": "Trapped ethylene gas speeds ripening.",
+   "xm": "Gas etilena yang terperangkap mempercepatkan pemasakan."
+  },
+  {
+   "k": "wf2-087",
+   "t": "TF",
+   "d": "H",
+   "en": "Brown eggs are more nutritious than white eggs.",
+   "ms": "Telur perang lebih berkhasiat daripada telur putih.",
+   "a": false,
+   "xe": "Shell colour depends on the hen's breed.",
+   "xm": "Warna kulit bergantung kepada baka ayam."
+  },
+  {
+   "k": "wf2-088",
+   "t": "TF",
+   "d": "H",
+   "en": "Sushi rice is seasoned with vinegar.",
+   "ms": "Nasi sushi diperisakan dengan cuka.",
+   "a": true,
+   "xe": "Rice vinegar, sugar and salt.",
+   "xm": "Cuka beras, gula dan garam."
+  },
+  {
+   "k": "wf2-089",
+   "t": "TF",
+   "d": "H",
+   "en": "Bubble tea originated in Taiwan.",
+   "ms": "Teh buih (bubble tea) berasal dari Taiwan.",
+   "a": true,
+   "xe": "Created in the 1980s.",
+   "xm": "Dicipta pada 1980-an."
+  },
+  {
+   "k": "wf2-090",
+   "t": "TF",
+   "d": "H",
+   "en": "Hummus is made mainly from lentils.",
+   "ms": "Hummus dibuat terutamanya daripada lentil.",
+   "a": false,
+   "xe": "Hummus is made from chickpeas.",
+   "xm": "Hummus dibuat daripada kacang kuda."
+  },
+  {
+   "k": "wf2-091",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many grams are in a kilogram?",
+   "ms": "Berapakah gram dalam satu kilogram?",
+   "a": 1000,
+   "xe": "1 kg = 1,000 g.",
+   "xm": "1 kg = 1,000 g."
+  },
+  {
+   "k": "wf2-092",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many millilitres are in a litre?",
+   "ms": "Berapakah mililiter dalam satu liter?",
+   "a": 1000,
+   "xe": "1 L = 1,000 mL.",
+   "xm": "1 L = 1,000 mL."
+  },
+  {
+   "k": "wf2-093",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country is 'pastel de choclo', a corn pie, from?",
+   "ms": "Dari negara manakah 'pastel de choclo', pai jagung?",
+   "o": [
+    [
+     "Spain",
+     "Sepanyol"
+    ],
+    [
+     "Italy",
+     "Itali"
+    ],
+    [
+     "Portugal",
+     "Portugal"
+    ],
+    [
+     "Chile",
+     "Chile"
+    ]
+   ],
+   "a": 3,
+   "xe": "Similar dishes exist in Peru and Bolivia.",
+   "xm": "Hidangan serupa wujud di Peru dan Bolivia."
+  },
+  {
+   "k": "wf2-094",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country is famous for 'pupusas', stuffed corn flatbreads?",
+   "ms": "Negara manakah terkenal dengan 'pupusas', roti jagung berinti?",
+   "o": [
+    [
+     "El Salvador",
+     "El Salvador"
+    ],
+    [
+     "Chile",
+     "Chile"
+    ],
+    [
+     "Spain",
+     "Sepanyol"
+    ],
+    [
+     "Cuba",
+     "Cuba"
+    ]
+   ],
+   "a": 0,
+   "xe": "The national dish of El Salvador.",
+   "xm": "Hidangan kebangsaan El Salvador."
+  },
+  {
+   "k": "wf2-095",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country is 'bobotie', spiced minced meat with an egg topping, from?",
+   "ms": "Dari negara manakah 'bobotie', daging cincang berempah dengan lapisan telur?",
+   "o": [
+    [
+     "South Africa",
+     "Afrika Selatan"
+    ],
+    [
+     "Kenya",
+     "Kenya"
+    ],
+    [
+     "Nigeria",
+     "Nigeria"
+    ],
+    [
+     "Egypt",
+     "Mesir"
+    ]
+   ],
+   "a": 0,
+   "xe": "Influenced by Cape Malay cooking.",
+   "xm": "Dipengaruhi masakan Melayu Cape."
+  },
+  {
+   "k": "wf2-096",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country is 'koshari', lentils, rice and pasta with tomato sauce, from?",
+   "ms": "Dari negara manakah 'koshari', lentil, nasi dan pasta dengan sos tomato?",
+   "o": [
+    [
+     "Lebanon",
+     "Lubnan"
+    ],
+    [
+     "Iran",
+     "Iran"
+    ],
+    [
+     "Egypt",
+     "Mesir"
+    ],
+    [
+     "Morocco",
+     "Maghribi"
+    ]
+   ],
+   "a": 2,
+   "xe": "Egypt's national dish.",
+   "xm": "Hidangan kebangsaan Mesir."
+  },
+  {
+   "k": "wf2-097",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country is famous for 'ful medames', stewed fava beans?",
+   "ms": "Negara manakah terkenal dengan 'ful medames', kacang fava direbus?",
+   "o": [
+    [
+     "Greece",
+     "Greece"
+    ],
+    [
+     "Spain",
+     "Sepanyol"
+    ],
+    [
+     "Egypt",
+     "Mesir"
+    ],
+    [
+     "India",
+     "India"
+    ]
+   ],
+   "a": 2,
+   "xe": "A common breakfast.",
+   "xm": "Sarapan biasa."
+  },
+  {
+   "k": "wf2-098",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country is 'jerk chicken' from?",
+   "ms": "Dari negara manakah 'ayam jerk'?",
+   "o": [
+    [
+     "Cuba",
+     "Cuba"
+    ],
+    [
+     "Mexico",
+     "Mexico"
+    ],
+    [
+     "Jamaica",
+     "Jamaica"
+    ],
+    [
+     "Brazil",
+     "Brazil"
+    ]
+   ],
+   "a": 2,
+   "xe": "Spiced with allspice and Scotch bonnet chillies.",
+   "xm": "Berempah dengan lada sulah dan cili Scotch bonnet."
+  },
+  {
+   "k": "wf2-099",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country is famous for 'moqueca', a fish stew with coconut milk?",
+   "ms": "Negara manakah terkenal dengan 'moqueca', rebusan ikan dengan santan?",
+   "o": [
+    [
+     "Angola",
+     "Angola"
+    ],
+    [
+     "Portugal",
+     "Portugal"
+    ],
+    [
+     "Philippines",
+     "Filipina"
+    ],
+    [
+     "Brazil",
+     "Brazil"
+    ]
+   ],
+   "a": 3,
+   "xe": "Especially from Bahia.",
+   "xm": "Terutamanya dari Bahia."
+  },
+  {
+   "k": "wf2-100",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country's national dish is 'ropa vieja', shredded beef?",
+   "ms": "Hidangan kebangsaan negara manakah 'ropa vieja', daging carik?",
+   "o": [
+    [
+     "Mexico",
+     "Mexico"
+    ],
+    [
+     "Peru",
+     "Peru"
+    ],
+    [
+     "Cuba",
+     "Cuba"
+    ],
+    [
+     "Argentina",
+     "Argentina"
+    ]
+   ],
+   "a": 2,
+   "xe": "Means 'old clothes'.",
+   "xm": "Bermaksud 'pakaian lama'."
+  },
+  {
+   "k": "wf2-101",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the French term for a light, airy egg dish that rises in the oven?",
+   "ms": "Apakah istilah Perancis bagi hidangan telur ringan dan gebu yang naik dalam ketuhar?",
+   "o": [
+    [
+     "Quiche",
+     "Quiche"
+    ],
+    [
+     "Crêpe",
+     "Crêpe"
+    ],
+    [
+     "Clafoutis",
+     "Clafoutis"
+    ],
+    [
+     "Soufflé",
+     "Soufflé"
+    ]
+   ],
+   "a": 3,
+   "xe": "It collapses soon after leaving the oven.",
+   "xm": "Ia kempis tidak lama selepas keluar dari ketuhar."
+  },
+  {
+   "k": "wf2-102",
+   "t": "MC",
+   "d": "X",
+   "en": "Which French cooking term means to cook gently in a water bath at controlled temperature?",
+   "ms": "Istilah masakan Perancis manakah bermaksud memasak perlahan dalam rendaman air pada suhu terkawal?",
+   "o": [
+    [
+     "Sauté",
+     "Sauté"
+    ],
+    [
+     "Julienne",
+     "Julienne"
+    ],
+    [
+     "Flambé",
+     "Flambé"
+    ],
+    [
+     "Bain-marie",
+     "Bain-marie"
+    ]
+   ],
+   "a": 3,
+   "xe": "Used for custards and melting chocolate.",
+   "xm": "Digunakan untuk kastard dan mencairkan coklat."
+  },
+  {
+   "k": "wf2-103",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'julienne' mean in cooking?",
+   "ms": "Apakah maksud 'julienne' dalam masakan?",
+   "o": [
+    [
+     "Cooking in butter",
+     "Memasak dalam mentega"
+    ],
+    [
+     "Setting food on fire",
+     "Membakar makanan"
+    ],
+    [
+     "Cutting into thin matchsticks",
+     "Memotong menjadi batang mancis nipis"
+    ],
+    [
+     "Mashing",
+     "Melenyek"
+    ]
+   ],
+   "a": 2,
+   "xe": "Often used for carrots.",
+   "xm": "Sering digunakan untuk lobak merah."
+  },
+  {
+   "k": "wf2-104",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'flambé' mean?",
+   "ms": "Apakah maksud 'flambé'?",
+   "o": [
+    [
+     "Boiling slowly",
+     "Merebus perlahan"
+    ],
+    [
+     "Chopping finely",
+     "Mencincang halus"
+    ],
+    [
+     "Freezing quickly",
+     "Membekukan cepat"
+    ],
+    [
+     "Briefly setting food alight with spirit",
+     "Menyalakan makanan seketika dengan alkohol"
+    ]
+   ],
+   "a": 3,
+   "xe": "The alcohol burns off.",
+   "xm": "Alkohol terbakar habis."
+  },
+  {
+   "k": "wf2-105",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'blanching' vegetables mean?",
+   "ms": "Apakah maksud 'mencelur' sayur?",
+   "o": [
+    [
+     "Pickling",
+     "Menjeruk"
+    ],
+    [
+     "Frying in deep oil",
+     "Menggoreng dalam minyak banyak"
+    ],
+    [
+     "Briefly boiling then cooling in ice water",
+     "Merebus seketika kemudian menyejukkan dalam air ais"
+    ],
+    [
+     "Roasting slowly",
+     "Memanggang perlahan"
+    ]
+   ],
+   "a": 2,
+   "xe": "Keeps colour bright.",
+   "xm": "Mengekalkan warna terang."
+  },
+  {
+   "k": "wf2-106",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'mirepoix'?",
+   "ms": "Apakah 'mirepoix'?",
+   "o": [
+    [
+     "A cheese sauce",
+     "Sos keju"
+    ],
+    [
+     "A soup",
+     "Sup"
+    ],
+    [
+     "A pastry",
+     "Pastri"
+    ],
+    [
+     "Diced onion, carrot and celery",
+     "Bawang, lobak merah dan saderi dipotong dadu"
+    ]
+   ],
+   "a": 3,
+   "xe": "The French base of many dishes.",
+   "xm": "Asas Perancis bagi banyak hidangan."
+  },
+  {
+   "k": "wf2-107",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the Cajun 'holy trinity' of vegetables?",
+   "ms": "Apakah 'trinity suci' sayur masakan Cajun?",
+   "o": [
+    [
+     "Tomato, garlic and basil",
+     "Tomato, bawang putih dan selasih"
+    ],
+    [
+     "Carrot, onion and leek",
+     "Lobak, bawang dan daun bawang"
+    ],
+    [
+     "Onion, garlic and ginger",
+     "Bawang, bawang putih dan halia"
+    ],
+    [
+     "Onion, celery and bell pepper",
+     "Bawang, saderi dan lada benggala"
+    ]
+   ],
+   "a": 3,
+   "xe": "A Louisiana twist on mirepoix.",
+   "xm": "Variasi Louisiana bagi mirepoix."
+  },
+  {
+   "k": "wf2-108",
+   "t": "MC",
+   "d": "X",
+   "en": "What is 'umami'?",
+   "ms": "Apakah 'umami'?",
+   "o": [
+    [
+     "A savoury taste",
+     "Rasa sedap/gurih"
+    ],
+    [
+     "A Japanese knife",
+     "Pisau Jepun"
+    ],
+    [
+     "A sweet sauce",
+     "Sos manis"
+    ],
+    [
+     "A type of seaweed",
+     "Sejenis rumpai laut"
+    ]
+   ],
+   "a": 0,
+   "xe": "The fifth basic taste.",
+   "xm": "Rasa asas kelima."
+  },
+  {
+   "k": "wf2-109",
+   "t": "MC",
+   "d": "X",
+   "en": "Which scientist identified umami in 1908?",
+   "ms": "Saintis manakah mengenal pasti umami pada 1908?",
+   "o": [
+    [
+     "Antoine Lavoisier",
+     "Antoine Lavoisier"
+    ],
+    [
+     "Kikunae Ikeda",
+     "Kikunae Ikeda"
+    ],
+    [
+     "Harold McGee",
+     "Harold McGee"
+    ],
+    [
+     "Louis Pasteur",
+     "Louis Pasteur"
+    ]
+   ],
+   "a": 1,
+   "xe": "He found glutamate in kombu broth.",
+   "xm": "Beliau menemui glutamat dalam kuah kombu."
+  },
+  {
+   "k": "wf2-110",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the chemical reaction that browns seared meat and toast?",
+   "ms": "Apakah tindak balas kimia yang memerangkan daging dibakar dan roti bakar?",
+   "o": [
+    [
+     "Oxidation",
+     "Pengoksidaan"
+    ],
+    [
+     "Caramelisation",
+     "Pengkaramelan"
+    ],
+    [
+     "Fermentation",
+     "Penapaian"
+    ],
+    [
+     "Maillard reaction",
+     "Tindak balas Maillard"
+    ]
+   ],
+   "a": 3,
+   "xe": "Between amino acids and sugars.",
+   "xm": "Antara asid amino dan gula."
+  },
+  {
+   "k": "wf2-111",
+   "t": "MC",
+   "d": "X",
+   "en": "What does yeast produce that makes bread rise?",
+   "ms": "Apakah yang dihasilkan yis untuk menaikkan roti?",
+   "o": [
+    [
+     "Steam only",
+     "Wap sahaja"
+    ],
+    [
+     "Carbon dioxide",
+     "Karbon dioksida"
+    ],
+    [
+     "Oxygen",
+     "Oksigen"
+    ],
+    [
+     "Nitrogen",
+     "Nitrogen"
+    ]
+   ],
+   "a": 1,
+   "xe": "Through fermentation of sugars.",
+   "xm": "Melalui penapaian gula."
+  },
+  {
+   "k": "wf2-112",
+   "t": "MC",
+   "d": "X",
+   "en": "Which protein forms the stretchy network in bread dough?",
+   "ms": "Protein manakah membentuk rangkaian kenyal dalam doh roti?",
+   "o": [
+    [
+     "Gluten",
+     "Gluten"
+    ],
+    [
+     "Albumin",
+     "Albumin"
+    ],
+    [
+     "Collagen",
+     "Kolagen"
+    ],
+    [
+     "Casein",
+     "Kasein"
+    ]
+   ],
+   "a": 0,
+   "xe": "Formed from wheat proteins when kneaded.",
+   "xm": "Terbentuk daripada protein gandum apabila diuli."
+  },
+  {
+   "k": "wf2-113",
+   "t": "MC",
+   "d": "X",
+   "en": "Which bacteria-based starter is used for traditional sourdough?",
+   "ms": "Bahan pemula berasaskan bakteria manakah digunakan untuk roti masam tradisional?",
+   "o": [
+    [
+     "Baking soda",
+     "Soda penaik"
+    ],
+    [
+     "A sourdough starter (wild yeast and lactobacilli)",
+     "Pemula masam (yis liar dan laktobasilus)"
+    ],
+    [
+     "Instant yeast only",
+     "Yis segera sahaja"
+    ],
+    [
+     "Baking powder",
+     "Serbuk penaik"
+    ]
+   ],
+   "a": 1,
+   "xe": "It gives the tangy flavour.",
+   "xm": "Ia memberi rasa masam."
+  },
+  {
+   "k": "wf2-114",
+   "t": "MC",
+   "d": "X",
+   "en": "Which mould is used to make Roquefort and other blue cheeses?",
+   "ms": "Kulat manakah digunakan untuk membuat Roquefort dan keju biru lain?",
+   "o": [
+    [
+     "Penicillium roqueforti",
+     "Penicillium roqueforti"
+    ],
+    [
+     "Rhizopus",
+     "Rhizopus"
+    ],
+    [
+     "Saccharomyces",
+     "Saccharomyces"
+    ],
+    [
+     "Aspergillus oryzae",
+     "Aspergillus oryzae"
+    ]
+   ],
+   "a": 0,
+   "xe": "Related to the penicillin mould.",
+   "xm": "Berkait dengan kulat penisilin."
+  },
+  {
+   "k": "wf2-115",
+   "t": "MC",
+   "d": "X",
+   "en": "Which mould, called 'koji', is used to make soy sauce and miso?",
+   "ms": "Kulat manakah, dipanggil 'koji', digunakan untuk membuat kicap dan miso?",
+   "o": [
+    [
+     "Rhizopus oligosporus",
+     "Rhizopus oligosporus"
+    ],
+    [
+     "Penicillium roqueforti",
+     "Penicillium roqueforti"
+    ],
+    [
+     "Aspergillus oryzae",
+     "Aspergillus oryzae"
+    ],
+    [
+     "Candida",
+     "Candida"
+    ]
+   ],
+   "a": 2,
+   "xe": "Japan's 'national fungus'.",
+   "xm": "'Kulat kebangsaan' Jepun."
+  },
+  {
+   "k": "wf2-116",
+   "t": "MC",
+   "d": "X",
+   "en": "Which mould is used to make Indonesian tempeh?",
+   "ms": "Kulat manakah digunakan untuk membuat tempe Indonesia?",
+   "o": [
+    [
+     "Saccharomyces",
+     "Saccharomyces"
+    ],
+    [
+     "Penicillium",
+     "Penicillium"
+    ],
+    [
+     "Rhizopus",
+     "Rhizopus"
+    ],
+    [
+     "Aspergillus",
+     "Aspergillus"
+    ]
+   ],
+   "a": 2,
+   "xe": "It binds soybeans into a cake.",
+   "xm": "Ia mengikat kacang soya menjadi kek."
+  },
+  {
+   "k": "wf2-117",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the main sugar in milk?",
+   "ms": "Apakah gula utama dalam susu?",
+   "o": [
+    [
+     "Fructose",
+     "Fruktosa"
+    ],
+    [
+     "Lactose",
+     "Laktosa"
+    ],
+    [
+     "Maltose",
+     "Maltosa"
+    ],
+    [
+     "Sucrose",
+     "Sukrosa"
+    ]
+   ],
+   "a": 1,
+   "xe": "Lactose intolerance is common in Asia.",
+   "xm": "Intoleransi laktosa biasa di Asia."
+  },
+  {
+   "k": "wf2-118",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the main sugar in fruit?",
+   "ms": "Apakah gula utama dalam buah?",
+   "o": [
+    [
+     "Maltose",
+     "Maltosa"
+    ],
+    [
+     "Lactose",
+     "Laktosa"
+    ],
+    [
+     "Fructose",
+     "Fruktosa"
+    ],
+    [
+     "Galactose",
+     "Galaktosa"
+    ]
+   ],
+   "a": 2,
+   "xe": "Also in honey.",
+   "xm": "Juga dalam madu."
+  },
+  {
+   "k": "wf2-119",
+   "t": "MC",
+   "d": "X",
+   "en": "What is table sugar chemically called?",
+   "ms": "Apakah nama kimia gula meja?",
+   "o": [
+    [
+     "Sucrose",
+     "Sukrosa"
+    ],
+    [
+     "Glucose",
+     "Glukosa"
+    ],
+    [
+     "Fructose",
+     "Fruktosa"
+    ],
+    [
+     "Lactose",
+     "Laktosa"
+    ]
+   ],
+   "a": 0,
+   "xe": "Made of glucose and fructose.",
+   "xm": "Terdiri daripada glukosa dan fruktosa."
+  },
+  {
+   "k": "wf2-120",
+   "t": "MC",
+   "d": "X",
+   "en": "Which compound makes chillies hot?",
+   "ms": "Sebatian manakah menjadikan cili pedas?",
+   "o": [
+    [
+     "Allicin",
+     "Alisin"
+    ],
+    [
+     "Piperine",
+     "Piperina"
+    ],
+    [
+     "Capsaicin",
+     "Kapsaisin"
+    ],
+    [
+     "Gingerol",
+     "Gingerol"
+    ]
+   ],
+   "a": 2,
+   "xe": "Measured in Scoville units.",
+   "xm": "Diukur dalam unit Scoville."
+  },
+  {
+   "k": "wf2-121",
+   "t": "MC",
+   "d": "X",
+   "en": "Which compound gives black pepper its bite?",
+   "ms": "Sebatian manakah memberi rasa pedas lada hitam?",
+   "o": [
+    [
+     "Capsaicin",
+     "Kapsaisin"
+    ],
+    [
+     "Piperine",
+     "Piperina"
+    ],
+    [
+     "Curcumin",
+     "Kurkumin"
+    ],
+    [
+     "Menthol",
+     "Mentol"
+    ]
+   ],
+   "a": 1,
+   "xe": "Black pepper comes from India's Malabar coast.",
+   "xm": "Lada hitam berasal dari pantai Malabar India."
+  },
+  {
+   "k": "wf2-122",
+   "t": "MC",
+   "d": "X",
+   "en": "Which compound gives turmeric its yellow colour?",
+   "ms": "Sebatian manakah memberi warna kuning kunyit?",
+   "o": [
+    [
+     "Chlorophyll",
+     "Klorofil"
+    ],
+    [
+     "Anthocyanin",
+     "Antosianin"
+    ],
+    [
+     "Curcumin",
+     "Kurkumin"
+    ],
+    [
+     "Carotene",
+     "Karotena"
+    ]
+   ],
+   "a": 2,
+   "xe": "Used as a natural dye.",
+   "xm": "Digunakan sebagai pewarna semula jadi."
+  },
+  {
+   "k": "wf2-123",
+   "t": "MC",
+   "d": "X",
+   "en": "Which compound in garlic forms when it is crushed?",
+   "ms": "Sebatian manakah dalam bawang putih terbentuk apabila ia ditumbuk?",
+   "o": [
+    [
+     "Allicin",
+     "Alisin"
+    ],
+    [
+     "Piperine",
+     "Piperina"
+    ],
+    [
+     "Capsaicin",
+     "Kapsaisin"
+    ],
+    [
+     "Menthol",
+     "Mentol"
+    ]
+   ],
+   "a": 0,
+   "xe": "It gives the sharp smell.",
+   "xm": "Ia memberi bau tajam."
+  },
+  {
+   "k": "wf2-124",
+   "t": "MC",
+   "d": "X",
+   "en": "Which chilli was once officially the world's hottest, developed in South Carolina?",
+   "ms": "Cili manakah pernah rasmi paling pedas di dunia, dibangunkan di South Carolina?",
+   "o": [
+    [
+     "Carolina Reaper",
+     "Carolina Reaper"
+    ],
+    [
+     "Habanero",
+     "Habanero"
+    ],
+    [
+     "Scotch bonnet",
+     "Scotch bonnet"
+    ],
+    [
+     "Ghost pepper (bhut jolokia)",
+     "Ghost pepper (bhut jolokia)"
+    ]
+   ],
+   "a": 0,
+   "xe": "Overtaken by Pepper X in 2023.",
+   "xm": "Diatasi oleh Pepper X pada 2023."
+  },
+  {
+   "k": "wf2-125",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Indian chilli was the first to pass one million Scoville units?",
+   "ms": "Cili India manakah pertama melepasi sejuta unit Scoville?",
+   "o": [
+    [
+     "Kashmiri chilli",
+     "Cili Kashmir"
+    ],
+    [
+     "Guntur chilli",
+     "Cili Guntur"
+    ],
+    [
+     "Bird's eye chilli",
+     "Cili padi"
+    ],
+    [
+     "Bhut jolokia (ghost pepper)",
+     "Bhut jolokia (ghost pepper)"
+    ]
+   ],
+   "a": 3,
+   "xe": "Recognised in 2007.",
+   "xm": "Diiktiraf pada 2007."
+  },
+  {
+   "k": "wf2-126",
+   "t": "MC",
+   "d": "X",
+   "en": "Which fruit contains an enzyme, bromelain, that tenderises meat?",
+   "ms": "Buah manakah mengandungi enzim bromelain yang melembutkan daging?",
+   "o": [
+    [
+     "Mango",
+     "Mangga"
+    ],
+    [
+     "Pineapple",
+     "Nanas"
+    ],
+    [
+     "Papaya",
+     "Betik"
+    ],
+    [
+     "Banana",
+     "Pisang"
+    ]
+   ],
+   "a": 1,
+   "xe": "It can make your tongue tingle.",
+   "xm": "Ia boleh membuat lidah terasa menggeletek."
+  },
+  {
+   "k": "wf2-127",
+   "t": "MC",
+   "d": "X",
+   "en": "Which fruit contains papain, used as a meat tenderiser?",
+   "ms": "Buah manakah mengandungi papain, digunakan sebagai pelembut daging?",
+   "o": [
+    [
+     "Papaya",
+     "Betik"
+    ],
+    [
+     "Guava",
+     "Jambu batu"
+    ],
+    [
+     "Kiwi",
+     "Kiwi"
+    ],
+    [
+     "Pineapple",
+     "Nanas"
+    ]
+   ],
+   "a": 0,
+   "xe": "Unripe papaya has the most.",
+   "xm": "Betik muda paling banyak."
+  },
+  {
+   "k": "wf2-128",
+   "t": "MC",
+   "d": "X",
+   "en": "Which tropical fruit has a spiky red skin and white flesh, related to lychee?",
+   "ms": "Buah tropika manakah berkulit merah berbulu dan isi putih, berkait dengan laici?",
+   "o": [
+    [
+     "Mangosteen",
+     "Manggis"
+    ],
+    [
+     "Longan",
+     "Mata kucing"
+    ],
+    [
+     "Salak",
+     "Salak"
+    ],
+    [
+     "Rambutan",
+     "Rambutan"
+    ]
+   ],
+   "a": 3,
+   "xe": "'Rambut' means hair in Malay.",
+   "xm": "'Rambut' dalam bahasa Melayu."
+  },
+  {
+   "k": "wf2-129",
+   "t": "MC",
+   "d": "X",
+   "en": "Which fruit, related to lychee, is called 'dragon eye' in Chinese?",
+   "ms": "Buah manakah, berkait dengan laici, digelar 'mata naga' dalam bahasa Cina?",
+   "o": [
+    [
+     "Longan",
+     "Mata kucing"
+    ],
+    [
+     "Rambutan",
+     "Rambutan"
+    ],
+    [
+     "Dragon fruit",
+     "Buah naga"
+    ],
+    [
+     "Mangosteen",
+     "Manggis"
+    ]
+   ],
+   "a": 0,
+   "xe": "Often dried for desserts.",
+   "xm": "Sering dikeringkan untuk pencuci mulut."
+  },
+  {
+   "k": "wf2-130",
+   "t": "MC",
+   "d": "X",
+   "en": "Which fruit, also called 'pitaya', comes from a cactus?",
+   "ms": "Buah manakah, juga dipanggil 'pitaya', datang daripada kaktus?",
+   "o": [
+    [
+     "Star fruit",
+     "Belimbing"
+    ],
+    [
+     "Jackfruit",
+     "Nangka"
+    ],
+    [
+     "Soursop",
+     "Durian belanda"
+    ],
+    [
+     "Dragon fruit",
+     "Buah naga"
+    ]
+   ],
+   "a": 3,
+   "xe": "Flesh can be white or red.",
+   "xm": "Isinya boleh putih atau merah."
+  },
+  {
+   "k": "wf2-131",
+   "t": "MC",
+   "d": "X",
+   "en": "Which fruit is the largest tree-borne fruit in the world?",
+   "ms": "Buah manakah buah pokok terbesar di dunia?",
+   "o": [
+    [
+     "Jackfruit",
+     "Nangka"
+    ],
+    [
+     "Durian",
+     "Durian"
+    ],
+    [
+     "Watermelon",
+     "Tembikai"
+    ],
+    [
+     "Breadfruit",
+     "Sukun"
+    ]
+   ],
+   "a": 0,
+   "xe": "Can weigh up to about 50 kg.",
+   "xm": "Boleh mencecah kira-kira 50 kg."
+  },
+  {
+   "k": "wf2-132",
+   "t": "MC",
+   "d": "X",
+   "en": "Which fruit is known as 'snake fruit' for its scaly skin?",
+   "ms": "Buah manakah dikenali sebagai 'buah ular' kerana kulitnya bersisik?",
+   "o": [
+    [
+     "Mangosteen",
+     "Manggis"
+    ],
+    [
+     "Salak",
+     "Salak"
+    ],
+    [
+     "Rambutan",
+     "Rambutan"
+    ],
+    [
+     "Langsat",
+     "Langsat"
+    ]
+   ],
+   "a": 1,
+   "xe": "Common in Indonesia.",
+   "xm": "Biasa di Indonesia."
+  },
+  {
+   "k": "wf2-133",
+   "t": "MC",
+   "d": "X",
+   "en": "Which star-shaped fruit is sliced into stars?",
+   "ms": "Buah manakah dipotong menjadi bentuk bintang?",
+   "o": [
+    [
+     "Star fruit (carambola)",
+     "Belimbing besi"
+    ],
+    [
+     "Dragon fruit",
+     "Buah naga"
+    ],
+    [
+     "Kiwi",
+     "Kiwi"
+    ],
+    [
+     "Guava",
+     "Jambu batu"
+    ]
+   ],
+   "a": 0,
+   "xe": "People with kidney disease should avoid it.",
+   "xm": "Pesakit buah pinggang patut mengelakkannya."
+  },
+  {
+   "k": "wf2-134",
+   "t": "MC",
+   "d": "X",
+   "en": "Which green, spiky fruit is called 'durian belanda' in Malay?",
+   "ms": "Buah hijau berduri manakah dipanggil 'durian belanda'?",
+   "o": [
+    [
+     "Jackfruit",
+     "Nangka"
+    ],
+    [
+     "Breadfruit",
+     "Sukun"
+    ],
+    [
+     "Soursop",
+     "Durian belanda"
+    ],
+    [
+     "Cempedak",
+     "Cempedak"
+    ]
+   ],
+   "a": 2,
+   "xe": "It is not related to durian.",
+   "xm": "Ia tiada kaitan dengan durian."
+  },
+  {
+   "k": "wf2-135",
+   "t": "MC",
+   "d": "X",
+   "en": "Which fruit is the source of the Brazilian superfood bowl 'açaí'?",
+   "ms": "Buah manakah sumber mangkuk makanan 'açaí' dari Brazil?",
+   "o": [
+    [
+     "Açaí palm berry",
+     "Beri palma açaí"
+    ],
+    [
+     "Blueberry",
+     "Beri biru"
+    ],
+    [
+     "Acerola",
+     "Acerola"
+    ],
+    [
+     "Goji berry",
+     "Beri goji"
+    ]
+   ],
+   "a": 0,
+   "xe": "From Amazon palms.",
+   "xm": "Daripada palma Amazon."
+  },
+  {
+   "k": "wf2-136",
+   "t": "MC",
+   "d": "X",
+   "en": "Which fruit is 'kiwifruit' originally from?",
+   "ms": "Dari manakah asal buah kiwi?",
+   "o": [
+    [
+     "New Zealand",
+     "New Zealand"
+    ],
+    [
+     "China",
+     "China"
+    ],
+    [
+     "Australia",
+     "Australia"
+    ],
+    [
+     "Chile",
+     "Chile"
+    ]
+   ],
+   "a": 1,
+   "xe": "Once called 'Chinese gooseberry'.",
+   "xm": "Pernah dipanggil 'Chinese gooseberry'."
+  },
+  {
+   "k": "wf2-137",
+   "t": "MC",
+   "d": "X",
+   "en": "Which nut is the seed of a tree in the Amazon and grows inside a hard pod?",
+   "ms": "Kacang manakah biji pokok di Amazon dan tumbuh dalam buah keras?",
+   "o": [
+    [
+     "Brazil nut",
+     "Kacang Brazil"
+    ],
+    [
+     "Macadamia",
+     "Macadamia"
+    ],
+    [
+     "Pecan",
+     "Pecan"
+    ],
+    [
+     "Walnut",
+     "Walnut"
+    ]
+   ],
+   "a": 0,
+   "xe": "Each pod has about 8–24 nuts.",
+   "xm": "Setiap buah mempunyai kira-kira 8–24 biji."
+  },
+  {
+   "k": "wf2-138",
+   "t": "MC",
+   "d": "X",
+   "en": "Which nut is native to Australia?",
+   "ms": "Kacang manakah berasal dari Australia?",
+   "o": [
+    [
+     "Almond",
+     "Badam"
+    ],
+    [
+     "Pistachio",
+     "Pistasio"
+    ],
+    [
+     "Macadamia",
+     "Macadamia"
+    ],
+    [
+     "Cashew",
+     "Gajus"
+    ]
+   ],
+   "a": 2,
+   "xe": "Also called Queensland nut.",
+   "xm": "Juga dipanggil kacang Queensland."
+  },
+  {
+   "k": "wf2-139",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country produces the most almonds?",
+   "ms": "Negara manakah menghasilkan badam paling banyak?",
+   "o": [
+    [
+     "Spain",
+     "Sepanyol"
+    ],
+    [
+     "Iran",
+     "Iran"
+    ],
+    [
+     "Italy",
+     "Itali"
+    ],
+    [
+     "United States",
+     "Amerika Syarikat"
+    ]
+   ],
+   "a": 3,
+   "xe": "Mostly from California.",
+   "xm": "Kebanyakannya dari California."
+  },
+  {
+   "k": "wf2-140",
+   "t": "MC",
+   "d": "X",
+   "en": "Which grain is couscous made from?",
+   "ms": "Couscous dibuat daripada bijirin apa?",
+   "o": [
+    [
+     "Corn",
+     "Jagung"
+    ],
+    [
+     "Durum wheat semolina",
+     "Semolina gandum durum"
+    ],
+    [
+     "Rice",
+     "Beras"
+    ],
+    [
+     "Barley",
+     "Barli"
+    ]
+   ],
+   "a": 1,
+   "xe": "Rolled into small granules.",
+   "xm": "Digulung menjadi butiran kecil."
+  },
+  {
+   "k": "wf2-141",
+   "t": "MC",
+   "d": "X",
+   "en": "Which grain is used to make Scottish porridge and oatcakes?",
+   "ms": "Bijirin manakah digunakan untuk bubur dan biskut oat Scotland?",
+   "o": [
+    [
+     "Rye",
+     "Rye"
+    ],
+    [
+     "Barley",
+     "Barli"
+    ],
+    [
+     "Oats",
+     "Oat"
+    ],
+    [
+     "Millet",
+     "Sekoi"
+    ]
+   ],
+   "a": 2,
+   "xe": "Rolled oats are flattened grains.",
+   "xm": "Oat gulung ialah bijirin dileperkan."
+  },
+  {
+   "k": "wf2-142",
+   "t": "MC",
+   "d": "X",
+   "en": "Which grain gives pumpernickel bread its dark colour?",
+   "ms": "Bijirin manakah memberi warna gelap roti pumpernickel?",
+   "o": [
+    [
+     "Oats",
+     "Oat"
+    ],
+    [
+     "Rye",
+     "Rye"
+    ],
+    [
+     "Wheat",
+     "Gandum"
+    ],
+    [
+     "Spelt",
+     "Spelt"
+    ]
+   ],
+   "a": 1,
+   "xe": "A German rye bread.",
+   "xm": "Roti rai Jerman."
+  },
+  {
+   "k": "wf2-143",
+   "t": "MC",
+   "d": "X",
+   "en": "Which grain is the main ingredient in polenta?",
+   "ms": "Bijirin manakah bahan utama polenta?",
+   "o": [
+    [
+     "Rice",
+     "Beras"
+    ],
+    [
+     "Barley",
+     "Barli"
+    ],
+    [
+     "Cornmeal",
+     "Tepung jagung"
+    ],
+    [
+     "Semolina",
+     "Semolina"
+    ]
+   ],
+   "a": 2,
+   "xe": "An Italian dish.",
+   "xm": "Hidangan Itali."
+  },
+  {
+   "k": "wf2-144",
+   "t": "MC",
+   "d": "X",
+   "en": "Which pasta shape's name means 'little ears'?",
+   "ms": "Bentuk pasta manakah bermaksud 'telinga kecil'?",
+   "o": [
+    [
+     "Penne",
+     "Penne"
+    ],
+    [
+     "Farfalle",
+     "Farfalle"
+    ],
+    [
+     "Fusilli",
+     "Fusilli"
+    ],
+    [
+     "Orecchiette",
+     "Orecchiette"
+    ]
+   ],
+   "a": 3,
+   "xe": "From Puglia.",
+   "xm": "Dari Puglia."
+  },
+  {
+   "k": "wf2-145",
+   "t": "MC",
+   "d": "X",
+   "en": "Which pasta shape's name means 'butterflies'?",
+   "ms": "Bentuk pasta manakah bermaksud 'rama-rama'?",
+   "o": [
+    [
+     "Orecchiette",
+     "Orecchiette"
+    ],
+    [
+     "Linguine",
+     "Linguine"
+    ],
+    [
+     "Rigatoni",
+     "Rigatoni"
+    ],
+    [
+     "Farfalle",
+     "Farfalle"
+    ]
+   ],
+   "a": 3,
+   "xe": "Often called bow-tie pasta.",
+   "xm": "Sering dipanggil pasta tali leher."
+  },
+  {
+   "k": "wf2-146",
+   "t": "MC",
+   "d": "X",
+   "en": "Which pasta shape's name means 'little tongues'?",
+   "ms": "Bentuk pasta manakah bermaksud 'lidah kecil'?",
+   "o": [
+    [
+     "Tagliatelle",
+     "Tagliatelle"
+    ],
+    [
+     "Linguine",
+     "Linguine"
+    ],
+    [
+     "Fettuccine",
+     "Fettuccine"
+    ],
+    [
+     "Vermicelli",
+     "Vermicelli"
+    ]
+   ],
+   "a": 1,
+   "xe": "Flatter than spaghetti.",
+   "xm": "Lebih leper daripada spageti."
+  },
+  {
+   "k": "wf2-147",
+   "t": "MC",
+   "d": "X",
+   "en": "Which pasta is shaped like rice grains?",
+   "ms": "Pasta manakah berbentuk butir beras?",
+   "o": [
+    [
+     "Orzo",
+     "Orzo"
+    ],
+    [
+     "Penne",
+     "Penne"
+    ],
+    [
+     "Gnocchi",
+     "Gnocchi"
+    ],
+    [
+     "Ditalini",
+     "Ditalini"
+    ]
+   ],
+   "a": 0,
+   "xe": "'Orzo' means barley.",
+   "xm": "'Orzo' bermaksud barli."
+  },
+  {
+   "k": "wf2-148",
+   "t": "MC",
+   "d": "X",
+   "en": "What are Italian potato dumplings called?",
+   "ms": "Apakah nama ladu kentang Itali?",
+   "o": [
+    [
+     "Ravioli",
+     "Ravioli"
+    ],
+    [
+     "Arancini",
+     "Arancini"
+    ],
+    [
+     "Tortellini",
+     "Tortellini"
+    ],
+    [
+     "Gnocchi",
+     "Gnocchi"
+    ]
+   ],
+   "a": 3,
+   "xe": "Often served with butter and sage.",
+   "xm": "Sering dihidang dengan mentega dan sage."
+  },
+  {
+   "k": "wf2-149",
+   "t": "MC",
+   "d": "X",
+   "en": "What are Sicilian fried rice balls called?",
+   "ms": "Apakah nama bebola nasi goreng Sicily?",
+   "o": [
+    [
+     "Polpette",
+     "Polpette"
+    ],
+    [
+     "Supplì",
+     "Supplì"
+    ],
+    [
+     "Arancini",
+     "Arancini"
+    ],
+    [
+     "Gnocchi",
+     "Gnocchi"
+    ]
+   ],
+   "a": 2,
+   "xe": "'Little oranges'.",
+   "xm": "'Oren kecil'."
+  },
+  {
+   "k": "wf2-150",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Roman pasta dish is made with eggs, cheese, pepper and cured pork?",
+   "ms": "Hidangan pasta Rom manakah dibuat dengan telur, keju, lada dan daging khinzir diawet?",
+   "o": [
+    [
+     "Carbonara",
+     "Carbonara"
+    ],
+    [
+     "Cacio e pepe",
+     "Cacio e pepe"
+    ],
+    [
+     "Amatriciana",
+     "Amatriciana"
+    ],
+    [
+     "Arrabbiata",
+     "Arrabbiata"
+    ]
+   ],
+   "a": 0,
+   "xe": "Traditionally no cream.",
+   "xm": "Secara tradisi tanpa krim."
+  },
+  {
+   "k": "wf2-151",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Roman pasta is simply cheese and black pepper?",
+   "ms": "Pasta Rom manakah ringkas dengan keju dan lada hitam?",
+   "o": [
+    [
+     "Alfredo",
+     "Alfredo"
+    ],
+    [
+     "Carbonara",
+     "Carbonara"
+    ],
+    [
+     "Aglio e olio",
+     "Aglio e olio"
+    ],
+    [
+     "Cacio e pepe",
+     "Cacio e pepe"
+    ]
+   ],
+   "a": 3,
+   "xe": "Uses Pecorino Romano.",
+   "xm": "Menggunakan Pecorino Romano."
+  },
+  {
+   "k": "wf2-152",
+   "t": "MC",
+   "d": "X",
+   "en": "Which spicy tomato pasta sauce's name means 'angry'?",
+   "ms": "Sos pasta tomato pedas manakah bermaksud 'marah'?",
+   "o": [
+    [
+     "Marinara",
+     "Marinara"
+    ],
+    [
+     "Puttanesca",
+     "Puttanesca"
+    ],
+    [
+     "Arrabbiata",
+     "Arrabbiata"
+    ],
+    [
+     "Bolognese",
+     "Bolognese"
+    ]
+   ],
+   "a": 2,
+   "xe": "Made with garlic and dried chilli.",
+   "xm": "Dibuat dengan bawang putih dan cili kering."
+  },
+  {
+   "k": "wf2-153",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Italian city does 'ragù alla bolognese' come from?",
+   "ms": "Dari bandar Itali manakah 'ragù alla bolognese'?",
+   "o": [
+    [
+     "Naples",
+     "Napoli"
+    ],
+    [
+     "Rome",
+     "Rome"
+    ],
+    [
+     "Milan",
+     "Milan"
+    ],
+    [
+     "Bologna",
+     "Bologna"
+    ]
+   ],
+   "a": 3,
+   "xe": "Traditionally served with tagliatelle, not spaghetti.",
+   "xm": "Secara tradisi dengan tagliatelle, bukan spageti."
+  },
+  {
+   "k": "wf2-154",
+   "t": "MC",
+   "d": "X",
+   "en": "Which saffron rice dish comes from Milan?",
+   "ms": "Hidangan nasi kunyit bunga manakah berasal dari Milan?",
+   "o": [
+    [
+     "Pilaf",
+     "Pilaf"
+    ],
+    [
+     "Arancini",
+     "Arancini"
+    ],
+    [
+     "Risotto alla milanese",
+     "Risotto alla milanese"
+    ],
+    [
+     "Paella",
+     "Paella"
+    ]
+   ],
+   "a": 2,
+   "xe": "Often served with osso buco.",
+   "xm": "Sering dihidang dengan osso buco."
+  },
+  {
+   "k": "wf2-155",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Spanish city is the home of paella?",
+   "ms": "Bandar Sepanyol manakah tempat asal paella?",
+   "o": [
+    [
+     "Madrid",
+     "Madrid"
+    ],
+    [
+     "Barcelona",
+     "Barcelona"
+    ],
+    [
+     "Valencia",
+     "Valencia"
+    ],
+    [
+     "Seville",
+     "Seville"
+    ]
+   ],
+   "a": 2,
+   "xe": "Traditional paella uses rabbit and chicken.",
+   "xm": "Paella tradisional menggunakan arnab dan ayam."
+  },
+  {
+   "k": "wf2-156",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Spanish dish is a potato and egg omelette?",
+   "ms": "Hidangan Sepanyol manakah telur dadar kentang dan telur?",
+   "o": [
+    [
+     "Tortilla española",
+     "Tortilla española"
+    ],
+    [
+     "Patatas bravas",
+     "Patatas bravas"
+    ],
+    [
+     "Paella",
+     "Paella"
+    ],
+    [
+     "Croquetas",
+     "Croquetas"
+    ]
+   ],
+   "a": 0,
+   "xe": "Served in slices as tapas.",
+   "xm": "Dihidang dalam hirisan sebagai tapas."
+  },
+  {
+   "k": "wf2-157",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Portuguese dried, salted fish is said to have 365 recipes?",
+   "ms": "Ikan masin kering Portugal manakah dikatakan mempunyai 365 resipi?",
+   "o": [
+    [
+     "Mackerel",
+     "Kembung"
+    ],
+    [
+     "Tuna",
+     "Tuna"
+    ],
+    [
+     "Bacalhau (salt cod)",
+     "Bacalhau (ikan kod masin)"
+    ],
+    [
+     "Sardines",
+     "Sardin"
+    ]
+   ],
+   "a": 2,
+   "xe": "One for each day of the year.",
+   "xm": "Satu untuk setiap hari dalam setahun."
+  },
+  {
+   "k": "wf2-158",
+   "t": "MC",
+   "d": "X",
+   "en": "Which French stew from Marseille is made with several kinds of fish?",
+   "ms": "Rebusan Perancis dari Marseille manakah dibuat dengan beberapa jenis ikan?",
+   "o": [
+    [
+     "Pot-au-feu",
+     "Pot-au-feu"
+    ],
+    [
+     "Bouillabaisse",
+     "Bouillabaisse"
+    ],
+    [
+     "Ratatouille",
+     "Ratatouille"
+    ],
+    [
+     "Cassoulet",
+     "Cassoulet"
+    ]
+   ],
+   "a": 1,
+   "xe": "Served with rouille sauce.",
+   "xm": "Dihidang dengan sos rouille."
+  },
+  {
+   "k": "wf2-159",
+   "t": "MC",
+   "d": "X",
+   "en": "Which French vegetable stew comes from Provence?",
+   "ms": "Rebusan sayur Perancis manakah berasal dari Provence?",
+   "o": [
+    [
+     "Bouillabaisse",
+     "Bouillabaisse"
+    ],
+    [
+     "Cassoulet",
+     "Cassoulet"
+    ],
+    [
+     "Gratin",
+     "Gratin"
+    ],
+    [
+     "Ratatouille",
+     "Ratatouille"
+    ]
+   ],
+   "a": 3,
+   "xe": "Also the title of a Pixar film.",
+   "xm": "Juga tajuk filem Pixar."
+  },
+  {
+   "k": "wf2-160",
+   "t": "MC",
+   "d": "X",
+   "en": "Which French savoury tart is made with eggs, cream and fillings?",
+   "ms": "Tart masin Perancis manakah dibuat dengan telur, krim dan inti?",
+   "o": [
+    [
+     "Tarte Tatin",
+     "Tarte Tatin"
+    ],
+    [
+     "Galette",
+     "Galette"
+    ],
+    [
+     "Quiche",
+     "Quiche"
+    ],
+    [
+     "Clafoutis",
+     "Clafoutis"
+    ]
+   ],
+   "a": 2,
+   "xe": "Quiche Lorraine is the classic.",
+   "xm": "Quiche Lorraine ialah yang klasik."
+  },
+  {
+   "k": "wf2-161",
+   "t": "MC",
+   "d": "X",
+   "en": "What is a savoury buckwheat crêpe from Brittany called?",
+   "ms": "Apakah nama krep masin daripada tepung soba di Brittany?",
+   "o": [
+    [
+     "Waffle",
+     "Waffle"
+    ],
+    [
+     "Galette",
+     "Galette"
+    ],
+    [
+     "Blini",
+     "Blini"
+    ],
+    [
+     "Pancake",
+     "Pancake"
+    ]
+   ],
+   "a": 1,
+   "xe": "Often filled with ham, cheese and egg.",
+   "xm": "Sering berinti ham, keju dan telur."
+  },
+  {
+   "k": "wf2-162",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Russian pancakes are small and served with sour cream and caviar?",
+   "ms": "Penkek Rusia manakah kecil dan dihidang dengan krim masam dan kaviar?",
+   "o": [
+    [
+     "Syrniki",
+     "Syrniki"
+    ],
+    [
+     "Blini",
+     "Blini"
+    ],
+    [
+     "Pierogi",
+     "Pierogi"
+    ],
+    [
+     "Pelmeni",
+     "Pelmeni"
+    ]
+   ],
+   "a": 1,
+   "xe": "Eaten at Maslenitsa festival.",
+   "xm": "Dimakan semasa perayaan Maslenitsa."
+  },
+  {
+   "k": "wf2-163",
+   "t": "MC",
+   "d": "X",
+   "en": "What are Russian meat dumplings called?",
+   "ms": "Apakah nama ladu daging Rusia?",
+   "o": [
+    [
+     "Manti",
+     "Manti"
+    ],
+    [
+     "Pierogi",
+     "Pierogi"
+    ],
+    [
+     "Pelmeni",
+     "Pelmeni"
+    ],
+    [
+     "Khinkali",
+     "Khinkali"
+    ]
+   ],
+   "a": 2,
+   "xe": "Often served with sour cream.",
+   "xm": "Sering dihidang dengan krim masam."
+  },
+  {
+   "k": "wf2-164",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Georgian dumplings are twisted at the top and full of broth?",
+   "ms": "Ladu Georgia manakah dipintal di atas dan penuh kuah?",
+   "o": [
+    [
+     "Khinkali",
+     "Khinkali"
+    ],
+    [
+     "Pelmeni",
+     "Pelmeni"
+    ],
+    [
+     "Momo",
+     "Momo"
+    ],
+    [
+     "Manti",
+     "Manti"
+    ]
+   ],
+   "a": 0,
+   "xe": "Hold by the top knot to eat.",
+   "xm": "Pegang pada simpul atas untuk makan."
+  },
+  {
+   "k": "wf2-165",
+   "t": "MC",
+   "d": "X",
+   "en": "What are Tibetan and Nepali steamed dumplings called?",
+   "ms": "Apakah nama ladu kukus Tibet dan Nepal?",
+   "o": [
+    [
+     "Baozi",
+     "Baozi"
+    ],
+    [
+     "Mandu",
+     "Mandu"
+    ],
+    [
+     "Momo",
+     "Momo"
+    ],
+    [
+     "Gyoza",
+     "Gyoza"
+    ]
+   ],
+   "a": 2,
+   "xe": "Served with spicy dipping sauce.",
+   "xm": "Dihidang dengan sos cicah pedas."
+  },
+  {
+   "k": "wf2-166",
+   "t": "MC",
+   "d": "X",
+   "en": "What are Korean dumplings called?",
+   "ms": "Apakah nama ladu Korea?",
+   "o": [
+    [
+     "Wonton",
+     "Wonton"
+    ],
+    [
+     "Gyoza",
+     "Gyoza"
+    ],
+    [
+     "Mandu",
+     "Mandu"
+    ],
+    [
+     "Momo",
+     "Momo"
+    ]
+   ],
+   "a": 2,
+   "xe": "Can be steamed, boiled or fried.",
+   "xm": "Boleh dikukus, direbus atau digoreng."
+  },
+  {
+   "k": "wf2-167",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Hungarian sweet bread is a 'chimney cake' cooked on a spit?",
+   "ms": "Roti manis Hungary manakah 'kek cerobong' dimasak pada pencucuk?",
+   "o": [
+    [
+     "Strudel",
+     "Strudel"
+    ],
+    [
+     "Pogácsa",
+     "Pogácsa"
+    ],
+    [
+     "Dobos torte",
+     "Dobos torte"
+    ],
+    [
+     "Kürtőskalács",
+     "Kürtőskalács"
+    ]
+   ],
+   "a": 3,
+   "xe": "Rolled in sugar and cinnamon.",
+   "xm": "Digulung dalam gula dan kayu manis."
+  },
+  {
+   "k": "wf2-168",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Austrian pastry is filled with apple and rolled in thin dough?",
+   "ms": "Pastri Austria manakah berinti epal dan digulung dalam doh nipis?",
+   "o": [
+    [
+     "Linzer torte",
+     "Linzer torte"
+    ],
+    [
+     "Apfelstrudel",
+     "Apfelstrudel"
+    ],
+    [
+     "Kaiserschmarrn",
+     "Kaiserschmarrn"
+    ],
+    [
+     "Sachertorte",
+     "Sachertorte"
+    ]
+   ],
+   "a": 1,
+   "xe": "The dough is stretched paper-thin.",
+   "xm": "Doh diregangkan setipis kertas."
+  },
+  {
+   "k": "wf2-169",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Viennese chocolate cake has apricot jam inside?",
+   "ms": "Kek coklat Vienna manakah mempunyai jem aprikot di dalam?",
+   "o": [
+    [
+     "Dobos torte",
+     "Dobos torte"
+    ],
+    [
+     "Sachertorte",
+     "Sachertorte"
+    ],
+    [
+     "Linzer torte",
+     "Linzer torte"
+    ],
+    [
+     "Black Forest cake",
+     "Kek Black Forest"
+    ]
+   ],
+   "a": 1,
+   "xe": "Created by Franz Sacher in 1832.",
+   "xm": "Dicipta oleh Franz Sacher pada 1832."
+  },
+  {
+   "k": "wf2-170",
+   "t": "MC",
+   "d": "X",
+   "en": "Which German cake has cherries, chocolate and cream?",
+   "ms": "Kek Jerman manakah mempunyai ceri, coklat dan krim?",
+   "o": [
+    [
+     "Bienenstich",
+     "Bienenstich"
+    ],
+    [
+     "Sachertorte",
+     "Sachertorte"
+    ],
+    [
+     "Black Forest cake (Schwarzwälder Kirschtorte)",
+     "Kek Black Forest"
+    ],
+    [
+     "Stollen",
+     "Stollen"
+    ]
+   ],
+   "a": 2,
+   "xe": "Named after the Black Forest region.",
+   "xm": "Dinamakan sempena kawasan Black Forest."
+  },
+  {
+   "k": "wf2-171",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Japanese Michelin-starred sushi master starred in 'Jiro Dreams of Sushi'?",
+   "ms": "Pakar sushi Jepun bertaraf Michelin manakah dalam 'Jiro Dreams of Sushi'?",
+   "o": [
+    [
+     "Nobu Matsuhisa",
+     "Nobu Matsuhisa"
+    ],
+    [
+     "Masaharu Morimoto",
+     "Masaharu Morimoto"
+    ],
+    [
+     "Jiro Ono",
+     "Jiro Ono"
+    ],
+    [
+     "Seiji Yamamoto",
+     "Seiji Yamamoto"
+    ]
+   ],
+   "a": 2,
+   "xe": "His Tokyo restaurant was Sukiyabashi Jiro.",
+   "xm": "Restorannya di Tokyo ialah Sukiyabashi Jiro."
+  },
+  {
+   "k": "wf2-172",
+   "t": "MC",
+   "d": "X",
+   "en": "Which guide awards restaurants up to three stars?",
+   "ms": "Panduan manakah menganugerahkan restoran sehingga tiga bintang?",
+   "o": [
+    [
+     "Zagat",
+     "Zagat"
+    ],
+    [
+     "Lonely Planet",
+     "Lonely Planet"
+    ],
+    [
+     "Michelin Guide",
+     "Panduan Michelin"
+    ],
+    [
+     "Good Food Guide",
+     "Good Food Guide"
+    ]
+   ],
+   "a": 2,
+   "xe": "Started by a tyre company in 1900.",
+   "xm": "Dimulakan oleh syarikat tayar pada 1900."
+  },
+  {
+   "k": "wf2-173",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Danish restaurant was ranked the world's best several times and closed for regular service in 2024?",
+   "ms": "Restoran Denmark manakah beberapa kali dinobatkan terbaik dunia dan berhenti servis biasa pada 2024?",
+   "o": [
+    [
+     "Geranium",
+     "Geranium"
+    ],
+    [
+     "Osteria Francescana",
+     "Osteria Francescana"
+    ],
+    [
+     "El Bulli",
+     "El Bulli"
+    ],
+    [
+     "Noma",
+     "Noma"
+    ]
+   ],
+   "a": 3,
+   "xe": "Led by chef René Redzepi.",
+   "xm": "Dipimpin oleh cef René Redzepi."
+  },
+  {
+   "k": "wf2-174",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Spanish chef ran El Bulli, famous for molecular gastronomy?",
+   "ms": "Cef Sepanyol manakah mengendalikan El Bulli, terkenal dengan gastronomi molekul?",
+   "o": [
+    [
+     "Joan Roca",
+     "Joan Roca"
+    ],
+    [
+     "Dani García",
+     "Dani García"
+    ],
+    [
+     "Ferran Adrià",
+     "Ferran Adrià"
+    ],
+    [
+     "José Andrés",
+     "José Andrés"
+    ]
+   ],
+   "a": 2,
+   "xe": "El Bulli closed in 2011.",
+   "xm": "El Bulli ditutup pada 2011."
+  },
+  {
+   "k": "wf2-175",
+   "t": "MC",
+   "d": "X",
+   "en": "Which British chef is famous for 'Hell's Kitchen'?",
+   "ms": "Cef British manakah terkenal dengan 'Hell's Kitchen'?",
+   "o": [
+    [
+     "Jamie Oliver",
+     "Jamie Oliver"
+    ],
+    [
+     "Gordon Ramsay",
+     "Gordon Ramsay"
+    ],
+    [
+     "Marco Pierre White",
+     "Marco Pierre White"
+    ],
+    [
+     "Heston Blumenthal",
+     "Heston Blumenthal"
+    ]
+   ],
+   "a": 1,
+   "xe": "Known for his temper on TV.",
+   "xm": "Terkenal dengan baran di TV."
+  },
+  {
+   "k": "wf2-176",
+   "t": "MC",
+   "d": "X",
+   "en": "Which American chef and writer hosted 'Parts Unknown'?",
+   "ms": "Cef dan penulis Amerika manakah mengacarakan 'Parts Unknown'?",
+   "o": [
+    [
+     "Alton Brown",
+     "Alton Brown"
+    ],
+    [
+     "Anthony Bourdain",
+     "Anthony Bourdain"
+    ],
+    [
+     "Guy Fieri",
+     "Guy Fieri"
+    ],
+    [
+     "Bobby Flay",
+     "Bobby Flay"
+    ]
+   ],
+   "a": 1,
+   "xe": "He also wrote 'Kitchen Confidential'.",
+   "xm": "Beliau juga menulis 'Kitchen Confidential'."
+  },
+  {
+   "k": "wf2-177",
+   "t": "TF",
+   "d": "X",
+   "en": "Sesame seeds grow in pods that burst open when ripe.",
+   "ms": "Bijan tumbuh dalam lenggai yang pecah apabila masak.",
+   "a": true,
+   "xe": "Thought to be the origin of 'open sesame'.",
+   "xm": "Dipercayai asal ungkapan 'open sesame'."
+  },
+  {
+   "k": "wf2-178",
+   "t": "TF",
+   "d": "X",
+   "en": "Cashew nuts are sold in their shells.",
+   "ms": "Gajus dijual bersama kulitnya.",
+   "a": false,
+   "xe": "The shell contains an irritating oil.",
+   "xm": "Kulitnya mengandungi minyak yang merengsakan."
+  },
+  {
+   "k": "wf2-179",
+   "t": "TF",
+   "d": "X",
+   "en": "Wasabi grows naturally in streams in Japan.",
+   "ms": "Wasabi tumbuh secara semula jadi di sungai kecil di Jepun.",
+   "a": true,
+   "xe": "Real wasabi is hard to grow.",
+   "xm": "Wasabi sebenar sukar ditanam."
+  },
+  {
+   "k": "wf2-180",
+   "t": "TF",
+   "d": "X",
+   "en": "Vanilla is the world's most expensive spice.",
+   "ms": "Vanila ialah rempah paling mahal di dunia.",
+   "a": false,
+   "xe": "Saffron is more expensive; vanilla is second.",
+   "xm": "Kunyit bunga lebih mahal; vanila kedua."
+  },
+  {
+   "k": "wf2-181",
+   "t": "TF",
+   "d": "X",
+   "en": "Soy sauce contains wheat in many traditional recipes.",
+   "ms": "Kicap mengandungi gandum dalam banyak resipi tradisional.",
+   "a": true,
+   "xe": "Tamari is a mostly wheat-free version.",
+   "xm": "Tamari ialah versi yang kebanyakannya tanpa gandum."
+  },
+  {
+   "k": "wf2-182",
+   "t": "TF",
+   "d": "X",
+   "en": "Cloves are dried flower buds.",
+   "ms": "Cengkih ialah kudup bunga yang dikeringkan.",
+   "a": true,
+   "xe": "From a tree native to Indonesia's Maluku Islands.",
+   "xm": "Daripada pokok asal Kepulauan Maluku, Indonesia."
+  },
+  {
+   "k": "wf2-183",
+   "t": "TF",
+   "d": "X",
+   "en": "Pistachios come from Australia.",
+   "ms": "Pistasio berasal dari Australia.",
+   "a": false,
+   "xe": "They come from Central Asia and the Middle East.",
+   "xm": "Ia berasal dari Asia Tengah dan Timur Tengah."
+  },
+  {
+   "k": "wf2-184",
+   "t": "TF",
+   "d": "X",
+   "en": "Honey never contains water.",
+   "ms": "Madu tidak pernah mengandungi air.",
+   "a": false,
+   "xe": "Honey is about 17% water.",
+   "xm": "Madu mengandungi kira-kira 17% air."
+  },
+  {
+   "k": "wf2-185",
+   "t": "TF",
+   "d": "X",
+   "en": "A 'Hawaiian' pizza with pineapple was invented in Canada.",
+   "ms": "Piza 'Hawaii' dengan nanas dicipta di Kanada.",
+   "a": true,
+   "xe": "By Sam Panopoulos in Ontario in 1962.",
+   "xm": "Oleh Sam Panopoulos di Ontario pada 1962."
+  },
+  {
+   "k": "wf2-186",
+   "t": "TF",
+   "d": "X",
+   "en": "Caesar salad was named after Julius Caesar.",
+   "ms": "Salad Caesar dinamakan sempena Julius Caesar.",
+   "a": false,
+   "xe": "It was named after chef Caesar Cardini in Mexico.",
+   "xm": "Ia dinamakan sempena cef Caesar Cardini di Mexico."
+  },
+  {
+   "k": "wf2-187",
+   "t": "TF",
+   "d": "X",
+   "en": "Nachos were invented in Mexico.",
+   "ms": "Nachos dicipta di Mexico.",
+   "a": true,
+   "xe": "By Ignacio 'Nacho' Anaya in 1943.",
+   "xm": "Oleh Ignacio 'Nacho' Anaya pada 1943."
+  },
+  {
+   "k": "wf2-188",
+   "t": "TF",
+   "d": "X",
+   "en": "Ramen originally came to Japan from China.",
+   "ms": "Ramen asalnya datang ke Jepun dari China.",
+   "a": true,
+   "xe": "Introduced by Chinese immigrants.",
+   "xm": "Diperkenalkan oleh pendatang Cina."
+  },
+  {
+   "k": "wf2-189",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many Michelin stars is the highest rating?",
+   "ms": "Berapakah bintang Michelin penarafan tertinggi?",
+   "a": 3,
+   "xe": "Three stars means 'exceptional cuisine'.",
+   "xm": "Tiga bintang bermaksud 'masakan luar biasa'."
+  },
+  {
+   "k": "wf2-190",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many basic tastes are commonly recognised?",
+   "ms": "Berapakah rasa asas yang biasa diiktiraf?",
+   "a": 5,
+   "xe": "Sweet, sour, salty, bitter and umami.",
+   "xm": "Manis, masam, masin, pahit dan umami."
+  },
+  {
+   "k": "wf2-191",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many grams are in an ounce, to the nearest whole number?",
+   "ms": "Berapakah gram dalam satu auns, kepada nombor bulat terdekat?",
+   "a": 28,
+   "xe": "About 28.35 g.",
+   "xm": "Kira-kira 28.35 g."
+  },
+  {
+   "k": "wf2-192",
+   "t": "MC",
+   "d": "X",
+   "en": "Which grain is used to make Ethiopian injera?",
+   "ms": "Bijirin manakah digunakan untuk membuat injera Ethiopia?",
+   "o": [
+    [
+     "Millet",
+     "Sekoi"
+    ],
+    [
+     "Barley",
+     "Barli"
+    ],
+    [
+     "Teff",
+     "Teff"
+    ],
+    [
+     "Sorghum",
+     "Sorghum"
+    ]
+   ],
+   "a": 2,
+   "xe": "Teff is one of the world's smallest grains.",
+   "xm": "Teff ialah antara bijirin terkecil di dunia."
+  },
+  {
+   "k": "wf2-193",
+   "t": "MC",
+   "d": "X",
+   "en": "Which seeds form a gel when soaked in water and were eaten by the Aztecs?",
+   "ms": "Biji manakah membentuk gel apabila direndam dan dimakan oleh kaum Aztec?",
+   "o": [
+    [
+     "Flax seeds",
+     "Biji rami"
+    ],
+    [
+     "Poppy seeds",
+     "Biji popi"
+    ],
+    [
+     "Sesame seeds",
+     "Bijan"
+    ],
+    [
+     "Chia seeds",
+     "Biji chia"
+    ]
+   ],
+   "a": 3,
+   "xe": "Used in puddings and drinks.",
+   "xm": "Digunakan dalam puding dan minuman."
+  },
+  {
+   "k": "wf2-194",
+   "t": "MC",
+   "d": "X",
+   "en": "Which French stew of white beans and meats comes from the south-west?",
+   "ms": "Rebusan Perancis kacang putih dan daging manakah berasal dari barat daya?",
+   "o": [
+    [
+     "Cassoulet",
+     "Cassoulet"
+    ],
+    [
+     "Bouillabaisse",
+     "Bouillabaisse"
+    ],
+    [
+     "Pot-au-feu",
+     "Pot-au-feu"
+    ],
+    [
+     "Ratatouille",
+     "Ratatouille"
+    ]
+   ],
+   "a": 0,
+   "xe": "Named after its clay pot, the cassole.",
+   "xm": "Dinamakan sempena periuk tanahnya, cassole."
+  },
+  {
+   "k": "wf2-195",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Japanese dish is battered seafood and vegetables, introduced by the Portuguese?",
+   "ms": "Hidangan Jepun manakah makanan laut dan sayur bersalut tepung, diperkenalkan oleh orang Portugis?",
+   "o": [
+    [
+     "Karaage",
+     "Karaage"
+    ],
+    [
+     "Okonomiyaki",
+     "Okonomiyaki"
+    ],
+    [
+     "Tempura",
+     "Tempura"
+    ],
+    [
+     "Tonkatsu",
+     "Tonkatsu"
+    ]
+   ],
+   "a": 2,
+   "xe": "Brought in the 16th century.",
+   "xm": "Dibawa pada abad ke-16."
+  },
+  {
+   "k": "wf2-196",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Japanese dish is a bowl of rice topped with simmered chicken and egg?",
+   "ms": "Hidangan Jepun manakah semangkuk nasi berlauk ayam dan telur direneh?",
+   "o": [
+    [
+     "Tendon",
+     "Tendon"
+    ],
+    [
+     "Oyakodon",
+     "Oyakodon"
+    ],
+    [
+     "Gyudon",
+     "Gyudon"
+    ],
+    [
+     "Katsudon",
+     "Katsudon"
+    ]
+   ],
+   "a": 1,
+   "xe": "'Parent and child' bowl.",
+   "xm": "Mangkuk 'ibu bapa dan anak'."
+  },
+  {
+   "k": "wf2-197",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Japanese pancake sandwich is filled with red bean paste and loved by Doraemon?",
+   "ms": "Sandwic penkek Jepun manakah berinti kacang merah dan digemari Doraemon?",
+   "o": [
+    [
+     "Taiyaki",
+     "Taiyaki"
+    ],
+    [
+     "Imagawayaki",
+     "Imagawayaki"
+    ],
+    [
+     "Dorayaki",
+     "Dorayaki"
+    ],
+    [
+     "Daifuku",
+     "Daifuku"
+    ]
+   ],
+   "a": 2,
+   "xe": "Doraemon's favourite snack.",
+   "xm": "Snek kegemaran Doraemon."
+  },
+  {
+   "k": "wf2-198",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Korean dish is a hot stone bowl of rice, vegetables and egg?",
+   "ms": "Hidangan Korea manakah semangkuk batu panas nasi, sayur dan telur?",
+   "o": [
+    [
+     "Japchae",
+     "Japchae"
+    ],
+    [
+     "Dolsot bibimbap",
+     "Dolsot bibimbap"
+    ],
+    [
+     "Bulgogi",
+     "Bulgogi"
+    ],
+    [
+     "Tteokbokki",
+     "Tteokbokki"
+    ]
+   ],
+   "a": 1,
+   "xe": "The rice crisps against the hot bowl.",
+   "xm": "Nasi menjadi rangup pada mangkuk panas."
+  },
+  {
+   "k": "wf2-199",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Korean dish is chewy rice cakes in spicy red sauce?",
+   "ms": "Hidangan Korea manakah kek beras kenyal dalam sos merah pedas?",
+   "o": [
+    [
+     "Japchae",
+     "Japchae"
+    ],
+    [
+     "Kimbap",
+     "Kimbap"
+    ],
+    [
+     "Tteokbokki",
+     "Tteokbokki"
+    ],
+    [
+     "Bulgogi",
+     "Bulgogi"
+    ]
+   ],
+   "a": 2,
+   "xe": "A popular street snack.",
+   "xm": "Snek jalanan popular."
+  },
+  {
+   "k": "wf2-200",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Korean dish is cold buckwheat noodles in icy broth?",
+   "ms": "Hidangan Korea manakah mi soba sejuk dalam kuah berais?",
+   "o": [
+    [
+     "Japchae",
+     "Japchae"
+    ],
+    [
+     "Kalguksu",
+     "Kalguksu"
+    ],
+    [
+     "Jajangmyeon",
+     "Jajangmyeon"
+    ],
+    [
+     "Naengmyeon",
+     "Naengmyeon"
+    ]
+   ],
+   "a": 3,
+   "xe": "Popular in summer.",
+   "xm": "Popular pada musim panas."
+  }
+ ]
+}
