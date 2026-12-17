@@ -1,0 +1,4778 @@
+{
+ "category": "science-nature",
+ "status": "A",
+ "questions": [
+  {
+   "k": "sn2-001",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the chemical symbol for magnesium?",
+   "ms": "Apakah simbol kimia bagi magnesium?",
+   "o": [
+    [
+     "Mn",
+     "Mn"
+    ],
+    [
+     "Mg",
+     "Mg"
+    ],
+    [
+     "Gm",
+     "Gm"
+    ],
+    [
+     "Ma",
+     "Ma"
+    ]
+   ],
+   "a": 1,
+   "xe": "Mn is manganese.",
+   "xm": "Mn ialah mangan."
+  },
+  {
+   "k": "sn2-002",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the chemical symbol for lead?",
+   "ms": "Apakah simbol kimia bagi plumbum?",
+   "o": [
+    [
+     "Pl",
+     "Pl"
+    ],
+    [
+     "Le",
+     "Le"
+    ],
+    [
+     "Ld",
+     "Ld"
+    ],
+    [
+     "Pb",
+     "Pb"
+    ]
+   ],
+   "a": 3,
+   "xe": "From the Latin 'plumbum'.",
+   "xm": "Daripada perkataan Latin 'plumbum'."
+  },
+  {
+   "k": "sn2-003",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the chemical symbol for chlorine?",
+   "ms": "Apakah simbol kimia bagi klorin?",
+   "o": [
+    [
+     "Co",
+     "Co"
+    ],
+    [
+     "C",
+     "C"
+    ],
+    [
+     "Cl",
+     "Cl"
+    ],
+    [
+     "Ch",
+     "Ch"
+    ]
+   ],
+   "a": 2,
+   "xe": "Chlorine is Cl.",
+   "xm": "Klorin ialah Cl."
+  },
+  {
+   "k": "sn2-004",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the chemical symbol for zinc?",
+   "ms": "Apakah simbol kimia bagi zink?",
+   "o": [
+    [
+     "Z",
+     "Z"
+    ],
+    [
+     "Zn",
+     "Zn"
+    ],
+    [
+     "Zc",
+     "Zc"
+    ],
+    [
+     "Zi",
+     "Zi"
+    ]
+   ],
+   "a": 1,
+   "xe": "Zinc is Zn.",
+   "xm": "Zink ialah Zn."
+  },
+  {
+   "k": "sn2-005",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the chemical symbol for nitrogen?",
+   "ms": "Apakah simbol kimia bagi nitrogen?",
+   "o": [
+    [
+     "Ni",
+     "Ni"
+    ],
+    [
+     "N",
+     "N"
+    ],
+    [
+     "No",
+     "No"
+    ],
+    [
+     "Nt",
+     "Nt"
+    ]
+   ],
+   "a": 1,
+   "xe": "Ni is nickel.",
+   "xm": "Ni ialah nikel."
+  },
+  {
+   "k": "sn2-006",
+   "t": "MC",
+   "d": "H",
+   "en": "Which gas do humans breathe out more of than they breathe in?",
+   "ms": "Gas manakah dihembus keluar lebih banyak daripada yang dihirup oleh manusia?",
+   "o": [
+    [
+     "Hydrogen",
+     "Hidrogen"
+    ],
+    [
+     "Nitrogen",
+     "Nitrogen"
+    ],
+    [
+     "Oxygen",
+     "Oksigen"
+    ],
+    [
+     "Carbon dioxide",
+     "Karbon dioksida"
+    ]
+   ],
+   "a": 3,
+   "xe": "Cells produce carbon dioxide as waste.",
+   "xm": "Sel menghasilkan karbon dioksida sebagai bahan buangan."
+  },
+  {
+   "k": "sn2-007",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the main gas produced when baking soda reacts with vinegar?",
+   "ms": "Apakah gas utama terhasil apabila soda penaik bertindak balas dengan cuka?",
+   "o": [
+    [
+     "Carbon dioxide",
+     "Karbon dioksida"
+    ],
+    [
+     "Hydrogen",
+     "Hidrogen"
+    ],
+    [
+     "Methane",
+     "Metana"
+    ],
+    [
+     "Oxygen",
+     "Oksigen"
+    ]
+   ],
+   "a": 0,
+   "xe": "The fizz is carbon dioxide.",
+   "xm": "Buih itu ialah karbon dioksida."
+  },
+  {
+   "k": "sn2-008",
+   "t": "MC",
+   "d": "H",
+   "en": "Which part of the human eye controls how much light enters?",
+   "ms": "Bahagian mata manakah mengawal jumlah cahaya yang masuk?",
+   "o": [
+    [
+     "Cornea",
+     "Kornea"
+    ],
+    [
+     "Retina",
+     "Retina"
+    ],
+    [
+     "Iris",
+     "Iris"
+    ],
+    [
+     "Lens",
+     "Kanta"
+    ]
+   ],
+   "a": 2,
+   "xe": "The iris changes the size of the pupil.",
+   "xm": "Iris mengubah saiz anak mata."
+  },
+  {
+   "k": "sn2-009",
+   "t": "MC",
+   "d": "H",
+   "en": "Which part of the eye contains light-sensitive rods and cones?",
+   "ms": "Bahagian mata manakah mengandungi sel rod dan kon yang peka cahaya?",
+   "o": [
+    [
+     "Cornea",
+     "Kornea"
+    ],
+    [
+     "Iris",
+     "Iris"
+    ],
+    [
+     "Pupil",
+     "Anak mata"
+    ],
+    [
+     "Retina",
+     "Retina"
+    ]
+   ],
+   "a": 3,
+   "xe": "The retina turns light into nerve signals.",
+   "xm": "Retina menukar cahaya kepada isyarat saraf."
+  },
+  {
+   "k": "sn2-010",
+   "t": "MC",
+   "d": "H",
+   "en": "Which bone is commonly called the kneecap?",
+   "ms": "Tulang manakah biasa dipanggil tempurung lutut?",
+   "o": [
+    [
+     "Femur",
+     "Femur"
+    ],
+    [
+     "Tibia",
+     "Tibia"
+    ],
+    [
+     "Fibula",
+     "Fibula"
+    ],
+    [
+     "Patella",
+     "Patella"
+    ]
+   ],
+   "a": 3,
+   "xe": "The patella protects the knee joint.",
+   "xm": "Patella melindungi sendi lutut."
+  },
+  {
+   "k": "sn2-011",
+   "t": "MC",
+   "d": "H",
+   "en": "Which bone is commonly called the collarbone?",
+   "ms": "Tulang manakah biasa dipanggil tulang selangka?",
+   "o": [
+    [
+     "Scapula",
+     "Skapula"
+    ],
+    [
+     "Humerus",
+     "Humerus"
+    ],
+    [
+     "Clavicle",
+     "Klavikel"
+    ],
+    [
+     "Sternum",
+     "Sternum"
+    ]
+   ],
+   "a": 2,
+   "xe": "The clavicle links the arm to the body.",
+   "xm": "Klavikel menyambung lengan ke badan."
+  },
+  {
+   "k": "sn2-012",
+   "t": "MC",
+   "d": "H",
+   "en": "Which organ stores bile made by the liver?",
+   "ms": "Organ manakah menyimpan hempedu yang dihasilkan hati?",
+   "o": [
+    [
+     "Appendix",
+     "Apendiks"
+    ],
+    [
+     "Gallbladder",
+     "Pundi hempedu"
+    ],
+    [
+     "Spleen",
+     "Limpa"
+    ],
+    [
+     "Pancreas",
+     "Pankreas"
+    ]
+   ],
+   "a": 1,
+   "xe": "It releases bile to digest fat.",
+   "xm": "Ia membebaskan hempedu untuk mencerna lemak."
+  },
+  {
+   "k": "sn2-013",
+   "t": "MC",
+   "d": "H",
+   "en": "Which organ filters blood to make urine?",
+   "ms": "Organ manakah menapis darah untuk menghasilkan air kencing?",
+   "o": [
+    [
+     "Liver",
+     "Hati"
+    ],
+    [
+     "Bladder",
+     "Pundi kencing"
+    ],
+    [
+     "Spleen",
+     "Limpa"
+    ],
+    [
+     "Kidney",
+     "Buah pinggang"
+    ]
+   ],
+   "a": 3,
+   "xe": "Humans have two kidneys.",
+   "xm": "Manusia mempunyai dua buah pinggang."
+  },
+  {
+   "k": "sn2-014",
+   "t": "MC",
+   "d": "H",
+   "en": "Which organ produces bile?",
+   "ms": "Organ manakah menghasilkan hempedu?",
+   "o": [
+    [
+     "Stomach",
+     "Perut"
+    ],
+    [
+     "Gallbladder",
+     "Pundi hempedu"
+    ],
+    [
+     "Pancreas",
+     "Pankreas"
+    ],
+    [
+     "Liver",
+     "Hati"
+    ]
+   ],
+   "a": 3,
+   "xe": "The gallbladder only stores bile.",
+   "xm": "Pundi hempedu hanya menyimpan hempedu."
+  },
+  {
+   "k": "sn2-015",
+   "t": "MC",
+   "d": "H",
+   "en": "Which blood vessels carry blood away from the heart?",
+   "ms": "Salur darah manakah membawa darah keluar dari jantung?",
+   "o": [
+    [
+     "Arteries",
+     "Arteri"
+    ],
+    [
+     "Lymph vessels",
+     "Salur limfa"
+    ],
+    [
+     "Veins",
+     "Vena"
+    ],
+    [
+     "Capillaries",
+     "Kapilari"
+    ]
+   ],
+   "a": 0,
+   "xe": "Veins return blood to the heart.",
+   "xm": "Vena membawa darah kembali ke jantung."
+  },
+  {
+   "k": "sn2-016",
+   "t": "MC",
+   "d": "H",
+   "en": "Which is the largest artery in the human body?",
+   "ms": "Apakah arteri terbesar dalam tubuh manusia?",
+   "o": [
+    [
+     "Carotid",
+     "Karotid"
+    ],
+    [
+     "Femoral artery",
+     "Arteri femoral"
+    ],
+    [
+     "Aorta",
+     "Aorta"
+    ],
+    [
+     "Pulmonary artery",
+     "Arteri pulmonari"
+    ]
+   ],
+   "a": 2,
+   "xe": "The aorta leaves the left ventricle.",
+   "xm": "Aorta keluar dari ventrikel kiri."
+  },
+  {
+   "k": "sn2-017",
+   "t": "MC",
+   "d": "H",
+   "en": "What type of blood is known as the universal donor?",
+   "ms": "Jenis darah manakah dikenali sebagai penderma universal?",
+   "o": [
+    [
+     "O negative",
+     "O negatif"
+    ],
+    [
+     "AB positive",
+     "AB positif"
+    ],
+    [
+     "A positive",
+     "A positif"
+    ],
+    [
+     "B negative",
+     "B negatif"
+    ]
+   ],
+   "a": 0,
+   "xe": "AB positive is the universal recipient.",
+   "xm": "AB positif ialah penerima universal."
+  },
+  {
+   "k": "sn2-018",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of the protein in red blood cells that carries oxygen?",
+   "ms": "Apakah nama protein dalam sel darah merah yang membawa oksigen?",
+   "o": [
+    [
+     "Keratin",
+     "Keratin"
+    ],
+    [
+     "Insulin",
+     "Insulin"
+    ],
+    [
+     "Haemoglobin",
+     "Hemoglobin"
+    ],
+    [
+     "Collagen",
+     "Kolagen"
+    ]
+   ],
+   "a": 2,
+   "xe": "It contains iron.",
+   "xm": "Ia mengandungi zat besi."
+  },
+  {
+   "k": "sn2-019",
+   "t": "MC",
+   "d": "H",
+   "en": "What do we call a change in an organism's DNA?",
+   "ms": "Apakah nama perubahan dalam DNA sesuatu organisma?",
+   "o": [
+    [
+     "Mitosis",
+     "Mitosis"
+    ],
+    [
+     "Mutation",
+     "Mutasi"
+    ],
+    [
+     "Adaptation",
+     "Adaptasi"
+    ],
+    [
+     "Osmosis",
+     "Osmosis"
+    ]
+   ],
+   "a": 1,
+   "xe": "Mutations can be harmful, neutral or helpful.",
+   "xm": "Mutasi boleh memudaratkan, neutral atau membantu."
+  },
+  {
+   "k": "sn2-020",
+   "t": "MC",
+   "d": "H",
+   "en": "What type of cell division makes sperm and egg cells?",
+   "ms": "Jenis pembahagian sel manakah menghasilkan sperma dan ovum?",
+   "o": [
+    [
+     "Mitosis",
+     "Mitosis"
+    ],
+    [
+     "Fission",
+     "Pembelahan"
+    ],
+    [
+     "Meiosis",
+     "Meiosis"
+    ],
+    [
+     "Osmosis",
+     "Osmosis"
+    ]
+   ],
+   "a": 2,
+   "xe": "Meiosis halves the chromosome number.",
+   "xm": "Meiosis mengurangkan bilangan kromosom kepada separuh."
+  },
+  {
+   "k": "sn2-021",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the movement of water across a membrane from low to high solute concentration called?",
+   "ms": "Apakah nama pergerakan air merentasi membran dari kepekatan larutan rendah ke tinggi?",
+   "o": [
+    [
+     "Evaporation",
+     "Penyejatan"
+    ],
+    [
+     "Diffusion",
+     "Resapan"
+    ],
+    [
+     "Respiration",
+     "Respirasi"
+    ],
+    [
+     "Osmosis",
+     "Osmosis"
+    ]
+   ],
+   "a": 3,
+   "xe": "A special case of diffusion for water.",
+   "xm": "Kes khas resapan bagi air."
+  },
+  {
+   "k": "sn2-022",
+   "t": "MC",
+   "d": "H",
+   "en": "What did Darwin call the process where better-adapted organisms survive and reproduce?",
+   "ms": "Apakah nama yang Darwin berikan kepada proses organisma lebih sesuai terus hidup dan membiak?",
+   "o": [
+    [
+     "Natural selection",
+     "Pemilihan semula jadi"
+    ],
+    [
+     "Domestication",
+     "Penjinakan"
+    ],
+    [
+     "Extinction",
+     "Kepupusan"
+    ],
+    [
+     "Mutation",
+     "Mutasi"
+    ]
+   ],
+   "a": 0,
+   "xe": "Published in 1859.",
+   "xm": "Diterbitkan pada 1859."
+  },
+  {
+   "k": "sn2-023",
+   "t": "MC",
+   "d": "H",
+   "en": "Which islands did Darwin famously study on HMS Beagle's voyage?",
+   "ms": "Kepulauan manakah dikaji oleh Darwin semasa pelayaran HMS Beagle?",
+   "o": [
+    [
+     "Falkland Islands",
+     "Kepulauan Falkland"
+    ],
+    [
+     "Galápagos Islands",
+     "Kepulauan Galápagos"
+    ],
+    [
+     "Canary Islands",
+     "Kepulauan Canary"
+    ],
+    [
+     "Hawaiian Islands",
+     "Kepulauan Hawaii"
+    ]
+   ],
+   "a": 1,
+   "xe": "Famous for his finches.",
+   "xm": "Terkenal dengan burung finch."
+  },
+  {
+   "k": "sn2-024",
+   "t": "MC",
+   "d": "H",
+   "en": "Which planet's moon Titan has lakes of liquid methane?",
+   "ms": "Bulan Titan milik planet manakah mempunyai tasik metana cecair?",
+   "o": [
+    [
+     "Neptune",
+     "Neptun"
+    ],
+    [
+     "Saturn",
+     "Zuhal"
+    ],
+    [
+     "Jupiter",
+     "Musytari"
+    ],
+    [
+     "Uranus",
+     "Uranus"
+    ]
+   ],
+   "a": 1,
+   "xe": "Titan is Saturn's largest moon.",
+   "xm": "Titan ialah bulan terbesar Zuhal."
+  },
+  {
+   "k": "sn2-025",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of the largest volcano on Mars?",
+   "ms": "Apakah nama gunung berapi terbesar di Marikh?",
+   "o": [
+    [
+     "Olympus Mons",
+     "Olympus Mons"
+    ],
+    [
+     "Valles Marineris",
+     "Valles Marineris"
+    ],
+    [
+     "Mauna Kea",
+     "Mauna Kea"
+    ],
+    [
+     "Tharsis Tholus",
+     "Tharsis Tholus"
+    ]
+   ],
+   "a": 0,
+   "xe": "About 22 km high.",
+   "xm": "Kira-kira 22 km tinggi."
+  },
+  {
+   "k": "sn2-026",
+   "t": "MC",
+   "d": "H",
+   "en": "Which planet is tilted so much that it seems to spin on its side?",
+   "ms": "Planet manakah condong sangat sehingga seolah-olah berputar mengiring?",
+   "o": [
+    [
+     "Neptune",
+     "Neptun"
+    ],
+    [
+     "Venus",
+     "Zuhrah"
+    ],
+    [
+     "Uranus",
+     "Uranus"
+    ],
+    [
+     "Saturn",
+     "Zuhal"
+    ]
+   ],
+   "a": 2,
+   "xe": "Uranus is tilted about 98 degrees.",
+   "xm": "Uranus condong kira-kira 98 darjah."
+  },
+  {
+   "k": "sn2-027",
+   "t": "MC",
+   "d": "H",
+   "en": "Which planet has the strongest winds in the Solar System?",
+   "ms": "Planet manakah mempunyai angin paling kuat dalam Sistem Suria?",
+   "o": [
+    [
+     "Earth",
+     "Bumi"
+    ],
+    [
+     "Jupiter",
+     "Musytari"
+    ],
+    [
+     "Mars",
+     "Marikh"
+    ],
+    [
+     "Neptune",
+     "Neptun"
+    ]
+   ],
+   "a": 3,
+   "xe": "Winds over 2,000 km/h.",
+   "xm": "Angin melebihi 2,000 km/j."
+  },
+  {
+   "k": "sn2-028",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the region between Mars and Jupiter full of rocky bodies called?",
+   "ms": "Apakah nama kawasan antara Marikh dan Musytari yang penuh objek berbatu?",
+   "o": [
+    [
+     "Van Allen belt",
+     "Lingkaran Van Allen"
+    ],
+    [
+     "Oort cloud",
+     "Awan Oort"
+    ],
+    [
+     "Asteroid belt",
+     "Lingkaran asteroid"
+    ],
+    [
+     "Kuiper belt",
+     "Lingkaran Kuiper"
+    ]
+   ],
+   "a": 2,
+   "xe": "The largest object there is Ceres.",
+   "xm": "Objek terbesar di situ ialah Ceres."
+  },
+  {
+   "k": "sn2-029",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a 'shooting star' really?",
+   "ms": "Apakah sebenarnya 'tahi bintang'?",
+   "o": [
+    [
+     "A satellite",
+     "Satelit"
+    ],
+    [
+     "A comet",
+     "Komet"
+    ],
+    [
+     "A meteor",
+     "Meteor"
+    ],
+    [
+     "A falling star",
+     "Bintang jatuh"
+    ]
+   ],
+   "a": 2,
+   "xe": "A space rock burning up in the atmosphere.",
+   "xm": "Batu angkasa yang terbakar di atmosfera."
+  },
+  {
+   "k": "sn2-030",
+   "t": "MC",
+   "d": "H",
+   "en": "What do we call a meteor that reaches the ground?",
+   "ms": "Apakah nama meteor yang sampai ke tanah?",
+   "o": [
+    [
+     "Meteoroid",
+     "Meteoroid"
+    ],
+    [
+     "Asteroid",
+     "Asteroid"
+    ],
+    [
+     "Meteorite",
+     "Meteorit"
+    ],
+    [
+     "Comet",
+     "Komet"
+    ]
+   ],
+   "a": 2,
+   "xe": "It survives the fall to Earth.",
+   "xm": "Ia terselamat jatuh ke Bumi."
+  },
+  {
+   "k": "sn2-031",
+   "t": "MC",
+   "d": "H",
+   "en": "Which spacecraft carried Yuri Gagarin into orbit in 1961?",
+   "ms": "Kapal angkasa manakah membawa Yuri Gagarin ke orbit pada 1961?",
+   "o": [
+    [
+     "Soyuz 1",
+     "Soyuz 1"
+    ],
+    [
+     "Sputnik 1",
+     "Sputnik 1"
+    ],
+    [
+     "Vostok 1",
+     "Vostok 1"
+    ],
+    [
+     "Apollo 1",
+     "Apollo 1"
+    ]
+   ],
+   "a": 2,
+   "xe": "Sputnik 1 was the first satellite, in 1957.",
+   "xm": "Sputnik 1 ialah satelit pertama, pada 1957."
+  },
+  {
+   "k": "sn2-032",
+   "t": "MC",
+   "d": "H",
+   "en": "What was the first artificial satellite, launched in 1957?",
+   "ms": "Apakah satelit buatan pertama, dilancarkan pada 1957?",
+   "o": [
+    [
+     "Vostok 1",
+     "Vostok 1"
+    ],
+    [
+     "Telstar",
+     "Telstar"
+    ],
+    [
+     "Sputnik 1",
+     "Sputnik 1"
+    ],
+    [
+     "Explorer 1",
+     "Explorer 1"
+    ]
+   ],
+   "a": 2,
+   "xe": "Launched by the Soviet Union.",
+   "xm": "Dilancarkan oleh Kesatuan Soviet."
+  },
+  {
+   "k": "sn2-033",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Apollo mission suffered an oxygen tank explosion but returned safely?",
+   "ms": "Misi Apollo manakah mengalami letupan tangki oksigen tetapi pulang dengan selamat?",
+   "o": [
+    [
+     "Apollo 11",
+     "Apollo 11"
+    ],
+    [
+     "Apollo 8",
+     "Apollo 8"
+    ],
+    [
+     "Apollo 13",
+     "Apollo 13"
+    ],
+    [
+     "Apollo 17",
+     "Apollo 17"
+    ]
+   ],
+   "a": 2,
+   "xe": "'Houston, we've had a problem.'",
+   "xm": "'Houston, we've had a problem.'"
+  },
+  {
+   "k": "sn2-034",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of the closest star to Earth after the Sun?",
+   "ms": "Apakah nama bintang paling hampir dengan Bumi selepas Matahari?",
+   "o": [
+    [
+     "Betelgeuse",
+     "Betelgeuse"
+    ],
+    [
+     "Sirius",
+     "Sirius"
+    ],
+    [
+     "Proxima Centauri",
+     "Proxima Centauri"
+    ],
+    [
+     "Alpha Centauri A",
+     "Alpha Centauri A"
+    ]
+   ],
+   "a": 2,
+   "xe": "About 4.2 light-years away.",
+   "xm": "Kira-kira 4.2 tahun cahaya."
+  },
+  {
+   "k": "sn2-035",
+   "t": "MC",
+   "d": "H",
+   "en": "What colour are the hottest stars?",
+   "ms": "Apakah warna bintang paling panas?",
+   "o": [
+    [
+     "Red",
+     "Merah"
+    ],
+    [
+     "Yellow",
+     "Kuning"
+    ],
+    [
+     "Orange",
+     "Jingga"
+    ],
+    [
+     "Blue",
+     "Biru"
+    ]
+   ],
+   "a": 3,
+   "xe": "Blue stars are hotter than red ones.",
+   "xm": "Bintang biru lebih panas daripada bintang merah."
+  },
+  {
+   "k": "sn2-036",
+   "t": "MC",
+   "d": "H",
+   "en": "What type of star is the Sun?",
+   "ms": "Apakah jenis bintang Matahari?",
+   "o": [
+    [
+     "Neutron star",
+     "Bintang neutron"
+    ],
+    [
+     "White dwarf",
+     "Kerdil putih"
+    ],
+    [
+     "Yellow dwarf",
+     "Kerdil kuning"
+    ],
+    [
+     "Red giant",
+     "Gergasi merah"
+    ]
+   ],
+   "a": 2,
+   "xe": "A G-type main-sequence star.",
+   "xm": "Bintang jujukan utama jenis G."
+  },
+  {
+   "k": "sn2-037",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the SI unit of temperature?",
+   "ms": "Apakah unit SI bagi suhu?",
+   "o": [
+    [
+     "Kelvin",
+     "Kelvin"
+    ],
+    [
+     "Celsius",
+     "Celsius"
+    ],
+    [
+     "Joule",
+     "Joule"
+    ],
+    [
+     "Fahrenheit",
+     "Fahrenheit"
+    ]
+   ],
+   "a": 0,
+   "xe": "0 K is absolute zero.",
+   "xm": "0 K ialah sifar mutlak."
+  },
+  {
+   "k": "sn2-038",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the SI unit of pressure?",
+   "ms": "Apakah unit SI bagi tekanan?",
+   "o": [
+    [
+     "Newton",
+     "Newton"
+    ],
+    [
+     "Bar",
+     "Bar"
+    ],
+    [
+     "Joule",
+     "Joule"
+    ],
+    [
+     "Pascal",
+     "Pascal"
+    ]
+   ],
+   "a": 3,
+   "xe": "1 Pa = 1 N/m².",
+   "xm": "1 Pa = 1 N/m²."
+  },
+  {
+   "k": "sn2-039",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the SI unit of electric charge?",
+   "ms": "Apakah unit SI bagi cas elektrik?",
+   "o": [
+    [
+     "Ampere",
+     "Ampere"
+    ],
+    [
+     "Volt",
+     "Volt"
+    ],
+    [
+     "Ohm",
+     "Ohm"
+    ],
+    [
+     "Coulomb",
+     "Coulomb"
+    ]
+   ],
+   "a": 3,
+   "xe": "Named after Charles-Augustin de Coulomb.",
+   "xm": "Dinamakan sempena Charles-Augustin de Coulomb."
+  },
+  {
+   "k": "sn2-040",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the unit of electrical potential difference?",
+   "ms": "Apakah unit beza keupayaan elektrik?",
+   "o": [
+    [
+     "Watt",
+     "Watt"
+    ],
+    [
+     "Ampere",
+     "Ampere"
+    ],
+    [
+     "Ohm",
+     "Ohm"
+    ],
+    [
+     "Volt",
+     "Volt"
+    ]
+   ],
+   "a": 3,
+   "xe": "Named after Alessandro Volta.",
+   "xm": "Dinamakan sempena Alessandro Volta."
+  },
+  {
+   "k": "sn2-041",
+   "t": "MC",
+   "d": "H",
+   "en": "What type of lens is thicker in the middle than at the edges?",
+   "ms": "Jenis kanta manakah lebih tebal di tengah berbanding di tepi?",
+   "o": [
+    [
+     "Plane",
+     "Satah"
+    ],
+    [
+     "Cylindrical",
+     "Silinder"
+    ],
+    [
+     "Convex",
+     "Cembung"
+    ],
+    [
+     "Concave",
+     "Cekung"
+    ]
+   ],
+   "a": 2,
+   "xe": "Convex lenses bring light together.",
+   "xm": "Kanta cembung menumpukan cahaya."
+  },
+  {
+   "k": "sn2-042",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the bending of light as it passes from one material to another called?",
+   "ms": "Apakah nama pembengkokan cahaya apabila melalui bahan berbeza?",
+   "o": [
+    [
+     "Refraction",
+     "Pembiasan"
+    ],
+    [
+     "Diffraction",
+     "Pembelauan"
+    ],
+    [
+     "Absorption",
+     "Penyerapan"
+    ],
+    [
+     "Reflection",
+     "Pantulan"
+    ]
+   ],
+   "a": 0,
+   "xe": "It makes a straw look bent in water.",
+   "xm": "Ia menyebabkan straw kelihatan bengkok dalam air."
+  },
+  {
+   "k": "sn2-043",
+   "t": "MC",
+   "d": "H",
+   "en": "Which colour of visible light has the longest wavelength?",
+   "ms": "Warna cahaya nampak manakah mempunyai panjang gelombang paling panjang?",
+   "o": [
+    [
+     "Green",
+     "Hijau"
+    ],
+    [
+     "Blue",
+     "Biru"
+    ],
+    [
+     "Red",
+     "Merah"
+    ],
+    [
+     "Violet",
+     "Ungu"
+    ]
+   ],
+   "a": 2,
+   "xe": "Violet has the shortest.",
+   "xm": "Ungu paling pendek."
+  },
+  {
+   "k": "sn2-044",
+   "t": "MC",
+   "d": "H",
+   "en": "Why does the sky look blue?",
+   "ms": "Mengapa langit kelihatan biru?",
+   "o": [
+    [
+     "Ozone is blue",
+     "Ozon berwarna biru"
+    ],
+    [
+     "Air scatters blue light more",
+     "Udara menyerakkan cahaya biru lebih banyak"
+    ],
+    [
+     "It reflects the ocean",
+     "Ia memantulkan lautan"
+    ],
+    [
+     "The Sun is blue",
+     "Matahari berwarna biru"
+    ]
+   ],
+   "a": 1,
+   "xe": "This is called Rayleigh scattering.",
+   "xm": "Ini dipanggil serakan Rayleigh."
+  },
+  {
+   "k": "sn2-045",
+   "t": "MC",
+   "d": "H",
+   "en": "What kind of energy does a moving object have?",
+   "ms": "Apakah jenis tenaga yang dimiliki objek bergerak?",
+   "o": [
+    [
+     "Nuclear",
+     "Nuklear"
+    ],
+    [
+     "Chemical",
+     "Kimia"
+    ],
+    [
+     "Kinetic",
+     "Kinetik"
+    ],
+    [
+     "Potential",
+     "Keupayaan"
+    ]
+   ],
+   "a": 2,
+   "xe": "Kinetic energy = ½mv².",
+   "xm": "Tenaga kinetik = ½mv²."
+  },
+  {
+   "k": "sn2-046",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the main gas in the Sun?",
+   "ms": "Apakah gas utama dalam Matahari?",
+   "o": [
+    [
+     "Helium",
+     "Helium"
+    ],
+    [
+     "Carbon",
+     "Karbon"
+    ],
+    [
+     "Hydrogen",
+     "Hidrogen"
+    ],
+    [
+     "Oxygen",
+     "Oksigen"
+    ]
+   ],
+   "a": 2,
+   "xe": "The Sun fuses hydrogen into helium.",
+   "xm": "Matahari melakurkan hidrogen menjadi helium."
+  },
+  {
+   "k": "sn2-047",
+   "t": "MC",
+   "d": "H",
+   "en": "Which process powers the Sun?",
+   "ms": "Proses manakah memberi tenaga kepada Matahari?",
+   "o": [
+    [
+     "Nuclear fission",
+     "Pembelahan nuklear"
+    ],
+    [
+     "Chemical combustion",
+     "Pembakaran kimia"
+    ],
+    [
+     "Nuclear fusion",
+     "Pelakuran nuklear"
+    ],
+    [
+     "Burning coal",
+     "Pembakaran arang"
+    ]
+   ],
+   "a": 2,
+   "xe": "Hydrogen nuclei fuse into helium.",
+   "xm": "Nukleus hidrogen bergabung menjadi helium."
+  },
+  {
+   "k": "sn2-048",
+   "t": "MC",
+   "d": "H",
+   "en": "Which process is used in today's nuclear power stations?",
+   "ms": "Proses manakah digunakan di stesen janakuasa nuklear masa kini?",
+   "o": [
+    [
+     "Combustion",
+     "Pembakaran"
+    ],
+    [
+     "Electrolysis",
+     "Elektrolisis"
+    ],
+    [
+     "Nuclear fusion",
+     "Pelakuran nuklear"
+    ],
+    [
+     "Nuclear fission",
+     "Pembelahan nuklear"
+    ]
+   ],
+   "a": 3,
+   "xe": "Splitting uranium atoms releases energy.",
+   "xm": "Pemisahan atom uranium membebaskan tenaga."
+  },
+  {
+   "k": "sn2-049",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the most common gas in Earth's atmosphere after nitrogen?",
+   "ms": "Apakah gas paling banyak dalam atmosfera Bumi selepas nitrogen?",
+   "o": [
+    [
+     "Water vapour",
+     "Wap air"
+    ],
+    [
+     "Argon",
+     "Argon"
+    ],
+    [
+     "Carbon dioxide",
+     "Karbon dioksida"
+    ],
+    [
+     "Oxygen",
+     "Oksigen"
+    ]
+   ],
+   "a": 3,
+   "xe": "About 21% of air is oxygen.",
+   "xm": "Kira-kira 21% udara ialah oksigen."
+  },
+  {
+   "k": "sn2-050",
+   "t": "MC",
+   "d": "H",
+   "en": "Which greenhouse gas is released by cows' digestion?",
+   "ms": "Gas rumah hijau manakah dibebaskan oleh pencernaan lembu?",
+   "o": [
+    [
+     "Ozone",
+     "Ozon"
+    ],
+    [
+     "Hydrogen",
+     "Hidrogen"
+    ],
+    [
+     "Methane",
+     "Metana"
+    ],
+    [
+     "Nitrogen",
+     "Nitrogen"
+    ]
+   ],
+   "a": 2,
+   "xe": "Cattle burps release methane.",
+   "xm": "Sendawa lembu membebaskan metana."
+  },
+  {
+   "k": "sn2-051",
+   "t": "MC",
+   "d": "H",
+   "en": "Which type of cloud is a tall thunderstorm cloud?",
+   "ms": "Jenis awan manakah ialah awan ribut petir yang tinggi?",
+   "o": [
+    [
+     "Cirrus",
+     "Cirrus"
+    ],
+    [
+     "Stratus",
+     "Stratus"
+    ],
+    [
+     "Cumulonimbus",
+     "Cumulonimbus"
+    ],
+    [
+     "Altostratus",
+     "Altostratus"
+    ]
+   ],
+   "a": 2,
+   "xe": "Cumulonimbus can reach over 10 km high.",
+   "xm": "Kumulonimbus boleh mencapai lebih 10 km tinggi."
+  },
+  {
+   "k": "sn2-052",
+   "t": "MC",
+   "d": "H",
+   "en": "Which thin, wispy clouds form high in the sky from ice crystals?",
+   "ms": "Awan nipis berjalur manakah terbentuk tinggi di langit daripada kristal ais?",
+   "o": [
+    [
+     "Cirrus",
+     "Cirrus"
+    ],
+    [
+     "Nimbostratus",
+     "Nimbostratus"
+    ],
+    [
+     "Stratus",
+     "Stratus"
+    ],
+    [
+     "Cumulus",
+     "Cumulus"
+    ]
+   ],
+   "a": 0,
+   "xe": "Cirrus means 'curl of hair'.",
+   "xm": "Cirrus bermaksud 'gumpalan rambut'."
+  },
+  {
+   "k": "sn2-053",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the boundary between two tectonic plates moving apart called?",
+   "ms": "Apakah nama sempadan antara dua plat tektonik yang bergerak menjauh?",
+   "o": [
+    [
+     "Transform boundary",
+     "Sempadan transform"
+    ],
+    [
+     "Divergent boundary",
+     "Sempadan mencapah"
+    ],
+    [
+     "Convergent boundary",
+     "Sempadan menumpu"
+    ],
+    [
+     "Subduction zone",
+     "Zon subduksi"
+    ]
+   ],
+   "a": 1,
+   "xe": "The Mid-Atlantic Ridge is one.",
+   "xm": "Rabung Tengah Atlantik ialah contohnya."
+  },
+  {
+   "k": "sn2-054",
+   "t": "MC",
+   "d": "H",
+   "en": "What type of rock is marble?",
+   "ms": "Apakah jenis batuan marmar?",
+   "o": [
+    [
+     "Metamorphic",
+     "Metamorfik"
+    ],
+    [
+     "Volcanic",
+     "Gunung berapi"
+    ],
+    [
+     "Sedimentary",
+     "Sedimen"
+    ],
+    [
+     "Igneous",
+     "Igneus"
+    ]
+   ],
+   "a": 0,
+   "xe": "Marble forms from limestone under heat and pressure.",
+   "xm": "Marmar terbentuk daripada batu kapur di bawah haba dan tekanan."
+  },
+  {
+   "k": "sn2-055",
+   "t": "MC",
+   "d": "H",
+   "en": "Which mineral is quartz made of?",
+   "ms": "Kuarza diperbuat daripada apa?",
+   "o": [
+    [
+     "Sodium chloride",
+     "Natrium klorida"
+    ],
+    [
+     "Iron oxide",
+     "Ferum oksida"
+    ],
+    [
+     "Calcium carbonate",
+     "Kalsium karbonat"
+    ],
+    [
+     "Silicon dioxide",
+     "Silikon dioksida"
+    ]
+   ],
+   "a": 3,
+   "xe": "Quartz is SiO₂.",
+   "xm": "Kuarza ialah SiO₂."
+  },
+  {
+   "k": "sn2-056",
+   "t": "MC",
+   "d": "H",
+   "en": "Which layer of Earth is liquid?",
+   "ms": "Lapisan Bumi manakah berbentuk cecair?",
+   "o": [
+    [
+     "Crust",
+     "Kerak"
+    ],
+    [
+     "Lower mantle",
+     "Mantel bawah"
+    ],
+    [
+     "Inner core",
+     "Teras dalam"
+    ],
+    [
+     "Outer core",
+     "Teras luar"
+    ]
+   ],
+   "a": 3,
+   "xe": "The liquid outer core creates Earth's magnetic field.",
+   "xm": "Teras luar cecair menghasilkan medan magnet Bumi."
+  },
+  {
+   "k": "sn2-057",
+   "t": "MC",
+   "d": "H",
+   "en": "Which animal group do frogs belong to?",
+   "ms": "Kumpulan haiwan manakah katak tergolong?",
+   "o": [
+    [
+     "Reptiles",
+     "Reptilia"
+    ],
+    [
+     "Amphibians",
+     "Amfibia"
+    ],
+    [
+     "Mammals",
+     "Mamalia"
+    ],
+    [
+     "Fish",
+     "Ikan"
+    ]
+   ],
+   "a": 1,
+   "xe": "Amphibians live part of their lives in water.",
+   "xm": "Amfibia hidup sebahagian hidupnya dalam air."
+  },
+  {
+   "k": "sn2-058",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a group of organisms of one species living in the same area called?",
+   "ms": "Apakah nama sekumpulan organisma satu spesies yang tinggal di kawasan sama?",
+   "o": [
+    [
+     "Ecosystem",
+     "Ekosistem"
+    ],
+    [
+     "Population",
+     "Populasi"
+    ],
+    [
+     "Biome",
+     "Biome"
+    ],
+    [
+     "Community",
+     "Komuniti"
+    ]
+   ],
+   "a": 1,
+   "xe": "A community includes several species.",
+   "xm": "Komuniti merangkumi beberapa spesies."
+  },
+  {
+   "k": "sn2-059",
+   "t": "MC",
+   "d": "H",
+   "en": "Which organisms are at the start of most food chains?",
+   "ms": "Organisma manakah berada di permulaan kebanyakan rantai makanan?",
+   "o": [
+    [
+     "Producers (plants)",
+     "Pengeluar (tumbuhan)"
+    ],
+    [
+     "Herbivores",
+     "Herbivor"
+    ],
+    [
+     "Predators",
+     "Pemangsa"
+    ],
+    [
+     "Decomposers",
+     "Pengurai"
+    ]
+   ],
+   "a": 0,
+   "xe": "Producers make food from sunlight.",
+   "xm": "Pengeluar menghasilkan makanan daripada cahaya matahari."
+  },
+  {
+   "k": "sn2-060",
+   "t": "MC",
+   "d": "H",
+   "en": "What do we call organisms that break down dead material?",
+   "ms": "Apakah nama organisma yang mengurai bahan mati?",
+   "o": [
+    [
+     "Decomposers",
+     "Pengurai"
+    ],
+    [
+     "Consumers",
+     "Pengguna"
+    ],
+    [
+     "Parasites",
+     "Parasit"
+    ],
+    [
+     "Producers",
+     "Pengeluar"
+    ]
+   ],
+   "a": 0,
+   "xe": "Fungi and bacteria are decomposers.",
+   "xm": "Kulat dan bakteria ialah pengurai."
+  },
+  {
+   "k": "sn2-061",
+   "t": "MC",
+   "d": "H",
+   "en": "Which vitamin is mainly found in citrus fruits?",
+   "ms": "Vitamin manakah banyak terdapat dalam buah sitrus?",
+   "o": [
+    [
+     "Vitamin B12",
+     "Vitamin B12"
+    ],
+    [
+     "Vitamin A",
+     "Vitamin A"
+    ],
+    [
+     "Vitamin D",
+     "Vitamin D"
+    ],
+    [
+     "Vitamin C",
+     "Vitamin C"
+    ]
+   ],
+   "a": 3,
+   "xe": "Lack of it causes scurvy.",
+   "xm": "Kekurangannya menyebabkan skurvi."
+  },
+  {
+   "k": "sn2-062",
+   "t": "MC",
+   "d": "H",
+   "en": "Lack of which vitamin can cause night blindness?",
+   "ms": "Kekurangan vitamin manakah boleh menyebabkan rabun malam?",
+   "o": [
+    [
+     "Vitamin K",
+     "Vitamin K"
+    ],
+    [
+     "Vitamin D",
+     "Vitamin D"
+    ],
+    [
+     "Vitamin A",
+     "Vitamin A"
+    ],
+    [
+     "Vitamin C",
+     "Vitamin C"
+    ]
+   ],
+   "a": 2,
+   "xe": "Carrots are rich in beta-carotene, which makes vitamin A.",
+   "xm": "Lobak merah kaya beta-karotena yang menghasilkan vitamin A."
+  },
+  {
+   "k": "sn2-063",
+   "t": "MC",
+   "d": "H",
+   "en": "Which disease is caused by lack of iodine and causes a swollen neck?",
+   "ms": "Penyakit manakah disebabkan kekurangan iodin dan menyebabkan leher bengkak?",
+   "o": [
+    [
+     "Goitre",
+     "Goiter"
+    ],
+    [
+     "Anaemia",
+     "Anemia"
+    ],
+    [
+     "Scurvy",
+     "Skurvi"
+    ],
+    [
+     "Rickets",
+     "Riket"
+    ]
+   ],
+   "a": 0,
+   "xe": "The thyroid gland swells.",
+   "xm": "Kelenjar tiroid membengkak."
+  },
+  {
+   "k": "sn2-064",
+   "t": "MC",
+   "d": "H",
+   "en": "Which disease is spread by Aedes mosquitoes and common in Malaysia?",
+   "ms": "Penyakit manakah disebarkan nyamuk Aedes dan biasa di Malaysia?",
+   "o": [
+    [
+     "Dengue",
+     "Denggi"
+    ],
+    [
+     "Malaria",
+     "Malaria"
+    ],
+    [
+     "Tuberculosis",
+     "Batuk kering"
+    ],
+    [
+     "Cholera",
+     "Taun"
+    ]
+   ],
+   "a": 0,
+   "xe": "Malaria is spread by Anopheles mosquitoes.",
+   "xm": "Malaria disebarkan oleh nyamuk Anopheles."
+  },
+  {
+   "k": "sn2-065",
+   "t": "MC",
+   "d": "H",
+   "en": "What type of organism causes malaria?",
+   "ms": "Apakah jenis organisma penyebab malaria?",
+   "o": [
+    [
+     "A fungus",
+     "Kulat"
+    ],
+    [
+     "A bacterium",
+     "Bakteria"
+    ],
+    [
+     "A virus",
+     "Virus"
+    ],
+    [
+     "A parasite (Plasmodium)",
+     "Parasit (Plasmodium)"
+    ]
+   ],
+   "a": 3,
+   "xe": "Plasmodium is a single-celled parasite.",
+   "xm": "Plasmodium ialah parasit sel tunggal."
+  },
+  {
+   "k": "sn2-066",
+   "t": "MC",
+   "d": "H",
+   "en": "Antibiotics work against which kind of germs?",
+   "ms": "Antibiotik berkesan terhadap jenis kuman manakah?",
+   "o": [
+    [
+     "Viruses",
+     "Virus"
+    ],
+    [
+     "Allergies",
+     "Alahan"
+    ],
+    [
+     "All germs",
+     "Semua kuman"
+    ],
+    [
+     "Bacteria",
+     "Bakteria"
+    ]
+   ],
+   "a": 3,
+   "xe": "They do not work on viruses like the flu.",
+   "xm": "Ia tidak berkesan terhadap virus seperti selesema."
+  },
+  {
+   "k": "sn2-067",
+   "t": "MC",
+   "d": "H",
+   "en": "Which scientist developed vaccines for rabies and anthrax?",
+   "ms": "Saintis manakah membangunkan vaksin rabies dan antraks?",
+   "o": [
+    [
+     "Louis Pasteur",
+     "Louis Pasteur"
+    ],
+    [
+     "Joseph Lister",
+     "Joseph Lister"
+    ],
+    [
+     "Robert Koch",
+     "Robert Koch"
+    ],
+    [
+     "Edward Jenner",
+     "Edward Jenner"
+    ]
+   ],
+   "a": 0,
+   "xe": "Pasteur's rabies vaccine was first used in 1885.",
+   "xm": "Vaksin rabies Pasteur pertama digunakan pada 1885."
+  },
+  {
+   "k": "sn2-068",
+   "t": "MC",
+   "d": "H",
+   "en": "What does a seismograph measure?",
+   "ms": "Apakah yang diukur oleh seismograf?",
+   "o": [
+    [
+     "Rainfall",
+     "Taburan hujan"
+    ],
+    [
+     "Earthquake vibrations",
+     "Getaran gempa bumi"
+    ],
+    [
+     "Wind speed",
+     "Kelajuan angin"
+    ],
+    [
+     "Air pressure",
+     "Tekanan udara"
+    ]
+   ],
+   "a": 1,
+   "xe": "It records ground shaking.",
+   "xm": "Ia merekod gegaran tanah."
+  },
+  {
+   "k": "sn2-069",
+   "t": "MC",
+   "d": "H",
+   "en": "What does a barometer measure?",
+   "ms": "Apakah yang diukur oleh barometer?",
+   "o": [
+    [
+     "Humidity",
+     "Kelembapan"
+    ],
+    [
+     "Air pressure",
+     "Tekanan udara"
+    ],
+    [
+     "Wind direction",
+     "Arah angin"
+    ],
+    [
+     "Temperature",
+     "Suhu"
+    ]
+   ],
+   "a": 1,
+   "xe": "Falling pressure often means rain.",
+   "xm": "Tekanan menurun selalunya bermaksud hujan."
+  },
+  {
+   "k": "sn2-070",
+   "t": "MC",
+   "d": "H",
+   "en": "What does a hygrometer measure?",
+   "ms": "Apakah yang diukur oleh higrometer?",
+   "o": [
+    [
+     "Air pressure",
+     "Tekanan udara"
+    ],
+    [
+     "Humidity",
+     "Kelembapan"
+    ],
+    [
+     "Wind speed",
+     "Kelajuan angin"
+    ],
+    [
+     "Rainfall",
+     "Taburan hujan"
+    ]
+   ],
+   "a": 1,
+   "xe": "Humidity is water vapour in the air.",
+   "xm": "Kelembapan ialah wap air di udara."
+  },
+  {
+   "k": "sn2-071",
+   "t": "TF",
+   "d": "H",
+   "en": "Humans share most of their DNA with chimpanzees.",
+   "ms": "Manusia berkongsi sebahagian besar DNA dengan cimpanzi.",
+   "a": true,
+   "xe": "About 98–99% of DNA is shared.",
+   "xm": "Kira-kira 98–99% DNA dikongsi."
+  },
+  {
+   "k": "sn2-072",
+   "t": "TF",
+   "d": "H",
+   "en": "Neptune is the farthest planet from the Sun.",
+   "ms": "Neptun ialah planet paling jauh dari Matahari.",
+   "a": true,
+   "xe": "Since Pluto became a dwarf planet in 2006.",
+   "xm": "Sejak Pluto menjadi planet kerdil pada 2006."
+  },
+  {
+   "k": "sn2-073",
+   "t": "TF",
+   "d": "H",
+   "en": "Light travels faster in water than in air.",
+   "ms": "Cahaya bergerak lebih laju dalam air berbanding udara.",
+   "a": false,
+   "xe": "Light slows down in water.",
+   "xm": "Cahaya menjadi perlahan dalam air."
+  },
+  {
+   "k": "sn2-074",
+   "t": "TF",
+   "d": "H",
+   "en": "An atom's nucleus contains electrons.",
+   "ms": "Nukleus atom mengandungi elektron.",
+   "a": false,
+   "xe": "The nucleus has protons and neutrons; electrons orbit it.",
+   "xm": "Nukleus mengandungi proton dan neutron; elektron mengelilinginya."
+  },
+  {
+   "k": "sn2-075",
+   "t": "TF",
+   "d": "H",
+   "en": "Viruses can be treated with antibiotics.",
+   "ms": "Virus boleh dirawat dengan antibiotik.",
+   "a": false,
+   "xe": "Antibiotics only work on bacteria.",
+   "xm": "Antibiotik hanya berkesan pada bakteria."
+  },
+  {
+   "k": "sn2-076",
+   "t": "TF",
+   "d": "H",
+   "en": "The human heart has four chambers.",
+   "ms": "Jantung manusia mempunyai empat ruang.",
+   "a": true,
+   "xe": "Two atria and two ventricles.",
+   "xm": "Dua atrium dan dua ventrikel."
+  },
+  {
+   "k": "sn2-077",
+   "t": "TF",
+   "d": "H",
+   "en": "Mercury has a thick atmosphere.",
+   "ms": "Utarid mempunyai atmosfera tebal.",
+   "a": false,
+   "xe": "Mercury has almost no atmosphere.",
+   "xm": "Utarid hampir tiada atmosfera."
+  },
+  {
+   "k": "sn2-078",
+   "t": "TF",
+   "d": "H",
+   "en": "Rust forms when iron reacts with oxygen and water.",
+   "ms": "Karat terbentuk apabila besi bertindak balas dengan oksigen dan air.",
+   "a": true,
+   "xe": "Rust is iron oxide.",
+   "xm": "Karat ialah ferum oksida."
+  },
+  {
+   "k": "sn2-079",
+   "t": "TF",
+   "d": "H",
+   "en": "Sharks are mammals.",
+   "ms": "Jerung ialah mamalia.",
+   "a": false,
+   "xe": "Sharks are fish.",
+   "xm": "Jerung ialah ikan."
+  },
+  {
+   "k": "sn2-080",
+   "t": "TF",
+   "d": "H",
+   "en": "Pure water is an excellent conductor of electricity.",
+   "ms": "Air tulen ialah konduktor elektrik yang sangat baik.",
+   "a": false,
+   "xe": "Pure water conducts poorly; dissolved salts make it conduct.",
+   "xm": "Air tulen kurang mengalirkan elektrik; garam terlarut menjadikannya konduktor."
+  },
+  {
+   "k": "sn2-081",
+   "t": "TF",
+   "d": "H",
+   "en": "Hot air rises because it is less dense than cold air.",
+   "ms": "Udara panas naik kerana kurang tumpat berbanding udara sejuk.",
+   "a": true,
+   "xe": "That is how hot-air balloons fly.",
+   "xm": "Begitulah belon udara panas terbang."
+  },
+  {
+   "k": "sn2-082",
+   "t": "TF",
+   "d": "H",
+   "en": "Earth is closest to the Sun in early January.",
+   "ms": "Bumi paling hampir dengan Matahari pada awal Januari.",
+   "a": true,
+   "xe": "Perihelion is in early January.",
+   "xm": "Perihelion berlaku pada awal Januari."
+  },
+  {
+   "k": "sn2-083",
+   "t": "TF",
+   "d": "H",
+   "en": "Bananas are naturally slightly radioactive.",
+   "ms": "Pisang secara semula jadi sedikit radioaktif.",
+   "a": true,
+   "xe": "They contain potassium-40.",
+   "xm": "Ia mengandungi kalium-40."
+  },
+  {
+   "k": "sn2-084",
+   "t": "TF",
+   "d": "H",
+   "en": "A day on Mars is about the same length as a day on Earth.",
+   "ms": "Sehari di Marikh lebih kurang sama panjang dengan sehari di Bumi.",
+   "a": true,
+   "xe": "A Mars day is about 24 h 37 min.",
+   "xm": "Sehari di Marikh kira-kira 24 jam 37 minit."
+  },
+  {
+   "k": "sn2-085",
+   "t": "TF",
+   "d": "H",
+   "en": "The Moon has no gravity.",
+   "ms": "Bulan tiada graviti.",
+   "a": false,
+   "xe": "Moon gravity is about one-sixth of Earth's.",
+   "xm": "Graviti Bulan kira-kira satu perenam Bumi."
+  },
+  {
+   "k": "sn2-086",
+   "t": "TF",
+   "d": "H",
+   "en": "Thunder is the sound made by lightning heating the air.",
+   "ms": "Guruh ialah bunyi yang terhasil apabila kilat memanaskan udara.",
+   "a": true,
+   "xe": "The air expands explosively.",
+   "xm": "Udara mengembang secara mendadak."
+  },
+  {
+   "k": "sn2-087",
+   "t": "TF",
+   "d": "H",
+   "en": "Plants take in carbon dioxide and give out oxygen during photosynthesis.",
+   "ms": "Tumbuhan menyerap karbon dioksida dan membebaskan oksigen semasa fotosintesis.",
+   "a": true,
+   "xe": "That is the basis of photosynthesis.",
+   "xm": "Itulah asas fotosintesis."
+  },
+  {
+   "k": "sn2-088",
+   "t": "TF",
+   "d": "H",
+   "en": "Seasons happen because Earth's distance from the Sun changes a lot.",
+   "ms": "Musim berlaku kerana jarak Bumi dari Matahari banyak berubah.",
+   "a": false,
+   "xe": "Seasons are caused by Earth's tilt.",
+   "xm": "Musim disebabkan kecondongan paksi Bumi."
+  },
+  {
+   "k": "sn2-089",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many ribs does a typical human have in total?",
+   "ms": "Berapakah jumlah tulang rusuk manusia biasanya?",
+   "a": 24,
+   "xe": "12 pairs of ribs.",
+   "xm": "12 pasang tulang rusuk."
+  },
+  {
+   "k": "sn2-090",
+   "t": "NUM",
+   "d": "H",
+   "en": "At what temperature in °F does water freeze?",
+   "ms": "Pada suhu berapa °F air membeku?",
+   "a": 32,
+   "xe": "0 °C = 32 °F.",
+   "xm": "0 °C = 32 °F."
+  },
+  {
+   "k": "sn2-091",
+   "t": "NUM",
+   "d": "H",
+   "en": "At what temperature in °F does water boil at sea level?",
+   "ms": "Pada suhu berapa °F air mendidih di aras laut?",
+   "a": 212,
+   "xe": "100 °C = 212 °F.",
+   "xm": "100 °C = 212 °F."
+  },
+  {
+   "k": "sn2-092",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many minutes does sunlight take to reach Earth, roughly?",
+   "ms": "Berapa minit cahaya matahari mengambil masa untuk sampai ke Bumi, lebih kurang?",
+   "a": 8,
+   "xe": "About 8 minutes 20 seconds.",
+   "xm": "Kira-kira 8 minit 20 saat."
+  },
+  {
+   "k": "sn2-093",
+   "t": "NUM",
+   "d": "H",
+   "en": "What is the atomic number of nitrogen?",
+   "ms": "Apakah nombor atom nitrogen?",
+   "a": 7,
+   "xe": "Nitrogen has 7 protons.",
+   "xm": "Nitrogen mempunyai 7 proton."
+  },
+  {
+   "k": "sn2-094",
+   "t": "NUM",
+   "d": "H",
+   "en": "What is the atomic number of sodium?",
+   "ms": "Apakah nombor atom natrium?",
+   "a": 11,
+   "xe": "Sodium has 11 protons.",
+   "xm": "Natrium mempunyai 11 proton."
+  },
+  {
+   "k": "sn2-095",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many pairs of ribs are 'floating ribs' in a typical human?",
+   "ms": "Berapakah pasangan 'rusuk terapung' pada manusia biasa?",
+   "a": 2,
+   "xe": "The 11th and 12th pairs.",
+   "xm": "Pasangan ke-11 dan ke-12."
+  },
+  {
+   "k": "sn2-096",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many planets in our Solar System have rings?",
+   "ms": "Berapakah planet dalam Sistem Suria yang mempunyai gelang?",
+   "a": 4,
+   "xe": "Jupiter, Saturn, Uranus and Neptune.",
+   "xm": "Musytari, Zuhal, Uranus dan Neptun."
+  },
+  {
+   "k": "sn2-097",
+   "t": "MC",
+   "d": "H",
+   "en": "Which planet is known as Earth's 'twin' because of its similar size?",
+   "ms": "Planet manakah dikenali sebagai 'kembar' Bumi kerana saiznya hampir sama?",
+   "o": [
+    [
+     "Venus",
+     "Zuhrah"
+    ],
+    [
+     "Neptune",
+     "Neptun"
+    ],
+    [
+     "Mercury",
+     "Utarid"
+    ],
+    [
+     "Mars",
+     "Marikh"
+    ]
+   ],
+   "a": 0,
+   "xe": "Venus is nearly Earth's size.",
+   "xm": "Zuhrah hampir sama saiz dengan Bumi."
+  },
+  {
+   "k": "sn2-098",
+   "t": "MC",
+   "d": "H",
+   "en": "What is the name of the process where a solid turns directly into a gas?",
+   "ms": "Apakah nama proses pepejal bertukar terus menjadi gas?",
+   "o": [
+    [
+     "Condensation",
+     "Kondensasi"
+    ],
+    [
+     "Melting",
+     "Peleburan"
+    ],
+    [
+     "Sublimation",
+     "Pemejalwapan"
+    ],
+    [
+     "Evaporation",
+     "Penyejatan"
+    ]
+   ],
+   "a": 2,
+   "xe": "Dry ice sublimes.",
+   "xm": "Ais kering memejalwap."
+  },
+  {
+   "k": "sn2-099",
+   "t": "MC",
+   "d": "H",
+   "en": "What is dry ice made of?",
+   "ms": "Ais kering diperbuat daripada apa?",
+   "o": [
+    [
+     "Solid carbon dioxide",
+     "Karbon dioksida pepejal"
+    ],
+    [
+     "Frozen oxygen",
+     "Oksigen beku"
+    ],
+    [
+     "Frozen nitrogen",
+     "Nitrogen beku"
+    ],
+    [
+     "Frozen water",
+     "Air beku"
+    ]
+   ],
+   "a": 0,
+   "xe": "It is about −78 °C.",
+   "xm": "Suhunya kira-kira −78 °C."
+  },
+  {
+   "k": "sn2-100",
+   "t": "MC",
+   "d": "H",
+   "en": "Which part of a flower makes pollen?",
+   "ms": "Bahagian bunga manakah menghasilkan debunga?",
+   "o": [
+    [
+     "Anther",
+     "Anter"
+    ],
+    [
+     "Petal",
+     "Kelopak"
+    ],
+    [
+     "Sepal",
+     "Sepal"
+    ],
+    [
+     "Stigma",
+     "Stigma"
+    ]
+   ],
+   "a": 0,
+   "xe": "The anther sits on the stamen.",
+   "xm": "Anter terletak pada stamen."
+  },
+  {
+   "k": "sn2-101",
+   "t": "MC",
+   "d": "X",
+   "en": "Which element has the chemical symbol 'Sb'?",
+   "ms": "Unsur manakah mempunyai simbol kimia 'Sb'?",
+   "o": [
+    [
+     "Antimony",
+     "Antimoni"
+    ],
+    [
+     "Strontium",
+     "Strontium"
+    ],
+    [
+     "Selenium",
+     "Selenium"
+    ],
+    [
+     "Tin",
+     "Timah"
+    ]
+   ],
+   "a": 0,
+   "xe": "From the Latin 'stibium'.",
+   "xm": "Daripada perkataan Latin 'stibium'."
+  },
+  {
+   "k": "sn2-102",
+   "t": "MC",
+   "d": "X",
+   "en": "Which element has the chemical symbol 'W'?",
+   "ms": "Unsur manakah mempunyai simbol kimia 'W'?",
+   "o": [
+    [
+     "Tungsten",
+     "Tungsten"
+    ],
+    [
+     "Titanium",
+     "Titanium"
+    ],
+    [
+     "Vanadium",
+     "Vanadium"
+    ],
+    [
+     "Tantalum",
+     "Tantalum"
+    ]
+   ],
+   "a": 0,
+   "xe": "From its other name, wolfram.",
+   "xm": "Daripada nama lainnya, wolfram."
+  },
+  {
+   "k": "sn2-103",
+   "t": "MC",
+   "d": "X",
+   "en": "Which element has the symbol 'Hg'?",
+   "ms": "Unsur manakah mempunyai simbol 'Hg'?",
+   "o": [
+    [
+     "Mercury",
+     "Merkuri"
+    ],
+    [
+     "Hafnium",
+     "Hafnium"
+    ],
+    [
+     "Holmium",
+     "Holmium"
+    ],
+    [
+     "Hydrogen",
+     "Hidrogen"
+    ]
+   ],
+   "a": 0,
+   "xe": "From the Latin 'hydrargyrum'.",
+   "xm": "Daripada perkataan Latin 'hydrargyrum'."
+  },
+  {
+   "k": "sn2-104",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the lightest noble gas?",
+   "ms": "Apakah gas adi paling ringan?",
+   "o": [
+    [
+     "Neon",
+     "Neon"
+    ],
+    [
+     "Hydrogen",
+     "Hidrogen"
+    ],
+    [
+     "Helium",
+     "Helium"
+    ],
+    [
+     "Argon",
+     "Argon"
+    ]
+   ],
+   "a": 2,
+   "xe": "Hydrogen is not a noble gas.",
+   "xm": "Hidrogen bukan gas adi."
+  },
+  {
+   "k": "sn2-105",
+   "t": "MC",
+   "d": "X",
+   "en": "Which noble gas is the most abundant in Earth's atmosphere?",
+   "ms": "Gas adi manakah paling banyak dalam atmosfera Bumi?",
+   "o": [
+    [
+     "Helium",
+     "Helium"
+    ],
+    [
+     "Argon",
+     "Argon"
+    ],
+    [
+     "Neon",
+     "Neon"
+    ],
+    [
+     "Krypton",
+     "Krypton"
+    ]
+   ],
+   "a": 1,
+   "xe": "Argon is about 0.93% of air.",
+   "xm": "Argon kira-kira 0.93% udara."
+  },
+  {
+   "k": "sn2-106",
+   "t": "MC",
+   "d": "X",
+   "en": "Which element is the main component of steel along with iron?",
+   "ms": "Unsur manakah komponen utama keluli bersama besi?",
+   "o": [
+    [
+     "Aluminium",
+     "Aluminium"
+    ],
+    [
+     "Tin",
+     "Timah"
+    ],
+    [
+     "Carbon",
+     "Karbon"
+    ],
+    [
+     "Copper",
+     "Kuprum"
+    ]
+   ],
+   "a": 2,
+   "xe": "Steel is iron with a little carbon.",
+   "xm": "Keluli ialah besi dengan sedikit karbon."
+  },
+  {
+   "k": "sn2-107",
+   "t": "MC",
+   "d": "X",
+   "en": "Bronze is mainly an alloy of copper and which metal?",
+   "ms": "Gangsa terutamanya aloi kuprum dan logam apa?",
+   "o": [
+    [
+     "Lead",
+     "Plumbum"
+    ],
+    [
+     "Tin",
+     "Timah"
+    ],
+    [
+     "Nickel",
+     "Nikel"
+    ],
+    [
+     "Zinc",
+     "Zink"
+    ]
+   ],
+   "a": 1,
+   "xe": "Brass is copper and zinc.",
+   "xm": "Loyang ialah kuprum dan zink."
+  },
+  {
+   "k": "sn2-108",
+   "t": "MC",
+   "d": "X",
+   "en": "Which group of the periodic table contains the halogens?",
+   "ms": "Kumpulan jadual berkala manakah mengandungi halogen?",
+   "o": [
+    [
+     "Group 18",
+     "Kumpulan 18"
+    ],
+    [
+     "Group 1",
+     "Kumpulan 1"
+    ],
+    [
+     "Group 2",
+     "Kumpulan 2"
+    ],
+    [
+     "Group 17",
+     "Kumpulan 17"
+    ]
+   ],
+   "a": 3,
+   "xe": "Fluorine, chlorine, bromine, iodine…",
+   "xm": "Fluorin, klorin, bromin, iodin…"
+  },
+  {
+   "k": "sn2-109",
+   "t": "MC",
+   "d": "X",
+   "en": "Which is the only non-metal that is liquid at room temperature?",
+   "ms": "Apakah satu-satunya bukan logam yang cecair pada suhu bilik?",
+   "o": [
+    [
+     "Bromine",
+     "Bromin"
+    ],
+    [
+     "Chlorine",
+     "Klorin"
+    ],
+    [
+     "Mercury",
+     "Merkuri"
+    ],
+    [
+     "Iodine",
+     "Iodin"
+    ]
+   ],
+   "a": 0,
+   "xe": "Mercury is a liquid metal.",
+   "xm": "Merkuri ialah logam cecair."
+  },
+  {
+   "k": "sn2-110",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the chemical formula of methane?",
+   "ms": "Apakah formula kimia metana?",
+   "o": [
+    [
+     "C₂H₆",
+     "C₂H₆"
+    ],
+    [
+     "CO₂",
+     "CO₂"
+    ],
+    [
+     "CH₄",
+     "CH₄"
+    ],
+    [
+     "CH₃OH",
+     "CH₃OH"
+    ]
+   ],
+   "a": 2,
+   "xe": "One carbon, four hydrogens.",
+   "xm": "Satu karbon, empat hidrogen."
+  },
+  {
+   "k": "sn2-111",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the chemical formula of ozone?",
+   "ms": "Apakah formula kimia ozon?",
+   "o": [
+    [
+     "O₂",
+     "O₂"
+    ],
+    [
+     "NO₂",
+     "NO₂"
+    ],
+    [
+     "O₃",
+     "O₃"
+    ],
+    [
+     "CO",
+     "CO"
+    ]
+   ],
+   "a": 2,
+   "xe": "Three oxygen atoms.",
+   "xm": "Tiga atom oksigen."
+  },
+  {
+   "k": "sn2-112",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the chemical name of rust?",
+   "ms": "Apakah nama kimia karat?",
+   "o": [
+    [
+     "Iron carbonate",
+     "Ferum karbonat"
+    ],
+    [
+     "Iron(III) oxide",
+     "Ferum(III) oksida"
+    ],
+    [
+     "Iron chloride",
+     "Ferum klorida"
+    ],
+    [
+     "Iron sulfide",
+     "Ferum sulfida"
+    ]
+   ],
+   "a": 1,
+   "xe": "Fe₂O₃, usually hydrated.",
+   "xm": "Fe₂O₃, biasanya terhidrat."
+  },
+  {
+   "k": "sn2-113",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the common name of sodium bicarbonate?",
+   "ms": "Apakah nama biasa natrium bikarbonat?",
+   "o": [
+    [
+     "Baking soda",
+     "Soda penaik"
+    ],
+    [
+     "Bleach",
+     "Peluntur"
+    ],
+    [
+     "Washing soda",
+     "Soda basuh"
+    ],
+    [
+     "Table salt",
+     "Garam meja"
+    ]
+   ],
+   "a": 0,
+   "xe": "NaHCO₃.",
+   "xm": "NaHCO₃."
+  },
+  {
+   "k": "sn2-114",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the common name of calcium carbonate rock formed from shells?",
+   "ms": "Apakah nama biasa batuan kalsium karbonat yang terbentuk daripada cengkerang?",
+   "o": [
+    [
+     "Slate",
+     "Batu loh"
+    ],
+    [
+     "Basalt",
+     "Basalt"
+    ],
+    [
+     "Granite",
+     "Granit"
+    ],
+    [
+     "Limestone",
+     "Batu kapur"
+    ]
+   ],
+   "a": 3,
+   "xe": "Limestone hills are common in Perak.",
+   "xm": "Bukit batu kapur banyak di Perak."
+  },
+  {
+   "k": "sn2-115",
+   "t": "MC",
+   "d": "X",
+   "en": "Which element is the most abundant in the human body by mass?",
+   "ms": "Unsur manakah paling banyak dalam tubuh manusia mengikut jisim?",
+   "o": [
+    [
+     "Hydrogen",
+     "Hidrogen"
+    ],
+    [
+     "Oxygen",
+     "Oksigen"
+    ],
+    [
+     "Calcium",
+     "Kalsium"
+    ],
+    [
+     "Carbon",
+     "Karbon"
+    ]
+   ],
+   "a": 1,
+   "xe": "Mostly as water.",
+   "xm": "Kebanyakannya dalam bentuk air."
+  },
+  {
+   "k": "sn2-116",
+   "t": "MC",
+   "d": "X",
+   "en": "Which scientist discovered radioactivity in uranium in 1896?",
+   "ms": "Saintis manakah menemui keradioaktifan dalam uranium pada 1896?",
+   "o": [
+    [
+     "Marie Curie",
+     "Marie Curie"
+    ],
+    [
+     "Ernest Rutherford",
+     "Ernest Rutherford"
+    ],
+    [
+     "Henri Becquerel",
+     "Henri Becquerel"
+    ],
+    [
+     "Wilhelm Röntgen",
+     "Wilhelm Röntgen"
+    ]
+   ],
+   "a": 2,
+   "xe": "He shared the 1903 Nobel with the Curies.",
+   "xm": "Beliau berkongsi Nobel 1903 dengan pasangan Curie."
+  },
+  {
+   "k": "sn2-117",
+   "t": "MC",
+   "d": "X",
+   "en": "Who discovered X-rays in 1895?",
+   "ms": "Siapakah menemui sinar-X pada 1895?",
+   "o": [
+    [
+     "Wilhelm Röntgen",
+     "Wilhelm Röntgen"
+    ],
+    [
+     "Henri Becquerel",
+     "Henri Becquerel"
+    ],
+    [
+     "Max Planck",
+     "Max Planck"
+    ],
+    [
+     "Niels Bohr",
+     "Niels Bohr"
+    ]
+   ],
+   "a": 0,
+   "xe": "He won the first Nobel Prize in Physics in 1901.",
+   "xm": "Beliau memenangi Nobel Fizik pertama pada 1901."
+  },
+  {
+   "k": "sn2-118",
+   "t": "MC",
+   "d": "X",
+   "en": "Whose gold foil experiment revealed the atomic nucleus?",
+   "ms": "Eksperimen kerajang emas siapakah mendedahkan nukleus atom?",
+   "o": [
+    [
+     "J. J. Thomson",
+     "J. J. Thomson"
+    ],
+    [
+     "James Chadwick",
+     "James Chadwick"
+    ],
+    [
+     "Niels Bohr",
+     "Niels Bohr"
+    ],
+    [
+     "Ernest Rutherford",
+     "Ernest Rutherford"
+    ]
+   ],
+   "a": 3,
+   "xe": "Published in 1911.",
+   "xm": "Diterbitkan pada 1911."
+  },
+  {
+   "k": "sn2-119",
+   "t": "MC",
+   "d": "X",
+   "en": "Which scientist proposed electrons orbit the nucleus in fixed energy levels?",
+   "ms": "Saintis manakah mencadangkan elektron mengorbit nukleus pada aras tenaga tetap?",
+   "o": [
+    [
+     "Max Planck",
+     "Max Planck"
+    ],
+    [
+     "Erwin Schrödinger",
+     "Erwin Schrödinger"
+    ],
+    [
+     "Ernest Rutherford",
+     "Ernest Rutherford"
+    ],
+    [
+     "Niels Bohr",
+     "Niels Bohr"
+    ]
+   ],
+   "a": 3,
+   "xe": "The Bohr model, 1913.",
+   "xm": "Model Bohr, 1913."
+  },
+  {
+   "k": "sn2-120",
+   "t": "MC",
+   "d": "X",
+   "en": "Which scientist first measured the charge of the electron with the oil-drop experiment?",
+   "ms": "Saintis manakah pertama mengukur cas elektron dengan eksperimen titisan minyak?",
+   "o": [
+    [
+     "J. J. Thomson",
+     "J. J. Thomson"
+    ],
+    [
+     "Ernest Rutherford",
+     "Ernest Rutherford"
+    ],
+    [
+     "Robert Millikan",
+     "Robert Millikan"
+    ],
+    [
+     "Michael Faraday",
+     "Michael Faraday"
+    ]
+   ],
+   "a": 2,
+   "xe": "Around 1909.",
+   "xm": "Sekitar 1909."
+  },
+  {
+   "k": "sn2-121",
+   "t": "MC",
+   "d": "X",
+   "en": "Who discovered electromagnetic induction in 1831?",
+   "ms": "Siapakah menemui aruhan elektromagnet pada 1831?",
+   "o": [
+    [
+     "André-Marie Ampère",
+     "André-Marie Ampère"
+    ],
+    [
+     "Michael Faraday",
+     "Michael Faraday"
+    ],
+    [
+     "James Clerk Maxwell",
+     "James Clerk Maxwell"
+    ],
+    [
+     "Nikola Tesla",
+     "Nikola Tesla"
+    ]
+   ],
+   "a": 1,
+   "xe": "It is the basis of generators.",
+   "xm": "Ia asas penjana elektrik."
+  },
+  {
+   "k": "sn2-122",
+   "t": "MC",
+   "d": "X",
+   "en": "Whose equations unified electricity, magnetism and light?",
+   "ms": "Persamaan siapakah menyatukan elektrik, kemagnetan dan cahaya?",
+   "o": [
+    [
+     "Albert Einstein",
+     "Albert Einstein"
+    ],
+    [
+     "Isaac Newton",
+     "Isaac Newton"
+    ],
+    [
+     "Michael Faraday",
+     "Michael Faraday"
+    ],
+    [
+     "James Clerk Maxwell",
+     "James Clerk Maxwell"
+    ]
+   ],
+   "a": 3,
+   "xe": "Maxwell's equations, 1860s.",
+   "xm": "Persamaan Maxwell, 1860-an."
+  },
+  {
+   "k": "sn2-123",
+   "t": "MC",
+   "d": "X",
+   "en": "Which equation expresses mass–energy equivalence?",
+   "ms": "Persamaan manakah menyatakan kesetaraan jisim–tenaga?",
+   "o": [
+    [
+     "E = mc²",
+     "E = mc²"
+    ],
+    [
+     "PV = nRT",
+     "PV = nRT"
+    ],
+    [
+     "F = ma",
+     "F = ma"
+    ],
+    [
+     "V = IR",
+     "V = IR"
+    ]
+   ],
+   "a": 0,
+   "xe": "From Einstein's special relativity.",
+   "xm": "Daripada relativiti khas Einstein."
+  },
+  {
+   "k": "sn2-124",
+   "t": "MC",
+   "d": "X",
+   "en": "In which year did Einstein publish special relativity?",
+   "ms": "Pada tahun berapakah Einstein menerbitkan relativiti khas?",
+   "o": [
+    [
+     "1921",
+     "1921"
+    ],
+    [
+     "1915",
+     "1915"
+    ],
+    [
+     "1905",
+     "1905"
+    ],
+    [
+     "1895",
+     "1895"
+    ]
+   ],
+   "a": 2,
+   "xe": "1905 is called his 'miracle year'.",
+   "xm": "1905 digelar 'tahun keajaiban'nya."
+  },
+  {
+   "k": "sn2-125",
+   "t": "MC",
+   "d": "X",
+   "en": "For what work did Einstein receive the 1921 Nobel Prize in Physics?",
+   "ms": "Untuk kerja apakah Einstein menerima Nobel Fizik 1921?",
+   "o": [
+    [
+     "The photoelectric effect",
+     "Kesan fotoelektrik"
+    ],
+    [
+     "Brownian motion",
+     "Gerakan Brown"
+    ],
+    [
+     "E = mc²",
+     "E = mc²"
+    ],
+    [
+     "Relativity",
+     "Relativiti"
+    ]
+   ],
+   "a": 0,
+   "xe": "Not for relativity.",
+   "xm": "Bukan kerana relativiti."
+  },
+  {
+   "k": "sn2-126",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of the particle of light?",
+   "ms": "Apakah nama zarah cahaya?",
+   "o": [
+    [
+     "Photon",
+     "Foton"
+    ],
+    [
+     "Electron",
+     "Elektron"
+    ],
+    [
+     "Neutrino",
+     "Neutrino"
+    ],
+    [
+     "Gluon",
+     "Gluon"
+    ]
+   ],
+   "a": 0,
+   "xe": "Photons have no mass.",
+   "xm": "Foton tiada jisim."
+  },
+  {
+   "k": "sn2-127",
+   "t": "MC",
+   "d": "X",
+   "en": "Which particles are protons and neutrons made of?",
+   "ms": "Proton dan neutron diperbuat daripada zarah apa?",
+   "o": [
+    [
+     "Electrons",
+     "Elektron"
+    ],
+    [
+     "Quarks",
+     "Kuark"
+    ],
+    [
+     "Muons",
+     "Muon"
+    ],
+    [
+     "Photons",
+     "Foton"
+    ]
+   ],
+   "a": 1,
+   "xe": "Three quarks each.",
+   "xm": "Tiga kuark setiap satu."
+  },
+  {
+   "k": "sn2-128",
+   "t": "MC",
+   "d": "X",
+   "en": "Which fundamental force holds the atomic nucleus together?",
+   "ms": "Daya asas manakah mengikat nukleus atom?",
+   "o": [
+    [
+     "Electromagnetism",
+     "Elektromagnet"
+    ],
+    [
+     "Weak nuclear force",
+     "Daya nuklear lemah"
+    ],
+    [
+     "Gravity",
+     "Graviti"
+    ],
+    [
+     "Strong nuclear force",
+     "Daya nuklear kuat"
+    ]
+   ],
+   "a": 3,
+   "xe": "It is the strongest of the four.",
+   "xm": "Ia yang paling kuat antara empat daya."
+  },
+  {
+   "k": "sn2-129",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the speed of sound in air at about 20 °C, roughly?",
+   "ms": "Berapakah kelajuan bunyi di udara pada sekitar 20 °C, lebih kurang?",
+   "o": [
+    [
+     "3,430 m/s",
+     "3,430 m/s"
+    ],
+    [
+     "343 m/s",
+     "343 m/s"
+    ],
+    [
+     "1,500 m/s",
+     "1,500 m/s"
+    ],
+    [
+     "34 m/s",
+     "34 m/s"
+    ]
+   ],
+   "a": 1,
+   "xe": "Around 1,235 km/h.",
+   "xm": "Kira-kira 1,235 km/j."
+  },
+  {
+   "k": "sn2-130",
+   "t": "MC",
+   "d": "X",
+   "en": "About how fast does sound travel in water?",
+   "ms": "Kira-kira berapa laju bunyi bergerak dalam air?",
+   "o": [
+    [
+     "15,000 m/s",
+     "15,000 m/s"
+    ],
+    [
+     "150 m/s",
+     "150 m/s"
+    ],
+    [
+     "1,500 m/s",
+     "1,500 m/s"
+    ],
+    [
+     "343 m/s",
+     "343 m/s"
+    ]
+   ],
+   "a": 2,
+   "xe": "Over four times faster than in air.",
+   "xm": "Lebih empat kali lebih laju daripada di udara."
+  },
+  {
+   "k": "sn2-131",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of the effect that changes a siren's pitch as it passes you?",
+   "ms": "Apakah nama kesan yang mengubah nada siren apabila ia melintasi anda?",
+   "o": [
+    [
+     "Doppler effect",
+     "Kesan Doppler"
+    ],
+    [
+     "Echo effect",
+     "Kesan gema"
+    ],
+    [
+     "Tyndall effect",
+     "Kesan Tyndall"
+    ],
+    [
+     "Coriolis effect",
+     "Kesan Coriolis"
+    ]
+   ],
+   "a": 0,
+   "xe": "Named after Christian Doppler.",
+   "xm": "Dinamakan sempena Christian Doppler."
+  },
+  {
+   "k": "sn2-132",
+   "t": "MC",
+   "d": "X",
+   "en": "What causes the deflection of winds into spirals on a rotating Earth?",
+   "ms": "Apakah yang menyebabkan angin terpesong menjadi lingkaran di Bumi yang berputar?",
+   "o": [
+    [
+     "Coriolis effect",
+     "Kesan Coriolis"
+    ],
+    [
+     "Bernoulli effect",
+     "Kesan Bernoulli"
+    ],
+    [
+     "Greenhouse effect",
+     "Kesan rumah hijau"
+    ],
+    [
+     "Doppler effect",
+     "Kesan Doppler"
+    ]
+   ],
+   "a": 0,
+   "xe": "It makes cyclones spin.",
+   "xm": "Ia menyebabkan siklon berputar."
+  },
+  {
+   "k": "sn2-133",
+   "t": "MC",
+   "d": "X",
+   "en": "Whose principle explains how aeroplane wings create lift (faster air, lower pressure)?",
+   "ms": "Prinsip siapakah menerangkan bagaimana sayap kapal terbang menghasilkan daya angkat?",
+   "o": [
+    [
+     "Hooke",
+     "Hooke"
+    ],
+    [
+     "Archimedes",
+     "Archimedes"
+    ],
+    [
+     "Bernoulli",
+     "Bernoulli"
+    ],
+    [
+     "Pascal",
+     "Pascal"
+    ]
+   ],
+   "a": 2,
+   "xe": "Bernoulli's principle.",
+   "xm": "Prinsip Bernoulli."
+  },
+  {
+   "k": "sn2-134",
+   "t": "MC",
+   "d": "X",
+   "en": "Whose principle explains why ships float?",
+   "ms": "Prinsip siapakah menerangkan mengapa kapal terapung?",
+   "o": [
+    [
+     "Bernoulli",
+     "Bernoulli"
+    ],
+    [
+     "Archimedes",
+     "Archimedes"
+    ],
+    [
+     "Pascal",
+     "Pascal"
+    ],
+    [
+     "Newton",
+     "Newton"
+    ]
+   ],
+   "a": 1,
+   "xe": "Buoyancy equals the weight of fluid displaced.",
+   "xm": "Daya apungan sama dengan berat bendalir yang disesarkan."
+  },
+  {
+   "k": "sn2-135",
+   "t": "MC",
+   "d": "X",
+   "en": "Which law says the force on a spring is proportional to its extension?",
+   "ms": "Hukum manakah menyatakan daya pada spring berkadar dengan regangannya?",
+   "o": [
+    [
+     "Ohm's law",
+     "Hukum Ohm"
+    ],
+    [
+     "Charles's law",
+     "Hukum Charles"
+    ],
+    [
+     "Boyle's law",
+     "Hukum Boyle"
+    ],
+    [
+     "Hooke's law",
+     "Hukum Hooke"
+    ]
+   ],
+   "a": 3,
+   "xe": "F = kx.",
+   "xm": "F = kx."
+  },
+  {
+   "k": "sn2-136",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of the theoretical lowest possible temperature in Kelvin?",
+   "ms": "Apakah nama suhu terendah yang mungkin secara teori dalam Kelvin?",
+   "o": [
+    [
+     "1 K",
+     "1 K"
+    ],
+    [
+     "273 K",
+     "273 K"
+    ],
+    [
+     "100 K",
+     "100 K"
+    ],
+    [
+     "0 K (absolute zero)",
+     "0 K (sifar mutlak)"
+    ]
+   ],
+   "a": 3,
+   "xe": "0 K = −273.15 °C.",
+   "xm": "0 K = −273.15 °C."
+  },
+  {
+   "k": "sn2-137",
+   "t": "MC",
+   "d": "X",
+   "en": "Which instrument detects ionising radiation with a clicking sound?",
+   "ms": "Alat manakah mengesan sinaran mengion dengan bunyi klik?",
+   "o": [
+    [
+     "Spectrometer",
+     "Spektrometer"
+    ],
+    [
+     "Geiger counter",
+     "Pembilang Geiger"
+    ],
+    [
+     "Oscilloscope",
+     "Osiloskop"
+    ],
+    [
+     "Galvanometer",
+     "Galvanometer"
+    ]
+   ],
+   "a": 1,
+   "xe": "Invented by Hans Geiger.",
+   "xm": "Dicipta oleh Hans Geiger."
+  },
+  {
+   "k": "sn2-138",
+   "t": "MC",
+   "d": "X",
+   "en": "Which type of radiation is stopped by a sheet of paper?",
+   "ms": "Jenis sinaran manakah dihalang oleh sehelai kertas?",
+   "o": [
+    [
+     "Gamma",
+     "Gamma"
+    ],
+    [
+     "X-ray",
+     "Sinar-X"
+    ],
+    [
+     "Beta",
+     "Beta"
+    ],
+    [
+     "Alpha",
+     "Alfa"
+    ]
+   ],
+   "a": 3,
+   "xe": "Alpha particles are heavy and slow.",
+   "xm": "Zarah alfa berat dan perlahan."
+  },
+  {
+   "k": "sn2-139",
+   "t": "MC",
+   "d": "X",
+   "en": "Which organelle packages and ships proteins in the cell?",
+   "ms": "Organel manakah membungkus dan menghantar protein dalam sel?",
+   "o": [
+    [
+     "Lysosome",
+     "Lisosom"
+    ],
+    [
+     "Nucleolus",
+     "Nukleolus"
+    ],
+    [
+     "Ribosome",
+     "Ribosom"
+    ],
+    [
+     "Golgi apparatus",
+     "Jasad Golgi"
+    ]
+   ],
+   "a": 3,
+   "xe": "The Golgi modifies and ships proteins.",
+   "xm": "Golgi mengubah suai dan menghantar protein."
+  },
+  {
+   "k": "sn2-140",
+   "t": "MC",
+   "d": "X",
+   "en": "Which organelle contains digestive enzymes to break down waste?",
+   "ms": "Organel manakah mengandungi enzim pencernaan untuk mengurai bahan buangan?",
+   "o": [
+    [
+     "Lysosome",
+     "Lisosom"
+    ],
+    [
+     "Vacuole",
+     "Vakuol"
+    ],
+    [
+     "Chloroplast",
+     "Kloroplas"
+    ],
+    [
+     "Ribosome",
+     "Ribosom"
+    ]
+   ],
+   "a": 0,
+   "xe": "Called the cell's 'recycling centre'.",
+   "xm": "Digelar 'pusat kitar semula' sel."
+  },
+  {
+   "k": "sn2-141",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the plant cell wall mainly made of?",
+   "ms": "Dinding sel tumbuhan terutamanya diperbuat daripada apa?",
+   "o": [
+    [
+     "Starch",
+     "Kanji"
+    ],
+    [
+     "Chitin",
+     "Kitin"
+    ],
+    [
+     "Keratin",
+     "Keratin"
+    ],
+    [
+     "Cellulose",
+     "Selulosa"
+    ]
+   ],
+   "a": 3,
+   "xe": "Fungal walls are chitin.",
+   "xm": "Dinding kulat ialah kitin."
+  },
+  {
+   "k": "sn2-142",
+   "t": "MC",
+   "d": "X",
+   "en": "What are insect exoskeletons made of?",
+   "ms": "Rangka luar serangga diperbuat daripada apa?",
+   "o": [
+    [
+     "Calcium phosphate",
+     "Kalsium fosfat"
+    ],
+    [
+     "Chitin",
+     "Kitin"
+    ],
+    [
+     "Keratin",
+     "Keratin"
+    ],
+    [
+     "Cellulose",
+     "Selulosa"
+    ]
+   ],
+   "a": 1,
+   "xe": "Chitin is a tough polysaccharide.",
+   "xm": "Kitin ialah polisakarida yang kuat."
+  },
+  {
+   "k": "sn2-143",
+   "t": "MC",
+   "d": "X",
+   "en": "Which enzyme in saliva begins starch digestion?",
+   "ms": "Enzim manakah dalam air liur memulakan pencernaan kanji?",
+   "o": [
+    [
+     "Pepsin",
+     "Pepsin"
+    ],
+    [
+     "Amylase",
+     "Amilase"
+    ],
+    [
+     "Lipase",
+     "Lipase"
+    ],
+    [
+     "Trypsin",
+     "Tripsin"
+    ]
+   ],
+   "a": 1,
+   "xe": "Pepsin works in the stomach.",
+   "xm": "Pepsin bekerja dalam perut."
+  },
+  {
+   "k": "sn2-144",
+   "t": "MC",
+   "d": "X",
+   "en": "Which enzyme in the stomach digests protein?",
+   "ms": "Enzim manakah dalam perut mencerna protein?",
+   "o": [
+    [
+     "Lipase",
+     "Lipase"
+    ],
+    [
+     "Lactase",
+     "Laktase"
+    ],
+    [
+     "Pepsin",
+     "Pepsin"
+    ],
+    [
+     "Amylase",
+     "Amilase"
+    ]
+   ],
+   "a": 2,
+   "xe": "It works best in acid.",
+   "xm": "Ia paling berkesan dalam asid."
+  },
+  {
+   "k": "sn2-145",
+   "t": "MC",
+   "d": "X",
+   "en": "Which hormone is called the 'fight or flight' hormone?",
+   "ms": "Hormon manakah digelar hormon 'lawan atau lari'?",
+   "o": [
+    [
+     "Oestrogen",
+     "Estrogen"
+    ],
+    [
+     "Melatonin",
+     "Melatonin"
+    ],
+    [
+     "Adrenaline",
+     "Adrenalina"
+    ],
+    [
+     "Insulin",
+     "Insulin"
+    ]
+   ],
+   "a": 2,
+   "xe": "Made by the adrenal glands.",
+   "xm": "Dihasilkan oleh kelenjar adrenal."
+  },
+  {
+   "k": "sn2-146",
+   "t": "MC",
+   "d": "X",
+   "en": "Which hormone helps regulate sleep?",
+   "ms": "Hormon manakah membantu mengawal tidur?",
+   "o": [
+    [
+     "Melatonin",
+     "Melatonin"
+    ],
+    [
+     "Thyroxine",
+     "Tiroksina"
+    ],
+    [
+     "Adrenaline",
+     "Adrenalina"
+    ],
+    [
+     "Glucagon",
+     "Glucagon"
+    ]
+   ],
+   "a": 0,
+   "xe": "Made by the pineal gland.",
+   "xm": "Dihasilkan oleh kelenjar pineal."
+  },
+  {
+   "k": "sn2-147",
+   "t": "MC",
+   "d": "X",
+   "en": "Which part of the brain controls balance and coordination?",
+   "ms": "Bahagian otak manakah mengawal keseimbangan dan koordinasi?",
+   "o": [
+    [
+     "Cerebrum",
+     "Serebrum"
+    ],
+    [
+     "Cerebellum",
+     "Serebelum"
+    ],
+    [
+     "Hypothalamus",
+     "Hipotalamus"
+    ],
+    [
+     "Medulla oblongata",
+     "Medula oblongata"
+    ]
+   ],
+   "a": 1,
+   "xe": "It sits at the back of the brain.",
+   "xm": "Ia terletak di belakang otak."
+  },
+  {
+   "k": "sn2-148",
+   "t": "MC",
+   "d": "X",
+   "en": "Which part of the brain controls breathing and heartbeat?",
+   "ms": "Bahagian otak manakah mengawal pernafasan dan degupan jantung?",
+   "o": [
+    [
+     "Cerebellum",
+     "Serebelum"
+    ],
+    [
+     "Medulla oblongata",
+     "Medula oblongata"
+    ],
+    [
+     "Cerebrum",
+     "Serebrum"
+    ],
+    [
+     "Thalamus",
+     "Talamus"
+    ]
+   ],
+   "a": 1,
+   "xe": "Part of the brainstem.",
+   "xm": "Sebahagian batang otak."
+  },
+  {
+   "k": "sn2-149",
+   "t": "MC",
+   "d": "X",
+   "en": "What are the tiny air sacs in the lungs called?",
+   "ms": "Apakah nama kantung udara kecil dalam paru-paru?",
+   "o": [
+    [
+     "Bronchi",
+     "Bronkus"
+    ],
+    [
+     "Villi",
+     "Vilus"
+    ],
+    [
+     "Alveoli",
+     "Alveolus"
+    ],
+    [
+     "Nephrons",
+     "Nefron"
+    ]
+   ],
+   "a": 2,
+   "xe": "Gas exchange happens there.",
+   "xm": "Pertukaran gas berlaku di situ."
+  },
+  {
+   "k": "sn2-150",
+   "t": "MC",
+   "d": "X",
+   "en": "What are the filtering units of the kidney called?",
+   "ms": "Apakah nama unit penapis dalam buah pinggang?",
+   "o": [
+    [
+     "Neurons",
+     "Neuron"
+    ],
+    [
+     "Alveoli",
+     "Alveolus"
+    ],
+    [
+     "Nephrons",
+     "Nefron"
+    ],
+    [
+     "Villi",
+     "Vilus"
+    ]
+   ],
+   "a": 2,
+   "xe": "Each kidney has about a million.",
+   "xm": "Setiap buah pinggang ada kira-kira sejuta."
+  },
+  {
+   "k": "sn2-151",
+   "t": "MC",
+   "d": "X",
+   "en": "Which blood type has no A or B antigens?",
+   "ms": "Jenis darah manakah tiada antigen A atau B?",
+   "o": [
+    [
+     "B",
+     "B"
+    ],
+    [
+     "AB",
+     "AB"
+    ],
+    [
+     "A",
+     "A"
+    ],
+    [
+     "O",
+     "O"
+    ]
+   ],
+   "a": 3,
+   "xe": "Type O red cells carry neither.",
+   "xm": "Sel darah merah jenis O tidak membawa kedua-duanya."
+  },
+  {
+   "k": "sn2-152",
+   "t": "MC",
+   "d": "X",
+   "en": "Which scientist developed the first polio vaccine (injected)?",
+   "ms": "Saintis manakah membangunkan vaksin polio suntikan yang pertama?",
+   "o": [
+    [
+     "Louis Pasteur",
+     "Louis Pasteur"
+    ],
+    [
+     "Jonas Salk",
+     "Jonas Salk"
+    ],
+    [
+     "Edward Jenner",
+     "Edward Jenner"
+    ],
+    [
+     "Albert Sabin",
+     "Albert Sabin"
+    ]
+   ],
+   "a": 1,
+   "xe": "Sabin later made the oral vaccine.",
+   "xm": "Sabin kemudian menghasilkan vaksin oral."
+  },
+  {
+   "k": "sn2-153",
+   "t": "MC",
+   "d": "X",
+   "en": "Which technique copies DNA many times in the lab?",
+   "ms": "Teknik manakah menyalin DNA berkali-kali di makmal?",
+   "o": [
+    [
+     "CRISPR",
+     "CRISPR"
+    ],
+    [
+     "Electrophoresis",
+     "Elektroforesis"
+    ],
+    [
+     "PCR (polymerase chain reaction)",
+     "PCR (tindak balas berantai polimerase)"
+    ],
+    [
+     "Centrifuging",
+     "Pengemparan"
+    ]
+   ],
+   "a": 2,
+   "xe": "Invented by Kary Mullis.",
+   "xm": "Dicipta oleh Kary Mullis."
+  },
+  {
+   "k": "sn2-154",
+   "t": "MC",
+   "d": "X",
+   "en": "Which gene-editing tool won the 2020 Nobel Prize in Chemistry?",
+   "ms": "Alat penyuntingan gen manakah memenangi Nobel Kimia 2020?",
+   "o": [
+    [
+     "PCR",
+     "PCR"
+    ],
+    [
+     "Gel electrophoresis",
+     "Elektroforesis gel"
+    ],
+    [
+     "DNA sequencing",
+     "Penjujukan DNA"
+    ],
+    [
+     "CRISPR-Cas9",
+     "CRISPR-Cas9"
+    ]
+   ],
+   "a": 3,
+   "xe": "Awarded to Charpentier and Doudna.",
+   "xm": "Dianugerahkan kepada Charpentier dan Doudna."
+  },
+  {
+   "k": "sn2-155",
+   "t": "MC",
+   "d": "X",
+   "en": "What was the name of the first cloned mammal?",
+   "ms": "Apakah nama mamalia klon pertama?",
+   "o": [
+    [
+     "CC the cat",
+     "Kucing CC"
+    ],
+    [
+     "Molly the cow",
+     "Lembu Molly"
+    ],
+    [
+     "Dolly the sheep",
+     "Biri-biri Dolly"
+    ],
+    [
+     "Snuppy the dog",
+     "Anjing Snuppy"
+    ]
+   ],
+   "a": 2,
+   "xe": "Born in Scotland in 1996.",
+   "xm": "Dilahirkan di Scotland pada 1996."
+  },
+  {
+   "k": "sn2-156",
+   "t": "MC",
+   "d": "X",
+   "en": "Which project mapped the full human genome, finishing in 2003?",
+   "ms": "Projek manakah memetakan genom manusia sepenuhnya, selesai pada 2003?",
+   "o": [
+    [
+     "Manhattan Project",
+     "Projek Manhattan"
+    ],
+    [
+     "Genesis Project",
+     "Projek Genesis"
+    ],
+    [
+     "Apollo Project",
+     "Projek Apollo"
+    ],
+    [
+     "Human Genome Project",
+     "Projek Genom Manusia"
+    ]
+   ],
+   "a": 3,
+   "xe": "An international effort.",
+   "xm": "Usaha antarabangsa."
+  },
+  {
+   "k": "sn2-157",
+   "t": "MC",
+   "d": "X",
+   "en": "Which gas makes up most of Venus's atmosphere?",
+   "ms": "Gas manakah membentuk sebahagian besar atmosfera Zuhrah?",
+   "o": [
+    [
+     "Carbon dioxide",
+     "Karbon dioksida"
+    ],
+    [
+     "Nitrogen",
+     "Nitrogen"
+    ],
+    [
+     "Sulfur dioxide",
+     "Sulfur dioksida"
+    ],
+    [
+     "Methane",
+     "Metana"
+    ]
+   ],
+   "a": 0,
+   "xe": "About 96% CO₂.",
+   "xm": "Kira-kira 96% CO₂."
+  },
+  {
+   "k": "sn2-158",
+   "t": "MC",
+   "d": "X",
+   "en": "What gives Mars its red colour?",
+   "ms": "Apakah yang memberi warna merah kepada Marikh?",
+   "o": [
+    [
+     "Red algae",
+     "Alga merah"
+    ],
+    [
+     "Copper",
+     "Kuprum"
+    ],
+    [
+     "Iron oxide (rust)",
+     "Ferum oksida (karat)"
+    ],
+    [
+     "Sulfur",
+     "Sulfur"
+    ]
+   ],
+   "a": 2,
+   "xe": "Its dust is rich in iron oxide.",
+   "xm": "Debunya kaya ferum oksida."
+  },
+  {
+   "k": "sn2-159",
+   "t": "MC",
+   "d": "X",
+   "en": "Which moon of Jupiter is thought to have a liquid water ocean under its ice?",
+   "ms": "Bulan Musytari manakah dipercayai mempunyai lautan air di bawah aisnya?",
+   "o": [
+    [
+     "Io",
+     "Io"
+    ],
+    [
+     "Callisto",
+     "Callisto"
+    ],
+    [
+     "Phobos",
+     "Phobos"
+    ],
+    [
+     "Europa",
+     "Europa"
+    ]
+   ],
+   "a": 3,
+   "xe": "NASA's Europa Clipper is heading there.",
+   "xm": "Europa Clipper NASA sedang menuju ke sana."
+  },
+  {
+   "k": "sn2-160",
+   "t": "MC",
+   "d": "X",
+   "en": "Which planet has a moon called Ganymede?",
+   "ms": "Planet manakah mempunyai bulan bernama Ganymede?",
+   "o": [
+    [
+     "Mars",
+     "Marikh"
+    ],
+    [
+     "Neptune",
+     "Neptun"
+    ],
+    [
+     "Saturn",
+     "Zuhal"
+    ],
+    [
+     "Jupiter",
+     "Musytari"
+    ]
+   ],
+   "a": 3,
+   "xe": "Ganymede is the largest moon in the Solar System.",
+   "xm": "Ganymede ialah bulan terbesar dalam Sistem Suria."
+  },
+  {
+   "k": "sn2-161",
+   "t": "MC",
+   "d": "X",
+   "en": "Which is the largest moon of Neptune?",
+   "ms": "Apakah bulan terbesar Neptun?",
+   "o": [
+    [
+     "Oberon",
+     "Oberon"
+    ],
+    [
+     "Triton",
+     "Triton"
+    ],
+    [
+     "Titan",
+     "Titan"
+    ],
+    [
+     "Charon",
+     "Charon"
+    ]
+   ],
+   "a": 1,
+   "xe": "Triton orbits backwards.",
+   "xm": "Triton mengorbit secara songsang."
+  },
+  {
+   "k": "sn2-162",
+   "t": "MC",
+   "d": "X",
+   "en": "What is Pluto's largest moon?",
+   "ms": "Apakah bulan terbesar Pluto?",
+   "o": [
+    [
+     "Charon",
+     "Charon"
+    ],
+    [
+     "Hydra",
+     "Hydra"
+    ],
+    [
+     "Triton",
+     "Triton"
+    ],
+    [
+     "Nix",
+     "Nix"
+    ]
+   ],
+   "a": 0,
+   "xe": "Charon is about half Pluto's size.",
+   "xm": "Charon kira-kira separuh saiz Pluto."
+  },
+  {
+   "k": "sn2-163",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the farthest point in a planet's orbit from the Sun called?",
+   "ms": "Apakah nama titik terjauh dalam orbit planet dari Matahari?",
+   "o": [
+    [
+     "Aphelion",
+     "Afelion"
+    ],
+    [
+     "Zenith",
+     "Zenit"
+    ],
+    [
+     "Apogee",
+     "Apogi"
+    ],
+    [
+     "Perihelion",
+     "Perihelion"
+    ]
+   ],
+   "a": 0,
+   "xe": "Perihelion is the closest point.",
+   "xm": "Perihelion ialah titik paling hampir."
+  },
+  {
+   "k": "sn2-164",
+   "t": "MC",
+   "d": "X",
+   "en": "Which spacecraft was the first to cross into interstellar space?",
+   "ms": "Kapal angkasa manakah yang pertama memasuki ruang antara bintang?",
+   "o": [
+    [
+     "Pioneer 10",
+     "Pioneer 10"
+    ],
+    [
+     "Voyager 1",
+     "Voyager 1"
+    ],
+    [
+     "New Horizons",
+     "New Horizons"
+    ],
+    [
+     "Cassini",
+     "Cassini"
+    ]
+   ],
+   "a": 1,
+   "xe": "Voyager 1 crossed in 2012.",
+   "xm": "Voyager 1 melintas pada 2012."
+  },
+  {
+   "k": "sn2-165",
+   "t": "MC",
+   "d": "X",
+   "en": "Which mission orbited Saturn from 2004 until 2017?",
+   "ms": "Misi manakah mengorbit Zuhal dari 2004 hingga 2017?",
+   "o": [
+    [
+     "Cassini",
+     "Cassini"
+    ],
+    [
+     "Galileo",
+     "Galileo"
+    ],
+    [
+     "Voyager 2",
+     "Voyager 2"
+    ],
+    [
+     "Juno",
+     "Juno"
+    ]
+   ],
+   "a": 0,
+   "xe": "It ended by diving into Saturn.",
+   "xm": "Ia berakhir dengan menjunam ke Zuhal."
+  },
+  {
+   "k": "sn2-166",
+   "t": "MC",
+   "d": "X",
+   "en": "Which telescope, launched in 1990, orbits Earth and was fixed by astronauts?",
+   "ms": "Teleskop manakah, dilancarkan pada 1990, mengorbit Bumi dan dibaiki oleh angkasawan?",
+   "o": [
+    [
+     "Spitzer",
+     "Spitzer"
+    ],
+    [
+     "Kepler",
+     "Kepler"
+    ],
+    [
+     "Hubble Space Telescope",
+     "Teleskop Angkasa Hubble"
+    ],
+    [
+     "James Webb",
+     "James Webb"
+    ]
+   ],
+   "a": 2,
+   "xe": "Its mirror flaw was corrected in 1993.",
+   "xm": "Kecacatan cerminnya dibetulkan pada 1993."
+  },
+  {
+   "k": "sn2-167",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of the point where a black hole's mass is thought to be concentrated?",
+   "ms": "Apakah nama titik di mana jisim lubang hitam dipercayai tertumpu?",
+   "o": [
+    [
+     "Event horizon",
+     "Ufuk peristiwa"
+    ],
+    [
+     "Accretion disc",
+     "Cakera akresi"
+    ],
+    [
+     "Singularity",
+     "Singulariti"
+    ],
+    [
+     "Wormhole",
+     "Lubang cacing"
+    ]
+   ],
+   "a": 2,
+   "xe": "The event horizon is the boundary.",
+   "xm": "Ufuk peristiwa ialah sempadannya."
+  },
+  {
+   "k": "sn2-168",
+   "t": "MC",
+   "d": "X",
+   "en": "What remains after a Sun-like star dies?",
+   "ms": "Apakah yang tinggal selepas bintang seperti Matahari mati?",
+   "o": [
+    [
+     "Black hole",
+     "Lubang hitam"
+    ],
+    [
+     "White dwarf",
+     "Kerdil putih"
+    ],
+    [
+     "Neutron star",
+     "Bintang neutron"
+    ],
+    [
+     "Red dwarf",
+     "Kerdil merah"
+    ]
+   ],
+   "a": 1,
+   "xe": "Only much heavier stars make black holes.",
+   "xm": "Hanya bintang lebih berat menjadi lubang hitam."
+  },
+  {
+   "k": "sn2-169",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name for a cloud of gas and dust where stars are born?",
+   "ms": "Apakah nama awan gas dan debu tempat bintang dilahirkan?",
+   "o": [
+    [
+     "Pulsar",
+     "Pulsar"
+    ],
+    [
+     "Galaxy",
+     "Galaksi"
+    ],
+    [
+     "Nebula",
+     "Nebula"
+    ],
+    [
+     "Quasar",
+     "Quasar"
+    ]
+   ],
+   "a": 2,
+   "xe": "The Orion Nebula is a famous example.",
+   "xm": "Nebula Orion ialah contoh terkenal."
+  },
+  {
+   "k": "sn2-170",
+   "t": "MC",
+   "d": "X",
+   "en": "What is a rapidly spinning neutron star that emits beams called?",
+   "ms": "Apakah nama bintang neutron yang berputar laju dan memancarkan alur?",
+   "o": [
+    [
+     "Quasar",
+     "Quasar"
+    ],
+    [
+     "Magnetar",
+     "Magnetar"
+    ],
+    [
+     "Pulsar",
+     "Pulsar"
+    ],
+    [
+     "Nova",
+     "Nova"
+    ]
+   ],
+   "a": 2,
+   "xe": "First discovered by Jocelyn Bell Burnell in 1967.",
+   "xm": "Pertama ditemui oleh Jocelyn Bell Burnell pada 1967."
+  },
+  {
+   "k": "sn2-171",
+   "t": "MC",
+   "d": "X",
+   "en": "Which geological period came right before the Cretaceous?",
+   "ms": "Zaman geologi manakah tepat sebelum Kretaseus?",
+   "o": [
+    [
+     "Triassic",
+     "Trias"
+    ],
+    [
+     "Paleogene",
+     "Paleogen"
+    ],
+    [
+     "Jurassic",
+     "Jurasik"
+    ],
+    [
+     "Permian",
+     "Perm"
+    ]
+   ],
+   "a": 2,
+   "xe": "Triassic, Jurassic, Cretaceous.",
+   "xm": "Trias, Jurasik, Kretaseus."
+  },
+  {
+   "k": "sn2-172",
+   "t": "MC",
+   "d": "X",
+   "en": "What is thought to have caused the dinosaurs' extinction 66 million years ago?",
+   "ms": "Apakah dipercayai menyebabkan kepupusan dinosaur 66 juta tahun dahulu?",
+   "o": [
+    [
+     "An ice age",
+     "Zaman ais"
+    ],
+    [
+     "A plague",
+     "Wabak"
+    ],
+    [
+     "An asteroid impact",
+     "Hentaman asteroid"
+    ],
+    [
+     "Early humans",
+     "Manusia awal"
+    ]
+   ],
+   "a": 2,
+   "xe": "The Chicxulub crater in Mexico.",
+   "xm": "Kawah Chicxulub di Mexico."
+  },
+  {
+   "k": "sn2-173",
+   "t": "MC",
+   "d": "X",
+   "en": "Which scale measures the intensity of tornadoes?",
+   "ms": "Skala manakah mengukur keamatan puting beliung?",
+   "o": [
+    [
+     "Enhanced Fujita scale",
+     "Skala Fujita Dipertingkat"
+    ],
+    [
+     "Saffir–Simpson scale",
+     "Skala Saffir–Simpson"
+    ],
+    [
+     "Mohs scale",
+     "Skala Mohs"
+    ],
+    [
+     "Beaufort scale",
+     "Skala Beaufort"
+    ]
+   ],
+   "a": 0,
+   "xe": "EF0 to EF5.",
+   "xm": "EF0 hingga EF5."
+  },
+  {
+   "k": "sn2-174",
+   "t": "MC",
+   "d": "X",
+   "en": "Which scale categorises hurricanes from 1 to 5?",
+   "ms": "Skala manakah mengkategorikan taufan dari 1 hingga 5?",
+   "o": [
+    [
+     "Richter scale",
+     "Skala Richter"
+    ],
+    [
+     "Saffir–Simpson scale",
+     "Skala Saffir–Simpson"
+    ],
+    [
+     "Fujita scale",
+     "Skala Fujita"
+    ],
+    [
+     "Beaufort scale",
+     "Skala Beaufort"
+    ]
+   ],
+   "a": 1,
+   "xe": "Based on wind speed.",
+   "xm": "Berdasarkan kelajuan angin."
+  },
+  {
+   "k": "sn2-175",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the softest mineral on the Mohs scale?",
+   "ms": "Apakah mineral paling lembut dalam skala Mohs?",
+   "o": [
+    [
+     "Calcite",
+     "Kalsit"
+    ],
+    [
+     "Talc",
+     "Talkum"
+    ],
+    [
+     "Quartz",
+     "Kuarza"
+    ],
+    [
+     "Gypsum",
+     "Gipsum"
+    ]
+   ],
+   "a": 1,
+   "xe": "Talc is 1, diamond is 10.",
+   "xm": "Talkum 1, berlian 10."
+  },
+  {
+   "k": "sn2-176",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the ocean's deepest point?",
+   "ms": "Apakah titik paling dalam di lautan?",
+   "o": [
+    [
+     "Challenger Deep",
+     "Challenger Deep"
+    ],
+    [
+     "Java Trench",
+     "Palung Jawa"
+    ],
+    [
+     "Tonga Trench",
+     "Palung Tonga"
+    ],
+    [
+     "Puerto Rico Trench",
+     "Palung Puerto Rico"
+    ]
+   ],
+   "a": 0,
+   "xe": "In the Mariana Trench, about 11 km deep.",
+   "xm": "Di Palung Mariana, kira-kira 11 km dalam."
+  },
+  {
+   "k": "sn2-177",
+   "t": "TF",
+   "d": "X",
+   "en": "Gold is the best electrical conductor of all metals.",
+   "ms": "Emas ialah konduktor elektrik terbaik antara semua logam.",
+   "a": false,
+   "xe": "Silver conducts best, then copper, then gold.",
+   "xm": "Perak paling baik, diikuti kuprum, kemudian emas."
+  },
+  {
+   "k": "sn2-178",
+   "t": "TF",
+   "d": "X",
+   "en": "Diamond and graphite are both pure carbon.",
+   "ms": "Berlian dan grafit kedua-duanya karbon tulen.",
+   "a": true,
+   "xe": "They are allotropes of carbon.",
+   "xm": "Kedua-duanya alotrop karbon."
+  },
+  {
+   "k": "sn2-179",
+   "t": "TF",
+   "d": "X",
+   "en": "Absolute zero has been exactly reached in a laboratory.",
+   "ms": "Sifar mutlak telah dicapai tepat di makmal.",
+   "a": false,
+   "xe": "It can be approached but never fully reached.",
+   "xm": "Ia boleh didekati tetapi tidak boleh dicapai sepenuhnya."
+  },
+  {
+   "k": "sn2-180",
+   "t": "TF",
+   "d": "X",
+   "en": "Light from the Moon takes over a minute to reach Earth.",
+   "ms": "Cahaya dari Bulan mengambil masa lebih seminit untuk sampai ke Bumi.",
+   "a": false,
+   "xe": "It takes about 1.3 seconds.",
+   "xm": "Ia mengambil kira-kira 1.3 saat."
+  },
+  {
+   "k": "sn2-181",
+   "t": "TF",
+   "d": "X",
+   "en": "Neutrons were discovered after protons.",
+   "ms": "Neutron ditemui selepas proton.",
+   "a": true,
+   "xe": "Chadwick found the neutron in 1932.",
+   "xm": "Chadwick menemui neutron pada 1932."
+  },
+  {
+   "k": "sn2-182",
+   "t": "TF",
+   "d": "X",
+   "en": "Red blood cells in humans have a nucleus.",
+   "ms": "Sel darah merah manusia mempunyai nukleus.",
+   "a": false,
+   "xe": "Mature human red blood cells lack a nucleus.",
+   "xm": "Sel darah merah matang manusia tiada nukleus."
+  },
+  {
+   "k": "sn2-183",
+   "t": "TF",
+   "d": "X",
+   "en": "Mitochondria have their own DNA.",
+   "ms": "Mitokondria mempunyai DNA sendiri.",
+   "a": true,
+   "xe": "It is inherited from the mother.",
+   "xm": "Ia diwarisi daripada ibu."
+  },
+  {
+   "k": "sn2-184",
+   "t": "TF",
+   "d": "X",
+   "en": "Jupiter is a rocky planet.",
+   "ms": "Musytari ialah planet berbatu.",
+   "a": false,
+   "xe": "Jupiter is a gas giant.",
+   "xm": "Musytari ialah gergasi gas."
+  },
+  {
+   "k": "sn2-185",
+   "t": "TF",
+   "d": "X",
+   "en": "Water is densest at about 4 °C.",
+   "ms": "Air paling tumpat pada kira-kira 4 °C.",
+   "a": true,
+   "xe": "That is why ice floats and lakes freeze from the top.",
+   "xm": "Sebab itu ais terapung dan tasik membeku dari atas."
+  },
+  {
+   "k": "sn2-186",
+   "t": "TF",
+   "d": "X",
+   "en": "Electrons are heavier than protons.",
+   "ms": "Elektron lebih berat daripada proton.",
+   "a": false,
+   "xe": "A proton is about 1,836 times heavier.",
+   "xm": "Proton kira-kira 1,836 kali lebih berat."
+  },
+  {
+   "k": "sn2-187",
+   "t": "TF",
+   "d": "X",
+   "en": "Venus is hotter than Mercury despite being farther from the Sun.",
+   "ms": "Zuhrah lebih panas daripada Utarid walaupun lebih jauh dari Matahari.",
+   "a": true,
+   "xe": "Its thick CO₂ atmosphere traps heat.",
+   "xm": "Atmosfera CO₂ yang tebal memerangkap haba."
+  },
+  {
+   "k": "sn2-188",
+   "t": "TF",
+   "d": "X",
+   "en": "The Richter scale is linear, so a magnitude 6 quake is twice a magnitude 3.",
+   "ms": "Skala Richter adalah linear, jadi gempa magnitud 6 dua kali magnitud 3.",
+   "a": false,
+   "xe": "Each step is 10 times the amplitude.",
+   "xm": "Setiap langkah ialah 10 kali amplitud."
+  },
+  {
+   "k": "sn2-189",
+   "t": "NUM",
+   "d": "X",
+   "en": "What is the atomic number of uranium?",
+   "ms": "Apakah nombor atom uranium?",
+   "a": 92,
+   "xe": "Uranium has 92 protons.",
+   "xm": "Uranium mempunyai 92 proton."
+  },
+  {
+   "k": "sn2-190",
+   "t": "NUM",
+   "d": "X",
+   "en": "What is the atomic number of silver?",
+   "ms": "Apakah nombor atom perak?",
+   "a": 47,
+   "xe": "Silver (Ag) is element 47.",
+   "xm": "Perak (Ag) ialah unsur 47."
+  },
+  {
+   "k": "sn2-191",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many bones does a newborn baby have, roughly (nearest hundred)?",
+   "ms": "Berapakah bilangan tulang bayi baru lahir, lebih kurang (ratus terdekat)?",
+   "a": 300,
+   "xe": "About 300, many fusing later to 206.",
+   "xm": "Kira-kira 300, banyak bercantum kemudian menjadi 206."
+  },
+  {
+   "k": "sn2-192",
+   "t": "NUM",
+   "d": "X",
+   "en": "What is the boiling point of water in Kelvin, to the nearest whole number?",
+   "ms": "Berapakah takat didih air dalam Kelvin, kepada nombor bulat terdekat?",
+   "a": 373,
+   "xe": "100 °C ≈ 373.15 K.",
+   "xm": "100 °C ≈ 373.15 K."
+  },
+  {
+   "k": "sn2-193",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many naturally occurring amino acids make up human proteins (standard set)?",
+   "ms": "Berapakah asid amino piawai yang membentuk protein manusia?",
+   "a": 20,
+   "xe": "The standard genetic code uses 20.",
+   "xm": "Kod genetik piawai menggunakan 20."
+  },
+  {
+   "k": "sn2-194",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many hydrogen atoms are in one molecule of glucose (C₆H₁₂O₆)?",
+   "ms": "Berapakah atom hidrogen dalam satu molekul glukosa (C₆H₁₂O₆)?",
+   "a": 12,
+   "xe": "C₆H₁₂O₆ has 12 hydrogen atoms.",
+   "xm": "C₆H₁₂O₆ mempunyai 12 atom hidrogen."
+  },
+  {
+   "k": "sn2-195",
+   "t": "MC",
+   "d": "X",
+   "en": "Which vitamin is also called riboflavin?",
+   "ms": "Vitamin manakah juga dipanggil riboflavin?",
+   "o": [
+    [
+     "Vitamin B1",
+     "Vitamin B1"
+    ],
+    [
+     "Vitamin B12",
+     "Vitamin B12"
+    ],
+    [
+     "Vitamin E",
+     "Vitamin E"
+    ],
+    [
+     "Vitamin B2",
+     "Vitamin B2"
+    ]
+   ],
+   "a": 3,
+   "xe": "B1 is thiamine.",
+   "xm": "B1 ialah tiamina."
+  },
+  {
+   "k": "sn2-196",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the name of the pigment that gives human skin its colour?",
+   "ms": "Apakah nama pigmen yang memberi warna kulit manusia?",
+   "o": [
+    [
+     "Melanin",
+     "Melanin"
+    ],
+    [
+     "Haemoglobin",
+     "Hemoglobin"
+    ],
+    [
+     "Chlorophyll",
+     "Klorofil"
+    ],
+    [
+     "Carotene",
+     "Karotena"
+    ]
+   ],
+   "a": 0,
+   "xe": "More melanin means darker skin.",
+   "xm": "Lebih banyak melanin, lebih gelap kulit."
+  },
+  {
+   "k": "sn2-197",
+   "t": "MC",
+   "d": "X",
+   "en": "Which bacterium in the gut is widely used as a model organism?",
+   "ms": "Bakteria usus manakah digunakan secara meluas sebagai organisma model?",
+   "o": [
+    [
+     "Salmonella",
+     "Salmonella"
+    ],
+    [
+     "Staphylococcus",
+     "Staphylococcus"
+    ],
+    [
+     "Streptococcus",
+     "Streptococcus"
+    ],
+    [
+     "E. coli",
+     "E. coli"
+    ]
+   ],
+   "a": 3,
+   "xe": "Escherichia coli.",
+   "xm": "Escherichia coli."
+  },
+  {
+   "k": "sn2-198",
+   "t": "MC",
+   "d": "X",
+   "en": "Which element is used in pencil 'lead'?",
+   "ms": "Unsur manakah digunakan dalam 'mata' pensel?",
+   "o": [
+    [
+     "Tin",
+     "Timah"
+    ],
+    [
+     "Silicon",
+     "Silikon"
+    ],
+    [
+     "Carbon (graphite)",
+     "Karbon (grafit)"
+    ],
+    [
+     "Lead",
+     "Plumbum"
+    ]
+   ],
+   "a": 2,
+   "xe": "Pencils contain graphite, not lead.",
+   "xm": "Pensel mengandungi grafit, bukan plumbum."
+  },
+  {
+   "k": "sn2-199",
+   "t": "TF",
+   "d": "X",
+   "en": "Stainless steel contains chromium.",
+   "ms": "Keluli tahan karat mengandungi kromium.",
+   "a": true,
+   "xe": "Chromium forms a protective oxide layer.",
+   "xm": "Kromium membentuk lapisan oksida pelindung."
+  },
+  {
+   "k": "sn2-200",
+   "t": "TF",
+   "d": "X",
+   "en": "Helium was first detected in the Sun before it was found on Earth.",
+   "ms": "Helium pertama kali dikesan di Matahari sebelum ditemui di Bumi.",
+   "a": true,
+   "xe": "Seen in the solar spectrum in 1868.",
+   "xm": "Dilihat dalam spektrum suria pada 1868."
+  }
+ ]
+}
