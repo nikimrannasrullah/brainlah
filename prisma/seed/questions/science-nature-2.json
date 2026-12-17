@@ -2164,13 +2164,31 @@
   },
   {
    "k": "sn2-091",
-   "t": "NUM",
+   "t": "MC",
    "d": "H",
-   "en": "At what temperature in °F does water boil at sea level?",
-   "ms": "Pada suhu berapa °F air mendidih di aras laut?",
-   "a": 212,
-   "xe": "100 °C = 212 °F.",
-   "xm": "100 °C = 212 °F."
+   "en": "Which temperature is the same in Celsius and Fahrenheit?",
+   "ms": "Suhu manakah sama dalam Celsius dan Fahrenheit?",
+   "o": [
+    [
+     "−32",
+     "−32"
+    ],
+    [
+     "32",
+     "32"
+    ],
+    [
+     "−40",
+     "−40"
+    ],
+    [
+     "0",
+     "0"
+    ]
+   ],
+   "a": 2,
+   "xe": "−40 °C = −40 °F.",
+   "xm": "−40 °C = −40 °F."
   },
   {
    "k": "sn2-092",
@@ -4476,11 +4494,11 @@
    "k": "sn2-178",
    "t": "TF",
    "d": "X",
-   "en": "Diamond and graphite are both pure carbon.",
-   "ms": "Berlian dan grafit kedua-duanya karbon tulen.",
+   "en": "Graphene is a single layer of carbon atoms.",
+   "ms": "Grafin ialah satu lapisan atom karbon.",
    "a": true,
-   "xe": "They are allotropes of carbon.",
-   "xm": "Kedua-duanya alotrop karbon."
+   "xe": "Isolated in 2004; it won the 2010 Physics Nobel.",
+   "xm": "Diasingkan pada 2004; memenangi Nobel Fizik 2010."
   },
   {
    "k": "sn2-179",
@@ -4496,11 +4514,11 @@
    "k": "sn2-180",
    "t": "TF",
    "d": "X",
-   "en": "Light from the Moon takes over a minute to reach Earth.",
-   "ms": "Cahaya dari Bulan mengambil masa lebih seminit untuk sampai ke Bumi.",
-   "a": false,
-   "xe": "It takes about 1.3 seconds.",
-   "xm": "Ia mengambil kira-kira 1.3 saat."
+   "en": "A day on Venus is longer than a year on Venus.",
+   "ms": "Sehari di Zuhrah lebih panjang daripada setahun di Zuhrah.",
+   "a": true,
+   "xe": "Venus spins very slowly: about 243 Earth days per rotation versus 225 per orbit.",
+   "xm": "Zuhrah berputar sangat perlahan: kira-kira 243 hari Bumi sekali putaran berbanding 225 hari sekali orbit."
   },
   {
    "k": "sn2-181",
@@ -4730,29 +4748,29 @@
    "k": "sn2-198",
    "t": "MC",
    "d": "X",
-   "en": "Which element is used in pencil 'lead'?",
-   "ms": "Unsur manakah digunakan dalam 'mata' pensel?",
+   "en": "Which metal is the main component of the alloy solder traditionally used in electronics, along with lead?",
+   "ms": "Logam manakah komponen utama pateri tradisional dalam elektronik, bersama plumbum?",
    "o": [
+    [
+     "Copper",
+     "Kuprum"
+    ],
+    [
+     "Silver",
+     "Perak"
+    ],
     [
      "Tin",
      "Timah"
     ],
     [
-     "Silicon",
-     "Silikon"
-    ],
-    [
-     "Carbon (graphite)",
-     "Karbon (grafit)"
-    ],
-    [
-     "Lead",
-     "Plumbum"
+     "Zinc",
+     "Zink"
     ]
    ],
    "a": 2,
-   "xe": "Pencils contain graphite, not lead.",
-   "xm": "Pensel mengandungi grafit, bukan plumbum."
+   "xe": "Modern lead-free solder is mostly tin.",
+   "xm": "Pateri tanpa plumbum moden kebanyakannya timah."
   },
   {
    "k": "sn2-199",
