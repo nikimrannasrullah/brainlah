@@ -1,0 +1,5081 @@
+{
+ "category": "music-pop-culture",
+ "status": "A",
+ "questions": [
+  {
+   "k": "mp2-001",
+   "t": "MC",
+   "d": "H",
+   "en": "Which singer released the album 'Purpose' with 'Sorry' and 'Love Yourself'?",
+   "ms": "Penyanyi manakah mengeluarkan album 'Purpose' dengan 'Sorry' dan 'Love Yourself'?",
+   "o": [
+    [
+     "Shawn Mendes",
+     "Shawn Mendes"
+    ],
+    [
+     "Charlie Puth",
+     "Charlie Puth"
+    ],
+    [
+     "Ed Sheeran",
+     "Ed Sheeran"
+    ],
+    [
+     "Justin Bieber",
+     "Justin Bieber"
+    ]
+   ],
+   "a": 3,
+   "xe": "Released in 2015.",
+   "xm": "Dikeluarkan pada 2015."
+  },
+  {
+   "k": "mp2-002",
+   "t": "MC",
+   "d": "H",
+   "en": "Which singer released 'Someone You Loved'?",
+   "ms": "Penyanyi manakah mengeluarkan 'Someone You Loved'?",
+   "o": [
+    [
+     "Ed Sheeran",
+     "Ed Sheeran"
+    ],
+    [
+     "Sam Smith",
+     "Sam Smith"
+    ],
+    [
+     "Lewis Capaldi",
+     "Lewis Capaldi"
+    ],
+    [
+     "James Arthur",
+     "James Arthur"
+    ]
+   ],
+   "a": 2,
+   "xe": "A UK chart-topper in 2019.",
+   "xm": "Menduduki carta UK pada 2019."
+  },
+  {
+   "k": "mp2-003",
+   "t": "MC",
+   "d": "H",
+   "en": "Who sang 'Halo' and 'Crazy in Love'?",
+   "ms": "Siapakah menyanyikan 'Halo' dan 'Crazy in Love'?",
+   "o": [
+    [
+     "Mariah Carey",
+     "Mariah Carey"
+    ],
+    [
+     "Rihanna",
+     "Rihanna"
+    ],
+    [
+     "Alicia Keys",
+     "Alicia Keys"
+    ],
+    [
+     "Beyoncé",
+     "Beyoncé"
+    ]
+   ],
+   "a": 3,
+   "xe": "'Crazy in Love' featured Jay-Z.",
+   "xm": "'Crazy in Love' menampilkan Jay-Z."
+  },
+  {
+   "k": "mp2-004",
+   "t": "MC",
+   "d": "H",
+   "en": "Who sang 'Firework' and 'Roar'?",
+   "ms": "Siapakah menyanyikan 'Firework' dan 'Roar'?",
+   "o": [
+    [
+     "Lady Gaga",
+     "Lady Gaga"
+    ],
+    [
+     "P!nk",
+     "P!nk"
+    ],
+    [
+     "Katy Perry",
+     "Katy Perry"
+    ],
+    [
+     "Kesha",
+     "Kesha"
+    ]
+   ],
+   "a": 2,
+   "xe": "Katy Perry.",
+   "xm": "Katy Perry."
+  },
+  {
+   "k": "mp2-005",
+   "t": "MC",
+   "d": "H",
+   "en": "Who sang 'Poker Face' and 'Bad Romance'?",
+   "ms": "Siapakah menyanyikan 'Poker Face' dan 'Bad Romance'?",
+   "o": [
+    [
+     "Madonna",
+     "Madonna"
+    ],
+    [
+     "Katy Perry",
+     "Katy Perry"
+    ],
+    [
+     "Christina Aguilera",
+     "Christina Aguilera"
+    ],
+    [
+     "Lady Gaga",
+     "Lady Gaga"
+    ]
+   ],
+   "a": 3,
+   "xe": "Lady Gaga.",
+   "xm": "Lady Gaga."
+  },
+  {
+   "k": "mp2-006",
+   "t": "MC",
+   "d": "H",
+   "en": "Who sang 'Toxic' and '...Baby One More Time'?",
+   "ms": "Siapakah menyanyikan 'Toxic' dan '...Baby One More Time'?",
+   "o": [
+    [
+     "Britney Spears",
+     "Britney Spears"
+    ],
+    [
+     "Jessica Simpson",
+     "Jessica Simpson"
+    ],
+    [
+     "Mandy Moore",
+     "Mandy Moore"
+    ],
+    [
+     "Christina Aguilera",
+     "Christina Aguilera"
+    ]
+   ],
+   "a": 0,
+   "xe": "Britney Spears.",
+   "xm": "Britney Spears."
+  },
+  {
+   "k": "mp2-007",
+   "t": "MC",
+   "d": "H",
+   "en": "Who sang 'All I Want for Christmas Is You'?",
+   "ms": "Siapakah menyanyikan 'All I Want for Christmas Is You'?",
+   "o": [
+    [
+     "Mariah Carey",
+     "Mariah Carey"
+    ],
+    [
+     "Michael Bublé",
+     "Michael Bublé"
+    ],
+    [
+     "Celine Dion",
+     "Celine Dion"
+    ],
+    [
+     "Whitney Houston",
+     "Whitney Houston"
+    ]
+   ],
+   "a": 0,
+   "xe": "Released in 1994.",
+   "xm": "Dikeluarkan pada 1994."
+  },
+  {
+   "k": "mp2-008",
+   "t": "MC",
+   "d": "H",
+   "en": "Who sang 'Perfect' and 'Thinking Out Loud'?",
+   "ms": "Siapakah menyanyikan 'Perfect' dan 'Thinking Out Loud'?",
+   "o": [
+    [
+     "Shawn Mendes",
+     "Shawn Mendes"
+    ],
+    [
+     "Sam Smith",
+     "Sam Smith"
+    ],
+    [
+     "John Legend",
+     "John Legend"
+    ],
+    [
+     "Ed Sheeran",
+     "Ed Sheeran"
+    ]
+   ],
+   "a": 3,
+   "xe": "Ed Sheeran.",
+   "xm": "Ed Sheeran."
+  },
+  {
+   "k": "mp2-009",
+   "t": "MC",
+   "d": "H",
+   "en": "Who sang 'All of Me' (2013)?",
+   "ms": "Siapakah menyanyikan 'All of Me' (2013)?",
+   "o": [
+    [
+     "Ne-Yo",
+     "Ne-Yo"
+    ],
+    [
+     "John Legend",
+     "John Legend"
+    ],
+    [
+     "Usher",
+     "Usher"
+    ],
+    [
+     "Bruno Mars",
+     "Bruno Mars"
+    ]
+   ],
+   "a": 1,
+   "xe": "A piano ballad.",
+   "xm": "Balada piano."
+  },
+  {
+   "k": "mp2-010",
+   "t": "MC",
+   "d": "H",
+   "en": "Who sang 'Grenade' and 'Just the Way You Are'?",
+   "ms": "Siapakah menyanyikan 'Grenade' dan 'Just the Way You Are'?",
+   "o": [
+    [
+     "Ed Sheeran",
+     "Ed Sheeran"
+    ],
+    [
+     "Bruno Mars",
+     "Bruno Mars"
+    ],
+    [
+     "Charlie Puth",
+     "Charlie Puth"
+    ],
+    [
+     "Jason Derulo",
+     "Jason Derulo"
+    ]
+   ],
+   "a": 1,
+   "xe": "Bruno Mars.",
+   "xm": "Bruno Mars."
+  },
+  {
+   "k": "mp2-011",
+   "t": "MC",
+   "d": "H",
+   "en": "Who sang 'Stay With Me' and 'Too Good at Goodbyes'?",
+   "ms": "Siapakah menyanyikan 'Stay With Me' dan 'Too Good at Goodbyes'?",
+   "o": [
+    [
+     "Sam Smith",
+     "Sam Smith"
+    ],
+    [
+     "James Bay",
+     "James Bay"
+    ],
+    [
+     "Adele",
+     "Adele"
+    ],
+    [
+     "Lewis Capaldi",
+     "Lewis Capaldi"
+    ]
+   ],
+   "a": 0,
+   "xe": "Sam Smith.",
+   "xm": "Sam Smith."
+  },
+  {
+   "k": "mp2-012",
+   "t": "MC",
+   "d": "H",
+   "en": "Who sang 'Love Story' and 'Shake It Off'?",
+   "ms": "Siapakah menyanyikan 'Love Story' dan 'Shake It Off'?",
+   "o": [
+    [
+     "Miley Cyrus",
+     "Miley Cyrus"
+    ],
+    [
+     "Taylor Swift",
+     "Taylor Swift"
+    ],
+    [
+     "Demi Lovato",
+     "Demi Lovato"
+    ],
+    [
+     "Selena Gomez",
+     "Selena Gomez"
+    ]
+   ],
+   "a": 1,
+   "xe": "Taylor Swift.",
+   "xm": "Taylor Swift."
+  },
+  {
+   "k": "mp2-013",
+   "t": "MC",
+   "d": "H",
+   "en": "Which singer released 'Happier Than Ever'?",
+   "ms": "Penyanyi manakah mengeluarkan 'Happier Than Ever'?",
+   "o": [
+    [
+     "Halsey",
+     "Halsey"
+    ],
+    [
+     "Olivia Rodrigo",
+     "Olivia Rodrigo"
+    ],
+    [
+     "Lorde",
+     "Lorde"
+    ],
+    [
+     "Billie Eilish",
+     "Billie Eilish"
+    ]
+   ],
+   "a": 3,
+   "xe": "Released in 2021.",
+   "xm": "Dikeluarkan pada 2021."
+  },
+  {
+   "k": "mp2-014",
+   "t": "MC",
+   "d": "H",
+   "en": "Which New Zealand singer released 'Royals'?",
+   "ms": "Penyanyi New Zealand manakah mengeluarkan 'Royals'?",
+   "o": [
+    [
+     "Lorde",
+     "Lorde"
+    ],
+    [
+     "Benee",
+     "Benee"
+    ],
+    [
+     "Gin Wigmore",
+     "Gin Wigmore"
+    ],
+    [
+     "Kimbra",
+     "Kimbra"
+    ]
+   ],
+   "a": 0,
+   "xe": "It won the 2014 Grammy for Song of the Year.",
+   "xm": "Ia memenangi Grammy Lagu Terbaik 2014."
+  },
+  {
+   "k": "mp2-015",
+   "t": "MC",
+   "d": "H",
+   "en": "Which band sang 'Counting Stars'?",
+   "ms": "Kumpulan manakah menyanyikan 'Counting Stars'?",
+   "o": [
+    [
+     "Maroon 5",
+     "Maroon 5"
+    ],
+    [
+     "OneRepublic",
+     "OneRepublic"
+    ],
+    [
+     "The Script",
+     "The Script"
+    ],
+    [
+     "Imagine Dragons",
+     "Imagine Dragons"
+    ]
+   ],
+   "a": 1,
+   "xe": "Led by Ryan Tedder.",
+   "xm": "Diketuai oleh Ryan Tedder."
+  },
+  {
+   "k": "mp2-016",
+   "t": "MC",
+   "d": "H",
+   "en": "Which band sang 'Radioactive' and 'Believer'?",
+   "ms": "Kumpulan manakah menyanyikan 'Radioactive' dan 'Believer'?",
+   "o": [
+    [
+     "Coldplay",
+     "Coldplay"
+    ],
+    [
+     "Imagine Dragons",
+     "Imagine Dragons"
+    ],
+    [
+     "OneRepublic",
+     "OneRepublic"
+    ],
+    [
+     "Linkin Park",
+     "Linkin Park"
+    ]
+   ],
+   "a": 1,
+   "xe": "From Las Vegas.",
+   "xm": "Dari Las Vegas."
+  },
+  {
+   "k": "mp2-017",
+   "t": "MC",
+   "d": "H",
+   "en": "Which band sang 'Sugar' and 'Moves Like Jagger'?",
+   "ms": "Kumpulan manakah menyanyikan 'Sugar' dan 'Moves Like Jagger'?",
+   "o": [
+    [
+     "Maroon 5",
+     "Maroon 5"
+    ],
+    [
+     "Train",
+     "Train"
+    ],
+    [
+     "OneRepublic",
+     "OneRepublic"
+    ],
+    [
+     "The Script",
+     "The Script"
+    ]
+   ],
+   "a": 0,
+   "xe": "Fronted by Adam Levine.",
+   "xm": "Diketuai oleh Adam Levine."
+  },
+  {
+   "k": "mp2-018",
+   "t": "MC",
+   "d": "H",
+   "en": "Which band sang 'In the End' and 'Numb'?",
+   "ms": "Kumpulan manakah menyanyikan 'In the End' dan 'Numb'?",
+   "o": [
+    [
+     "Evanescence",
+     "Evanescence"
+    ],
+    [
+     "Nickelback",
+     "Nickelback"
+    ],
+    [
+     "Green Day",
+     "Green Day"
+    ],
+    [
+     "Linkin Park",
+     "Linkin Park"
+    ]
+   ],
+   "a": 3,
+   "xe": "Fronted by Chester Bennington and Mike Shinoda.",
+   "xm": "Diketuai oleh Chester Bennington dan Mike Shinoda."
+  },
+  {
+   "k": "mp2-019",
+   "t": "MC",
+   "d": "H",
+   "en": "Which band sang 'Boulevard of Broken Dreams'?",
+   "ms": "Kumpulan manakah menyanyikan 'Boulevard of Broken Dreams'?",
+   "o": [
+    [
+     "My Chemical Romance",
+     "My Chemical Romance"
+    ],
+    [
+     "Green Day",
+     "Green Day"
+    ],
+    [
+     "Blink-182",
+     "Blink-182"
+    ],
+    [
+     "The Offspring",
+     "The Offspring"
+    ]
+   ],
+   "a": 1,
+   "xe": "From the album 'American Idiot'.",
+   "xm": "Daripada album 'American Idiot'."
+  },
+  {
+   "k": "mp2-020",
+   "t": "MC",
+   "d": "H",
+   "en": "Which British band sang 'Mr. Brightside'?",
+   "ms": "Kumpulan manakah menyanyikan 'Mr. Brightside'?",
+   "o": [
+    [
+     "Kings of Leon",
+     "Kings of Leon"
+    ],
+    [
+     "The Killers",
+     "The Killers"
+    ],
+    [
+     "Arctic Monkeys",
+     "Arctic Monkeys"
+    ],
+    [
+     "Franz Ferdinand",
+     "Franz Ferdinand"
+    ]
+   ],
+   "a": 1,
+   "xe": "The Killers are actually from Las Vegas.",
+   "xm": "The Killers sebenarnya dari Las Vegas."
+  },
+  {
+   "k": "mp2-021",
+   "t": "MC",
+   "d": "H",
+   "en": "Which band sang 'Sweet Child o' Mine'?",
+   "ms": "Kumpulan manakah menyanyikan 'Sweet Child o' Mine'?",
+   "o": [
+    [
+     "AC/DC",
+     "AC/DC"
+    ],
+    [
+     "Bon Jovi",
+     "Bon Jovi"
+    ],
+    [
+     "Guns N' Roses",
+     "Guns N' Roses"
+    ],
+    [
+     "Aerosmith",
+     "Aerosmith"
+    ]
+   ],
+   "a": 2,
+   "xe": "With guitarist Slash.",
+   "xm": "Dengan gitaris Slash."
+  },
+  {
+   "k": "mp2-022",
+   "t": "MC",
+   "d": "H",
+   "en": "Which band sang 'Livin' on a Prayer'?",
+   "ms": "Kumpulan manakah menyanyikan 'Livin' on a Prayer'?",
+   "o": [
+    [
+     "Europe",
+     "Europe"
+    ],
+    [
+     "Bon Jovi",
+     "Bon Jovi"
+    ],
+    [
+     "Def Leppard",
+     "Def Leppard"
+    ],
+    [
+     "Journey",
+     "Journey"
+    ]
+   ],
+   "a": 1,
+   "xe": "Released in 1986.",
+   "xm": "Dikeluarkan pada 1986."
+  },
+  {
+   "k": "mp2-023",
+   "t": "MC",
+   "d": "H",
+   "en": "Which band sang 'Back in Black' and 'Highway to Hell'?",
+   "ms": "Kumpulan manakah menyanyikan 'Back in Black' dan 'Highway to Hell'?",
+   "o": [
+    [
+     "Iron Maiden",
+     "Iron Maiden"
+    ],
+    [
+     "Black Sabbath",
+     "Black Sabbath"
+    ],
+    [
+     "AC/DC",
+     "AC/DC"
+    ],
+    [
+     "Metallica",
+     "Metallica"
+    ]
+   ],
+   "a": 2,
+   "xe": "An Australian rock band.",
+   "xm": "Kumpulan rock Australia."
+  },
+  {
+   "k": "mp2-024",
+   "t": "MC",
+   "d": "H",
+   "en": "Which band sang 'Enter Sandman'?",
+   "ms": "Kumpulan manakah menyanyikan 'Enter Sandman'?",
+   "o": [
+    [
+     "Iron Maiden",
+     "Iron Maiden"
+    ],
+    [
+     "Metallica",
+     "Metallica"
+    ],
+    [
+     "Slayer",
+     "Slayer"
+    ],
+    [
+     "Megadeth",
+     "Megadeth"
+    ]
+   ],
+   "a": 1,
+   "xe": "From the 1991 'Black Album'.",
+   "xm": "Daripada 'Black Album' 1991."
+  },
+  {
+   "k": "mp2-025",
+   "t": "MC",
+   "d": "H",
+   "en": "Which band sang 'Every Breath You Take'?",
+   "ms": "Kumpulan manakah menyanyikan 'Every Breath You Take'?",
+   "o": [
+    [
+     "Tears for Fears",
+     "Tears for Fears"
+    ],
+    [
+     "The Cure",
+     "The Cure"
+    ],
+    [
+     "Duran Duran",
+     "Duran Duran"
+    ],
+    [
+     "The Police",
+     "The Police"
+    ]
+   ],
+   "a": 3,
+   "xe": "Sting was the frontman.",
+   "xm": "Sting ialah vokalisnya."
+  },
+  {
+   "k": "mp2-026",
+   "t": "MC",
+   "d": "H",
+   "en": "Which singer was nicknamed 'The Material Girl'?",
+   "ms": "Penyanyi manakah digelar 'The Material Girl'?",
+   "o": [
+    [
+     "Whitney Houston",
+     "Whitney Houston"
+    ],
+    [
+     "Kylie Minogue",
+     "Kylie Minogue"
+    ],
+    [
+     "Madonna",
+     "Madonna"
+    ],
+    [
+     "Cyndi Lauper",
+     "Cyndi Lauper"
+    ]
+   ],
+   "a": 2,
+   "xe": "From her 1985 hit 'Material Girl'.",
+   "xm": "Daripada lagu hit 1985 'Material Girl'."
+  },
+  {
+   "k": "mp2-027",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Australian singer had hits with 'Can't Get You Out of My Head'?",
+   "ms": "Penyanyi Australia manakah terkenal dengan 'Can't Get You Out of My Head'?",
+   "o": [
+    [
+     "Delta Goodrem",
+     "Delta Goodrem"
+    ],
+    [
+     "Sia",
+     "Sia"
+    ],
+    [
+     "Natalie Imbruglia",
+     "Natalie Imbruglia"
+    ],
+    [
+     "Kylie Minogue",
+     "Kylie Minogue"
+    ]
+   ],
+   "a": 3,
+   "xe": "Released in 2001.",
+   "xm": "Dikeluarkan pada 2001."
+  },
+  {
+   "k": "mp2-028",
+   "t": "MC",
+   "d": "H",
+   "en": "Which singer, often hiding her face with a wig, sang 'Chandelier'?",
+   "ms": "Penyanyi manakah, sering menyembunyikan wajah dengan rambut palsu, menyanyikan 'Chandelier'?",
+   "o": [
+    [
+     "Lorde",
+     "Lorde"
+    ],
+    [
+     "Halsey",
+     "Halsey"
+    ],
+    [
+     "Sia",
+     "Sia"
+    ],
+    [
+     "Florence Welch",
+     "Florence Welch"
+    ]
+   ],
+   "a": 2,
+   "xe": "Sia is Australian.",
+   "xm": "Sia berasal dari Australia."
+  },
+  {
+   "k": "mp2-029",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Canadian singer sang 'Complicated' and 'Sk8er Boi'?",
+   "ms": "Penyanyi Kanada manakah menyanyikan 'Complicated' dan 'Sk8er Boi'?",
+   "o": [
+    [
+     "Shania Twain",
+     "Shania Twain"
+    ],
+    [
+     "Nelly Furtado",
+     "Nelly Furtado"
+    ],
+    [
+     "Alanis Morissette",
+     "Alanis Morissette"
+    ],
+    [
+     "Avril Lavigne",
+     "Avril Lavigne"
+    ]
+   ],
+   "a": 3,
+   "xe": "From 'Let Go' (2002).",
+   "xm": "Daripada 'Let Go' (2002)."
+  },
+  {
+   "k": "mp2-030",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Canadian singer sang 'Call Me Maybe'?",
+   "ms": "Penyanyi Kanada manakah menyanyikan 'Call Me Maybe'?",
+   "o": [
+    [
+     "Grimes",
+     "Grimes"
+    ],
+    [
+     "Alessia Cara",
+     "Alessia Cara"
+    ],
+    [
+     "Carly Rae Jepsen",
+     "Carly Rae Jepsen"
+    ],
+    [
+     "Avril Lavigne",
+     "Avril Lavigne"
+    ]
+   ],
+   "a": 2,
+   "xe": "A 2012 smash hit.",
+   "xm": "Lagu hit besar 2012."
+  },
+  {
+   "k": "mp2-031",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Canadian singer is famous for 'Ironic' and 'You Oughta Know'?",
+   "ms": "Penyanyi Kanada manakah terkenal dengan 'Ironic' dan 'You Oughta Know'?",
+   "o": [
+    [
+     "Sarah McLachlan",
+     "Sarah McLachlan"
+    ],
+    [
+     "Alanis Morissette",
+     "Alanis Morissette"
+    ],
+    [
+     "Shania Twain",
+     "Shania Twain"
+    ],
+    [
+     "Avril Lavigne",
+     "Avril Lavigne"
+    ]
+   ],
+   "a": 1,
+   "xe": "From 'Jagged Little Pill' (1995).",
+   "xm": "Daripada 'Jagged Little Pill' (1995)."
+  },
+  {
+   "k": "mp2-032",
+   "t": "MC",
+   "d": "H",
+   "en": "Which K-pop group sang 'Gee'?",
+   "ms": "Kumpulan K-pop manakah menyanyikan 'Gee'?",
+   "o": [
+    [
+     "TWICE",
+     "TWICE"
+    ],
+    [
+     "2NE1",
+     "2NE1"
+    ],
+    [
+     "Girls' Generation",
+     "Girls' Generation"
+    ],
+    [
+     "Wonder Girls",
+     "Wonder Girls"
+    ]
+   ],
+   "a": 2,
+   "xe": "Released in 2009.",
+   "xm": "Dikeluarkan pada 2009."
+  },
+  {
+   "k": "mp2-033",
+   "t": "MC",
+   "d": "H",
+   "en": "Which K-pop group sang 'Nobody' in 2008?",
+   "ms": "Kumpulan K-pop manakah menyanyikan 'Nobody' pada 2008?",
+   "o": [
+    [
+     "2NE1",
+     "2NE1"
+    ],
+    [
+     "Girls' Generation",
+     "Girls' Generation"
+    ],
+    [
+     "Wonder Girls",
+     "Wonder Girls"
+    ],
+    [
+     "Kara",
+     "Kara"
+    ]
+   ],
+   "a": 2,
+   "xe": "An early Korean Wave hit.",
+   "xm": "Lagu hit awal Gelombang Korea."
+  },
+  {
+   "k": "mp2-034",
+   "t": "MC",
+   "d": "H",
+   "en": "Which K-pop group has the song 'God's Menu' and 'Maniac'?",
+   "ms": "Kumpulan K-pop manakah mempunyai lagu 'God's Menu' dan 'Maniac'?",
+   "o": [
+    [
+     "ENHYPEN",
+     "ENHYPEN"
+    ],
+    [
+     "EXO",
+     "EXO"
+    ],
+    [
+     "SEVENTEEN",
+     "SEVENTEEN"
+    ],
+    [
+     "Stray Kids",
+     "Stray Kids"
+    ]
+   ],
+   "a": 3,
+   "xe": "Under JYP Entertainment.",
+   "xm": "Di bawah JYP Entertainment."
+  },
+  {
+   "k": "mp2-035",
+   "t": "MC",
+   "d": "H",
+   "en": "Which K-pop group released 'Growl' and 'Love Shot'?",
+   "ms": "Kumpulan K-pop manakah mengeluarkan 'Growl' dan 'Love Shot'?",
+   "o": [
+    [
+     "Big Bang",
+     "Big Bang"
+    ],
+    [
+     "SHINee",
+     "SHINee"
+    ],
+    [
+     "EXO",
+     "EXO"
+    ],
+    [
+     "BTS",
+     "BTS"
+    ]
+   ],
+   "a": 2,
+   "xe": "Under SM Entertainment.",
+   "xm": "Di bawah SM Entertainment."
+  },
+  {
+   "k": "mp2-036",
+   "t": "MC",
+   "d": "H",
+   "en": "Which K-pop group released 'Super Shy' and 'Hype Boy'?",
+   "ms": "Kumpulan K-pop manakah mengeluarkan 'Super Shy' dan 'Hype Boy'?",
+   "o": [
+    [
+     "NewJeans",
+     "NewJeans"
+    ],
+    [
+     "LE SSERAFIM",
+     "LE SSERAFIM"
+    ],
+    [
+     "aespa",
+     "aespa"
+    ],
+    [
+     "IVE",
+     "IVE"
+    ]
+   ],
+   "a": 0,
+   "xe": "Debuted in 2022.",
+   "xm": "Memulakan kerjaya pada 2022."
+  },
+  {
+   "k": "mp2-037",
+   "t": "MC",
+   "d": "H",
+   "en": "Which BTS member released the solo album 'Golden' (2023)?",
+   "ms": "Ahli BTS manakah mengeluarkan album solo 'Golden' (2023)?",
+   "o": [
+    [
+     "Jungkook",
+     "Jungkook"
+    ],
+    [
+     "Jimin",
+     "Jimin"
+    ],
+    [
+     "V",
+     "V"
+    ],
+    [
+     "RM",
+     "RM"
+    ]
+   ],
+   "a": 0,
+   "xe": "It includes 'Seven'.",
+   "xm": "Ia termasuk 'Seven'."
+  },
+  {
+   "k": "mp2-038",
+   "t": "MC",
+   "d": "H",
+   "en": "Which BLACKPINK member released 'Flower' (2023)?",
+   "ms": "Ahli BLACKPINK manakah mengeluarkan 'Flower' (2023)?",
+   "o": [
+    [
+     "Jisoo",
+     "Jisoo"
+    ],
+    [
+     "Jennie",
+     "Jennie"
+    ],
+    [
+     "Rosé",
+     "Rosé"
+    ],
+    [
+     "Lisa",
+     "Lisa"
+    ]
+   ],
+   "a": 0,
+   "xe": "Her solo debut.",
+   "xm": "Debut solonya."
+  },
+  {
+   "k": "mp2-039",
+   "t": "MC",
+   "d": "H",
+   "en": "Which BLACKPINK member sang 'APT.' with Bruno Mars?",
+   "ms": "Ahli BLACKPINK manakah menyanyikan 'APT.' bersama Bruno Mars?",
+   "o": [
+    [
+     "Jisoo",
+     "Jisoo"
+    ],
+    [
+     "Jennie",
+     "Jennie"
+    ],
+    [
+     "Lisa",
+     "Lisa"
+    ],
+    [
+     "Rosé",
+     "Rosé"
+    ]
+   ],
+   "a": 3,
+   "xe": "Released in 2024.",
+   "xm": "Dikeluarkan pada 2024."
+  },
+  {
+   "k": "mp2-040",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does the singer Jay Chou come from?",
+   "ms": "Dari negara manakah penyanyi Jay Chou?",
+   "o": [
+    [
+     "Taiwan",
+     "Taiwan"
+    ],
+    [
+     "Hong Kong",
+     "Hong Kong"
+    ],
+    [
+     "China",
+     "China"
+    ],
+    [
+     "Singapore",
+     "Singapura"
+    ]
+   ],
+   "a": 0,
+   "xe": "Known as the 'King of Mandopop'.",
+   "xm": "Dikenali sebagai 'Raja Mandopop'."
+  },
+  {
+   "k": "mp2-041",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Hong Kong singer is known as the 'God of Songs'?",
+   "ms": "Penyanyi Hong Kong manakah digelar 'Dewa Lagu'?",
+   "o": [
+    [
+     "Andy Lau",
+     "Andy Lau"
+    ],
+    [
+     "Leon Lai",
+     "Leon Lai"
+    ],
+    [
+     "Jacky Cheung",
+     "Jacky Cheung"
+    ],
+    [
+     "Aaron Kwok",
+     "Aaron Kwok"
+    ]
+   ],
+   "a": 2,
+   "xe": "One of the 'Four Heavenly Kings'.",
+   "xm": "Salah seorang 'Empat Raja Syurga'."
+  },
+  {
+   "k": "mp2-042",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Japanese singer had a worldwide hit with 'Sukiyaki' in 1963?",
+   "ms": "Penyanyi Jepun manakah mempunyai lagu hit dunia 'Sukiyaki' pada 1963?",
+   "o": [
+    [
+     "Joe Hisaishi",
+     "Joe Hisaishi"
+    ],
+    [
+     "Utada Hikaru",
+     "Utada Hikaru"
+    ],
+    [
+     "Kyu Sakamoto",
+     "Kyu Sakamoto"
+    ],
+    [
+     "Ayumi Hamasaki",
+     "Ayumi Hamasaki"
+    ]
+   ],
+   "a": 2,
+   "xe": "It topped the US Billboard Hot 100.",
+   "xm": "Ia mendahului Billboard Hot 100 AS."
+  },
+  {
+   "k": "mp2-043",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Japanese composer wrote the music for most Studio Ghibli films?",
+   "ms": "Komposer Jepun manakah menggubah muzik kebanyakan filem Studio Ghibli?",
+   "o": [
+    [
+     "Joe Hisaishi",
+     "Joe Hisaishi"
+    ],
+    [
+     "Yoko Kanno",
+     "Yoko Kanno"
+    ],
+    [
+     "Ryuichi Sakamoto",
+     "Ryuichi Sakamoto"
+    ],
+    [
+     "Koji Kondo",
+     "Koji Kondo"
+    ]
+   ],
+   "a": 0,
+   "xe": "He scored 'Spirited Away' and 'My Neighbor Totoro'.",
+   "xm": "Beliau menggubah 'Spirited Away' dan 'My Neighbor Totoro'."
+  },
+  {
+   "k": "mp2-044",
+   "t": "MC",
+   "d": "H",
+   "en": "Which composer wrote the 'Super Mario Bros.' theme?",
+   "ms": "Komposer manakah menggubah tema 'Super Mario Bros.'?",
+   "o": [
+    [
+     "Joe Hisaishi",
+     "Joe Hisaishi"
+    ],
+    [
+     "Yuzo Koshiro",
+     "Yuzo Koshiro"
+    ],
+    [
+     "Koji Kondo",
+     "Koji Kondo"
+    ],
+    [
+     "Nobuo Uematsu",
+     "Nobuo Uematsu"
+    ]
+   ],
+   "a": 2,
+   "xe": "He also wrote 'The Legend of Zelda' music.",
+   "xm": "Beliau juga menggubah muzik 'The Legend of Zelda'."
+  },
+  {
+   "k": "mp2-045",
+   "t": "MC",
+   "d": "H",
+   "en": "Which instrument is a Japanese long zither with 13 strings?",
+   "ms": "Alat muzik manakah ialah siter panjang Jepun dengan 13 tali?",
+   "o": [
+    [
+     "Shamisen",
+     "Shamisen"
+    ],
+    [
+     "Taiko",
+     "Taiko"
+    ],
+    [
+     "Koto",
+     "Koto"
+    ],
+    [
+     "Shakuhachi",
+     "Shakuhachi"
+    ]
+   ],
+   "a": 2,
+   "xe": "The shamisen has three strings.",
+   "xm": "Shamisen mempunyai tiga tali."
+  },
+  {
+   "k": "mp2-046",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Indian string instrument was made famous worldwide by Ravi Shankar?",
+   "ms": "Alat muzik bertali India manakah dipopularkan di seluruh dunia oleh Ravi Shankar?",
+   "o": [
+    [
+     "Sarod",
+     "Sarod"
+    ],
+    [
+     "Sitar",
+     "Sitar"
+    ],
+    [
+     "Veena",
+     "Veena"
+    ],
+    [
+     "Tabla",
+     "Tabla"
+    ]
+   ],
+   "a": 1,
+   "xe": "He influenced George Harrison.",
+   "xm": "Beliau mempengaruhi George Harrison."
+  },
+  {
+   "k": "mp2-047",
+   "t": "MC",
+   "d": "H",
+   "en": "Which pair of Indian hand drums is used in classical music?",
+   "ms": "Pasangan gendang tangan India manakah digunakan dalam muzik klasik?",
+   "o": [
+    [
+     "Mridangam",
+     "Mridangam"
+    ],
+    [
+     "Tabla",
+     "Tabla"
+    ],
+    [
+     "Sitar",
+     "Sitar"
+    ],
+    [
+     "Dhol",
+     "Dhol"
+    ]
+   ],
+   "a": 1,
+   "xe": "Tabla has a smaller and a larger drum.",
+   "xm": "Tabla mempunyai gendang kecil dan besar."
+  },
+  {
+   "k": "mp2-048",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Australian Aboriginal wind instrument is a long wooden tube?",
+   "ms": "Alat muzik tiup Orang Asli Australia manakah berupa tiub kayu panjang?",
+   "o": [
+    [
+     "Didgeridoo",
+     "Didgeridoo"
+    ],
+    [
+     "Alphorn",
+     "Alphorn"
+    ],
+    [
+     "Pan flute",
+     "Pan flute"
+    ],
+    [
+     "Bagpipes",
+     "Bagpipes"
+    ]
+   ],
+   "a": 0,
+   "xe": "Played with circular breathing.",
+   "xm": "Dimainkan dengan pernafasan bulat."
+  },
+  {
+   "k": "mp2-049",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country is the bagpipe most associated with?",
+   "ms": "Bagpipe paling dikaitkan dengan negara manakah?",
+   "o": [
+    [
+     "Wales",
+     "Wales"
+    ],
+    [
+     "Ireland",
+     "Ireland"
+    ],
+    [
+     "Norway",
+     "Norway"
+    ],
+    [
+     "Scotland",
+     "Scotland"
+    ]
+   ],
+   "a": 3,
+   "xe": "Also found in many other cultures.",
+   "xm": "Juga terdapat dalam banyak budaya lain."
+  },
+  {
+   "k": "mp2-050",
+   "t": "MC",
+   "d": "H",
+   "en": "Which woodwind instrument uses a double reed and gives the orchestra's tuning note?",
+   "ms": "Alat tiup kayu manakah menggunakan lidah berganda dan memberi nada penalaan orkestra?",
+   "o": [
+    [
+     "Saxophone",
+     "Saksofon"
+    ],
+    [
+     "Clarinet",
+     "Klarinet"
+    ],
+    [
+     "Oboe",
+     "Oboe"
+    ],
+    [
+     "Flute",
+     "Seruling"
+    ]
+   ],
+   "a": 2,
+   "xe": "The orchestra tunes to the oboe's A.",
+   "xm": "Orkestra menala kepada nada A obo."
+  },
+  {
+   "k": "mp2-051",
+   "t": "MC",
+   "d": "H",
+   "en": "Which brass instrument uses a slide instead of valves?",
+   "ms": "Alat tiup logam manakah menggunakan gelongsor dan bukan injap?",
+   "o": [
+    [
+     "Trombone",
+     "Trombone"
+    ],
+    [
+     "Tuba",
+     "Tuba"
+    ],
+    [
+     "French horn",
+     "Hon Perancis"
+    ],
+    [
+     "Trumpet",
+     "Trompet"
+    ]
+   ],
+   "a": 0,
+   "xe": "Moving the slide changes the pitch.",
+   "xm": "Menggerakkan gelongsor mengubah nada."
+  },
+  {
+   "k": "mp2-052",
+   "t": "MC",
+   "d": "H",
+   "en": "Which percussion instrument has tuned metal bars played with mallets?",
+   "ms": "Alat perkusi manakah mempunyai bar logam bertala yang dipalu?",
+   "o": [
+    [
+     "Timpani",
+     "Timpani"
+    ],
+    [
+     "Xylophone",
+     "Zilofon"
+    ],
+    [
+     "Glockenspiel",
+     "Glockenspiel"
+    ],
+    [
+     "Snare drum",
+     "Dram jerat"
+    ]
+   ],
+   "a": 2,
+   "xe": "A xylophone has wooden bars.",
+   "xm": "Zilofon mempunyai bar kayu."
+  },
+  {
+   "k": "mp2-053",
+   "t": "MC",
+   "d": "H",
+   "en": "What are the large orchestral kettle drums called?",
+   "ms": "Apakah nama dram cerek besar dalam orkestra?",
+   "o": [
+    [
+     "Snare drums",
+     "Dram jerat"
+    ],
+    [
+     "Congas",
+     "Congas"
+    ],
+    [
+     "Timpani",
+     "Timpani"
+    ],
+    [
+     "Bongos",
+     "Bongos"
+    ]
+   ],
+   "a": 2,
+   "xe": "They can be tuned with pedals.",
+   "xm": "Ia boleh ditala dengan pedal."
+  },
+  {
+   "k": "mp2-054",
+   "t": "MC",
+   "d": "H",
+   "en": "How many musicians are in a quintet?",
+   "ms": "Berapakah pemuzik dalam kuintet?",
+   "o": [
+    [
+     "4",
+     "4"
+    ],
+    [
+     "5",
+     "5"
+    ],
+    [
+     "7",
+     "7"
+    ],
+    [
+     "6",
+     "6"
+    ]
+   ],
+   "a": 1,
+   "xe": "'Quint' means five.",
+   "xm": "'Quint' bermaksud lima."
+  },
+  {
+   "k": "mp2-055",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'a cappella' mean?",
+   "ms": "Apakah maksud 'a cappella'?",
+   "o": [
+    [
+     "Singing very fast",
+     "Menyanyi sangat laju"
+    ],
+    [
+     "Singing in a church only",
+     "Menyanyi di gereja sahaja"
+    ],
+    [
+     "Singing in Italian",
+     "Menyanyi dalam bahasa Itali"
+    ],
+    [
+     "Singing without instruments",
+     "Menyanyi tanpa alat muzik"
+    ]
+   ],
+   "a": 3,
+   "xe": "Italian for 'in the manner of the chapel'.",
+   "xm": "Itali untuk 'mengikut cara gereja'."
+  },
+  {
+   "k": "mp2-056",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'crescendo' mean?",
+   "ms": "Apakah maksud 'crescendo'?",
+   "o": [
+    [
+     "Gradually getting softer",
+     "Semakin perlahan"
+    ],
+    [
+     "Repeating",
+     "Mengulang"
+    ],
+    [
+     "Getting faster",
+     "Semakin laju"
+    ],
+    [
+     "Gradually getting louder",
+     "Semakin kuat"
+    ]
+   ],
+   "a": 3,
+   "xe": "Diminuendo means getting softer.",
+   "xm": "Diminuendo bermaksud semakin perlahan."
+  },
+  {
+   "k": "mp2-057",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'allegro' mean?",
+   "ms": "Apakah maksud 'allegro'?",
+   "o": [
+    [
+     "Slow",
+     "Perlahan"
+    ],
+    [
+     "Smoothly",
+     "Lancar"
+    ],
+    [
+     "Very soft",
+     "Sangat lembut"
+    ],
+    [
+     "Fast and lively",
+     "Laju dan rancak"
+    ]
+   ],
+   "a": 3,
+   "xe": "Adagio means slow.",
+   "xm": "Adagio bermaksud perlahan."
+  },
+  {
+   "k": "mp2-058",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'adagio' mean?",
+   "ms": "Apakah maksud 'adagio'?",
+   "o": [
+    [
+     "Very fast",
+     "Sangat laju"
+    ],
+    [
+     "Loudly",
+     "Kuat"
+    ],
+    [
+     "Slowly",
+     "Perlahan"
+    ],
+    [
+     "Detached",
+     "Terputus-putus"
+    ]
+   ],
+   "a": 2,
+   "xe": "A slow tempo marking.",
+   "xm": "Tanda tempo perlahan."
+  },
+  {
+   "k": "mp2-059",
+   "t": "MC",
+   "d": "H",
+   "en": "What is a sharp sign (♯) used for?",
+   "ms": "Untuk apakah tanda kres (♯) digunakan?",
+   "o": [
+    [
+     "Making a note louder",
+     "Menguatkan nota"
+    ],
+    [
+     "Making a note longer",
+     "Memanjangkan nota"
+    ],
+    [
+     "Raising a note by a semitone",
+     "Menaikkan nota satu semiton"
+    ],
+    [
+     "Lowering a note by a semitone",
+     "Menurunkan nota satu semiton"
+    ]
+   ],
+   "a": 2,
+   "xe": "A flat (♭) lowers by a semitone.",
+   "xm": "Tanda mol (♭) menurunkan satu semiton."
+  },
+  {
+   "k": "mp2-060",
+   "t": "MC",
+   "d": "H",
+   "en": "How many beats does a half note (minim) get in 4/4 time?",
+   "ms": "Berapakah ketukan untuk nota separuh (minim) dalam masa 4/4?",
+   "o": [
+    [
+     "2",
+     "2"
+    ],
+    [
+     "4",
+     "4"
+    ],
+    [
+     "3",
+     "3"
+    ],
+    [
+     "1",
+     "1"
+    ]
+   ],
+   "a": 0,
+   "xe": "A quarter note gets one beat.",
+   "xm": "Nota suku mendapat satu ketukan."
+  },
+  {
+   "k": "mp2-061",
+   "t": "MC",
+   "d": "H",
+   "en": "In the solfège scale, what comes after 'sol'?",
+   "ms": "Dalam skala solfa, apakah selepas 'sol'?",
+   "o": [
+    [
+     "La",
+     "La"
+    ],
+    [
+     "Ti",
+     "Ti"
+    ],
+    [
+     "Mi",
+     "Mi"
+    ],
+    [
+     "Fa",
+     "Fa"
+    ]
+   ],
+   "a": 0,
+   "xe": "Do, re, mi, fa, sol, la, ti, do.",
+   "xm": "Do, re, mi, fa, sol, la, ti, do."
+  },
+  {
+   "k": "mp2-062",
+   "t": "MC",
+   "d": "H",
+   "en": "Which music streaming service was founded in Sweden in 2006?",
+   "ms": "Perkhidmatan penstriman muzik manakah diasaskan di Sweden pada 2006?",
+   "o": [
+    [
+     "Deezer",
+     "Deezer"
+    ],
+    [
+     "Tidal",
+     "Tidal"
+    ],
+    [
+     "SoundCloud",
+     "SoundCloud"
+    ],
+    [
+     "Spotify",
+     "Spotify"
+    ]
+   ],
+   "a": 3,
+   "xe": "Founded by Daniel Ek and Martin Lorentzon.",
+   "xm": "Diasaskan oleh Daniel Ek dan Martin Lorentzon."
+  },
+  {
+   "k": "mp2-063",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Apple device launched in 2001 promised '1,000 songs in your pocket'?",
+   "ms": "Peranti Apple manakah dilancarkan pada 2001 menjanjikan '1,000 lagu dalam poket'?",
+   "o": [
+    [
+     "iPhone",
+     "iPhone"
+    ],
+    [
+     "Walkman",
+     "Walkman"
+    ],
+    [
+     "iPod",
+     "iPod"
+    ],
+    [
+     "iPad",
+     "iPad"
+    ]
+   ],
+   "a": 2,
+   "xe": "The first iPod had a 5 GB drive.",
+   "xm": "iPod pertama mempunyai pemacu 5 GB."
+  },
+  {
+   "k": "mp2-064",
+   "t": "MC",
+   "d": "H",
+   "en": "Which company made the Walkman portable cassette player?",
+   "ms": "Syarikat manakah membuat pemain kaset mudah alih Walkman?",
+   "o": [
+    [
+     "Philips",
+     "Philips"
+    ],
+    [
+     "Toshiba",
+     "Toshiba"
+    ],
+    [
+     "Sony",
+     "Sony"
+    ],
+    [
+     "Panasonic",
+     "Panasonic"
+    ]
+   ],
+   "a": 2,
+   "xe": "Launched in 1979.",
+   "xm": "Dilancarkan pada 1979."
+  },
+  {
+   "k": "mp2-065",
+   "t": "MC",
+   "d": "H",
+   "en": "What does 'K-pop' stand for?",
+   "ms": "Apakah maksud 'K-pop'?",
+   "o": [
+    [
+     "Karaoke pop",
+     "Pop karaoke"
+    ],
+    [
+     "Korean pop",
+     "Pop Korea"
+    ],
+    [
+     "Kids' pop",
+     "Pop kanak-kanak"
+    ],
+    [
+     "Kingdom pop",
+     "Pop kerajaan"
+    ]
+   ],
+   "a": 1,
+   "xe": "South Korean popular music.",
+   "xm": "Muzik popular Korea Selatan."
+  },
+  {
+   "k": "mp2-066",
+   "t": "MC",
+   "d": "H",
+   "en": "Which award show gives the 'Video of the Year' award with a Moon Person trophy?",
+   "ms": "Anugerah manakah memberikan 'Video of the Year' dengan trofi Moon Person?",
+   "o": [
+    [
+     "Grammy Awards",
+     "Grammy Awards"
+    ],
+    [
+     "MTV Video Music Awards",
+     "MTV Video Music Awards"
+    ],
+    [
+     "Billboard Music Awards",
+     "Billboard Music Awards"
+    ],
+    [
+     "BRIT Awards",
+     "BRIT Awards"
+    ]
+   ],
+   "a": 1,
+   "xe": "The VMAs began in 1984.",
+   "xm": "VMA bermula pada 1984."
+  },
+  {
+   "k": "mp2-067",
+   "t": "MC",
+   "d": "H",
+   "en": "Which British music awards are called the BRITs?",
+   "ms": "Anugerah muzik British manakah dipanggil BRITs?",
+   "o": [
+    [
+     "BRIT Awards",
+     "BRIT Awards"
+    ],
+    [
+     "Mercury Prize",
+     "Mercury Prize"
+    ],
+    [
+     "MOBO Awards",
+     "MOBO Awards"
+    ],
+    [
+     "Ivor Novello Awards",
+     "Ivor Novello Awards"
+    ]
+   ],
+   "a": 0,
+   "xe": "Held annually in London.",
+   "xm": "Diadakan setiap tahun di London."
+  },
+  {
+   "k": "mp2-068",
+   "t": "TF",
+   "d": "H",
+   "en": "Taylor Swift started her career as a country singer.",
+   "ms": "Taylor Swift memulakan kerjaya sebagai penyanyi muzik country.",
+   "a": true,
+   "xe": "Her first album (2006) was country.",
+   "xm": "Album pertamanya (2006) bergenre country."
+  },
+  {
+   "k": "mp2-069",
+   "t": "TF",
+   "d": "H",
+   "en": "Justin Bieber is from the United States.",
+   "ms": "Justin Bieber berasal dari Amerika Syarikat.",
+   "a": false,
+   "xe": "He is Canadian.",
+   "xm": "Dia rakyat Kanada."
+  },
+  {
+   "k": "mp2-070",
+   "t": "TF",
+   "d": "H",
+   "en": "Ed Sheeran is from Ireland.",
+   "ms": "Ed Sheeran berasal dari Ireland.",
+   "a": false,
+   "xe": "He is English, from Suffolk.",
+   "xm": "Dia orang Inggeris, dari Suffolk."
+  },
+  {
+   "k": "mp2-071",
+   "t": "TF",
+   "d": "H",
+   "en": "Rihanna is from Barbados.",
+   "ms": "Rihanna berasal dari Barbados.",
+   "a": true,
+   "xe": "She was named a National Hero of Barbados in 2021.",
+   "xm": "Dia dinamakan Wira Negara Barbados pada 2021."
+  },
+  {
+   "k": "mp2-072",
+   "t": "TF",
+   "d": "H",
+   "en": "Shakira is from Mexico.",
+   "ms": "Shakira berasal dari Mexico.",
+   "a": false,
+   "xe": "She is Colombian.",
+   "xm": "Dia rakyat Colombia."
+  },
+  {
+   "k": "mp2-073",
+   "t": "TF",
+   "d": "H",
+   "en": "The trumpet is the highest-pitched brass instrument in a standard orchestra.",
+   "ms": "Trompet ialah alat tiup logam paling tinggi nadanya dalam orkestra biasa.",
+   "a": true,
+   "xe": "Trumpets play the highest brass parts.",
+   "xm": "Trompet memainkan bahagian logam paling tinggi."
+  },
+  {
+   "k": "mp2-074",
+   "t": "TF",
+   "d": "H",
+   "en": "A cello is larger than a violin.",
+   "ms": "Selo lebih besar daripada biola.",
+   "a": true,
+   "xe": "It is played sitting down.",
+   "xm": "Ia dimainkan sambil duduk."
+  },
+  {
+   "k": "mp2-075",
+   "t": "TF",
+   "d": "H",
+   "en": "Coldplay's lead singer is Chris Martin.",
+   "ms": "Penyanyi utama Coldplay ialah Chris Martin.",
+   "a": true,
+   "xe": "Coldplay formed in London in 1997.",
+   "xm": "Coldplay ditubuhkan di London pada 1997."
+  },
+  {
+   "k": "mp2-076",
+   "t": "TF",
+   "d": "H",
+   "en": "'Gangnam Style' was the first YouTube video to reach one billion views.",
+   "ms": "'Gangnam Style' ialah video YouTube pertama mencecah satu bilion tontonan.",
+   "a": true,
+   "xe": "It hit 1 billion in December 2012.",
+   "xm": "Ia mencecah 1 bilion pada Disember 2012."
+  },
+  {
+   "k": "mp2-077",
+   "t": "TF",
+   "d": "H",
+   "en": "The Beatles' first album was called 'Abbey Road'.",
+   "ms": "Album pertama The Beatles bertajuk 'Abbey Road'.",
+   "a": false,
+   "xe": "Their first was 'Please Please Me' (1963).",
+   "xm": "Yang pertama ialah 'Please Please Me' (1963)."
+  },
+  {
+   "k": "mp2-078",
+   "t": "TF",
+   "d": "H",
+   "en": "Whitney Houston sang 'Greatest Love of All'.",
+   "ms": "Whitney Houston menyanyikan 'Greatest Love of All'.",
+   "a": true,
+   "xe": "A 1985–86 hit.",
+   "xm": "Lagu hit 1985–86."
+  },
+  {
+   "k": "mp2-079",
+   "t": "TF",
+   "d": "H",
+   "en": "Bruno Mars is a member of Maroon 5.",
+   "ms": "Bruno Mars ialah ahli Maroon 5.",
+   "a": false,
+   "xe": "He is a solo artist.",
+   "xm": "Dia artis solo."
+  },
+  {
+   "k": "mp2-080",
+   "t": "TF",
+   "d": "H",
+   "en": "Mozart and Beethoven were both born in Vienna.",
+   "ms": "Mozart dan Beethoven kedua-duanya dilahirkan di Vienna.",
+   "a": false,
+   "xe": "Mozart was born in Salzburg and Beethoven in Bonn.",
+   "xm": "Mozart lahir di Salzburg dan Beethoven di Bonn."
+  },
+  {
+   "k": "mp2-081",
+   "t": "TF",
+   "d": "H",
+   "en": "A drum kit's 'hi-hat' is a pair of cymbals.",
+   "ms": "'Hi-hat' pada set dram ialah sepasang simbal.",
+   "a": true,
+   "xe": "Played with sticks and a foot pedal.",
+   "xm": "Dimainkan dengan kayu dan pedal kaki."
+  },
+  {
+   "k": "mp2-082",
+   "t": "TF",
+   "d": "H",
+   "en": "Lady Gaga starred in 'A Star Is Born' (2018).",
+   "ms": "Lady Gaga membintangi 'A Star Is Born' (2018).",
+   "a": true,
+   "xe": "She won an Oscar for the song 'Shallow'.",
+   "xm": "Dia memenangi Oscar untuk lagu 'Shallow'."
+  },
+  {
+   "k": "mp2-083",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many strings does a standard bass guitar have?",
+   "ms": "Berapakah tali gitar bes biasa?",
+   "a": 4,
+   "xe": "Usually four, tuned E-A-D-G.",
+   "xm": "Biasanya empat, ditala E-A-D-G."
+  },
+  {
+   "k": "mp2-084",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many lines and spaces are on a musical staff in total?",
+   "ms": "Berapakah jumlah garisan dan ruang pada baluk muzik?",
+   "a": 9,
+   "xe": "5 lines and 4 spaces.",
+   "xm": "5 garisan dan 4 ruang."
+  },
+  {
+   "k": "mp2-085",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many members were in the Spice Girls?",
+   "ms": "Berapakah ahli Spice Girls?",
+   "a": 5,
+   "xe": "Scary, Sporty, Baby, Ginger and Posh.",
+   "xm": "Scary, Sporty, Baby, Ginger dan Posh."
+  },
+  {
+   "k": "mp2-086",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many members are in ABBA?",
+   "ms": "Berapakah ahli ABBA?",
+   "a": 4,
+   "xe": "Agnetha, Björn, Benny and Anni-Frid.",
+   "xm": "Agnetha, Björn, Benny dan Anni-Frid."
+  },
+  {
+   "k": "mp2-087",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many strings does a ukulele have?",
+   "ms": "Berapakah tali ukulele?",
+   "a": 4,
+   "xe": "Standard ukuleles have four strings.",
+   "xm": "Ukulele biasa mempunyai empat tali."
+  },
+  {
+   "k": "mp2-088",
+   "t": "NUM",
+   "d": "H",
+   "en": "How many notes are in a major scale, not counting the repeated top note?",
+   "ms": "Berapakah nota dalam skala major, tidak termasuk nota atas yang berulang?",
+   "a": 7,
+   "xe": "Do, re, mi, fa, sol, la, ti.",
+   "xm": "Do, re, mi, fa, sol, la, ti."
+  },
+  {
+   "k": "mp2-089",
+   "t": "MC",
+   "d": "H",
+   "en": "Which rapper released 'Lose Yourself' from the film '8 Mile'?",
+   "ms": "Penyanyi rap manakah mengeluarkan 'Lose Yourself' daripada filem '8 Mile'?",
+   "o": [
+    [
+     "Eminem",
+     "Eminem"
+    ],
+    [
+     "50 Cent",
+     "50 Cent"
+    ],
+    [
+     "Jay-Z",
+     "Jay-Z"
+    ],
+    [
+     "Dr. Dre",
+     "Dr. Dre"
+    ]
+   ],
+   "a": 0,
+   "xe": "It won the Oscar for Best Original Song.",
+   "xm": "Ia memenangi Oscar Lagu Asal Terbaik."
+  },
+  {
+   "k": "mp2-090",
+   "t": "MC",
+   "d": "H",
+   "en": "Which rapper is married to Beyoncé?",
+   "ms": "Penyanyi rap manakah berkahwin dengan Beyoncé?",
+   "o": [
+    [
+     "Jay-Z",
+     "Jay-Z"
+    ],
+    [
+     "Drake",
+     "Drake"
+    ],
+    [
+     "Kanye West",
+     "Kanye West"
+    ],
+    [
+     "Nas",
+     "Nas"
+    ]
+   ],
+   "a": 0,
+   "xe": "They married in 2008.",
+   "xm": "Mereka berkahwin pada 2008."
+  },
+  {
+   "k": "mp2-091",
+   "t": "MC",
+   "d": "H",
+   "en": "Which female rapper released 'Super Bass' and 'Starships'?",
+   "ms": "Penyanyi rap wanita manakah mengeluarkan 'Super Bass' dan 'Starships'?",
+   "o": [
+    [
+     "Megan Thee Stallion",
+     "Megan Thee Stallion"
+    ],
+    [
+     "Cardi B",
+     "Cardi B"
+    ],
+    [
+     "Doja Cat",
+     "Doja Cat"
+    ],
+    [
+     "Nicki Minaj",
+     "Nicki Minaj"
+    ]
+   ],
+   "a": 3,
+   "xe": "Born in Trinidad and Tobago.",
+   "xm": "Dilahirkan di Trinidad dan Tobago."
+  },
+  {
+   "k": "mp2-092",
+   "t": "MC",
+   "d": "H",
+   "en": "Which singer released 'Say So' and 'Kiss Me More'?",
+   "ms": "Penyanyi manakah mengeluarkan 'Say So' dan 'Kiss Me More'?",
+   "o": [
+    [
+     "Ariana Grande",
+     "Ariana Grande"
+    ],
+    [
+     "Dua Lipa",
+     "Dua Lipa"
+    ],
+    [
+     "Doja Cat",
+     "Doja Cat"
+    ],
+    [
+     "SZA",
+     "SZA"
+    ]
+   ],
+   "a": 2,
+   "xe": "'Kiss Me More' featured SZA.",
+   "xm": "'Kiss Me More' menampilkan SZA."
+  },
+  {
+   "k": "mp2-093",
+   "t": "MC",
+   "d": "H",
+   "en": "Which singer released 'Espresso' (2024)?",
+   "ms": "Penyanyi manakah mengeluarkan 'Espresso' (2024)?",
+   "o": [
+    [
+     "Chappell Roan",
+     "Chappell Roan"
+    ],
+    [
+     "Sabrina Carpenter",
+     "Sabrina Carpenter"
+    ],
+    [
+     "Tate McRae",
+     "Tate McRae"
+    ],
+    [
+     "Olivia Rodrigo",
+     "Olivia Rodrigo"
+    ]
+   ],
+   "a": 1,
+   "xe": "A summer 2024 hit.",
+   "xm": "Lagu hit musim panas 2024."
+  },
+  {
+   "k": "mp2-094",
+   "t": "MC",
+   "d": "H",
+   "en": "Which artist released 'Old Town Road' with Billy Ray Cyrus?",
+   "ms": "Artis manakah mengeluarkan 'Old Town Road' bersama Billy Ray Cyrus?",
+   "o": [
+    [
+     "Travis Scott",
+     "Travis Scott"
+    ],
+    [
+     "Post Malone",
+     "Post Malone"
+    ],
+    [
+     "Lil Nas X",
+     "Lil Nas X"
+    ],
+    [
+     "Lil Uzi Vert",
+     "Lil Uzi Vert"
+    ]
+   ],
+   "a": 2,
+   "xe": "It spent 19 weeks at No. 1 in the US.",
+   "xm": "Ia berada di No. 1 AS selama 19 minggu."
+  },
+  {
+   "k": "mp2-095",
+   "t": "MC",
+   "d": "H",
+   "en": "Which singer released 'Sunflower' with Swae Lee for 'Spider-Verse'?",
+   "ms": "Penyanyi manakah mengeluarkan 'Sunflower' bersama Swae Lee untuk 'Spider-Verse'?",
+   "o": [
+    [
+     "Drake",
+     "Drake"
+    ],
+    [
+     "Post Malone",
+     "Post Malone"
+    ],
+    [
+     "Khalid",
+     "Khalid"
+    ],
+    [
+     "The Weeknd",
+     "The Weeknd"
+    ]
+   ],
+   "a": 1,
+   "xe": "From 'Into the Spider-Verse' (2018).",
+   "xm": "Daripada 'Into the Spider-Verse' (2018)."
+  },
+  {
+   "k": "mp2-096",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Swedish band sang 'The Final Countdown'?",
+   "ms": "Kumpulan Sweden manakah menyanyikan 'The Final Countdown'?",
+   "o": [
+    [
+     "Roxette",
+     "Roxette"
+    ],
+    [
+     "A-ha",
+     "A-ha"
+    ],
+    [
+     "Europe",
+     "Europe"
+    ],
+    [
+     "ABBA",
+     "ABBA"
+    ]
+   ],
+   "a": 2,
+   "xe": "Released in 1986.",
+   "xm": "Dikeluarkan pada 1986."
+  },
+  {
+   "k": "mp2-097",
+   "t": "MC",
+   "d": "H",
+   "en": "Which duo sang 'It Must Have Been Love' and 'Listen to Your Heart'?",
+   "ms": "Duo manakah menyanyikan 'It Must Have Been Love' dan 'Listen to Your Heart'?",
+   "o": [
+    [
+     "Roxette",
+     "Roxette"
+    ],
+    [
+     "Eurythmics",
+     "Eurythmics"
+    ],
+    [
+     "Wham!",
+     "Wham!"
+    ],
+    [
+     "Pet Shop Boys",
+     "Pet Shop Boys"
+    ]
+   ],
+   "a": 0,
+   "xe": "A Swedish pop duo.",
+   "xm": "Duo pop Sweden."
+  },
+  {
+   "k": "mp2-098",
+   "t": "MC",
+   "d": "H",
+   "en": "Which duo featured George Michael before his solo career?",
+   "ms": "Duo manakah menampilkan George Michael sebelum kerjaya solonya?",
+   "o": [
+    [
+     "Erasure",
+     "Erasure"
+    ],
+    [
+     "Hall & Oates",
+     "Hall & Oates"
+    ],
+    [
+     "Tears for Fears",
+     "Tears for Fears"
+    ],
+    [
+     "Wham!",
+     "Wham!"
+    ]
+   ],
+   "a": 3,
+   "xe": "They sang 'Last Christmas'.",
+   "xm": "Mereka menyanyikan 'Last Christmas'."
+  },
+  {
+   "k": "mp2-099",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Irish band sang 'Zombie' and 'Linger'?",
+   "ms": "Kumpulan Ireland manakah menyanyikan 'Zombie' dan 'Linger'?",
+   "o": [
+    [
+     "U2",
+     "U2"
+    ],
+    [
+     "The Corrs",
+     "The Corrs"
+    ],
+    [
+     "Westlife",
+     "Westlife"
+    ],
+    [
+     "The Cranberries",
+     "The Cranberries"
+    ]
+   ],
+   "a": 3,
+   "xe": "Led by Dolores O'Riordan.",
+   "xm": "Dipimpin oleh Dolores O'Riordan."
+  },
+  {
+   "k": "mp2-100",
+   "t": "MC",
+   "d": "H",
+   "en": "Which Irish band sang 'With or Without You'?",
+   "ms": "Kumpulan Ireland manakah menyanyikan 'With or Without You'?",
+   "o": [
+    [
+     "The Script",
+     "The Script"
+    ],
+    [
+     "U2",
+     "U2"
+    ],
+    [
+     "Snow Patrol",
+     "Snow Patrol"
+    ],
+    [
+     "The Cranberries",
+     "The Cranberries"
+    ]
+   ],
+   "a": 1,
+   "xe": "From 'The Joshua Tree' (1987).",
+   "xm": "Daripada 'The Joshua Tree' (1987)."
+  },
+  {
+   "k": "mp2-101",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer wrote the opera 'Madama Butterfly'?",
+   "ms": "Komposer manakah menggubah opera 'Madama Butterfly'?",
+   "o": [
+    [
+     "Giacomo Puccini",
+     "Giacomo Puccini"
+    ],
+    [
+     "Gioachino Rossini",
+     "Gioachino Rossini"
+    ],
+    [
+     "Giuseppe Verdi",
+     "Giuseppe Verdi"
+    ],
+    [
+     "Gaetano Donizetti",
+     "Gaetano Donizetti"
+    ]
+   ],
+   "a": 0,
+   "xe": "Premiered in 1904.",
+   "xm": "Ditayangkan pertama pada 1904."
+  },
+  {
+   "k": "mp2-102",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer wrote the opera 'The Barber of Seville'?",
+   "ms": "Komposer manakah menggubah opera 'The Barber of Seville'?",
+   "o": [
+    [
+     "Wolfgang Amadeus Mozart",
+     "Wolfgang Amadeus Mozart"
+    ],
+    [
+     "Giuseppe Verdi",
+     "Giuseppe Verdi"
+    ],
+    [
+     "Vincenzo Bellini",
+     "Vincenzo Bellini"
+    ],
+    [
+     "Gioachino Rossini",
+     "Gioachino Rossini"
+    ]
+   ],
+   "a": 3,
+   "xe": "Premiered in 1816.",
+   "xm": "Ditayangkan pertama pada 1816."
+  },
+  {
+   "k": "mp2-103",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer wrote the 'Ring' cycle of four operas?",
+   "ms": "Komposer manakah menggubah kitaran 'Ring' empat opera?",
+   "o": [
+    [
+     "Gustav Mahler",
+     "Gustav Mahler"
+    ],
+    [
+     "Giuseppe Verdi",
+     "Giuseppe Verdi"
+    ],
+    [
+     "Richard Wagner",
+     "Richard Wagner"
+    ],
+    [
+     "Richard Strauss",
+     "Richard Strauss"
+    ]
+   ],
+   "a": 2,
+   "xe": "'Der Ring des Nibelungen'.",
+   "xm": "'Der Ring des Nibelungen'."
+  },
+  {
+   "k": "mp2-104",
+   "t": "MC",
+   "d": "X",
+   "en": "Which piece by Wagner is famous as 'Here Comes the Bride'?",
+   "ms": "Karya Wagner manakah terkenal sebagai 'Here Comes the Bride'?",
+   "o": [
+    [
+     "Tristan Prelude",
+     "Prelud Tristan"
+    ],
+    [
+     "Pilgrims' Chorus",
+     "Pilgrims' Chorus"
+    ],
+    [
+     "Ride of the Valkyries",
+     "Ride of the Valkyries"
+    ],
+    [
+     "Bridal Chorus from 'Lohengrin'",
+     "Bridal Chorus daripada 'Lohengrin'"
+    ]
+   ],
+   "a": 3,
+   "xe": "From the 1850 opera 'Lohengrin'.",
+   "xm": "Daripada opera 1850 'Lohengrin'."
+  },
+  {
+   "k": "mp2-105",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer wrote 'Also sprach Zarathustra', used in '2001: A Space Odyssey'?",
+   "ms": "Komposer manakah menggubah 'Also sprach Zarathustra', digunakan dalam '2001: A Space Odyssey'?",
+   "o": [
+    [
+     "Johann Strauss II",
+     "Johann Strauss II"
+    ],
+    [
+     "Richard Wagner",
+     "Richard Wagner"
+    ],
+    [
+     "Gustav Holst",
+     "Gustav Holst"
+    ],
+    [
+     "Richard Strauss",
+     "Richard Strauss"
+    ]
+   ],
+   "a": 3,
+   "xe": "Not to be confused with the waltz composer.",
+   "xm": "Jangan keliru dengan komposer waltz."
+  },
+  {
+   "k": "mp2-106",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer wrote 'The Planets' suite?",
+   "ms": "Komposer manakah menggubah suite 'The Planets'?",
+   "o": [
+    [
+     "Edward Elgar",
+     "Edward Elgar"
+    ],
+    [
+     "Gustav Holst",
+     "Gustav Holst"
+    ],
+    [
+     "Benjamin Britten",
+     "Benjamin Britten"
+    ],
+    [
+     "Ralph Vaughan Williams",
+     "Ralph Vaughan Williams"
+    ]
+   ],
+   "a": 1,
+   "xe": "It includes 'Mars, the Bringer of War'.",
+   "xm": "Ia termasuk 'Mars, the Bringer of War'."
+  },
+  {
+   "k": "mp2-107",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer wrote the 'Pomp and Circumstance' marches?",
+   "ms": "Komposer manakah menggubah perarakan 'Pomp and Circumstance'?",
+   "o": [
+    [
+     "Edward Elgar",
+     "Edward Elgar"
+    ],
+    [
+     "Gustav Holst",
+     "Gustav Holst"
+    ],
+    [
+     "Henry Purcell",
+     "Henry Purcell"
+    ],
+    [
+     "George Frideric Handel",
+     "George Frideric Handel"
+    ]
+   ],
+   "a": 0,
+   "xe": "Played at many graduations.",
+   "xm": "Dimainkan di banyak majlis graduasi."
+  },
+  {
+   "k": "mp2-108",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer wrote 'Carmina Burana'?",
+   "ms": "Komposer manakah menggubah 'Carmina Burana'?",
+   "o": [
+    [
+     "Paul Hindemith",
+     "Paul Hindemith"
+    ],
+    [
+     "Carl Orff",
+     "Carl Orff"
+    ],
+    [
+     "Carl Maria von Weber",
+     "Carl Maria von Weber"
+    ],
+    [
+     "Anton Bruckner",
+     "Anton Bruckner"
+    ]
+   ],
+   "a": 1,
+   "xe": "It opens with 'O Fortuna'.",
+   "xm": "Ia dibuka dengan 'O Fortuna'."
+  },
+  {
+   "k": "mp2-109",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer wrote 'Peter and the Wolf'?",
+   "ms": "Komposer manakah menggubah 'Peter and the Wolf'?",
+   "o": [
+    [
+     "Igor Stravinsky",
+     "Igor Stravinsky"
+    ],
+    [
+     "Sergei Prokofiev",
+     "Sergei Prokofiev"
+    ],
+    [
+     "Dmitri Shostakovich",
+     "Dmitri Shostakovich"
+    ],
+    [
+     "Sergei Rachmaninoff",
+     "Sergei Rachmaninoff"
+    ]
+   ],
+   "a": 1,
+   "xe": "Each character has its own instrument.",
+   "xm": "Setiap watak mempunyai alat muzik sendiri."
+  },
+  {
+   "k": "mp2-110",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer wrote 'Flight of the Bumblebee'?",
+   "ms": "Komposer manakah menggubah 'Flight of the Bumblebee'?",
+   "o": [
+    [
+     "Nikolai Rimsky-Korsakov",
+     "Nikolai Rimsky-Korsakov"
+    ],
+    [
+     "Alexander Borodin",
+     "Alexander Borodin"
+    ],
+    [
+     "Modest Mussorgsky",
+     "Modest Mussorgsky"
+    ],
+    [
+     "Mikhail Glinka",
+     "Mikhail Glinka"
+    ]
+   ],
+   "a": 0,
+   "xe": "From the opera 'The Tale of Tsar Saltan'.",
+   "xm": "Daripada opera 'The Tale of Tsar Saltan'."
+  },
+  {
+   "k": "mp2-111",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer wrote 'Pictures at an Exhibition'?",
+   "ms": "Komposer manakah menggubah 'Pictures at an Exhibition'?",
+   "o": [
+    [
+     "Nikolai Rimsky-Korsakov",
+     "Nikolai Rimsky-Korsakov"
+    ],
+    [
+     "Maurice Ravel",
+     "Maurice Ravel"
+    ],
+    [
+     "Modest Mussorgsky",
+     "Modest Mussorgsky"
+    ],
+    [
+     "Pyotr Ilyich Tchaikovsky",
+     "Pyotr Ilyich Tchaikovsky"
+    ]
+   ],
+   "a": 2,
+   "xe": "Ravel orchestrated it later.",
+   "xm": "Ravel kemudian mengorkestrakannya."
+  },
+  {
+   "k": "mp2-112",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer wrote the 'Goldberg Variations'?",
+   "ms": "Komposer manakah menggubah 'Goldberg Variations'?",
+   "o": [
+    [
+     "George Frideric Handel",
+     "George Frideric Handel"
+    ],
+    [
+     "Domenico Scarlatti",
+     "Domenico Scarlatti"
+    ],
+    [
+     "Johann Sebastian Bach",
+     "Johann Sebastian Bach"
+    ],
+    [
+     "Joseph Haydn",
+     "Joseph Haydn"
+    ]
+   ],
+   "a": 2,
+   "xe": "Glenn Gould's recordings made it famous.",
+   "xm": "Rakaman Glenn Gould mempopularkannya."
+  },
+  {
+   "k": "mp2-113",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer wrote 'Canon in D'?",
+   "ms": "Komposer manakah menggubah 'Canon in D'?",
+   "o": [
+    [
+     "Johann Pachelbel",
+     "Johann Pachelbel"
+    ],
+    [
+     "Georg Philipp Telemann",
+     "Georg Philipp Telemann"
+    ],
+    [
+     "Antonio Vivaldi",
+     "Antonio Vivaldi"
+    ],
+    [
+     "Johann Sebastian Bach",
+     "Johann Sebastian Bach"
+    ]
+   ],
+   "a": 0,
+   "xe": "Often played at weddings.",
+   "xm": "Sering dimainkan di majlis perkahwinan."
+  },
+  {
+   "k": "mp2-114",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer wrote the 'Water Music' suites for King George I?",
+   "ms": "Komposer manakah menggubah suite 'Water Music' untuk Raja George I?",
+   "o": [
+    [
+     "Johann Sebastian Bach",
+     "Johann Sebastian Bach"
+    ],
+    [
+     "George Frideric Handel",
+     "George Frideric Handel"
+    ],
+    [
+     "Henry Purcell",
+     "Henry Purcell"
+    ],
+    [
+     "Antonio Vivaldi",
+     "Antonio Vivaldi"
+    ]
+   ],
+   "a": 1,
+   "xe": "First performed on the River Thames in 1717.",
+   "xm": "Pertama kali dipersembahkan di Sungai Thames pada 1717."
+  },
+  {
+   "k": "mp2-115",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer's unfinished 'Requiem' was completed after his death in 1791?",
+   "ms": "Requiem siapakah yang belum siap disempurnakan selepas kematiannya pada 1791?",
+   "o": [
+    [
+     "Joseph Haydn",
+     "Joseph Haydn"
+    ],
+    [
+     "Franz Schubert",
+     "Franz Schubert"
+    ],
+    [
+     "Wolfgang Amadeus Mozart",
+     "Wolfgang Amadeus Mozart"
+    ],
+    [
+     "Ludwig van Beethoven",
+     "Ludwig van Beethoven"
+    ]
+   ],
+   "a": 2,
+   "xe": "Completed by Franz Xaver Süssmayr.",
+   "xm": "Disempurnakan oleh Franz Xaver Süssmayr."
+  },
+  {
+   "k": "mp2-116",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer's Symphony No. 8 is called the 'Unfinished'?",
+   "ms": "Simfoni No. 8 komposer manakah digelar 'Unfinished'?",
+   "o": [
+    [
+     "Gustav Mahler",
+     "Gustav Mahler"
+    ],
+    [
+     "Franz Schubert",
+     "Franz Schubert"
+    ],
+    [
+     "Anton Bruckner",
+     "Anton Bruckner"
+    ],
+    [
+     "Ludwig van Beethoven",
+     "Ludwig van Beethoven"
+    ]
+   ],
+   "a": 1,
+   "xe": "Only two movements were completed.",
+   "xm": "Hanya dua pergerakan disiapkan."
+  },
+  {
+   "k": "mp2-117",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer wrote the 'Rhapsody in Blue'?",
+   "ms": "Komposer manakah menggubah 'Rhapsody in Blue'?",
+   "o": [
+    [
+     "Aaron Copland",
+     "Aaron Copland"
+    ],
+    [
+     "Scott Joplin",
+     "Scott Joplin"
+    ],
+    [
+     "Leonard Bernstein",
+     "Leonard Bernstein"
+    ],
+    [
+     "George Gershwin",
+     "George Gershwin"
+    ]
+   ],
+   "a": 3,
+   "xe": "It opens with a famous clarinet glissando.",
+   "xm": "Ia dibuka dengan glissando klarinet terkenal."
+  },
+  {
+   "k": "mp2-118",
+   "t": "MC",
+   "d": "X",
+   "en": "Which composer wrote the music for 'West Side Story'?",
+   "ms": "Komposer manakah menggubah muzik 'West Side Story'?",
+   "o": [
+    [
+     "George Gershwin",
+     "George Gershwin"
+    ],
+    [
+     "Richard Rodgers",
+     "Richard Rodgers"
+    ],
+    [
+     "Leonard Bernstein",
+     "Leonard Bernstein"
+    ],
+    [
+     "Stephen Sondheim",
+     "Stephen Sondheim"
+    ]
+   ],
+   "a": 2,
+   "xe": "Sondheim wrote the lyrics.",
+   "xm": "Sondheim menulis lirik."
+  },
+  {
+   "k": "mp2-119",
+   "t": "MC",
+   "d": "X",
+   "en": "Which ragtime composer wrote 'The Entertainer'?",
+   "ms": "Komposer ragtime manakah menggubah 'The Entertainer'?",
+   "o": [
+    [
+     "Jelly Roll Morton",
+     "Jelly Roll Morton"
+    ],
+    [
+     "Scott Joplin",
+     "Scott Joplin"
+    ],
+    [
+     "Irving Berlin",
+     "Irving Berlin"
+    ],
+    [
+     "Duke Ellington",
+     "Duke Ellington"
+    ]
+   ],
+   "a": 1,
+   "xe": "Published in 1902.",
+   "xm": "Diterbitkan pada 1902."
+  },
+  {
+   "k": "mp2-120",
+   "t": "MC",
+   "d": "X",
+   "en": "Which jazz trumpeter sang 'What a Wonderful World'?",
+   "ms": "Pemain trompet jazz manakah menyanyikan 'What a Wonderful World'?",
+   "o": [
+    [
+     "Louis Armstrong",
+     "Louis Armstrong"
+    ],
+    [
+     "Dizzy Gillespie",
+     "Dizzy Gillespie"
+    ],
+    [
+     "Miles Davis",
+     "Miles Davis"
+    ],
+    [
+     "Chet Baker",
+     "Chet Baker"
+    ]
+   ],
+   "a": 0,
+   "xe": "Nicknamed 'Satchmo'.",
+   "xm": "Digelar 'Satchmo'."
+  },
+  {
+   "k": "mp2-121",
+   "t": "MC",
+   "d": "X",
+   "en": "Which jazz album by Miles Davis is the best-selling jazz record ever?",
+   "ms": "Album jazz Miles Davis manakah rekod jazz terlaris sepanjang zaman?",
+   "o": [
+    [
+     "Sketches of Spain",
+     "Sketches of Spain"
+    ],
+    [
+     "Bitches Brew",
+     "Bitches Brew"
+    ],
+    [
+     "Kind of Blue",
+     "Kind of Blue"
+    ],
+    [
+     "Birth of the Cool",
+     "Birth of the Cool"
+    ]
+   ],
+   "a": 2,
+   "xe": "Released in 1959.",
+   "xm": "Dikeluarkan pada 1959."
+  },
+  {
+   "k": "mp2-122",
+   "t": "MC",
+   "d": "X",
+   "en": "Which jazz saxophonist recorded 'A Love Supreme'?",
+   "ms": "Pemain saksofon jazz manakah merakam 'A Love Supreme'?",
+   "o": [
+    [
+     "Sonny Rollins",
+     "Sonny Rollins"
+    ],
+    [
+     "Charlie Parker",
+     "Charlie Parker"
+    ],
+    [
+     "Stan Getz",
+     "Stan Getz"
+    ],
+    [
+     "John Coltrane",
+     "John Coltrane"
+    ]
+   ],
+   "a": 3,
+   "xe": "Released in 1965.",
+   "xm": "Dikeluarkan pada 1965."
+  },
+  {
+   "k": "mp2-123",
+   "t": "MC",
+   "d": "X",
+   "en": "Billy Strayhorn wrote 'Take the A Train' for which bandleader's orchestra?",
+   "ms": "Lagu 'Take the A Train' ditulis oleh Billy Strayhorn untuk orkestra siapa?",
+   "o": [
+    [
+     "Duke Ellington",
+     "Duke Ellington"
+    ],
+    [
+     "Benny Goodman",
+     "Benny Goodman"
+    ],
+    [
+     "Glenn Miller",
+     "Glenn Miller"
+    ],
+    [
+     "Count Basie",
+     "Count Basie"
+    ]
+   ],
+   "a": 0,
+   "xe": "It became Ellington's signature tune.",
+   "xm": "Ia menjadi lagu identiti Ellington."
+  },
+  {
+   "k": "mp2-124",
+   "t": "MC",
+   "d": "X",
+   "en": "Which singer was known as 'The First Lady of Song'?",
+   "ms": "Penyanyi manakah digelar 'The First Lady of Song'?",
+   "o": [
+    [
+     "Billie Holiday",
+     "Billie Holiday"
+    ],
+    [
+     "Sarah Vaughan",
+     "Sarah Vaughan"
+    ],
+    [
+     "Ella Fitzgerald",
+     "Ella Fitzgerald"
+    ],
+    [
+     "Nina Simone",
+     "Nina Simone"
+    ]
+   ],
+   "a": 2,
+   "xe": "Famous for scat singing.",
+   "xm": "Terkenal dengan nyanyian scat."
+  },
+  {
+   "k": "mp2-125",
+   "t": "MC",
+   "d": "X",
+   "en": "Which singer was nicknamed 'Lady Day'?",
+   "ms": "Penyanyi manakah digelar 'Lady Day'?",
+   "o": [
+    [
+     "Dinah Washington",
+     "Dinah Washington"
+    ],
+    [
+     "Billie Holiday",
+     "Billie Holiday"
+    ],
+    [
+     "Etta James",
+     "Etta James"
+    ],
+    [
+     "Ella Fitzgerald",
+     "Ella Fitzgerald"
+    ]
+   ],
+   "a": 1,
+   "xe": "She recorded 'Strange Fruit'.",
+   "xm": "Dia merakam 'Strange Fruit'."
+  },
+  {
+   "k": "mp2-126",
+   "t": "MC",
+   "d": "X",
+   "en": "Which singer was called 'Ol' Blue Eyes'?",
+   "ms": "Penyanyi manakah digelar 'Ol' Blue Eyes'?",
+   "o": [
+    [
+     "Bing Crosby",
+     "Bing Crosby"
+    ],
+    [
+     "Tony Bennett",
+     "Tony Bennett"
+    ],
+    [
+     "Dean Martin",
+     "Dean Martin"
+    ],
+    [
+     "Frank Sinatra",
+     "Frank Sinatra"
+    ]
+   ],
+   "a": 3,
+   "xe": "He sang 'My Way'.",
+   "xm": "Dia menyanyikan 'My Way'."
+  },
+  {
+   "k": "mp2-127",
+   "t": "MC",
+   "d": "X",
+   "en": "Which song by Bing Crosby is one of the best-selling singles of all time?",
+   "ms": "Lagu Bing Crosby manakah antara single terlaris sepanjang zaman?",
+   "o": [
+    [
+     "Jingle Bells",
+     "Jingle Bells"
+    ],
+    [
+     "Let It Snow",
+     "Let It Snow"
+    ],
+    [
+     "Silent Night",
+     "Silent Night"
+    ],
+    [
+     "White Christmas",
+     "White Christmas"
+    ]
+   ],
+   "a": 3,
+   "xe": "Written by Irving Berlin.",
+   "xm": "Ditulis oleh Irving Berlin."
+  },
+  {
+   "k": "mp2-128",
+   "t": "MC",
+   "d": "X",
+   "en": "Which rock 'n' roll pioneer sang 'Johnny B. Goode'?",
+   "ms": "Perintis rock 'n' roll manakah menyanyikan 'Johnny B. Goode'?",
+   "o": [
+    [
+     "Little Richard",
+     "Little Richard"
+    ],
+    [
+     "Chuck Berry",
+     "Chuck Berry"
+    ],
+    [
+     "Buddy Holly",
+     "Buddy Holly"
+    ],
+    [
+     "Jerry Lee Lewis",
+     "Jerry Lee Lewis"
+    ]
+   ],
+   "a": 1,
+   "xe": "Released in 1958.",
+   "xm": "Dikeluarkan pada 1958."
+  },
+  {
+   "k": "mp2-129",
+   "t": "MC",
+   "d": "X",
+   "en": "Which musician died in a 1959 plane crash called 'The Day the Music Died'?",
+   "ms": "Pemuzik manakah meninggal dalam nahas kapal terbang 1959 yang digelar 'The Day the Music Died'?",
+   "o": [
+    [
+     "Elvis Presley",
+     "Elvis Presley"
+    ],
+    [
+     "Eddie Cochran",
+     "Eddie Cochran"
+    ],
+    [
+     "Sam Cooke",
+     "Sam Cooke"
+    ],
+    [
+     "Buddy Holly",
+     "Buddy Holly"
+    ]
+   ],
+   "a": 3,
+   "xe": "Ritchie Valens and The Big Bopper also died.",
+   "xm": "Ritchie Valens dan The Big Bopper turut terkorban."
+  },
+  {
+   "k": "mp2-130",
+   "t": "MC",
+   "d": "X",
+   "en": "Which band's members were Mick Jagger and Keith Richards?",
+   "ms": "Ahli kumpulan manakah Mick Jagger dan Keith Richards?",
+   "o": [
+    [
+     "The Rolling Stones",
+     "The Rolling Stones"
+    ],
+    [
+     "The Kinks",
+     "The Kinks"
+    ],
+    [
+     "The Who",
+     "The Who"
+    ],
+    [
+     "The Beatles",
+     "The Beatles"
+    ]
+   ],
+   "a": 0,
+   "xe": "Formed in London in 1962.",
+   "xm": "Ditubuhkan di London pada 1962."
+  },
+  {
+   "k": "mp2-131",
+   "t": "MC",
+   "d": "X",
+   "en": "Which band released the rock opera 'Tommy'?",
+   "ms": "Kumpulan manakah mengeluarkan opera rock 'Tommy'?",
+   "o": [
+    [
+     "Queen",
+     "Queen"
+    ],
+    [
+     "Pink Floyd",
+     "Pink Floyd"
+    ],
+    [
+     "The Who",
+     "The Who"
+    ],
+    [
+     "Genesis",
+     "Genesis"
+    ]
+   ],
+   "a": 2,
+   "xe": "Released in 1969.",
+   "xm": "Dikeluarkan pada 1969."
+  },
+  {
+   "k": "mp2-132",
+   "t": "MC",
+   "d": "X",
+   "en": "Which band's album 'Rumours' (1977) is one of the best-selling ever?",
+   "ms": "Album 'Rumours' (1977) kumpulan manakah antara yang terlaris?",
+   "o": [
+    [
+     "Eagles",
+     "Eagles"
+    ],
+    [
+     "Fleetwood Mac",
+     "Fleetwood Mac"
+    ],
+    [
+     "Steely Dan",
+     "Steely Dan"
+    ],
+    [
+     "The Doobie Brothers",
+     "The Doobie Brothers"
+    ]
+   ],
+   "a": 1,
+   "xe": "Featuring 'Go Your Own Way' and 'Dreams'.",
+   "xm": "Menampilkan 'Go Your Own Way' dan 'Dreams'."
+  },
+  {
+   "k": "mp2-133",
+   "t": "MC",
+   "d": "X",
+   "en": "Which singer released the album 'Born to Run' (1975)?",
+   "ms": "Penyanyi manakah mengeluarkan album 'Born to Run' (1975)?",
+   "o": [
+    [
+     "Tom Petty",
+     "Tom Petty"
+    ],
+    [
+     "Bob Dylan",
+     "Bob Dylan"
+    ],
+    [
+     "Bruce Springsteen",
+     "Bruce Springsteen"
+    ],
+    [
+     "Billy Joel",
+     "Billy Joel"
+    ]
+   ],
+   "a": 2,
+   "xe": "His breakthrough album.",
+   "xm": "Album kejayaannya."
+  },
+  {
+   "k": "mp2-134",
+   "t": "MC",
+   "d": "X",
+   "en": "Which singer-songwriter released 'Piano Man'?",
+   "ms": "Penyanyi-penulis lagu manakah mengeluarkan 'Piano Man'?",
+   "o": [
+    [
+     "Billy Joel",
+     "Billy Joel"
+    ],
+    [
+     "Bruce Springsteen",
+     "Bruce Springsteen"
+    ],
+    [
+     "Neil Diamond",
+     "Neil Diamond"
+    ],
+    [
+     "Elton John",
+     "Elton John"
+    ]
+   ],
+   "a": 0,
+   "xe": "Released in 1973.",
+   "xm": "Dikeluarkan pada 1973."
+  },
+  {
+   "k": "mp2-135",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Elton John song was rewritten as a tribute to Princess Diana in 1997?",
+   "ms": "Lagu Elton John manakah ditulis semula sebagai penghormatan kepada Puteri Diana pada 1997?",
+   "o": [
+    [
+     "Tiny Dancer",
+     "Tiny Dancer"
+    ],
+    [
+     "Your Song",
+     "Your Song"
+    ],
+    [
+     "Rocket Man",
+     "Rocket Man"
+    ],
+    [
+     "Candle in the Wind",
+     "Candle in the Wind"
+    ]
+   ],
+   "a": 3,
+   "xe": "The 1997 version is one of the best-selling singles ever.",
+   "xm": "Versi 1997 antara single terlaris sepanjang zaman."
+  },
+  {
+   "k": "mp2-136",
+   "t": "MC",
+   "d": "X",
+   "en": "Which David Bowie character was a rock star from space?",
+   "ms": "Watak David Bowie manakah bintang rock dari angkasa?",
+   "o": [
+    [
+     "Major Tom",
+     "Major Tom"
+    ],
+    [
+     "Aladdin Sane",
+     "Aladdin Sane"
+    ],
+    [
+     "Ziggy Stardust",
+     "Ziggy Stardust"
+    ],
+    [
+     "The Thin White Duke",
+     "The Thin White Duke"
+    ]
+   ],
+   "a": 2,
+   "xe": "From the 1972 album.",
+   "xm": "Daripada album 1972."
+  },
+  {
+   "k": "mp2-137",
+   "t": "MC",
+   "d": "X",
+   "en": "Which band's debut album was 'Pablo Honey' and later made 'OK Computer'?",
+   "ms": "Kumpulan manakah album sulungnya 'Pablo Honey' dan kemudian membuat 'OK Computer'?",
+   "o": [
+    [
+     "Radiohead",
+     "Radiohead"
+    ],
+    [
+     "Muse",
+     "Muse"
+    ],
+    [
+     "Blur",
+     "Blur"
+    ],
+    [
+     "Coldplay",
+     "Coldplay"
+    ]
+   ],
+   "a": 0,
+   "xe": "Featuring the hit 'Creep'.",
+   "xm": "Menampilkan lagu hit 'Creep'."
+  },
+  {
+   "k": "mp2-138",
+   "t": "MC",
+   "d": "X",
+   "en": "Which two bands were rivals in the 1990s 'Britpop' battle?",
+   "ms": "Dua kumpulan manakah bersaing dalam pertembungan 'Britpop' 1990-an?",
+   "o": [
+    [
+     "Pulp and Suede",
+     "Pulp dan Suede"
+    ],
+    [
+     "Coldplay and Travis",
+     "Coldplay dan Travis"
+    ],
+    [
+     "Oasis and Blur",
+     "Oasis dan Blur"
+    ],
+    [
+     "Radiohead and Muse",
+     "Radiohead dan Muse"
+    ]
+   ],
+   "a": 2,
+   "xe": "Their 1995 chart battle was big news.",
+   "xm": "Pertembungan carta 1995 menjadi berita besar."
+  },
+  {
+   "k": "mp2-139",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Seattle band led the 1990s grunge movement with 'Black Hole Sun'?",
+   "ms": "Kumpulan Seattle manakah dengan 'Black Hole Sun' memimpin gerakan grunge 1990-an?",
+   "o": [
+    [
+     "Nirvana",
+     "Nirvana"
+    ],
+    [
+     "Soundgarden",
+     "Soundgarden"
+    ],
+    [
+     "Alice in Chains",
+     "Alice in Chains"
+    ],
+    [
+     "Pearl Jam",
+     "Pearl Jam"
+    ]
+   ],
+   "a": 1,
+   "xe": "Fronted by Chris Cornell.",
+   "xm": "Diketuai oleh Chris Cornell."
+  },
+  {
+   "k": "mp2-140",
+   "t": "MC",
+   "d": "X",
+   "en": "Who was the drummer of Nirvana who later founded Foo Fighters?",
+   "ms": "Siapakah pemain dram Nirvana yang kemudian mengasaskan Foo Fighters?",
+   "o": [
+    [
+     "Krist Novoselic",
+     "Krist Novoselic"
+    ],
+    [
+     "Chad Channing",
+     "Chad Channing"
+    ],
+    [
+     "Dave Grohl",
+     "Dave Grohl"
+    ],
+    [
+     "Taylor Hawkins",
+     "Taylor Hawkins"
+    ]
+   ],
+   "a": 2,
+   "xe": "Kurt Cobain was the singer.",
+   "xm": "Kurt Cobain ialah penyanyi."
+  },
+  {
+   "k": "mp2-141",
+   "t": "MC",
+   "d": "X",
+   "en": "Which band's guitarist Brian May is also an astrophysicist?",
+   "ms": "Gitaris kumpulan manakah, Brian May, juga ahli astrofizik?",
+   "o": [
+    [
+     "Queen",
+     "Queen"
+    ],
+    [
+     "The Who",
+     "The Who"
+    ],
+    [
+     "Deep Purple",
+     "Deep Purple"
+    ],
+    [
+     "Led Zeppelin",
+     "Led Zeppelin"
+    ]
+   ],
+   "a": 0,
+   "xe": "He earned a PhD in 2007.",
+   "xm": "Beliau memperoleh PhD pada 2007."
+  },
+  {
+   "k": "mp2-142",
+   "t": "MC",
+   "d": "X",
+   "en": "Who was the guitarist of Led Zeppelin?",
+   "ms": "Siapakah gitaris Led Zeppelin?",
+   "o": [
+    [
+     "Jeff Beck",
+     "Jeff Beck"
+    ],
+    [
+     "Jimmy Page",
+     "Jimmy Page"
+    ],
+    [
+     "Ritchie Blackmore",
+     "Ritchie Blackmore"
+    ],
+    [
+     "Eric Clapton",
+     "Eric Clapton"
+    ]
+   ],
+   "a": 1,
+   "xe": "Robert Plant was the singer.",
+   "xm": "Robert Plant ialah penyanyi."
+  },
+  {
+   "k": "mp2-143",
+   "t": "MC",
+   "d": "X",
+   "en": "Which guitarist was nicknamed 'Slowhand'?",
+   "ms": "Gitaris manakah digelar 'Slowhand'?",
+   "o": [
+    [
+     "Keith Richards",
+     "Keith Richards"
+    ],
+    [
+     "Mark Knopfler",
+     "Mark Knopfler"
+    ],
+    [
+     "Jimmy Page",
+     "Jimmy Page"
+    ],
+    [
+     "Eric Clapton",
+     "Eric Clapton"
+    ]
+   ],
+   "a": 3,
+   "xe": "He played in Cream and Derek and the Dominos.",
+   "xm": "Beliau bermain dalam Cream dan Derek and the Dominos."
+  },
+  {
+   "k": "mp2-144",
+   "t": "MC",
+   "d": "X",
+   "en": "Which band released 'Money for Nothing' and 'Sultans of Swing'?",
+   "ms": "Kumpulan manakah mengeluarkan 'Money for Nothing' dan 'Sultans of Swing'?",
+   "o": [
+    [
+     "Toto",
+     "Toto"
+    ],
+    [
+     "Dire Straits",
+     "Dire Straits"
+    ],
+    [
+     "The Police",
+     "The Police"
+    ],
+    [
+     "Genesis",
+     "Genesis"
+    ]
+   ],
+   "a": 1,
+   "xe": "Led by Mark Knopfler.",
+   "xm": "Dipimpin oleh Mark Knopfler."
+  },
+  {
+   "k": "mp2-145",
+   "t": "MC",
+   "d": "X",
+   "en": "Which group recorded 'Bridge over Troubled Water'?",
+   "ms": "Kumpulan manakah merakam 'Bridge over Troubled Water'?",
+   "o": [
+    [
+     "The Everly Brothers",
+     "The Everly Brothers"
+    ],
+    [
+     "Crosby, Stills & Nash",
+     "Crosby, Stills & Nash"
+    ],
+    [
+     "Simon & Garfunkel",
+     "Simon & Garfunkel"
+    ],
+    [
+     "The Righteous Brothers",
+     "The Righteous Brothers"
+    ]
+   ],
+   "a": 2,
+   "xe": "Released in 1970.",
+   "xm": "Dikeluarkan pada 1970."
+  },
+  {
+   "k": "mp2-146",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Beach Boys album is famed for 'God Only Knows'?",
+   "ms": "Album Beach Boys manakah terkenal dengan 'God Only Knows'?",
+   "o": [
+    [
+     "Pet Sounds",
+     "Pet Sounds"
+    ],
+    [
+     "Surfin' Safari",
+     "Surfin' Safari"
+    ],
+    [
+     "Smiley Smile",
+     "Smiley Smile"
+    ],
+    [
+     "Sunflower",
+     "Sunflower"
+    ]
+   ],
+   "a": 0,
+   "xe": "Released in 1966.",
+   "xm": "Dikeluarkan pada 1966."
+  },
+  {
+   "k": "mp2-147",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Beatles album was the first to print full lyrics on the sleeve?",
+   "ms": "Album Beatles manakah pertama mencetak lirik penuh pada sampul?",
+   "o": [
+    [
+     "Revolver",
+     "Revolver"
+    ],
+    [
+     "The White Album",
+     "The White Album"
+    ],
+    [
+     "Sgt. Pepper's Lonely Hearts Club Band",
+     "Sgt. Pepper's Lonely Hearts Club Band"
+    ],
+    [
+     "Rubber Soul",
+     "Rubber Soul"
+    ]
+   ],
+   "a": 2,
+   "xe": "Released in 1967.",
+   "xm": "Dikeluarkan pada 1967."
+  },
+  {
+   "k": "mp2-148",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Beatle was the band's lead guitarist and wrote 'Something'?",
+   "ms": "Ahli Beatles manakah gitaris utama dan menulis 'Something'?",
+   "o": [
+    [
+     "George Harrison",
+     "George Harrison"
+    ],
+    [
+     "Paul McCartney",
+     "Paul McCartney"
+    ],
+    [
+     "Ringo Starr",
+     "Ringo Starr"
+    ],
+    [
+     "John Lennon",
+     "John Lennon"
+    ]
+   ],
+   "a": 0,
+   "xe": "Frank Sinatra praised 'Something'.",
+   "xm": "Frank Sinatra memuji 'Something'."
+  },
+  {
+   "k": "mp2-149",
+   "t": "MC",
+   "d": "X",
+   "en": "Which famous Motown group was led by Diana Ross?",
+   "ms": "Kumpulan Motown terkenal manakah dipimpin oleh Diana Ross?",
+   "o": [
+    [
+     "The Shirelles",
+     "The Shirelles"
+    ],
+    [
+     "The Supremes",
+     "The Supremes"
+    ],
+    [
+     "Martha and the Vandellas",
+     "Martha and the Vandellas"
+    ],
+    [
+     "The Ronettes",
+     "The Ronettes"
+    ]
+   ],
+   "a": 1,
+   "xe": "They had 12 US No. 1 hits.",
+   "xm": "Mereka mempunyai 12 lagu No. 1 AS."
+  },
+  {
+   "k": "mp2-150",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Motown group sang 'My Girl'?",
+   "ms": "Kumpulan Motown manakah menyanyikan 'My Girl'?",
+   "o": [
+    [
+     "The Four Tops",
+     "The Four Tops"
+    ],
+    [
+     "The Miracles",
+     "The Miracles"
+    ],
+    [
+     "The Jackson 5",
+     "The Jackson 5"
+    ],
+    [
+     "The Temptations",
+     "The Temptations"
+    ]
+   ],
+   "a": 3,
+   "xe": "Released in 1964.",
+   "xm": "Dikeluarkan pada 1964."
+  },
+  {
+   "k": "mp2-151",
+   "t": "MC",
+   "d": "X",
+   "en": "Which family group did Michael Jackson start in?",
+   "ms": "Kumpulan keluarga manakah tempat Michael Jackson bermula?",
+   "o": [
+    [
+     "The Carpenters",
+     "The Carpenters"
+    ],
+    [
+     "The Jackson 5",
+     "The Jackson 5"
+    ],
+    [
+     "The Partridge Family",
+     "The Partridge Family"
+    ],
+    [
+     "The Osmonds",
+     "The Osmonds"
+    ]
+   ],
+   "a": 1,
+   "xe": "They signed with Motown in 1968.",
+   "xm": "Mereka menandatangani kontrak dengan Motown pada 1968."
+  },
+  {
+   "k": "mp2-152",
+   "t": "MC",
+   "d": "X",
+   "en": "Which singer sang 'Respect', written by Otis Redding?",
+   "ms": "Penyanyi manakah menyanyikan 'Respect', ditulis oleh Otis Redding?",
+   "o": [
+    [
+     "Diana Ross",
+     "Diana Ross"
+    ],
+    [
+     "Tina Turner",
+     "Tina Turner"
+    ],
+    [
+     "Etta James",
+     "Etta James"
+    ],
+    [
+     "Aretha Franklin",
+     "Aretha Franklin"
+    ]
+   ],
+   "a": 3,
+   "xe": "Her 1967 version is the famous one.",
+   "xm": "Versinya pada 1967 yang terkenal."
+  },
+  {
+   "k": "mp2-153",
+   "t": "MC",
+   "d": "X",
+   "en": "Which singer had hits with 'Proud Mary' and 'What's Love Got to Do with It'?",
+   "ms": "Penyanyi manakah mempunyai lagu hit 'Proud Mary' dan 'What's Love Got to Do with It'?",
+   "o": [
+    [
+     "Tina Turner",
+     "Tina Turner"
+    ],
+    [
+     "Aretha Franklin",
+     "Aretha Franklin"
+    ],
+    [
+     "Gladys Knight",
+     "Gladys Knight"
+    ],
+    [
+     "Donna Summer",
+     "Donna Summer"
+    ]
+   ],
+   "a": 0,
+   "xe": "Called the 'Queen of Rock 'n' Roll'.",
+   "xm": "Digelar 'Queen of Rock 'n' Roll'."
+  },
+  {
+   "k": "mp2-154",
+   "t": "MC",
+   "d": "X",
+   "en": "Which singer was known as the 'Queen of Disco'?",
+   "ms": "Penyanyi manakah digelar 'Queen of Disco'?",
+   "o": [
+    [
+     "Diana Ross",
+     "Diana Ross"
+    ],
+    [
+     "Donna Summer",
+     "Donna Summer"
+    ],
+    [
+     "Gloria Gaynor",
+     "Gloria Gaynor"
+    ],
+    [
+     "Cher",
+     "Cher"
+    ]
+   ],
+   "a": 1,
+   "xe": "Hits included 'I Feel Love'.",
+   "xm": "Lagu hit termasuk 'I Feel Love'."
+  },
+  {
+   "k": "mp2-155",
+   "t": "MC",
+   "d": "X",
+   "en": "Who sang 'I Will Survive' (1978)?",
+   "ms": "Siapakah menyanyikan 'I Will Survive' (1978)?",
+   "o": [
+    [
+     "Diana Ross",
+     "Diana Ross"
+    ],
+    [
+     "Chaka Khan",
+     "Chaka Khan"
+    ],
+    [
+     "Donna Summer",
+     "Donna Summer"
+    ],
+    [
+     "Gloria Gaynor",
+     "Gloria Gaynor"
+    ]
+   ],
+   "a": 3,
+   "xe": "A disco anthem.",
+   "xm": "Lagu anthem disko."
+  },
+  {
+   "k": "mp2-156",
+   "t": "MC",
+   "d": "X",
+   "en": "Which group's 'Stayin' Alive' featured in 'Saturday Night Fever'?",
+   "ms": "Lagu 'Stayin' Alive' kumpulan manakah dalam 'Saturday Night Fever'?",
+   "o": [
+    [
+     "KC and the Sunshine Band",
+     "KC and the Sunshine Band"
+    ],
+    [
+     "Bee Gees",
+     "Bee Gees"
+    ],
+    [
+     "ABBA",
+     "ABBA"
+    ],
+    [
+     "Earth, Wind & Fire",
+     "Earth, Wind & Fire"
+    ]
+   ],
+   "a": 1,
+   "xe": "The Gibb brothers.",
+   "xm": "Adik-beradik Gibb."
+  },
+  {
+   "k": "mp2-157",
+   "t": "MC",
+   "d": "X",
+   "en": "Which hip-hop group released 'Rapper's Delight' (1979), an early rap hit?",
+   "ms": "Kumpulan hip-hop manakah mengeluarkan 'Rapper's Delight' (1979), lagu rap awal yang berjaya?",
+   "o": [
+    [
+     "Grandmaster Flash",
+     "Grandmaster Flash"
+    ],
+    [
+     "Public Enemy",
+     "Public Enemy"
+    ],
+    [
+     "Run-DMC",
+     "Run-DMC"
+    ],
+    [
+     "The Sugarhill Gang",
+     "The Sugarhill Gang"
+    ]
+   ],
+   "a": 3,
+   "xe": "It brought rap to the mainstream.",
+   "xm": "Ia membawa rap ke arus perdana."
+  },
+  {
+   "k": "mp2-158",
+   "t": "MC",
+   "d": "X",
+   "en": "Which rapper's debut album was 'Illmatic' (1994)?",
+   "ms": "Album sulung penyanyi rap manakah 'Illmatic' (1994)?",
+   "o": [
+    [
+     "Jay-Z",
+     "Jay-Z"
+    ],
+    [
+     "Nas",
+     "Nas"
+    ],
+    [
+     "Tupac Shakur",
+     "Tupac Shakur"
+    ],
+    [
+     "The Notorious B.I.G.",
+     "The Notorious B.I.G."
+    ]
+   ],
+   "a": 1,
+   "xe": "Often called one of the greatest rap albums.",
+   "xm": "Sering dianggap antara album rap terhebat."
+  },
+  {
+   "k": "mp2-159",
+   "t": "MC",
+   "d": "X",
+   "en": "Which rapper released 'Ready to Die' (1994)?",
+   "ms": "Penyanyi rap manakah mengeluarkan 'Ready to Die' (1994)?",
+   "o": [
+    [
+     "The Notorious B.I.G.",
+     "The Notorious B.I.G."
+    ],
+    [
+     "Snoop Dogg",
+     "Snoop Dogg"
+    ],
+    [
+     "Tupac Shakur",
+     "Tupac Shakur"
+    ],
+    [
+     "Nas",
+     "Nas"
+    ]
+   ],
+   "a": 0,
+   "xe": "Also known as Biggie Smalls.",
+   "xm": "Juga dikenali sebagai Biggie Smalls."
+  },
+  {
+   "k": "mp2-160",
+   "t": "MC",
+   "d": "X",
+   "en": "Which producer co-founded Death Row Records and released 'The Chronic'?",
+   "ms": "Penerbit manakah mengasaskan bersama Death Row Records dan mengeluarkan 'The Chronic'?",
+   "o": [
+    [
+     "Pharrell Williams",
+     "Pharrell Williams"
+    ],
+    [
+     "Puff Daddy",
+     "Puff Daddy"
+    ],
+    [
+     "Timbaland",
+     "Timbaland"
+    ],
+    [
+     "Dr. Dre",
+     "Dr. Dre"
+    ]
+   ],
+   "a": 3,
+   "xe": "He later co-founded Beats Electronics.",
+   "xm": "Beliau kemudian mengasaskan bersama Beats Electronics."
+  },
+  {
+   "k": "mp2-161",
+   "t": "MC",
+   "d": "X",
+   "en": "Which rapper's album 'To Pimp a Butterfly' was released in 2015?",
+   "ms": "Album 'To Pimp a Butterfly' penyanyi rap manakah dikeluarkan pada 2015?",
+   "o": [
+    [
+     "Kanye West",
+     "Kanye West"
+    ],
+    [
+     "Kendrick Lamar",
+     "Kendrick Lamar"
+    ],
+    [
+     "Drake",
+     "Drake"
+    ],
+    [
+     "J. Cole",
+     "J. Cole"
+    ]
+   ],
+   "a": 1,
+   "xe": "He also released 'DAMN.' in 2017.",
+   "xm": "Beliau juga mengeluarkan 'DAMN.' pada 2017."
+  },
+  {
+   "k": "mp2-162",
+   "t": "MC",
+   "d": "X",
+   "en": "Which DJ duo released 'Closer' with Halsey?",
+   "ms": "Duo DJ manakah mengeluarkan 'Closer' bersama Halsey?",
+   "o": [
+    [
+     "Daft Punk",
+     "Daft Punk"
+    ],
+    [
+     "The Chainsmokers",
+     "The Chainsmokers"
+    ],
+    [
+     "Chase & Status",
+     "Chase & Status"
+    ],
+    [
+     "Disclosure",
+     "Disclosure"
+    ]
+   ],
+   "a": 1,
+   "xe": "It spent 12 weeks at No. 1 in the US.",
+   "xm": "Ia berada di No. 1 AS selama 12 minggu."
+  },
+  {
+   "k": "mp2-163",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Dutch DJ has topped DJ Mag's Top 100 poll many times and produced 'Animals'?",
+   "ms": "DJ Belanda manakah sering menduduki tangga teratas DJ Mag dan menerbitkan 'Animals'?",
+   "o": [
+    [
+     "Martin Garrix",
+     "Martin Garrix"
+    ],
+    [
+     "Armin van Buuren",
+     "Armin van Buuren"
+    ],
+    [
+     "Tiësto",
+     "Tiësto"
+    ],
+    [
+     "Hardwell",
+     "Hardwell"
+    ]
+   ],
+   "a": 0,
+   "xe": "'Animals' was released in 2013.",
+   "xm": "'Animals' dikeluarkan pada 2013."
+  },
+  {
+   "k": "mp2-164",
+   "t": "MC",
+   "d": "X",
+   "en": "Which French DJ produced 'Titanium' with Sia?",
+   "ms": "DJ Perancis manakah menerbitkan 'Titanium' bersama Sia?",
+   "o": [
+    [
+     "DJ Snake",
+     "DJ Snake"
+    ],
+    [
+     "Martin Solveig",
+     "Martin Solveig"
+    ],
+    [
+     "Bob Sinclar",
+     "Bob Sinclar"
+    ],
+    [
+     "David Guetta",
+     "David Guetta"
+    ]
+   ],
+   "a": 3,
+   "xe": "Released in 2011.",
+   "xm": "Dikeluarkan pada 2011."
+  },
+  {
+   "k": "mp2-165",
+   "t": "MC",
+   "d": "X",
+   "en": "Which K-pop agency manages BLACKPINK?",
+   "ms": "Agensi K-pop manakah menguruskan BLACKPINK?",
+   "o": [
+    [
+     "JYP Entertainment",
+     "JYP Entertainment"
+    ],
+    [
+     "SM Entertainment",
+     "SM Entertainment"
+    ],
+    [
+     "YG Entertainment",
+     "YG Entertainment"
+    ],
+    [
+     "HYBE",
+     "HYBE"
+    ]
+   ],
+   "a": 2,
+   "xe": "Also home to BIGBANG.",
+   "xm": "Juga rumah kepada BIGBANG."
+  },
+  {
+   "k": "mp2-166",
+   "t": "MC",
+   "d": "X",
+   "en": "Which company is BTS's agency, formerly Big Hit Entertainment?",
+   "ms": "Syarikat manakah agensi BTS, dahulunya Big Hit Entertainment?",
+   "o": [
+    [
+     "CJ ENM",
+     "CJ ENM"
+    ],
+    [
+     "SM Entertainment",
+     "SM Entertainment"
+    ],
+    [
+     "YG Entertainment",
+     "YG Entertainment"
+    ],
+    [
+     "HYBE",
+     "HYBE"
+    ]
+   ],
+   "a": 3,
+   "xe": "Renamed in 2021.",
+   "xm": "Dinamakan semula pada 2021."
+  },
+  {
+   "k": "mp2-167",
+   "t": "MC",
+   "d": "X",
+   "en": "Which BTS member is the group's leader?",
+   "ms": "Ahli BTS manakah ketua kumpulan?",
+   "o": [
+    [
+     "Suga",
+     "Suga"
+    ],
+    [
+     "Jin",
+     "Jin"
+    ],
+    [
+     "RM",
+     "RM"
+    ],
+    [
+     "J-Hope",
+     "J-Hope"
+    ]
+   ],
+   "a": 2,
+   "xe": "RM was formerly Rap Monster.",
+   "xm": "RM dahulunya Rap Monster."
+  },
+  {
+   "k": "mp2-168",
+   "t": "MC",
+   "d": "X",
+   "en": "Which K-pop group was the first to perform at Coachella's main stage as headliner (2023)?",
+   "ms": "Kumpulan K-pop manakah pertama menjadi pengisi utama Coachella (2023)?",
+   "o": [
+    [
+     "BLACKPINK",
+     "BLACKPINK"
+    ],
+    [
+     "Stray Kids",
+     "Stray Kids"
+    ],
+    [
+     "BTS",
+     "BTS"
+    ],
+    [
+     "TWICE",
+     "TWICE"
+    ]
+   ],
+   "a": 0,
+   "xe": "They headlined in April 2023.",
+   "xm": "Mereka menjadi pengisi utama pada April 2023."
+  },
+  {
+   "k": "mp2-169",
+   "t": "MC",
+   "d": "X",
+   "en": "Which K-pop boy band has 13 members?",
+   "ms": "Kumpulan lelaki K-pop manakah mempunyai 13 ahli?",
+   "o": [
+    [
+     "Super Junior",
+     "Super Junior"
+    ],
+    [
+     "SEVENTEEN",
+     "SEVENTEEN"
+    ],
+    [
+     "Stray Kids",
+     "Stray Kids"
+    ],
+    [
+     "NCT 127",
+     "NCT 127"
+    ]
+   ],
+   "a": 1,
+   "xe": "Despite the name, they have 13.",
+   "xm": "Walaupun namanya begitu, mereka 13 orang."
+  },
+  {
+   "k": "mp2-170",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Japanese band sang 'Gurenge', the 'Demon Slayer' theme?",
+   "ms": "Penyanyi Jepun manakah menyanyikan 'Gurenge', tema 'Demon Slayer'?",
+   "o": [
+    [
+     "Kenshi Yonezu",
+     "Kenshi Yonezu"
+    ],
+    [
+     "LiSA",
+     "LiSA"
+    ],
+    [
+     "YOASOBI",
+     "YOASOBI"
+    ],
+    [
+     "Aimer",
+     "Aimer"
+    ]
+   ],
+   "a": 1,
+   "xe": "Released in 2019.",
+   "xm": "Dikeluarkan pada 2019."
+  },
+  {
+   "k": "mp2-171",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Japanese duo released 'Idol', the 'Oshi no Ko' theme?",
+   "ms": "Duo Jepun manakah mengeluarkan 'Idol', tema 'Oshi no Ko'?",
+   "o": [
+    [
+     "Official Hige Dandism",
+     "Official Hige Dandism"
+    ],
+    [
+     "Perfume",
+     "Perfume"
+    ],
+    [
+     "Radwimps",
+     "Radwimps"
+    ],
+    [
+     "YOASOBI",
+     "YOASOBI"
+    ]
+   ],
+   "a": 3,
+   "xe": "It topped Billboard Japan for weeks in 2023.",
+   "xm": "Ia mendahului Billboard Jepun berminggu-minggu pada 2023."
+  },
+  {
+   "k": "mp2-172",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Japanese virtual singer has turquoise twin-tails?",
+   "ms": "Penyanyi maya Jepun manakah mempunyai rambut ekor kembar biru firus?",
+   "o": [
+    [
+     "Hatsune Miku",
+     "Hatsune Miku"
+    ],
+    [
+     "Megurine Luka",
+     "Megurine Luka"
+    ],
+    [
+     "Kagamine Rin",
+     "Kagamine Rin"
+    ],
+    [
+     "Kizuna AI",
+     "Kizuna AI"
+    ]
+   ],
+   "a": 0,
+   "xe": "A Vocaloid voice released in 2007.",
+   "xm": "Suara Vocaloid dikeluarkan pada 2007."
+  },
+  {
+   "k": "mp2-173",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Indonesian song genre features the 'tabla' and Malay-Indian influences and stars like Rhoma Irama?",
+   "ms": "Genre lagu Indonesia manakah menampilkan pengaruh Melayu-India dan bintang seperti Rhoma Irama?",
+   "o": [
+    [
+     "Jaipongan",
+     "Jaipongan"
+    ],
+    [
+     "Gamelan",
+     "Gamelan"
+    ],
+    [
+     "Keroncong",
+     "Keroncong"
+    ],
+    [
+     "Dangdut",
+     "Dangdut"
+    ]
+   ],
+   "a": 3,
+   "xe": "Rhoma Irama is the 'King of Dangdut'.",
+   "xm": "Rhoma Irama ialah 'Raja Dangdut'."
+  },
+  {
+   "k": "mp2-174",
+   "t": "MC",
+   "d": "X",
+   "en": "What kind of orchestra is the Javanese and Balinese 'gamelan' mainly made of?",
+   "ms": "Orkestra 'gamelan' Jawa dan Bali kebanyakannya terdiri daripada apa?",
+   "o": [
+    [
+     "Metal percussion",
+     "Perkusi logam"
+    ],
+    [
+     "Brass horns",
+     "Hon logam"
+    ],
+    [
+     "Woodwind",
+     "Alat tiup kayu"
+    ],
+    [
+     "String instruments",
+     "Alat bertali"
+    ]
+   ],
+   "a": 0,
+   "xe": "Gongs and metallophones.",
+   "xm": "Gong dan metalofon."
+  },
+  {
+   "k": "mp2-175",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Thai musical style is known as 'luk thung'?",
+   "ms": "Gaya muzik Thai manakah dikenali sebagai 'luk thung'?",
+   "o": [
+    [
+     "Thai classical",
+     "Klasik Thai"
+    ],
+    [
+     "Thai rock",
+     "Rock Thai"
+    ],
+    [
+     "Thai rap",
+     "Rap Thai"
+    ],
+    [
+     "Thai country music",
+     "Muzik desa Thai"
+    ]
+   ],
+   "a": 3,
+   "xe": "Popular with rural audiences.",
+   "xm": "Popular dalam kalangan penonton luar bandar."
+  },
+  {
+   "k": "mp2-176",
+   "t": "MC",
+   "d": "X",
+   "en": "Which song contest has been won most often by Ireland, with seven wins?",
+   "ms": "Peraduan lagu manakah paling kerap dimenangi Ireland, dengan tujuh kemenangan?",
+   "o": [
+    [
+     "Eurovision Song Contest",
+     "Peraduan Lagu Eurovision"
+    ],
+    [
+     "The Voice",
+     "The Voice"
+    ],
+    [
+     "American Idol",
+     "American Idol"
+    ],
+    [
+     "Sanremo Festival",
+     "Festival Sanremo"
+    ]
+   ],
+   "a": 0,
+   "xe": "Sweden also has seven.",
+   "xm": "Sweden juga mempunyai tujuh."
+  },
+  {
+   "k": "mp2-177",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Grammy category is often called the most prestigious?",
+   "ms": "Kategori Grammy manakah sering dianggap paling berprestij?",
+   "o": [
+    [
+     "Best New Artist",
+     "Artis Baharu Terbaik"
+    ],
+    [
+     "Best Pop Solo",
+     "Pop Solo Terbaik"
+    ],
+    [
+     "Best Music Video",
+     "Video Muzik Terbaik"
+    ],
+    [
+     "Album of the Year",
+     "Album Terbaik"
+    ]
+   ],
+   "a": 3,
+   "xe": "One of the 'Big Four' categories.",
+   "xm": "Salah satu kategori 'Empat Besar'."
+  },
+  {
+   "k": "mp2-178",
+   "t": "MC",
+   "d": "X",
+   "en": "Which artist holds the record for most Album of the Year Grammy wins?",
+   "ms": "Artis manakah memegang rekod kemenangan Grammy Album Terbaik paling banyak?",
+   "o": [
+    [
+     "Taylor Swift",
+     "Taylor Swift"
+    ],
+    [
+     "Frank Sinatra",
+     "Frank Sinatra"
+    ],
+    [
+     "Stevie Wonder",
+     "Stevie Wonder"
+    ],
+    [
+     "Adele",
+     "Adele"
+    ]
+   ],
+   "a": 0,
+   "xe": "Four wins, the last in 2024.",
+   "xm": "Empat kemenangan, terakhir pada 2024.",
+   "s": "R"
+  },
+  {
+   "k": "mp2-179",
+   "t": "MC",
+   "d": "X",
+   "en": "Which musical by Lin-Manuel Miranda is about a US Founding Father?",
+   "ms": "Muzikal manakah karya Lin-Manuel Miranda tentang Bapa Pengasas AS?",
+   "o": [
+    [
+     "In the Heights",
+     "In the Heights"
+    ],
+    [
+     "Dear Evan Hansen",
+     "Dear Evan Hansen"
+    ],
+    [
+     "Rent",
+     "Rent"
+    ],
+    [
+     "Hamilton",
+     "Hamilton"
+    ]
+   ],
+   "a": 3,
+   "xe": "It opened on Broadway in 2015.",
+   "xm": "Ia dibuka di Broadway pada 2015."
+  },
+  {
+   "k": "mp2-180",
+   "t": "MC",
+   "d": "X",
+   "en": "Which Andrew Lloyd Webber musical features the song 'Memory'?",
+   "ms": "Muzikal Andrew Lloyd Webber manakah menampilkan lagu 'Memory'?",
+   "o": [
+    [
+     "Starlight Express",
+     "Starlight Express"
+    ],
+    [
+     "Evita",
+     "Evita"
+    ],
+    [
+     "Cats",
+     "Cats"
+    ],
+    [
+     "The Phantom of the Opera",
+     "The Phantom of the Opera"
+    ]
+   ],
+   "a": 2,
+   "xe": "Based on poems by T. S. Eliot.",
+   "xm": "Berdasarkan puisi T. S. Eliot."
+  },
+  {
+   "k": "mp2-181",
+   "t": "MC",
+   "d": "X",
+   "en": "Which musical is Broadway's longest-running show?",
+   "ms": "Muzikal manakah pertunjukan paling lama berjalan di Broadway?",
+   "o": [
+    [
+     "Cats",
+     "Cats"
+    ],
+    [
+     "Les Misérables",
+     "Les Misérables"
+    ],
+    [
+     "The Phantom of the Opera",
+     "The Phantom of the Opera"
+    ],
+    [
+     "Chicago",
+     "Chicago"
+    ]
+   ],
+   "a": 2,
+   "xe": "It ran from 1988 to 2023.",
+   "xm": "Ia berjalan dari 1988 hingga 2023."
+  },
+  {
+   "k": "mp2-182",
+   "t": "MC",
+   "d": "X",
+   "en": "Which musical features the songs 'Do-Re-Mi' and 'Edelweiss'?",
+   "ms": "Muzikal manakah menampilkan lagu 'Do-Re-Mi' dan 'Edelweiss'?",
+   "o": [
+    [
+     "The King and I",
+     "The King and I"
+    ],
+    [
+     "My Fair Lady",
+     "My Fair Lady"
+    ],
+    [
+     "Oklahoma!",
+     "Oklahoma!"
+    ],
+    [
+     "The Sound of Music",
+     "The Sound of Music"
+    ]
+   ],
+   "a": 3,
+   "xe": "Set in Austria.",
+   "xm": "Berlatar di Austria."
+  },
+  {
+   "k": "mp2-183",
+   "t": "MC",
+   "d": "X",
+   "en": "Which musical features 'I Dreamed a Dream'?",
+   "ms": "Muzikal manakah menampilkan 'I Dreamed a Dream'?",
+   "o": [
+    [
+     "Miss Saigon",
+     "Miss Saigon"
+    ],
+    [
+     "Phantom of the Opera",
+     "Phantom of the Opera"
+    ],
+    [
+     "Les Misérables",
+     "Les Misérables"
+    ],
+    [
+     "Evita",
+     "Evita"
+    ]
+   ],
+   "a": 2,
+   "xe": "Susan Boyle's 2009 audition made it viral.",
+   "xm": "Uji bakat Susan Boyle pada 2009 menjadikannya tular."
+  },
+  {
+   "k": "mp2-184",
+   "t": "MC",
+   "d": "X",
+   "en": "Which musical theory term describes three notes played together, like C-E-G?",
+   "ms": "Istilah teori muzik manakah menerangkan tiga nota dimainkan bersama, seperti C-E-G?",
+   "o": [
+    [
+     "Interval",
+     "Sela"
+    ],
+    [
+     "Scale",
+     "Skala"
+    ],
+    [
+     "Triad",
+     "Triad"
+    ],
+    [
+     "Octave",
+     "Oktaf"
+    ]
+   ],
+   "a": 2,
+   "xe": "C-E-G is a C major triad.",
+   "xm": "C-E-G ialah triad C major."
+  },
+  {
+   "k": "mp2-185",
+   "t": "MC",
+   "d": "X",
+   "en": "Which interval is called a 'perfect fourth' above C?",
+   "ms": "Nota manakah sela 'perfect fourth' di atas C?",
+   "o": [
+    [
+     "D",
+     "D"
+    ],
+    [
+     "F",
+     "F"
+    ],
+    [
+     "G",
+     "G"
+    ],
+    [
+     "E",
+     "E"
+    ]
+   ],
+   "a": 1,
+   "xe": "C to F is a perfect fourth.",
+   "xm": "C ke F ialah perfect fourth."
+  },
+  {
+   "k": "mp2-186",
+   "t": "MC",
+   "d": "X",
+   "en": "What is the relative minor of C major?",
+   "ms": "Apakah minor relatif bagi C major?",
+   "o": [
+    [
+     "A minor",
+     "A minor"
+    ],
+    [
+     "D minor",
+     "D minor"
+    ],
+    [
+     "C minor",
+     "C minor"
+    ],
+    [
+     "E minor",
+     "E minor"
+    ]
+   ],
+   "a": 0,
+   "xe": "Both have no sharps or flats.",
+   "xm": "Kedua-duanya tiada kres atau mol."
+  },
+  {
+   "k": "mp2-187",
+   "t": "MC",
+   "d": "X",
+   "en": "How many sharps are in the key of D major?",
+   "ms": "Berapakah kres dalam kunci D major?",
+   "o": [
+    [
+     "4",
+     "4"
+    ],
+    [
+     "1",
+     "1"
+    ],
+    [
+     "3",
+     "3"
+    ],
+    [
+     "2",
+     "2"
+    ]
+   ],
+   "a": 3,
+   "xe": "F♯ and C♯.",
+   "xm": "F♯ dan C♯."
+  },
+  {
+   "k": "mp2-188",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'pizzicato' tell string players to do?",
+   "ms": "Apakah yang disuruh 'pizzicato' kepada pemain alat bertali?",
+   "o": [
+    [
+     "Slide between notes",
+     "Meluncur antara nota"
+    ],
+    [
+     "Play loudly",
+     "Bermain kuat"
+    ],
+    [
+     "Use the bow",
+     "Menggunakan penggesek"
+    ],
+    [
+     "Pluck the strings",
+     "Memetik tali"
+    ]
+   ],
+   "a": 3,
+   "xe": "'Arco' means return to the bow.",
+   "xm": "'Arco' bermaksud kembali menggunakan penggesek."
+  },
+  {
+   "k": "mp2-189",
+   "t": "MC",
+   "d": "X",
+   "en": "What does 'fermata' tell a musician to do?",
+   "ms": "Apakah yang disuruh 'fermata' kepada pemuzik?",
+   "o": [
+    [
+     "Stop playing",
+     "Berhenti bermain"
+    ],
+    [
+     "Play staccato",
+     "Main terputus"
+    ],
+    [
+     "Speed up",
+     "Percepatkan"
+    ],
+    [
+     "Hold the note longer",
+     "Tahan nota lebih lama"
+    ]
+   ],
+   "a": 3,
+   "xe": "Shown as a dot under an arc.",
+   "xm": "Ditunjukkan sebagai titik di bawah lengkung."
+  },
+  {
+   "k": "mp2-190",
+   "t": "TF",
+   "d": "X",
+   "en": "The saxophone was invented by Adolphe Sax.",
+   "ms": "Saksofon dicipta oleh Adolphe Sax.",
+   "a": true,
+   "xe": "He patented it in 1846.",
+   "xm": "Beliau mematenkannya pada 1846."
+  },
+  {
+   "k": "mp2-191",
+   "t": "TF",
+   "d": "X",
+   "en": "The piano was invented in Germany.",
+   "ms": "Piano dicipta di Jerman.",
+   "a": false,
+   "xe": "Bartolomeo Cristofori invented it in Italy around 1700.",
+   "xm": "Bartolomeo Cristofori menciptanya di Itali sekitar 1700."
+  },
+  {
+   "k": "mp2-192",
+   "t": "TF",
+   "d": "X",
+   "en": "Beethoven's Fifth Symphony begins with a famous four-note motif.",
+   "ms": "Simfoni Kelima Beethoven bermula dengan motif empat nota yang terkenal.",
+   "a": true,
+   "xe": "'Da-da-da-dum'.",
+   "xm": "'Da-da-da-dum'."
+  },
+  {
+   "k": "mp2-193",
+   "t": "TF",
+   "d": "X",
+   "en": "Johann Strauss II wrote 'Also sprach Zarathustra'.",
+   "ms": "Johann Strauss II menggubah 'Also sprach Zarathustra'.",
+   "a": false,
+   "xe": "It was Richard Strauss; Johann Strauss II wrote waltzes.",
+   "xm": "Ia oleh Richard Strauss; Johann Strauss II menggubah waltz."
+  },
+  {
+   "k": "mp2-194",
+   "t": "TF",
+   "d": "X",
+   "en": "Elvis Presley never performed a concert outside North America.",
+   "ms": "Elvis Presley tidak pernah membuat konsert di luar Amerika Utara.",
+   "a": true,
+   "xe": "His only foreign shows were in Canada in 1957.",
+   "xm": "Persembahan luar negaranya hanya di Kanada pada 1957."
+  },
+  {
+   "k": "mp2-195",
+   "t": "TF",
+   "d": "X",
+   "en": "The Beatles' 'Yesterday' is one of the most covered songs in history.",
+   "ms": "'Yesterday' oleh The Beatles antara lagu paling banyak dinyanyikan semula dalam sejarah.",
+   "a": true,
+   "xe": "Thousands of versions exist.",
+   "xm": "Ribuan versi wujud."
+  },
+  {
+   "k": "mp2-196",
+   "t": "TF",
+   "d": "X",
+   "en": "Freddie Mercury wrote 'We Will Rock You'.",
+   "ms": "Freddie Mercury menulis 'We Will Rock You'.",
+   "a": false,
+   "xe": "Brian May wrote it.",
+   "xm": "Brian May menulisnya."
+  },
+  {
+   "k": "mp2-197",
+   "t": "TF",
+   "d": "X",
+   "en": "Bob Marley's band was called The Wailers.",
+   "ms": "Kumpulan Bob Marley bernama The Wailers.",
+   "a": true,
+   "xe": "Bob Marley and the Wailers.",
+   "xm": "Bob Marley and the Wailers."
+  },
+  {
+   "k": "mp2-198",
+   "t": "TF",
+   "d": "X",
+   "en": "Madonna's surname is Ciccone.",
+   "ms": "Nama keluarga Madonna ialah Ciccone.",
+   "a": true,
+   "xe": "Madonna Louise Ciccone.",
+   "xm": "Madonna Louise Ciccone."
+  },
+  {
+   "k": "mp2-199",
+   "t": "TF",
+   "d": "X",
+   "en": "Lady Gaga's real name is Stefani Germanotta.",
+   "ms": "Nama sebenar Lady Gaga ialah Stefani Germanotta.",
+   "a": true,
+   "xe": "Stefani Joanne Angelina Germanotta.",
+   "xm": "Stefani Joanne Angelina Germanotta."
+  },
+  {
+   "k": "mp2-200",
+   "t": "TF",
+   "d": "X",
+   "en": "Bruno Mars's real name is Peter Hernandez.",
+   "ms": "Nama sebenar Bruno Mars ialah Peter Hernandez.",
+   "a": true,
+   "xe": "Peter Gene Hernandez.",
+   "xm": "Peter Gene Hernandez."
+  },
+  {
+   "k": "mp2-201",
+   "t": "TF",
+   "d": "X",
+   "en": "Drake is from Toronto.",
+   "ms": "Drake berasal dari Toronto.",
+   "a": true,
+   "xe": "He often calls it 'the 6'.",
+   "xm": "Dia sering memanggilnya 'the 6'."
+  },
+  {
+   "k": "mp2-202",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many keys (major and minor) are there in Western music in total?",
+   "ms": "Berapakah jumlah kunci (major dan minor) dalam muzik Barat?",
+   "a": 24,
+   "xe": "12 major and 12 minor.",
+   "xm": "12 major dan 12 minor."
+  },
+  {
+   "k": "mp2-203",
+   "t": "NUM",
+   "d": "X",
+   "en": "In which year did The Beatles break up?",
+   "ms": "Pada tahun berapakah The Beatles berpecah?",
+   "a": 1970,
+   "xe": "Paul McCartney announced his departure in April 1970.",
+   "xm": "Paul McCartney mengumumkan pemergiannya pada April 1970."
+  },
+  {
+   "k": "mp2-204",
+   "t": "NUM",
+   "d": "X",
+   "en": "In which year was BTS formed (debuted)?",
+   "ms": "Pada tahun berapakah BTS memulakan kerjaya?",
+   "a": 2013,
+   "xe": "They debuted on 13 June 2013.",
+   "xm": "Mereka memulakan kerjaya pada 13 Jun 2013."
+  },
+  {
+   "k": "mp2-205",
+   "t": "NUM",
+   "d": "X",
+   "en": "How many strings does a cello have?",
+   "ms": "Berapakah tali selo?",
+   "a": 4,
+   "xe": "Tuned C-G-D-A.",
+   "xm": "Ditala C-G-D-A."
+  }
+ ]
+}
