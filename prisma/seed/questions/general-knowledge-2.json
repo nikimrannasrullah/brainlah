@@ -1070,29 +1070,29 @@
    "k": "gk2-039",
    "t": "MC",
    "d": "H",
-   "en": "What is a baby swan called?",
-   "ms": "Apakah nama anak angsa putih (swan)?",
+   "en": "What is a young hare called?",
+   "ms": "Apakah nama anak arnab liar (hare)?",
    "o": [
     [
-     "Eaglet",
-     "Eaglet"
+     "Fawn",
+     "Fawn"
     ],
     [
-     "Gosling",
-     "Gosling"
+     "Kit",
+     "Kit"
     ],
     [
-     "Cygnet",
-     "Cygnet"
+     "Leveret",
+     "Leveret"
     ],
     [
-     "Duckling",
-     "Duckling"
+     "Cub",
+     "Cub"
     ]
    ],
    "a": 2,
-   "xe": "A gosling is a baby goose.",
-   "xm": "Gosling ialah anak angsa (goose)."
+   "xe": "A fawn is a young deer.",
+   "xm": "Fawn ialah anak rusa."
   },
   {
    "k": "gk2-040",
