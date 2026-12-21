@@ -231,7 +231,7 @@ function AnswerScreen({ view, offsetRef }: { view: PlayerRoomView; offsetRef: Mu
         <span className="tabular w-8 text-right font-black">{Math.ceil(remaining / 1000)}</span>
       </div>
       <h2 className="text-xl leading-snug font-bold" data-testid="player-question">{q.text}</h2>
-      {q.imageReference && <img src={q.imageReference} alt="" className="max-h-40 rounded-xl object-contain" />}
+      {q.imageReference && <img src={q.imageReference} alt="" className="mx-auto h-40 max-w-full rounded-xl object-contain ring-1 ring-white/20" />}
 
       {q.type === 'MULTIPLE_CHOICE' && (
         <div className="mt-auto grid flex-1 grid-cols-1 gap-3" style={{ gridAutoRows: '1fr' }}>

@@ -1,0 +1,5516 @@
+{
+ "category": "world-geography",
+ "status": "A",
+ "questions": [
+  {
+   "k": "wgf-001",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Malaysia",
+     "Malaysia"
+    ],
+    [
+     "Germany",
+     "Jerman"
+    ],
+    [
+     "Spain",
+     "Sepanyol"
+    ],
+    [
+     "Japan",
+     "Jepun"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/my.svg",
+   "xe": "This is the flag of Malaysia.",
+   "xm": "Ini ialah bendera Malaysia."
+  },
+  {
+   "k": "wgf-002",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Singapore",
+     "Singapura"
+    ],
+    [
+     "France",
+     "Perancis"
+    ],
+    [
+     "Brazil",
+     "Brazil"
+    ],
+    [
+     "Turkey",
+     "Turki"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/sg.svg",
+   "xe": "This is the flag of Singapore.",
+   "xm": "Ini ialah bendera Singapura."
+  },
+  {
+   "k": "wgf-003",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Indonesia",
+     "Indonesia"
+    ],
+    [
+     "South Korea",
+     "Korea Selatan"
+    ],
+    [
+     "United States",
+     "Amerika Syarikat"
+    ],
+    [
+     "Philippines",
+     "Filipina"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/id.svg",
+   "xe": "This is the flag of Indonesia.",
+   "xm": "Ini ialah bendera Indonesia."
+  },
+  {
+   "k": "wgf-004",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Thailand",
+     "Thailand"
+    ],
+    [
+     "Argentina",
+     "Argentina"
+    ],
+    [
+     "Germany",
+     "Jerman"
+    ],
+    [
+     "Greece",
+     "Greece"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/th.svg",
+   "xe": "This is the flag of Thailand.",
+   "xm": "Ini ialah bendera Thailand."
+  },
+  {
+   "k": "wgf-005",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Japan",
+     "Jepun"
+    ],
+    [
+     "Vietnam",
+     "Vietnam"
+    ],
+    [
+     "Spain",
+     "Sepanyol"
+    ],
+    [
+     "South Korea",
+     "Korea Selatan"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/jp.svg",
+   "xe": "This is the flag of Japan.",
+   "xm": "Ini ialah bendera Jepun."
+  },
+  {
+   "k": "wgf-006",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "United States",
+     "Amerika Syarikat"
+    ],
+    [
+     "Canada",
+     "Kanada"
+    ],
+    [
+     "Indonesia",
+     "Indonesia"
+    ],
+    [
+     "Russia",
+     "Rusia"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/us.svg",
+   "xe": "This is the flag of United States.",
+   "xm": "Ini ialah bendera Amerika Syarikat."
+  },
+  {
+   "k": "wgf-007",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "United Kingdom",
+     "United Kingdom"
+    ],
+    [
+     "South Korea",
+     "Korea Selatan"
+    ],
+    [
+     "China",
+     "China"
+    ],
+    [
+     "Italy",
+     "Itali"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/gb.svg",
+   "xe": "This is the flag of United Kingdom.",
+   "xm": "Ini ialah bendera United Kingdom."
+  },
+  {
+   "k": "wgf-008",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "China",
+     "China"
+    ],
+    [
+     "Australia",
+     "Australia"
+    ],
+    [
+     "South Korea",
+     "Korea Selatan"
+    ],
+    [
+     "Palestine",
+     "Palestin"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/cn.svg",
+   "xe": "This is the flag of China.",
+   "xm": "Ini ialah bendera China."
+  },
+  {
+   "k": "wgf-009",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "South Korea",
+     "Korea Selatan"
+    ],
+    [
+     "United Kingdom",
+     "United Kingdom"
+    ],
+    [
+     "Argentina",
+     "Argentina"
+    ],
+    [
+     "Germany",
+     "Jerman"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/kr.svg",
+   "xe": "This is the flag of South Korea.",
+   "xm": "Ini ialah bendera Korea Selatan."
+  },
+  {
+   "k": "wgf-010",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "India",
+     "India"
+    ],
+    [
+     "United States",
+     "Amerika Syarikat"
+    ],
+    [
+     "Singapore",
+     "Singapura"
+    ],
+    [
+     "Turkey",
+     "Turki"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/in.svg",
+   "xe": "This is the flag of India.",
+   "xm": "Ini ialah bendera India."
+  },
+  {
+   "k": "wgf-011",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Australia",
+     "Australia"
+    ],
+    [
+     "United States",
+     "Amerika Syarikat"
+    ],
+    [
+     "Argentina",
+     "Argentina"
+    ],
+    [
+     "China",
+     "China"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/au.svg",
+   "xe": "This is the flag of Australia.",
+   "xm": "Ini ialah bendera Australia."
+  },
+  {
+   "k": "wgf-012",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Canada",
+     "Kanada"
+    ],
+    [
+     "Palestine",
+     "Palestin"
+    ],
+    [
+     "Japan",
+     "Jepun"
+    ],
+    [
+     "Brunei",
+     "Brunei"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ca.svg",
+   "xe": "This is the flag of Canada.",
+   "xm": "Ini ialah bendera Kanada."
+  },
+  {
+   "k": "wgf-013",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "France",
+     "Perancis"
+    ],
+    [
+     "South Korea",
+     "Korea Selatan"
+    ],
+    [
+     "Japan",
+     "Jepun"
+    ],
+    [
+     "Switzerland",
+     "Switzerland"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/fr.svg",
+   "xe": "This is the flag of France.",
+   "xm": "Ini ialah bendera Perancis."
+  },
+  {
+   "k": "wgf-014",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Germany",
+     "Jerman"
+    ],
+    [
+     "Saudi Arabia",
+     "Arab Saudi"
+    ],
+    [
+     "Philippines",
+     "Filipina"
+    ],
+    [
+     "Switzerland",
+     "Switzerland"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/de.svg",
+   "xe": "This is the flag of Germany.",
+   "xm": "Ini ialah bendera Jerman."
+  },
+  {
+   "k": "wgf-015",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Italy",
+     "Itali"
+    ],
+    [
+     "Spain",
+     "Sepanyol"
+    ],
+    [
+     "Germany",
+     "Jerman"
+    ],
+    [
+     "Canada",
+     "Kanada"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/it.svg",
+   "xe": "This is the flag of Italy.",
+   "xm": "Ini ialah bendera Itali."
+  },
+  {
+   "k": "wgf-016",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Brazil",
+     "Brazil"
+    ],
+    [
+     "Russia",
+     "Rusia"
+    ],
+    [
+     "India",
+     "India"
+    ],
+    [
+     "United Kingdom",
+     "United Kingdom"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/br.svg",
+   "xe": "This is the flag of Brazil.",
+   "xm": "Ini ialah bendera Brazil."
+  },
+  {
+   "k": "wgf-017",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Saudi Arabia",
+     "Arab Saudi"
+    ],
+    [
+     "Pakistan",
+     "Pakistan"
+    ],
+    [
+     "France",
+     "Perancis"
+    ],
+    [
+     "Switzerland",
+     "Switzerland"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/sa.svg",
+   "xe": "This is the flag of Saudi Arabia.",
+   "xm": "Ini ialah bendera Arab Saudi."
+  },
+  {
+   "k": "wgf-018",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Philippines",
+     "Filipina"
+    ],
+    [
+     "South Korea",
+     "Korea Selatan"
+    ],
+    [
+     "Russia",
+     "Rusia"
+    ],
+    [
+     "Germany",
+     "Jerman"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ph.svg",
+   "xe": "This is the flag of Philippines.",
+   "xm": "Ini ialah bendera Filipina."
+  },
+  {
+   "k": "wgf-019",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Vietnam",
+     "Vietnam"
+    ],
+    [
+     "Turkey",
+     "Turki"
+    ],
+    [
+     "South Korea",
+     "Korea Selatan"
+    ],
+    [
+     "Spain",
+     "Sepanyol"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/vn.svg",
+   "xe": "This is the flag of Vietnam.",
+   "xm": "Ini ialah bendera Vietnam."
+  },
+  {
+   "k": "wgf-020",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Brunei",
+     "Brunei"
+    ],
+    [
+     "Australia",
+     "Australia"
+    ],
+    [
+     "India",
+     "India"
+    ],
+    [
+     "China",
+     "China"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/bn.svg",
+   "xe": "This is the flag of Brunei.",
+   "xm": "Ini ialah bendera Brunei."
+  },
+  {
+   "k": "wgf-021",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Turkey",
+     "Turki"
+    ],
+    [
+     "Brunei",
+     "Brunei"
+    ],
+    [
+     "Egypt",
+     "Mesir"
+    ],
+    [
+     "Japan",
+     "Jepun"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/tr.svg",
+   "xe": "This is the flag of Turkey.",
+   "xm": "Ini ialah bendera Turki."
+  },
+  {
+   "k": "wgf-022",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Spain",
+     "Sepanyol"
+    ],
+    [
+     "Egypt",
+     "Mesir"
+    ],
+    [
+     "Italy",
+     "Itali"
+    ],
+    [
+     "Australia",
+     "Australia"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/es.svg",
+   "xe": "This is the flag of Spain.",
+   "xm": "Ini ialah bendera Sepanyol."
+  },
+  {
+   "k": "wgf-023",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Mexico",
+     "Mexico"
+    ],
+    [
+     "Turkey",
+     "Turki"
+    ],
+    [
+     "United States",
+     "Amerika Syarikat"
+    ],
+    [
+     "Indonesia",
+     "Indonesia"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/mx.svg",
+   "xe": "This is the flag of Mexico.",
+   "xm": "Ini ialah bendera Mexico."
+  },
+  {
+   "k": "wgf-024",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Russia",
+     "Rusia"
+    ],
+    [
+     "Brunei",
+     "Brunei"
+    ],
+    [
+     "Germany",
+     "Jerman"
+    ],
+    [
+     "Brazil",
+     "Brazil"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ru.svg",
+   "xe": "This is the flag of Russia.",
+   "xm": "Ini ialah bendera Rusia."
+  },
+  {
+   "k": "wgf-025",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Pakistan",
+     "Pakistan"
+    ],
+    [
+     "Vietnam",
+     "Vietnam"
+    ],
+    [
+     "Brazil",
+     "Brazil"
+    ],
+    [
+     "Canada",
+     "Kanada"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/pk.svg",
+   "xe": "This is the flag of Pakistan.",
+   "xm": "Ini ialah bendera Pakistan."
+  },
+  {
+   "k": "wgf-026",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Argentina",
+     "Argentina"
+    ],
+    [
+     "Brunei",
+     "Brunei"
+    ],
+    [
+     "Saudi Arabia",
+     "Arab Saudi"
+    ],
+    [
+     "Switzerland",
+     "Switzerland"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ar.svg",
+   "xe": "This is the flag of Argentina.",
+   "xm": "Ini ialah bendera Argentina."
+  },
+  {
+   "k": "wgf-027",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Egypt",
+     "Mesir"
+    ],
+    [
+     "Philippines",
+     "Filipina"
+    ],
+    [
+     "Spain",
+     "Sepanyol"
+    ],
+    [
+     "United States",
+     "Amerika Syarikat"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/eg.svg",
+   "xe": "This is the flag of Egypt.",
+   "xm": "Ini ialah bendera Mesir."
+  },
+  {
+   "k": "wgf-028",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Palestine",
+     "Palestin"
+    ],
+    [
+     "Singapore",
+     "Singapura"
+    ],
+    [
+     "Thailand",
+     "Thailand"
+    ],
+    [
+     "Argentina",
+     "Argentina"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ps.svg",
+   "xe": "This is the flag of Palestine.",
+   "xm": "Ini ialah bendera Palestin."
+  },
+  {
+   "k": "wgf-029",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Switzerland",
+     "Switzerland"
+    ],
+    [
+     "Saudi Arabia",
+     "Arab Saudi"
+    ],
+    [
+     "Argentina",
+     "Argentina"
+    ],
+    [
+     "Egypt",
+     "Mesir"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ch.svg",
+   "xe": "This is the flag of Switzerland.",
+   "xm": "Ini ialah bendera Switzerland."
+  },
+  {
+   "k": "wgf-030",
+   "t": "MC",
+   "d": "E",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Greece",
+     "Greece"
+    ],
+    [
+     "Spain",
+     "Sepanyol"
+    ],
+    [
+     "Germany",
+     "Jerman"
+    ],
+    [
+     "Malaysia",
+     "Malaysia"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/gr.svg",
+   "xe": "This is the flag of Greece.",
+   "xm": "Ini ialah bendera Greece."
+  },
+  {
+   "k": "wgf-031",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "New Zealand",
+     "New Zealand"
+    ],
+    [
+     "United Kingdom",
+     "United Kingdom"
+    ],
+    [
+     "Colombia",
+     "Colombia"
+    ],
+    [
+     "Canada",
+     "Kanada"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/nz.svg",
+   "xe": "This is the flag of New Zealand.",
+   "xm": "Ini ialah bendera New Zealand."
+  },
+  {
+   "k": "wgf-032",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Ireland",
+     "Ireland"
+    ],
+    [
+     "Bulgaria",
+     "Bulgaria"
+    ],
+    [
+     "Nepal",
+     "Nepal"
+    ],
+    [
+     "Palestine",
+     "Palestin"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ie.svg",
+   "xe": "This is the flag of Ireland.",
+   "xm": "Ini ialah bendera Ireland."
+  },
+  {
+   "k": "wgf-033",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Sweden",
+     "Sweden"
+    ],
+    [
+     "Norway",
+     "Norway"
+    ],
+    [
+     "Peru",
+     "Peru"
+    ],
+    [
+     "Japan",
+     "Jepun"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/se.svg",
+   "xe": "This is the flag of Sweden.",
+   "xm": "Ini ialah bendera Sweden."
+  },
+  {
+   "k": "wgf-034",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Norway",
+     "Norway"
+    ],
+    [
+     "Finland",
+     "Finland"
+    ],
+    [
+     "Colombia",
+     "Colombia"
+    ],
+    [
+     "Cambodia",
+     "Kemboja"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/no.svg",
+   "xe": "This is the flag of Norway.",
+   "xm": "Ini ialah bendera Norway."
+  },
+  {
+   "k": "wgf-035",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Finland",
+     "Finland"
+    ],
+    [
+     "Sweden",
+     "Sweden"
+    ],
+    [
+     "Austria",
+     "Austria"
+    ],
+    [
+     "Russia",
+     "Rusia"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/fi.svg",
+   "xe": "This is the flag of Finland.",
+   "xm": "Ini ialah bendera Finland."
+  },
+  {
+   "k": "wgf-036",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Denmark",
+     "Denmark"
+    ],
+    [
+     "Georgia",
+     "Georgia"
+    ],
+    [
+     "Nigeria",
+     "Nigeria"
+    ],
+    [
+     "Iraq",
+     "Iraq"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/dk.svg",
+   "xe": "This is the flag of Denmark.",
+   "xm": "Ini ialah bendera Denmark."
+  },
+  {
+   "k": "wgf-037",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Netherlands",
+     "Belanda"
+    ],
+    [
+     "Slovenia",
+     "Slovenia"
+    ],
+    [
+     "Belgium",
+     "Belgium"
+    ],
+    [
+     "Kenya",
+     "Kenya"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/nl.svg",
+   "xe": "This is the flag of Netherlands.",
+   "xm": "Ini ialah bendera Belanda."
+  },
+  {
+   "k": "wgf-038",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Belgium",
+     "Belgium"
+    ],
+    [
+     "Moldova",
+     "Moldova"
+    ],
+    [
+     "Mexico",
+     "Mexico"
+    ],
+    [
+     "Sri Lanka",
+     "Sri Lanka"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/be.svg",
+   "xe": "This is the flag of Belgium.",
+   "xm": "Ini ialah bendera Belgium."
+  },
+  {
+   "k": "wgf-039",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Portugal",
+     "Portugal"
+    ],
+    [
+     "Haiti",
+     "Haiti"
+    ],
+    [
+     "Nigeria",
+     "Nigeria"
+    ],
+    [
+     "Ukraine",
+     "Ukraine"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/pt.svg",
+   "xe": "This is the flag of Portugal.",
+   "xm": "Ini ialah bendera Portugal."
+  },
+  {
+   "k": "wgf-040",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Poland",
+     "Poland"
+    ],
+    [
+     "Singapore",
+     "Singapura"
+    ],
+    [
+     "Palestine",
+     "Palestin"
+    ],
+    [
+     "Saudi Arabia",
+     "Arab Saudi"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/pl.svg",
+   "xe": "This is the flag of Poland.",
+   "xm": "Ini ialah bendera Poland."
+  },
+  {
+   "k": "wgf-041",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Ukraine",
+     "Ukraine"
+    ],
+    [
+     "Mongolia",
+     "Mongolia"
+    ],
+    [
+     "South Korea",
+     "Korea Selatan"
+    ],
+    [
+     "Saudi Arabia",
+     "Arab Saudi"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ua.svg",
+   "xe": "This is the flag of Ukraine.",
+   "xm": "Ini ialah bendera Ukraine."
+  },
+  {
+   "k": "wgf-042",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Iran",
+     "Iran"
+    ],
+    [
+     "Niger",
+     "Niger"
+    ],
+    [
+     "Iraq",
+     "Iraq"
+    ],
+    [
+     "Pakistan",
+     "Pakistan"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ir.svg",
+   "xe": "This is the flag of Iran.",
+   "xm": "Ini ialah bendera Iran."
+  },
+  {
+   "k": "wgf-043",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Iraq",
+     "Iraq"
+    ],
+    [
+     "Egypt",
+     "Mesir"
+    ],
+    [
+     "Vietnam",
+     "Vietnam"
+    ],
+    [
+     "North Korea",
+     "Korea Utara"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/iq.svg",
+   "xe": "This is the flag of Iraq.",
+   "xm": "Ini ialah bendera Iraq."
+  },
+  {
+   "k": "wgf-044",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "United Arab Emirates",
+     "Emiriah Arab Bersatu"
+    ],
+    [
+     "Libya",
+     "Libya"
+    ],
+    [
+     "Jamaica",
+     "Jamaica"
+    ],
+    [
+     "Indonesia",
+     "Indonesia"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ae.svg",
+   "xe": "This is the flag of United Arab Emirates.",
+   "xm": "Ini ialah bendera Emiriah Arab Bersatu."
+  },
+  {
+   "k": "wgf-045",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Qatar",
+     "Qatar"
+    ],
+    [
+     "Belarus",
+     "Belarus"
+    ],
+    [
+     "Norway",
+     "Norway"
+    ],
+    [
+     "Jamaica",
+     "Jamaica"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/qa.svg",
+   "xe": "This is the flag of Qatar.",
+   "xm": "Ini ialah bendera Qatar."
+  },
+  {
+   "k": "wgf-046",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Kuwait",
+     "Kuwait"
+    ],
+    [
+     "Libya",
+     "Libya"
+    ],
+    [
+     "Indonesia",
+     "Indonesia"
+    ],
+    [
+     "Czechia",
+     "Czechia"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/kw.svg",
+   "xe": "This is the flag of Kuwait.",
+   "xm": "Ini ialah bendera Kuwait."
+  },
+  {
+   "k": "wgf-047",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "South Africa",
+     "Afrika Selatan"
+    ],
+    [
+     "Singapore",
+     "Singapura"
+    ],
+    [
+     "Czechia",
+     "Czechia"
+    ],
+    [
+     "Saudi Arabia",
+     "Arab Saudi"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/za.svg",
+   "xe": "This is the flag of South Africa.",
+   "xm": "Ini ialah bendera Afrika Selatan."
+  },
+  {
+   "k": "wgf-048",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Nigeria",
+     "Nigeria"
+    ],
+    [
+     "Iran",
+     "Iran"
+    ],
+    [
+     "Japan",
+     "Jepun"
+    ],
+    [
+     "Pakistan",
+     "Pakistan"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ng.svg",
+   "xe": "This is the flag of Nigeria.",
+   "xm": "Ini ialah bendera Nigeria."
+  },
+  {
+   "k": "wgf-049",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Kenya",
+     "Kenya"
+    ],
+    [
+     "Colombia",
+     "Colombia"
+    ],
+    [
+     "United Kingdom",
+     "United Kingdom"
+    ],
+    [
+     "United States",
+     "Amerika Syarikat"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ke.svg",
+   "xe": "This is the flag of Kenya.",
+   "xm": "Ini ialah bendera Kenya."
+  },
+  {
+   "k": "wgf-050",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Jamaica",
+     "Jamaica"
+    ],
+    [
+     "Belize",
+     "Belize"
+    ],
+    [
+     "Kenya",
+     "Kenya"
+    ],
+    [
+     "Norway",
+     "Norway"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/jm.svg",
+   "xe": "This is the flag of Jamaica.",
+   "xm": "Ini ialah bendera Jamaica."
+  },
+  {
+   "k": "wgf-051",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Cuba",
+     "Cuba"
+    ],
+    [
+     "United States",
+     "Amerika Syarikat"
+    ],
+    [
+     "Sri Lanka",
+     "Sri Lanka"
+    ],
+    [
+     "Kuwait",
+     "Kuwait"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/cu.svg",
+   "xe": "This is the flag of Cuba.",
+   "xm": "Ini ialah bendera Cuba."
+  },
+  {
+   "k": "wgf-052",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Chile",
+     "Chile"
+    ],
+    [
+     "United States",
+     "Amerika Syarikat"
+    ],
+    [
+     "Finland",
+     "Finland"
+    ],
+    [
+     "Mexico",
+     "Mexico"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/cl.svg",
+   "xe": "This is the flag of Chile.",
+   "xm": "Ini ialah bendera Chile."
+  },
+  {
+   "k": "wgf-053",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Colombia",
+     "Colombia"
+    ],
+    [
+     "Venezuela",
+     "Venezuela"
+    ],
+    [
+     "Japan",
+     "Jepun"
+    ],
+    [
+     "Hungary",
+     "Hungary"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/co.svg",
+   "xe": "This is the flag of Colombia.",
+   "xm": "Ini ialah bendera Colombia."
+  },
+  {
+   "k": "wgf-054",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Peru",
+     "Peru"
+    ],
+    [
+     "Ukraine",
+     "Ukraine"
+    ],
+    [
+     "Tunisia",
+     "Tunisia"
+    ],
+    [
+     "Norway",
+     "Norway"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/pe.svg",
+   "xe": "This is the flag of Peru.",
+   "xm": "Ini ialah bendera Peru."
+  },
+  {
+   "k": "wgf-055",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Myanmar",
+     "Myanmar"
+    ],
+    [
+     "Colombia",
+     "Colombia"
+    ],
+    [
+     "Iran",
+     "Iran"
+    ],
+    [
+     "Egypt",
+     "Mesir"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/mm.svg",
+   "xe": "This is the flag of Myanmar.",
+   "xm": "Ini ialah bendera Myanmar."
+  },
+  {
+   "k": "wgf-056",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Cambodia",
+     "Kemboja"
+    ],
+    [
+     "Cuba",
+     "Cuba"
+    ],
+    [
+     "Tunisia",
+     "Tunisia"
+    ],
+    [
+     "Myanmar",
+     "Myanmar"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/kh.svg",
+   "xe": "This is the flag of Cambodia.",
+   "xm": "Ini ialah bendera Kemboja."
+  },
+  {
+   "k": "wgf-057",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Laos",
+     "Laos"
+    ],
+    [
+     "Russia",
+     "Rusia"
+    ],
+    [
+     "Norway",
+     "Norway"
+    ],
+    [
+     "Sweden",
+     "Sweden"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/la.svg",
+   "xe": "This is the flag of Laos.",
+   "xm": "Ini ialah bendera Laos."
+  },
+  {
+   "k": "wgf-058",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Bangladesh",
+     "Bangladesh"
+    ],
+    [
+     "South Korea",
+     "Korea Selatan"
+    ],
+    [
+     "Thailand",
+     "Thailand"
+    ],
+    [
+     "Belgium",
+     "Belgium"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/bd.svg",
+   "xe": "This is the flag of Bangladesh.",
+   "xm": "Ini ialah bendera Bangladesh."
+  },
+  {
+   "k": "wgf-059",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Sri Lanka",
+     "Sri Lanka"
+    ],
+    [
+     "Ukraine",
+     "Ukraine"
+    ],
+    [
+     "Mongolia",
+     "Mongolia"
+    ],
+    [
+     "Spain",
+     "Sepanyol"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/lk.svg",
+   "xe": "This is the flag of Sri Lanka.",
+   "xm": "Ini ialah bendera Sri Lanka."
+  },
+  {
+   "k": "wgf-060",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Nepal",
+     "Nepal"
+    ],
+    [
+     "Spain",
+     "Sepanyol"
+    ],
+    [
+     "Cuba",
+     "Cuba"
+    ],
+    [
+     "Iraq",
+     "Iraq"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/np.svg",
+   "xe": "This is the flag of Nepal.",
+   "xm": "Ini ialah bendera Nepal."
+  },
+  {
+   "k": "wgf-061",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "North Korea",
+     "Korea Utara"
+    ],
+    [
+     "Costa Rica",
+     "Costa Rica"
+    ],
+    [
+     "France",
+     "Perancis"
+    ],
+    [
+     "Poland",
+     "Poland"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/kp.svg",
+   "xe": "This is the flag of North Korea.",
+   "xm": "Ini ialah bendera Korea Utara."
+  },
+  {
+   "k": "wgf-062",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Mongolia",
+     "Mongolia"
+    ],
+    [
+     "Ireland",
+     "Ireland"
+    ],
+    [
+     "Peru",
+     "Peru"
+    ],
+    [
+     "Finland",
+     "Finland"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/mn.svg",
+   "xe": "This is the flag of Mongolia.",
+   "xm": "Ini ialah bendera Mongolia."
+  },
+  {
+   "k": "wgf-063",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Austria",
+     "Austria"
+    ],
+    [
+     "Sierra Leone",
+     "Sierra Leone"
+    ],
+    [
+     "Laos",
+     "Laos"
+    ],
+    [
+     "Ireland",
+     "Ireland"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/at.svg",
+   "xe": "This is the flag of Austria.",
+   "xm": "Ini ialah bendera Austria."
+  },
+  {
+   "k": "wgf-064",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Hungary",
+     "Hungary"
+    ],
+    [
+     "Tajikistan",
+     "Tajikistan"
+    ],
+    [
+     "Qatar",
+     "Qatar"
+    ],
+    [
+     "Ireland",
+     "Ireland"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/hu.svg",
+   "xe": "This is the flag of Hungary.",
+   "xm": "Ini ialah bendera Hungary."
+  },
+  {
+   "k": "wgf-065",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Morocco",
+     "Maghribi"
+    ],
+    [
+     "Italy",
+     "Itali"
+    ],
+    [
+     "Portugal",
+     "Portugal"
+    ],
+    [
+     "Algeria",
+     "Algeria"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ma.svg",
+   "xe": "This is the flag of Morocco.",
+   "xm": "Ini ialah bendera Maghribi."
+  },
+  {
+   "k": "wgf-066",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Timor-Leste",
+     "Timor-Leste"
+    ],
+    [
+     "Croatia",
+     "Croatia"
+    ],
+    [
+     "United States",
+     "Amerika Syarikat"
+    ],
+    [
+     "Lebanon",
+     "Lubnan"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/tl.svg",
+   "xe": "This is the flag of Timor-Leste.",
+   "xm": "Ini ialah bendera Timor-Leste."
+  },
+  {
+   "k": "wgf-067",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Israel",
+     "Israel"
+    ],
+    [
+     "South Africa",
+     "Afrika Selatan"
+    ],
+    [
+     "Italy",
+     "Itali"
+    ],
+    [
+     "France",
+     "Perancis"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/il.svg",
+   "xe": "This is the flag of Israel.",
+   "xm": "Ini ialah bendera Israel."
+  },
+  {
+   "k": "wgf-068",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Lebanon",
+     "Lubnan"
+    ],
+    [
+     "Gabon",
+     "Gabon"
+    ],
+    [
+     "United States",
+     "Amerika Syarikat"
+    ],
+    [
+     "Palestine",
+     "Palestin"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/lb.svg",
+   "xe": "This is the flag of Lebanon.",
+   "xm": "Ini ialah bendera Lubnan."
+  },
+  {
+   "k": "wgf-069",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Croatia",
+     "Croatia"
+    ],
+    [
+     "Slovenia",
+     "Slovenia"
+    ],
+    [
+     "Lebanon",
+     "Lubnan"
+    ],
+    [
+     "Indonesia",
+     "Indonesia"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/hr.svg",
+   "xe": "This is the flag of Croatia.",
+   "xm": "Ini ialah bendera Croatia."
+  },
+  {
+   "k": "wgf-070",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Czechia",
+     "Czechia"
+    ],
+    [
+     "India",
+     "India"
+    ],
+    [
+     "Egypt",
+     "Mesir"
+    ],
+    [
+     "Israel",
+     "Israel"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/cz.svg",
+   "xe": "This is the flag of Czechia.",
+   "xm": "Ini ialah bendera Czechia."
+  },
+  {
+   "k": "wgf-071",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Venezuela",
+     "Venezuela"
+    ],
+    [
+     "Bolivia",
+     "Bolivia"
+    ],
+    [
+     "Nepal",
+     "Nepal"
+    ],
+    [
+     "China",
+     "China"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ve.svg",
+   "xe": "This is the flag of Venezuela.",
+   "xm": "Ini ialah bendera Venezuela."
+  },
+  {
+   "k": "wgf-072",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Algeria",
+     "Algeria"
+    ],
+    [
+     "Turkey",
+     "Turki"
+    ],
+    [
+     "Malaysia",
+     "Malaysia"
+    ],
+    [
+     "Egypt",
+     "Mesir"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/dz.svg",
+   "xe": "This is the flag of Algeria.",
+   "xm": "Ini ialah bendera Algeria."
+  },
+  {
+   "k": "wgf-073",
+   "t": "MC",
+   "d": "N",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Tunisia",
+     "Tunisia"
+    ],
+    [
+     "Mauritania",
+     "Mauritania"
+    ],
+    [
+     "Canada",
+     "Kanada"
+    ],
+    [
+     "Kenya",
+     "Kenya"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/tn.svg",
+   "xe": "This is the flag of Tunisia.",
+   "xm": "Ini ialah bendera Tunisia."
+  },
+  {
+   "k": "wgf-074",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Romania",
+     "Romania"
+    ],
+    [
+     "Myanmar",
+     "Myanmar"
+    ],
+    [
+     "Bosnia and Herzegovina",
+     "Bosnia dan Herzegovina"
+    ],
+    [
+     "North Macedonia",
+     "Macedonia Utara"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ro.svg",
+   "xe": "This is the flag of Romania.",
+   "xm": "Ini ialah bendera Romania."
+  },
+  {
+   "k": "wgf-075",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Chad",
+     "Chad"
+    ],
+    [
+     "Moldova",
+     "Moldova"
+    ],
+    [
+     "Turkmenistan",
+     "Turkmenistan"
+    ],
+    [
+     "Estonia",
+     "Estonia"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/td.svg",
+   "xe": "This is the flag of Chad.",
+   "xm": "Ini ialah bendera Chad."
+  },
+  {
+   "k": "wgf-076",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Andorra",
+     "Andorra"
+    ],
+    [
+     "Belarus",
+     "Belarus"
+    ],
+    [
+     "Liechtenstein",
+     "Liechtenstein"
+    ],
+    [
+     "San Marino",
+     "San Marino"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ad.svg",
+   "xe": "This is the flag of Andorra.",
+   "xm": "Ini ialah bendera Andorra."
+  },
+  {
+   "k": "wgf-077",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Moldova",
+     "Moldova"
+    ],
+    [
+     "San Marino",
+     "San Marino"
+    ],
+    [
+     "Belarus",
+     "Belarus"
+    ],
+    [
+     "Chad",
+     "Chad"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/md.svg",
+   "xe": "This is the flag of Moldova.",
+   "xm": "Ini ialah bendera Moldova."
+  },
+  {
+   "k": "wgf-078",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Monaco",
+     "Monaco"
+    ],
+    [
+     "Liechtenstein",
+     "Liechtenstein"
+    ],
+    [
+     "Singapore",
+     "Singapura"
+    ],
+    [
+     "San Marino",
+     "San Marino"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/mc.svg",
+   "xe": "This is the flag of Monaco.",
+   "xm": "Ini ialah bendera Monaco."
+  },
+  {
+   "k": "wgf-079",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Luxembourg",
+     "Luxembourg"
+    ],
+    [
+     "Russia",
+     "Rusia"
+    ],
+    [
+     "Croatia",
+     "Croatia"
+    ],
+    [
+     "Portugal",
+     "Portugal"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/lu.svg",
+   "xe": "This is the flag of Luxembourg.",
+   "xm": "Ini ialah bendera Luxembourg."
+  },
+  {
+   "k": "wgf-080",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Côte d'Ivoire",
+     "Pantai Gading"
+    ],
+    [
+     "Bulgaria",
+     "Bulgaria"
+    ],
+    [
+     "Nigeria",
+     "Nigeria"
+    ],
+    [
+     "Nicaragua",
+     "Nicaragua"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ci.svg",
+   "xe": "This is the flag of Côte d'Ivoire.",
+   "xm": "Ini ialah bendera Pantai Gading."
+  },
+  {
+   "k": "wgf-081",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Fiji",
+     "Fiji"
+    ],
+    [
+     "New Zealand",
+     "New Zealand"
+    ],
+    [
+     "United Kingdom",
+     "United Kingdom"
+    ],
+    [
+     "Tuvalu",
+     "Tuvalu"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/fj.svg",
+   "xe": "This is the flag of Fiji.",
+   "xm": "Ini ialah bendera Fiji."
+  },
+  {
+   "k": "wgf-082",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Ecuador",
+     "Ecuador"
+    ],
+    [
+     "Bolivia",
+     "Bolivia"
+    ],
+    [
+     "Belgium",
+     "Belgium"
+    ],
+    [
+     "Morocco",
+     "Maghribi"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ec.svg",
+   "xe": "This is the flag of Ecuador.",
+   "xm": "Ini ialah bendera Ecuador."
+  },
+  {
+   "k": "wgf-083",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Senegal",
+     "Senegal"
+    ],
+    [
+     "Guinea",
+     "Guinea"
+    ],
+    [
+     "Burkina Faso",
+     "Burkina Faso"
+    ],
+    [
+     "Equatorial Guinea",
+     "Guinea Khatulistiwa"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/sn.svg",
+   "xe": "This is the flag of Senegal.",
+   "xm": "Ini ialah bendera Senegal."
+  },
+  {
+   "k": "wgf-084",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Mali",
+     "Mali"
+    ],
+    [
+     "Ghana",
+     "Ghana"
+    ],
+    [
+     "Lithuania",
+     "Lithuania"
+    ],
+    [
+     "Ethiopia",
+     "Habsyah"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ml.svg",
+   "xe": "This is the flag of Mali.",
+   "xm": "Ini ialah bendera Mali."
+  },
+  {
+   "k": "wgf-085",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Guinea",
+     "Guinea"
+    ],
+    [
+     "Ghana",
+     "Ghana"
+    ],
+    [
+     "Senegal",
+     "Senegal"
+    ],
+    [
+     "Lithuania",
+     "Lithuania"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/gn.svg",
+   "xe": "This is the flag of Guinea.",
+   "xm": "Ini ialah bendera Guinea."
+  },
+  {
+   "k": "wgf-086",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Cameroon",
+     "Cameroon"
+    ],
+    [
+     "Central African Republic",
+     "Republik Afrika Tengah"
+    ],
+    [
+     "Angola",
+     "Angola"
+    ],
+    [
+     "DR Congo",
+     "Republik Demokratik Congo"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/cm.svg",
+   "xe": "This is the flag of Cameroon.",
+   "xm": "Ini ialah bendera Cameroon."
+  },
+  {
+   "k": "wgf-087",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Iceland",
+     "Iceland"
+    ],
+    [
+     "Finland",
+     "Finland"
+    ],
+    [
+     "Denmark",
+     "Denmark"
+    ],
+    [
+     "Sweden",
+     "Sweden"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/is.svg",
+   "xe": "This is the flag of Iceland.",
+   "xm": "Ini ialah bendera Iceland."
+  },
+  {
+   "k": "wgf-088",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Slovakia",
+     "Slovakia"
+    ],
+    [
+     "Netherlands",
+     "Belanda"
+    ],
+    [
+     "Croatia",
+     "Croatia"
+    ],
+    [
+     "Jordan",
+     "Jordan"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/sk.svg",
+   "xe": "This is the flag of Slovakia.",
+   "xm": "Ini ialah bendera Slovakia."
+  },
+  {
+   "k": "wgf-089",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Slovenia",
+     "Slovenia"
+    ],
+    [
+     "Croatia",
+     "Croatia"
+    ],
+    [
+     "Luxembourg",
+     "Luxembourg"
+    ],
+    [
+     "Serbia",
+     "Serbia"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/si.svg",
+   "xe": "This is the flag of Slovenia.",
+   "xm": "Ini ialah bendera Slovenia."
+  },
+  {
+   "k": "wgf-090",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Honduras",
+     "Honduras"
+    ],
+    [
+     "Argentina",
+     "Argentina"
+    ],
+    [
+     "Guatemala",
+     "Guatemala"
+    ],
+    [
+     "El Salvador",
+     "El Salvador"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/hn.svg",
+   "xe": "This is the flag of Honduras.",
+   "xm": "Ini ialah bendera Honduras."
+  },
+  {
+   "k": "wgf-091",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Nicaragua",
+     "Nicaragua"
+    ],
+    [
+     "India",
+     "India"
+    ],
+    [
+     "Italy",
+     "Itali"
+    ],
+    [
+     "Guatemala",
+     "Guatemala"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ni.svg",
+   "xe": "This is the flag of Nicaragua.",
+   "xm": "Ini ialah bendera Nicaragua."
+  },
+  {
+   "k": "wgf-092",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "El Salvador",
+     "El Salvador"
+    ],
+    [
+     "Honduras",
+     "Honduras"
+    ],
+    [
+     "Guatemala",
+     "Guatemala"
+    ],
+    [
+     "Argentina",
+     "Argentina"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/sv.svg",
+   "xe": "This is the flag of El Salvador.",
+   "xm": "Ini ialah bendera El Salvador."
+  },
+  {
+   "k": "wgf-093",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Guatemala",
+     "Guatemala"
+    ],
+    [
+     "El Salvador",
+     "El Salvador"
+    ],
+    [
+     "Argentina",
+     "Argentina"
+    ],
+    [
+     "Honduras",
+     "Honduras"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/gt.svg",
+   "xe": "This is the flag of Guatemala.",
+   "xm": "Ini ialah bendera Guatemala."
+  },
+  {
+   "k": "wgf-094",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Jordan",
+     "Jordan"
+    ],
+    [
+     "South Sudan",
+     "Sudan Selatan"
+    ],
+    [
+     "Libya",
+     "Libya"
+    ],
+    [
+     "United Arab Emirates",
+     "Emiriah Arab Bersatu"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/jo.svg",
+   "xe": "This is the flag of Jordan.",
+   "xm": "Ini ialah bendera Jordan."
+  },
+  {
+   "k": "wgf-095",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Libya",
+     "Libya"
+    ],
+    [
+     "United Arab Emirates",
+     "Emiriah Arab Bersatu"
+    ],
+    [
+     "Sudan",
+     "Sudan"
+    ],
+    [
+     "South Sudan",
+     "Sudan Selatan"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ly.svg",
+   "xe": "This is the flag of Libya.",
+   "xm": "Ini ialah bendera Libya."
+  },
+  {
+   "k": "wgf-096",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Ethiopia",
+     "Habsyah"
+    ],
+    [
+     "Guinea",
+     "Guinea"
+    ],
+    [
+     "Ghana",
+     "Ghana"
+    ],
+    [
+     "Lithuania",
+     "Lithuania"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/et.svg",
+   "xe": "This is the flag of Ethiopia.",
+   "xm": "Ini ialah bendera Habsyah."
+  },
+  {
+   "k": "wgf-097",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Ghana",
+     "Ghana"
+    ],
+    [
+     "Eswatini",
+     "Eswatini"
+    ],
+    [
+     "Rwanda",
+     "Rwanda"
+    ],
+    [
+     "Ethiopia",
+     "Habsyah"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/gh.svg",
+   "xe": "This is the flag of Ghana.",
+   "xm": "Ini ialah bendera Ghana."
+  },
+  {
+   "k": "wgf-098",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Tanzania",
+     "Tanzania"
+    ],
+    [
+     "Portugal",
+     "Portugal"
+    ],
+    [
+     "Angola",
+     "Angola"
+    ],
+    [
+     "Guinea",
+     "Guinea"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/tz.svg",
+   "xe": "This is the flag of Tanzania.",
+   "xm": "Ini ialah bendera Tanzania."
+  },
+  {
+   "k": "wgf-099",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Uganda",
+     "Uganda"
+    ],
+    [
+     "Uzbekistan",
+     "Uzbekistan"
+    ],
+    [
+     "Cape Verde",
+     "Tanjung Verde"
+    ],
+    [
+     "Myanmar",
+     "Myanmar"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ug.svg",
+   "xe": "This is the flag of Uganda.",
+   "xm": "Ini ialah bendera Uganda."
+  },
+  {
+   "k": "wgf-100",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Yemen",
+     "Yaman"
+    ],
+    [
+     "Namibia",
+     "Namibia"
+    ],
+    [
+     "Dominica",
+     "Dominica"
+    ],
+    [
+     "North Macedonia",
+     "Macedonia Utara"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ye.svg",
+   "xe": "This is the flag of Yemen.",
+   "xm": "Ini ialah bendera Yaman."
+  },
+  {
+   "k": "wgf-101",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Serbia",
+     "Serbia"
+    ],
+    [
+     "Luxembourg",
+     "Luxembourg"
+    ],
+    [
+     "Croatia",
+     "Croatia"
+    ],
+    [
+     "Slovenia",
+     "Slovenia"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/rs.svg",
+   "xe": "This is the flag of Serbia.",
+   "xm": "Ini ialah bendera Serbia."
+  },
+  {
+   "k": "wgf-102",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Bulgaria",
+     "Bulgaria"
+    ],
+    [
+     "Ireland",
+     "Ireland"
+    ],
+    [
+     "Iran",
+     "Iran"
+    ],
+    [
+     "Niger",
+     "Niger"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/bg.svg",
+   "xe": "This is the flag of Bulgaria.",
+   "xm": "Ini ialah bendera Bulgaria."
+  },
+  {
+   "k": "wgf-103",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Lithuania",
+     "Lithuania"
+    ],
+    [
+     "Colombia",
+     "Colombia"
+    ],
+    [
+     "Cameroon",
+     "Cameroon"
+    ],
+    [
+     "Guinea",
+     "Guinea"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/lt.svg",
+   "xe": "This is the flag of Lithuania.",
+   "xm": "Ini ialah bendera Lithuania."
+  },
+  {
+   "k": "wgf-104",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Latvia",
+     "Latvia"
+    ],
+    [
+     "Lebanon",
+     "Lubnan"
+    ],
+    [
+     "Botswana",
+     "Botswana"
+    ],
+    [
+     "Lesotho",
+     "Lesotho"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/lv.svg",
+   "xe": "This is the flag of Latvia.",
+   "xm": "Ini ialah bendera Latvia."
+  },
+  {
+   "k": "wgf-105",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Estonia",
+     "Estonia"
+    ],
+    [
+     "Austria",
+     "Austria"
+    ],
+    [
+     "Sierra Leone",
+     "Sierra Leone"
+    ],
+    [
+     "Lesotho",
+     "Lesotho"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ee.svg",
+   "xe": "This is the flag of Estonia.",
+   "xm": "Ini ialah bendera Estonia."
+  },
+  {
+   "k": "wgf-106",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Bolivia",
+     "Bolivia"
+    ],
+    [
+     "Colombia",
+     "Colombia"
+    ],
+    [
+     "Mali",
+     "Mali"
+    ],
+    [
+     "Cameroon",
+     "Cameroon"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/bo.svg",
+   "xe": "This is the flag of Bolivia.",
+   "xm": "Ini ialah bendera Bolivia."
+  },
+  {
+   "k": "wgf-107",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Paraguay",
+     "Paraguay"
+    ],
+    [
+     "Bahrain",
+     "Bahrain"
+    ],
+    [
+     "Algeria",
+     "Algeria"
+    ],
+    [
+     "Jordan",
+     "Jordan"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/py.svg",
+   "xe": "This is the flag of Paraguay.",
+   "xm": "Ini ialah bendera Paraguay."
+  },
+  {
+   "k": "wgf-108",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Uruguay",
+     "Uruguay"
+    ],
+    [
+     "Nicaragua",
+     "Nicaragua"
+    ],
+    [
+     "Hungary",
+     "Hungary"
+    ],
+    [
+     "Libya",
+     "Libya"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/uy.svg",
+   "xe": "This is the flag of Uruguay.",
+   "xm": "Ini ialah bendera Uruguay."
+  },
+  {
+   "k": "wgf-109",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Costa Rica",
+     "Costa Rica"
+    ],
+    [
+     "Russia",
+     "Rusia"
+    ],
+    [
+     "Mauritius",
+     "Mauritius"
+    ],
+    [
+     "Laos",
+     "Laos"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/cr.svg",
+   "xe": "This is the flag of Costa Rica.",
+   "xm": "Ini ialah bendera Costa Rica."
+  },
+  {
+   "k": "wgf-110",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Panama",
+     "Panama"
+    ],
+    [
+     "Liberia",
+     "Liberia"
+    ],
+    [
+     "Malaysia",
+     "Malaysia"
+    ],
+    [
+     "Chile",
+     "Chile"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/pa.svg",
+   "xe": "This is the flag of Panama.",
+   "xm": "Ini ialah bendera Panama."
+  },
+  {
+   "k": "wgf-111",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Dominican Republic",
+     "Republik Dominika"
+    ],
+    [
+     "Cuba",
+     "Cuba"
+    ],
+    [
+     "Malaysia",
+     "Malaysia"
+    ],
+    [
+     "United States",
+     "Amerika Syarikat"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/do.svg",
+   "xe": "This is the flag of Dominican Republic.",
+   "xm": "Ini ialah bendera Republik Dominika."
+  },
+  {
+   "k": "wgf-112",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Haiti",
+     "Haiti"
+    ],
+    [
+     "Liechtenstein",
+     "Liechtenstein"
+    ],
+    [
+     "Portugal",
+     "Portugal"
+    ],
+    [
+     "Morocco",
+     "Maghribi"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ht.svg",
+   "xe": "This is the flag of Haiti.",
+   "xm": "Ini ialah bendera Haiti."
+  },
+  {
+   "k": "wgf-113",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Kazakhstan",
+     "Kazakhstan"
+    ],
+    [
+     "Palau",
+     "Palau"
+    ],
+    [
+     "Uzbekistan",
+     "Uzbekistan"
+    ],
+    [
+     "Turkmenistan",
+     "Turkmenistan"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/kz.svg",
+   "xe": "This is the flag of Kazakhstan.",
+   "xm": "Ini ialah bendera Kazakhstan."
+  },
+  {
+   "k": "wgf-114",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Uzbekistan",
+     "Uzbekistan"
+    ],
+    [
+     "Bahamas",
+     "Bahamas"
+    ],
+    [
+     "Palestine",
+     "Palestin"
+    ],
+    [
+     "Palau",
+     "Palau"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/uz.svg",
+   "xe": "This is the flag of Uzbekistan.",
+   "xm": "Ini ialah bendera Uzbekistan."
+  },
+  {
+   "k": "wgf-115",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Georgia",
+     "Georgia"
+    ],
+    [
+     "Tonga",
+     "Tonga"
+    ],
+    [
+     "United Kingdom",
+     "United Kingdom"
+    ],
+    [
+     "Switzerland",
+     "Switzerland"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ge.svg",
+   "xe": "This is the flag of Georgia.",
+   "xm": "Ini ialah bendera Georgia."
+  },
+  {
+   "k": "wgf-116",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Armenia",
+     "Armenia"
+    ],
+    [
+     "Lithuania",
+     "Lithuania"
+    ],
+    [
+     "Colombia",
+     "Colombia"
+    ],
+    [
+     "Georgia",
+     "Georgia"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/am.svg",
+   "xe": "This is the flag of Armenia.",
+   "xm": "Ini ialah bendera Armenia."
+  },
+  {
+   "k": "wgf-117",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Azerbaijan",
+     "Azerbaijan"
+    ],
+    [
+     "Palestine",
+     "Palestin"
+    ],
+    [
+     "Uzbekistan",
+     "Uzbekistan"
+    ],
+    [
+     "Kazakhstan",
+     "Kazakhstan"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/az.svg",
+   "xe": "This is the flag of Azerbaijan.",
+   "xm": "Ini ialah bendera Azerbaijan."
+  },
+  {
+   "k": "wgf-118",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Papua New Guinea",
+     "Papua New Guinea"
+    ],
+    [
+     "Trinidad and Tobago",
+     "Trinidad dan Tobago"
+    ],
+    [
+     "Saint Kitts and Nevis",
+     "Saint Kitts dan Nevis"
+    ],
+    [
+     "Antigua and Barbuda",
+     "Antigua dan Barbuda"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/pg.svg",
+   "xe": "This is the flag of Papua New Guinea.",
+   "xm": "Ini ialah bendera Papua New Guinea."
+  },
+  {
+   "k": "wgf-119",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Oman",
+     "Oman"
+    ],
+    [
+     "Cyprus",
+     "Cyprus"
+    ],
+    [
+     "United Arab Emirates",
+     "Emiriah Arab Bersatu"
+    ],
+    [
+     "Bahrain",
+     "Bahrain"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/om.svg",
+   "xe": "This is the flag of Oman.",
+   "xm": "Ini ialah bendera Oman."
+  },
+  {
+   "k": "wgf-120",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Bahrain",
+     "Bahrain"
+    ],
+    [
+     "Cyprus",
+     "Cyprus"
+    ],
+    [
+     "Oman",
+     "Oman"
+    ],
+    [
+     "Belarus",
+     "Belarus"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/bh.svg",
+   "xe": "This is the flag of Bahrain.",
+   "xm": "Ini ialah bendera Bahrain."
+  },
+  {
+   "k": "wgf-121",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Malta",
+     "Malta"
+    ],
+    [
+     "Oman",
+     "Oman"
+    ],
+    [
+     "Cyprus",
+     "Cyprus"
+    ],
+    [
+     "United Arab Emirates",
+     "Emiriah Arab Bersatu"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/mt.svg",
+   "xe": "This is the flag of Malta.",
+   "xm": "Ini ialah bendera Malta."
+  },
+  {
+   "k": "wgf-122",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Cyprus",
+     "Cyprus"
+    ],
+    [
+     "United Arab Emirates",
+     "Emiriah Arab Bersatu"
+    ],
+    [
+     "Qatar",
+     "Qatar"
+    ],
+    [
+     "Oman",
+     "Oman"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/cy.svg",
+   "xe": "This is the flag of Cyprus.",
+   "xm": "Ini ialah bendera Cyprus."
+  },
+  {
+   "k": "wgf-123",
+   "t": "MC",
+   "d": "H",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Albania",
+     "Albania"
+    ],
+    [
+     "Kiribati",
+     "Kiribati"
+    ],
+    [
+     "Bosnia and Herzegovina",
+     "Bosnia dan Herzegovina"
+    ],
+    [
+     "North Macedonia",
+     "Macedonia Utara"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/al.svg",
+   "xe": "This is the flag of Albania.",
+   "xm": "Ini ialah bendera Albania."
+  },
+  {
+   "k": "wgf-124",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Tajikistan",
+     "Tajikistan"
+    ],
+    [
+     "Ireland",
+     "Ireland"
+    ],
+    [
+     "Hungary",
+     "Hungary"
+    ],
+    [
+     "Niger",
+     "Niger"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/tj.svg",
+   "xe": "This is the flag of Tajikistan.",
+   "xm": "Ini ialah bendera Tajikistan."
+  },
+  {
+   "k": "wgf-125",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Turkmenistan",
+     "Turkmenistan"
+    ],
+    [
+     "Azerbaijan",
+     "Azerbaijan"
+    ],
+    [
+     "Bahamas",
+     "Bahamas"
+    ],
+    [
+     "Palau",
+     "Palau"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/tm.svg",
+   "xe": "This is the flag of Turkmenistan.",
+   "xm": "Ini ialah bendera Turkmenistan."
+  },
+  {
+   "k": "wgf-126",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Bhutan",
+     "Bhutan"
+    ],
+    [
+     "Seychelles",
+     "Seychelles"
+    ],
+    [
+     "Sudan",
+     "Sudan"
+    ],
+    [
+     "Djibouti",
+     "Djibouti"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/bt.svg",
+   "xe": "This is the flag of Bhutan.",
+   "xm": "Ini ialah bendera Bhutan."
+  },
+  {
+   "k": "wgf-127",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Eritrea",
+     "Eritrea"
+    ],
+    [
+     "Somalia",
+     "Somalia"
+    ],
+    [
+     "Comoros",
+     "Comoros"
+    ],
+    [
+     "Djibouti",
+     "Djibouti"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/er.svg",
+   "xe": "This is the flag of Eritrea.",
+   "xm": "Ini ialah bendera Eritrea."
+  },
+  {
+   "k": "wgf-128",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Djibouti",
+     "Djibouti"
+    ],
+    [
+     "Comoros",
+     "Comoros"
+    ],
+    [
+     "Sudan",
+     "Sudan"
+    ],
+    [
+     "Bhutan",
+     "Bhutan"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/dj.svg",
+   "xe": "This is the flag of Djibouti.",
+   "xm": "Ini ialah bendera Djibouti."
+  },
+  {
+   "k": "wgf-129",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Comoros",
+     "Comoros"
+    ],
+    [
+     "Eritrea",
+     "Eritrea"
+    ],
+    [
+     "Somalia",
+     "Somalia"
+    ],
+    [
+     "Bhutan",
+     "Bhutan"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/km.svg",
+   "xe": "This is the flag of Comoros.",
+   "xm": "Ini ialah bendera Comoros."
+  },
+  {
+   "k": "wgf-130",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Seychelles",
+     "Seychelles"
+    ],
+    [
+     "Sudan",
+     "Sudan"
+    ],
+    [
+     "Comoros",
+     "Comoros"
+    ],
+    [
+     "Somalia",
+     "Somalia"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/sc.svg",
+   "xe": "This is the flag of Seychelles.",
+   "xm": "Ini ialah bendera Seychelles."
+  },
+  {
+   "k": "wgf-131",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Mauritius",
+     "Mauritius"
+    ],
+    [
+     "Laos",
+     "Laos"
+    ],
+    [
+     "Costa Rica",
+     "Costa Rica"
+    ],
+    [
+     "Russia",
+     "Rusia"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/mu.svg",
+   "xe": "This is the flag of Mauritius.",
+   "xm": "Ini ialah bendera Mauritius."
+  },
+  {
+   "k": "wgf-132",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Maldives",
+     "Maldives"
+    ],
+    [
+     "Pakistan",
+     "Pakistan"
+    ],
+    [
+     "Turkey",
+     "Turki"
+    ],
+    [
+     "Mauritania",
+     "Mauritania"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/mv.svg",
+   "xe": "This is the flag of Maldives.",
+   "xm": "Ini ialah bendera Maldives."
+  },
+  {
+   "k": "wgf-133",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Tuvalu",
+     "Tuvalu"
+    ],
+    [
+     "Fiji",
+     "Fiji"
+    ],
+    [
+     "United Kingdom",
+     "United Kingdom"
+    ],
+    [
+     "Australia",
+     "Australia"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/tv.svg",
+   "xe": "This is the flag of Tuvalu.",
+   "xm": "Ini ialah bendera Tuvalu."
+  },
+  {
+   "k": "wgf-134",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Kiribati",
+     "Kiribati"
+    ],
+    [
+     "Montenegro",
+     "Montenegro"
+    ],
+    [
+     "Bosnia and Herzegovina",
+     "Bosnia dan Herzegovina"
+    ],
+    [
+     "Albania",
+     "Albania"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ki.svg",
+   "xe": "This is the flag of Kiribati.",
+   "xm": "Ini ialah bendera Kiribati."
+  },
+  {
+   "k": "wgf-135",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Vanuatu",
+     "Vanuatu"
+    ],
+    [
+     "Marshall Islands",
+     "Kepulauan Marshall"
+    ],
+    [
+     "Nauru",
+     "Nauru"
+    ],
+    [
+     "Samoa",
+     "Samoa"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/vu.svg",
+   "xe": "This is the flag of Vanuatu.",
+   "xm": "Ini ialah bendera Vanuatu."
+  },
+  {
+   "k": "wgf-136",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Nauru",
+     "Nauru"
+    ],
+    [
+     "Saint Kitts and Nevis",
+     "Saint Kitts dan Nevis"
+    ],
+    [
+     "Micronesia",
+     "Mikronesia"
+    ],
+    [
+     "Samoa",
+     "Samoa"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/nr.svg",
+   "xe": "This is the flag of Nauru.",
+   "xm": "Ini ialah bendera Nauru."
+  },
+  {
+   "k": "wgf-137",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Palau",
+     "Palau"
+    ],
+    [
+     "Kazakhstan",
+     "Kazakhstan"
+    ],
+    [
+     "Uzbekistan",
+     "Uzbekistan"
+    ],
+    [
+     "Bahamas",
+     "Bahamas"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/pw.svg",
+   "xe": "This is the flag of Palau.",
+   "xm": "Ini ialah bendera Palau."
+  },
+  {
+   "k": "wgf-138",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Marshall Islands",
+     "Kepulauan Marshall"
+    ],
+    [
+     "Saint Kitts and Nevis",
+     "Saint Kitts dan Nevis"
+    ],
+    [
+     "Nauru",
+     "Nauru"
+    ],
+    [
+     "Samoa",
+     "Samoa"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/mh.svg",
+   "xe": "This is the flag of Marshall Islands.",
+   "xm": "Ini ialah bendera Kepulauan Marshall."
+  },
+  {
+   "k": "wgf-139",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Micronesia",
+     "Mikronesia"
+    ],
+    [
+     "Nauru",
+     "Nauru"
+    ],
+    [
+     "Vanuatu",
+     "Vanuatu"
+    ],
+    [
+     "Palau",
+     "Palau"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/fm.svg",
+   "xe": "This is the flag of Micronesia.",
+   "xm": "Ini ialah bendera Mikronesia."
+  },
+  {
+   "k": "wgf-140",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Samoa",
+     "Samoa"
+    ],
+    [
+     "Marshall Islands",
+     "Kepulauan Marshall"
+    ],
+    [
+     "Saint Kitts and Nevis",
+     "Saint Kitts dan Nevis"
+    ],
+    [
+     "Nauru",
+     "Nauru"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ws.svg",
+   "xe": "This is the flag of Samoa.",
+   "xm": "Ini ialah bendera Samoa."
+  },
+  {
+   "k": "wgf-141",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Tonga",
+     "Tonga"
+    ],
+    [
+     "Denmark",
+     "Denmark"
+    ],
+    [
+     "Switzerland",
+     "Switzerland"
+    ],
+    [
+     "United Kingdom",
+     "United Kingdom"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/to.svg",
+   "xe": "This is the flag of Tonga.",
+   "xm": "Ini ialah bendera Tonga."
+  },
+  {
+   "k": "wgf-142",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Solomon Islands",
+     "Kepulauan Solomon"
+    ],
+    [
+     "Antigua and Barbuda",
+     "Antigua dan Barbuda"
+    ],
+    [
+     "Trinidad and Tobago",
+     "Trinidad dan Tobago"
+    ],
+    [
+     "Saint Kitts and Nevis",
+     "Saint Kitts dan Nevis"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/sb.svg",
+   "xe": "This is the flag of Solomon Islands.",
+   "xm": "Ini ialah bendera Kepulauan Solomon."
+  },
+  {
+   "k": "wgf-143",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Burkina Faso",
+     "Burkina Faso"
+    ],
+    [
+     "Angola",
+     "Angola"
+    ],
+    [
+     "Zambia",
+     "Zambia"
+    ],
+    [
+     "Ghana",
+     "Ghana"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/bf.svg",
+   "xe": "This is the flag of Burkina Faso.",
+   "xm": "Ini ialah bendera Burkina Faso."
+  },
+  {
+   "k": "wgf-144",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Benin",
+     "Benin"
+    ],
+    [
+     "Gambia",
+     "Gambia"
+    ],
+    [
+     "Guinea-Bissau",
+     "Guinea-Bissau"
+    ],
+    [
+     "Burkina Faso",
+     "Burkina Faso"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/bj.svg",
+   "xe": "This is the flag of Benin.",
+   "xm": "Ini ialah bendera Benin."
+  },
+  {
+   "k": "wgf-145",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Togo",
+     "Togo"
+    ],
+    [
+     "Cameroon",
+     "Cameroon"
+    ],
+    [
+     "Zambia",
+     "Zambia"
+    ],
+    [
+     "Cape Verde",
+     "Tanjung Verde"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/tg.svg",
+   "xe": "This is the flag of Togo.",
+   "xm": "Ini ialah bendera Togo."
+  },
+  {
+   "k": "wgf-146",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Niger",
+     "Niger"
+    ],
+    [
+     "Hungary",
+     "Hungary"
+    ],
+    [
+     "Tajikistan",
+     "Tajikistan"
+    ],
+    [
+     "Ireland",
+     "Ireland"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ne.svg",
+   "xe": "This is the flag of Niger.",
+   "xm": "Ini ialah bendera Niger."
+  },
+  {
+   "k": "wgf-147",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Central African Republic",
+     "Republik Afrika Tengah"
+    ],
+    [
+     "Madagascar",
+     "Madagascar"
+    ],
+    [
+     "Cameroon",
+     "Cameroon"
+    ],
+    [
+     "Eswatini",
+     "Eswatini"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/cf.svg",
+   "xe": "This is the flag of Central African Republic.",
+   "xm": "Ini ialah bendera Republik Afrika Tengah."
+  },
+  {
+   "k": "wgf-148",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Equatorial Guinea",
+     "Guinea Khatulistiwa"
+    ],
+    [
+     "Cameroon",
+     "Cameroon"
+    ],
+    [
+     "Eswatini",
+     "Eswatini"
+    ],
+    [
+     "Burundi",
+     "Burundi"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/gq.svg",
+   "xe": "This is the flag of Equatorial Guinea.",
+   "xm": "Ini ialah bendera Guinea Khatulistiwa."
+  },
+  {
+   "k": "wgf-149",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Gabon",
+     "Gabon"
+    ],
+    [
+     "North Korea",
+     "Korea Utara"
+    ],
+    [
+     "Botswana",
+     "Botswana"
+    ],
+    [
+     "Lebanon",
+     "Lubnan"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ga.svg",
+   "xe": "This is the flag of Gabon.",
+   "xm": "Ini ialah bendera Gabon."
+  },
+  {
+   "k": "wgf-150",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Republic of the Congo",
+     "Republik Congo"
+    ],
+    [
+     "São Tomé and Príncipe",
+     "São Tomé dan Príncipe"
+    ],
+    [
+     "Eswatini",
+     "Eswatini"
+    ],
+    [
+     "Senegal",
+     "Senegal"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/cg.svg",
+   "xe": "This is the flag of Republic of the Congo.",
+   "xm": "Ini ialah bendera Republik Congo."
+  },
+  {
+   "k": "wgf-151",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "DR Congo",
+     "Republik Demokratik Congo"
+    ],
+    [
+     "Cameroon",
+     "Cameroon"
+    ],
+    [
+     "Gambia",
+     "Gambia"
+    ],
+    [
+     "Malawi",
+     "Malawi"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/cd.svg",
+   "xe": "This is the flag of DR Congo.",
+   "xm": "Ini ialah bendera Republik Demokratik Congo."
+  },
+  {
+   "k": "wgf-152",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Lesotho",
+     "Lesotho"
+    ],
+    [
+     "Gabon",
+     "Gabon"
+    ],
+    [
+     "Latvia",
+     "Latvia"
+    ],
+    [
+     "Botswana",
+     "Botswana"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ls.svg",
+   "xe": "This is the flag of Lesotho.",
+   "xm": "Ini ialah bendera Lesotho."
+  },
+  {
+   "k": "wgf-153",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Eswatini",
+     "Eswatini"
+    ],
+    [
+     "DR Congo",
+     "Republik Demokratik Congo"
+    ],
+    [
+     "Angola",
+     "Angola"
+    ],
+    [
+     "Cameroon",
+     "Cameroon"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/sz.svg",
+   "xe": "This is the flag of Eswatini.",
+   "xm": "Ini ialah bendera Eswatini."
+  },
+  {
+   "k": "wgf-154",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Botswana",
+     "Botswana"
+    ],
+    [
+     "Austria",
+     "Austria"
+    ],
+    [
+     "Lesotho",
+     "Lesotho"
+    ],
+    [
+     "Gabon",
+     "Gabon"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/bw.svg",
+   "xe": "This is the flag of Botswana.",
+   "xm": "Ini ialah bendera Botswana."
+  },
+  {
+   "k": "wgf-155",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Namibia",
+     "Namibia"
+    ],
+    [
+     "Senegal",
+     "Senegal"
+    ],
+    [
+     "São Tomé and Príncipe",
+     "São Tomé dan Príncipe"
+    ],
+    [
+     "DR Congo",
+     "Republik Demokratik Congo"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/na.svg",
+   "xe": "This is the flag of Namibia.",
+   "xm": "Ini ialah bendera Namibia."
+  },
+  {
+   "k": "wgf-156",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Zambia",
+     "Zambia"
+    ],
+    [
+     "Ghana",
+     "Ghana"
+    ],
+    [
+     "Gambia",
+     "Gambia"
+    ],
+    [
+     "Angola",
+     "Angola"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/zm.svg",
+   "xe": "This is the flag of Zambia.",
+   "xm": "Ini ialah bendera Zambia."
+  },
+  {
+   "k": "wgf-157",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Zimbabwe",
+     "Zimbabwe"
+    ],
+    [
+     "Madagascar",
+     "Madagascar"
+    ],
+    [
+     "DR Congo",
+     "Republik Demokratik Congo"
+    ],
+    [
+     "Republic of the Congo",
+     "Republik Congo"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/zw.svg",
+   "xe": "This is the flag of Zimbabwe.",
+   "xm": "Ini ialah bendera Zimbabwe."
+  },
+  {
+   "k": "wgf-158",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Malawi",
+     "Malawi"
+    ],
+    [
+     "Eswatini",
+     "Eswatini"
+    ],
+    [
+     "Cameroon",
+     "Cameroon"
+    ],
+    [
+     "Zimbabwe",
+     "Zimbabwe"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/mw.svg",
+   "xe": "This is the flag of Malawi.",
+   "xm": "Ini ialah bendera Malawi."
+  },
+  {
+   "k": "wgf-159",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Mozambique",
+     "Mozambique"
+    ],
+    [
+     "Gambia",
+     "Gambia"
+    ],
+    [
+     "Equatorial Guinea",
+     "Guinea Khatulistiwa"
+    ],
+    [
+     "Madagascar",
+     "Madagascar"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/mz.svg",
+   "xe": "This is the flag of Mozambique.",
+   "xm": "Ini ialah bendera Mozambique."
+  },
+  {
+   "k": "wgf-160",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Angola",
+     "Angola"
+    ],
+    [
+     "Republic of the Congo",
+     "Republik Congo"
+    ],
+    [
+     "Madagascar",
+     "Madagascar"
+    ],
+    [
+     "Ghana",
+     "Ghana"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ao.svg",
+   "xe": "This is the flag of Angola.",
+   "xm": "Ini ialah bendera Angola."
+  },
+  {
+   "k": "wgf-161",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "São Tomé and Príncipe",
+     "São Tomé dan Príncipe"
+    ],
+    [
+     "Namibia",
+     "Namibia"
+    ],
+    [
+     "Rwanda",
+     "Rwanda"
+    ],
+    [
+     "Equatorial Guinea",
+     "Guinea Khatulistiwa"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/st.svg",
+   "xe": "This is the flag of São Tomé and Príncipe.",
+   "xm": "Ini ialah bendera São Tomé dan Príncipe."
+  },
+  {
+   "k": "wgf-162",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Cape Verde",
+     "Tanjung Verde"
+    ],
+    [
+     "Cameroon",
+     "Cameroon"
+    ],
+    [
+     "Burkina Faso",
+     "Burkina Faso"
+    ],
+    [
+     "São Tomé and Príncipe",
+     "São Tomé dan Príncipe"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/cv.svg",
+   "xe": "This is the flag of Cape Verde.",
+   "xm": "Ini ialah bendera Tanjung Verde."
+  },
+  {
+   "k": "wgf-163",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Guinea-Bissau",
+     "Guinea-Bissau"
+    ],
+    [
+     "Zimbabwe",
+     "Zimbabwe"
+    ],
+    [
+     "Burkina Faso",
+     "Burkina Faso"
+    ],
+    [
+     "Burundi",
+     "Burundi"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/gw.svg",
+   "xe": "This is the flag of Guinea-Bissau.",
+   "xm": "Ini ialah bendera Guinea-Bissau."
+  },
+  {
+   "k": "wgf-164",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Sierra Leone",
+     "Sierra Leone"
+    ],
+    [
+     "Laos",
+     "Laos"
+    ],
+    [
+     "Lebanon",
+     "Lubnan"
+    ],
+    [
+     "North Korea",
+     "Korea Utara"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/sl.svg",
+   "xe": "This is the flag of Sierra Leone.",
+   "xm": "Ini ialah bendera Sierra Leone."
+  },
+  {
+   "k": "wgf-165",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Liberia",
+     "Liberia"
+    ],
+    [
+     "Malaysia",
+     "Malaysia"
+    ],
+    [
+     "Dominican Republic",
+     "Republik Dominika"
+    ],
+    [
+     "Cuba",
+     "Cuba"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/lr.svg",
+   "xe": "This is the flag of Liberia.",
+   "xm": "Ini ialah bendera Liberia."
+  },
+  {
+   "k": "wgf-166",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Barbados",
+     "Barbados"
+    ],
+    [
+     "Solomon Islands",
+     "Kepulauan Solomon"
+    ],
+    [
+     "Saint Kitts and Nevis",
+     "Saint Kitts dan Nevis"
+    ],
+    [
+     "Papua New Guinea",
+     "Papua New Guinea"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/bb.svg",
+   "xe": "This is the flag of Barbados.",
+   "xm": "Ini ialah bendera Barbados."
+  },
+  {
+   "k": "wgf-167",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Trinidad and Tobago",
+     "Trinidad dan Tobago"
+    ],
+    [
+     "Barbados",
+     "Barbados"
+    ],
+    [
+     "Antigua and Barbuda",
+     "Antigua dan Barbuda"
+    ],
+    [
+     "Solomon Islands",
+     "Kepulauan Solomon"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/tt.svg",
+   "xe": "This is the flag of Trinidad and Tobago.",
+   "xm": "Ini ialah bendera Trinidad dan Tobago."
+  },
+  {
+   "k": "wgf-168",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Grenada",
+     "Grenada"
+    ],
+    [
+     "Bahamas",
+     "Bahamas"
+    ],
+    [
+     "Jamaica",
+     "Jamaica"
+    ],
+    [
+     "Guyana",
+     "Guyana"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/gd.svg",
+   "xe": "This is the flag of Grenada.",
+   "xm": "Ini ialah bendera Grenada."
+  },
+  {
+   "k": "wgf-169",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Saint Lucia",
+     "Saint Lucia"
+    ],
+    [
+     "Dominica",
+     "Dominica"
+    ],
+    [
+     "Belize",
+     "Belize"
+    ],
+    [
+     "Suriname",
+     "Suriname"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/lc.svg",
+   "xe": "This is the flag of Saint Lucia.",
+   "xm": "Ini ialah bendera Saint Lucia."
+  },
+  {
+   "k": "wgf-170",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Belize",
+     "Belize"
+    ],
+    [
+     "Grenada",
+     "Grenada"
+    ],
+    [
+     "Guyana",
+     "Guyana"
+    ],
+    [
+     "Saint Lucia",
+     "Saint Lucia"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/bz.svg",
+   "xe": "This is the flag of Belize.",
+   "xm": "Ini ialah bendera Belize."
+  },
+  {
+   "k": "wgf-171",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Guyana",
+     "Guyana"
+    ],
+    [
+     "Grenada",
+     "Grenada"
+    ],
+    [
+     "Belize",
+     "Belize"
+    ],
+    [
+     "Bahamas",
+     "Bahamas"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/gy.svg",
+   "xe": "This is the flag of Guyana.",
+   "xm": "Ini ialah bendera Guyana."
+  },
+  {
+   "k": "wgf-172",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Suriname",
+     "Suriname"
+    ],
+    [
+     "Belize",
+     "Belize"
+    ],
+    [
+     "Dominica",
+     "Dominica"
+    ],
+    [
+     "Jamaica",
+     "Jamaica"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/sr.svg",
+   "xe": "This is the flag of Suriname.",
+   "xm": "Ini ialah bendera Suriname."
+  },
+  {
+   "k": "wgf-173",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Bahamas",
+     "Bahamas"
+    ],
+    [
+     "Palestine",
+     "Palestin"
+    ],
+    [
+     "Jamaica",
+     "Jamaica"
+    ],
+    [
+     "Guyana",
+     "Guyana"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/bs.svg",
+   "xe": "This is the flag of Bahamas.",
+   "xm": "Ini ialah bendera Bahamas."
+  },
+  {
+   "k": "wgf-174",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Antigua and Barbuda",
+     "Antigua dan Barbuda"
+    ],
+    [
+     "Saint Kitts and Nevis",
+     "Saint Kitts dan Nevis"
+    ],
+    [
+     "Barbados",
+     "Barbados"
+    ],
+    [
+     "Solomon Islands",
+     "Kepulauan Solomon"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ag.svg",
+   "xe": "This is the flag of Antigua and Barbuda.",
+   "xm": "Ini ialah bendera Antigua dan Barbuda."
+  },
+  {
+   "k": "wgf-175",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Dominica",
+     "Dominica"
+    ],
+    [
+     "Saint Lucia",
+     "Saint Lucia"
+    ],
+    [
+     "Suriname",
+     "Suriname"
+    ],
+    [
+     "Bahamas",
+     "Bahamas"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/dm.svg",
+   "xe": "This is the flag of Dominica.",
+   "xm": "Ini ialah bendera Dominica."
+  },
+  {
+   "k": "wgf-176",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Saint Kitts and Nevis",
+     "Saint Kitts dan Nevis"
+    ],
+    [
+     "Nauru",
+     "Nauru"
+    ],
+    [
+     "Barbados",
+     "Barbados"
+    ],
+    [
+     "Marshall Islands",
+     "Kepulauan Marshall"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/kn.svg",
+   "xe": "This is the flag of Saint Kitts and Nevis.",
+   "xm": "Ini ialah bendera Saint Kitts dan Nevis."
+  },
+  {
+   "k": "wgf-177",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Rwanda",
+     "Rwanda"
+    ],
+    [
+     "Republic of the Congo",
+     "Republik Congo"
+    ],
+    [
+     "Cape Verde",
+     "Tanjung Verde"
+    ],
+    [
+     "Guinea-Bissau",
+     "Guinea-Bissau"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/rw.svg",
+   "xe": "This is the flag of Rwanda.",
+   "xm": "Ini ialah bendera Rwanda."
+  },
+  {
+   "k": "wgf-178",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Burundi",
+     "Burundi"
+    ],
+    [
+     "Mozambique",
+     "Mozambique"
+    ],
+    [
+     "Togo",
+     "Togo"
+    ],
+    [
+     "Equatorial Guinea",
+     "Guinea Khatulistiwa"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/bi.svg",
+   "xe": "This is the flag of Burundi.",
+   "xm": "Ini ialah bendera Burundi."
+  },
+  {
+   "k": "wgf-179",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Somalia",
+     "Somalia"
+    ],
+    [
+     "Bhutan",
+     "Bhutan"
+    ],
+    [
+     "Djibouti",
+     "Djibouti"
+    ],
+    [
+     "Sudan",
+     "Sudan"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/so.svg",
+   "xe": "This is the flag of Somalia.",
+   "xm": "Ini ialah bendera Somalia."
+  },
+  {
+   "k": "wgf-180",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Sudan",
+     "Sudan"
+    ],
+    [
+     "Comoros",
+     "Comoros"
+    ],
+    [
+     "Seychelles",
+     "Seychelles"
+    ],
+    [
+     "Bhutan",
+     "Bhutan"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/sd.svg",
+   "xe": "This is the flag of Sudan.",
+   "xm": "Ini ialah bendera Sudan."
+  },
+  {
+   "k": "wgf-181",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "South Sudan",
+     "Sudan Selatan"
+    ],
+    [
+     "Kuwait",
+     "Kuwait"
+    ],
+    [
+     "Libya",
+     "Libya"
+    ],
+    [
+     "Sudan",
+     "Sudan"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ss.svg",
+   "xe": "This is the flag of South Sudan.",
+   "xm": "Ini ialah bendera Sudan Selatan."
+  },
+  {
+   "k": "wgf-182",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Gambia",
+     "Gambia"
+    ],
+    [
+     "Eswatini",
+     "Eswatini"
+    ],
+    [
+     "Zimbabwe",
+     "Zimbabwe"
+    ],
+    [
+     "Mozambique",
+     "Mozambique"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/gm.svg",
+   "xe": "This is the flag of Gambia.",
+   "xm": "Ini ialah bendera Gambia."
+  },
+  {
+   "k": "wgf-183",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Mauritania",
+     "Mauritania"
+    ],
+    [
+     "Pakistan",
+     "Pakistan"
+    ],
+    [
+     "Maldives",
+     "Maldives"
+    ],
+    [
+     "Tunisia",
+     "Tunisia"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/mr.svg",
+   "xe": "This is the flag of Mauritania.",
+   "xm": "Ini ialah bendera Mauritania."
+  },
+  {
+   "k": "wgf-184",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Madagascar",
+     "Madagascar"
+    ],
+    [
+     "Gambia",
+     "Gambia"
+    ],
+    [
+     "Mozambique",
+     "Mozambique"
+    ],
+    [
+     "Central African Republic",
+     "Republik Afrika Tengah"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/mg.svg",
+   "xe": "This is the flag of Madagascar.",
+   "xm": "Ini ialah bendera Madagascar."
+  },
+  {
+   "k": "wgf-185",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Montenegro",
+     "Montenegro"
+    ],
+    [
+     "Bosnia and Herzegovina",
+     "Bosnia dan Herzegovina"
+    ],
+    [
+     "Kiribati",
+     "Kiribati"
+    ],
+    [
+     "North Macedonia",
+     "Macedonia Utara"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/me.svg",
+   "xe": "This is the flag of Montenegro.",
+   "xm": "Ini ialah bendera Montenegro."
+  },
+  {
+   "k": "wgf-186",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "North Macedonia",
+     "Macedonia Utara"
+    ],
+    [
+     "Bosnia and Herzegovina",
+     "Bosnia dan Herzegovina"
+    ],
+    [
+     "Kiribati",
+     "Kiribati"
+    ],
+    [
+     "Montenegro",
+     "Montenegro"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/mk.svg",
+   "xe": "This is the flag of North Macedonia.",
+   "xm": "Ini ialah bendera Macedonia Utara."
+  },
+  {
+   "k": "wgf-187",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Bosnia and Herzegovina",
+     "Bosnia dan Herzegovina"
+    ],
+    [
+     "Montenegro",
+     "Montenegro"
+    ],
+    [
+     "North Macedonia",
+     "Macedonia Utara"
+    ],
+    [
+     "Kiribati",
+     "Kiribati"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/ba.svg",
+   "xe": "This is the flag of Bosnia and Herzegovina.",
+   "xm": "Ini ialah bendera Bosnia dan Herzegovina."
+  },
+  {
+   "k": "wgf-188",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Belarus",
+     "Belarus"
+    ],
+    [
+     "San Marino",
+     "San Marino"
+    ],
+    [
+     "Oman",
+     "Oman"
+    ],
+    [
+     "Malta",
+     "Malta"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/by.svg",
+   "xe": "This is the flag of Belarus.",
+   "xm": "Ini ialah bendera Belarus."
+  },
+  {
+   "k": "wgf-189",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "Liechtenstein",
+     "Liechtenstein"
+    ],
+    [
+     "San Marino",
+     "San Marino"
+    ],
+    [
+     "Moldova",
+     "Moldova"
+    ],
+    [
+     "Belarus",
+     "Belarus"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/li.svg",
+   "xe": "This is the flag of Liechtenstein.",
+   "xm": "Ini ialah bendera Liechtenstein."
+  },
+  {
+   "k": "wgf-190",
+   "t": "MC",
+   "d": "X",
+   "en": "Which country does this flag belong to?",
+   "ms": "Bendera ini milik negara mana?",
+   "o": [
+    [
+     "San Marino",
+     "San Marino"
+    ],
+    [
+     "Liechtenstein",
+     "Liechtenstein"
+    ],
+    [
+     "Andorra",
+     "Andorra"
+    ],
+    [
+     "Monaco",
+     "Monaco"
+    ]
+   ],
+   "a": 0,
+   "img": "/flags/sm.svg",
+   "xe": "This is the flag of San Marino.",
+   "xm": "Ini ialah bendera San Marino."
+  }
+ ]
+}

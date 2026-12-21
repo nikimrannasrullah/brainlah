@@ -51,7 +51,7 @@ export function HostQuestion({ view, offsetRef }: { view: HostRoomView; offsetRe
           )}
         </div>
         {q.imageReference && (
-          <img src={q.imageReference} alt="" className="max-h-[30vh] rounded-2xl object-contain" />
+          <img src={q.imageReference} alt="" className="h-[30vh] max-w-full rounded-2xl object-contain shadow-xl ring-1 ring-white/20" />
         )}
         <h1 className={`max-w-5xl px-24 font-extrabold leading-tight ${textSize}`} data-testid="question-text">
           {q.text}

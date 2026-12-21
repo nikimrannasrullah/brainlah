@@ -1,6 +1,8 @@
 // Offline quality check for the built-in question bank: validation, duplicate keys,
 // duplicate questions, translation completeness and a summary per category.
 // Usage: npm run questions:check
+import { existsSync } from 'node:fs';
+import path from 'node:path';
 import { canonicalizeQuestion, questionInputSchema, validateQuestion } from '../questions/validation';
 import { loadSeedFiles } from './seed';
 import { seedToInput } from './seedFormat';
@@ -21,7 +23,12 @@ for (const f of files) {
       problems++;
     }
     keys.set(q.k, f.category);
-    const norm = q.en.toLowerCase().replace(/\s+/g, ' ').trim();
+    // Picture questions (e.g. flags) share their wording, so the image is part of what makes them unique.
+    const norm = `${q.en.toLowerCase().replace(/\s+/g, ' ').trim()}|${q.img ?? ''}`;
+    if (q.img?.startsWith('/') && !existsSync(path.join(process.cwd(), 'frontend/public', q.img))) {
+      console.log(`MISSING IMAGE ${q.k}: frontend/public${q.img}`);
+      problems++;
+    }
     if (texts.has(norm)) {
       console.log(`DUPLICATE QUESTION ${q.k} = ${texts.get(norm)}: ${q.en}`);
       problems++;
