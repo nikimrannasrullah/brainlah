@@ -1,0 +1,510 @@
+{
+"category": "sports-gaming",
+"status": "A",
+"questions": [
+{
+"k": "sg-r001",
+"t": "MC",
+"d": "E",
+"en": "I'm kicked all day, everyone chases me, and millions cheer when I hit the net. What am I?",
+"ms": "Aku disepak sepanjang hari, dikejar semua orang, dan disorak bila masuk jaring. Apakah aku?",
+"o": [
+[
+"Football",
+"Bola sepak"
+],
+[
+"Shuttlecock",
+"Bulu tangkis"
+],
+[
+"Bowling ball",
+"Bola boling"
+],
+[
+"Fish",
+"Ikan"
+]
+],
+"a": 0,
+"xe": "Goal!",
+"xm": "Gol!"
+},
+{
+"k": "sg-r002",
+"t": "MC",
+"d": "E",
+"en": "I'm a plumber with a moustache who jumps on turtles. Who am I?",
+"ms": "Aku tukang paip bermisai yang melompat atas kura-kura. Siapakah aku?",
+"o": [
+[
+"Sonic",
+"Sonic"
+],
+[
+"Mario",
+"Mario"
+],
+[
+"Link",
+"Link"
+],
+[
+"Pac-Man",
+"Pac-Man"
+]
+],
+"a": 1,
+"xe": "It's-a me!",
+"xm": "It's-a me!"
+},
+{
+"k": "sg-r003",
+"t": "MC",
+"d": "E",
+"en": "I'm a yellow circle that eats dots and runs from ghosts. Who am I?",
+"ms": "Aku bulat dan kuning, makan titik dan lari daripada hantu. Siapakah aku?",
+"o": [
+[
+"Mario",
+"Mario"
+],
+[
+"Pac-Man",
+"Pac-Man"
+],
+[
+"Pikachu",
+"Pikachu"
+],
+[
+"Minion",
+"Minion"
+]
+],
+"a": 1,
+"xe": "A star since 1980.",
+"xm": "Bintang sejak 1980."
+},
+{
+"k": "sg-r004",
+"t": "MC",
+"d": "E",
+"en": "My world is made of blocks, and a green creeper wants to hug you. Which game am I?",
+"ms": "Dunia aku diperbuat daripada blok, dan ada 'creeper' hijau yang meletup. Permainan apakah aku?",
+"o": [
+[
+"Minecraft",
+"Minecraft"
+],
+[
+"Roblox",
+"Roblox"
+],
+[
+"Fortnite",
+"Fortnite"
+],
+[
+"Tetris",
+"Tetris"
+]
+],
+"a": 0,
+"xe": "Creeper hugs end with a boom.",
+"xm": "Pelukan creeper berakhir dengan letupan!"
+},
+{
+"k": "sg-r005",
+"t": "MC",
+"d": "E",
+"en": "I have a king, a queen, horses and castles, but I fit on a table. What am I?",
+"ms": "Aku ada raja, permaisuri, kuda dan istana, tapi muat atas meja. Apakah aku?",
+"o": [
+[
+"Monopoly",
+"Monopoly"
+],
+[
+"Chess",
+"Catur"
+],
+[
+"Poker",
+"Poker"
+],
+[
+"Ludo",
+"Ludo"
+]
+],
+"a": 1,
+"xe": "Checkmate!",
+"xm": "Syahmat!"
+},
+{
+"k": "sg-r006",
+"t": "MC",
+"d": "N",
+"en": "I'm a race so long that people eat bananas in the middle of me: about 42 km. What am I?",
+"ms": "Aku larian sejauh 42 km. Apakah aku?",
+"o": [
+[
+"Relay",
+"Lari berganti-ganti"
+],
+[
+"Sprint",
+"Lari pecut"
+],
+[
+"Marathon",
+"Maraton"
+],
+[
+"Hurdles",
+"Lari berpagar"
+]
+],
+"a": 2,
+"xe": "42.195 km to be exact.",
+"xm": "42.195 km tepatnya."
+},
+{
+"k": "sg-r007",
+"t": "MC",
+"d": "N",
+"en": "In me, falling blocks teach you that when you fit in, you disappear. What am I?",
+"ms": "Dalam permainan aku, blok yang kena tempat akan hilang. Apakah aku?",
+"o": [
+[
+"Candy Crush",
+"Candy Crush"
+],
+[
+"Lego",
+"Lego"
+],
+[
+"Tetris",
+"Tetris"
+],
+[
+"Jenga",
+"Jenga"
+]
+],
+"a": 2,
+"xe": "A complete line vanishes.",
+"xm": "Baris yang penuh akan hilang."
+},
+{
+"k": "sg-r008",
+"t": "MC",
+"d": "N",
+"en": "I'm a sport where 'love' means you have nothing. What am I?",
+"ms": "Dalam sukan aku, 'love' maksudnya kosong. Sukan apakah aku?",
+"o": [
+[
+"Golf",
+"Golf"
+],
+[
+"Boxing",
+"Tinju"
+],
+[
+"Chess",
+"Catur"
+],
+[
+"Tennis",
+"Tenis"
+]
+],
+"a": 3,
+"xe": "'Love' means zero.",
+"xm": "'Love' bermaksud sifar."
+},
+{
+"k": "sg-r009",
+"t": "MC",
+"d": "N",
+"en": "In my sport, the lowest score wins and you walk a lot with sticks. What am I?",
+"ms": "Dalam sukan aku, markah paling rendah menang. Sukan apakah aku?",
+"o": [
+[
+"Bowling",
+"Boling"
+],
+[
+"Golf",
+"Golf"
+],
+[
+"Archery",
+"Memanah"
+],
+[
+"Basketball",
+"Bola keranjang"
+]
+],
+"a": 1,
+"xe": "Fewer strokes, better player.",
+"xm": "Makin sedikit pukulan, makin bagus."
+},
+{
+"k": "sg-r010",
+"t": "MC",
+"d": "N",
+"en": "I'm a tug where moving backwards means winning. What sport am I?",
+"ms": "Dalam permainan aku, siapa berundur dia menang. Apakah aku?",
+"o": [
+[
+"Tug of war",
+"Tarik tali"
+],
+[
+"Long jump",
+"Lompat jauh"
+],
+[
+"Running",
+"Lari"
+],
+[
+"Rowing race",
+"Lumba sampan"
+]
+],
+"a": 0,
+"xe": "Pull your opponents over the line.",
+"xm": "Tarik lawan melepasi garisan."
+},
+{
+"k": "sg-r011",
+"t": "MC",
+"d": "H",
+"en": "I'm five rings that no one can wear. What am I?",
+"ms": "Aku lima cincin yang tak boleh dipakai sesiapa. Apakah aku?",
+"o": [
+[
+"Olympic symbol",
+"Simbol Olimpik"
+],
+[
+"Saturn's rings",
+"Cincin Zuhal"
+],
+[
+"Wedding rings",
+"Cincin kahwin"
+],
+[
+"Audi logo",
+"Logo Audi"
+]
+],
+"a": 0,
+"xe": "Audi has only four.",
+"xm": "Audi hanya ada empat."
+},
+{
+"k": "sg-r012",
+"t": "MC",
+"d": "H",
+"en": "I run 100 metres faster than anyone, and my name is a flash of lightning. Who am I?",
+"ms": "Aku manusia terpantas, dan nama Inggeris aku macam panahan petir. Siapakah aku?",
+"o": [
+[
+"Mo Farah",
+"Mo Farah"
+],
+[
+"Tyson Gay",
+"Tyson Gay"
+],
+[
+"Usain Bolt",
+"Usain Bolt"
+],
+[
+"Carl Lewis",
+"Carl Lewis"
+]
+],
+"a": 2,
+"xe": "9.58 seconds in 2009.",
+"xm": "9.58 saat pada 2009."
+},
+{
+"k": "sg-r013",
+"t": "MC",
+"d": "H",
+"en": "'The cake is a lie.' Which video game says so?",
+"ms": "'The cake is a lie.' Permainan video manakah ini?",
+"o": [
+[
+"Portal",
+"Portal"
+],
+[
+"Half-Life",
+"Half-Life"
+],
+[
+"Doom",
+"Doom"
+],
+[
+"Halo",
+"Halo"
+]
+],
+"a": 0,
+"xe": "A famous line from 2007.",
+"xm": "Ungkapan terkenal dari 2007."
+},
+{
+"k": "sg-r014",
+"t": "MC",
+"d": "H",
+"en": "I'm a perfect game in a sport with pins. What's my score?",
+"ms": "Aku skor sempurna dalam boling. Berapakah aku?",
+"o": [
+[
+"100",
+"100"
+],
+[
+"200",
+"200"
+],
+[
+"300",
+"300"
+],
+[
+"250",
+"250"
+]
+],
+"a": 2,
+"xe": "Twelve strikes in a row.",
+"xm": "Dua belas strike berturut-turut."
+},
+{
+"k": "sg-r015",
+"t": "MC",
+"d": "X",
+"en": "I'm a snooker score every player dreams of. Which maximum am I?",
+"ms": "Aku skor maksimum idaman pemain snuker. Berapakah aku?",
+"o": [
+[
+"180",
+"180"
+],
+[
+"147",
+"147"
+],
+[
+"155",
+"155"
+],
+[
+"140",
+"140"
+]
+],
+"a": 1,
+"xe": "15 reds, 15 blacks and all the colours.",
+"xm": "15 merah, 15 hitam dan semua bola warna."
+},
+{
+"k": "sg-r016",
+"t": "MC",
+"d": "X",
+"en": "I'm the highest score with three darts. Which number am I?",
+"ms": "Aku skor tertinggi dengan tiga anak damak. Berapakah aku?",
+"o": [
+[
+"300",
+"300"
+],
+[
+"150",
+"150"
+],
+[
+"180",
+"180"
+],
+[
+"147",
+"147"
+]
+],
+"a": 2,
+"xe": "Three treble 20s.",
+"xm": "Tiga kali 'treble' 20."
+},
+{
+"k": "sg-r017",
+"t": "MC",
+"d": "X",
+"en": "I'm a cheat code: up, up, down, down, left, right, left, right, B, A. What's my name?",
+"ms": "Atas, atas, bawah, bawah, kiri, kanan, kiri, kanan, B, A. Apakah nama kod aku?",
+"o": [
+[
+"Atari Code",
+"Kod Atari"
+],
+[
+"Sega Code",
+"Kod Sega"
+],
+[
+"Konami Code",
+"Kod Konami"
+],
+[
+"Mario Code",
+"Kod Mario"
+]
+],
+"a": 2,
+"xe": "Made famous by 'Contra'.",
+"xm": "Popular melalui permainan 'Contra'."
+},
+{
+"k": "sg-r018",
+"t": "MC",
+"d": "X",
+"en": "I'm three goals by one player, but my name came from cricket and headwear. What am I?",
+"ms": "Aku tiga gol oleh seorang pemain, tapi nama aku berkaitan topi. Apakah aku?",
+"o": [
+[
+"Clean sheet",
+"Clean sheet"
+],
+[
+"Brace",
+"Brace"
+],
+[
+"Own goal",
+"Gol sendiri"
+],
+[
+"Hat-trick",
+"Hatrik"
+]
+],
+"a": 3,
+"xe": "A bowler got a hat for taking three wickets in a row.",
+"xm": "Pembaling kriket pernah dihadiahkan topi kerana tiga wiket berturut-turut."
+}
+]
+}

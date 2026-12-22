@@ -1,0 +1,510 @@
+{
+"category": "technology",
+"status": "A",
+"questions": [
+{
+"k": "te-r001",
+"t": "MC",
+"d": "E",
+"en": "I have a mouse but no cheese, and windows but no curtains. What am I?",
+"ms": "Aku ada tetikus tapi tiada keju, ada 'windows' tapi tiada langsir. Apakah aku?",
+"o": [
+[
+"House",
+"Rumah"
+],
+[
+"Cat",
+"Kucing"
+],
+[
+"Kitchen",
+"Dapur"
+],
+[
+"Computer",
+"Komputer"
+]
+],
+"a": 3,
+"xe": "A mouse to click and Windows to open.",
+"xm": "Tetikus untuk klik, Windows untuk dibuka."
+},
+{
+"k": "te-r002",
+"t": "MC",
+"d": "E",
+"en": "I'm a stick with a phone on the end, loved by tourists. What am I?",
+"ms": "Aku kayu panjang yang pegang telefon, disayangi pelancong. Apakah aku?",
+"o": [
+[
+"Selfie stick",
+"Kayu swafoto"
+],
+[
+"Umbrella",
+"Payung"
+],
+[
+"Broom",
+"Penyapu"
+],
+[
+"Fishing rod",
+"Joran"
+]
+],
+"a": 0,
+"xe": "Say cheese!",
+"xm": "Senyum!"
+},
+{
+"k": "te-r003",
+"t": "MC",
+"d": "E",
+"en": "I wake you up every morning and you hit me for it. What am I?",
+"ms": "Aku kejutkan kau setiap pagi, tapi kau pukul aku. Apakah aku?",
+"o": [
+[
+"Camera",
+"Kamera"
+],
+[
+"Kettle",
+"Cerek"
+],
+[
+"Alarm",
+"Penggera"
+],
+[
+"Printer",
+"Pencetak"
+]
+],
+"a": 2,
+"xe": "Snooze: five more minutes!",
+"xm": "Snooze lagi lima minit!"
+},
+{
+"k": "te-r004",
+"t": "MC",
+"d": "E",
+"en": "I'm yellow, I show laughing and crying faces, and I say more than words. What am I?",
+"ms": "Aku kuning, boleh ketawa dan menangis dalam mesej. Apakah aku?",
+"o": [
+[
+"Emoji",
+"Emoji"
+],
+[
+"Printer",
+"Pencetak"
+],
+[
+"Battery",
+"Bateri"
+],
+[
+"Password",
+"Kata laluan"
+]
+],
+"a": 0,
+"xe": "One emoji says it all.",
+"xm": "Satu emoji cukup untuk luahkan perasaan."
+},
+{
+"k": "te-r005",
+"t": "MC",
+"d": "E",
+"en": "I'm a bank for power, not for money. What am I?",
+"ms": "Aku bank, tapi simpan kuasa, bukan duit. Apakah aku?",
+"o": [
+[
+"Piggy bank",
+"Tabung"
+],
+[
+"ATM",
+"ATM"
+],
+[
+"Calculator",
+"Kalkulator"
+],
+[
+"Power bank",
+"Power bank"
+]
+],
+"a": 3,
+"xe": "Your phone's best friend.",
+"xm": "Kawan baik telefon kau."
+},
+{
+"k": "te-r006",
+"t": "MC",
+"d": "N",
+"en": "I'm a cloud that never rains but keeps all your photos. What am I?",
+"ms": "Aku awan yang tak pernah hujan tapi simpan semua gambar kau. Apakah aku?",
+"o": [
+[
+"Smoke",
+"Asap"
+],
+[
+"Cotton candy",
+"Gula kapas"
+],
+[
+"Cloud storage",
+"Storan awan"
+],
+[
+"Fog",
+"Kabus"
+]
+],
+"a": 2,
+"xe": "Your files sit on someone else's computers.",
+"xm": "Fail kau disimpan di pelayan syarikat lain."
+},
+{
+"k": "te-r007",
+"t": "MC",
+"d": "N",
+"en": "You must keep me secret, but websites say I'm too weak. What am I?",
+"ms": "Kau kena rahsiakan aku, tapi laman web selalu kata aku lemah. Apakah aku?",
+"o": [
+[
+"Wallpaper",
+"Kertas dinding"
+],
+[
+"Password",
+"Kata laluan"
+],
+[
+"Username",
+"Nama pengguna"
+],
+[
+"Email",
+"E-mel"
+]
+],
+"a": 1,
+"xe": "Please don't use 123456!",
+"xm": "Jangan guna 123456, tolonglah!"
+},
+{
+"k": "te-r008",
+"t": "MC",
+"d": "N",
+"en": "I'm a cookie nobody can eat, but every website offers me. What am I?",
+"ms": "Aku 'cookie' yang tak boleh dimakan, tapi setiap laman web tawarkan aku. Apakah aku?",
+"o": [
+[
+"Chocolate chip",
+"Cip coklat"
+],
+[
+"Web cookie",
+"Kuki web"
+],
+[
+"Spam",
+"Spam"
+],
+[
+"Pop-up toast",
+"Roti bakar"
+]
+],
+"a": 1,
+"xe": "Small files that remember you.",
+"xm": "Fail kecil yang mengingati kau."
+},
+{
+"k": "te-r009",
+"t": "MC",
+"d": "N",
+"en": "I make you prove you're not a robot by finding traffic lights. What am I?",
+"ms": "Aku suruh kau cari lampu isyarat untuk buktikan kau bukan robot. Apakah aku?",
+"o": [
+[
+"Road test",
+"Ujian memandu"
+],
+[
+"Google Maps",
+"Google Maps"
+],
+[
+"CAPTCHA",
+"CAPTCHA"
+],
+[
+"Bluetooth",
+"Bluetooth"
+]
+],
+"a": 2,
+"xe": "Ironically, a computer is the judge!",
+"xm": "Lawaknya, komputer yang jadi hakim!"
+},
+{
+"k": "te-r010",
+"t": "MC",
+"d": "N",
+"en": "I'm a tooth that never needs a dentist, and I'm blue. What am I?",
+"ms": "Aku 'gigi' biru yang tak perlu jumpa doktor gigi. Apakah aku?",
+"o": [
+[
+"Bluetooth",
+"Bluetooth"
+],
+[
+"Wi-Fi",
+"Wi-Fi"
+],
+[
+"HDMI",
+"HDMI"
+],
+[
+"USB",
+"USB"
+]
+],
+"a": 0,
+"xe": "Named after a Viking king, Harald Bluetooth.",
+"xm": "Dinamakan sempena raja Viking, Harald Bluetooth."
+},
+{
+"k": "te-r011",
+"t": "MC",
+"d": "H",
+"en": "I'm a bug that is not an insect, and programmers lose sleep over me. What am I?",
+"ms": "Aku 'pepijat' yang bukan serangga, dan pengaturcara tak tidur sebab aku. Apakah aku?",
+"o": [
+[
+"Virus scan",
+"Imbasan virus"
+],
+[
+"Mosquito",
+"Nyamuk"
+],
+[
+"Software error",
+"Ralat perisian"
+],
+[
+"Keyboard key",
+"Kekunci"
+]
+],
+"a": 2,
+"xe": "Fix one, find two more.",
+"xm": "Baiki satu, jumpa dua lagi."
+},
+{
+"k": "te-r012",
+"t": "MC",
+"d": "H",
+"en": "I go around in every video call and people say it to me the most: which phrase am I?",
+"ms": "Ayat apakah yang paling kerap disebut dalam mesyuarat dalam talian?",
+"o": [
+[
+"'Bon appétit'",
+"'Jemput makan'"
+],
+[
+"'I love you'",
+"'Saya sayang awak'"
+],
+[
+"'Goal!'",
+"'Gol!'"
+],
+[
+"'You're on mute'",
+"'Mikrofon awak tertutup'"
+]
+],
+"a": 3,
+"xe": "The anthem of online meetings.",
+"xm": "Lagu tema mesyuarat dalam talian."
+},
+{
+"k": "te-r013",
+"t": "MC",
+"d": "H",
+"en": "I turn off and on again and fix nearly everything. What am I?",
+"ms": "Kalau rosak, tutup dan buka semula. Nasihat IT apakah ini?",
+"o": [
+[
+"Upgrade",
+"Naik taraf"
+],
+[
+"Download",
+"Muat turun"
+],
+[
+"Print",
+"Cetak"
+],
+[
+"Restart",
+"But semula"
+]
+],
+"a": 3,
+"xe": "The first thing every IT person says.",
+"xm": "Ayat pertama setiap orang IT."
+},
+{
+"k": "te-r014",
+"t": "MC",
+"d": "H",
+"en": "My 1s and 0s are all I know. Which number system am I?",
+"ms": "Aku hanya kenal 1 dan 0. Sistem nombor apakah aku?",
+"o": [
+[
+"Roman",
+"Rom"
+],
+[
+"Decimal",
+"Perpuluhan"
+],
+[
+"Binary",
+"Binari"
+],
+[
+"Octal",
+"Oktal"
+]
+],
+"a": 2,
+"xe": "'There are 10 kinds of people...'",
+"xm": "Asas dua, bahasa komputer."
+},
+{
+"k": "te-r015",
+"t": "MC",
+"d": "X",
+"en": "There are 10 kinds of people: those who understand me and those who don't. How many is that '10' in normal numbers?",
+"ms": "'Ada 10 jenis orang: yang faham binari dan yang tidak.' Berapa '10' itu sebenarnya?",
+"o": [
+[
+"2",
+"2"
+],
+[
+"1",
+"1"
+],
+[
+"10",
+"10"
+],
+[
+"8",
+"8"
+]
+],
+"a": 0,
+"xe": "10 in binary is 2.",
+"xm": "10 dalam binari ialah 2."
+},
+{
+"k": "te-r016",
+"t": "MC",
+"d": "X",
+"en": "My keyboard's top row lets you type a machine from the past. Which word can be typed with only the top letter row?",
+"ms": "Perkataan Inggeris mana yang boleh ditaip dengan baris huruf paling atas papan kekunci QWERTY sahaja?",
+"o": [
+[
+"PRINTER",
+"PRINTER"
+],
+[
+"COMPUTER",
+"COMPUTER"
+],
+[
+"TYPEWRITER",
+"TYPEWRITER"
+],
+[
+"KEYBOARD",
+"KEYBOARD"
+]
+],
+"a": 2,
+"xe": "All its letters are in QWERTYUIOP.",
+"xm": "Semua hurufnya ada dalam QWERTYUIOP."
+},
+{
+"k": "te-r017",
+"t": "MC",
+"d": "X",
+"en": "I'm a horse that sneaks into your computer as a gift. What malware am I?",
+"ms": "Aku perisian jahat yang menyamar jadi hadiah macam kuda kayu. Apakah aku?",
+"o": [
+[
+"Spyware",
+"Perisian intip"
+],
+[
+"Trojan",
+"Trojan"
+],
+[
+"Adware",
+"Adware"
+],
+[
+"Worm",
+"Cecacing"
+]
+],
+"a": 1,
+"xe": "Named after the horse of Troy.",
+"xm": "Dinamakan sempena kuda Troy."
+},
+{
+"k": "te-r018",
+"t": "MC",
+"d": "X",
+"en": "I repeat myself until you stop me: to understand me, you must first understand me. What am I?",
+"ms": "Untuk faham aku, kau kena faham aku dulu. Konsep pengaturcaraan apakah aku?",
+"o": [
+[
+"Recursion",
+"Rekursi"
+],
+[
+"Caching",
+"Cache"
+],
+[
+"Compression",
+"Pemampatan"
+],
+[
+"Encryption",
+"Penyulitan"
+]
+],
+"a": 0,
+"xe": "A function that calls itself.",
+"xm": "Fungsi yang memanggil dirinya sendiri."
+}
+]
+}

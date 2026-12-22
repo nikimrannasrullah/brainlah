@@ -1,0 +1,510 @@
+{
+"category": "animals-wildlife",
+"status": "A",
+"questions": [
+{
+"k": "aw-r001",
+"t": "MC",
+"d": "E",
+"en": "I carry my house on my back and I'm never late for home. What am I?",
+"ms": "Aku bawa rumah atas belakang, jadi aku sentiasa di rumah. Apakah aku?",
+"o": [
+[
+"Kangaroo",
+"Kanggaru"
+],
+[
+"Horse",
+"Kuda"
+],
+[
+"Snail",
+"Siput"
+],
+[
+"Camel",
+"Unta"
+]
+],
+"a": 2,
+"xe": "Slow but always home.",
+"xm": "Lambat tapi sentiasa di rumah!"
+},
+{
+"k": "aw-r002",
+"t": "MC",
+"d": "E",
+"en": "I wear black and white stripes, but I've never been to prison. What am I?",
+"ms": "Aku berbelang hitam putih tapi tak pernah masuk penjara. Apakah aku?",
+"o": [
+[
+"Penguin",
+"Penguin"
+],
+[
+"Zebra",
+"Kuda belang"
+],
+[
+"Cow",
+"Lembu"
+],
+[
+"Panda",
+"Panda"
+]
+],
+"a": 1,
+"xe": "Every zebra's pattern is unique.",
+"xm": "Corak setiap kuda belang berbeza."
+},
+{
+"k": "aw-r003",
+"t": "MC",
+"d": "E",
+"en": "I have a pocket but no money, and I jump everywhere. What am I?",
+"ms": "Aku ada poket tapi tiada duit, dan suka melompat. Apakah aku?",
+"o": [
+[
+"Kangaroo",
+"Kanggaru"
+],
+[
+"Grasshopper",
+"Belalang"
+],
+[
+"Frog",
+"Katak"
+],
+[
+"Rabbit",
+"Arnab"
+]
+],
+"a": 0,
+"xe": "The pocket is for the baby.",
+"xm": "Poket itu untuk anaknya."
+},
+{
+"k": "aw-r004",
+"t": "MC",
+"d": "E",
+"en": "I wear a tuxedo every day but I can't fly to the party. What am I?",
+"ms": "Aku macam pakai tuksedo setiap hari tapi tak boleh terbang. Apakah aku?",
+"o": [
+[
+"Owl",
+"Burung hantu"
+],
+[
+"Eagle",
+"Helang"
+],
+[
+"Parrot",
+"Kakak tua"
+],
+[
+"Penguin",
+"Penguin"
+]
+],
+"a": 3,
+"xe": "But I'm a great swimmer.",
+"xm": "Tapi aku pandai berenang."
+},
+{
+"k": "aw-r005",
+"t": "MC",
+"d": "E",
+"en": "I have the longest neck, so gossip reaches me last. What am I?",
+"ms": "Leher aku paling panjang di dunia haiwan. Apakah aku?",
+"o": [
+[
+"Giraffe",
+"Zirafah"
+],
+[
+"Swan",
+"Angsa"
+],
+[
+"Camel",
+"Unta"
+],
+[
+"Ostrich",
+"Burung unta"
+]
+],
+"a": 0,
+"xe": "It has seven neck bones, same as you!",
+"xm": "Tulang lehernya tujuh, sama macam kita!"
+},
+{
+"k": "aw-r006",
+"t": "MC",
+"d": "N",
+"en": "I sleep upside down and hear with echoes. What am I?",
+"ms": "Aku tidur terbalik dan 'melihat' dengan gema. Apakah aku?",
+"o": [
+[
+"Bat",
+"Kelawar"
+],
+[
+"Sloth",
+"Sloth"
+],
+[
+"Owl",
+"Burung hantu"
+],
+[
+"Monkey",
+"Monyet"
+]
+],
+"a": 0,
+"xe": "The only mammal that truly flies.",
+"xm": "Satu-satunya mamalia yang benar-benar boleh terbang."
+},
+{
+"k": "aw-r007",
+"t": "MC",
+"d": "N",
+"en": "I have eight arms, three hearts and no bones. What am I?",
+"ms": "Aku ada lapan lengan, tiga jantung dan tiada tulang. Apakah aku?",
+"o": [
+[
+"Octopus",
+"Sotong kurita"
+],
+[
+"Crab",
+"Ketam"
+],
+[
+"Jellyfish",
+"Obor-obor"
+],
+[
+"Spider",
+"Labah-labah"
+]
+],
+"a": 0,
+"xe": "And its blood is blue.",
+"xm": "Darahnya pula berwarna biru."
+},
+{
+"k": "aw-r008",
+"t": "MC",
+"d": "N",
+"en": "I started as a worm, slept in a bag and woke up with wings. What am I?",
+"ms": "Aku bermula macam ulat, tidur dalam kepompong, bangun dengan sayap. Apakah aku?",
+"o": [
+[
+"Bird",
+"Burung"
+],
+[
+"Butterfly",
+"Rama-rama"
+],
+[
+"Bat",
+"Kelawar"
+],
+[
+"Dragonfly",
+"Pepatung"
+]
+],
+"a": 1,
+"xe": "The best glow-up in nature.",
+"xm": "Transformasi terbaik dalam alam semula jadi."
+},
+{
+"k": "aw-r009",
+"t": "MC",
+"d": "N",
+"en": "I'm called a king, I live in the savannah, and my wives do most of the hunting. What am I?",
+"ms": "Aku digelar raja, tapi isteri-isteri aku yang selalu memburu. Apakah aku?",
+"o": [
+[
+"Lion",
+"Singa"
+],
+[
+"Elephant",
+"Gajah"
+],
+[
+"Tiger",
+"Harimau"
+],
+[
+"Hyena",
+"Dubuk"
+]
+],
+"a": 0,
+"xe": "Lionesses do most of the work.",
+"xm": "Singa betina yang banyak bekerja."
+},
+{
+"k": "aw-r010",
+"t": "MC",
+"d": "N",
+"en": "I'm slow and beat a rabbit once, because he took a nap. What am I?",
+"ms": "Aku lambat tapi pernah kalahkan arnab yang tertidur. Apakah aku?",
+"o": [
+[
+"Hedgehog",
+"Landak"
+],
+[
+"Tortoise",
+"Kura-kura"
+],
+[
+"Snail",
+"Siput"
+],
+[
+"Sloth",
+"Sloth"
+]
+],
+"a": 1,
+"xe": "Slow and steady wins.",
+"xm": "Biar lambat asalkan selamat."
+},
+{
+"k": "aw-r011",
+"t": "MC",
+"d": "H",
+"en": "I'm called a fish, I look like a star, and I have no brain. What am I?",
+"ms": "Nama Inggeris aku 'fish', bentukku bintang, dan aku tiada otak. Apakah aku?",
+"o": [
+[
+"Seahorse",
+"Kuda laut"
+],
+[
+"Jellyfish",
+"Obor-obor"
+],
+[
+"Flying fish",
+"Ikan terbang"
+],
+[
+"Starfish",
+"Tapak sulaiman"
+]
+],
+"a": 3,
+"xe": "It isn't a fish at all.",
+"xm": "Ia bukan ikan pun."
+},
+{
+"k": "aw-r012",
+"t": "MC",
+"d": "H",
+"en": "I'm the dad, but I'm the one who gets pregnant. What am I?",
+"ms": "Aku bapa, tapi aku yang mengandung. Apakah aku?",
+"o": [
+[
+"Seahorse",
+"Kuda laut"
+],
+[
+"Kangaroo",
+"Kanggaru"
+],
+[
+"Dolphin",
+"Lumba-lumba"
+],
+[
+"Penguin",
+"Penguin"
+]
+],
+"a": 0,
+"xe": "Males carry the eggs in a pouch.",
+"xm": "Si jantan membawa telur dalam kantung."
+},
+{
+"k": "aw-r013",
+"t": "MC",
+"d": "H",
+"en": "I'm a Malaysian with a giant nose, and ladies find it charming. What am I?",
+"ms": "Aku penduduk Borneo berhidung besar, dan betina suka hidungku. Apakah aku?",
+"o": [
+[
+"Orangutan",
+"Orang utan"
+],
+[
+"Sun bear",
+"Beruang matahari"
+],
+[
+"Proboscis monkey",
+"Monyet belanda"
+],
+[
+"Tapir",
+"Tapir"
+]
+],
+"a": 2,
+"xe": "A bigger nose makes louder calls.",
+"xm": "Hidung besar menghasilkan bunyi lebih kuat."
+},
+{
+"k": "aw-r014",
+"t": "MC",
+"d": "H",
+"en": "I'm half black, half white, with a bendy nose, and drivers in Malaysia must watch out for me. What am I?",
+"ms": "Aku separuh hitam separuh putih, hidung lentur, dan suka melintas jalan. Apakah aku?",
+"o": [
+[
+"Malayan tapir",
+"Tapir Malaya"
+],
+[
+"Skunk",
+"Skunk"
+],
+[
+"Zebra",
+"Kuda belang"
+],
+[
+"Panda",
+"Panda"
+]
+],
+"a": 0,
+"xe": "Also called 'cipan' or 'badak tampung'.",
+"xm": "Juga dipanggil cipan atau badak tampung."
+},
+{
+"k": "aw-r015",
+"t": "MC",
+"d": "X",
+"en": "I lay eggs, I make milk, and I have a duck's face. What am I?",
+"ms": "Aku bertelur, menghasilkan susu, dan muka macam itik. Apakah aku?",
+"o": [
+[
+"Platypus",
+"Platypus"
+],
+[
+"Otter",
+"Memerang laut"
+],
+[
+"Beaver",
+"Memerang"
+],
+[
+"Duck",
+"Itik"
+]
+],
+"a": 0,
+"xe": "Scientists first thought it was a hoax.",
+"xm": "Saintis mula-mula sangka ia haiwan palsu."
+},
+{
+"k": "aw-r016",
+"t": "MC",
+"d": "X",
+"en": "My poo comes out as cubes. Which animal am I?",
+"ms": "Najis aku berbentuk kiub. Haiwan apakah aku?",
+"o": [
+[
+"Sheep",
+"Biri-biri"
+],
+[
+"Wombat",
+"Wombat"
+],
+[
+"Panda",
+"Panda"
+],
+[
+"Koala",
+"Koala"
+]
+],
+"a": 1,
+"xe": "It doesn't roll away!",
+"xm": "Tak bergolek ke mana-mana!"
+},
+{
+"k": "aw-r017",
+"t": "MC",
+"d": "X",
+"en": "I may never die of old age: I can turn back into a baby. What am I?",
+"ms": "Aku boleh kembali jadi 'bayi' dan mungkin tak mati kerana tua. Apakah aku?",
+"o": [
+[
+"Tortoise",
+"Kura-kura"
+],
+[
+"Immortal jellyfish",
+"Obor-obor abadi"
+],
+[
+"Lobster",
+"Udang karang"
+],
+[
+"Whale",
+"Ikan paus"
+]
+],
+"a": 1,
+"xe": "Turritopsis dohrnii.",
+"xm": "Turritopsis dohrnii."
+},
+{
+"k": "aw-r018",
+"t": "MC",
+"d": "X",
+"en": "I'm a tiny sea creature with a punch so fast it makes water boil. What am I?",
+"ms": "Aku haiwan laut kecil dengan tumbukan sangat laju hingga air di sekelilingku mendidih. Apakah aku?",
+"o": [
+[
+"Hermit crab",
+"Umang-umang"
+],
+[
+"Clownfish",
+"Ikan badut"
+],
+[
+"Sea urchin",
+"Landak laut"
+],
+[
+"Mantis shrimp",
+"Udang mantis"
+]
+],
+"a": 3,
+"xe": "It can crack snail shells, even aquarium glass.",
+"xm": "Boleh memecahkan cangkerang, malah kaca akuarium."
+}
+]
+}

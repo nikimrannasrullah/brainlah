@@ -8,6 +8,7 @@ export const BUILT_IN_CATEGORIES = [
   { slug: 'malaysian-brands', nameEn: 'Malaysian Brands', nameMs: 'Jenama Malaysia', group: 'MALAYSIA', icon: 'tag' },
   { slug: 'malaysian-entertainment', nameEn: 'Malaysian Entertainment', nameMs: 'Hiburan Malaysia', group: 'MALAYSIA', icon: 'tv' },
   { slug: 'malaysian-sports', nameEn: 'Malaysian Sports', nameMs: 'Sukan Malaysia', group: 'MALAYSIA', icon: 'trophy' },
+  { slug: 'malaysian-riddles', nameEn: 'Malaysian Riddles & Teka-teki', nameMs: 'Teka-teki Malaysia', group: 'MALAYSIA', icon: 'message-circle-question' },
   { slug: 'world-geography', nameEn: 'World Geography', nameMs: 'Geografi Dunia', group: 'INTERNATIONAL', icon: 'globe' },
   { slug: 'world-history', nameEn: 'World History', nameMs: 'Sejarah Dunia', group: 'INTERNATIONAL', icon: 'scroll' },
   { slug: 'science-nature', nameEn: 'Science & Nature', nameMs: 'Sains & Alam', group: 'INTERNATIONAL', icon: 'flask-conical' },

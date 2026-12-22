@@ -1,0 +1,510 @@
+{
+"category": "mathematics",
+"status": "A",
+"questions": [
+{
+"k": "math-r001",
+"t": "MC",
+"d": "E",
+"en": "I'm a number. Add 5 to me and you get 12. Who am I?",
+"ms": "Aku satu nombor. Tambah 5, jadi 12. Siapakah aku?",
+"o": [
+[
+"7",
+"7"
+],
+[
+"17",
+"17"
+],
+[
+"8",
+"8"
+],
+[
+"6",
+"6"
+]
+],
+"a": 0,
+"xe": "12 − 5 = 7.",
+"xm": "12 − 5 = 7."
+},
+{
+"k": "math-r002",
+"t": "MC",
+"d": "E",
+"en": "I'm a number. Take 4 away from me and 6 is left. Who am I?",
+"ms": "Aku satu nombor. Tolak 4, tinggal 6. Siapakah aku?",
+"o": [
+[
+"2",
+"2"
+],
+[
+"9",
+"9"
+],
+[
+"12",
+"12"
+],
+[
+"10",
+"10"
+]
+],
+"a": 3,
+"xe": "6 + 4 = 10.",
+"xm": "6 + 4 = 10."
+},
+{
+"k": "math-r003",
+"t": "MC",
+"d": "E",
+"en": "Double me and you get 18. Who am I?",
+"ms": "Gandakan aku dua kali, jadi 18. Siapakah aku?",
+"o": [
+[
+"6",
+"6"
+],
+[
+"9",
+"9"
+],
+[
+"8",
+"8"
+],
+[
+"36",
+"36"
+]
+],
+"a": 1,
+"xe": "18 ÷ 2 = 9.",
+"xm": "18 ÷ 2 = 9."
+},
+{
+"k": "math-r004",
+"t": "MC",
+"d": "E",
+"en": "Share me between 3 friends and each gets 5 satay sticks. How many sticks am I?",
+"ms": "Bahagikan aku kepada 3 kawan, setiap seorang dapat 5 cucuk sate. Berapa cucuk semuanya?",
+"o": [
+[
+"15",
+"15"
+],
+[
+"8",
+"8"
+],
+[
+"12",
+"12"
+],
+[
+"18",
+"18"
+]
+],
+"a": 0,
+"xe": "3 × 5 = 15.",
+"xm": "3 × 5 = 15."
+},
+{
+"k": "math-r005",
+"t": "MC",
+"d": "E",
+"en": "I'm the number that adds nothing, but put me behind a 1 and he becomes ten. Who am I?",
+"ms": "Ditambah pun tak berubah, tapi letak aku di belakang 1, dia jadi sepuluh. Siapakah aku?",
+"o": [
+[
+"1",
+"1"
+],
+[
+"0",
+"0"
+],
+[
+"9",
+"9"
+],
+[
+"5",
+"5"
+]
+],
+"a": 1,
+"xe": "Zero, the hero!",
+"xm": "Kosong, tapi berkuasa!"
+},
+{
+"k": "math-r006",
+"t": "MC",
+"d": "N",
+"en": "I'm a number. Multiply me by 6 and you get 54. Who am I?",
+"ms": "Aku satu nombor. Darab dengan 6, jadi 54. Siapakah aku?",
+"o": [
+[
+"48",
+"48"
+],
+[
+"7",
+"7"
+],
+[
+"9",
+"9"
+],
+[
+"8",
+"8"
+]
+],
+"a": 2,
+"xe": "54 ÷ 6 = 9.",
+"xm": "54 ÷ 6 = 9."
+},
+{
+"k": "math-r007",
+"t": "MC",
+"d": "N",
+"en": "I'm a number. Add 25 to me and you get 60. Who am I?",
+"ms": "Aku satu nombor. Tambah 25, jadi 60. Siapakah aku?",
+"o": [
+[
+"35",
+"35"
+],
+[
+"45",
+"45"
+],
+[
+"85",
+"85"
+],
+[
+"30",
+"30"
+]
+],
+"a": 0,
+"xe": "60 − 25 = 35.",
+"xm": "60 − 25 = 35."
+},
+{
+"k": "math-r008",
+"t": "MC",
+"d": "N",
+"en": "A mamak sells 8 plates with 4 roti each. How many roti did he slap?",
+"ms": "Mamak jual 8 pinggan, setiap satu ada 4 keping roti. Berapa keping roti ditebar?",
+"o": [
+[
+"36",
+"36"
+],
+[
+"32",
+"32"
+],
+[
+"24",
+"24"
+],
+[
+"12",
+"12"
+]
+],
+"a": 1,
+"xe": "8 × 4 = 32.",
+"xm": "8 × 4 = 32."
+},
+{
+"k": "math-r009",
+"t": "MC",
+"d": "N",
+"en": "Divide me by 7 and you get 8. Who am I?",
+"ms": "Bahagi aku dengan 7, dapat 8. Siapakah aku?",
+"o": [
+[
+"15",
+"15"
+],
+[
+"56",
+"56"
+],
+[
+"49",
+"49"
+],
+[
+"63",
+"63"
+]
+],
+"a": 1,
+"xe": "7 × 8 = 56.",
+"xm": "7 × 8 = 56."
+},
+{
+"k": "math-r010",
+"t": "MC",
+"d": "N",
+"en": "I had RM50 for the pasar malam and came home with RM18. How much did the food stalls eat?",
+"ms": "Pergi pasar malam bawa RM50, balik tinggal RM18. Berapa ringgit 'dimakan' gerai?",
+"o": [
+[
+"RM42",
+"RM42"
+],
+[
+"RM32",
+"RM32"
+],
+[
+"RM28",
+"RM28"
+],
+[
+"RM68",
+"RM68"
+]
+],
+"a": 1,
+"xe": "50 − 18 = 32.",
+"xm": "50 − 18 = 32."
+},
+{
+"k": "math-r011",
+"t": "MC",
+"d": "H",
+"en": "I'm a number. Multiply me by 12 and you get 156. Who am I?",
+"ms": "Aku satu nombor. Darab dengan 12, jadi 156. Siapakah aku?",
+"o": [
+[
+"13",
+"13"
+],
+[
+"12",
+"12"
+],
+[
+"16",
+"16"
+],
+[
+"14",
+"14"
+]
+],
+"a": 0,
+"xe": "156 ÷ 12 = 13.",
+"xm": "156 ÷ 12 = 13."
+},
+{
+"k": "math-r012",
+"t": "MC",
+"d": "H",
+"en": "I'm a number. Take 178 from me and 245 is left. Who am I?",
+"ms": "Aku satu nombor. Tolak 178, tinggal 245. Siapakah aku?",
+"o": [
+[
+"413",
+"413"
+],
+[
+"423",
+"423"
+],
+[
+"67",
+"67"
+],
+[
+"433",
+"433"
+]
+],
+"a": 1,
+"xe": "245 + 178 = 423.",
+"xm": "245 + 178 = 423."
+},
+{
+"k": "math-r013",
+"t": "MC",
+"d": "H",
+"en": "A centipede joke: 17 centipedes each buy 24 shoes. How many shoes did the shop sell?",
+"ms": "17 ekor lipan beli 24 kasut setiap seekor. Berapa kasut yang dijual?",
+"o": [
+[
+"408",
+"408"
+],
+[
+"418",
+"418"
+],
+[
+"398",
+"398"
+],
+[
+"384",
+"384"
+]
+],
+"a": 0,
+"xe": "17 × 24 = 408.",
+"xm": "17 × 24 = 408."
+},
+{
+"k": "math-r014",
+"t": "MC",
+"d": "H",
+"en": "Divide me by 15 and you get 14. Who am I?",
+"ms": "Bahagi aku dengan 15, dapat 14. Siapakah aku?",
+"o": [
+[
+"210",
+"210"
+],
+[
+"200",
+"200"
+],
+[
+"225",
+"225"
+],
+[
+"215",
+"215"
+]
+],
+"a": 0,
+"xe": "15 × 14 = 210.",
+"xm": "15 × 14 = 210."
+},
+{
+"k": "math-r015",
+"t": "MC",
+"d": "X",
+"en": "I'm a number. Multiply me by 23 and you get 851. Who am I?",
+"ms": "Aku satu nombor. Darab dengan 23, jadi 851. Siapakah aku?",
+"o": [
+[
+"37",
+"37"
+],
+[
+"39",
+"39"
+],
+[
+"33",
+"33"
+],
+[
+"47",
+"47"
+]
+],
+"a": 0,
+"xe": "851 ÷ 23 = 37.",
+"xm": "851 ÷ 23 = 37."
+},
+{
+"k": "math-r016",
+"t": "MC",
+"d": "X",
+"en": "I'm a number. Take 1,789 from me and 2,456 is left. Who am I?",
+"ms": "Aku satu nombor. Tolak 1,789, tinggal 2,456. Siapakah aku?",
+"o": [
+[
+"4,245",
+"4,245"
+],
+[
+"667",
+"667"
+],
+[
+"4,235",
+"4,235"
+],
+[
+"4,145",
+"4,145"
+]
+],
+"a": 0,
+"xe": "2,456 + 1,789 = 4,245.",
+"xm": "2,456 + 1,789 = 4,245."
+},
+{
+"k": "math-r017",
+"t": "MC",
+"d": "X",
+"en": "A kenduri has 48 tables with 36 packets of rice on each. How many packets is that?",
+"ms": "Kenduri ada 48 meja, setiap meja ada 36 bungkus nasi. Berapa bungkus semuanya?",
+"o": [
+[
+"1,728",
+"1,728"
+],
+[
+"1,718",
+"1,718"
+],
+[
+"1,628",
+"1,628"
+],
+[
+"1,828",
+"1,828"
+]
+],
+"a": 0,
+"xe": "48 × 36 = 1,728.",
+"xm": "48 × 36 = 1,728."
+},
+{
+"k": "math-r018",
+"t": "MC",
+"d": "X",
+"en": "Divide me by 34 and you get 29. Who am I?",
+"ms": "Bahagi aku dengan 34, dapat 29. Siapakah aku?",
+"o": [
+[
+"986",
+"986"
+],
+[
+"976",
+"976"
+],
+[
+"886",
+"886"
+],
+[
+"996",
+"996"
+]
+],
+"a": 0,
+"xe": "34 × 29 = 986.",
+"xm": "34 × 29 = 986."
+}
+]
+}

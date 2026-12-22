@@ -1,0 +1,510 @@
+{
+"category": "general-knowledge",
+"status": "A",
+"questions": [
+{
+"k": "gk-r001",
+"t": "MC",
+"d": "E",
+"en": "I have four legs in the living room but never walk, and everyone sits on my lap. What am I?",
+"ms": "Aku ada empat kaki tapi tak berjalan, dan semua orang duduk atas aku. Apakah aku?",
+"o": [
+[
+"Table",
+"Meja"
+],
+[
+"Lamp",
+"Lampu"
+],
+[
+"Chair",
+"Kerusi"
+],
+[
+"Dog",
+"Anjing"
+]
+],
+"a": 2,
+"xe": "Please don't rock on two legs.",
+"xm": "Jangan senget-sengetkan kerusi!"
+},
+{
+"k": "gk-r002",
+"t": "MC",
+"d": "E",
+"en": "I'm red, I say stop, then I turn green and you go. What am I?",
+"ms": "Merah kau berhenti, hijau kau jalan. Apakah aku?",
+"o": [
+[
+"Traffic light",
+"Lampu isyarat"
+],
+[
+"Christmas tree",
+"Pokok Krismas"
+],
+[
+"Chilli",
+"Cili"
+],
+[
+"Watermelon",
+"Tembikai"
+]
+],
+"a": 0,
+"xe": "Yellow doesn't mean 'go faster'!",
+"xm": "Kuning bukan maksudnya 'pecut'!"
+},
+{
+"k": "gk-r003",
+"t": "MC",
+"d": "E",
+"en": "You see yourself in me, but I never see you. What am I?",
+"ms": "Kau nampak diri kau dalam aku, tapi aku tak nampak kau. Apakah aku?",
+"o": [
+[
+"Window",
+"Tingkap"
+],
+[
+"Mirror",
+"Cermin"
+],
+[
+"Photo album",
+"Album gambar"
+],
+[
+"Television",
+"Televisyen"
+]
+],
+"a": 1,
+"xe": "Your left hand looks like its right hand.",
+"xm": "Tangan kiri kau nampak macam tangan kanan."
+},
+{
+"k": "gk-r004",
+"t": "MC",
+"d": "E",
+"en": "I have 26 members and every book is made from me. What am I? (English)",
+"ms": "Aku ada 26 ahli dan setiap buku dibina daripadaku. Apakah aku?",
+"o": [
+[
+"Numbers",
+"Nombor"
+],
+[
+"Months",
+"Bulan"
+],
+[
+"Alphabet",
+"Abjad"
+],
+[
+"Colours",
+"Warna"
+]
+],
+"a": 2,
+"xe": "From A to Z.",
+"xm": "Dari A hingga Z."
+},
+{
+"k": "gk-r005",
+"t": "MC",
+"d": "E",
+"en": "You brush me but I have no hair. You've about 32 of me. What am I?",
+"ms": "Kau berus aku walaupun aku bukan rambut. Orang dewasa ada kira-kira 32. Apakah aku?",
+"o": [
+[
+"Toes",
+"Jari kaki"
+],
+[
+"Nails",
+"Kuku"
+],
+[
+"Teeth",
+"Gigi"
+],
+[
+"Shoes",
+"Kasut"
+]
+],
+"a": 2,
+"xe": "Twice a day, please.",
+"xm": "Dua kali sehari, ya!"
+},
+{
+"k": "gk-r006",
+"t": "MC",
+"d": "N",
+"en": "I fly all day on a pole but never go anywhere. What am I?",
+"ms": "Aku berkibar sepanjang hari tapi tak pernah ke mana-mana. Apakah aku?",
+"o": [
+[
+"Kite",
+"Layang-layang"
+],
+[
+"Flag",
+"Bendera"
+],
+[
+"Bird",
+"Burung"
+],
+[
+"Plane",
+"Kapal terbang"
+]
+],
+"a": 1,
+"xe": "I'm raised every morning at school.",
+"xm": "Aku dinaikkan di sekolah semasa perhimpunan."
+},
+{
+"k": "gk-r007",
+"t": "MC",
+"d": "N",
+"en": "I'm the only day that comes once every four years. Which date am I?",
+"ms": "Aku tarikh yang muncul kira-kira empat tahun sekali. Tarikh apakah aku?",
+"o": [
+[
+"1 April",
+"1 April"
+],
+[
+"29 February",
+"29 Februari"
+],
+[
+"30 February",
+"30 Februari"
+],
+[
+"31 December",
+"31 Disember"
+]
+],
+"a": 1,
+"xe": "Leap day babies rarely get a real birthday.",
+"xm": "Bayi yang lahir hari ini jarang dapat tarikh lahir sebenar."
+},
+{
+"k": "gk-r008",
+"t": "MC",
+"d": "N",
+"en": "I point north all my life, and lost people love me. What am I?",
+"ms": "Aku sentiasa menunjuk ke utara, dan orang sesat sayang aku. Apakah aku?",
+"o": [
+[
+"Ruler",
+"Pembaris"
+],
+[
+"Clock",
+"Jam"
+],
+[
+"Compass",
+"Kompas"
+],
+[
+"Map",
+"Peta"
+]
+],
+"a": 2,
+"xe": "My needle is a tiny magnet.",
+"xm": "Jarumku ialah magnet kecil."
+},
+{
+"k": "gk-r009",
+"t": "MC",
+"d": "N",
+"en": "I'm Salt's best friend on every table, and I make you sneeze. What am I?",
+"ms": "Aku kawan baik garam di atas meja, dan aku boleh buat kau bersin. Apakah aku?",
+"o": [
+[
+"Pepper",
+"Lada"
+],
+[
+"Rice",
+"Beras"
+],
+[
+"Sugar",
+"Gula"
+],
+[
+"Flour",
+"Tepung"
+]
+],
+"a": 0,
+"xe": "Achoo!",
+"xm": "Hachum!"
+},
+{
+"k": "gk-r010",
+"t": "MC",
+"d": "N",
+"en": "I have three hands but no fingers, and I run without legs. What am I?",
+"ms": "Aku ada tiga jarum tapi tak boleh menjahit. Apakah aku?",
+"o": [
+[
+"Doctor",
+"Doktor"
+],
+[
+"Robot",
+"Robot"
+],
+[
+"Octopus",
+"Sotong kurita"
+],
+[
+"Clock",
+"Jam"
+]
+],
+"a": 3,
+"xe": "Hour, minute and second.",
+"xm": "Jarum jam, minit dan saat."
+},
+{
+"k": "gk-r011",
+"t": "MC",
+"d": "H",
+"en": "I'm the box on every plane that is never the colour of my name. What am I?",
+"ms": "Nama aku kotak hitam. Apakah warna aku sebenarnya?",
+"o": [
+[
+"Black",
+"Hitam"
+],
+[
+"Orange",
+"Oren"
+],
+[
+"Blue",
+"Biru"
+],
+[
+"White",
+"Putih"
+]
+],
+"a": 1,
+"xe": "Bright orange makes me easy to find.",
+"xm": "Oren terang supaya mudah dijumpai."
+},
+{
+"k": "gk-r012",
+"t": "MC",
+"d": "H",
+"en": "I'm an imaginary line at 0 degrees, and I pass through Greenwich. What am I?",
+"ms": "Aku garis khayalan 0 darjah yang melalui Greenwich. Apakah aku?",
+"o": [
+[
+"Equator",
+"Khatulistiwa"
+],
+[
+"Tropic of Cancer",
+"Garisan Sartan"
+],
+[
+"Date Line",
+"Garisan Tarikh"
+],
+[
+"Prime Meridian",
+"Meridian Utama"
+]
+],
+"a": 3,
+"xe": "The zero line of longitude.",
+"xm": "Garisan sifar longitud."
+},
+{
+"k": "gk-r013",
+"t": "MC",
+"d": "H",
+"en": "I beat rock but lose to scissors. Which country is traditionally credited with inventing me?",
+"ms": "Aku kalahkan batu tapi kalah dengan gunting. Negara mana yang dikatakan mencipta aku?",
+"o": [
+[
+"China",
+"China"
+],
+[
+"Greece",
+"Greece"
+],
+[
+"Egypt",
+"Mesir"
+],
+[
+"India",
+"India"
+]
+],
+"a": 0,
+"xe": "I'm paper, traditionally credited to Cai Lun around AD 105.",
+"xm": "Aku kertas, dikaitkan dengan Cai Lun sekitar 105 Masihi."
+},
+{
+"k": "gk-r014",
+"t": "MC",
+"d": "H",
+"en": "People fear me on a Friday, and some Western buildings skip my floor. Which number am I?",
+"ms": "Orang Barat takut aku pada hari Jumaat, dan ada bangunan yang langkau tingkat aku. Nombor apakah aku?",
+"o": [
+[
+"13",
+"13"
+],
+[
+"4",
+"4"
+],
+[
+"7",
+"7"
+],
+[
+"666",
+"666"
+]
+],
+"a": 0,
+"xe": "In East Asia it's often 4 that gets skipped.",
+"xm": "Di Asia Timur pula nombor 4 yang selalu dielakkan."
+},
+{
+"k": "gk-r015",
+"t": "MC",
+"d": "X",
+"en": "I'm the dot on the letter i. Yes, I have a name! What am I called?",
+"ms": "Aku titik di atas huruf 'i'. Ya, aku ada nama! Apakah nama aku?",
+"o": [
+[
+"Tittle",
+"Tittle"
+],
+[
+"Umlaut",
+"Umlaut"
+],
+[
+"Serif",
+"Serif"
+],
+[
+"Comma",
+"Koma"
+]
+],
+"a": 0,
+"xe": "As in 'jot and tittle'.",
+"xm": "Daripada ungkapan Inggeris 'jot and tittle'."
+},
+{
+"k": "gk-r016",
+"t": "MC",
+"d": "X",
+"en": "I'm the # sign's fancy name. What am I?",
+"ms": "Aku nama rasmi yang pelik untuk simbol #. Apakah aku?",
+"o": [
+[
+"Tilde",
+"Tilde"
+],
+[
+"Asterisk",
+"Asterisk"
+],
+[
+"Octothorpe",
+"Octothorpe"
+],
+[
+"Ampersand",
+"Ampersand"
+]
+],
+"a": 2,
+"xe": "Before it was a hashtag.",
+"xm": "Sebelum ia jadi 'hashtag'."
+},
+{
+"k": "gk-r017",
+"t": "MC",
+"d": "X",
+"en": "I'm the smell of rain on dry ground, and I have a beautiful name. What am I?",
+"ms": "Aku bau tanah selepas hujan. Apakah nama aku dalam bahasa Inggeris?",
+"o": [
+[
+"Petrichor",
+"Petrichor"
+],
+[
+"Ozone",
+"Ozon"
+],
+[
+"Humus",
+"Humus"
+],
+[
+"Nectar",
+"Nektar"
+]
+],
+"a": 0,
+"xe": "Coined by two Australian scientists in 1964.",
+"xm": "Dicipta oleh dua saintis Australia pada 1964."
+},
+{
+"k": "gk-r018",
+"t": "MC",
+"d": "X",
+"en": "I'm the plastic tip on your shoelace. What am I called?",
+"ms": "Aku hujung plastik pada tali kasut. Apakah nama aku dalam bahasa Inggeris?",
+"o": [
+[
+"Eyelet",
+"Eyelet"
+],
+[
+"Ferrule",
+"Ferrule"
+],
+[
+"Aglet",
+"Aglet"
+],
+[
+"Tongue",
+"Tongue"
+]
+],
+"a": 2,
+"xe": "Try threading a lace without one!",
+"xm": "Cuba masukkan tali kasut tanpanya!"
+}
+]
+}

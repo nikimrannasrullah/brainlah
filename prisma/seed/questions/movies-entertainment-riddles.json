@@ -1,0 +1,510 @@
+{
+"category": "movies-entertainment",
+"status": "A",
+"questions": [
+{
+"k": "me-r001",
+"t": "MC",
+"d": "E",
+"en": "I'm yellow, I love bananas and I speak nonsense for my boss Gru. What am I?",
+"ms": "Aku kuning, suka pisang dan bercakap entah apa-apa dengan bos aku, Gru. Apakah aku?",
+"o": [
+[
+"Minion",
+"Minion"
+],
+[
+"Pikachu",
+"Pikachu"
+],
+[
+"Winnie the Pooh",
+"Winnie the Pooh"
+],
+[
+"SpongeBob",
+"SpongeBob"
+]
+],
+"a": 0,
+"xe": "From 'Despicable Me'.",
+"xm": "Daripada 'Despicable Me'."
+},
+{
+"k": "me-r002",
+"t": "MC",
+"d": "E",
+"en": "I'm a snowman who loves warm hugs and dreams of summer. Who am I?",
+"ms": "Aku orang salji yang suka pelukan hangat dan impikan musim panas. Siapakah aku?",
+"o": [
+[
+"Baymax",
+"Baymax"
+],
+[
+"Olaf",
+"Olaf"
+],
+[
+"Elsa",
+"Elsa"
+],
+[
+"Frosty",
+"Frosty"
+]
+],
+"a": 1,
+"xe": "From 'Frozen'.",
+"xm": "Daripada 'Frozen'."
+},
+{
+"k": "me-r003",
+"t": "MC",
+"d": "E",
+"en": "I lost a glass shoe and still married a prince. Who am I?",
+"ms": "Aku hilang kasut kaca tapi tetap kahwin dengan putera raja. Siapakah aku?",
+"o": [
+[
+"Snow White",
+"Snow White"
+],
+[
+"Cinderella",
+"Cinderella"
+],
+[
+"Ariel",
+"Ariel"
+],
+[
+"Mulan",
+"Mulan"
+]
+],
+"a": 1,
+"xe": "Midnight curfew!",
+"xm": "Kena balik sebelum tengah malam!"
+},
+{
+"k": "me-r004",
+"t": "MC",
+"d": "E",
+"en": "I live in a pineapple under the sea. Who am I?",
+"ms": "Aku tinggal dalam nanas di dasar laut. Siapakah aku?",
+"o": [
+[
+"Ariel",
+"Ariel"
+],
+[
+"Patrick Star",
+"Patrick Star"
+],
+[
+"Nemo",
+"Nemo"
+],
+[
+"SpongeBob SquarePants",
+"SpongeBob SquarePants"
+]
+],
+"a": 3,
+"xe": "In Bikini Bottom.",
+"xm": "Di Bikini Bottom."
+},
+{
+"k": "me-r005",
+"t": "MC",
+"d": "E",
+"en": "I'm a toy cowboy and there's a snake in my boot. Who am I?",
+"ms": "Aku koboi mainan milik Andy. Siapakah aku?",
+"o": [
+[
+"Woody",
+"Woody"
+],
+[
+"Buzz Lightyear",
+"Buzz Lightyear"
+],
+[
+"Shrek",
+"Shrek"
+],
+[
+"Indiana Jones",
+"Indiana Jones"
+]
+],
+"a": 0,
+"xe": "From 'Toy Story'.",
+"xm": "Daripada 'Toy Story'."
+},
+{
+"k": "me-r006",
+"t": "MC",
+"d": "N",
+"en": "I'm a green ogre with a talking donkey who never shuts up. Who am I?",
+"ms": "Aku ogre hijau yang ada keldai banyak cakap. Siapakah aku?",
+"o": [
+[
+"Shrek",
+"Shrek"
+],
+[
+"Grinch",
+"Grinch"
+],
+[
+"Hulk",
+"Hulk"
+],
+[
+"Yoda",
+"Yoda"
+]
+],
+"a": 0,
+"xe": "Onions and ogres have layers.",
+"xm": "Bawang dan ogre sama-sama berlapis."
+},
+{
+"k": "me-r007",
+"t": "MC",
+"d": "N",
+"en": "I'm a clownfish whose dad crossed an ocean to find me. Who am I?",
+"ms": "Aku ikan badut, dan ayah aku merentas lautan mencari aku. Siapakah aku?",
+"o": [
+[
+"Flounder",
+"Flounder"
+],
+[
+"Dory",
+"Dory"
+],
+[
+"Nemo",
+"Nemo"
+],
+[
+"Marlin",
+"Marlin"
+]
+],
+"a": 2,
+"xe": "Marlin is the dad.",
+"xm": "Marlin ialah ayahnya."
+},
+{
+"k": "me-r008",
+"t": "MC",
+"d": "N",
+"en": "I snapped my fingers and half the universe vanished. Who am I?",
+"ms": "Aku petik jari, separuh alam semesta hilang. Siapakah aku?",
+"o": [
+[
+"Ultron",
+"Ultron"
+],
+[
+"Thanos",
+"Thanos"
+],
+[
+"Iron Man",
+"Iron Man"
+],
+[
+"Loki",
+"Loki"
+]
+],
+"a": 1,
+"xe": "In 'Avengers: Infinity War'.",
+"xm": "Dalam 'Avengers: Infinity War'."
+},
+{
+"k": "me-r009",
+"t": "MC",
+"d": "N",
+"en": "I'm a chocolate factory owner who gave golden tickets. Who am I?",
+"ms": "Aku pemilik kilang coklat yang bagi tiket emas. Siapakah aku?",
+"o": [
+[
+"Oompa Loompa",
+"Oompa Loompa"
+],
+[
+"Willy Wonka",
+"Willy Wonka"
+],
+[
+"Charlie Bucket",
+"Charlie Bucket"
+],
+[
+"Gru",
+"Gru"
+]
+],
+"a": 1,
+"xe": "Five tickets, one winner.",
+"xm": "Lima tiket, seorang pemenang."
+},
+{
+"k": "me-r010",
+"t": "MC",
+"d": "N",
+"en": "I'm a rat who runs a French kitchen from under a chef's hat. Which film am I in?",
+"ms": "Aku tikus yang memasak dari bawah topi tukang masak Perancis. Filem apakah ini?",
+"o": [
+[
+"Stuart Little",
+"Stuart Little"
+],
+[
+"Ratatouille",
+"Ratatouille"
+],
+[
+"Flushed Away",
+"Flushed Away"
+],
+[
+"Zootopia",
+"Zootopia"
+]
+],
+"a": 1,
+"xe": "Remy is the chef.",
+"xm": "Remy ialah tukang masaknya."
+},
+{
+"k": "me-r011",
+"t": "MC",
+"d": "H",
+"en": "I see dead people. Which film am I whispering in?",
+"ms": "Seorang budak berbisik 'Saya nampak orang mati'. Filem apakah ini?",
+"o": [
+[
+"It",
+"It"
+],
+[
+"Poltergeist",
+"Poltergeist"
+],
+[
+"The Others",
+"The Others"
+],
+[
+"The Sixth Sense",
+"The Sixth Sense"
+]
+],
+"a": 3,
+"xe": "Haley Joel Osment said it in 1999.",
+"xm": "Diucapkan oleh Haley Joel Osment pada 1999."
+},
+{
+"k": "me-r012",
+"t": "MC",
+"d": "H",
+"en": "I was stuck in an airport for months because my country stopped existing. Which Tom Hanks film am I in?",
+"ms": "Aku terkandas di lapangan terbang kerana negaraku tak lagi diiktiraf. Filem Tom Hanks yang manakah ini?",
+"o": [
+[
+"The Terminal",
+"The Terminal"
+],
+[
+"Forrest Gump",
+"Forrest Gump"
+],
+[
+"Cast Away",
+"Cast Away"
+],
+[
+"Sully",
+"Sully"
+]
+],
+"a": 0,
+"xe": "Viktor Navorski from Krakozhia.",
+"xm": "Viktor Navorski dari Krakozhia."
+},
+{
+"k": "me-r013",
+"t": "MC",
+"d": "H",
+"en": "I'm a volleyball and I was a man's best friend on an island. What's my name?",
+"ms": "Aku bola tampar yang jadi kawan baik seorang lelaki di pulau. Apakah nama aku?",
+"o": [
+[
+"Wilson",
+"Wilson"
+],
+[
+"Mikasa",
+"Mikasa"
+],
+[
+"Spalding",
+"Spalding"
+],
+[
+"Buddy",
+"Buddy"
+]
+],
+"a": 0,
+"xe": "From 'Cast Away' (2000).",
+"xm": "Daripada 'Cast Away' (2000)."
+},
+{
+"k": "me-r014",
+"t": "MC",
+"d": "H",
+"en": "You must not talk about me. That's my first rule, and my second. What am I?",
+"ms": "Peraturan pertama: jangan bercakap tentang aku. Peraturan kedua pun sama. Apakah aku?",
+"o": [
+[
+"Mean Girls",
+"Mean Girls"
+],
+[
+"The Matrix",
+"The Matrix"
+],
+[
+"Inception",
+"Inception"
+],
+[
+"Fight Club",
+"Fight Club"
+]
+],
+"a": 3,
+"xe": "Oops, we just talked about it.",
+"xm": "Alamak, dah tercakap!"
+},
+{
+"k": "me-r015",
+"t": "MC",
+"d": "X",
+"en": "I'm the last word of a dying newspaper tycoon, and I was really a sled. What am I?",
+"ms": "Aku kata terakhir seorang jutawan akhbar, dan sebenarnya aku kereta luncur salji. Apakah aku?",
+"o": [
+[
+"Snowball",
+"Snowball"
+],
+[
+"Xanadu",
+"Xanadu"
+],
+[
+"Kane",
+"Kane"
+],
+[
+"Rosebud",
+"Rosebud"
+]
+],
+"a": 3,
+"xe": "From 'Citizen Kane' (1941).",
+"xm": "Daripada 'Citizen Kane' (1941)."
+},
+{
+"k": "me-r016",
+"t": "MC",
+"d": "X",
+"en": "I'm a spinning top that decides whether you're dreaming. Which film am I in?",
+"ms": "Aku gasing kecil yang menentukan sama ada kau sedang bermimpi. Filem apakah ini?",
+"o": [
+[
+"Inception",
+"Inception"
+],
+[
+"Interstellar",
+"Interstellar"
+],
+[
+"Memento",
+"Memento"
+],
+[
+"Tenet",
+"Tenet"
+]
+],
+"a": 0,
+"xe": "Did it fall? Nobody knows.",
+"xm": "Jatuh ke tidak? Tiada siapa tahu."
+},
+{
+"k": "me-r017",
+"t": "MC",
+"d": "X",
+"en": "My story is told backwards because I can't make new memories. Which film am I?",
+"ms": "Kisah aku diceritakan dari belakang kerana aku tak boleh simpan memori baharu. Filem apakah aku?",
+"o": [
+[
+"Tenet",
+"Tenet"
+],
+[
+"Memento",
+"Memento"
+],
+[
+"Oldboy",
+"Oldboy"
+],
+[
+"Shutter Island",
+"Shutter Island"
+]
+],
+"a": 1,
+"xe": "Christopher Nolan, 2000.",
+"xm": "Christopher Nolan, 2000."
+},
+{
+"k": "me-r018",
+"t": "MC",
+"d": "X",
+"en": "I'm a computer in a spaceship who politely refuses to open the door. Who am I?",
+"ms": "Aku komputer kapal angkasa yang enggan buka pintu dengan sopan. Siapakah aku?",
+"o": [
+[
+"Skynet",
+"Skynet"
+],
+[
+"R2-D2",
+"R2-D2"
+],
+[
+"JARVIS",
+"JARVIS"
+],
+[
+"HAL 9000",
+"HAL 9000"
+]
+],
+"a": 3,
+"xe": "'I'm sorry, Dave.'",
+"xm": "'I'm sorry, Dave.'"
+}
+]
+}

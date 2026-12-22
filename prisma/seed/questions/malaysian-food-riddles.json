@@ -1,0 +1,510 @@
+{
+"category": "malaysian-food",
+"status": "A",
+"questions": [
+{
+"k": "mf-r001",
+"t": "MC",
+"d": "E",
+"en": "I'm blue, but I'm not sad. I'm rice from the east coast with herbs. What am I?",
+"ms": "Aku nasi berwarna biru dengan ulam dari pantai timur. Apakah aku?",
+"o": [
+[
+"Nasi kerabu",
+"Nasi kerabu"
+],
+[
+"Nasi tomato",
+"Nasi tomato"
+],
+[
+"Nasi minyak",
+"Nasi minyak"
+],
+[
+"Nasi dagang",
+"Nasi dagang"
+]
+],
+"a": 0,
+"xe": "Butterfly pea flowers make it blue.",
+"xm": "Bunga telang menjadikannya biru."
+},
+{
+"k": "mf-r002",
+"t": "MC",
+"d": "E",
+"en": "I'm green worms in an icy bowl, but everyone finds me delicious. What am I?",
+"ms": "Aku nampak macam cacing hijau dalam ais, tapi semua orang suka. Apakah aku?",
+"o": [
+[
+"Laksa",
+"Laksa"
+],
+[
+"Yong tau foo",
+"Yong tau foo"
+],
+[
+"Bubur kacang",
+"Bubur kacang"
+],
+[
+"Cendol",
+"Cendol"
+]
+],
+"a": 3,
+"xe": "With coconut milk and gula melaka.",
+"xm": "Dengan santan dan gula melaka."
+},
+{
+"k": "mf-r003",
+"t": "MC",
+"d": "E",
+"en": "Bite me carefully: I explode with palm sugar. I'm small, green and round. What am I?",
+"ms": "Aku bulat, hijau, dan meletup dengan gula melaka bila digigit. Apakah aku?",
+"o": [
+[
+"Cucur udang",
+"Cucur udang"
+],
+[
+"Keropok lekor",
+"Keropok lekor"
+],
+[
+"Karipap",
+"Karipap"
+],
+[
+"Onde-onde",
+"Onde-onde"
+]
+],
+"a": 3,
+"xe": "Also called buah melaka.",
+"xm": "Juga dipanggil buah melaka."
+},
+{
+"k": "mf-r004",
+"t": "MC",
+"d": "E",
+"en": "I'm on a stick, I sit over fire, and I bathe in peanut sauce. What am I?",
+"ms": "Aku atas lidi, duduk atas api, mandi kuah kacang. Apakah aku?",
+"o": [
+[
+"Popiah",
+"Popiah"
+],
+[
+"Rojak",
+"Rojak"
+],
+[
+"Satay",
+"Sate"
+],
+[
+"Ice cream",
+"Aiskrim"
+]
+],
+"a": 2,
+"xe": "Kajang is famous for me.",
+"xm": "Kajang terkenal dengan sate."
+},
+{
+"k": "mf-r005",
+"t": "MC",
+"d": "E",
+"en": "I look like half a moon, crimped at the edge, with curry potatoes inside. What am I?",
+"ms": "Aku macam separuh bulan, tepi dikelim, dalamnya kentang kari. Apakah aku?",
+"o": [
+[
+"Apam balik",
+"Apam balik"
+],
+[
+"Kuih lapis",
+"Kuih lapis"
+],
+[
+"Putu bambu",
+"Putu bambu"
+],
+[
+"Karipap (curry puff)",
+"Karipap"
+]
+],
+"a": 3,
+"xe": "Best fresh from hot oil.",
+"xm": "Paling sedap baru diangkat dari kuali."
+},
+{
+"k": "mf-r006",
+"t": "MC",
+"d": "N",
+"en": "I'm called 'carrot cake' in English, but there's no carrot and I'm not a cake. What am I?",
+"ms": "Nama Inggeris aku 'carrot cake', tapi tiada lobak merah dan bukan kek. Apakah aku?",
+"o": [
+[
+"Roti bakar",
+"Roti bakar"
+],
+[
+"Kuih bakul",
+"Kuih bakul"
+],
+[
+"Apam balik",
+"Apam balik"
+],
+[
+"Chai tow kway",
+"Chai tow kway"
+]
+],
+"a": 3,
+"xe": "Fried radish cake.",
+"xm": "Kuih lobak putih yang digoreng."
+},
+{
+"k": "mf-r007",
+"t": "MC",
+"d": "N",
+"en": "I'm a bomb you can eat, sweet with margarine and sugar. Which roti am I?",
+"ms": "Aku bom yang boleh dimakan, manis dengan marjerin dan gula. Roti apakah aku?",
+"o": [
+[
+"Roti telur",
+"Roti telur"
+],
+[
+"Roti john",
+"Roti john"
+],
+[
+"Roti jala",
+"Roti jala"
+],
+[
+"Roti bom",
+"Roti bom"
+]
+],
+"a": 3,
+"xe": "Thick, coiled and sweet.",
+"xm": "Tebal, berpintal dan manis."
+},
+{
+"k": "mf-r008",
+"t": "MC",
+"d": "N",
+"en": "I sound like a man named John, but I'm really bread with minced meat and egg. What am I?",
+"ms": "Nama aku macam orang putih, tapi aku roti dengan daging dan telur. Apakah aku?",
+"o": [
+[
+"Roti tisu",
+"Roti tisu"
+],
+[
+"Murtabak",
+"Murtabak"
+],
+[
+"Roti john",
+"Roti john"
+],
+[
+"Burger Ramly",
+"Burger Ramly"
+]
+],
+"a": 2,
+"xe": "A Ramadan bazaar star.",
+"xm": "Bintang bazar Ramadan."
+},
+{
+"k": "mf-r009",
+"t": "MC",
+"d": "N",
+"en": "My name means 'mixed up', and I'm fruit with black prawn sauce. What am I?",
+"ms": "Nama aku maksudnya campur aduk, buah-buahan dengan kuah hitam. Apakah aku?",
+"o": [
+[
+"Rojak",
+"Rojak"
+],
+[
+"Laksa",
+"Laksa"
+],
+[
+"Cendol",
+"Cendol"
+],
+[
+"Lontong",
+"Lontong"
+]
+],
+"a": 0,
+"xe": "People even say 'bahasa rojak' for mixed languages.",
+"xm": "Orang pun kata 'bahasa rojak' untuk bahasa campur."
+},
+{
+"k": "mf-r010",
+"t": "MC",
+"d": "N",
+"en": "I spent hours in bamboo over a fire before Raya. What am I?",
+"ms": "Aku duduk dalam buluh berjam-jam dekat api sebelum Raya. Apakah aku?",
+"o": [
+[
+"Ketupat",
+"Ketupat"
+],
+[
+"Lemang",
+"Lemang"
+],
+[
+"Rendang",
+"Rendang"
+],
+[
+"Dodol",
+"Dodol"
+]
+],
+"a": 1,
+"xe": "Glutinous rice and coconut milk in bamboo.",
+"xm": "Pulut dan santan dalam buluh."
+},
+{
+"k": "mf-r011",
+"t": "MC",
+"d": "H",
+"en": "I'm so sticky and stubborn that I need hours of nonstop stirring in a giant wok. What am I?",
+"ms": "Aku melekit dan degil, kena dikacau berjam-jam tanpa henti. Apakah aku?",
+"o": [
+[
+"Agar-agar",
+"Agar-agar"
+],
+[
+"Cucur",
+"Cucur"
+],
+[
+"Dodol",
+"Dodol"
+],
+[
+"Bahulu",
+"Bahulu"
+]
+],
+"a": 2,
+"xe": "The whole village takes turns stirring.",
+"xm": "Satu kampung bergilir-gilir mengacau."
+},
+{
+"k": "mf-r012",
+"t": "MC",
+"d": "H",
+"en": "I'm 'trader's rice', eaten with tuna curry for breakfast in Terengganu. What am I?",
+"ms": "Nama aku macam nasi orang berniaga, dimakan dengan gulai ikan tongkol. Apakah aku?",
+"o": [
+[
+"Nasi dagang",
+"Nasi dagang"
+],
+[
+"Nasi kandar",
+"Nasi kandar"
+],
+[
+"Nasi ambeng",
+"Nasi ambeng"
+],
+[
+"Nasi kerabu",
+"Nasi kerabu"
+]
+],
+"a": 0,
+"xe": "'Dagang' means trade.",
+"xm": "'Dagang' bermaksud berniaga."
+},
+{
+"k": "mf-r013",
+"t": "MC",
+"d": "H",
+"en": "I was once carried on a pole across the shoulder. Penang rice, flooded with curry. What am I?",
+"ms": "Dulu aku dipikul dengan kayu di bahu, sekarang aku banjir dengan kuah. Apakah aku?",
+"o": [
+[
+"Nasi kandar",
+"Nasi kandar"
+],
+[
+"Nasi himpit",
+"Nasi himpit"
+],
+[
+"Nasi lemak",
+"Nasi lemak"
+],
+[
+"Nasi ulam",
+"Nasi ulam"
+]
+],
+"a": 0,
+"xe": "'Kandar' is the carrying pole.",
+"xm": "'Kandar' ialah kayu pemikul."
+},
+{
+"k": "mf-r014",
+"t": "MC",
+"d": "H",
+"en": "I'm durian that people deliberately let go sour. What am I?",
+"ms": "Aku durian yang sengaja dibiarkan jadi masam. Apakah aku?",
+"o": [
+[
+"Budu",
+"Budu"
+],
+[
+"Tempoyak",
+"Tempoyak"
+],
+[
+"Belacan",
+"Belacan"
+],
+[
+"Tapai",
+"Tapai"
+]
+],
+"a": 1,
+"xe": "Fermented durian, great with patin.",
+"xm": "Durian yang diperam, sedap dengan ikan patin."
+},
+{
+"k": "mf-r015",
+"t": "MC",
+"d": "X",
+"en": "I'm the sago you twist with chopsticks into glue, from Sarawak and Sabah. What am I?",
+"ms": "Aku sagu melekit yang dipusing dengan penyepit, terkenal di Sabah dan Sarawak. Apakah aku?",
+"o": [
+[
+"Umai",
+"Umai"
+],
+[
+"Linut or ambuyat",
+"Linut atau ambuyat"
+],
+[
+"Hinava",
+"Hinava"
+],
+[
+"Midin",
+"Midin"
+]
+],
+"a": 1,
+"xe": "Dip it in sour sambal and swallow.",
+"xm": "Dicicah sambal masam lalu ditelan."
+},
+{
+"k": "mf-r016",
+"t": "MC",
+"d": "X",
+"en": "I'm raw fish 'cooked' without fire by the Kadazan-Dusun. What am I?",
+"ms": "Aku ikan mentah yang 'masak' tanpa api oleh kaum Kadazan-Dusun. Apakah aku?",
+"o": [
+[
+"Tuhau",
+"Tuhau"
+],
+[
+"Hinava",
+"Hinava"
+],
+[
+"Linut",
+"Linut"
+],
+[
+"Manok pansoh",
+"Manok pansoh"
+]
+],
+"a": 1,
+"xe": "Lime juice firms up the fish.",
+"xm": "Jus limau memejalkan ikan."
+},
+{
+"k": "mf-r017",
+"t": "MC",
+"d": "X",
+"en": "I'm a curly jungle fern that Sarawakians fry with belacan. What am I?",
+"ms": "Aku pakis hutan bergulung yang orang Sarawak goreng dengan belacan. Apakah aku?",
+"o": [
+[
+"Kangkung",
+"Kangkung"
+],
+[
+"Ulam raja",
+"Ulam raja"
+],
+[
+"Midin",
+"Midin"
+],
+[
+"Petai",
+"Petai"
+]
+],
+"a": 2,
+"xe": "Crunchier than ordinary paku pakis.",
+"xm": "Lebih rangup daripada pucuk paku biasa."
+},
+{
+"k": "mf-r018",
+"t": "MC",
+"d": "X",
+"en": "I'm chicken hiding in bamboo in an Iban longhouse. What am I?",
+"ms": "Aku ayam yang bersembunyi dalam buluh di rumah panjang Iban. Apakah aku?",
+"o": [
+[
+"Ayam pongteh",
+"Ayam pongteh"
+],
+[
+"Ayam golek",
+"Ayam golek"
+],
+[
+"Manok pansoh",
+"Manok pansoh"
+],
+[
+"Ayam percik",
+"Ayam percik"
+]
+],
+"a": 2,
+"xe": "Cooked with tapioca leaves over fire.",
+"xm": "Dimasak dengan daun ubi atas api."
+}
+]
+}

@@ -1,0 +1,510 @@
+{
+"category": "malaysian-lifestyle",
+"status": "A",
+"questions": [
+{
+"k": "ml-r001",
+"t": "MC",
+"d": "E",
+"en": "I open 24 hours, show football on a big screen, and nobody orders just water. What am I?",
+"ms": "Aku buka 24 jam, pasang bola di skrin besar. Apakah aku?",
+"o": [
+[
+"Cinema",
+"Pawagam"
+],
+[
+"Library",
+"Perpustakaan"
+],
+[
+"Mamak restaurant",
+"Kedai mamak"
+],
+[
+"Bank",
+"Bank"
+]
+],
+"a": 2,
+"xe": "Malaysia's living room.",
+"xm": "Ruang tamu rakyat Malaysia."
+},
+{
+"k": "ml-r002",
+"t": "MC",
+"d": "E",
+"en": "I appear once a week on your street with tents, apam balik and no parking. What am I?",
+"ms": "Aku datang seminggu sekali ke jalan kau dengan khemah dan apam balik. Apakah aku?",
+"o": [
+[
+"Pasar malam",
+"Pasar malam"
+],
+[
+"Airport",
+"Lapangan terbang"
+],
+[
+"Library",
+"Perpustakaan"
+],
+[
+"Circus",
+"Sarkas"
+]
+],
+"a": 0,
+"xe": "A different street every night.",
+"xm": "Setiap malam di jalan yang berlainan."
+},
+{
+"k": "ml-r003",
+"t": "MC",
+"d": "E",
+"en": "I'm Malaysia's most common answer to 'Where to eat?' and it helps nobody. What am I?",
+"ms": "Bila ditanya 'nak makan apa?', aku jawapan yang paling tak membantu. Apakah aku?",
+"o": [
+[
+"'Steamboat'",
+"'Steamboat'"
+],
+[
+"'Sushi'",
+"'Sushi'"
+],
+[
+"'Not hungry'",
+"'Tak lapar'"
+],
+[
+"'Anything'",
+"'Apa-apa je'"
+]
+],
+"a": 3,
+"xe": "Then they reject every suggestion.",
+"xm": "Lepas tu semua cadangan ditolak!"
+},
+{
+"k": "ml-r004",
+"t": "MC",
+"d": "E",
+"en": "I'm the bucket or hose with a small spray that Malaysians miss most in foreign toilets. What am I?",
+"ms": "Aku paling dirindui orang Malaysia di tandas luar negara. Apakah aku?",
+"o": [
+[
+"Soap",
+"Sabun"
+],
+[
+"Mirror",
+"Cermin"
+],
+[
+"Bidet hose",
+"Paip air"
+],
+[
+"Hand dryer",
+"Pengering tangan"
+]
+],
+"a": 2,
+"xe": "Toilet paper alone isn't enough!",
+"xm": "Tisu saja mana cukup!"
+},
+{
+"k": "ml-r005",
+"t": "MC",
+"d": "E",
+"en": "I'm a slipper made of rubber that costs a few ringgit and disappears at the surau. What am I?",
+"ms": "Aku murah, dibuat daripada getah, dan selalu hilang di surau. Apakah aku?",
+"o": [
+[
+"Selipar Jepun (flip-flops)",
+"Selipar Jepun"
+],
+[
+"High heels",
+"Kasut tumit tinggi"
+],
+[
+"Football shoes",
+"Kasut bola"
+],
+[
+"Boots",
+"But"
+]
+],
+"a": 0,
+"xe": "'Japanese slippers', a national icon.",
+"xm": "Ikon negara walaupun namanya 'Jepun'."
+},
+{
+"k": "ml-r006",
+"t": "MC",
+"d": "N",
+"en": "I'm a car nicknamed 'king of the road', small but always overtaking everyone. What am I?",
+"ms": "Kereta kecil yang selalu potong semua orang dan digelar raja jalan. Apakah aku?",
+"o": [
+[
+"Toyota Hilux",
+"Toyota Hilux"
+],
+[
+"Proton Saga",
+"Proton Saga"
+],
+[
+"Volvo",
+"Volvo"
+],
+[
+"Perodua Myvi",
+"Perodua Myvi"
+]
+],
+"a": 3,
+"xe": "Internet jokes say a Myvi can do anything.",
+"xm": "Lawak internet kata Myvi boleh buat apa saja."
+},
+{
+"k": "ml-r007",
+"t": "MC",
+"d": "N",
+"en": "I turn a three-hour drive into eight hours, every Raya. What am I?",
+"ms": "Setiap Raya aku tukar perjalanan tiga jam jadi lapan jam. Apakah aku?",
+"o": [
+[
+"Speed train",
+"Kereta api laju"
+],
+[
+"Balik kampung jam",
+"Jem balik kampung"
+],
+[
+"Time machine",
+"Mesin masa"
+],
+[
+"Tollgate",
+"Plaza tol"
+]
+],
+"a": 1,
+"xe": "Bring snacks!",
+"xm": "Bawa kudapan banyak-banyak!"
+},
+{
+"k": "ml-r008",
+"t": "MC",
+"d": "N",
+"en": "I'm the small word that can mean yes, no, hurry, relax or please, depending on tone. What am I?",
+"ms": "Aku perkataan pendek yang boleh jadi pujuk, marah atau setuju, ikut nada. Apakah aku?",
+"o": [
+[
+"Hello",
+"Helo"
+],
+[
+"Lah",
+"Lah"
+],
+[
+"Sir",
+"Tuan"
+],
+[
+"Bye",
+"Bai"
+]
+],
+"a": 1,
+"xe": "'Okay lah', 'cannot lah', 'come lah'!",
+"xm": "'Okay lah', 'tak boleh lah', 'jom lah'!"
+},
+{
+"k": "ml-r009",
+"t": "MC",
+"d": "N",
+"en": "You point with me because pointing with a finger is rude. What am I?",
+"ms": "Kita guna aku untuk menunjuk sebab jari telunjuk kurang sopan. Apakah aku?",
+"o": [
+[
+"Chin",
+"Dagu"
+],
+[
+"Thumb",
+"Ibu jari"
+],
+[
+"Foot",
+"Kaki"
+],
+[
+"Elbow",
+"Siku"
+]
+],
+"a": 1,
+"xe": "With a loosely closed fist.",
+"xm": "Dengan tangan digenggam longgar."
+},
+{
+"k": "ml-r010",
+"t": "MC",
+"d": "N",
+"en": "I'm the reason Malaysians carry an umbrella on a perfectly sunny morning. What am I?",
+"ms": "Aku sebab orang Malaysia bawa payung walaupun pagi cerah. Apakah aku?",
+"o": [
+[
+"Snow",
+"Salji"
+],
+[
+"Sandstorm",
+"Ribut pasir"
+],
+[
+"Eclipse",
+"Gerhana"
+],
+[
+"Evening thunderstorm",
+"Ribut petir petang"
+]
+],
+"a": 3,
+"xe": "Hot day, wet evening.",
+"xm": "Siang panas, petang hujan lebat."
+},
+{
+"k": "ml-r011",
+"t": "MC",
+"d": "H",
+"en": "I'm free food, loud karaoke, and 1,000 guests, half of whom the couple doesn't know. What am I?",
+"ms": "Aku ada 1,000 tetamu, lagu karaoke dan separuhnya pengantin pun tak kenal. Apakah aku?",
+"o": [
+[
+"Blood donation",
+"Derma darah"
+],
+[
+"Exam hall",
+"Dewan peperiksaan"
+],
+[
+"Office meeting",
+"Mesyuarat pejabat"
+],
+[
+"Kenduri kahwin (wedding feast)",
+"Kenduri kahwin"
+]
+],
+"a": 3,
+"xe": "Pak long invited them.",
+"xm": "Pak long yang jemput!"
+},
+{
+"k": "ml-r012",
+"t": "MC",
+"d": "H",
+"en": "I'm a plate that people pay extra for though it only has a few numbers. What am I?",
+"ms": "Aku kepingan kecil yang orang sanggup bayar mahal kerana nombornya. Apakah aku?",
+"o": [
+[
+"Car number plate",
+"Plat nombor kereta"
+],
+[
+"Door number",
+"Nombor rumah"
+],
+[
+"Dinner plate",
+"Pinggan"
+],
+[
+"Bus ticket",
+"Tiket bas"
+]
+],
+"a": 0,
+"xe": "Special numbers are sold by bidding.",
+"xm": "Nombor istimewa dijual secara bidaan."
+},
+{
+"k": "ml-r013",
+"t": "MC",
+"d": "H",
+"en": "Malaysians call strangers 'bang', 'kak' or 'uncle'. Strangers become what?",
+"ms": "Kita panggil orang tak dikenali 'bang', 'kak', 'pak cik'. Panggilan ini macam ahli apa?",
+"o": [
+[
+"Family members",
+"Ahli keluarga"
+],
+[
+"Royalty",
+"Kerabat diraja"
+],
+[
+"Football team",
+"Pasukan bola"
+],
+[
+"Politicians",
+"Ahli politik"
+]
+],
+"a": 0,
+"xe": "We treat strangers like family.",
+"xm": "Orang asing pun jadi macam keluarga."
+},
+{
+"k": "ml-r014",
+"t": "MC",
+"d": "H",
+"en": "The bill arrives and two uncles fight. What are they fighting for?",
+"ms": "Bil sampai, dua pak cik mula berebut. Mereka berebut apa?",
+"o": [
+[
+"To leave",
+"Nak balik"
+],
+[
+"To take the chair",
+"Nak ambil kerusi"
+],
+[
+"To pay",
+"Nak bayar"
+],
+[
+"To eat more",
+"Nak tambah makan"
+]
+],
+"a": 2,
+"xe": "'Eh, I pay, I pay!'",
+"xm": "'Eh, biar aku bayar!'"
+},
+{
+"k": "ml-r015",
+"t": "MC",
+"d": "X",
+"en": "I'm a cloth tied to a spring, and I put more Malaysian babies to sleep than any lullaby. What am I?",
+"ms": "Aku kain yang diikat pada spring dan menidurkan bayi. Apakah aku?",
+"o": [
+[
+"Trampoline",
+"Trampolin"
+],
+[
+"Hammock tent",
+"Khemah"
+],
+[
+"Kelambu",
+"Kelambu"
+],
+[
+"Buaian (cloth cradle)",
+"Buaian"
+]
+],
+"a": 3,
+"xe": "Many now have electric motors.",
+"xm": "Sekarang ramai guna buaian elektrik."
+},
+{
+"k": "ml-r016",
+"t": "MC",
+"d": "X",
+"en": "I'm a small oil with a big smell, and grandma believes I cure everything. What am I?",
+"ms": "Aku botol kecil, bau kuat, dan nenek percaya aku ubat segala penyakit. Apakah aku?",
+"o": [
+[
+"Petrol",
+"Petrol"
+],
+[
+"Minyak angin (medicated oil)",
+"Minyak angin"
+],
+[
+"Perfume",
+"Minyak wangi"
+],
+[
+"Olive oil",
+"Minyak zaitun"
+]
+],
+"a": 1,
+"xe": "Headache, stomach ache, broken heart: rub it on.",
+"xm": "Pening, sakit perut, patah hati: sapu je!"
+},
+{
+"k": "ml-r017",
+"t": "MC",
+"d": "X",
+"en": "I'm paid every 30 days by office workers, and I vanish in about a week. What am I?",
+"ms": "Aku datang sebulan sekali dan hilang dalam seminggu. Apakah aku?",
+"o": [
+[
+"Full moon",
+"Bulan penuh"
+],
+[
+"Salary",
+"Gaji"
+],
+[
+"Haircut",
+"Gunting rambut"
+],
+[
+"Water bill",
+"Bil air"
+]
+],
+"a": 1,
+"xe": "Then it's instant noodles till payday.",
+"xm": "Lepas tu makan mi segera sampai gaji masuk!"
+},
+{
+"k": "ml-r018",
+"t": "MC",
+"d": "X",
+"en": "I'm how the whole village moves a wooden house without wheels. What am I?",
+"ms": "Satu kampung mengangkat sebuah rumah tanpa roda. Amalan apakah aku?",
+"o": [
+[
+"Rewang",
+"Rewang"
+],
+[
+"Sepak raga",
+"Sepak raga"
+],
+[
+"Gotong-royong",
+"Gotong-royong"
+],
+[
+"Rumah terbuka",
+"Rumah terbuka"
+]
+],
+"a": 2,
+"xe": "People literally lifted houses together.",
+"xm": "Orang ramai betul-betul mengangkat rumah bersama."
+}
+]
+}

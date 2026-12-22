@@ -1,0 +1,510 @@
+{
+"category": "science-nature",
+"status": "A",
+"questions": [
+{
+"k": "sn-r001",
+"t": "MC",
+"d": "E",
+"en": "I fall from the sky, I'm never hurt, and frogs sing when I arrive. What am I?",
+"ms": "Aku jatuh dari langit tapi tak pernah sakit, dan katak menyanyi bila aku datang. Apakah aku?",
+"o": [
+[
+"Snow leopard",
+"Harimau salji"
+],
+[
+"Rain",
+"Hujan"
+],
+[
+"Meteor",
+"Meteor"
+],
+[
+"Leaf",
+"Daun"
+]
+],
+"a": 1,
+"xe": "Frogs love wet weather.",
+"xm": "Katak suka cuaca lembap."
+},
+{
+"k": "sn-r002",
+"t": "MC",
+"d": "E",
+"en": "I have seven colours and I only appear when sun and rain meet. What am I?",
+"ms": "Aku ada tujuh warna dan muncul bila matahari bertemu hujan. Apakah aku?",
+"o": [
+[
+"Rainbow",
+"Pelangi"
+],
+[
+"Peacock",
+"Merak"
+],
+[
+"Traffic light",
+"Lampu isyarat"
+],
+[
+"Aurora",
+"Aurora"
+]
+],
+"a": 0,
+"xe": "Water drops split sunlight.",
+"xm": "Titisan air memecahkan cahaya matahari."
+},
+{
+"k": "sn-r003",
+"t": "MC",
+"d": "E",
+"en": "I'm hard as stone when cold, I run when warm, and I fly when hot. What am I?",
+"ms": "Sejuk aku keras, suam aku mengalir, panas aku terbang. Apakah aku?",
+"o": [
+[
+"Water",
+"Air"
+],
+[
+"Sand",
+"Pasir"
+],
+[
+"Iron",
+"Besi"
+],
+[
+"Chocolate",
+"Coklat"
+]
+],
+"a": 0,
+"xe": "Ice, water, steam!",
+"xm": "Ais, air, wap!"
+},
+{
+"k": "sn-r004",
+"t": "MC",
+"d": "E",
+"en": "I follow the Earth everywhere and change shape every night, but I never leave. What am I?",
+"ms": "Aku ikut Bumi ke mana-mana dan bentukku nampak berubah setiap malam. Apakah aku?",
+"o": [
+[
+"The Moon",
+"Bulan"
+],
+[
+"The Sun",
+"Matahari"
+],
+[
+"Mars",
+"Marikh"
+],
+[
+"A cloud",
+"Awan"
+]
+],
+"a": 0,
+"xe": "We only see the sunlit part.",
+"xm": "Kita cuma nampak bahagian yang disinari matahari."
+},
+{
+"k": "sn-r005",
+"t": "MC",
+"d": "E",
+"en": "I beat all day but I'm not a drum. If I rest, you're in trouble. What am I?",
+"ms": "Aku berdegup sepanjang hari. Kalau aku rehat, habislah kau. Apakah aku?",
+"o": [
+[
+"Stomach",
+"Perut"
+],
+[
+"Heart",
+"Jantung"
+],
+[
+"Drum",
+"Gendang"
+],
+[
+"Clock",
+"Jam"
+]
+],
+"a": 1,
+"xe": "About 100,000 beats a day.",
+"xm": "Kira-kira 100,000 degupan sehari."
+},
+{
+"k": "sn-r006",
+"t": "MC",
+"d": "N",
+"en": "I'm invisible, I pull everything down, and I made an apple famous. What am I?",
+"ms": "Aku tak nampak, tarik semua benda ke bawah, dan buat sebiji epal terkenal. Apakah aku?",
+"o": [
+[
+"Gravity",
+"Graviti"
+],
+[
+"Wind",
+"Angin"
+],
+[
+"Glue",
+"Gam"
+],
+[
+"Magnet",
+"Magnet"
+]
+],
+"a": 0,
+"xe": "Isaac Newton's apple story.",
+"xm": "Kisah epal Isaac Newton."
+},
+{
+"k": "sn-r007",
+"t": "MC",
+"d": "N",
+"en": "I eat sunlight, drink with my feet and give you air. What am I?",
+"ms": "Aku makan cahaya matahari, minum guna kaki, dan bagi kau udara. Apakah aku?",
+"o": [
+[
+"Tree",
+"Pokok"
+],
+[
+"Cow",
+"Lembu"
+],
+[
+"Fish",
+"Ikan"
+],
+[
+"Solar panel",
+"Panel solar"
+]
+],
+"a": 0,
+"xe": "Photosynthesis and roots.",
+"xm": "Fotosintesis dan akar."
+},
+{
+"k": "sn-r008",
+"t": "MC",
+"d": "N",
+"en": "You see me first, then you hear me shout. What are we?",
+"ms": "Kau nampak aku dulu, lepas tu baru dengar abang aku menjerit. Apakah kami?",
+"o": [
+[
+"Lightning and thunder",
+"Kilat dan guruh"
+],
+[
+"Rain and wind",
+"Hujan dan angin"
+],
+[
+"Cat and mouse",
+"Kucing dan tikus"
+],
+[
+"Sun and moon",
+"Matahari dan bulan"
+]
+],
+"a": 0,
+"xe": "Light travels far faster than sound.",
+"xm": "Cahaya bergerak jauh lebih laju daripada bunyi."
+},
+{
+"k": "sn-r009",
+"t": "MC",
+"d": "N",
+"en": "I wear a ring but I'm not married. Which planet is the most famous for this?",
+"ms": "Aku pakai cincin tapi tak kahwin. Planet apakah aku?",
+"o": [
+[
+"Venus",
+"Zuhrah"
+],
+[
+"Saturn",
+"Zuhal"
+],
+[
+"Mars",
+"Marikh"
+],
+[
+"Mercury",
+"Utarid"
+]
+],
+"a": 1,
+"xe": "The rings are mostly ice.",
+"xm": "Cincinnya kebanyakannya ais."
+},
+{
+"k": "sn-r010",
+"t": "MC",
+"d": "N",
+"en": "I'm full of holes in space stories: even light can't escape me. What am I?",
+"ms": "Aku menelan segalanya di angkasa, cahaya pun tak boleh lari. Apakah aku?",
+"o": [
+[
+"Moon crater",
+"Kawah Bulan"
+],
+[
+"Comet",
+"Komet"
+],
+[
+"Vacuum cleaner",
+"Pembersih hampagas"
+],
+[
+"Black hole",
+"Lohong hitam"
+]
+],
+"a": 3,
+"xe": "Its gravity is extremely strong.",
+"xm": "Gravitinya terlalu kuat."
+},
+{
+"k": "sn-r011",
+"t": "MC",
+"d": "H",
+"en": "I'm a metal, but I pour like water at room temperature. What am I?",
+"ms": "Aku logam, tapi aku cecair pada suhu bilik. Apakah aku?",
+"o": [
+[
+"Iron",
+"Besi"
+],
+[
+"Mercury",
+"Merkuri"
+],
+[
+"Tin",
+"Timah"
+],
+[
+"Silver",
+"Perak"
+]
+],
+"a": 1,
+"xe": "It was used in old thermometers.",
+"xm": "Digunakan dalam termometer lama."
+},
+{
+"k": "sn-r012",
+"t": "MC",
+"d": "H",
+"en": "Pencil and diamond ring are both made of me. What am I?",
+"ms": "Mata pensel dan berlian sama-sama diperbuat daripadaku. Apakah aku?",
+"o": [
+[
+"Gold",
+"Emas"
+],
+[
+"Carbon",
+"Karbon"
+],
+[
+"Silicon",
+"Silikon"
+],
+[
+"Lead",
+"Plumbum"
+]
+],
+"a": 1,
+"xe": "Graphite and diamond are both carbon.",
+"xm": "Grafit dan berlian ialah karbon."
+},
+{
+"k": "sn-r013",
+"t": "MC",
+"d": "H",
+"en": "I'm your body's largest organ and you're wearing me now. What am I?",
+"ms": "Aku organ terbesar dan kau sedang 'memakai' aku. Apakah aku?",
+"o": [
+[
+"Brain",
+"Otak"
+],
+[
+"Skin",
+"Kulit"
+],
+[
+"Liver",
+"Hati"
+],
+[
+"Lungs",
+"Paru-paru"
+]
+],
+"a": 1,
+"xe": "An adult's skin covers nearly 2 m².",
+"xm": "Kulit orang dewasa meliputi hampir 2 m²."
+},
+{
+"k": "sn-r014",
+"t": "MC",
+"d": "H",
+"en": "My day is longer than my year. Which planet am I?",
+"ms": "Sehari aku lebih panjang daripada setahun aku. Planet apakah aku?",
+"o": [
+[
+"Venus",
+"Zuhrah"
+],
+[
+"Saturn",
+"Zuhal"
+],
+[
+"Jupiter",
+"Musytari"
+],
+[
+"Mars",
+"Marikh"
+]
+],
+"a": 0,
+"xe": "It spins once in 243 Earth days but orbits in 225.",
+"xm": "Ia berputar sekali dalam 243 hari Bumi, mengorbit dalam 225 hari."
+},
+{
+"k": "sn-r015",
+"t": "MC",
+"d": "X",
+"en": "I'm a letter that never appears in any symbol on the periodic table. Which one of these am I?",
+"ms": "Aku huruf yang tiada dalam mana-mana simbol jadual berkala. Huruf manakah aku?",
+"o": [
+[
+"K",
+"K"
+],
+[
+"Z",
+"Z"
+],
+[
+"J",
+"J"
+],
+[
+"X",
+"X"
+]
+],
+"a": 2,
+"xe": "K is potassium, Xe is xenon, Zn is zinc. J is nowhere to be found.",
+"xm": "K ialah kalium, Xe xenon, Zn zink. J langsung tiada."
+},
+{
+"k": "sn-r016",
+"t": "MC",
+"d": "X",
+"en": "I'm a cat that is both alive and dead until you open the box. Whose cat am I?",
+"ms": "Aku kucing yang hidup dan mati serentak sehingga kotak dibuka. Kucing siapakah aku?",
+"o": [
+[
+"Einstein",
+"Einstein"
+],
+[
+"Darwin",
+"Darwin"
+],
+[
+"Schrödinger",
+"Schrödinger"
+],
+[
+"Pavlov",
+"Pavlov"
+]
+],
+"a": 2,
+"xe": "A 1935 thought experiment about quantum physics.",
+"xm": "Eksperimen pemikiran 1935 tentang fizik kuantum."
+},
+{
+"k": "sn-r017",
+"t": "MC",
+"d": "X",
+"en": "I ring a bell and a dog drools. Which scientist am I?",
+"ms": "Aku bunyikan loceng, anjing pun meleleh air liur. Saintis manakah aku?",
+"o": [
+[
+"Schrödinger",
+"Schrödinger"
+],
+[
+"Pavlov",
+"Pavlov"
+],
+[
+"Newton",
+"Newton"
+],
+[
+"Freud",
+"Freud"
+]
+],
+"a": 1,
+"xe": "Classical conditioning.",
+"xm": "Pelaziman klasik."
+},
+{
+"k": "sn-r018",
+"t": "MC",
+"d": "X",
+"en": "I'm the smallest bone in your body and I live in your ear. What am I?",
+"ms": "Aku tulang paling kecil dan tinggal di telinga. Apakah aku?",
+"o": [
+[
+"Stapes (stirrup)",
+"Stapes (tulang rakap)"
+],
+[
+"Patella",
+"Patella"
+],
+[
+"Ulna",
+"Ulna"
+],
+[
+"Femur",
+"Femur"
+]
+],
+"a": 0,
+"xe": "About 3 mm long.",
+"xm": "Kira-kira 3 mm panjang."
+}
+]
+}

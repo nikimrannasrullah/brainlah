@@ -1,0 +1,510 @@
+{
+"category": "malaysian-entertainment",
+"status": "A",
+"questions": [
+{
+"k": "ment-r001",
+"t": "MC",
+"d": "E",
+"en": "We are bald twins who say 'betul, betul, betul!' Who are we?",
+"ms": "Kami kembar botak. Salah seorang suka cakap 'betul, betul, betul!' Siapakah kami?",
+"o": [
+[
+"Ejen Ali and Alicia",
+"Ejen Ali dan Alicia"
+],
+[
+"Upin and Ipin",
+"Upin dan Ipin"
+],
+[
+"BoBoiBoy and Gopal",
+"BoBoiBoy dan Gopal"
+],
+[
+"Keluang Man and Tiong Man",
+"Keluang Man dan Tiong Man"
+]
+],
+"a": 1,
+"xe": "Ipin says it three times.",
+"xm": "Ipin suka ulang tiga kali."
+},
+{
+"k": "ment-r002",
+"t": "MC",
+"d": "E",
+"en": "I split into three, and I love my grandfather's cocoa shop. Who am I?",
+"ms": "Aku boleh berpecah jadi tiga dan suka koko buatan atuk. Siapakah aku?",
+"o": [
+[
+"BoBoiBoy",
+"BoBoiBoy"
+],
+[
+"Ejen Ali",
+"Ejen Ali"
+],
+[
+"Kampung Boy",
+"Kampung Boy"
+],
+[
+"Didi",
+"Didi"
+]
+],
+"a": 0,
+"xe": "Elemental split!",
+"xm": "'Kuasa tiga'!"
+},
+{
+"k": "ment-r003",
+"t": "MC",
+"d": "E",
+"en": "I got a pair of smart glasses by accident and became a spy. Who am I?",
+"ms": "Aku terpakai cermin mata pintar lalu jadi ejen rahsia. Siapakah aku?",
+"o": [
+[
+"Keluang Man",
+"Keluang Man"
+],
+[
+"BoBoiBoy",
+"BoBoiBoy"
+],
+[
+"Ejen Ali",
+"Ejen Ali"
+],
+[
+"Upin",
+"Upin"
+]
+],
+"a": 2,
+"xe": "The gadget is called IRIS.",
+"xm": "Alat itu dipanggil IRIS."
+},
+{
+"k": "ment-r004",
+"t": "MC",
+"d": "E",
+"en": "How many broke bachelors are the heroes of P. Ramlee's 'Bujang Lapok'?",
+"ms": "Berapa orang bujang utama dalam filem 'Bujang Lapok'?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"7",
+"7"
+],
+[
+"2",
+"2"
+],
+[
+"3",
+"3"
+]
+],
+"a": 3,
+"xe": "Ramli, Sudin and Aziz.",
+"xm": "Ramli, Sudin dan Aziz."
+},
+{
+"k": "ment-r005",
+"t": "MC",
+"d": "E",
+"en": "I act, sing, direct and write songs, and my first letter is just 'P.' Who am I?",
+"ms": "Aku berlakon, menyanyi, mengarah dan mencipta lagu. Nama aku bermula dengan 'P.' Siapakah aku?",
+"o": [
+[
+"M. Nasir",
+"M. Nasir"
+],
+[
+"P. Ramlee",
+"P. Ramlee"
+],
+[
+"S. Shamsuddin",
+"S. Shamsuddin"
+],
+[
+"A. R. Badul",
+"A. R. Badul"
+]
+],
+"a": 1,
+"xe": "A legend from Penang.",
+"xm": "Seniman agung dari Pulau Pinang."
+},
+{
+"k": "ment-r006",
+"t": "MC",
+"d": "N",
+"en": "I'm the stingiest boss in P. Ramlee's 'Labu dan Labi', and even my name means stingy. Who am I?",
+"ms": "Aku tuan paling kedekut dalam 'Labu dan Labi', nama aku pun dah bermaksud kedekut. Siapakah aku?",
+"o": [
+[
+"Haji Bakhil",
+"Haji Bakhil"
+],
+[
+"Ajis",
+"Ajis"
+],
+[
+"Kassim Selamat",
+"Kassim Selamat"
+],
+[
+"Nyonya Mansoor",
+"Nyonya Mansoor"
+]
+],
+"a": 0,
+"xe": "'Bakhil' literally means stingy.",
+"xm": "'Bakhil' memang bermaksud kedekut."
+},
+{
+"k": "ment-r007",
+"t": "MC",
+"d": "N",
+"en": "I'm poor, I overhear a password and I find forty thieves' treasure in a P. Ramlee comedy. Who am I?",
+"ms": "Aku miskin, terdengar kata laluan, lalu jumpa harta 40 penyamun dalam filem komedi P. Ramlee. Siapakah aku?",
+"o": [
+[
+"Aladdin",
+"Aladdin"
+],
+[
+"Sinbad",
+"Sinbad"
+],
+[
+"Ali Baba",
+"Ali Baba"
+],
+[
+"Badang",
+"Badang"
+]
+],
+"a": 2,
+"xe": "'Ali Baba Bujang Lapok' (1961).",
+"xm": "'Ali Baba Bujang Lapok' (1961)."
+},
+{
+"k": "ment-r008",
+"t": "MC",
+"d": "N",
+"en": "By day I'm a psychiatric patient, by night I'm a bat hero. Who am I?",
+"ms": "Siang aku pesakit, malam aku wira macam keluang. Siapakah aku?",
+"o": [
+[
+"Keluang Man",
+"Keluang Man"
+],
+[
+"Batman",
+"Batman"
+],
+[
+"Cicakman",
+"Cicakman"
+],
+[
+"BoBoiBoy",
+"BoBoiBoy"
+]
+],
+"a": 0,
+"xe": "Malaysia's 1990s cartoon hero.",
+"xm": "Wira kartun Malaysia 1990-an."
+},
+{
+"k": "ment-r009",
+"t": "MC",
+"d": "N",
+"en": "I drank coffee with a virus and started climbing walls like a lizard. Who am I?",
+"ms": "Aku terminum kopi bervirus lalu boleh panjat dinding. Siapakah aku?",
+"o": [
+[
+"Badang",
+"Badang"
+],
+[
+"Keluang Man",
+"Keluang Man"
+],
+[
+"Cicakman",
+"Cicakman"
+],
+[
+"Ultraman",
+"Ultraman"
+]
+],
+"a": 2,
+"xe": "'Cicak' is a house lizard.",
+"xm": "Cicak memang pandai panjat dinding!"
+},
+{
+"k": "ment-r010",
+"t": "MC",
+"d": "N",
+"en": "I'm a kampung boy with messy hair, living inside a cartoon book. Who drew me?",
+"ms": "Aku budak kampung berambut serabai dalam kartun. Siapa yang melukis aku?",
+"o": [
+[
+"Aie",
+"Aie"
+],
+[
+"Lat",
+"Lat"
+],
+[
+"Ujang",
+"Ujang"
+],
+[
+"Zunar",
+"Zunar"
+]
+],
+"a": 1,
+"xe": "Lat's 'The Kampung Boy' came out in 1979.",
+"xm": "'Kampung Boy' karya Lat terbit pada 1979."
+},
+{
+"k": "ment-r011",
+"t": "MC",
+"d": "H",
+"en": "I'm Kassim Selamat, the blind hero of 'Ibu Mertuaku'. Which instrument do I play?",
+"ms": "Aku Kassim Selamat, hero 'Ibu Mertuaku' yang menjadi buta. Alat muzik apa yang aku main?",
+"o": [
+[
+"Drums",
+"Dram"
+],
+[
+"Piano",
+"Piano"
+],
+[
+"Saxophone",
+"Saksofon"
+],
+[
+"Flute",
+"Seruling"
+]
+],
+"a": 2,
+"xe": "Played by P. Ramlee in the 1962 film.",
+"xm": "Lakonan P. Ramlee dalam filem 1962."
+},
+{
+"k": "ment-r012",
+"t": "MC",
+"d": "H",
+"en": "'Kassim Selamat? Lawyer? Magistrate?' In 'Ibu Mertuaku', what job shocks the rich mother-in-law?",
+"ms": "'Kassim Selamat? Lawyer? Majistret?' Dalam 'Ibu Mertuaku', kerja apa yang buat ibu mertuanya terkejut?",
+"o": [
+[
+"Doctor",
+"Doktor"
+],
+[
+"Musician",
+"Ahli muzik"
+],
+[
+"Fisherman",
+"Nelayan"
+],
+[
+"Policeman",
+"Polis"
+]
+],
+"a": 1,
+"xe": "She couldn't accept a musician as a son-in-law.",
+"xm": "Dia tak dapat menerima ahli muzik sebagai menantu."
+},
+{
+"k": "ment-r013",
+"t": "MC",
+"d": "H",
+"en": "I'm called Malaysia's number one singer, and I come from Kuala Lipis, Pahang. Who am I?",
+"ms": "Aku ratu suara dari Kuala Lipis, Pahang. Siapakah aku?",
+"o": [
+[
+"Siti Nurhaliza",
+"Siti Nurhaliza"
+],
+[
+"Ziana Zain",
+"Ziana Zain"
+],
+[
+"Ella",
+"Ella"
+],
+[
+"Sheila Majid",
+"Sheila Majid"
+]
+],
+"a": 0,
+"xe": "Tok Ti grew up in Kuala Lipis.",
+"xm": "Tok Ti membesar di Kuala Lipis."
+},
+{
+"k": "ment-r014",
+"t": "MC",
+"d": "H",
+"en": "I'm a legend of rock, known as Malaysia's queen of rock, and my name has only four letters. Who am I?",
+"ms": "Aku ratu rock Malaysia, nama aku empat huruf sahaja. Siapakah aku?",
+"o": [
+[
+"Aina",
+"Aina"
+],
+[
+"Yuna",
+"Yuna"
+],
+[
+"Ella",
+"Ella"
+],
+[
+"Mila",
+"Mila"
+]
+],
+"a": 2,
+"xe": "Ella fronted The Boys in the 1980s.",
+"xm": "Ella menganggotai The Boys pada 1980-an."
+},
+{
+"k": "ment-r015",
+"t": "MC",
+"d": "X",
+"en": "I'm the pontianak film of 1957 that made Malaya scream. My star was Maria Menado. What am I called?",
+"ms": "Aku filem hantu 1957 lakonan Maria Menado. Apakah tajuk aku?",
+"o": [
+[
+"Munafik",
+"Munafik"
+],
+[
+"Toyol",
+"Toyol"
+],
+[
+"Pontianak",
+"Pontianak"
+],
+[
+"Jangan Pandang Belakang",
+"Jangan Pandang Belakang"
+]
+],
+"a": 2,
+"xe": "It was a huge box-office hit of its day.",
+"xm": "Filem ini sangat laris pada zamannya."
+},
+{
+"k": "ment-r016",
+"t": "MC",
+"d": "X",
+"en": "I'm a Yasmin Ahmad film about Orked and Jason, and my title is slang for narrow eyes. What am I?",
+"ms": "Aku filem Yasmin Ahmad tentang cinta Orked dan Jason. Apakah tajuk aku?",
+"o": [
+[
+"Mukhsin",
+"Mukhsin"
+],
+[
+"Sepet",
+"Sepet"
+],
+[
+"Muallaf",
+"Muallaf"
+],
+[
+"Talentime",
+"Talentime"
+]
+],
+"a": 1,
+"xe": "Released in 2004-2005.",
+"xm": "Ditayangkan sekitar 2004 dan 2005."
+},
+{
+"k": "ment-r017",
+"t": "MC",
+"d": "X",
+"en": "I shine with 'Sinaran' and I'm called Malaysia's queen of jazz. Who am I?",
+"ms": "Aku menyanyikan 'Sinaran' dan digelar ratu jazz. Siapakah aku?",
+"o": [
+[
+"Sheila Majid",
+"Sheila Majid"
+],
+[
+"Fauziah Latiff",
+"Fauziah Latiff"
+],
+[
+"Sharifah Aini",
+"Sharifah Aini"
+],
+[
+"Aishah",
+"Aishah"
+]
+],
+"a": 0,
+"xe": "'Sinaran' made her famous in Indonesia and Japan too.",
+"xm": "'Sinaran' turut popular di Indonesia dan Jepun."
+},
+{
+"k": "ment-r018",
+"t": "MC",
+"d": "X",
+"en": "I asked a hoopoe bird questions in the song 'Tanya Sama Itu Hud Hud'. Who am I?",
+"ms": "Lagu aku 'Tanya Sama Itu Hud Hud'. Siapakah aku?",
+"o": [
+[
+"Sudirman",
+"Sudirman"
+],
+[
+"M. Nasir",
+"M. Nasir"
+],
+[
+"Ramli Sarip",
+"Ramli Sarip"
+],
+[
+"Jamal Abdillah",
+"Jamal Abdillah"
+]
+],
+"a": 1,
+"xe": "He was also the lead in 'Puteri Gunung Ledang'.",
+"xm": "Dia juga pelakon utama 'Puteri Gunung Ledang'."
+}
+]
+}

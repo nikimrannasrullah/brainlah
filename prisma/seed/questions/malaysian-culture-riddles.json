@@ -1,0 +1,510 @@
+{
+"category": "malaysian-culture",
+"status": "A",
+"questions": [
+{
+"k": "mc-r001",
+"t": "MC",
+"d": "E",
+"en": "I'm a hat for men, usually black, and I'm not a cap or a helmet. At Raya I'm everywhere. What am I?",
+"ms": "Aku hitam, dipakai lelaki di kepala, dan keluar beramai-ramai masa Raya. Apakah aku?",
+"o": [
+[
+"Tudung",
+"Tudung"
+],
+[
+"Helmet",
+"Topi keledar"
+],
+[
+"Songkok",
+"Songkok"
+],
+[
+"Blangkon",
+"Blangkon"
+]
+],
+"a": 2,
+"xe": "Worn with baju Melayu.",
+"xm": "Dipakai bersama baju Melayu."
+},
+{
+"k": "mc-r002",
+"t": "MC",
+"d": "E",
+"en": "I've a colourful floor made of rice, and nobody is allowed to eat me. What am I?",
+"ms": "Aku cantik di atas lantai, dibuat daripada beras berwarna, tapi tak boleh dimakan. Apakah aku?",
+"o": [
+[
+"Nasi kerabu",
+"Nasi kerabu"
+],
+[
+"Batik",
+"Batik"
+],
+[
+"Kolam",
+"Kolam"
+],
+[
+"Ketupat",
+"Ketupat"
+]
+],
+"a": 2,
+"xe": "Kolam or rangoli welcomes guests at Deepavali.",
+"xm": "Kolam menyambut tetamu semasa Deepavali."
+},
+{
+"k": "mc-r003",
+"t": "MC",
+"d": "E",
+"en": "I'm red, I contain money, and I'm given to those who aren't married yet. What am I?",
+"ms": "Aku merah, ada duit di dalam, dan diberi kepada yang belum kahwin. Apakah aku?",
+"o": [
+[
+"Summons",
+"Saman"
+],
+[
+"Ang pow",
+"Angpau"
+],
+[
+"Firecracker",
+"Mercun"
+],
+[
+"Lantern",
+"Tanglung"
+]
+],
+"a": 1,
+"xe": "Given at Chinese New Year.",
+"xm": "Diberi semasa Tahun Baharu Cina."
+},
+{
+"k": "mc-r004",
+"t": "MC",
+"d": "E",
+"en": "I roar, shake and eat vegetables, then spit them out for luck. What am I?",
+"ms": "Aku menari, makan sayur kemudian meludahkannya untuk tuah. Apakah aku?",
+"o": [
+[
+"Lion dance",
+"Tarian singa"
+],
+[
+"Wau bulan",
+"Wau bulan"
+],
+[
+"Joget",
+"Joget"
+],
+[
+"A goat",
+"Kambing"
+]
+],
+"a": 0,
+"xe": "The 'cai qing' lettuce trick.",
+"xm": "Aksi 'cai qing' memetik sayur salad."
+},
+{
+"k": "mc-r005",
+"t": "MC",
+"d": "E",
+"en": "The bride and groom sit on me like a king and queen for one day. What am I?",
+"ms": "Pengantin duduk di atasku macam raja sehari. Apakah aku?",
+"o": [
+[
+"Park bench",
+"Bangku taman"
+],
+[
+"Sofa bed",
+"Katil sofa"
+],
+[
+"Pelamin (wedding dais)",
+"Pelamin"
+],
+[
+"Hammock",
+"Buaian"
+]
+],
+"a": 2,
+"xe": "'Raja sehari' means royalty for a day.",
+"xm": "Pengantin digelar 'raja sehari'."
+},
+{
+"k": "mc-r006",
+"t": "MC",
+"d": "N",
+"en": "I'm made by dripping hot wax onto cloth. I'm not a candle. What am I?",
+"ms": "Aku dibuat dengan lilin panas atas kain, tapi aku bukan lilin. Apakah aku?",
+"o": [
+[
+"Batik",
+"Batik"
+],
+[
+"Telekung",
+"Telekung"
+],
+[
+"Songket",
+"Songket"
+],
+[
+"Pua kumbu",
+"Pua kumbu"
+]
+],
+"a": 0,
+"xe": "Wax keeps the dye out.",
+"xm": "Lilin menghalang warna daripada meresap."
+},
+{
+"k": "mc-r007",
+"t": "MC",
+"d": "N",
+"en": "I shine because gold thread is woven into me. Which cloth am I?",
+"ms": "Aku berkilau kerana benang emas ditenun dalam diriku. Kain apakah aku?",
+"o": [
+[
+"Denim",
+"Denim"
+],
+[
+"Songket",
+"Songket"
+],
+[
+"Batik",
+"Batik"
+],
+[
+"Pelikat",
+"Pelikat"
+]
+],
+"a": 1,
+"xe": "Popular for weddings and royal events.",
+"xm": "Popular untuk perkahwinan dan majlis diraja."
+},
+{
+"k": "mc-r008",
+"t": "MC",
+"d": "N",
+"en": "I'm a wavy dagger with a soul, says legend. What am I?",
+"ms": "Aku senjata yang bengkok-bengkok dan kononnya ada semangat. Apakah aku?",
+"o": [
+[
+"Keris",
+"Keris"
+],
+[
+"Parang",
+"Parang"
+],
+[
+"Tombak",
+"Tombak"
+],
+[
+"Sumpit",
+"Sumpit"
+]
+],
+"a": 0,
+"xe": "A wavy keris usually has an odd number of curves.",
+"xm": "Bilah keris berlok biasanya mempunyai lok ganjil."
+},
+{
+"k": "mc-r009",
+"t": "MC",
+"d": "N",
+"en": "I climb 272 colourful steps with a kavadi. Which festival am I celebrating?",
+"ms": "Aku memikul kavadi mendaki 272 anak tangga. Perayaan apakah yang aku sambut?",
+"o": [
+[
+"Wesak",
+"Wesak"
+],
+[
+"Ponggal",
+"Ponggal"
+],
+[
+"Deepavali",
+"Deepavali"
+],
+[
+"Thaipusam",
+"Thaipusam"
+]
+],
+"a": 3,
+"xe": "At Batu Caves.",
+"xm": "Di Batu Caves."
+},
+{
+"k": "mc-r010",
+"t": "MC",
+"d": "N",
+"en": "My feet hop in and out while bamboo poles clap at my ankles. What am I doing?",
+"ms": "Kaki aku melompat keluar masuk sementara buluh dihentak. Apa yang aku buat?",
+"o": [
+[
+"Magunatip dance",
+"Menari magunatip"
+],
+[
+"Silat",
+"Silat"
+],
+[
+"Congkak",
+"Congkak"
+],
+[
+"Zapin dance",
+"Menari zapin"
+]
+],
+"a": 0,
+"xe": "The Murut bamboo dance from Sabah.",
+"xm": "Tarian buluh kaum Murut di Sabah."
+},
+{
+"k": "mc-r011",
+"t": "MC",
+"d": "H",
+"en": "I'm a harvest party with tuak, and in Sarawak everyone gets the first of June off. What am I?",
+"ms": "Aku pesta menuai dengan tuak, disambut di Sarawak pada 1 Jun. Apakah aku?",
+"o": [
+[
+"Kaamatan",
+"Kaamatan"
+],
+[
+"Gawai Dayak",
+"Gawai Dayak"
+],
+[
+"Pesta Kaul",
+"Pesta Kaul"
+],
+[
+"Ponggal",
+"Ponggal"
+]
+],
+"a": 1,
+"xe": "Kaamatan is Sabah's harvest festival in May.",
+"xm": "Kaamatan pula pesta menuai Sabah pada bulan Mei."
+},
+{
+"k": "mc-r012",
+"t": "MC",
+"d": "H",
+"en": "I have three strings and a bow, I'm played upright, and I lead the music in mak yong. What am I?",
+"ms": "Aku bertali tiga, digesek, dan mengiringi mak yong. Apakah aku?",
+"o": [
+[
+"Serunai",
+"Serunai"
+],
+[
+"Sape",
+"Sape"
+],
+[
+"Gambus",
+"Gambus"
+],
+[
+"Rebab",
+"Rebab"
+]
+],
+"a": 3,
+"xe": "A spiked fiddle played upright.",
+"xm": "Alat bertali yang digesek secara menegak."
+},
+{
+"k": "mc-r013",
+"t": "MC",
+"d": "H",
+"en": "I look like a boat, sing with strings, and come from the Orang Ulu. What am I?",
+"ms": "Aku macam perahu, bertali, dan berasal daripada Orang Ulu. Apakah aku?",
+"o": [
+[
+"Gambus",
+"Gambus"
+],
+[
+"Angklung",
+"Angklung"
+],
+[
+"Sape",
+"Sape"
+],
+[
+"Rebana",
+"Rebana"
+]
+],
+"a": 2,
+"xe": "A lute from Sarawak.",
+"xm": "Alat petik dari Sarawak."
+},
+{
+"k": "mc-r014",
+"t": "MC",
+"d": "H",
+"en": "I'm eaten by tossing me as high as possible while shouting wishes. What am I?",
+"ms": "Aku dilambung setinggi mungkin sambil semua orang menjerit doa. Apakah aku?",
+"o": [
+[
+"Nasi ulam",
+"Nasi ulam"
+],
+[
+"Rojak",
+"Rojak"
+],
+[
+"Popiah",
+"Popiah"
+],
+[
+"Yee sang",
+"Yee sang"
+]
+],
+"a": 3,
+"xe": "The higher the toss, the better the luck.",
+"xm": "Makin tinggi lambungan, makin baik tuahnya."
+},
+{
+"k": "mc-r015",
+"t": "MC",
+"d": "X",
+"en": "I'm a cloth 'dreamed' by Iban women before it was woven. What am I?",
+"ms": "Corak aku datang dalam mimpi wanita Iban sebelum ditenun. Apakah aku?",
+"o": [
+[
+"Pua kumbu",
+"Pua kumbu"
+],
+[
+"Kain pelikat",
+"Kain pelikat"
+],
+[
+"Songket",
+"Songket"
+],
+[
+"Batik",
+"Batik"
+]
+],
+"a": 0,
+"xe": "Patterns were traditionally revealed in dreams.",
+"xm": "Corak tradisionalnya dikatakan datang melalui mimpi."
+},
+{
+"k": "mc-r016",
+"t": "MC",
+"d": "X",
+"en": "I'm as heavy as a baby, and I can spin for over an hour without getting dizzy. What am I?",
+"ms": "Aku berat macam bayi dan boleh berpusing lebih sejam. Apakah aku?",
+"o": [
+[
+"Wau bulan",
+"Wau bulan"
+],
+[
+"Yo-yo",
+"Yo-yo"
+],
+[
+"Congkak",
+"Congkak"
+],
+[
+"Gasing uri",
+"Gasing uri"
+]
+],
+"a": 3,
+"xe": "A Kelantan spinning top of around 5 kg.",
+"xm": "Gasing Kelantan seberat kira-kira 5 kg."
+},
+{
+"k": "mc-r017",
+"t": "MC",
+"d": "X",
+"en": "I'm a pair of shoes covered in tiny beads, sewn by patient Nyonyas. What am I?",
+"ms": "Aku kasut yang dihias manik halus oleh wanita Peranakan. Apakah aku?",
+"o": [
+[
+"Selipar Jepun",
+"Selipar Jepun"
+],
+[
+"Terompah",
+"Terompah"
+],
+[
+"Kasut manek",
+"Kasut manek"
+],
+[
+"Capal",
+"Capal"
+]
+],
+"a": 2,
+"xe": "Nyonya beaded slippers take weeks to sew.",
+"xm": "Kasut manik Nyonya mengambil masa berminggu-minggu untuk dijahit."
+},
+{
+"k": "mc-r018",
+"t": "MC",
+"d": "X",
+"en": "I am a dance-drama from Kelantan where a woman usually plays the king. What am I?",
+"ms": "Aku drama tari dari Kelantan, dan watak raja biasanya dilakonkan wanita. Apakah aku?",
+"o": [
+[
+"Bangsawan",
+"Bangsawan"
+],
+[
+"Boria",
+"Boria"
+],
+[
+"Mak yong",
+"Mak yong"
+],
+[
+"Menora",
+"Menora"
+]
+],
+"a": 2,
+"xe": "The lead role is called Pak Yong.",
+"xm": "Watak utamanya dipanggil Pak Yong."
+}
+]
+}

@@ -1,0 +1,510 @@
+{
+"category": "music-pop-culture",
+"status": "A",
+"questions": [
+{
+"k": "mp-r001",
+"t": "MC",
+"d": "E",
+"en": "I have 88 keys but I can't open a single door. What am I?",
+"ms": "Aku ada 88 kekunci tapi tak boleh buka satu pintu pun. Apakah aku?",
+"o": [
+[
+"Guitar",
+"Gitar"
+],
+[
+"Locksmith",
+"Tukang kunci"
+],
+[
+"Drum",
+"Dram"
+],
+[
+"Piano",
+"Piano"
+]
+],
+"a": 3,
+"xe": "52 white and 36 black.",
+"xm": "52 putih dan 36 hitam."
+},
+{
+"k": "mp-r002",
+"t": "MC",
+"d": "E",
+"en": "The harder you hit me, the louder I sing. What am I?",
+"ms": "Makin kuat kau pukul, makin kuat aku berbunyi. Apakah aku?",
+"o": [
+[
+"Drum",
+"Dram"
+],
+[
+"Harp",
+"Hap"
+],
+[
+"Flute",
+"Seruling"
+],
+[
+"Violin",
+"Biola"
+]
+],
+"a": 0,
+"xe": "I never complain!",
+"xm": "Aku tak pernah merungut!"
+},
+{
+"k": "mp-r003",
+"t": "MC",
+"d": "E",
+"en": "I have a neck and strings, but no head for heights and no voice until you pluck me. What am I?",
+"ms": "Aku ada leher dan tali, dan berbunyi bila dipetik. Apakah aku?",
+"o": [
+[
+"Trumpet",
+"Trompet"
+],
+[
+"Guitar",
+"Gitar"
+],
+[
+"Giraffe",
+"Zirafah"
+],
+[
+"Drum",
+"Dram"
+]
+],
+"a": 1,
+"xe": "Usually six strings.",
+"xm": "Biasanya enam tali."
+},
+{
+"k": "mp-r004",
+"t": "MC",
+"d": "E",
+"en": "Everyone sings me to you once a year, and you never know what to do with your face. What am I?",
+"ms": "Semua orang nyanyi aku untuk kau setahun sekali, dan kau tak tahu nak buat muka macam mana. Apakah aku?",
+"o": [
+[
+"'Happy Birthday' song",
+"Lagu 'Selamat Hari Jadi'"
+],
+[
+"National anthem",
+"Lagu kebangsaan"
+],
+[
+"Lullaby",
+"Lagu dodoi"
+],
+[
+"School song",
+"Lagu sekolah"
+]
+],
+"a": 0,
+"xe": "Just smile and wait for cake.",
+"xm": "Senyum saja sambil tunggu kek."
+},
+{
+"k": "mp-r005",
+"t": "MC",
+"d": "E",
+"en": "In my room you hold a microphone, choose a song and forget you can't sing. What am I?",
+"ms": "Dalam bilik aku kau pegang mikrofon dan lupa kau tak pandai menyanyi. Apakah aku?",
+"o": [
+[
+"Cinema",
+"Pawagam"
+],
+[
+"Karaoke",
+"Karaoke"
+],
+[
+"Museum",
+"Muzium"
+],
+[
+"Library",
+"Perpustakaan"
+]
+],
+"a": 1,
+"xe": "Confidence level: superstar.",
+"xm": "Tahap yakin: superstar!"
+},
+{
+"k": "mp-r006",
+"t": "MC",
+"d": "N",
+"en": "I'm four lads from Liverpool, not four insects. Who are we?",
+"ms": "Kami empat jejaka dari Liverpool, walaupun nama macam serangga. Siapakah kami?",
+"o": [
+[
+"The Beatles",
+"The Beatles"
+],
+[
+"The Rolling Stones",
+"The Rolling Stones"
+],
+[
+"ABBA",
+"ABBA"
+],
+[
+"Queen",
+"Queen"
+]
+],
+"a": 0,
+"xe": "John, Paul, George and Ringo.",
+"xm": "John, Paul, George dan Ringo."
+},
+{
+"k": "mp-r007",
+"t": "MC",
+"d": "N",
+"en": "I moonwalk but I've never been to the Moon. Who am I?",
+"ms": "Aku buat 'moonwalk' tapi tak pernah ke Bulan. Siapakah aku?",
+"o": [
+[
+"Bruno Mars",
+"Bruno Mars"
+],
+[
+"Neil Armstrong",
+"Neil Armstrong"
+],
+[
+"Michael Jackson",
+"Michael Jackson"
+],
+[
+"Elvis Presley",
+"Elvis Presley"
+]
+],
+"a": 2,
+"xe": "The King of Pop.",
+"xm": "Raja Pop."
+},
+{
+"k": "mp-r008",
+"t": "MC",
+"d": "N",
+"en": "I'm a horse dance from a Korean rich neighbourhood. Which song am I?",
+"ms": "Aku lagu tarian kuda dari kawasan kaya di Seoul. Lagu apakah aku?",
+"o": [
+[
+"Butter",
+"Butter"
+],
+[
+"Baby Shark",
+"Baby Shark"
+],
+[
+"Dynamite",
+"Dynamite"
+],
+[
+"Gangnam Style",
+"Gangnam Style"
+]
+],
+"a": 3,
+"xe": "Psy, 2012.",
+"xm": "Psy, 2012."
+},
+{
+"k": "mp-r009",
+"t": "MC",
+"d": "N",
+"en": "I'm a baby fish with a family that sings 'doo doo doo', and parents can't escape me. What am I?",
+"ms": "Aku ikan kecil dengan keluarga yang menyanyi 'doo doo doo', dan ibu bapa tak boleh lari. Apakah aku?",
+"o": [
+[
+"Dory",
+"Dory"
+],
+[
+"Nemo",
+"Nemo"
+],
+[
+"Baby Shark",
+"Baby Shark"
+],
+[
+"Flipper",
+"Flipper"
+]
+],
+"a": 2,
+"xe": "YouTube's most viewed video for years.",
+"xm": "Video paling banyak ditonton di YouTube selama bertahun-tahun."
+},
+{
+"k": "mp-r010",
+"t": "MC",
+"d": "N",
+"en": "We're seven boys and our fans are an army. Who are we?",
+"ms": "Kami tujuh jejaka dan peminat kami dipanggil 'tentera'. Siapakah kami?",
+"o": [
+[
+"BLACKPINK",
+"BLACKPINK"
+],
+[
+"One Direction",
+"One Direction"
+],
+[
+"BTS",
+"BTS"
+],
+[
+"EXO",
+"EXO"
+]
+],
+"a": 2,
+"xe": "ARMY is the fandom name.",
+"xm": "ARMY ialah nama peminat mereka."
+},
+{
+"k": "mp-r011",
+"t": "MC",
+"d": "H",
+"en": "I'm a queen with a male lead singer. Which band am I?",
+"ms": "Aku 'permaisuri' tapi penyanyi utamaku lelaki. Kumpulan apakah aku?",
+"o": [
+[
+"Blondie",
+"Blondie"
+],
+[
+"ABBA",
+"ABBA"
+],
+[
+"Queen",
+"Queen"
+],
+[
+"Heart",
+"Heart"
+]
+],
+"a": 2,
+"xe": "Freddie Mercury led Queen.",
+"xm": "Freddie Mercury mengetuai Queen."
+},
+{
+"k": "mp-r012",
+"t": "MC",
+"d": "H",
+"en": "I wrote great symphonies but couldn't hear the applause. Who am I?",
+"ms": "Aku mencipta simfoni hebat tapi tak dapat mendengar tepukan. Siapakah aku?",
+"o": [
+[
+"Mozart",
+"Mozart"
+],
+[
+"Bach",
+"Bach"
+],
+[
+"Beethoven",
+"Beethoven"
+],
+[
+"Chopin",
+"Chopin"
+]
+],
+"a": 2,
+"xe": "He was almost fully deaf by his Ninth Symphony.",
+"xm": "Dia hampir pekak sepenuhnya ketika Simfoni Kesembilan."
+},
+{
+"k": "mp-r013",
+"t": "MC",
+"d": "H",
+"en": "Read me the same way from both ends, four Swedes singing 'Mamma Mia'. Who are we?",
+"ms": "Nama kami sama dibaca dari depan dan belakang, dan kami nyanyi 'Mamma Mia'. Siapakah kami?",
+"o": [
+[
+"Europe",
+"Europe"
+],
+[
+"ABBA",
+"ABBA"
+],
+[
+"A-ha",
+"A-ha"
+],
+[
+"Roxette",
+"Roxette"
+]
+],
+"a": 1,
+"xe": "A-B-B-A is a palindrome.",
+"xm": "A-B-B-A ialah palindrom."
+},
+{
+"k": "mp-r014",
+"t": "MC",
+"d": "H",
+"en": "I'm the shortest instrument in the orchestra with the highest woodwind voice. What am I?",
+"ms": "Aku alat tiupan kayu paling kecil dan paling nyaring dalam orkestra. Apakah aku?",
+"o": [
+[
+"Bassoon",
+"Basun"
+],
+[
+"Piccolo",
+"Pikolo"
+],
+[
+"Cello",
+"Selo"
+],
+[
+"Tuba",
+"Tuba"
+]
+],
+"a": 1,
+"xe": "Its name means 'small' in Italian.",
+"xm": "Namanya bermaksud 'kecil' dalam bahasa Itali."
+},
+{
+"k": "mp-r015",
+"t": "MC",
+"d": "X",
+"en": "I'm a song of total silence lasting 4 minutes 33 seconds. Who composed me?",
+"ms": "Aku lagu yang senyap selama 4 minit 33 saat. Siapa pencipta aku?",
+"o": [
+[
+"Philip Glass",
+"Philip Glass"
+],
+[
+"Beethoven",
+"Beethoven"
+],
+[
+"Brian Eno",
+"Brian Eno"
+],
+[
+"John Cage",
+"John Cage"
+]
+],
+"a": 3,
+"xe": "The performers don't play a note.",
+"xm": "Pemuzik langsung tak memainkan satu not pun."
+},
+{
+"k": "mp-r016",
+"t": "MC",
+"d": "X",
+"en": "I'm a changed name: once I was a symbol nobody could pronounce. Which singer am I?",
+"ms": "Aku pernah tukar nama jadi simbol yang tak boleh disebut. Penyanyi manakah aku?",
+"o": [
+[
+"Prince",
+"Prince"
+],
+[
+"Bono",
+"Bono"
+],
+[
+"Madonna",
+"Madonna"
+],
+[
+"Sting",
+"Sting"
+]
+],
+"a": 0,
+"xe": "From 1993 to 2000.",
+"xm": "Dari 1993 hingga 2000."
+},
+{
+"k": "mp-r017",
+"t": "MC",
+"d": "X",
+"en": "I'm an instrument you play without touching at all. What am I?",
+"ms": "Aku alat muzik yang dimainkan tanpa disentuh langsung. Apakah aku?",
+"o": [
+[
+"Accordion",
+"Akordion"
+],
+[
+"Harp",
+"Hap"
+],
+[
+"Theremin",
+"Theremin"
+],
+[
+"Celesta",
+"Celesta"
+]
+],
+"a": 2,
+"xe": "Your hands move near two antennas.",
+"xm": "Tangan digerakkan dekat dengan dua antena."
+},
+{
+"k": "mp-r018",
+"t": "MC",
+"d": "X",
+"en": "I began a symphony and never finished it, and that made it famous. Whose 'Unfinished' am I?",
+"ms": "Aku simfoni terkenal bernama 'Tak Siap'. Siapa pencipta aku?",
+"o": [
+[
+"Schubert",
+"Schubert"
+],
+[
+"Brahms",
+"Brahms"
+],
+[
+"Haydn",
+"Haydn"
+],
+[
+"Vivaldi",
+"Vivaldi"
+]
+],
+"a": 0,
+"xe": "His Symphony No. 8 has two full movements.",
+"xm": "Simfoni No. 8 beliau hanya ada dua pergerakan lengkap."
+}
+]
+}

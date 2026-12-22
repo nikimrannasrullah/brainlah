@@ -1,0 +1,510 @@
+{
+"category": "malaysia-geography",
+"status": "A",
+"questions": [
+{
+"k": "mg-r001",
+"t": "MC",
+"d": "E",
+"en": "I'm an island named after a nut, and people cross two bridges to eat my char kuey teow. Where am I?",
+"ms": "Nama aku diambil daripada sejenis buah, dan orang menyeberang jambatan untuk makan char kuey teow aku. Di manakah aku?",
+"o": [
+[
+"Langkawi",
+"Langkawi"
+],
+[
+"Pangkor",
+"Pangkor"
+],
+[
+"Penang",
+"Pulau Pinang"
+],
+[
+"Tioman",
+"Tioman"
+]
+],
+"a": 2,
+"xe": "Pinang is the areca nut.",
+"xm": "Pinang ialah sejenis palma yang buahnya dikunyah dengan sirih."
+},
+{
+"k": "mg-r002",
+"t": "MC",
+"d": "E",
+"en": "We are twins, very tall, and we hold hands on the 41st and 42nd floors. Who are we?",
+"ms": "Kami kembar yang sangat tinggi dan 'berpegangan tangan' di tingkat 41 dan 42. Siapakah kami?",
+"o": [
+[
+"KL Tower and Merdeka 118",
+"Menara KL dan Merdeka 118"
+],
+[
+"Penang's bridges",
+"Jambatan Pulau Pinang"
+],
+[
+"Two mountains",
+"Dua buah gunung"
+],
+[
+"Petronas Twin Towers",
+"Menara Berkembar Petronas"
+]
+],
+"a": 3,
+"xe": "The skybridge joins the two towers.",
+"xm": "Jambatan langit menghubungkan kedua-dua menara."
+},
+{
+"k": "mg-r003",
+"t": "MC",
+"d": "E",
+"en": "I'm a state with a number for a name, and I come right before ten. Which state am I?",
+"ms": "Aku negeri yang namanya ada nombor sebelum sepuluh. Negeri manakah aku?",
+"o": [
+[
+"Negeri Sembilan",
+"Negeri Sembilan"
+],
+[
+"Selangor",
+"Selangor"
+],
+[
+"Johor",
+"Johor"
+],
+[
+"Perlis",
+"Perlis"
+]
+],
+"a": 0,
+"xe": "'Sembilan' means nine.",
+"xm": "Sembilan datang sebelum sepuluh!"
+},
+{
+"k": "mg-r004",
+"t": "MC",
+"d": "E",
+"en": "I'm Malaysia's smallest state, squeezed into the top corner of the peninsula. Which am I?",
+"ms": "Aku negeri paling kecil dan paling utara di Semenanjung. Negeri manakah aku?",
+"o": [
+[
+"Sabah",
+"Sabah"
+],
+[
+"Pahang",
+"Pahang"
+],
+[
+"Melaka",
+"Melaka"
+],
+[
+"Perlis",
+"Perlis"
+]
+],
+"a": 3,
+"xe": "Perlis is tiny and sits on the Thai border.",
+"xm": "Perlis kecil dan bersempadan dengan Thailand."
+},
+{
+"k": "mg-r005",
+"t": "MC",
+"d": "E",
+"en": "I'm taller than any building in Malaysia, but I was never built. What am I?",
+"ms": "Aku lebih tinggi daripada semua bangunan di Malaysia, tapi tiada siapa yang bina aku. Apakah aku?",
+"o": [
+[
+"Penang Bridge",
+"Jambatan Pulau Pinang"
+],
+[
+"Merdeka 118",
+"Merdeka 118"
+],
+[
+"Mount Kinabalu",
+"Gunung Kinabalu"
+],
+[
+"KL Tower",
+"Menara KL"
+]
+],
+"a": 2,
+"xe": "At 4,095 m, nature wins.",
+"xm": "Setinggi 4,095 m, alam semula jadi menang!"
+},
+{
+"k": "mg-r006",
+"t": "MC",
+"d": "N",
+"en": "I'm a city that sounds like 'cat', and tourists pose with my cat statues. Where am I?",
+"ms": "Aku bandar yang penuh dengan patung kucing. Di manakah aku?",
+"o": [
+[
+"Kuching",
+"Kuching"
+],
+[
+"Miri",
+"Miri"
+],
+[
+"Sandakan",
+"Sandakan"
+],
+[
+"Sibu",
+"Sibu"
+]
+],
+"a": 0,
+"xe": "Kuching, Sarawak, even has a cat museum.",
+"xm": "Kuching di Sarawak ada muzium kucing."
+},
+{
+"k": "mg-r007",
+"t": "MC",
+"d": "N",
+"en": "My name means 'muddy meeting of rivers', but I'm full of skyscrapers. Which city am I?",
+"ms": "Nama aku bermaksud pertemuan sungai yang berlumpur, tapi aku penuh dengan pencakar langit. Bandar manakah aku?",
+"o": [
+[
+"Kuala Selangor",
+"Kuala Selangor"
+],
+[
+"Kuala Lumpur",
+"Kuala Lumpur"
+],
+[
+"Kuala Kangsar",
+"Kuala Kangsar"
+],
+[
+"Kuala Terengganu",
+"Kuala Terengganu"
+]
+],
+"a": 1,
+"xe": "'Lumpur' means mud.",
+"xm": "'Lumpur' ialah tanah lembik yang basah."
+},
+{
+"k": "mg-r008",
+"t": "MC",
+"d": "N",
+"en": "I'm a town whose name means 'everlasting peace' in Chinese, and it never stops raining on me. Which town am I?",
+"ms": "Nama aku bermaksud 'aman selamanya' dalam bahasa Cina, dan hujan selalu turun di sini. Bandar manakah aku?",
+"o": [
+[
+"Taiping",
+"Taiping"
+],
+[
+"Muar",
+"Muar"
+],
+[
+"Klang",
+"Klang"
+],
+[
+"Kulim",
+"Kulim"
+]
+],
+"a": 0,
+"xe": "Taiping is among the wettest towns in the Peninsula.",
+"xm": "Taiping antara bandar paling lembap di Semenanjung."
+},
+{
+"k": "mg-r009",
+"t": "MC",
+"d": "N",
+"en": "I'm a federal territory that sounds like I have a harbour full of duty-free chocolate, off the coast of Sabah. Which am I?",
+"ms": "Aku pulau dan Wilayah Persekutuan di luar pantai Sabah, terkenal bebas cukai. Di manakah aku?",
+"o": [
+[
+"Putrajaya",
+"Putrajaya"
+],
+[
+"Langkawi",
+"Langkawi"
+],
+[
+"Redang",
+"Redang"
+],
+[
+"Labuan",
+"Labuan"
+]
+],
+"a": 3,
+"xe": "Labuan comes from 'labuhan', harbour.",
+"xm": "Labuan berasal daripada perkataan 'labuhan'."
+},
+{
+"k": "mg-r010",
+"t": "MC",
+"d": "N",
+"en": "I'm a highland where Malaysians wear jackets, sip tea and pick strawberries. Where am I?",
+"ms": "Di sini orang Malaysia pakai jaket, minum teh dan petik strawberi. Di manakah aku?",
+"o": [
+[
+"Alor Setar",
+"Alor Setar"
+],
+[
+"Kota Bharu",
+"Kota Bharu"
+],
+[
+"Port Dickson",
+"Port Dickson"
+],
+[
+"Cameron Highlands",
+"Cameron Highlands"
+]
+],
+"a": 3,
+"xe": "Cool weather suits both tea and strawberries.",
+"xm": "Cuaca sejuk sesuai untuk teh dan strawberi."
+},
+{
+"k": "mg-r011",
+"t": "MC",
+"d": "H",
+"en": "My name says 'new', but I've been around since 1855, next door to Singapore. Which city am I?",
+"ms": "Nama aku ada 'baru', tapi aku ibu negeri yang dah lama di hujung selatan Semenanjung. Bandar manakah aku?",
+"o": [
+[
+"Bandar Baru Bangi",
+"Bandar Baru Bangi"
+],
+[
+"Pekan",
+"Pekan"
+],
+[
+"Johor Bahru",
+"Johor Bahru"
+],
+[
+"Kota Bharu",
+"Kota Bharu"
+]
+],
+"a": 2,
+"xe": "'Bahru' means new. It was founded in 1855.",
+"xm": "'Bahru' bermaksud baharu. Diasaskan pada 1855."
+},
+{
+"k": "mg-r012",
+"t": "MC",
+"d": "H",
+"en": "I'm a 'chiselled stone', not a sculpture but a town in Johor. Which am I?",
+"ms": "Nama aku batu yang ditebuk, tapi aku sebuah bandar di Johor. Bandar manakah aku?",
+"o": [
+[
+"Batu Gajah",
+"Batu Gajah"
+],
+[
+"Batu Pahat",
+"Batu Pahat"
+],
+[
+"Batu Caves",
+"Batu Caves"
+],
+[
+"Batu Arang",
+"Batu Arang"
+]
+],
+"a": 1,
+"xe": "'Pahat' means chisel.",
+"xm": "Pahat ialah alat untuk menebuk."
+},
+{
+"k": "mg-r013",
+"t": "MC",
+"d": "H",
+"en": "You can stand on me and drop from Borneo's tip into two seas. Which Sabah cape am I?",
+"ms": "Aku tanjung di hujung utara Borneo, tempat dua laut bertemu. Apakah aku?",
+"o": [
+[
+"Tanjung Rambutan",
+"Tanjung Rambutan"
+],
+[
+"Tanjung Malim",
+"Tanjung Malim"
+],
+[
+"Tip of Borneo (Tanjung Simpang Mengayau)",
+"Tanjung Simpang Mengayau"
+],
+[
+"Tanjung Piai",
+"Tanjung Piai"
+]
+],
+"a": 2,
+"xe": "It's near Kudat, where the South China Sea meets the Sulu Sea.",
+"xm": "Terletak berhampiran Kudat, pertemuan Laut China Selatan dan Laut Sulu."
+},
+{
+"k": "mg-r014",
+"t": "MC",
+"d": "H",
+"en": "I'm an island and a 'dragon' in legend, east of Pahang, and duty-free too. Which am I?",
+"ms": "Legenda kata aku puteri naga yang menjadi pulau di Pahang. Pulau manakah aku?",
+"o": [
+[
+"Kapas",
+"Kapas"
+],
+[
+"Perhentian",
+"Perhentian"
+],
+[
+"Pangkor",
+"Pangkor"
+],
+[
+"Tioman",
+"Tioman"
+]
+],
+"a": 3,
+"xe": "The dragon princess rested on her way to Singapore and stayed.",
+"xm": "Puteri naga singgah berehat lalu menjadi pulau."
+},
+{
+"k": "mg-r015",
+"t": "MC",
+"d": "X",
+"en": "I'm a cape where you can say you stand at the very south of mainland Asia. Which am I?",
+"ms": "Kalau kau berdiri di atasku, kau di hujung paling selatan tanah besar Asia. Tanjung apakah aku?",
+"o": [
+[
+"Tanjung Piai",
+"Tanjung Piai"
+],
+[
+"Tanjung Tokong",
+"Tanjung Tokong"
+],
+[
+"Tanjung Sepat",
+"Tanjung Sepat"
+],
+[
+"Tanjung Aru",
+"Tanjung Aru"
+]
+],
+"a": 0,
+"xe": "It's in Pontian, Johor.",
+"xm": "Terletak di Pontian, Johor."
+},
+{
+"k": "mg-r016",
+"t": "MC",
+"d": "X",
+"en": "I'm a lake covered in lotus flowers, and a dragon called Naga Seri Gumum lives in me, says legend. Which lake?",
+"ms": "Dalam legenda, Naga Seri Gumum tinggal di dalamku. Tasik manakah aku?",
+"o": [
+[
+"Tasik Kenyir",
+"Tasik Kenyir"
+],
+[
+"Tasik Temenggor",
+"Tasik Temenggor"
+],
+[
+"Tasik Chini",
+"Tasik Chini"
+],
+[
+"Tasik Titiwangsa",
+"Tasik Titiwangsa"
+]
+],
+"a": 2,
+"xe": "Tasik Chini is in Pahang.",
+"xm": "Tasik Chini terletak di Pahang."
+},
+{
+"k": "mg-r017",
+"t": "MC",
+"d": "X",
+"en": "I'm a cave chamber so huge that dozens of jumbo jets could park inside me, in Mulu. What's my name?",
+"ms": "Aku ruang gua yang boleh memuatkan berpuluh-puluh jet jumbo di Mulu. Apakah nama aku?",
+"o": [
+[
+"Sarawak Chamber",
+"Kebuk Sarawak"
+],
+[
+"Tempurung Cave",
+"Gua Tempurung"
+],
+[
+"Deer Cave",
+"Gua Rusa"
+],
+[
+"Niah Cave",
+"Gua Niah"
+]
+],
+"a": 0,
+"xe": "One of the largest cave chambers in the world.",
+"xm": "Antara kebuk gua terbesar di dunia."
+},
+{
+"k": "mg-r018",
+"t": "MC",
+"d": "X",
+"en": "I'm a town in Perak whose name comes from 'loyal friends' (setia kawan). Which am I?",
+"ms": "Nama aku dikatakan berasal daripada 'setia kawan'. Bandar manakah aku di Perak?",
+"o": [
+[
+"Gerik",
+"Gerik"
+],
+[
+"Tapah",
+"Tapah"
+],
+[
+"Sitiawan",
+"Sitiawan"
+],
+[
+"Lumut",
+"Lumut"
+]
+],
+"a": 2,
+"xe": "Legend links the name to loyal friends, some say two elephants.",
+"xm": "Legenda mengaitkannya dengan kawan yang setia, ada yang kata dua ekor gajah."
+}
+]
+}

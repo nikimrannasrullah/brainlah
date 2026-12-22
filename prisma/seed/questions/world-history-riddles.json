@@ -1,0 +1,510 @@
+{
+"category": "world-history",
+"status": "A",
+"questions": [
+{
+"k": "wh-r001",
+"t": "MC",
+"d": "E",
+"en": "I'm dead, wrapped in bandages, and I lived in a triangle. What am I?",
+"ms": "Aku dah mati, dibalut kain, dan tinggal dalam segi tiga. Apakah aku?",
+"o": [
+[
+"Vampire",
+"Vampayar"
+],
+[
+"Samurai",
+"Samurai"
+],
+[
+"Mummy",
+"Mumia"
+],
+[
+"Knight",
+"Kesateria"
+]
+],
+"a": 2,
+"xe": "Egyptian kings were buried in pyramids.",
+"xm": "Raja Mesir disemadikan dalam piramid."
+},
+{
+"k": "wh-r002",
+"t": "MC",
+"d": "E",
+"en": "I'm a wall so long that you'd need months to walk me. Which wall am I?",
+"ms": "Aku tembok yang sangat panjang. Tembok apakah aku?",
+"o": [
+[
+"Berlin Wall",
+"Tembok Berlin"
+],
+[
+"Hadrian's Wall",
+"Tembok Hadrian"
+],
+[
+"Wailing Wall",
+"Tembok Ratapan"
+],
+[
+"Great Wall of China",
+"Tembok Besar China"
+]
+],
+"a": 3,
+"xe": "Built over many centuries.",
+"xm": "Dibina selama berabad-abad."
+},
+{
+"k": "wh-r003",
+"t": "MC",
+"d": "E",
+"en": "I hit an iceberg on my first trip. What am I?",
+"ms": "Aku melanggar bongkah ais pada pelayaran pertama. Apakah aku?",
+"o": [
+[
+"Mayflower",
+"Mayflower"
+],
+[
+"Titanic",
+"Titanic"
+],
+[
+"Santa Maria",
+"Santa Maria"
+],
+[
+"Bismarck",
+"Bismarck"
+]
+],
+"a": 1,
+"xe": "She sank in April 1912.",
+"xm": "Tenggelam pada April 1912."
+},
+{
+"k": "wh-r004",
+"t": "MC",
+"d": "E",
+"en": "I took one small step and left footprints nobody will sweep. Who am I?",
+"ms": "Aku ambil satu langkah kecil dan tapak kakiku tak pernah disapu. Siapakah aku?",
+"o": [
+[
+"Christopher Columbus",
+"Christopher Columbus"
+],
+[
+"Yuri Gagarin",
+"Yuri Gagarin"
+],
+[
+"Neil Armstrong",
+"Neil Armstrong"
+],
+[
+"Isaac Newton",
+"Isaac Newton"
+]
+],
+"a": 2,
+"xe": "There's no wind on the Moon.",
+"xm": "Tiada angin di Bulan untuk memadamnya."
+},
+{
+"k": "wh-r005",
+"t": "MC",
+"d": "E",
+"en": "I'm a gift horse full of soldiers. Where was I delivered?",
+"ms": "Aku kuda hadiah yang penuh dengan askar. Ke manakah aku dihantar?",
+"o": [
+[
+"Sparta",
+"Sparta"
+],
+[
+"Troy",
+"Troy"
+],
+[
+"Athens",
+"Athens"
+],
+[
+"Rome",
+"Rom"
+]
+],
+"a": 1,
+"xe": "The wooden Trojan Horse.",
+"xm": "Kuda kayu Trojan."
+},
+{
+"k": "wh-r006",
+"t": "MC",
+"d": "N",
+"en": "I was a queen with a snake, an eyeliner and two famous Roman boyfriends. Who am I?",
+"ms": "Aku ratu Mesir yang dikaitkan dengan ular dan dua pemimpin Rom. Siapakah aku?",
+"o": [
+[
+"Joan of Arc",
+"Joan of Arc"
+],
+[
+"Nefertiti",
+"Nefertiti"
+],
+[
+"Queen Victoria",
+"Ratu Victoria"
+],
+[
+"Cleopatra",
+"Cleopatra"
+]
+],
+"a": 3,
+"xe": "Julius Caesar and Mark Antony.",
+"xm": "Julius Caesar dan Mark Antony."
+},
+{
+"k": "wh-r007",
+"t": "MC",
+"d": "N",
+"en": "I was a wall that split one city, and people danced on me in 1989. What am I?",
+"ms": "Aku membahagikan satu bandar, dan orang menari di atasku pada 1989. Apakah aku?",
+"o": [
+[
+"Berlin Wall",
+"Tembok Berlin"
+],
+[
+"Great Wall of China",
+"Tembok Besar China"
+],
+[
+"Hadrian's Wall",
+"Tembok Hadrian"
+],
+[
+"Walls of Jericho",
+"Tembok Jericho"
+]
+],
+"a": 0,
+"xe": "It divided East and West Berlin.",
+"xm": "Memisahkan Berlin Timur dan Barat."
+},
+{
+"k": "wh-r008",
+"t": "MC",
+"d": "N",
+"en": "I went to jail for 27 years, then I went to work as president. Who am I?",
+"ms": "Aku dipenjara 27 tahun, kemudian jadi presiden. Siapakah aku?",
+"o": [
+[
+"Abraham Lincoln",
+"Abraham Lincoln"
+],
+[
+"Mahatma Gandhi",
+"Mahatma Gandhi"
+],
+[
+"Nelson Mandela",
+"Nelson Mandela"
+],
+[
+"Fidel Castro",
+"Fidel Castro"
+]
+],
+"a": 2,
+"xe": "South Africa's president from 1994.",
+"xm": "Presiden Afrika Selatan dari 1994."
+},
+{
+"k": "wh-r009",
+"t": "MC",
+"d": "N",
+"en": "I looked for India and 'found' a new world by mistake. Who am I?",
+"ms": "Aku cari India tapi tersampai ke Amerika. Siapakah aku?",
+"o": [
+[
+"Vasco da Gama",
+"Vasco da Gama"
+],
+[
+"Marco Polo",
+"Marco Polo"
+],
+[
+"Christopher Columbus",
+"Christopher Columbus"
+],
+[
+"James Cook",
+"James Cook"
+]
+],
+"a": 2,
+"xe": "He landed in the Caribbean in 1492.",
+"xm": "Dia mendarat di Caribbean pada 1492."
+},
+{
+"k": "wh-r010",
+"t": "MC",
+"d": "N",
+"en": "I fiddled while Rome burned, or so gossip says. Who am I?",
+"ms": "Kononnya aku bermain muzik ketika Rom terbakar. Siapakah aku?",
+"o": [
+[
+"Caligula",
+"Caligula"
+],
+[
+"Augustus",
+"Augustus"
+],
+[
+"Nero",
+"Nero"
+],
+[
+"Spartacus",
+"Spartacus"
+]
+],
+"a": 2,
+"xe": "The fiddle wasn't even invented yet!",
+"xm": "Biola pun belum dicipta masa itu!"
+},
+{
+"k": "wh-r011",
+"t": "MC",
+"d": "H",
+"en": "I'm a plague with a colour for a name. Which am I?",
+"ms": "Aku wabak yang namanya warna gelap. Apakah aku?",
+"o": [
+[
+"Scarlet fever",
+"Demam skarlet"
+],
+[
+"Blue flu",
+"Selesema biru"
+],
+[
+"Yellow fever",
+"Demam kuning"
+],
+[
+"Black Death",
+"Maut Hitam"
+]
+],
+"a": 3,
+"xe": "It killed a huge part of Europe in the 1300s.",
+"xm": "Membunuh sebahagian besar Eropah pada 1300-an."
+},
+{
+"k": "wh-r012",
+"t": "MC",
+"d": "H",
+"en": "I'm a war that lasted about 38 minutes. Who fought Britain in me?",
+"ms": "Aku perang yang tamat dalam kira-kira 38 minit. Siapa lawan Britain?",
+"o": [
+[
+"China",
+"China"
+],
+[
+"Spain",
+"Sepanyol"
+],
+[
+"Zanzibar",
+"Zanzibar"
+],
+[
+"France",
+"Perancis"
+]
+],
+"a": 2,
+"xe": "In 1896, the shortest war on record.",
+"xm": "Pada 1896, perang terpendek dalam sejarah."
+},
+{
+"k": "wh-r013",
+"t": "MC",
+"d": "H",
+"en": "I'm a war called a hundred, but I lasted longer. How long was the Hundred Years' War?",
+"ms": "Nama aku Perang Seratus Tahun. Berapa lama sebenarnya?",
+"o": [
+[
+"50 years",
+"50 tahun"
+],
+[
+"116 years",
+"116 tahun"
+],
+[
+"99 years",
+"99 tahun"
+],
+[
+"100 years",
+"100 tahun"
+]
+],
+"a": 1,
+"xe": "From 1337 to 1453.",
+"xm": "Dari 1337 hingga 1453."
+},
+{
+"k": "wh-r014",
+"t": "MC",
+"d": "H",
+"en": "I'm a city frozen by a volcano in the middle of an ordinary day. Which am I?",
+"ms": "Aku bandar yang 'dibekukan' oleh abu gunung berapi. Bandar apakah aku?",
+"o": [
+[
+"Pompeii",
+"Pompeii"
+],
+[
+"Sparta",
+"Sparta"
+],
+[
+"Carthage",
+"Carthage"
+],
+[
+"Babylon",
+"Babylon"
+]
+],
+"a": 0,
+"xe": "Vesuvius erupted in AD 79.",
+"xm": "Vesuvius meletus pada 79 Masihi."
+},
+{
+"k": "wh-r015",
+"t": "MC",
+"d": "X",
+"en": "I'm a stone that taught the world to read ancient Egypt. What am I?",
+"ms": "Aku batu yang mengajar dunia membaca tulisan Mesir kuno. Apakah aku?",
+"o": [
+[
+"Blarney Stone",
+"Batu Blarney"
+],
+[
+"Philosopher's Stone",
+"Batu Hikmat"
+],
+[
+"Stonehenge",
+"Stonehenge"
+],
+[
+"Rosetta Stone",
+"Batu Rosetta"
+]
+],
+"a": 3,
+"xe": "One text, three scripts.",
+"xm": "Satu teks, tiga jenis tulisan."
+},
+{
+"k": "wh-r016",
+"t": "MC",
+"d": "X",
+"en": "The October Revolution happened in November. Why?",
+"ms": "Revolusi Oktober berlaku pada bulan November. Kenapa?",
+"o": [
+[
+"Russia used the old Julian calendar",
+"Rusia guna kalendar Julius"
+],
+[
+"It lasted a month",
+"Ia berlangsung sebulan"
+],
+[
+"It was named after a man",
+"Dinamakan sempena seorang lelaki"
+],
+[
+"A printing error",
+"Kesilapan cetak"
+]
+],
+"a": 0,
+"xe": "Russia's calendar ran 13 days behind.",
+"xm": "Kalendar Rusia lewat 13 hari."
+},
+{
+"k": "wh-r017",
+"t": "MC",
+"d": "X",
+"en": "I'm a Roman general who crossed a little river, and 'the die is cast'. Which river?",
+"ms": "Aku menyeberang sungai kecil dan berkata 'dadu telah dilempar'. Sungai apa?",
+"o": [
+[
+"Tiber",
+"Tiber"
+],
+[
+"Nile",
+"Nil"
+],
+[
+"Danube",
+"Danube"
+],
+[
+"Rubicon",
+"Rubicon"
+]
+],
+"a": 3,
+"xe": "Julius Caesar, 49 BC.",
+"xm": "Julius Caesar, 49 SM."
+},
+{
+"k": "wh-r018",
+"t": "MC",
+"d": "X",
+"en": "I'm the empire that was neither holy, nor Roman, nor an empire, according to Voltaire. Which am I?",
+"ms": "Kata Voltaire, aku tidak suci, bukan Rom dan bukan empayar. Apakah aku?",
+"o": [
+[
+"British Empire",
+"Empayar British"
+],
+[
+"Ottoman Empire",
+"Empayar Uthmaniyah"
+],
+[
+"Byzantine Empire",
+"Empayar Byzantine"
+],
+[
+"Holy Roman Empire",
+"Empayar Rom Suci"
+]
+],
+"a": 3,
+"xe": "A mostly German-speaking union of states.",
+"xm": "Gabungan negeri yang kebanyakannya berbahasa Jerman."
+}
+]
+}
