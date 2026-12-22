@@ -1,0 +1,510 @@
+{
+"category": "world-food",
+"status": "A",
+"questions": [
+{
+"k": "wf-r001",
+"t": "MC",
+"d": "E",
+"en": "I'm round, I'm cut into triangles and I travel in a square box. What am I?",
+"ms": "Aku bulat, dipotong segi tiga dan dihantar dalam kotak segi empat. Apakah aku?",
+"o": [
+[
+"Burger",
+"Burger"
+],
+[
+"Sushi",
+"Sushi"
+],
+[
+"Pizza",
+"Piza"
+],
+[
+"Taco",
+"Taco"
+]
+],
+"a": 2,
+"xe": "Geometry you can eat.",
+"xm": "Geometri yang boleh dimakan!"
+},
+{
+"k": "wf-r002",
+"t": "MC",
+"d": "E",
+"en": "I jump before I'm eaten, and cinemas can't live without me. What am I?",
+"ms": "Aku melompat sebelum dimakan, dan pawagam tak lengkap tanpa aku. Apakah aku?",
+"o": [
+[
+"Popcorn",
+"Bertih jagung"
+],
+[
+"Ice cream",
+"Aiskrim"
+],
+[
+"Frog legs",
+"Kaki katak"
+],
+[
+"Nachos",
+"Nachos"
+]
+],
+"a": 0,
+"xe": "Water inside the corn turns to steam.",
+"xm": "Air dalam jagung bertukar jadi wap."
+},
+{
+"k": "wf-r003",
+"t": "MC",
+"d": "E",
+"en": "I'm a dog you can eat with mustard, and I never bark. What am I?",
+"ms": "Nama aku ada 'dog' tapi aku tak menyalak, dimakan dengan mustard. Apakah aku?",
+"o": [
+[
+"Bulldog",
+"Bulldog"
+],
+[
+"Hot dog",
+"Hot dog"
+],
+[
+"Corn",
+"Jagung"
+],
+[
+"Pancake",
+"Lempeng"
+]
+],
+"a": 1,
+"xe": "A sausage in a bun.",
+"xm": "Sosej dalam roti."
+},
+{
+"k": "wf-r004",
+"t": "MC",
+"d": "E",
+"en": "I have a hole in my middle, and police love me in cartoons. What am I?",
+"ms": "Aku ada lubang di tengah, dan polis dalam kartun suka aku. Apakah aku?",
+"o": [
+[
+"Steering wheel",
+"Stereng"
+],
+[
+"Doughnut",
+"Donat"
+],
+[
+"Muffin",
+"Mufin"
+],
+[
+"Pizza",
+"Piza"
+]
+],
+"a": 1,
+"xe": "The hole helps me cook evenly.",
+"xm": "Lubang membantu ia masak sekata."
+},
+{
+"k": "wf-r005",
+"t": "MC",
+"d": "E",
+"en": "I drip when you're slow, I sit in a cone, and in English everybody screams for me. What am I?",
+"ms": "Aku menitis kalau kau lambat, dan duduk atas kon. Apakah aku?",
+"o": [
+[
+"Candle",
+"Lilin"
+],
+[
+"Bread",
+"Roti"
+],
+[
+"Ice cream",
+"Aiskrim"
+],
+[
+"Soup",
+"Sup"
+]
+],
+"a": 2,
+"xe": "Eat fast in Malaysian weather!",
+"xm": "Makan cepat, cuaca Malaysia panas!"
+},
+{
+"k": "wf-r006",
+"t": "MC",
+"d": "N",
+"en": "I'm Japanese, I wear seaweed, and I'm often raw at heart. What am I?",
+"ms": "Aku dari Jepun, berbaju rumpai laut, dan hatiku selalunya mentah. Apakah aku?",
+"o": [
+[
+"Tempura",
+"Tempura"
+],
+[
+"Kimchi",
+"Kimchi"
+],
+[
+"Sushi",
+"Sushi"
+],
+[
+"Ramen",
+"Ramen"
+]
+],
+"a": 2,
+"xe": "Rice, seaweed and often raw fish.",
+"xm": "Nasi, rumpai laut dan selalunya ikan mentah."
+},
+{
+"k": "wf-r007",
+"t": "MC",
+"d": "N",
+"en": "I'm French fries, but I'm probably not from France. Which country also claims me?",
+"ms": "Orang panggil aku 'French fries', tapi negara lain juga mengaku asal-usul aku. Negara mana?",
+"o": [
+[
+"Belgium",
+"Belgium"
+],
+[
+"Mexico",
+"Mexico"
+],
+[
+"Japan",
+"Jepun"
+],
+[
+"India",
+"India"
+]
+],
+"a": 0,
+"xe": "Belgians say it was theirs first.",
+"xm": "Orang Belgium kata mereka yang mula dulu."
+},
+{
+"k": "wf-r008",
+"t": "MC",
+"d": "N",
+"en": "I'm cabbage with a bad temper: sour, red and hot, and Koreans eat me every day. What am I?",
+"ms": "Aku kobis yang masam, merah dan pedas, dimakan setiap hari di Korea. Apakah aku?",
+"o": [
+[
+"Wasabi",
+"Wasabi"
+],
+[
+"Miso",
+"Miso"
+],
+[
+"Tofu",
+"Tauhu"
+],
+[
+"Kimchi",
+"Kimchi"
+]
+],
+"a": 3,
+"xe": "Fermented and full of flavour.",
+"xm": "Diperam dan penuh rasa."
+},
+{
+"k": "wf-r009",
+"t": "MC",
+"d": "N",
+"en": "I'm beaten, poured into a hot pan and folded in half, all before breakfast. What am I?",
+"ms": "Aku telur yang dipukul, digoreng dan dilipat dua. Apakah aku?",
+"o": [
+[
+"Custard",
+"Kastard"
+],
+[
+"Boiled egg",
+"Telur rebus"
+],
+[
+"Omelette",
+"Telur dadar"
+],
+[
+"Mayonnaise",
+"Mayonis"
+]
+],
+"a": 2,
+"xe": "You must break eggs to make me.",
+"xm": "Kena pecahkan telur dulu!"
+},
+{
+"k": "wf-r010",
+"t": "MC",
+"d": "N",
+"en": "I'm green, I look like avocado or paste, and I attack your nose at a sushi bar. What am I?",
+"ms": "Aku hijau dan menyerang hidung kau di kedai sushi. Apakah aku?",
+"o": [
+[
+"Wasabi",
+"Wasabi"
+],
+[
+"Pesto",
+"Pesto"
+],
+[
+"Guacamole",
+"Guacamole"
+],
+[
+"Matcha",
+"Matcha"
+]
+],
+"a": 0,
+"xe": "The burn goes up your nose.",
+"xm": "Pedasnya naik ke hidung."
+},
+{
+"k": "wf-r011",
+"t": "MC",
+"d": "H",
+"en": "I'm an Italian dessert with coffee, and my name means 'pick me up'. What am I?",
+"ms": "Nama aku dalam bahasa Itali bermaksud 'angkat aku', dan aku ada kopi. Apakah aku?",
+"o": [
+[
+"Panna cotta",
+"Panna cotta"
+],
+[
+"Tiramisu",
+"Tiramisu"
+],
+[
+"Cannoli",
+"Cannoli"
+],
+[
+"Gelato",
+"Gelato"
+]
+],
+"a": 1,
+"xe": "Coffee gives the lift.",
+"xm": "Kopi memberi tenaga!"
+},
+{
+"k": "wf-r012",
+"t": "MC",
+"d": "H",
+"en": "I'm more expensive than many metals, and I come from a flower's thread. Which spice am I?",
+"ms": "Aku rempah termahal, daripada benang bunga. Apakah aku?",
+"o": [
+[
+"Turmeric",
+"Kunyit"
+],
+[
+"Saffron",
+"Kuma-kuma"
+],
+[
+"Vanilla",
+"Vanila"
+],
+[
+"Cinnamon",
+"Kayu manis"
+]
+],
+"a": 1,
+"xe": "Each crocus flower gives only three threads.",
+"xm": "Setiap bunga hanya memberi tiga helai."
+},
+{
+"k": "wf-r013",
+"t": "MC",
+"d": "H",
+"en": "I'm cheese full of holes, and mice in cartoons adore me. Which country made me famous?",
+"ms": "Aku keju berlubang-lubang. Negara manakah yang memasyhurkan aku?",
+"o": [
+[
+"Switzerland",
+"Switzerland"
+],
+[
+"Greece",
+"Greece"
+],
+[
+"France",
+"Perancis"
+],
+[
+"Italy",
+"Itali"
+]
+],
+"a": 0,
+"xe": "Emmental, often just called Swiss cheese.",
+"xm": "Keju Emmental, dikenali sebagai keju Swiss."
+},
+{
+"k": "wf-r014",
+"t": "MC",
+"d": "H",
+"en": "I'm an ice-cold tomato soup from Spain. What am I?",
+"ms": "Aku sup tomato sejuk dari Sepanyol. Apakah aku?",
+"o": [
+[
+"Borscht",
+"Borscht"
+],
+[
+"Goulash",
+"Goulash"
+],
+[
+"Gazpacho",
+"Gazpacho"
+],
+[
+"Minestrone",
+"Minestrone"
+]
+],
+"a": 2,
+"xe": "Perfect for hot Andalusian summers.",
+"xm": "Sesuai untuk musim panas di Andalusia."
+},
+{
+"k": "wf-r015",
+"t": "MC",
+"d": "X",
+"en": "I'm a food that never spoils, made by insects. What am I?",
+"ms": "Aku makanan yang hampir tak pernah rosak, dibuat oleh serangga. Apakah aku?",
+"o": [
+[
+"Butter",
+"Mentega"
+],
+[
+"Honey",
+"Madu"
+],
+[
+"Jam",
+"Jem"
+],
+[
+"Cheese",
+"Keju"
+]
+],
+"a": 1,
+"xe": "Sealed honey can keep almost forever.",
+"xm": "Madu yang tertutup rapat tahan sangat lama."
+},
+{
+"k": "wf-r016",
+"t": "MC",
+"d": "X",
+"en": "I'm a deadly fish dinner: only a licensed chef may cut me in Japan. What am I?",
+"ms": "Aku ikan beracun, hanya tukang masak berlesen boleh sediakan aku di Jepun. Apakah aku?",
+"o": [
+[
+"Fugu (pufferfish)",
+"Fugu (ikan buntal)"
+],
+[
+"Tuna",
+"Tuna"
+],
+[
+"Unagi (eel)",
+"Unagi (belut)"
+],
+[
+"Salmon",
+"Salmon"
+]
+],
+"a": 0,
+"xe": "Its poison is tetrodotoxin.",
+"xm": "Racunnya ialah tetrodotoksin."
+},
+{
+"k": "wf-r017",
+"t": "MC",
+"d": "X",
+"en": "I'm a Scottish dish full of heart, liver and lungs... literally. What am I?",
+"ms": "Aku hidangan Scotland yang penuh 'hati', paru-paru dan jantung. Apakah aku?",
+"o": [
+[
+"Black pudding",
+"Black pudding"
+],
+[
+"Haggis",
+"Haggis"
+],
+[
+"Cullen skink",
+"Cullen skink"
+],
+[
+"Shepherd's pie",
+"Shepherd's pie"
+]
+],
+"a": 1,
+"xe": "Traditionally from a sheep.",
+"xm": "Secara tradisi daripada biri-biri."
+},
+{
+"k": "wf-r018",
+"t": "MC",
+"d": "X",
+"en": "I'm an egg called a hundred years old, but I'm only a few weeks old. What am I?",
+"ms": "Orang panggil aku telur seratus tahun, tapi umur aku cuma beberapa minggu. Apakah aku?",
+"o": [
+[
+"Salted egg",
+"Telur masin"
+],
+[
+"Quail egg",
+"Telur puyuh"
+],
+[
+"Century egg",
+"Telur pidan"
+],
+[
+"Balut",
+"Balut"
+]
+],
+"a": 2,
+"xe": "Cured in an alkaline mix.",
+"xm": "Diawet dalam campuran beralkali."
+}
+]
+}

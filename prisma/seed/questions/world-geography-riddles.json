@@ -1,0 +1,510 @@
+{
+"category": "world-geography",
+"status": "A",
+"questions": [
+{
+"k": "wg-r001",
+"t": "MC",
+"d": "E",
+"en": "I'm shaped like a boot and I'm kicking an island. Which country am I?",
+"ms": "Aku berbentuk kasut but dan sedang menendang sebuah pulau. Negara apakah aku?",
+"o": [
+[
+"Spain",
+"Sepanyol"
+],
+[
+"Greece",
+"Greece"
+],
+[
+"Norway",
+"Norway"
+],
+[
+"Italy",
+"Itali"
+]
+],
+"a": 3,
+"xe": "The 'ball' is Sicily.",
+"xm": "'Bolanya' ialah Sicily."
+},
+{
+"k": "wg-r002",
+"t": "MC",
+"d": "E",
+"en": "I'm a tower that leans but I'm not tired. Where am I?",
+"ms": "Aku menara yang senget tapi tak penat. Di manakah aku?",
+"o": [
+[
+"Dubai",
+"Dubai"
+],
+[
+"Pisa",
+"Pisa"
+],
+[
+"Paris",
+"Paris"
+],
+[
+"London",
+"London"
+]
+],
+"a": 1,
+"xe": "The Leaning Tower of Pisa, Italy.",
+"xm": "Menara Condong Pisa, Itali."
+},
+{
+"k": "wg-r003",
+"t": "MC",
+"d": "E",
+"en": "I'm a country, but in English I'm also a Christmas dinner bird. Which am I?",
+"ms": "Nama Inggeris aku sama dengan sejenis burung. Negara apakah aku?",
+"o": [
+[
+"Jordan",
+"Jordan"
+],
+[
+"Chile",
+"Chile"
+],
+[
+"Hungary",
+"Hungary"
+],
+[
+"Turkey",
+"Turkiye"
+]
+],
+"a": 3,
+"xe": "Turkey, also called Türkiye.",
+"xm": "'Turkey' dalam bahasa Inggeris ialah ayam belanda."
+},
+{
+"k": "wg-r004",
+"t": "MC",
+"d": "E",
+"en": "I'm the biggest ocean, yet my name means peaceful. Which am I?",
+"ms": "Aku lautan paling besar, tapi nama aku bermaksud tenang. Lautan apakah aku?",
+"o": [
+[
+"Pacific",
+"Pasifik"
+],
+[
+"Atlantic",
+"Atlantik"
+],
+[
+"Indian",
+"Hindi"
+],
+[
+"Arctic",
+"Artik"
+]
+],
+"a": 0,
+"xe": "Magellan found it calm.",
+"xm": "Magellan mendapati lautnya tenang."
+},
+{
+"k": "wg-r005",
+"t": "MC",
+"d": "E",
+"en": "I'm a desert so big I cover most of North Africa. I have more sand than you have WhatsApp messages. What am I?",
+"ms": "Aku gurun pasir gergasi di utara Afrika. Apakah aku?",
+"o": [
+[
+"Kalahari",
+"Kalahari"
+],
+[
+"Sahara",
+"Sahara"
+],
+[
+"Atacama",
+"Atacama"
+],
+[
+"Gobi",
+"Gobi"
+]
+],
+"a": 1,
+"xe": "The largest hot desert in the world.",
+"xm": "Gurun panas terbesar di dunia."
+},
+{
+"k": "wg-r006",
+"t": "MC",
+"d": "N",
+"en": "I'm a country that sounds like I always need a meal. Which am I?",
+"ms": "Nama Inggeris aku bunyinya macam orang lapar (hungry). Negara apakah aku?",
+"o": [
+[
+"Turkey",
+"Turkiye"
+],
+[
+"Poland",
+"Poland"
+],
+[
+"Hungary",
+"Hungary"
+],
+[
+"Greece",
+"Greece"
+]
+],
+"a": 2,
+"xe": "'Hungary' sounds like 'hungry'.",
+"xm": "'Hungary' bunyinya macam 'hungry'."
+},
+{
+"k": "wg-r007",
+"t": "MC",
+"d": "N",
+"en": "I'm called green but I'm nearly all ice. Which island am I?",
+"ms": "Nama aku 'hijau' tapi hampir semuanya ais. Pulau apakah aku?",
+"o": [
+[
+"Ireland",
+"Ireland"
+],
+[
+"Iceland",
+"Iceland"
+],
+[
+"Madagascar",
+"Madagaskar"
+],
+[
+"Greenland",
+"Greenland"
+]
+],
+"a": 3,
+"xe": "Iceland, meanwhile, is much greener.",
+"xm": "Iceland pula jauh lebih hijau."
+},
+{
+"k": "wg-r008",
+"t": "MC",
+"d": "N",
+"en": "I'm a sea you can't drown in easily, and nothing swims in me. What am I?",
+"ms": "Aku laut yang buat orang terapung, dan ikan tak boleh hidup di dalamku. Apakah aku?",
+"o": [
+[
+"Yellow Sea",
+"Laut Kuning"
+],
+[
+"Dead Sea",
+"Laut Mati"
+],
+[
+"Black Sea",
+"Laut Hitam"
+],
+[
+"Red Sea",
+"Laut Merah"
+]
+],
+"a": 1,
+"xe": "The salt keeps you floating.",
+"xm": "Kandungan garam yang tinggi buat kita terapung."
+},
+{
+"k": "wg-r009",
+"t": "MC",
+"d": "N",
+"en": "I'm a country inside a city, and my boss wears white. Which am I?",
+"ms": "Aku negara di dalam sebuah bandar, dan ketuaku berpakaian putih. Negara apakah aku?",
+"o": [
+[
+"Vatican City",
+"Kota Vatican"
+],
+[
+"San Marino",
+"San Marino"
+],
+[
+"Monaco",
+"Monaco"
+],
+[
+"Singapore",
+"Singapura"
+]
+],
+"a": 0,
+"xe": "The world's smallest country, inside Rome.",
+"xm": "Negara terkecil di dunia, di dalam Rom."
+},
+{
+"k": "wg-r010",
+"t": "MC",
+"d": "N",
+"en": "My streets are water, and my taxis are boats. Which city am I?",
+"ms": "Jalan aku air, teksi aku bot. Bandar apakah aku?",
+"o": [
+[
+"Vienna",
+"Vienna"
+],
+[
+"Venice",
+"Venice"
+],
+[
+"Cairo",
+"Kaherah"
+],
+[
+"Madrid",
+"Madrid"
+]
+],
+"a": 1,
+"xe": "Venice sits on over 100 small islands.",
+"xm": "Venice terletak di atas lebih 100 pulau kecil."
+},
+{
+"k": "wg-r011",
+"t": "MC",
+"d": "H",
+"en": "I sit in two continents and have breakfast in Europe, lunch in Asia. Which city am I?",
+"ms": "Sarapan di Eropah, makan tengah hari di Asia, tapi masih dalam bandar yang sama. Bandar apakah aku?",
+"o": [
+[
+"Athens",
+"Athens"
+],
+[
+"Cairo",
+"Kaherah"
+],
+[
+"Istanbul",
+"Istanbul"
+],
+[
+"Moscow",
+"Moscow"
+]
+],
+"a": 2,
+"xe": "The Bosphorus divides the city.",
+"xm": "Selat Bosphorus membahagikan bandar ini."
+},
+{
+"k": "wg-r012",
+"t": "MC",
+"d": "H",
+"en": "I'm the longest, thinnest country, like a chilli hanging down South America. Which am I?",
+"ms": "Aku panjang dan kurus macam cili di Amerika Selatan. Negara apakah aku?",
+"o": [
+[
+"Peru",
+"Peru"
+],
+[
+"Ecuador",
+"Ecuador"
+],
+[
+"Chile",
+"Chile"
+],
+[
+"Argentina",
+"Argentina"
+]
+],
+"a": 2,
+"xe": "Over 4,000 km long and very narrow.",
+"xm": "Lebih 4,000 km panjang dan sangat sempit."
+},
+{
+"k": "wg-r013",
+"t": "MC",
+"d": "H",
+"en": "I'm a country completely surrounded by just one other country, and I have high mountains. Which am I?",
+"ms": "Seluruh negara aku dikelilingi hanya oleh Afrika Selatan. Negara apakah aku?",
+"o": [
+[
+"Eswatini",
+"Eswatini"
+],
+[
+"Botswana",
+"Botswana"
+],
+[
+"Lesotho",
+"Lesotho"
+],
+[
+"Malawi",
+"Malawi"
+]
+],
+"a": 2,
+"xe": "Its whole territory lies above 1,000 m.",
+"xm": "Seluruh wilayahnya melebihi 1,000 m."
+},
+{
+"k": "wg-r014",
+"t": "MC",
+"d": "H",
+"en": "I have three capitals, and one is named after a cape. Which country am I?",
+"ms": "Aku ada tiga ibu negara. Negara apakah aku?",
+"o": [
+[
+"Brazil",
+"Brazil"
+],
+[
+"Canada",
+"Kanada"
+],
+[
+"Australia",
+"Australia"
+],
+[
+"South Africa",
+"Afrika Selatan"
+]
+],
+"a": 3,
+"xe": "Pretoria, Cape Town and Bloemfontein.",
+"xm": "Pretoria, Cape Town dan Bloemfontein."
+},
+{
+"k": "wg-r015",
+"t": "MC",
+"d": "X",
+"en": "My flag is two stacked triangles, and the world's highest mountain is on my border. Which country am I?",
+"ms": "Bendera aku bukan segi empat, dan gunung tertinggi dunia di sempadanku. Negara apakah aku?",
+"o": [
+[
+"Bhutan",
+"Bhutan"
+],
+[
+"Tajikistan",
+"Tajikistan"
+],
+[
+"Mongolia",
+"Mongolia"
+],
+[
+"Nepal",
+"Nepal"
+]
+],
+"a": 3,
+"xe": "The only non-rectangular national flag.",
+"xm": "Satu-satunya bendera negara yang bukan segi empat."
+},
+{
+"k": "wg-r016",
+"t": "MC",
+"d": "X",
+"en": "Which Central American country simply adds 'City' to its own name to get its capital?",
+"ms": "Negara Amerika Tengah manakah yang cuma tambah 'City' pada namanya untuk jadi ibu negara?",
+"o": [
+[
+"Costa Rica",
+"Costa Rica"
+],
+[
+"Honduras",
+"Honduras"
+],
+[
+"Nicaragua",
+"Nicaragua"
+],
+[
+"Guatemala",
+"Guatemala"
+]
+],
+"a": 3,
+"xe": "Guatemala City. Panama does the same trick.",
+"xm": "Guatemala City. Panama pun buat perkara sama."
+},
+{
+"k": "wg-r017",
+"t": "MC",
+"d": "X",
+"en": "I'm the only country that starts with O. Which am I?",
+"ms": "Aku satu-satunya negara yang nama Inggerisnya bermula dengan huruf O. Negara apakah aku?",
+"o": [
+[
+"Orkney",
+"Orkney"
+],
+[
+"Osaka",
+"Osaka"
+],
+[
+"Oman",
+"Oman"
+],
+[
+"Oslo",
+"Oslo"
+]
+],
+"a": 2,
+"xe": "The capital is Muscat.",
+"xm": "Ibu negaranya Muscat."
+},
+{
+"k": "wg-r018",
+"t": "MC",
+"d": "X",
+"en": "I'm the only country whose English name starts with Q. Which am I?",
+"ms": "Aku satu-satunya negara yang nama Inggerisnya bermula dengan huruf Q. Negara apakah aku?",
+"o": [
+[
+"Queensland",
+"Queensland"
+],
+[
+"Quito",
+"Quito"
+],
+[
+"Qatar",
+"Qatar"
+],
+[
+"Quebec",
+"Quebec"
+]
+],
+"a": 2,
+"xe": "The others are a province, a city and a state.",
+"xm": "Yang lain wilayah, bandar dan negeri."
+}
+]
+}

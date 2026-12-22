@@ -1,0 +1,510 @@
+{
+"category": "malaysian-brands",
+"status": "A",
+"questions": [
+{
+"k": "mb-r001",
+"t": "MC",
+"d": "E",
+"en": "I'm a green tin, a mamak star and a school sports day hero. Which drink am I?",
+"ms": "Aku dalam tin hijau, bintang mamak dan wira hari sukan sekolah. Minuman apakah aku?",
+"o": [
+[
+"100Plus",
+"100Plus"
+],
+[
+"Ribena",
+"Ribena"
+],
+[
+"Nescafé",
+"Nescafé"
+],
+[
+"Milo",
+"Milo"
+]
+],
+"a": 3,
+"xe": "The Milo van was every pupil's dream.",
+"xm": "Van Milo ialah impian semua murid."
+},
+{
+"k": "mb-r002",
+"t": "MC",
+"d": "E",
+"en": "I'm red, I fly, and I say 'now everyone can'. Who am I?",
+"ms": "Aku merah, aku terbang, dan aku kata semua orang pun boleh. Siapakah aku?",
+"o": [
+[
+"Firefly",
+"Firefly"
+],
+[
+"AirAsia",
+"AirAsia"
+],
+[
+"Malaysia Airlines",
+"Malaysia Airlines"
+],
+[
+"MASkargo",
+"MASkargo"
+]
+],
+"a": 1,
+"xe": "'Now Everyone Can Fly'.",
+"xm": "'Now Everyone Can Fly'."
+},
+{
+"k": "mb-r003",
+"t": "MC",
+"d": "E",
+"en": "I'm a tiger who lives at the bank. Which bank am I?",
+"ms": "Aku harimau yang tinggal di bank. Bank apakah aku?",
+"o": [
+[
+"CIMB",
+"CIMB"
+],
+[
+"Maybank",
+"Maybank"
+],
+[
+"RHB",
+"RHB"
+],
+[
+"Public Bank",
+"Public Bank"
+]
+],
+"a": 1,
+"xe": "Maybank's logo is a yellow tiger's head.",
+"xm": "Logo Maybank ialah kepala harimau."
+},
+{
+"k": "mb-r004",
+"t": "MC",
+"d": "E",
+"en": "I wrap a burger patty in an egg by the roadside. Which local burger name am I?",
+"ms": "Aku daging burger yang dibalut telur di tepi jalan. Jenama tempatan apakah aku?",
+"o": [
+[
+"Subway",
+"Subway"
+],
+[
+"Ramly",
+"Ramly"
+],
+[
+"Burger King",
+"Burger King"
+],
+[
+"McDonald's",
+"McDonald's"
+]
+],
+"a": 1,
+"xe": "The burger 'special' of the night stall.",
+"xm": "Burger 'special' di gerai malam."
+},
+{
+"k": "mb-r005",
+"t": "MC",
+"d": "E",
+"en": "I'm two minutes long, curly and yellow, and Malaysians use my name for every instant noodle. Who am I?",
+"ms": "Aku kerinting dan kuning, dan orang guna nama aku untuk semua mi segera. Siapakah aku?",
+"o": [
+[
+"Mamee",
+"Mamee"
+],
+[
+"Indomie",
+"Indomie"
+],
+[
+"Cintan",
+"Cintan"
+],
+[
+"Maggi",
+"Maggi"
+]
+],
+"a": 3,
+"xe": "'Maggi goreng' is on every mamak menu.",
+"xm": "'Maggi goreng' ada di semua kedai mamak."
+},
+{
+"k": "mb-r006",
+"t": "MC",
+"d": "N",
+"en": "My name means nothing until you add 'wira', 'waja' or 'saga' after it. Which car maker am I?",
+"ms": "Letak 'Saga', 'Wira' atau 'Waja' di belakang nama aku. Siapakah aku?",
+"o": [
+[
+"Perodua",
+"Perodua"
+],
+[
+"Naza",
+"Naza"
+],
+[
+"Proton",
+"Proton"
+],
+[
+"Modenas",
+"Modenas"
+]
+],
+"a": 2,
+"xe": "All famous Proton models.",
+"xm": "Semuanya model Proton yang terkenal."
+},
+{
+"k": "mb-r007",
+"t": "MC",
+"d": "N",
+"en": "I'm an animal that never sat for a driving test, but I was Perodua's first car. What am I?",
+"ms": "Aku haiwan kecil yang jadi kereta pertama Perodua. Apakah aku?",
+"o": [
+[
+"Arnab (rabbit)",
+"Arnab"
+],
+[
+"Kancil",
+"Kancil"
+],
+[
+"Harimau (tiger)",
+"Harimau"
+],
+[
+"Rusa (deer)",
+"Rusa"
+]
+],
+"a": 1,
+"xe": "The Perodua Kancil arrived in 1994.",
+"xm": "Perodua Kancil muncul pada 1994."
+},
+{
+"k": "mb-r008",
+"t": "MC",
+"d": "N",
+"en": "I'm a monster in a packet: crush me, shake me, snack me. What am I?",
+"ms": "Aku raksasa dalam bungkusan: ramas, goncang, makan. Apakah aku?",
+"o": [
+[
+"Mamee Monster",
+"Mamee Monster"
+],
+[
+"Jacob's",
+"Jacob's"
+],
+[
+"Twisties",
+"Twisties"
+],
+[
+"Super Ring",
+"Super Ring"
+]
+],
+"a": 0,
+"xe": "Noodles eaten dry as a snack.",
+"xm": "Mi yang dimakan kering sebagai snek."
+},
+{
+"k": "mb-r009",
+"t": "MC",
+"d": "N",
+"en": "I colour your fingers orange and I'm shaped like a ring. Which snack am I?",
+"ms": "Aku buat jari kau jadi oren dan bentuk aku bulat berlubang. Snek apakah aku?",
+"o": [
+[
+"Chipsmore",
+"Chipsmore"
+],
+[
+"Chickedis",
+"Chickedis"
+],
+[
+"Super Ring",
+"Super Ring"
+],
+[
+"Mamee Monster",
+"Mamee Monster"
+]
+],
+"a": 2,
+"xe": "The cheesy fingers are half the fun.",
+"xm": "Jari berkeju tu yang seronok!"
+},
+{
+"k": "mb-r010",
+"t": "MC",
+"d": "N",
+"en": "I'm a shoe with four letters that thousands of pupils wore on the first day of school. Which am I?",
+"ms": "Aku kasut dengan empat huruf yang dipakai murid pada hari pertama sekolah. Jenama apakah aku?",
+"o": [
+[
+"Puma",
+"Puma"
+],
+[
+"Vans",
+"Vans"
+],
+[
+"Nike",
+"Nike"
+],
+[
+"Bata",
+"Bata"
+]
+],
+"a": 3,
+"xe": "So familiar many think it is Malaysian. It was founded in what is now Czechia.",
+"xm": "Ramai sangka jenama tempatan, tapi asalnya dari negara yang kini Czechia."
+},
+{
+"k": "mb-r011",
+"t": "MC",
+"d": "N",
+"en": "My recipe is a secret, but my cakes are in malls all over Malaysia. Who am I?",
+"ms": "Resipi aku rahsia, tapi kek aku dijual di pusat beli-belah seluruh Malaysia. Siapakah aku?",
+"o": [
+[
+"Marrybrown",
+"Marrybrown"
+],
+[
+"OldTown White Coffee",
+"OldTown White Coffee"
+],
+[
+"Secret Recipe",
+"Secret Recipe"
+],
+[
+"Kenny Rogers Roasters",
+"Kenny Rogers Roasters"
+]
+],
+"a": 2,
+"xe": "Founded in Malaysia in 1997.",
+"xm": "Diasaskan di Malaysia pada 1997."
+},
+{
+"k": "mb-r012",
+"t": "MC",
+"d": "H",
+"en": "I'm a yellow and red mini market that shares its name with a number just before 100. Which am I?",
+"ms": "Nama aku nombor sebelum seratus. Kedai apakah aku?",
+"o": [
+[
+"KK Mart",
+"KK Mart"
+],
+[
+"7-Eleven",
+"7-Eleven"
+],
+[
+"Econsave",
+"Econsave"
+],
+[
+"99 Speedmart",
+"99 Speedmart"
+]
+],
+"a": 3,
+"xe": "Ninety-nine!",
+"xm": "Sembilan puluh sembilan!"
+},
+{
+"k": "mb-r013",
+"t": "MC",
+"d": "H",
+"en": "I make tea in Cameron Highlands, and my three letters could scare a ghost. Which brand am I?",
+"ms": "Aku teh dari Cameron Highlands, dan nama aku macam bunyi orang sergah. Jenama apakah aku?",
+"o": [
+[
+"BOH",
+"BOH"
+],
+[
+"Dilmah",
+"Dilmah"
+],
+[
+"Lipton",
+"Lipton"
+],
+[
+"Sabah Tea",
+"Sabah Tea"
+]
+],
+"a": 0,
+"xe": "BOH! Founded in 1929.",
+"xm": "BOH! Diasaskan pada 1929."
+},
+{
+"k": "mb-r014",
+"t": "MC",
+"d": "H",
+"en": "I'm silver-grey but not silver: a Malaysian pewter maker from 1885. Who am I?",
+"ms": "Aku pembuat piuter Malaysia sejak 1885. Siapakah aku?",
+"o": [
+[
+"Tomei",
+"Tomei"
+],
+[
+"Poh Kong",
+"Poh Kong"
+],
+[
+"Royal Selangor",
+"Royal Selangor"
+],
+[
+"Habib",
+"Habib"
+]
+],
+"a": 2,
+"xe": "Pewter is mostly tin.",
+"xm": "Piuter kebanyakannya diperbuat daripada timah."
+},
+{
+"k": "mb-r015",
+"t": "MC",
+"d": "H",
+"en": "I'm a shoe king whose first name is Jimmy, born in Penang. Who am I?",
+"ms": "Aku raja kasut dari Pulau Pinang, nama pertama aku Jimmy. Siapakah aku?",
+"o": [
+[
+"Jimmy Choo",
+"Jimmy Choo"
+],
+[
+"Jimmy Page",
+"Jimmy Page"
+],
+[
+"Bernard Chandran",
+"Bernard Chandran"
+],
+[
+"Zang Toi",
+"Zang Toi"
+]
+],
+"a": 0,
+"xe": "He made shoes for Princess Diana.",
+"xm": "Dia pernah membuat kasut untuk Puteri Diana."
+},
+{
+"k": "mb-r016",
+"t": "MC",
+"d": "X",
+"en": "I'm a motorcycle company from Gurun, Kedah, whose Kriss is not a dagger. Who am I?",
+"ms": "'Kriss' aku bukan senjata tapi motosikal. Syarikat apakah aku?",
+"o": [
+[
+"Modenas",
+"Modenas"
+],
+[
+"Proton",
+"Proton"
+],
+[
+"Honda",
+"Honda"
+],
+[
+"Demak",
+"Demak"
+]
+],
+"a": 0,
+"xe": "Modenas launched the Kriss in the 1990s.",
+"xm": "Modenas melancarkan Kriss pada 1990-an."
+},
+{
+"k": "mb-r017",
+"t": "MC",
+"d": "X",
+"en": "I'm an axe that never cut a tree, but I clear your blocked nose. What am I?",
+"ms": "Aku kapak yang tak pernah menebang pokok, tapi melegakan hidung tersumbat. Apakah aku?",
+"o": [
+[
+"Vicks",
+"Vicks"
+],
+[
+"Yu Yee oil",
+"Minyak Yu Yee"
+],
+[
+"Axe Brand oil (Cap Kapak)",
+"Minyak Cap Kapak"
+],
+[
+"Tiger Balm",
+"Tiger Balm"
+]
+],
+"a": 2,
+"xe": "A favourite travel medicated oil.",
+"xm": "Minyak angin kegemaran ramai."
+},
+{
+"k": "mb-r018",
+"t": "MC",
+"d": "X",
+"en": "I'm the shop at Petronas stations, and my name means friendly. What am I called?",
+"ms": "Aku kedai di stesen Petronas, dan nama aku bermaksud ramah. Apakah nama aku?",
+"o": [
+[
+"FamilyMart",
+"FamilyMart"
+],
+[
+"Select",
+"Select"
+],
+[
+"myNEWS",
+"myNEWS"
+],
+[
+"Mesra",
+"Mesra"
+]
+],
+"a": 3,
+"xe": "'Kedai Mesra' is literally 'the friendly shop'.",
+"xm": "Kedai Mesra memang mesra!"
+}
+]
+}

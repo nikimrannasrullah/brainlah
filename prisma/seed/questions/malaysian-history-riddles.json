@@ -1,0 +1,510 @@
+{
+"category": "malaysian-history",
+"status": "A",
+"questions": [
+{
+"k": "mh-r001",
+"t": "MC",
+"d": "E",
+"en": "I happen once a year on 31 August and people shout my name seven times. What am I?",
+"ms": "Aku datang setiap 31 Ogos dan orang melaungkan nama aku tujuh kali. Apakah aku?",
+"o": [
+[
+"Deepavali",
+"Deepavali"
+],
+[
+"Gawai",
+"Gawai"
+],
+[
+"Thaipusam",
+"Thaipusam"
+],
+[
+"Merdeka",
+"Merdeka"
+]
+],
+"a": 3,
+"xe": "Tunku Abdul Rahman shouted 'Merdeka!' seven times in 1957.",
+"xm": "Tunku Abdul Rahman melaungkan 'Merdeka!' tujuh kali pada 1957."
+},
+{
+"k": "mh-r002",
+"t": "MC",
+"d": "E",
+"en": "I sat under a tree, watched a tiny mouse-deer kick a dog, and named a city. Who am I?",
+"ms": "Aku duduk bawah pokok, nampak kancil tendang anjing, terus buka bandar. Siapakah aku?",
+"o": [
+[
+"Parameswara",
+"Parameswara"
+],
+[
+"Yap Ah Loy",
+"Yap Ah Loy"
+],
+[
+"Hang Tuah",
+"Hang Tuah"
+],
+[
+"Mat Kilau",
+"Mat Kilau"
+]
+],
+"a": 0,
+"xe": "He named the place after the Melaka tree.",
+"xm": "Dia menamakan tempat itu sempena pokok Melaka."
+},
+{
+"k": "mh-r003",
+"t": "MC",
+"d": "E",
+"en": "We are five best friends who studied silat together, and 'Hang' is our first name. Who leads us?",
+"ms": "Kami lima sahabat yang semuanya bernama 'Hang'. Siapa ketua kami?",
+"o": [
+[
+"Hang Tuah",
+"Hang Tuah"
+],
+[
+"Hang Li Po",
+"Hang Li Po"
+],
+[
+"Hang Nadim",
+"Hang Nadim"
+],
+[
+"Hang Seng",
+"Hang Seng"
+]
+],
+"a": 0,
+"xe": "With Jebat, Kasturi, Lekir and Lekiu.",
+"xm": "Bersama Jebat, Kasturi, Lekir dan Lekiu."
+},
+{
+"k": "mh-r004",
+"t": "MC",
+"d": "E",
+"en": "I'm called the Father of Independence, and I love football too. Who am I?",
+"ms": "Aku digelar Bapa Kemerdekaan dan peminat bola sepak. Siapakah aku?",
+"o": [
+[
+"Tun Razak",
+"Tun Razak"
+],
+[
+"Tunku Abdul Rahman",
+"Tunku Abdul Rahman"
+],
+[
+"Tun V. T. Sambanthan",
+"Tun V. T. Sambanthan"
+],
+[
+"Tun Hussein Onn",
+"Tun Hussein Onn"
+]
+],
+"a": 1,
+"xe": "Malaysia's first Prime Minister.",
+"xm": "Perdana Menteri Malaysia yang pertama."
+},
+{
+"k": "mh-r005",
+"t": "MC",
+"d": "E",
+"en": "I'm red, made of brick by the Dutch, and everyone takes a photo with me in Melaka. What am I?",
+"ms": "Aku merah, dibina oleh Belanda, dan semua orang bergambar dengan aku di Melaka. Apakah aku?",
+"o": [
+[
+"Sultan Abdul Samad Building",
+"Bangunan Sultan Abdul Samad"
+],
+[
+"A Famosa",
+"A Famosa"
+],
+[
+"The Stadthuys",
+"Stadthuys"
+],
+[
+"KL Tower",
+"Menara KL"
+]
+],
+"a": 2,
+"xe": "The old Dutch governor's building.",
+"xm": "Bangunan lama Gabenor Belanda."
+},
+{
+"k": "mh-r006",
+"t": "MC",
+"d": "N",
+"en": "I came to Malaya on two wheels and took it in about 70 days. Who am I?",
+"ms": "Aku menakluk Tanah Melayu dengan bantuan basikal. Siapakah aku?",
+"o": [
+[
+"British army",
+"Tentera British"
+],
+[
+"Portuguese fleet",
+"Armada Portugis"
+],
+[
+"Japanese army",
+"Tentera Jepun"
+],
+[
+"Dutch traders",
+"Pedagang Belanda"
+]
+],
+"a": 2,
+"xe": "The bicycle troops of 1941 and 1942.",
+"xm": "Pasukan basikal Jepun pada 1941 dan 1942."
+},
+{
+"k": "mh-r007",
+"t": "MC",
+"d": "N",
+"en": "I'm a gate with no door, no wall and no fort left. Tourists still walk through me in Melaka. What am I?",
+"ms": "Aku pintu gerbang tanpa daun pintu, kubunya pun dah tiada. Apakah aku?",
+"o": [
+[
+"Fort Cornwallis",
+"Kota Cornwallis"
+],
+[
+"Batu Caves",
+"Batu Caves"
+],
+[
+"A Famosa (Porta de Santiago)",
+"A Famosa"
+],
+[
+"Kellie's Castle",
+"Istana Kellie"
+]
+],
+"a": 2,
+"xe": "All that's left of the Portuguese fortress.",
+"xm": "Itulah satu-satunya yang tinggal daripada kota Portugis."
+},
+{
+"k": "mh-r008",
+"t": "MC",
+"d": "N",
+"en": "I was a princess who asked for seven trays of mosquito hearts as a wedding gift. Who am I?",
+"ms": "Aku puteri yang minta tujuh dulang hati nyamuk sebagai hantaran. Siapakah aku?",
+"o": [
+[
+"Puteri Gunung Ledang",
+"Puteri Gunung Ledang"
+],
+[
+"Cik Siti Wan Kembang",
+"Cik Siti Wan Kembang"
+],
+[
+"Mahsuri",
+"Mahsuri"
+],
+[
+"Hang Li Po",
+"Hang Li Po"
+]
+],
+"a": 0,
+"xe": "Her impossible demands were a polite 'no' to the Sultan.",
+"xm": "Permintaan mustahil itu cara halus menolak Sultan."
+},
+{
+"k": "mh-r009",
+"t": "MC",
+"d": "N",
+"en": "I bled white blood and cursed an island for seven generations. Who am I?",
+"ms": "Aku berdarah putih dan menyumpah sebuah pulau selama tujuh keturunan. Siapakah aku?",
+"o": [
+[
+"Puteri Saadong",
+"Puteri Saadong"
+],
+[
+"Mahsuri",
+"Mahsuri"
+],
+[
+"Puteri Gunung Ledang",
+"Puteri Gunung Ledang"
+],
+[
+"Tun Fatimah",
+"Tun Fatimah"
+]
+],
+"a": 1,
+"xe": "The legend of Langkawi.",
+"xm": "Lagenda Pulau Langkawi."
+},
+{
+"k": "mh-r010",
+"t": "MC",
+"d": "N",
+"en": "Four names walked into 16 September 1963, and one left two years later. Who left?",
+"ms": "Empat nama bergabung pada 16 September 1963, satu keluar dua tahun kemudian. Siapa yang keluar?",
+"o": [
+[
+"Sarawak",
+"Sarawak"
+],
+[
+"Sabah",
+"Sabah"
+],
+[
+"Malaya",
+"Tanah Melayu"
+],
+[
+"Singapore",
+"Singapura"
+]
+],
+"a": 3,
+"xe": "Singapore left in August 1965.",
+"xm": "Singapura keluar pada Ogos 1965."
+},
+{
+"k": "mh-r011",
+"t": "MC",
+"d": "H",
+"en": "I'm a Scottish man's unfinished castle near Batu Gajah, said to be haunted. What am I?",
+"ms": "Aku istana yang tak siap milik seorang lelaki Scotland, dikatakan berhantu. Apakah aku?",
+"o": [
+[
+"Carcosa Seri Negara",
+"Carcosa Seri Negara"
+],
+[
+"Istana Kenangan",
+"Istana Kenangan"
+],
+[
+"Fort Cornwallis",
+"Kota Cornwallis"
+],
+[
+"Kellie's Castle",
+"Istana Kellie"
+]
+],
+"a": 3,
+"xe": "William Kellie Smith died before it was completed.",
+"xm": "William Kellie Smith meninggal sebelum ia siap."
+},
+{
+"k": "mh-r012",
+"t": "MC",
+"d": "H",
+"en": "I hide the seeds of a South American tree, and I made Malaya rich with a bouncy product. What crop am I?",
+"ms": "Aku datang dari Amerika Selatan dan membuat Tanah Melayu kaya dengan hasil yang boleh melantun. Tanaman apakah aku?",
+"o": [
+[
+"Cocoa",
+"Koko"
+],
+[
+"Pepper",
+"Lada hitam"
+],
+[
+"Tea",
+"Teh"
+],
+[
+"Rubber",
+"Getah"
+]
+],
+"a": 3,
+"xe": "Rubber tyres made it priceless.",
+"xm": "Industri tayar menjadikannya sangat berharga."
+},
+{
+"k": "mh-r013",
+"t": "MC",
+"d": "H",
+"en": "I killed the first British Resident of Perak while he was in the bathhouse. In which village did it happen?",
+"ms": "Residen British pertama Perak dibunuh ketika di rumah mandi. Di kampung manakah peristiwa itu berlaku?",
+"o": [
+[
+"Pasir Salak",
+"Pasir Salak"
+],
+[
+"Kuala Kangsar",
+"Kuala Kangsar"
+],
+[
+"Teluk Intan",
+"Teluk Intan"
+],
+[
+"Kampung Baru",
+"Kampung Baru"
+]
+],
+"a": 0,
+"xe": "J.W.W. Birch was killed in 1875.",
+"xm": "J.W.W. Birch dibunuh pada 1875."
+},
+{
+"k": "mh-r014",
+"t": "MC",
+"d": "H",
+"en": "I'm a metal that floats Malaysia's economy in old photos, dug by dredges in Kinta Valley. What am I?",
+"ms": "Aku logam yang dikorek dengan kapal korek di Lembah Kinta. Apakah aku?",
+"o": [
+[
+"Tin",
+"Bijih timah"
+],
+[
+"Copper",
+"Tembaga"
+],
+[
+"Gold",
+"Emas"
+],
+[
+"Silver",
+"Perak"
+]
+],
+"a": 0,
+"xe": "Kinta Valley was among the world's richest tin fields.",
+"xm": "Lembah Kinta antara kawasan bijih timah terkaya di dunia."
+},
+{
+"k": "mh-r015",
+"t": "MC",
+"d": "X",
+"en": "I'm a kingdom of temples in the Bujang Valley, older than Melaka. In which state am I?",
+"ms": "Aku kerajaan purba di Lembah Bujang, lebih tua daripada Melaka. Di negeri manakah aku?",
+"o": [
+[
+"Pahang",
+"Pahang"
+],
+[
+"Kedah",
+"Kedah"
+],
+[
+"Perak",
+"Perak"
+],
+[
+"Johor",
+"Johor"
+]
+],
+"a": 1,
+"xe": "Ancient Kedah traded with India and China.",
+"xm": "Kedah Tua berdagang dengan India dan China."
+},
+{
+"k": "mh-r016",
+"t": "MC",
+"d": "X",
+"en": "I'm about 11,000 years old and I was found curled up in a cave in Lenggong. Who am I?",
+"ms": "Nama aku 'Man' tapi aku rangka purba berusia kira-kira 11,000 tahun dari Lenggong. Siapakah aku?",
+"o": [
+[
+"Perak Man",
+"Perak Man"
+],
+[
+"Peking Man",
+"Manusia Peking"
+],
+[
+"Java Man",
+"Manusia Jawa"
+],
+[
+"Niah Man",
+"Manusia Niah"
+]
+],
+"a": 0,
+"xe": "Found at Gua Gunung Runtuh in the early 1990s.",
+"xm": "Ditemui di Gua Gunung Runtuh pada awal 1990-an."
+},
+{
+"k": "mh-r017",
+"t": "MC",
+"d": "X",
+"en": "I'm a stone with a story in Jawi, carved over 700 years ago, and I was found by a river in Terengganu. What am I?",
+"ms": "Aku batu bertulisan Jawi yang berusia lebih 700 tahun, ditemui di Terengganu. Apakah aku?",
+"o": [
+[
+"Rosetta Stone",
+"Batu Rosetta"
+],
+[
+"Terengganu Inscription Stone",
+"Batu Bersurat Terengganu"
+],
+[
+"Batu Seremban",
+"Batu Seremban"
+],
+[
+"Batu Belah",
+"Batu Belah"
+]
+],
+"a": 1,
+"xe": "It shows Islamic law was known there by the early 1300s.",
+"xm": "Bukti undang-undang Islam dikenali di situ sejak awal 1300-an."
+},
+{
+"k": "mh-r018",
+"t": "MC",
+"d": "X",
+"en": "I'm a queen of Kelantan legend whose pet deer appears on old gold coins. Who am I?",
+"ms": "Aku pemerintah wanita Kelantan dalam lagenda yang membela seekor kijang. Siapakah aku?",
+"o": [
+[
+"Tun Teja",
+"Tun Teja"
+],
+[
+"Hang Li Po",
+"Hang Li Po"
+],
+[
+"Mahsuri",
+"Mahsuri"
+],
+[
+"Cik Siti Wan Kembang",
+"Cik Siti Wan Kembang"
+]
+],
+"a": 3,
+"xe": "The kijang is still a symbol of Kelantan.",
+"xm": "Kijang masih menjadi lambang Kelantan."
+}
+]
+}

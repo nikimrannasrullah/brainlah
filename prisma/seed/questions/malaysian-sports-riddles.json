@@ -1,0 +1,510 @@
+{
+"category": "malaysian-sports",
+"status": "A",
+"questions": [
+{
+"k": "msp-r001",
+"t": "MC",
+"d": "E",
+"en": "I'm a feathery bird that never lays eggs, and I'm smashed at over 400 km/h. What am I?",
+"ms": "Aku ada bulu tapi tak bertelur, dan aku dipukul melebihi 400 km/j. Apakah aku?",
+"o": [
+[
+"Football",
+"Bola sepak"
+],
+[
+"Pigeon",
+"Merpati"
+],
+[
+"Shuttlecock",
+"Bulu tangkis"
+],
+[
+"Golf ball",
+"Bola golf"
+]
+],
+"a": 2,
+"xe": "Feathers from ducks or geese are used.",
+"xm": "Bulunya daripada itik atau angsa."
+},
+{
+"k": "msp-r002",
+"t": "MC",
+"d": "E",
+"en": "I'm a rattan ball that hates hands. Which sport am I in?",
+"ms": "Aku bola rotan yang tak boleh disentuh tangan. Sukan apakah aku?",
+"o": [
+[
+"Netball",
+"Bola jaring"
+],
+[
+"Sepak takraw",
+"Sepak takraw"
+],
+[
+"Bowling",
+"Boling"
+],
+[
+"Hockey",
+"Hoki"
+]
+],
+"a": 1,
+"xe": "Kick, head or knee, but never hand.",
+"xm": "Guna kaki, kepala atau lutut, jangan tangan."
+},
+{
+"k": "msp-r003",
+"t": "MC",
+"d": "E",
+"en": "Every Malaysian stopped breathing when I played Lin Dan. Who am I?",
+"ms": "Satu Malaysia tahan nafas bila aku lawan Lin Dan. Siapakah aku?",
+"o": [
+[
+"Lee Chong Wei",
+"Lee Chong Wei"
+],
+[
+"Wong Choong Hann",
+"Wong Choong Hann"
+],
+[
+"Lee Zii Jia",
+"Lee Zii Jia"
+],
+[
+"Rashid Sidek",
+"Rashid Sidek"
+]
+],
+"a": 0,
+"xe": "One of sport's greatest rivalries.",
+"xm": "Antara persaingan sukan paling hebat."
+},
+{
+"k": "msp-r004",
+"t": "MC",
+"d": "E",
+"en": "I'm called 'Harimau Malaya', but I have 11 heads on the field. What am I?",
+"ms": "Aku harimau dengan 11 kepala di atas padang. Apakah aku?",
+"o": [
+[
+"Police unit",
+"Pasukan polis"
+],
+[
+"Zoo Negara",
+"Zoo Negara"
+],
+[
+"Rugby ball",
+"Bola ragbi"
+],
+[
+"National football team",
+"Pasukan bola sepak negara"
+]
+],
+"a": 3,
+"xe": "The Malayan Tigers.",
+"xm": "Gelaran skuad bola sepak negara."
+},
+{
+"k": "msp-r005",
+"t": "MC",
+"d": "E",
+"en": "I jump off a high place on purpose and lose marks for splashing. Which sport am I doing?",
+"ms": "Aku terjun dari tempat tinggi, kalau air memercik banyak markah kurang. Sukan apakah ini?",
+"o": [
+[
+"Swimming",
+"Renang"
+],
+[
+"Water polo",
+"Polo air"
+],
+[
+"Diving",
+"Terjun"
+],
+[
+"Sailing",
+"Pelayaran"
+]
+],
+"a": 2,
+"xe": "Pandelela Rinong won Malaysia's first Olympic diving medal.",
+"xm": "Pandelela Rinong pemenang pingat terjun Olimpik pertama negara."
+},
+{
+"k": "msp-r006",
+"t": "MC",
+"d": "N",
+"en": "I hit a small ball against a wall and ruled the world for nine years. Who am I?",
+"ms": "Aku pukul bola kecil ke dinding dan jadi nombor satu dunia bertahun-tahun. Siapakah aku?",
+"o": [
+[
+"Azizulhasni Awang",
+"Azizulhasni Awang"
+],
+[
+"Shalin Zulkifli",
+"Shalin Zulkifli"
+],
+[
+"Nicol David",
+"Nicol David"
+],
+[
+"Goh Liu Ying",
+"Goh Liu Ying"
+]
+],
+"a": 2,
+"xe": "Queen of squash.",
+"xm": "Ratu skuasy dunia."
+},
+{
+"k": "msp-r007",
+"t": "MC",
+"d": "N",
+"en": "I'm small, I ride with no brakes, and they call me the Pocket Rocket. Who am I?",
+"ms": "Aku kecil, basikal aku tiada brek, dan orang panggil aku Pocket Rocket Man. Siapakah aku?",
+"o": [
+[
+"Azizulhasni Awang",
+"Azizulhasni Awang"
+],
+[
+"Lee Chong Wei",
+"Lee Chong Wei"
+],
+[
+"Khairul Hafiz Jantan",
+"Khairul Hafiz Jantan"
+],
+[
+"Mokhtar Dahari",
+"Mokhtar Dahari"
+]
+],
+"a": 0,
+"xe": "Track bikes really have no brakes.",
+"xm": "Basikal trek memang tiada brek."
+},
+{
+"k": "msp-r008",
+"t": "MC",
+"d": "N",
+"en": "My nickname is SuperMokh. Which game did I play?",
+"ms": "Gelaran aku SuperMokh. Sukan apa yang aku main?",
+"o": [
+[
+"Badminton",
+"Badminton"
+],
+[
+"Hockey",
+"Hoki"
+],
+[
+"Football",
+"Bola sepak"
+],
+[
+"Squash",
+"Skuasy"
+]
+],
+"a": 2,
+"xe": "Mokhtar Dahari of Selangor and Malaysia.",
+"xm": "Mokhtar Dahari, wira Selangor dan Malaysia."
+},
+{
+"k": "msp-r009",
+"t": "MC",
+"d": "N",
+"en": "I roll at ten men standing still and try to knock them all down. Which sport am I?",
+"ms": "Aku bergolek ke arah sepuluh 'orang' yang berdiri. Sukan apakah aku?",
+"o": [
+[
+"Bowling",
+"Boling"
+],
+[
+"Golf",
+"Golf"
+],
+[
+"Archery",
+"Memanah"
+],
+[
+"Snooker",
+"Snooker"
+]
+],
+"a": 0,
+"xe": "Ten pins, one strike.",
+"xm": "Sepuluh pin, satu strike."
+},
+{
+"k": "msp-r010",
+"t": "MC",
+"d": "N",
+"en": "I fight, I dance and I salute first. Which Malay art am I?",
+"ms": "Aku berlawan tapi ada bunga macam tarian. Seni apakah aku?",
+"o": [
+[
+"Boxing",
+"Tinju"
+],
+[
+"Silat",
+"Silat"
+],
+[
+"Karate",
+"Karate"
+],
+[
+"Wrestling",
+"Gusti"
+]
+],
+"a": 1,
+"xe": "The graceful moves are called 'bunga silat'.",
+"xm": "Gerak lembutnya dipanggil bunga silat."
+},
+{
+"k": "msp-r011",
+"t": "MC",
+"d": "H",
+"en": "My family has five badminton brothers and our name is on many trophies. Which family?",
+"ms": "Kami lima beradik yang semuanya bermain badminton. Keluarga apakah kami?",
+"o": [
+[
+"David",
+"David"
+],
+[
+"Dahari",
+"Dahari"
+],
+[
+"Awang",
+"Awang"
+],
+[
+"Sidek",
+"Sidek"
+]
+],
+"a": 3,
+"xe": "Misbun, Razif, Jalani, Rahman and Rashid.",
+"xm": "Misbun, Razif, Jalani, Rahman dan Rashid."
+},
+{
+"k": "msp-r012",
+"t": "MC",
+"d": "H",
+"en": "I'm a cup badminton men dream of, named after a man called Thomas. How many times has Malaysia lifted me (up to 2024)?",
+"ms": "Aku piala beregu lelaki badminton dunia. Malaysia pernah menang aku berapa kali (hingga 2024)?",
+"o": [
+[
+"1",
+"1"
+],
+[
+"5",
+"5"
+],
+[
+"3",
+"3"
+],
+[
+"10",
+"10"
+]
+],
+"a": 1,
+"xe": "1949, 1952, 1955, 1967 and 1992.",
+"xm": "1949, 1952, 1955, 1967 dan 1992."
+},
+{
+"k": "msp-r013",
+"t": "MC",
+"d": "H",
+"en": "I run on two wheels around Malaysia, up to Genting, once a year. Which race am I?",
+"ms": "Aku perlumbaan basikal keliling Malaysia yang pernah mendaki Genting. Apakah aku?",
+"o": [
+[
+"Penang Bridge Marathon",
+"Maraton Jambatan Pulau Pinang"
+],
+[
+"Tour de France",
+"Tour de France"
+],
+[
+"Ironman Langkawi",
+"Ironman Langkawi"
+],
+[
+"Le Tour de Langkawi",
+"Le Tour de Langkawi"
+]
+],
+"a": 3,
+"xe": "First held in 1996.",
+"xm": "Pertama kali diadakan pada 1996."
+},
+{
+"k": "msp-r014",
+"t": "MC",
+"d": "H",
+"en": "I'm the circuit at Sepang. Which very loud race visited me from 1999 to 2017?",
+"ms": "Aku litar di Sepang. Perlumbaan apa berlangsung di sini dari 1999 hingga 2017?",
+"o": [
+[
+"Formula One",
+"Formula One"
+],
+[
+"Horse racing",
+"Lumba kuda"
+],
+[
+"Tour de France",
+"Tour de France"
+],
+[
+"NASCAR",
+"NASCAR"
+]
+],
+"a": 0,
+"xe": "The Malaysian Grand Prix.",
+"xm": "Grand Prix Malaysia."
+},
+{
+"k": "msp-r015",
+"t": "MC",
+"d": "X",
+"en": "I cured patients and beat sprinters: they called me the 'Flying Doctor'. Who am I?",
+"ms": "Aku pelari pecut yang digelar 'Doktor Terbang'. Siapakah aku?",
+"o": [
+[
+"Watson Nyambek",
+"Watson Nyambek"
+],
+[
+"Tan Sri Dr M. Jegathesan",
+"Tan Sri Dr M. Jegathesan"
+],
+[
+"Rabuan Pit",
+"Rabuan Pit"
+],
+[
+"Nazmizan Muhamad",
+"Nazmizan Muhamad"
+]
+],
+"a": 1,
+"xe": "He won three golds at the 1966 Asian Games.",
+"xm": "Memenangi tiga emas Sukan Asia 1966."
+},
+{
+"k": "msp-r016",
+"t": "MC",
+"d": "X",
+"en": "My nickname is the 'Flying Dayak', and I ran 100 metres. Who am I?",
+"ms": "Gelaran aku 'Flying Dayak' dan aku pelari 100 meter. Siapakah aku?",
+"o": [
+[
+"Bryan Nickson Lomas",
+"Bryan Nickson Lomas"
+],
+[
+"Ronnie Majit",
+"Ronnie Majit"
+],
+[
+"Rabuan Pit",
+"Rabuan Pit"
+],
+[
+"Watson Nyambek",
+"Watson Nyambek"
+]
+],
+"a": 3,
+"xe": "From Sarawak, a sprint star of the 1990s.",
+"xm": "Bintang pecut Sarawak era 1990-an."
+},
+{
+"k": "msp-r017",
+"t": "MC",
+"d": "X",
+"en": "They called me 'Spiderman' for my arms in goal at the 1972 Olympics. Who am I?",
+"ms": "Gelaran aku 'Spiderman', penjaga gol Olimpik 1972. Siapakah aku?",
+"o": [
+[
+"R. Arumugam",
+"R. Arumugam"
+],
+[
+"Hassan Sani",
+"Hassan Sani"
+],
+[
+"Soh Chin Aun",
+"Soh Chin Aun"
+],
+[
+"Santokh Singh",
+"Santokh Singh"
+]
+],
+"a": 0,
+"xe": "His long arms earned him the name.",
+"xm": "Tangannya yang panjang memberinya gelaran itu."
+},
+{
+"k": "msp-r018",
+"t": "MC",
+"d": "X",
+"en": "I'm nicknamed 'Towkay', and I defended Malaysia over 200 times. Who am I?",
+"ms": "Gelaran aku 'Towkay', pemain pertahanan negara. Siapakah aku?",
+"o": [
+[
+"James Wong",
+"James Wong"
+],
+[
+"Zainal Abidin Hassan",
+"Zainal Abidin Hassan"
+],
+[
+"Soh Chin Aun",
+"Soh Chin Aun"
+],
+[
+"Mokhtar Dahari",
+"Mokhtar Dahari"
+]
+],
+"a": 2,
+"xe": "One of the most-capped footballers in the world.",
+"xm": "Antara pemain dengan kaps terbanyak di dunia."
+}
+]
+}

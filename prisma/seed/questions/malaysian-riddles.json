@@ -1,0 +1,5531 @@
+{
+"category": "malaysian-riddles",
+"status": "A",
+"questions": [
+{
+"k": "mtt-001",
+"t": "MC",
+"d": "E",
+"en": "Which fried rice (nasi goreng) can drive itself?",
+"ms": "Nasi goreng apa yang boleh bergerak sendiri?",
+"o": [
+[
+"Nasi goreng kampung",
+"Nasi goreng kampung"
+],
+[
+"Nasi goreng ikan masin",
+"Nasi goreng ikan masin"
+],
+[
+"Nasi goreng cina",
+"Nasi goreng cina"
+],
+[
+"Nasi goreng pattaya",
+"Nasi goreng pattaya"
+]
+],
+"a": 3,
+"xe": "'Pattaya' sounds like 'empat tayar', four tyres!",
+"xm": "'Pattaya' bunyinya macam 'empat tayar'!"
+},
+{
+"k": "mtt-002",
+"t": "MC",
+"d": "E",
+"en": "Which animal is the richest?",
+"ms": "Haiwan apa yang paling kaya?",
+"o": [
+[
+"Harimau (tiger)",
+"Harimau"
+],
+[
+"Kucing (cat)",
+"Kucing"
+],
+[
+"Beruang (bear)",
+"Beruang"
+],
+[
+"Gajah (elephant)",
+"Gajah"
+]
+],
+"a": 2,
+"xe": "'Beruang' means bear, but also 'has money' (ber-uang).",
+"xm": "'Ber-uang' maksudnya ada duit!"
+},
+{
+"k": "mtt-003",
+"t": "MC",
+"d": "E",
+"en": "Which noodle (mi) is the heaviest?",
+"ms": "Mi apa yang paling berat?",
+"o": [
+[
+"Mi sup",
+"Mi sup"
+],
+[
+"Mi rebus",
+"Mi rebus"
+],
+[
+"Mi kari",
+"Mi kari"
+],
+[
+"Mi wantan",
+"Mi wantan"
+]
+],
+"a": 3,
+"xe": "'Wantan' sounds like 'one ton'.",
+"xm": "'Wantan' bunyinya macam 'one ton', satu tan!"
+},
+{
+"k": "mtt-004",
+"t": "MC",
+"d": "E",
+"en": "Which 'mi' do you drink with ice?",
+"ms": "Mi apa yang boleh diminum dengan ais?",
+"o": [
+[
+"Milo",
+"Milo"
+],
+[
+"Mi segera",
+"Mi segera"
+],
+[
+"Mi hun",
+"Mi hun"
+],
+[
+"Mi goreng",
+"Mi goreng"
+]
+],
+"a": 0,
+"xe": "Mi-lo! Milo ais is a mamak favourite.",
+"xm": "Mi-lo! Milo ais memang kegemaran di kedai mamak."
+},
+{
+"k": "mtt-005",
+"t": "MC",
+"d": "E",
+"en": "Which box (kotak) can nobody lift or open?",
+"ms": "Kotak apa yang tak boleh diangkat atau dibuka?",
+"o": [
+[
+"Kotak pensel (pencil box)",
+"Kotak pensel"
+],
+[
+"Kotak penalti (penalty box)",
+"Kotak penalti"
+],
+[
+"Kotak kasut (shoebox)",
+"Kotak kasut"
+],
+[
+"Kotak surat (letterbox)",
+"Kotak surat"
+]
+],
+"a": 1,
+"xe": "It is painted on the football pitch.",
+"xm": "Kotak itu hanya garisan di padang bola."
+},
+{
+"k": "mtt-006",
+"t": "MC",
+"d": "E",
+"en": "Which river sounds the heaviest?",
+"ms": "Sungai apa yang paling berat?",
+"o": [
+[
+"Sungai Petani",
+"Sungai Petani"
+],
+[
+"Sungai Siput",
+"Sungai Siput"
+],
+[
+"Sungai Buloh",
+"Sungai Buloh"
+],
+[
+"Sungai Besi",
+"Sungai Besi"
+]
+],
+"a": 3,
+"xe": "'Besi' means iron.",
+"xm": "Besi memang berat!"
+},
+{
+"k": "mtt-007",
+"t": "MC",
+"d": "E",
+"en": "Which fish always has a bloated tummy?",
+"ms": "Ikan apa yang selalu sakit perut?",
+"o": [
+[
+"Ikan tilapia",
+"Ikan tilapia"
+],
+[
+"Ikan keli",
+"Ikan keli"
+],
+[
+"Ikan kembung",
+"Ikan kembung"
+],
+[
+"Ikan bilis",
+"Ikan bilis"
+]
+],
+"a": 2,
+"xe": "'Kembung' is a mackerel, and also means bloated.",
+"xm": "Perutnya sentiasa 'kembung'!"
+},
+{
+"k": "mtt-008",
+"t": "MC",
+"d": "E",
+"en": "Which fish can stop a video?",
+"ms": "Ikan apa yang boleh hentikan video?",
+"o": [
+[
+"Ikan paus (whale)",
+"Ikan paus"
+],
+[
+"Ikan masin (salted fish)",
+"Ikan masin"
+],
+[
+"Ikan pari (stingray)",
+"Ikan pari"
+],
+[
+"Ikan duyung (mermaid)",
+"Ikan duyung"
+]
+],
+"a": 0,
+"xe": "'Paus' sounds like 'pause'.",
+"xm": "'Paus' bunyinya macam 'pause'!"
+},
+{
+"k": "mtt-009",
+"t": "MC",
+"d": "E",
+"en": "I'm a flower (bunga) that is always black and goes everywhere with your car. What am I?",
+"ms": "Bunga apa yang selalu hitam dan ikut kereta ke mana-mana?",
+"o": [
+[
+"Bunga api (fireworks)",
+"Bunga api"
+],
+[
+"Bunga tayar (tyre tread)",
+"Bunga tayar"
+],
+[
+"Bunga kertas (bougainvillea)",
+"Bunga kertas"
+],
+[
+"Bunga raya (hibiscus)",
+"Bunga raya"
+]
+],
+"a": 1,
+"xe": "Tyre tread is called 'bunga tayar' in Malay.",
+"xm": "Corak pada tayar dipanggil bunga tayar."
+},
+{
+"k": "mtt-010",
+"t": "MC",
+"d": "E",
+"en": "Flip a frog and it is still a frog. What happens if you flip a cup of coffee?",
+"ms": "Katak kalau diterbalikkan tetap katak. Kopi kalau diterbalikkan jadi apa?",
+"o": [
+[
+"It becomes tea",
+"Jadi teh"
+],
+[
+"It becomes ice",
+"Jadi ais"
+],
+[
+"It spills",
+"Tumpah"
+],
+[
+"It is still coffee in the cup",
+"Tetap kopi dalam cawan"
+]
+],
+"a": 2,
+"xe": "Nothing clever here: it just spills!",
+"xm": "Tumpahlah, apa lagi!"
+},
+{
+"k": "mtt-011",
+"t": "MC",
+"d": "E",
+"en": "I'm a fruit (buah) you can never eat, but your best ideas come from me. What am I?",
+"ms": "Buah apa yang tak boleh dimakan tapi keluar bila kita bermesyuarat?",
+"o": [
+[
+"Buah nanas (pineapple)",
+"Buah nanas"
+],
+[
+"Buah fikiran (idea)",
+"Buah fikiran"
+],
+[
+"Buah mangga (mango)",
+"Buah mangga"
+],
+[
+"Buah betik (papaya)",
+"Buah betik"
+]
+],
+"a": 1,
+"xe": "'Buah fikiran' means an idea.",
+"xm": "Buah fikiran bermaksud idea."
+},
+{
+"k": "mtt-012",
+"t": "MC",
+"d": "E",
+"en": "I'm rice (nasi) you cannot eat, but your parents serve me every day. What am I?",
+"ms": "Nasi apa yang tak boleh dimakan tapi mak ayah bagi setiap hari?",
+"o": [
+[
+"Nasi ayam (chicken rice)",
+"Nasi ayam"
+],
+[
+"Nasi lemak",
+"Nasi lemak"
+],
+[
+"Nasihat (advice)",
+"Nasihat"
+],
+[
+"Nasi tomato",
+"Nasi tomato"
+]
+],
+"a": 2,
+"xe": "Nasi-hat: advice! Free delivery from parents.",
+"xm": "Nasi-hat! Percuma setiap hari daripada mak ayah."
+},
+{
+"k": "mtt-013",
+"t": "MC",
+"d": "E",
+"en": "I'm spiky outside, soft and yellow inside, and hotels ban me for my smell. What am I?",
+"ms": "Luar berduri, dalam lembut kuning, hotel pun tak bagi aku masuk. Siapakah aku?",
+"o": [
+[
+"Durian",
+"Durian"
+],
+[
+"Rambutan",
+"Rambutan"
+],
+[
+"Jackfruit",
+"Nangka"
+],
+[
+"Pineapple",
+"Nanas"
+]
+],
+"a": 0,
+"xe": "The king of fruits is too smelly for most hotels.",
+"xm": "Raja buah ini baunya terlalu kuat untuk hotel."
+},
+{
+"k": "mtt-014",
+"t": "MC",
+"d": "E",
+"en": "I get pulled again and again but never break, and I end up with froth on top. What am I?",
+"ms": "Ditarik berkali-kali tapi tak pernah putus, akhirnya berbuih. Apakah aku?",
+"o": [
+[
+"Kite string",
+"Tali layang-layang"
+],
+[
+"Teh tarik",
+"Teh tarik"
+],
+[
+"Chewing gum",
+"Gula-gula getah"
+],
+[
+"Rubber band",
+"Getah"
+]
+],
+"a": 1,
+"xe": "'Tarik' means pull. The tea is poured back and forth.",
+"xm": "Teh dituang dari cawan ke cawan sampai berbuih."
+},
+{
+"k": "mtt-015",
+"t": "MC",
+"d": "E",
+"en": "I'm slapped, tossed and flattened every morning, yet everyone lines up for me with dhal. What am I?",
+"ms": "Setiap pagi aku ditampar, dilambung dan dileperkan, tapi orang tetap beratur makan aku dengan dal. Apakah aku?",
+"o": [
+[
+"Cendol",
+"Cendol"
+],
+[
+"Nasi lemak",
+"Nasi lemak"
+],
+[
+"Satay",
+"Sate"
+],
+[
+"Roti canai",
+"Roti canai"
+]
+],
+"a": 3,
+"xe": "The dough is slapped and tossed to make it thin and flaky.",
+"xm": "Doh ditebar supaya nipis dan rangup."
+},
+{
+"k": "mtt-016",
+"t": "MC",
+"d": "E",
+"en": "I'm a house (rumah) with no family inside, only a bright light for ships. What am I?",
+"ms": "Rumah apa yang tiada keluarga, hanya lampu terang untuk kapal?",
+"o": [
+[
+"Rumah hantu (haunted house)",
+"Rumah hantu"
+],
+[
+"Rumah api (lighthouse)",
+"Rumah api"
+],
+[
+"Rumah teres (terrace house)",
+"Rumah teres"
+],
+[
+"Rumah panjang (longhouse)",
+"Rumah panjang"
+]
+],
+"a": 1,
+"xe": "'Rumah api' is literally 'fire house'.",
+"xm": "Rumah api memandu kapal di laut."
+},
+{
+"k": "mtt-017",
+"t": "MC",
+"d": "E",
+"en": "I live in your pocket, I have a chip and your photo, and you can't open a bank account without me. What am I?",
+"ms": "Aku duduk dalam dompet, ada cip dan gambar muka kau. Tanpa aku, susah nak buka akaun bank. Apakah aku?",
+"o": [
+[
+"MyKad",
+"MyKad"
+],
+[
+"Name card",
+"Kad nama"
+],
+[
+"Library book",
+"Buku perpustakaan"
+],
+[
+"Cinema ticket",
+"Tiket wayang"
+]
+],
+"a": 0,
+"xe": "MyKad is the Malaysian identity card.",
+"xm": "MyKad ialah kad pengenalan Malaysia."
+},
+{
+"k": "mtt-018",
+"t": "MC",
+"d": "E",
+"en": "I beep when you enter the highway, and I refuse to open when your balance is low. What am I?",
+"ms": "Aku berbunyi bila kau masuk lebuh raya, dan tak nak buka kalau baki tak cukup. Apakah aku?",
+"o": [
+[
+"Traffic light",
+"Lampu isyarat"
+],
+[
+"Car door",
+"Pintu kereta"
+],
+[
+"Toll gate",
+"Palang tol"
+],
+[
+"Speed bump",
+"Bonggol"
+]
+],
+"a": 2,
+"xe": "No balance, no lift!",
+"xm": "Baki tak cukup, palang tak naik!"
+},
+{
+"k": "mtt-019",
+"t": "MC",
+"d": "E",
+"en": "I'm thin and I get fat for a few days every Raya, thanks to aunties and uncles. What am I?",
+"ms": "Aku nipis, tapi setiap Raya aku jadi tebal sebab pak cik dan mak cik. Apakah aku?",
+"o": [
+[
+"Duit raya packet",
+"Sampul duit raya"
+],
+[
+"Songkok",
+"Songkok"
+],
+[
+"Ketupat",
+"Ketupat"
+],
+[
+"Pelita (oil lamp)",
+"Pelita"
+]
+],
+"a": 0,
+"xe": "Children love a thick duit raya packet.",
+"xm": "Budak-budak suka sampul yang tebal."
+},
+{
+"k": "mtt-020",
+"t": "MC",
+"d": "E",
+"en": "Which foot (kaki) has the number five, but can't walk a single step?",
+"ms": "Kaki apa yang ada lima tapi satu pun tak boleh berjalan?",
+"o": [
+[
+"Kaki seluar (trouser leg)",
+"Kaki seluar"
+],
+[
+"Kaki lima (shop walkway)",
+"Kaki lima"
+],
+[
+"Kaki ayam (barefoot)",
+"Kaki ayam"
+],
+[
+"Kaki meja (table leg)",
+"Kaki meja"
+]
+],
+"a": 1,
+"xe": "The covered walkway in front of shops is 'kaki lima'.",
+"xm": "Kaki lima ialah laluan di depan kedai."
+},
+{
+"k": "mtt-021",
+"t": "MC",
+"d": "E",
+"en": "You step on this 'child' (anak) every day and it never cries. What is it?",
+"ms": "Anak apa yang dipijak setiap hari tapi tak pernah menangis?",
+"o": [
+[
+"Anak ayam (chick)",
+"Anak ayam"
+],
+[
+"Anak tangga (stair step)",
+"Anak tangga"
+],
+[
+"Anak kucing (kitten)",
+"Anak kucing"
+],
+[
+"Anak saudara (nephew or niece)",
+"Anak saudara"
+]
+],
+"a": 1,
+"xe": "A step on a staircase is 'anak tangga'.",
+"xm": "Anak tangga memang untuk dipijak!"
+},
+{
+"k": "mtt-022",
+"t": "MC",
+"d": "E",
+"en": "Which 'mother' (ibu) lives on your hand?",
+"ms": "Ibu apa yang tinggal di tangan kita?",
+"o": [
+[
+"Ibu pejabat (headquarters)",
+"Ibu pejabat"
+],
+[
+"Ibu jari (thumb)",
+"Ibu jari"
+],
+[
+"Ibu tiri (stepmother)",
+"Ibu tiri"
+],
+[
+"Ibu kota (capital city)",
+"Ibu kota"
+]
+],
+"a": 1,
+"xe": "The thumb is 'ibu jari', mother of the fingers.",
+"xm": "Ibu jari ialah jari yang paling gemuk."
+},
+{
+"k": "mtt-023",
+"t": "MC",
+"d": "E",
+"en": "What water (air) falls every day but never gets hurt?",
+"ms": "Air apa yang paling berani terjun?",
+"o": [
+[
+"Air sirap (rose syrup)",
+"Air sirap"
+],
+[
+"Air terjun (waterfall)",
+"Air terjun"
+],
+[
+"Air mata (tears)",
+"Air mata"
+],
+[
+"Air kelapa (coconut water)",
+"Air kelapa"
+]
+],
+"a": 1,
+"xe": "'Air terjun' literally means 'jumping water'.",
+"xm": "Memang namanya air 'terjun'!"
+},
+{
+"k": "mtt-024",
+"t": "MC",
+"d": "E",
+"en": "Which copy (kopi) can't you drink?",
+"ms": "Kopi apa yang tak boleh diminum?",
+"o": [
+[
+"Kopi ais (iced coffee)",
+"Kopi ais"
+],
+[
+"Kopi O",
+"Kopi O"
+],
+[
+"Kopi susu (milk coffee)",
+"Kopi susu"
+],
+[
+"Fotokopi (photocopy)",
+"Fotokopi"
+]
+],
+"a": 3,
+"xe": "'Kopi' is coffee, but 'fotokopi' comes from a machine.",
+"xm": "Fotokopi keluar dari mesin, bukan dari dapur!"
+},
+{
+"k": "mtt-025",
+"t": "MC",
+"d": "E",
+"en": "It is the smallest at the table, but everyone cries if you peel it. What is it?",
+"ms": "Berlapis-lapis bukan kuih, bila dikupas orang menangis. Apakah dia?",
+"o": [
+[
+"Garlic bread",
+"Roti bawang"
+],
+[
+"Onion",
+"Bawang"
+],
+[
+"Egg",
+"Telur"
+],
+[
+"Layer cake",
+"Kek lapis"
+]
+],
+"a": 1,
+"xe": "Onions have layers and make your eyes water.",
+"xm": "Bawang berlapis dan memedihkan mata."
+},
+{
+"k": "mtt-026",
+"t": "MC",
+"d": "E",
+"en": "I wear a crown but I'm no king, I have eyes but I can't see. Which fruit am I?",
+"ms": "Ada mahkota bukan raja, ada mata tak boleh melihat. Buah apakah aku?",
+"o": [
+[
+"Durian",
+"Durian"
+],
+[
+"Pineapple",
+"Nanas"
+],
+[
+"Banana",
+"Pisang"
+],
+[
+"Mangosteen",
+"Manggis"
+]
+],
+"a": 1,
+"xe": "An old classic! Leafy crown and 'eyes' on the skin.",
+"xm": "Teka-teki klasik! Daunnya mahkota, kulitnya bermata."
+},
+{
+"k": "mtt-027",
+"t": "MC",
+"d": "E",
+"en": "I have hair outside and I'm sweet inside. Which fruit am I?",
+"ms": "Aku berambut di luar, manis di dalam. Buah apakah aku?",
+"o": [
+[
+"Papaya",
+"Betik"
+],
+[
+"Rambutan",
+"Rambutan"
+],
+[
+"Guava",
+"Jambu batu"
+],
+[
+"Starfruit",
+"Belimbing"
+]
+],
+"a": 1,
+"xe": "'Rambut' means hair.",
+"xm": "Namanya pun daripada perkataan 'rambut'."
+},
+{
+"k": "mtt-028",
+"t": "MC",
+"d": "E",
+"en": "Which shoes go to school every day but never learn anything?",
+"ms": "Apa yang pergi sekolah setiap hari tapi tak pernah pandai?",
+"o": [
+[
+"The prefect",
+"Pengawas"
+],
+[
+"The top student",
+"Murid nombor satu"
+],
+[
+"The teacher",
+"Cikgu"
+],
+[
+"School shoes",
+"Kasut sekolah"
+]
+],
+"a": 3,
+"xe": "They only go there to walk!",
+"xm": "Kasut sekolah hanya pergi untuk berjalan!"
+},
+{
+"k": "mtt-029",
+"t": "MC",
+"d": "E",
+"en": "I have a remote, I'm on all night, and dad gets angry when the bill comes. What am I?",
+"ms": "Aku ada alat kawalan, hidup sepanjang malam, dan ayah marah bila bil sampai. Apakah aku?",
+"o": [
+[
+"Air conditioner",
+"Penghawa dingin"
+],
+[
+"Bicycle",
+"Basikal"
+],
+[
+"Wall clock",
+"Jam dinding"
+],
+[
+"Torchlight",
+"Lampu suluh"
+]
+],
+"a": 0,
+"xe": "Nothing raises a Malaysian power bill like the air-cond.",
+"xm": "Penghawa dingin memang makan elektrik!"
+},
+{
+"k": "mtt-030",
+"t": "MC",
+"d": "E",
+"en": "I'm a group where 'Good morning' flower pictures appear at 6 a.m. every day. What am I?",
+"ms": "Kumpulan apa yang setiap pukul 6 pagi mesti ada gambar bunga 'Selamat Pagi'?",
+"o": [
+[
+"School choir",
+"Koir sekolah"
+],
+[
+"Football team",
+"Pasukan bola"
+],
+[
+"Family WhatsApp group",
+"Grup WhatsApp keluarga"
+],
+[
+"Queue at the clinic",
+"Barisan di klinik"
+]
+],
+"a": 2,
+"xe": "Uncles and aunties never miss a day.",
+"xm": "Pak cik dan mak cik tak pernah miss!"
+},
+{
+"k": "mtt-031",
+"t": "MC",
+"d": "E",
+"en": "I ask 'when are you getting married?' every Raya. Who am I?",
+"ms": "Setiap Raya aku mesti tanya 'bila nak kahwin?' Siapakah aku?",
+"o": [
+[
+"Nosy auntie",
+"Mak cik bawang"
+],
+[
+"Dentist",
+"Doktor gigi"
+],
+[
+"Postman",
+"Posmen"
+],
+[
+"Bus driver",
+"Pemandu bas"
+]
+],
+"a": 0,
+"xe": "The most feared Raya question!",
+"xm": "Soalan Raya yang paling ditakuti!"
+},
+{
+"k": "mtt-032",
+"t": "MC",
+"d": "E",
+"en": "I'm wrapped in brown paper or banana leaf, and Malaysians eat me for breakfast, lunch, dinner and supper. What am I?",
+"ms": "Aku dibungkus daun pisang, orang makan aku pagi, tengah hari, petang dan malam. Apakah aku?",
+"o": [
+[
+"Ice cream",
+"Aiskrim"
+],
+[
+"Sandwich",
+"Sandwic"
+],
+[
+"Cereal",
+"Bijirin"
+],
+[
+"Nasi lemak",
+"Nasi lemak"
+]
+],
+"a": 3,
+"xe": "There's no wrong time for nasi lemak.",
+"xm": "Nasi lemak sesuai bila-bila masa."
+},
+{
+"k": "mtt-033",
+"t": "MC",
+"d": "E",
+"en": "You call me 'boss' even though you don't work for me. Who am I?",
+"ms": "Semua orang panggil aku 'boss' walaupun tak kerja dengan aku. Siapakah aku?",
+"o": [
+[
+"Policeman",
+"Polis"
+],
+[
+"School principal",
+"Pengetua sekolah"
+],
+[
+"Prime Minister",
+"Perdana Menteri"
+],
+[
+"Mamak restaurant waiter",
+"Pelayan kedai mamak"
+]
+],
+"a": 3,
+"xe": "'Boss, teh tarik satu!' It works both ways too.",
+"xm": "'Boss, teh tarik satu!' Dia pun panggil kita boss."
+},
+{
+"k": "mtt-034",
+"t": "MC",
+"d": "E",
+"en": "Which month has 28 days?",
+"ms": "Bulan apa yang ada 28 hari?",
+"o": [
+[
+"All of them",
+"Semua bulan"
+],
+[
+"None of them",
+"Tiada"
+],
+[
+"Only Ramadan",
+"Ramadan sahaja"
+],
+[
+"Only February",
+"Februari sahaja"
+]
+],
+"a": 0,
+"xe": "Every month has at least 28 days!",
+"xm": "Semua bulan ada sekurang-kurangnya 28 hari!"
+},
+{
+"k": "mtt-035",
+"t": "MC",
+"d": "E",
+"en": "Which sugar (gula) has its name twice and children love it?",
+"ms": "Gula apa yang namanya disebut dua kali dan budak-budak suka?",
+"o": [
+[
+"Gula batu (rock sugar)",
+"Gula batu"
+],
+[
+"Gula melaka (palm sugar)",
+"Gula melaka"
+],
+[
+"Gula merah (brown sugar)",
+"Gula merah"
+],
+[
+"Gula-gula (sweets)",
+"Gula-gula"
+]
+],
+"a": 3,
+"xe": "'Gula' is sugar, 'gula-gula' is sweets.",
+"xm": "Sebut sekali gula, sebut dua kali jadi gula-gula."
+},
+{
+"k": "mtt-036",
+"t": "MC",
+"d": "E",
+"en": "I'm a banana (pisang) you'd expect to find in a jewellery shop. Which one am I?",
+"ms": "Pisang apa yang patut dijual di kedai barang kemas?",
+"o": [
+[
+"Pisang tanduk",
+"Pisang tanduk"
+],
+[
+"Pisang berangan",
+"Pisang berangan"
+],
+[
+"Pisang goreng",
+"Pisang goreng"
+],
+[
+"Pisang emas",
+"Pisang emas"
+]
+],
+"a": 3,
+"xe": "'Emas' means gold. It's a small sweet golden banana.",
+"xm": "Pisang 'emas', tapi harganya tak semahal emas!"
+},
+{
+"k": "mtt-037",
+"t": "MC",
+"d": "E",
+"en": "I'm small when I'm your friend, and when I'm big I'm your enemy. What am I?",
+"ms": "Kecil jadi kawan, besar jadi lawan. Apakah aku?",
+"o": [
+[
+"Water",
+"Air"
+],
+[
+"Cat",
+"Kucing"
+],
+[
+"Fire",
+"Api"
+],
+[
+"Money",
+"Duit"
+]
+],
+"a": 2,
+"xe": "An old classic: a small flame cooks, a big one destroys.",
+"xm": "Teka-teki klasik: api kecil untuk memasak, api besar memusnahkan."
+},
+{
+"k": "mtt-038",
+"t": "MC",
+"d": "E",
+"en": "What tissue (tisu) can you eat at a mamak shop?",
+"ms": "Tisu apa yang boleh dimakan di kedai mamak?",
+"o": [
+[
+"Wet tissue",
+"Tisu basah"
+],
+[
+"Kitchen towel",
+"Tisu dapur"
+],
+[
+"Toilet paper",
+"Tisu tandas"
+],
+[
+"Roti tisu",
+"Roti tisu"
+]
+],
+"a": 3,
+"xe": "Roti tisu is a tall, paper-thin crispy roti.",
+"xm": "Roti tisu nipis, rangup dan tinggi."
+},
+{
+"k": "mtt-039",
+"t": "MC",
+"d": "E",
+"en": "I'm a net (jala) that catches curry, not fish. What am I?",
+"ms": "Jala apa yang tangkap kari, bukan ikan?",
+"o": [
+[
+"Hammock",
+"Buaian"
+],
+[
+"Fishing net",
+"Jala ikan"
+],
+[
+"Goal net",
+"Jaring gol"
+],
+[
+"Roti jala",
+"Roti jala"
+]
+],
+"a": 3,
+"xe": "Roti jala is a lacy net-like pancake eaten with curry.",
+"xm": "Roti jala berlubang-lubang macam jala, dimakan dengan kari."
+},
+{
+"k": "mtt-040",
+"t": "MC",
+"d": "E",
+"en": "Your phone has me at 1% and you panic. What am I?",
+"ms": "Bila aku tinggal 1%, semua orang panik cari pengecas. Apakah aku?",
+"o": [
+[
+"Camera",
+"Kamera"
+],
+[
+"Ringtone",
+"Nada dering"
+],
+[
+"Battery",
+"Bateri"
+],
+[
+"Wallpaper",
+"Kertas dinding"
+]
+],
+"a": 2,
+"xe": "1% battery is scarier than any ghost.",
+"xm": "Bateri 1% lagi seram daripada hantu!"
+},
+{
+"k": "mtt-041",
+"t": "MC",
+"d": "E",
+"en": "I arrive at your door in a plastic bag, you forgot you ordered me, but you're happy anyway. What am I?",
+"ms": "Aku sampai depan pintu, kau pun dah lupa kau beli aku, tapi kau tetap gembira. Apakah aku?",
+"o": [
+[
+"Online shopping parcel",
+"Bungkusan beli-belah dalam talian"
+],
+[
+"Rain",
+"Hujan"
+],
+[
+"Electricity bill",
+"Bil elektrik"
+],
+[
+"Your neighbour's cat",
+"Kucing jiran"
+]
+],
+"a": 0,
+"xe": "'Eh, bila aku order ni?'",
+"xm": "'Eh, bila aku order ni?'"
+},
+{
+"k": "mtt-042",
+"t": "MC",
+"d": "E",
+"en": "Which chilli paste makes Malaysians cry, yet they ask for more?",
+"ms": "Aku buat orang berpeluh dan menangis, tapi mereka tetap minta tambah. Apakah aku?",
+"o": [
+[
+"Jam",
+"Jem"
+],
+[
+"Sambal",
+"Sambal"
+],
+[
+"Honey",
+"Madu"
+],
+[
+"Butter",
+"Mentega"
+]
+],
+"a": 1,
+"xe": "'Sambal lebih, boss!'",
+"xm": "'Sambal lebih, boss!'"
+},
+{
+"k": "mtt-043",
+"t": "MC",
+"d": "E",
+"en": "Which car (kereta) can't be driven, only pushed around by builders?",
+"ms": "Kereta apa yang tak boleh dipandu, hanya boleh ditolak?",
+"o": [
+[
+"Kereta lumba (race car)",
+"Kereta lumba"
+],
+[
+"Kereta sewa (rental car)",
+"Kereta sewa"
+],
+[
+"Kereta sorong (wheelbarrow)",
+"Kereta sorong"
+],
+[
+"Kereta api (train)",
+"Kereta api"
+]
+],
+"a": 2,
+"xe": "'Kereta sorong' means push car.",
+"xm": "Kereta sorong digunakan di tapak binaan."
+},
+{
+"k": "mtt-044",
+"t": "MC",
+"d": "E",
+"en": "Which leaf (daun) has kings and queens on it?",
+"ms": "Daun apa yang ada raja dan permaisuri?",
+"o": [
+[
+"Daun pandan (pandan leaf)",
+"Daun pandan"
+],
+[
+"Daun terup (playing cards)",
+"Daun terup"
+],
+[
+"Daun pisang (banana leaf)",
+"Daun pisang"
+],
+[
+"Daun kari (curry leaf)",
+"Daun kari"
+]
+],
+"a": 1,
+"xe": "Playing cards are called 'daun terup' in Malay.",
+"xm": "Daun terup ada King dan Queen."
+},
+{
+"k": "mtt-045",
+"t": "MC",
+"d": "E",
+"en": "A friend texts '5 minutes, almost there!' but has only just woken up. What will definitely happen?",
+"ms": "Kawan mesej 'dah nak sampai', padahal baru bangun tidur. Apa yang pasti berlaku?",
+"o": [
+[
+"They will bring breakfast",
+"Dia akan bawa sarapan"
+],
+[
+"They will win a race",
+"Dia akan menang lumba lari"
+],
+[
+"They will be early",
+"Dia akan sampai awal"
+],
+[
+"They will be late",
+"Dia akan lambat"
+]
+],
+"a": 3,
+"xe": "'Almost there' is Malaysia's favourite white lie!",
+"xm": "'Dah nak sampai' ialah ayat paling popular di Malaysia!"
+},
+{
+"k": "mtt-046",
+"t": "MC",
+"d": "E",
+"en": "Which cat has no ears, a pocket on its tummy and loves dorayaki?",
+"ms": "Kucing apa yang tiada telinga, ada poket di perut dan suka dorayaki?",
+"o": [
+[
+"Hello Kitty",
+"Hello Kitty"
+],
+[
+"Tom",
+"Tom"
+],
+[
+"Garfield",
+"Garfield"
+],
+[
+"Doraemon",
+"Doraemon"
+]
+],
+"a": 3,
+"xe": "The robot cat from Japan has a magic pocket.",
+"xm": "Kucing robot dari Jepun ini ada poket ajaib."
+},
+{
+"k": "mtt-047",
+"t": "MC",
+"d": "E",
+"en": "I go in as loose rice and come out as a solid cube, and my shirt is woven from coconut leaves. What am I?",
+"ms": "Mentah aku beras, masak aku padat, bajuku anyaman daun kelapa. Apakah aku?",
+"o": [
+[
+"Ketupat",
+"Ketupat"
+],
+[
+"Rendang",
+"Rendang"
+],
+[
+"Lemang",
+"Lemang"
+],
+[
+"Kuih lapis",
+"Kuih lapis"
+]
+],
+"a": 0,
+"xe": "Rice boiled in a woven coconut leaf pouch.",
+"xm": "Beras direbus dalam sarung anyaman daun kelapa."
+},
+{
+"k": "mtt-048",
+"t": "MC",
+"d": "E",
+"en": "My name means 'rich' in Malay, but I only live on toast. What am I?",
+"ms": "Nama aku maksudnya banyak duit, tapi aku cuma duduk atas roti bakar. Apakah aku?",
+"o": [
+[
+"Peanut butter",
+"Mentega kacang"
+],
+[
+"Kaya",
+"Kaya"
+],
+[
+"Butter",
+"Mentega"
+],
+[
+"Sambal",
+"Sambal"
+]
+],
+"a": 1,
+"xe": "Kaya is coconut egg jam, and the word also means rich.",
+"xm": "Jem santan dan telur ini namanya pun dah 'kaya'!"
+},
+{
+"k": "mtt-049",
+"t": "MC",
+"d": "E",
+"en": "You go up to Genting Highlands without a jacket. What do you catch at the top?",
+"ms": "Naik Genting tanpa jaket. Apa yang kau dapat dulu di atas?",
+"o": [
+[
+"A tan",
+"Kulit gelap"
+],
+[
+"A chill",
+"Kesejukan"
+],
+[
+"A bus driver",
+"Pemandu bas"
+],
+[
+"A fish",
+"Ikan"
+]
+],
+"a": 1,
+"xe": "It's chilly up on the mountain!",
+"xm": "Di atas gunung memang sejuk!"
+},
+{
+"k": "mtt-050",
+"t": "MC",
+"d": "E",
+"en": "Malaysians use a plastic chair to 'cop' me in front of the house. What am I?",
+"ms": "Orang Malaysia letak kerusi plastik untuk 'cop' aku depan rumah. Apakah aku?",
+"o": [
+[
+"Parking space",
+"Tempat letak kereta"
+],
+[
+"Fish pond",
+"Kolam ikan"
+],
+[
+"Swimming pool",
+"Kolam renang"
+],
+[
+"Letterbox",
+"Peti surat"
+]
+],
+"a": 0,
+"xe": "To 'cop' is to reserve. The chair is the most loyal guard!",
+"xm": "Kerusi plastik ialah pengawal parking paling setia!"
+},
+{
+"k": "mtt-051",
+"t": "MC",
+"d": "N",
+"en": "Which country's people sound like they forgot its name?",
+"ms": "Negara apa yang rakyatnya macam lupa nama negara sendiri?",
+"o": [
+[
+"Canada",
+"Kanada"
+],
+[
+"Kenya",
+"Kenya"
+],
+[
+"Panama",
+"Panama"
+],
+[
+"Jamaica",
+"Jamaica"
+]
+],
+"a": 2,
+"xe": "'Panama' sounds like 'apa nama' (what's the name).",
+"xm": "'Panama' bunyinya macam 'apa nama'!"
+},
+{
+"k": "mtt-052",
+"t": "MC",
+"d": "N",
+"en": "Which country sounds like it floods all the time?",
+"ms": "Negara apa yang selalu banjir?",
+"o": [
+[
+"Mongolia",
+"Mongolia"
+],
+[
+"Kuwait",
+"Kuwait"
+],
+[
+"Bahrain",
+"Bahrain"
+],
+[
+"Egypt",
+"Mesir"
+]
+],
+"a": 2,
+"xe": "'Bah' is flood in Malay, plus 'rain' in English.",
+"xm": "'Bah' (banjir) campur 'rain' (hujan)!"
+},
+{
+"k": "mtt-053",
+"t": "MC",
+"d": "N",
+"en": "Which satay (sate) is the hottest and never eaten?",
+"ms": "Sate apa yang paling panas dan tak boleh dimakan?",
+"o": [
+[
+"Sate kambing (lamb satay)",
+"Sate kambing"
+],
+[
+"Sate daging (beef satay)",
+"Sate daging"
+],
+[
+"Sate ayam (chicken satay)",
+"Sate ayam"
+],
+[
+"Seterika (clothes iron)",
+"Seterika"
+]
+],
+"a": 3,
+"xe": "'Seterika' starts like 'sate', and it's hot!",
+"xm": "'Sate-rika'! Panas, tapi untuk baju."
+},
+{
+"k": "mtt-054",
+"t": "MC",
+"d": "N",
+"en": "Which bird loves going to parties?",
+"ms": "Burung apa yang suka berparti?",
+"o": [
+[
+"Helang (eagle)",
+"Helang"
+],
+[
+"Merpati (pigeon)",
+"Merpati"
+],
+[
+"Merak (peacock)",
+"Merak"
+],
+[
+"Gagak (crow)",
+"Gagak"
+]
+],
+"a": 1,
+"xe": "'Merpati' sounds like 'mer-party'.",
+"xm": "'Mer-party'!"
+},
+{
+"k": "mtt-055",
+"t": "MC",
+"d": "N",
+"en": "Which fish belongs to you?",
+"ms": "Ikan apa yang bukan aku punya, tapi kau punya?",
+"o": [
+[
+"Ikan bawal (pomfret)",
+"Ikan bawal"
+],
+[
+"Ikan tongkol (tuna)",
+"Ikan tongkol"
+],
+[
+"Ikan keli (catfish)",
+"Ikan keli"
+],
+[
+"Ikan yu (shark)",
+"Ikan yu"
+]
+],
+"a": 3,
+"xe": "'Yu' sounds like 'you'.",
+"xm": "'Yu' bunyinya macam 'you'!"
+},
+{
+"k": "mtt-056",
+"t": "MC",
+"d": "N",
+"en": "Which fish sounds like it has already passed away?",
+"ms": "Ikan apa yang macam dah meninggal dunia?",
+"o": [
+[
+"Ikan patin",
+"Ikan patin"
+],
+[
+"Ikan arowana",
+"Ikan arowana"
+],
+[
+"Ikan kelah",
+"Ikan kelah"
+],
+[
+"Ikan siakap",
+"Ikan siakap"
+]
+],
+"a": 1,
+"xe": "'Arowana' sounds like 'arwah', the late.",
+"xm": "'Arowana' bunyinya macam 'arwah'!"
+},
+{
+"k": "mtt-057",
+"t": "MC",
+"d": "N",
+"en": "Which letter is the longest in Malaysia, especially at the bank?",
+"ms": "Huruf apa yang paling panjang, terutama di bank?",
+"o": [
+[
+"Q",
+"Q"
+],
+[
+"M",
+"M"
+],
+[
+"I",
+"I"
+],
+[
+"W",
+"W"
+]
+],
+"a": 0,
+"xe": "Q sounds like 'queue'.",
+"xm": "Q bunyinya 'kiu', barisan panjang!"
+},
+{
+"k": "mtt-058",
+"t": "MC",
+"d": "N",
+"en": "Which letter is the coldest?",
+"ms": "Huruf apa yang paling sejuk?",
+"o": [
+[
+"B",
+"B"
+],
+[
+"I",
+"I"
+],
+[
+"C",
+"C"
+],
+[
+"Z",
+"Z"
+]
+],
+"a": 0,
+"xe": "B sits in the middle of A and C: right inside the 'AC'!",
+"xm": "B duduk di tengah A dan C, dalam 'AC' (air-cond)!"
+},
+{
+"k": "mtt-059",
+"t": "MC",
+"d": "N",
+"en": "Which tea (teh) is a capital city?",
+"ms": "Teh apa yang jadi ibu negara Iran?",
+"o": [
+[
+"Teh hijau (green tea)",
+"Teh hijau"
+],
+[
+"Teh-ran",
+"Teh-ran"
+],
+[
+"Teh tarik",
+"Teh tarik"
+],
+[
+"Teh O",
+"Teh O"
+]
+],
+"a": 1,
+"xe": "Tehran is the capital of Iran.",
+"xm": "Teheran ialah ibu negara Iran."
+},
+{
+"k": "mtt-060",
+"t": "MC",
+"d": "N",
+"en": "Which tea (teh) is the smartest?",
+"ms": "Teh apa yang paling canggih?",
+"o": [
+[
+"Teh halia (ginger tea)",
+"Teh halia"
+],
+[
+"Teh bunga (flower tea)",
+"Teh bunga"
+],
+[
+"Teh-knologi (technology)",
+"Teh-knologi"
+],
+[
+"Teh ais (iced tea)",
+"Teh ais"
+]
+],
+"a": 2,
+"xe": "'Teknologi' said with a cup of teh!",
+"xm": "Teknologi versi kedai mamak!"
+},
+{
+"k": "mtt-061",
+"t": "MC",
+"d": "N",
+"en": "Which coffee place sounds like it wants you to keep quiet?",
+"ms": "Kedai apa yang bunyinya macam suruh kopi 'diam'?",
+"o": [
+[
+"Canteen",
+"Kantin"
+],
+[
+"Restaurant",
+"Restoran"
+],
+[
+"Night market",
+"Pasar malam"
+],
+[
+"Kopitiam",
+"Kopitiam"
+]
+],
+"a": 3,
+"xe": "'Tiam' means shop in Hokkien, but it sounds like 'diam' (quiet).",
+"xm": "'Tiam' maksudnya kedai dalam Hokkien, tapi bunyinya macam 'diam'!"
+},
+{
+"k": "mtt-062",
+"t": "MC",
+"d": "N",
+"en": "Which kuih sounds like it just woke up?",
+"ms": "Kuih apa yang macam baru bangun tidur?",
+"o": [
+[
+"Kuih bangkit",
+"Kuih bangkit"
+],
+[
+"Kuih talam",
+"Kuih talam"
+],
+[
+"Kuih keria",
+"Kuih keria"
+],
+[
+"Kuih lapis",
+"Kuih lapis"
+]
+],
+"a": 0,
+"xe": "'Bangkit' means to rise.",
+"xm": "'Bangkit' maksudnya bangun!"
+},
+{
+"k": "mtt-063",
+"t": "MC",
+"d": "N",
+"en": "Which kuih is named after a rhinoceros having a bath?",
+"ms": "Kuih apa yang macam badak tengah mandi?",
+"o": [
+[
+"Kuih koci",
+"Kuih koci"
+],
+[
+"Seri muka",
+"Seri muka"
+],
+[
+"Badak berendam",
+"Badak berendam"
+],
+[
+"Onde-onde",
+"Onde-onde"
+]
+],
+"a": 2,
+"xe": "'Badak berendam' means 'soaking rhino': dumplings sitting in coconut milk.",
+"xm": "Badak berendam: bebola pulut 'berendam' dalam kuah santan."
+},
+{
+"k": "mtt-064",
+"t": "MC",
+"d": "N",
+"en": "Which kuih isn't really a kuih, but gets fried with prawns and cockles?",
+"ms": "Kuih apa yang bukan kuih, tapi digoreng dengan udang dan kerang?",
+"o": [
+[
+"Kuih ketayap",
+"Kuih ketayap"
+],
+[
+"Kuetiau (flat noodles)",
+"Kuetiau"
+],
+[
+"Kuih kapit",
+"Kuih kapit"
+],
+[
+"Kuih bahulu",
+"Kuih bahulu"
+]
+],
+"a": 1,
+"xe": "'Kue-tiau' sounds like kuih but it's a noodle.",
+"xm": "Bunyi macam kuih, rupanya mi leper!"
+},
+{
+"k": "mtt-065",
+"t": "MC",
+"d": "N",
+"en": "Which door (pintu) stays shut even when ten strong men push it?",
+"ms": "Pintu apa yang sepuluh orang tolak pun tak terbuka?",
+"o": [
+[
+"A door marked PULL",
+"Pintu yang tertulis TARIK"
+],
+[
+"A sliding goalpost",
+"Pintu gol"
+],
+[
+"A lift door",
+"Pintu lif"
+],
+[
+"A toll gate",
+"Pintu tol"
+]
+],
+"a": 0,
+"xe": "Read the sign: tarik!",
+"xm": "Bacalah tulisan 'TARIK' tu!"
+},
+{
+"k": "mtt-066",
+"t": "MC",
+"d": "N",
+"en": "Which 'air' (Malay for water) can fly you overseas?",
+"ms": "Air apa yang boleh terbang ke luar negara?",
+"o": [
+[
+"Air sirap (rose syrup)",
+"Air sirap"
+],
+[
+"Air longkang (drain water)",
+"Air longkang"
+],
+[
+"AirAsia",
+"AirAsia"
+],
+[
+"Air tebu (sugar cane juice)",
+"Air tebu"
+]
+],
+"a": 2,
+"xe": "'Air' is water in Malay, but this one is an airline!",
+"xm": "'Air' yang ini ada sayap dan pramugari!"
+},
+{
+"k": "mtt-067",
+"t": "MC",
+"d": "N",
+"en": "Fire (api) that isn't hot, but the amount can still burn you every month. What is it?",
+"ms": "Api apa yang tak panas, tapi tengok jumlahnya boleh berpeluh?",
+"o": [
+[
+"Kereta api (train)",
+"Kereta api"
+],
+[
+"Bunga api (sparkler)",
+"Bunga api"
+],
+[
+"Bil api (electricity bill)",
+"Bil api"
+],
+[
+"Gunung berapi (volcano)",
+"Gunung berapi"
+]
+],
+"a": 2,
+"xe": "'Bil api' is what Malaysians call the electricity bill.",
+"xm": "Bil api buat kita panas hati!"
+},
+{
+"k": "mtt-068",
+"t": "MC",
+"d": "N",
+"en": "Which vegetable sounds like a giant movie gorilla?",
+"ms": "Sayur apa yang bunyinya macam gorila gergasi dalam filem?",
+"o": [
+[
+"Sawi (mustard greens)",
+"Sawi"
+],
+[
+"Kobis (cabbage)",
+"Kobis"
+],
+[
+"Kangkung",
+"Kangkung"
+],
+[
+"Bayam (spinach)",
+"Bayam"
+]
+],
+"a": 2,
+"xe": "Kangkung, King Kong!",
+"xm": "Kangkung, King Kong!"
+},
+{
+"k": "mtt-069",
+"t": "MC",
+"d": "N",
+"en": "Which paper (kertas) hurts if you write on it with your finger?",
+"ms": "Kertas apa yang kalau digosok, jari kita yang sakit?",
+"o": [
+[
+"Kertas surat khabar (newspaper)",
+"Kertas surat khabar"
+],
+[
+"Kertas peperiksaan (exam paper)",
+"Kertas peperiksaan"
+],
+[
+"Kertas minyak (greaseproof paper)",
+"Kertas minyak"
+],
+[
+"Kertas pasir (sandpaper)",
+"Kertas pasir"
+]
+],
+"a": 3,
+"xe": "Sandpaper is rough.",
+"xm": "Kertas pasir memang kasar."
+},
+{
+"k": "mtt-070",
+"t": "MC",
+"d": "N",
+"en": "Which 'eye' (mata) makes the whole world go shopping?",
+"ms": "Mata apa yang semua negara ada dan orang guna untuk membeli-belah?",
+"o": [
+[
+"Mata kail (fish hook)",
+"Mata kail"
+],
+[
+"Mata air (spring)",
+"Mata air"
+],
+[
+"Mata wang (currency)",
+"Mata wang"
+],
+[
+"Mata kaki (ankle)",
+"Mata kaki"
+]
+],
+"a": 2,
+"xe": "'Mata wang' means currency.",
+"xm": "Mata wang Malaysia ialah ringgit."
+},
+{
+"k": "mtt-071",
+"t": "MC",
+"d": "N",
+"en": "Which 'eye' (mata) appears every day, and everyone in Malaysia hides from it at 1 p.m.?",
+"ms": "Mata apa yang muncul setiap hari dan kita tak berani pandang tepat?",
+"o": [
+[
+"Matahari (the sun)",
+"Matahari"
+],
+[
+"Mata lebam (black eye)",
+"Mata lebam"
+],
+[
+"Mata pena (pen nib)",
+"Mata pena"
+],
+[
+"Mata pisau (blade)",
+"Mata pisau"
+]
+],
+"a": 0,
+"xe": "'Matahari' is literally 'eye of the day'.",
+"xm": "'Mata' campur 'hari' jadi matahari."
+},
+{
+"k": "mtt-072",
+"t": "MC",
+"d": "N",
+"en": "Which fruit (buah) does everyone carry inside their body?",
+"ms": "Buah apa yang ada di dalam badan setiap orang?",
+"o": [
+[
+"Buah ciku (sapodilla)",
+"Buah ciku"
+],
+[
+"Buah salak (snake fruit)",
+"Buah salak"
+],
+[
+"Buah pinggang (kidney)",
+"Buah pinggang"
+],
+[
+"Buah naga (dragon fruit)",
+"Buah naga"
+]
+],
+"a": 2,
+"xe": "The kidney is called 'buah pinggang'.",
+"xm": "Kita biasanya ada dua buah pinggang."
+},
+{
+"k": "mtt-073",
+"t": "MC",
+"d": "N",
+"en": "Four friends at a mamak, five teh tarik on the table. Someone says 'I belanja!' What disappears first?",
+"ms": "Kawan kata 'aku belanja!' di kedai mamak. Apa yang hilang dulu?",
+"o": [
+[
+"The ceiling fan",
+"Kipas siling"
+],
+[
+"The teh tarik glass",
+"Gelas teh tarik"
+],
+[
+"The table",
+"Meja"
+],
+[
+"The shyness about ordering",
+"Rasa malu nak order"
+]
+],
+"a": 3,
+"xe": "Suddenly everyone orders extra cheese.",
+"xm": "Tiba-tiba semua order tambah cheese!"
+},
+{
+"k": "mtt-074",
+"t": "MC",
+"d": "N",
+"en": "My name says 'segera' (immediate), but you still have to wait three minutes. What am I?",
+"ms": "Nama aku 'segera', tapi kau tetap kena tunggu tiga minit. Apakah aku?",
+"o": [
+[
+"Speed boat",
+"Bot laju"
+],
+[
+"Mi segera (instant noodles)",
+"Mi segera"
+],
+[
+"Emergency room",
+"Wad kecemasan"
+],
+[
+"Express bus",
+"Bas ekspres"
+]
+],
+"a": 1,
+"xe": "The students' end-of-month saviour.",
+"xm": "Penyelamat pelajar di hujung bulan!"
+},
+{
+"k": "mtt-075",
+"t": "MC",
+"d": "N",
+"en": "I drop from 5 bars to nothing the moment you step into a lift. What am I?",
+"ms": "Aku penuh lima bar, tapi hilang sebaik kau masuk lif. Apakah aku?",
+"o": [
+[
+"Battery",
+"Bateri"
+],
+[
+"Your shadow",
+"Bayang-bayang"
+],
+[
+"Chocolate",
+"Coklat"
+],
+[
+"Phone signal",
+"Isyarat telefon"
+]
+],
+"a": 3,
+"xe": "Metal lift walls block the signal.",
+"xm": "Dinding lif yang berlogam menghalang isyarat."
+},
+{
+"k": "mtt-076",
+"t": "MC",
+"d": "N",
+"en": "I'm black and white square, I have no face, and hawkers ask you to scan me to pay. What am I?",
+"ms": "Aku petak hitam putih, tiada muka, tapi peniaga suruh kau imbas aku untuk bayar. Apakah aku?",
+"o": [
+[
+"QR code",
+"Kod QR"
+],
+[
+"Zebra crossing",
+"Lintasan zebra"
+],
+[
+"Crossword",
+"Teka silang kata"
+],
+[
+"Chessboard",
+"Papan catur"
+]
+],
+"a": 0,
+"xe": "Even the pisang goreng stall takes QR now.",
+"xm": "Gerai pisang goreng pun dah terima QR!"
+},
+{
+"k": "mtt-077",
+"t": "MC",
+"d": "N",
+"en": "I say 'arriving in 3 minutes' for 15 minutes. What am I?",
+"ms": "Aku kata '3 minit lagi sampai' selama 15 minit. Apakah aku?",
+"o": [
+[
+"Rice cooker",
+"Periuk nasi"
+],
+[
+"E-hailing app",
+"Aplikasi e-hailing"
+],
+[
+"School bell",
+"Loceng sekolah"
+],
+[
+"Alarm clock",
+"Jam loceng"
+]
+],
+"a": 1,
+"xe": "Your driver is just around the corner. Forever.",
+"xm": "Pemandu anda hampir tiba. Katanya!"
+},
+{
+"k": "mtt-078",
+"t": "MC",
+"d": "N",
+"en": "I'm the smallest light on a car, and in Malaysia many drivers seem to think I cost extra. What am I?",
+"ms": "Aku lampu kecil di tepi kereta. Ramai pemandu macam tak tahu aku wujud. Apakah aku?",
+"o": [
+[
+"Headlight",
+"Lampu depan"
+],
+[
+"Wiper",
+"Pengelap cermin"
+],
+[
+"Turn signal",
+"Lampu isyarat membelok"
+],
+[
+"Horn",
+"Hon"
+]
+],
+"a": 2,
+"xe": "Please use your signal, lah!",
+"xm": "Tolonglah bagi signal!"
+},
+{
+"k": "mtt-079",
+"t": "MC",
+"d": "N",
+"en": "Your neighbour doesn't pay me, but if you never set a password, they use me too. What am I?",
+"ms": "Kau yang bayar, tapi kalau tak letak kata laluan, jiran pun guna sekali. Apakah aku?",
+"o": [
+[
+"Wi-Fi",
+"Wi-Fi"
+],
+[
+"Water heater",
+"Pemanas air"
+],
+[
+"Fan",
+"Kipas"
+],
+[
+"Television",
+"Televisyen"
+]
+],
+"a": 0,
+"xe": "'Password Wi-Fi apa?' is the first question at any house.",
+"xm": "'Password Wi-Fi apa?' Soalan pertama bila bertandang!"
+},
+{
+"k": "mtt-080",
+"t": "MC",
+"d": "N",
+"en": "What gets wet when it rains outside, but makes Malaysians run faster than any race?",
+"ms": "Bila hujan turun, apa yang buat mak lari paling laju?",
+"o": [
+[
+"The cat",
+"Kucing"
+],
+[
+"The bus",
+"Bas"
+],
+[
+"Clothes on the line",
+"Baju di ampaian"
+],
+[
+"The phone",
+"Telefon"
+]
+],
+"a": 2,
+"xe": "'Hujan! Angkat baju!'",
+"xm": "'Hujan! Angkat baju!'"
+},
+{
+"k": "mtt-081",
+"t": "MC",
+"d": "N",
+"en": "What does everyone say no to three times, then takes home in a plastic bag?",
+"ms": "Apa yang kita tolak tiga kali 'eh tak payah', tapi akhirnya bawa balik juga?",
+"o": [
+[
+"Umbrella",
+"Payung"
+],
+[
+"Leftover food from a kenduri",
+"Lauk kenduri"
+],
+[
+"Homework",
+"Kerja sekolah"
+],
+[
+"Parking ticket",
+"Saman"
+]
+],
+"a": 1,
+"xe": "'Tapau lah!' Every makcik insists.",
+"xm": "'Bungkuslah bawa balik!' kata tuan rumah."
+},
+{
+"k": "mtt-082",
+"t": "MC",
+"d": "N",
+"en": "I only start work when you hit my head. What am I?",
+"ms": "Kepala diketuk baru aku buat kerja. Apakah aku?",
+"o": [
+[
+"Bell",
+"Loceng"
+],
+[
+"Drum",
+"Gendang"
+],
+[
+"Pillow",
+"Bantal"
+],
+[
+"Nail",
+"Paku"
+]
+],
+"a": 3,
+"xe": "A classic: hammer the nail's head and it goes in.",
+"xm": "Teka-teki klasik: ketuk kepala paku, baru dia masuk."
+},
+{
+"k": "mtt-083",
+"t": "MC",
+"d": "N",
+"en": "Small and I wear clothes, big and I'm bare. What am I?",
+"ms": "Masa kecil berbaju, bila besar telanjang. Apakah aku?",
+"o": [
+[
+"Bamboo",
+"Buluh"
+],
+[
+"Coconut",
+"Kelapa"
+],
+[
+"Corn",
+"Jagung"
+],
+[
+"Banana",
+"Pisang"
+]
+],
+"a": 0,
+"xe": "A classic: the shoot has layers of sheath that drop off as bamboo grows.",
+"xm": "Teka-teki klasik: rebung berpelepah, buluh tua licin."
+},
+{
+"k": "mtt-084",
+"t": "MC",
+"d": "N",
+"en": "It goes in green and comes out red. What is grandma chewing?",
+"ms": "Masuk hijau, keluar merah. Apa yang nenek kunyah?",
+"o": [
+[
+"Chilli",
+"Cili"
+],
+[
+"Chewing gum",
+"Gula-gula getah"
+],
+[
+"Watermelon",
+"Tembikai"
+],
+[
+"Betel leaf (sirih)",
+"Sirih"
+]
+],
+"a": 3,
+"xe": "A classic: betel leaf with areca nut and lime turns red.",
+"xm": "Teka-teki klasik: sirih dengan pinang dan kapur jadi merah."
+},
+{
+"k": "mtt-085",
+"t": "MC",
+"d": "N",
+"en": "I have three wheels, bright flowers and loud music, and I pedal tourists around Melaka. What am I?",
+"ms": "Aku ada tiga roda, penuh bunga dan lagu kuat, bawa pelancong keliling Melaka. Apakah aku?",
+"o": [
+[
+"Lorry",
+"Lori"
+],
+[
+"Sampan",
+"Sampan"
+],
+[
+"Bus",
+"Bas"
+],
+[
+"Trishaw (beca)",
+"Beca"
+]
+],
+"a": 3,
+"xe": "Melaka's trishaws are famous for wild decorations.",
+"xm": "Beca Melaka terkenal dengan hiasan meriah."
+},
+{
+"k": "mtt-086",
+"t": "MC",
+"d": "N",
+"en": "I come once a year with green packets, oil lamps and a massive traffic jam. What am I?",
+"ms": "Aku datang setahun sekali dengan sampul hijau, pelita dan jem yang dahsyat. Apakah aku?",
+"o": [
+[
+"New Year's Day",
+"Tahun Baharu"
+],
+[
+"Merdeka Day",
+"Hari Merdeka"
+],
+[
+"Hari Raya Aidilfitri",
+"Hari Raya Aidilfitri"
+],
+[
+"Teachers' Day",
+"Hari Guru"
+]
+],
+"a": 2,
+"xe": "The balik kampung jam is part of the tradition.",
+"xm": "Jem balik kampung memang tradisi!"
+},
+{
+"k": "mtt-087",
+"t": "MC",
+"d": "N",
+"en": "I'm the ghost (hantu) that sounds like it celebrates a festival. Who am I?",
+"ms": "Hantu apa yang macam seronok sambut perayaan?",
+"o": [
+[
+"Pocong",
+"Pocong"
+],
+[
+"Toyol",
+"Toyol"
+],
+[
+"Pontianak",
+"Pontianak"
+],
+[
+"Hantu raya",
+"Hantu raya"
+]
+],
+"a": 3,
+"xe": "'Raya' means great, but it's also our word for the festive season.",
+"xm": "'Hantu raya' tapi tak pernah bagi duit raya!"
+},
+{
+"k": "mtt-088",
+"t": "MC",
+"d": "N",
+"en": "Which ghost of Malay folklore would be the best at stealing your RM50 but too small to reach the ATM?",
+"ms": "Hantu apa yang suka curi duit, tapi terlalu pendek untuk guna ATM?",
+"o": [
+[
+"Hantu galah",
+"Hantu galah"
+],
+[
+"Pontianak",
+"Pontianak"
+],
+[
+"Langsuir",
+"Langsuir"
+],
+[
+"Toyol",
+"Toyol"
+]
+],
+"a": 3,
+"xe": "In folklore the toyol is a childlike spirit that steals money.",
+"xm": "Dalam cerita rakyat, toyol macam budak kecil yang mencuri duit."
+},
+{
+"k": "mtt-089",
+"t": "MC",
+"d": "N",
+"en": "Which ghost of Malay folklore would never need a ladder to change a light bulb?",
+"ms": "Hantu apa yang tak perlu tangga untuk tukar mentol?",
+"o": [
+[
+"Hantu galah",
+"Hantu galah"
+],
+[
+"Orang minyak",
+"Orang minyak"
+],
+[
+"Pocong",
+"Pocong"
+],
+[
+"Toyol",
+"Toyol"
+]
+],
+"a": 0,
+"xe": "'Galah' is a long pole: this ghost is extremely tall.",
+"xm": "Hantu galah tingginya macam galah!"
+},
+{
+"k": "mtt-090",
+"t": "MC",
+"d": "N",
+"en": "Which sport can ghosts never join?",
+"ms": "Sukan apa yang hantu tak boleh sertai?",
+"o": [
+[
+"Hurdles (lari berpagar)",
+"Lari berpagar"
+],
+[
+"Football",
+"Bola sepak"
+],
+[
+"Badminton",
+"Badminton"
+],
+[
+"Swimming",
+"Renang"
+]
+],
+"a": 0,
+"xe": "'Berpagar' also means spiritually protected by a fence!",
+"xm": "Sebab dah 'berpagar', hantu tak boleh masuk!"
+},
+{
+"k": "mtt-091",
+"t": "MC",
+"d": "N",
+"en": "Why do UFOs never land in Malaysia, according to the popular joke?",
+"ms": "Kenapa UFO tak pernah singgah di Malaysia?",
+"o": [
+[
+"It's too hot",
+"Terlalu panas"
+],
+[
+"They fear speed camera fines",
+"Takut kena saman kamera laju"
+],
+[
+"They don't like durian",
+"Tak suka durian"
+],
+[
+"They can't find a mamak",
+"Tak jumpa kedai mamak"
+]
+],
+"a": 1,
+"xe": "Even aliens can't escape a saman!",
+"xm": "Makhluk asing pun takut kena saman!"
+},
+{
+"k": "mtt-092",
+"t": "MC",
+"d": "N",
+"en": "Coconut trees on the beach lean towards the sea. What do they never do?",
+"ms": "Pokok kelapa di tepi pantai selalu melambai. Apa yang ia tak pernah buat?",
+"o": [
+[
+"Grow coconuts",
+"Berbuah"
+],
+[
+"Say 'bye' out loud",
+"Cakap 'bye'"
+],
+[
+"Drop leaves",
+"Gugurkan pelepah"
+],
+[
+"Move in the wind",
+"Bergerak ditiup angin"
+]
+],
+"a": 1,
+"xe": "It waves all day but never says a word!",
+"xm": "Asyik melambai, tapi tak pernah cakap apa-apa!"
+},
+{
+"k": "mtt-093",
+"t": "MC",
+"d": "N",
+"en": "What does a Malaysian take off before entering a house, but never takes off in bed?",
+"ms": "Apa yang orang Malaysia tanggalkan sebelum masuk rumah?",
+"o": [
+[
+"Shirt",
+"Baju"
+],
+[
+"Glasses",
+"Cermin mata"
+],
+[
+"Shoes",
+"Kasut"
+],
+[
+"Watch",
+"Jam tangan"
+]
+],
+"a": 2,
+"xe": "Walking in with shoes on is a crime against mum.",
+"xm": "Masuk rumah pakai kasut, siaplah kena bebel!"
+},
+{
+"k": "mtt-094",
+"t": "MC",
+"d": "N",
+"en": "I'm named after an Indonesian city, but I'm a pink drink sold everywhere in Malaysia. What am I?",
+"ms": "Nama aku macam bandar di Indonesia, warna aku merah jambu, dan aku diminum masa kenduri. Apakah aku?",
+"o": [
+[
+"Teh tarik",
+"Teh tarik"
+],
+[
+"Sirap bandung",
+"Sirap bandung"
+],
+[
+"Air tebu (sugar cane juice)",
+"Air tebu"
+],
+[
+"Kopi O",
+"Kopi O"
+]
+],
+"a": 1,
+"xe": "Rose syrup with milk.",
+"xm": "Sirap ros dicampur susu."
+},
+{
+"k": "mtt-095",
+"t": "MC",
+"d": "N",
+"en": "Which small sponge cake sounds like it comes from 'long ago'?",
+"ms": "Kuih apa yang bunyinya macam 'zaman dahulu'?",
+"o": [
+[
+"Popiah",
+"Popiah"
+],
+[
+"Karipap",
+"Karipap"
+],
+[
+"Donut",
+"Donat"
+],
+[
+"Bahulu",
+"Bahulu"
+]
+],
+"a": 3,
+"xe": "'Bahulu' rhymes with 'dahulu', long ago.",
+"xm": "'Bahulu' berima dengan 'dahulu'!"
+},
+{
+"k": "mtt-096",
+"t": "MC",
+"d": "N",
+"en": "Which mamak order means tea with no milk and no sugar, though the glass isn't 'empty'?",
+"ms": "Minuman apa yang namanya 'kosong' tapi gelasnya penuh?",
+"o": [
+[
+"Teh O kosong",
+"Teh O kosong"
+],
+[
+"Teh ais",
+"Teh ais"
+],
+[
+"Sirap bandung",
+"Sirap bandung"
+],
+[
+"Milo tabur",
+"Milo tabur"
+]
+],
+"a": 0,
+"xe": "'Kosong' means empty: here, no sugar.",
+"xm": "'Kosong' maksudnya tanpa gula, bukan gelas kosong!"
+},
+{
+"k": "mtt-097",
+"t": "MC",
+"d": "N",
+"en": "Which fruit (buah) do you bring home from a holiday, though it isn't a fruit?",
+"ms": "Buah apa yang dibawa balik bila pulang dari bercuti?",
+"o": [
+[
+"Buah pinggang (kidney)",
+"Buah pinggang"
+],
+[
+"Buah catur (chess piece)",
+"Buah catur"
+],
+[
+"Buah hati (sweetheart)",
+"Buah hati"
+],
+[
+"Buah tangan (souvenir)",
+"Buah tangan"
+]
+],
+"a": 3,
+"xe": "'Buah tangan' means a gift or souvenir.",
+"xm": "Buah tangan ialah hadiah dari perjalanan."
+},
+{
+"k": "mtt-098",
+"t": "MC",
+"d": "N",
+"en": "What do you have plenty of at home, but never in the LRT at 6 p.m.?",
+"ms": "Apa yang banyak di rumah, tapi langsung tiada dalam LRT pukul 6 petang?",
+"o": [
+[
+"Lights",
+"Lampu"
+],
+[
+"Doors",
+"Pintu"
+],
+[
+"Windows",
+"Tingkap"
+],
+[
+"Personal space",
+"Ruang peribadi"
+]
+],
+"a": 3,
+"xe": "Rush hour turns everyone into sardines.",
+"xm": "Waktu puncak, semua jadi sardin!"
+},
+{
+"k": "mtt-099",
+"t": "MC",
+"d": "N",
+"en": "What tiny loop ties your tapau soup so tightly that you give up and grab scissors?",
+"ms": "Benda kecil apa yang ikat kuah tapau sampai kau terpaksa cari gunting?",
+"o": [
+[
+"Staple",
+"Dawai kokot"
+],
+[
+"Rubber band",
+"Gelang getah"
+],
+[
+"Ribbon",
+"Reben"
+],
+[
+"Shoelace",
+"Tali kasut"
+]
+],
+"a": 1,
+"xe": "Only the tapau uncle knows how to untie it.",
+"xm": "Hanya abang tapau tahu rahsia ikatannya!"
+},
+{
+"k": "mtt-100",
+"t": "MC",
+"d": "N",
+"en": "What do you search the whole house for while it is on your own head or in your own hand?",
+"ms": "Apa yang orang cari satu rumah, padahal ada di tangan sendiri?",
+"o": [
+[
+"Your car",
+"Kereta"
+],
+[
+"Your bed",
+"Katil"
+],
+[
+"Your fridge",
+"Peti sejuk"
+],
+[
+"Your phone",
+"Telefon"
+]
+],
+"a": 3,
+"xe": "Some people even use its torchlight to look for it!",
+"xm": "Ada yang siap guna lampu suluh telefon untuk cari telefon!"
+},
+{
+"k": "mtt-101",
+"t": "MC",
+"d": "H",
+"en": "Which car part is the thinnest, because it 'doesn't eat'?",
+"ms": "Bahagian kereta apa yang paling kurus sebab 'tak makan'?",
+"o": [
+[
+"Steering wheel",
+"Stereng"
+],
+[
+"Engine",
+"Enjin"
+],
+[
+"Boot",
+"But"
+],
+[
+"Brakes",
+"Brek"
+]
+],
+"a": 3,
+"xe": "Malaysians say 'brek tak makan' when brakes don't grip.",
+"xm": "Orang kata 'brek tak makan' bila brek tak berfungsi!"
+},
+{
+"k": "mtt-102",
+"t": "MC",
+"d": "H",
+"en": "Which fruit (buah) stays on a black and white board and gets eaten without being swallowed?",
+"ms": "Buah apa yang 'dimakan' lawan tapi tak pernah ditelan?",
+"o": [
+[
+"Buah hati (sweetheart)",
+"Buah hati"
+],
+[
+"Buah catur (chess piece)",
+"Buah catur"
+],
+[
+"Buah tangan (souvenir)",
+"Buah tangan"
+],
+[
+"Buah mulut (talk of the town)",
+"Buah mulut"
+]
+],
+"a": 1,
+"xe": "In chess you 'eat' (makan) your opponent's pieces.",
+"xm": "Dalam catur, kita 'makan' buah lawan."
+},
+{
+"k": "mtt-103",
+"t": "MC",
+"d": "H",
+"en": "Which fruit (buah) is on everybody's lips when there's fresh gossip?",
+"ms": "Buah apa yang ada pada semua orang bila ada gosip panas?",
+"o": [
+[
+"Buah fikiran (idea)",
+"Buah fikiran"
+],
+[
+"Buah mulut (talk of the town)",
+"Buah mulut"
+],
+[
+"Buah tangan (souvenir)",
+"Buah tangan"
+],
+[
+"Buah hati (sweetheart)",
+"Buah hati"
+]
+],
+"a": 1,
+"xe": "'Menjadi buah mulut' means being talked about.",
+"xm": "'Menjadi buah mulut' bermaksud jadi bahan bualan."
+},
+{
+"k": "mtt-104",
+"t": "MC",
+"d": "H",
+"en": "Which foot (kaki) can you see at the beach but never reach, however far you sail?",
+"ms": "Kaki apa yang nampak di hujung laut tapi tak pernah sampai?",
+"o": [
+[
+"Kaki bukit (foothill)",
+"Kaki bukit"
+],
+[
+"Kaki lima (walkway)",
+"Kaki lima"
+],
+[
+"Kaki langit (horizon)",
+"Kaki langit"
+],
+[
+"Kaki ayam (barefoot)",
+"Kaki ayam"
+]
+],
+"a": 2,
+"xe": "'Kaki langit' means the horizon.",
+"xm": "Kaki langit ialah ufuk."
+},
+{
+"k": "mtt-105",
+"t": "MC",
+"d": "H",
+"en": "Which foot (kaki) belongs to someone who is terrible at football?",
+"ms": "Orang yang tak pandai main bola ada kaki apa?",
+"o": [
+[
+"Kaki bangku (bench leg)",
+"Kaki bangku"
+],
+[
+"Kaki lima (five foot)",
+"Kaki lima"
+],
+[
+"Kaki ayam (chicken leg)",
+"Kaki ayam"
+],
+[
+"Kaki botol (bottle leg)",
+"Kaki botol"
+]
+],
+"a": 0,
+"xe": "'Kaki bangku' is someone who can't play football.",
+"xm": "'Kaki bangku' bermaksud tak pandai bermain bola."
+},
+{
+"k": "mtt-106",
+"t": "MC",
+"d": "H",
+"en": "You walk on 'chicken legs' (kaki ayam). What are you missing?",
+"ms": "Kalau kau berkaki ayam, apa yang tak ada?",
+"o": [
+[
+"Feathers",
+"Bulu"
+],
+[
+"Toes",
+"Jari kaki"
+],
+[
+"Shoes",
+"Kasut"
+],
+[
+"Trousers",
+"Seluar"
+]
+],
+"a": 2,
+"xe": "'Berkaki ayam' means barefoot.",
+"xm": "'Berkaki ayam' bermaksud tidak memakai kasut."
+},
+{
+"k": "mtt-107",
+"t": "MC",
+"d": "H",
+"en": "Which 'face water' (air muka) can't be drunk, but can be lost in front of everyone?",
+"ms": "Apa maksud 'jatuh air muka', air yang boleh jatuh tapi tak basah?",
+"o": [
+[
+"Sweating",
+"Berpeluh"
+],
+[
+"Losing one's dignity",
+"Hilang maruah"
+],
+[
+"Washing one's face",
+"Mencuci muka"
+],
+[
+"Crying loudly",
+"Menangis kuat"
+]
+],
+"a": 1,
+"xe": "'Jatuh air muka' means to be humiliated.",
+"xm": "'Jatuh air muka' bermaksud mendapat malu."
+},
+{
+"k": "mtt-108",
+"t": "MC",
+"d": "H",
+"en": "Which 'child' (anak) flies fast but never comes home to its bow?",
+"ms": "Anak apa yang bila dilepaskan terus terbang dan tak balik?",
+"o": [
+[
+"Anak mata (pupil)",
+"Anak mata"
+],
+[
+"Anak panah (arrow)",
+"Anak panah"
+],
+[
+"Anak tangga (stair step)",
+"Anak tangga"
+],
+[
+"Anak ayam (chick)",
+"Anak ayam"
+]
+],
+"a": 1,
+"xe": "'Anak panah' is an arrow.",
+"xm": "Anak panah meluncur dari busur."
+},
+{
+"k": "mtt-109",
+"t": "MC",
+"d": "H",
+"en": "Which 'child' (anak) must turn around before the door opens?",
+"ms": "Anak apa yang kena pusing baru pintu terbuka?",
+"o": [
+[
+"Anak angkat (adopted child)",
+"Anak angkat"
+],
+[
+"Anak murid (pupil)",
+"Anak murid"
+],
+[
+"Anak bulan (crescent moon)",
+"Anak bulan"
+],
+[
+"Anak kunci (key)",
+"Anak kunci"
+]
+],
+"a": 3,
+"xe": "'Anak kunci' is a key.",
+"xm": "Anak kunci dipusing dalam mangga."
+},
+{
+"k": "mtt-110",
+"t": "MC",
+"d": "H",
+"en": "Which 'tongue' (lidah) lives in the garden and is good for sunburn?",
+"ms": "Lidah apa yang tumbuh dalam pasu dan bagus untuk kulit?",
+"o": [
+[
+"Anak lidah (uvula)",
+"Anak lidah"
+],
+[
+"Lidah buaya (aloe vera)",
+"Lidah buaya"
+],
+[
+"Lidah kucing (cat's tongue)",
+"Lidah kucing"
+],
+[
+"Lidah api (flame)",
+"Lidah api"
+]
+],
+"a": 1,
+"xe": "Aloe vera is 'crocodile tongue' in Malay.",
+"xm": "Lidah buaya ialah aloe vera."
+},
+{
+"k": "mtt-111",
+"t": "MC",
+"d": "H",
+"en": "Which flower (bunga) does the bank give you, though you can't put it in a vase?",
+"ms": "Bunga apa yang bank bagi tapi tak boleh letak dalam pasu?",
+"o": [
+[
+"Bunga (interest)",
+"Bunga faedah"
+],
+[
+"Bunga melur (jasmine)",
+"Bunga melur"
+],
+[
+"Bunga raya (hibiscus)",
+"Bunga raya"
+],
+[
+"Bunga matahari (sunflower)",
+"Bunga matahari"
+]
+],
+"a": 0,
+"xe": "'Bunga' also means interest on money.",
+"xm": "'Bunga' juga bermaksud faedah wang."
+},
+{
+"k": "mtt-112",
+"t": "MC",
+"d": "H",
+"en": "Which flower (bunga) blooms only in the night sky and disappears in seconds?",
+"ms": "Bunga apa yang kembang di langit malam dan layu dalam beberapa saat?",
+"o": [
+[
+"Bunga tanjung (Spanish cherry)",
+"Bunga tanjung"
+],
+[
+"Bunga kertas (bougainvillea)",
+"Bunga kertas"
+],
+[
+"Bunga api (fireworks)",
+"Bunga api"
+],
+[
+"Bunga teratai (lotus)",
+"Bunga teratai"
+]
+],
+"a": 2,
+"xe": "'Bunga api' is literally 'fire flower'.",
+"xm": "Bunga api meletup indah di langit."
+},
+{
+"k": "mtt-113",
+"t": "MC",
+"d": "H",
+"en": "Which elephant (gajah) can you live in, and it's in Perak?",
+"ms": "Gajah apa yang boleh diduduki orang di Perak?",
+"o": [
+[
+"Gajah Mada",
+"Gajah Mada"
+],
+[
+"Batu Gajah",
+"Batu Gajah"
+],
+[
+"Zoo Taiping",
+"Zoo Taiping"
+],
+[
+"Kuala Gajah",
+"Kuala Gajah"
+]
+],
+"a": 1,
+"xe": "Batu Gajah ('elephant rock') is a town in Perak.",
+"xm": "Batu Gajah ialah sebuah bandar di Perak."
+},
+{
+"k": "mtt-114",
+"t": "MC",
+"d": "H",
+"en": "Which Malaysian state always comes second in a race?",
+"ms": "Negeri apa yang asyik dapat tempat kedua?",
+"o": [
+[
+"Pahang",
+"Pahang"
+],
+[
+"Johor",
+"Johor"
+],
+[
+"Kedah",
+"Kedah"
+],
+[
+"Perak",
+"Perak"
+]
+],
+"a": 3,
+"xe": "'Perak' means silver, the second-place medal.",
+"xm": "Perak ialah pingat untuk tempat kedua!"
+},
+{
+"k": "mtt-115",
+"t": "MC",
+"d": "H",
+"en": "Which KL place could you call a hill of stars, even though no one goes there to stargaze?",
+"ms": "Bukit apa di KL yang penuh 'bintang', tapi orang pergi untuk membeli-belah?",
+"o": [
+[
+"Bukit Bintang",
+"Bukit Bintang"
+],
+[
+"Bukit Tunku",
+"Bukit Tunku"
+],
+[
+"Bukit Damansara",
+"Bukit Damansara"
+],
+[
+"Bukit Jalil",
+"Bukit Jalil"
+]
+],
+"a": 0,
+"xe": "'Bintang' means star. It's KL's shopping district.",
+"xm": "Bukit Bintang ialah kawasan beli-belah terkenal di KL."
+},
+{
+"k": "mtt-116",
+"t": "MC",
+"d": "H",
+"en": "Which Kelantan town is named after a cave full of civets?",
+"ms": "Bandar apa di Kelantan yang bunyinya macam rumah musang?",
+"o": [
+[
+"Tumpat",
+"Tumpat"
+],
+[
+"Pasir Mas",
+"Pasir Mas"
+],
+[
+"Kota Bharu",
+"Kota Bharu"
+],
+[
+"Gua Musang",
+"Gua Musang"
+]
+],
+"a": 3,
+"xe": "'Gua' is cave, 'musang' is civet.",
+"xm": "'Gua' tempat tinggal 'musang'!"
+},
+{
+"k": "mtt-117",
+"t": "MC",
+"d": "H",
+"en": "How do you put an elephant into a fridge in three steps?",
+"ms": "Macam mana nak masukkan gajah dalam peti sejuk dalam tiga langkah?",
+"o": [
+[
+"Open door, put elephant in, close door",
+"Buka pintu, masukkan gajah, tutup pintu"
+],
+[
+"Cut, freeze, pack",
+"Potong, beku, bungkus"
+],
+[
+"Call, wait, pull",
+"Panggil, tunggu, tarik"
+],
+[
+"Buy, shrink, push",
+"Beli, kecilkan, tolak"
+]
+],
+"a": 0,
+"xe": "Simple! Nobody said how big the fridge is.",
+"xm": "Mudah! Tiada siapa kata peti sejuk tu kecil."
+},
+{
+"k": "mtt-118",
+"t": "MC",
+"d": "H",
+"en": "The elephant is in the fridge. How do you put in a giraffe?",
+"ms": "Gajah dah ada dalam peti sejuk. Macam mana pula nak masukkan zirafah?",
+"o": [
+[
+"Buy another fridge",
+"Beli peti sejuk lain"
+],
+[
+"Take the elephant out first",
+"Keluarkan gajah dulu"
+],
+[
+"Remove the shelves",
+"Tanggalkan rak"
+],
+[
+"Bend its neck",
+"Bengkokkan lehernya"
+]
+],
+"a": 1,
+"xe": "The follow-up joke: there's no room until the elephant leaves!",
+"xm": "Sambungan klasik: kena keluarkan gajah dulu!"
+},
+{
+"k": "mtt-119",
+"t": "MC",
+"d": "H",
+"en": "You've just put a giraffe in the fridge. The lion king calls a meeting, and all animals come except one. Which?",
+"ms": "Kau baru masukkan zirafah dalam peti sejuk. Raja singa buat mesyuarat, semua haiwan datang kecuali satu. Siapa?",
+"o": [
+[
+"The tortoise",
+"Kura-kura"
+],
+[
+"The elephant",
+"Gajah"
+],
+[
+"The giraffe in the fridge",
+"Zirafah dalam peti sejuk"
+],
+[
+"The mouse-deer",
+"Sang Kancil"
+]
+],
+"a": 2,
+"xe": "It's still stuck in the fridge!",
+"xm": "Ia masih terperangkap dalam peti sejuk!"
+},
+{
+"k": "mtt-120",
+"t": "MC",
+"d": "H",
+"en": "A cowboy sits on a horse and holds a chicken. How many legs are there altogether?",
+"ms": "Seorang koboi menunggang kuda sambil pegang seekor ayam. Berapa jumlah kaki semuanya?",
+"o": [
+[
+"10",
+"10"
+],
+[
+"4",
+"4"
+],
+[
+"6",
+"6"
+],
+[
+"8",
+"8"
+]
+],
+"a": 3,
+"xe": "2 (cowboy) + 4 (horse) + 2 (chicken) = 8.",
+"xm": "2 (koboi) + 4 (kuda) + 2 (ayam) = 8."
+},
+{
+"k": "mtt-121",
+"t": "MC",
+"d": "H",
+"en": "There are 10 fish in an aquarium and 3 drown. How many are left?",
+"ms": "Ada 10 ekor ikan dalam akuarium, 3 ekor lemas. Tinggal berapa ekor?",
+"o": [
+[
+"3",
+"3"
+],
+[
+"10",
+"10"
+],
+[
+"0",
+"0"
+],
+[
+"7",
+"7"
+]
+],
+"a": 1,
+"xe": "Fish don't drown!",
+"xm": "Ikan mana boleh lemas!"
+},
+{
+"k": "mtt-122",
+"t": "MC",
+"d": "H",
+"en": "A cat is on the roof with its kitten. The mother jumps down. Why doesn't the kitten say 'wait for me'?",
+"ms": "Ibu kucing dan anaknya di atas bumbung. Kenapa anak kucing tak cakap 'tunggu saya'?",
+"o": [
+[
+"Cats can't talk",
+"Kucing tak boleh bercakap"
+],
+[
+"It is asleep",
+"Ia tertidur"
+],
+[
+"It is angry",
+"Ia merajuk"
+],
+[
+"It is not hungry",
+"Ia tak lapar"
+]
+],
+"a": 0,
+"xe": "They only say 'meow'!",
+"xm": "Kucing tahu 'miau' je!"
+},
+{
+"k": "mtt-123",
+"t": "MC",
+"d": "H",
+"en": "What goes from KL to Penang without moving at all?",
+"ms": "Apa yang pergi dari KL ke Pulau Pinang tanpa bergerak?",
+"o": [
+[
+"The train",
+"Kereta api"
+],
+[
+"The wind",
+"Angin"
+],
+[
+"The highway",
+"Lebuh raya"
+],
+[
+"The bus",
+"Bas"
+]
+],
+"a": 2,
+"xe": "The road stays put, only cars move.",
+"xm": "Jalan tak bergerak, kereta yang bergerak."
+},
+{
+"k": "mtt-124",
+"t": "MC",
+"d": "H",
+"en": "Everyone walks past me at the kampung, dogs bark, and I stand all day in the padi field but never get tired. Who am I?",
+"ms": "Orang apa yang berdiri di sawah siang malam tapi tak pernah penat?",
+"o": [
+[
+"Orang utan",
+"Orang utan"
+],
+[
+"Orang minyak",
+"Orang minyak"
+],
+[
+"Orang-orang (scarecrow)",
+"Orang-orang"
+],
+[
+"Orang gaji (domestic helper)",
+"Orang gaji"
+]
+],
+"a": 2,
+"xe": "A scarecrow is 'orang-orang' in Malay.",
+"xm": "Orang-orang menghalau burung di sawah."
+},
+{
+"k": "mtt-125",
+"t": "MC",
+"d": "H",
+"en": "Which cat (kucing) should you never buy, according to the Malay saying, because you can't see it?",
+"ms": "Kucing apa yang tak patut dibeli sebab tak nampak rupanya?",
+"o": [
+[
+"A black cat at night",
+"Kucing hitam waktu malam"
+],
+[
+"A cat with a fish",
+"Kucing dengan ikan"
+],
+[
+"A cat in a sack",
+"Kucing dalam karung"
+],
+[
+"A cat on the stove",
+"Kucing di atas dapur"
+]
+],
+"a": 2,
+"xe": "'Membeli kucing dalam karung': buying without checking first.",
+"xm": "'Membeli kucing dalam karung': membeli tanpa memeriksa."
+},
+{
+"k": "mtt-126",
+"t": "MC",
+"d": "H",
+"en": "I have a drum, a lion's head and four human legs. What am I?",
+"ms": "Aku ada kepala singa tapi empat kaki manusia, dan menari ikut gendang. Apakah aku?",
+"o": [
+[
+"Lion dance",
+"Tarian singa"
+],
+[
+"Kuda kepang",
+"Kuda kepang"
+],
+[
+"Zoo lion",
+"Singa zoo"
+],
+[
+"Wau bulan",
+"Wau bulan"
+]
+],
+"a": 0,
+"xe": "Two dancers share one costume.",
+"xm": "Dua penari berkongsi satu kostum."
+},
+{
+"k": "mtt-127",
+"t": "MC",
+"d": "H",
+"en": "Which horse (kuda) never eats grass, but makes dancers go into a trance in Johor?",
+"ms": "Kuda apa yang tak makan rumput, tapi ditunggang penari?",
+"o": [
+[
+"Kuda laut (seahorse)",
+"Kuda laut"
+],
+[
+"Kuda padi (pony)",
+"Kuda padi"
+],
+[
+"Kuda belang (zebra)",
+"Kuda belang"
+],
+[
+"Kuda kepang",
+"Kuda kepang"
+]
+],
+"a": 3,
+"xe": "Kuda kepang is a flat horse used in a Javanese-Malay dance.",
+"xm": "Kuda kepang diperbuat daripada anyaman atau kulit."
+},
+{
+"k": "mtt-128",
+"t": "MC",
+"d": "H",
+"en": "I'm the only game where you win by filling holes with your own marbles, and your opponent's hole is called 'burn'. What am I?",
+"ms": "Aku permainan yang ada lubang bernama 'rumah', diisi guli atau biji getah. Apakah aku?",
+"o": [
+[
+"Congkak",
+"Congkak"
+],
+[
+"Sepak raga",
+"Sepak raga"
+],
+[
+"Dam",
+"Dam"
+],
+[
+"Batu seremban",
+"Batu seremban"
+]
+],
+"a": 0,
+"xe": "An empty hole can become 'rumah terbakar'.",
+"xm": "Lubang kosong boleh jadi 'rumah terbakar'."
+},
+{
+"k": "mtt-129",
+"t": "MC",
+"d": "H",
+"en": "What kind of sheep or goat always gets blamed even when it did nothing?",
+"ms": "Kambing apa yang asyik dipersalahkan walaupun tak buat apa-apa?",
+"o": [
+[
+"Kambing biri-biri (sheep)",
+"Kambing biri-biri"
+],
+[
+"Kambing korban (sacrificial goat)",
+"Kambing korban"
+],
+[
+"Kambing gurun (serow)",
+"Kambing gurun"
+],
+[
+"Kambing hitam (scapegoat)",
+"Kambing hitam"
+]
+],
+"a": 3,
+"xe": "'Kambing hitam' (black goat) means scapegoat.",
+"xm": "'Kambing hitam' ialah orang yang dipersalahkan."
+},
+{
+"k": "mtt-130",
+"t": "MC",
+"d": "H",
+"en": "If a Malaysian says 'I'm on the way', where are they really?",
+"ms": "Kalau kawan kata 'on the way', sebenarnya dia di mana?",
+"o": [
+[
+"At the car park",
+"Di tempat letak kereta"
+],
+[
+"On the highway",
+"Di lebuh raya"
+],
+[
+"At the destination",
+"Dah sampai"
+],
+[
+"Still at home",
+"Masih di rumah"
+]
+],
+"a": 3,
+"xe": "Probably looking for a towel!",
+"xm": "Mungkin tengah cari tuala nak mandi!"
+},
+{
+"k": "mtt-131",
+"t": "MC",
+"d": "H",
+"en": "Which tree (pokok) sounds like a sister who is always tying things up?",
+"ms": "Pokok apa yang semuanya perempuan sebab dipanggil 'kak'?",
+"o": [
+[
+"Ketapang",
+"Ketapang"
+],
+[
+"Mempelam (mango)",
+"Mempelam"
+],
+[
+"Kelapa (coconut)",
+"Kelapa"
+],
+[
+"Kaktus (cactus)",
+"Kaktus"
+]
+],
+"a": 3,
+"xe": "It starts with 'kak', short for sister!",
+"xm": "Sebab nama dia 'Kak' Tus!"
+},
+{
+"k": "mtt-132",
+"t": "MC",
+"d": "H",
+"en": "Which military rank makes you fall in love, going by 'tak kenal maka tak cinta'?",
+"ms": "Pangkat tentera apa yang paling penyayang, ikut pepatah 'tak kenal maka tak cinta'?",
+"o": [
+[
+"Kolonel (Colonel)",
+"Kolonel"
+],
+[
+"Kapten (Captain)",
+"Kapten"
+],
+[
+"Sarjan (Sergeant)",
+"Sarjan"
+],
+[
+"Mejar (Major)",
+"Mejar"
+]
+],
+"a": 0,
+"xe": "'Kolonel' sounds like 'kalau kenal' (if you know them).",
+"xm": "'Kolonel' bunyinya macam 'kalau kenal'... maka cinta!"
+},
+{
+"k": "mtt-133",
+"t": "MC",
+"d": "H",
+"en": "I have a mouth but I only eat clothes, and I shake like I'm dancing at the end. What am I?",
+"ms": "Aku makan baju kotor, minum sabun, dan bergegar kuat sebelum habis kerja. Apakah aku?",
+"o": [
+[
+"Iron",
+"Seterika"
+],
+[
+"Wardrobe",
+"Almari"
+],
+[
+"Tailor",
+"Tukang jahit"
+],
+[
+"Washing machine",
+"Mesin basuh"
+]
+],
+"a": 3,
+"xe": "The spin cycle makes it shake.",
+"xm": "Masa berpusing kering, dia bergegar!"
+},
+{
+"k": "mtt-134",
+"t": "MC",
+"d": "H",
+"en": "I'm fresh at 5 p.m., I attract crowds in Ramadan, and by 8 p.m. I'm gone. What am I?",
+"ms": "Aku sesak pukul 5 petang setiap Ramadan, dan hilang pukul 8 malam. Apakah aku?",
+"o": [
+[
+"Food court",
+"Medan selera"
+],
+[
+"School canteen",
+"Kantin sekolah"
+],
+[
+"Morning market",
+"Pasar pagi"
+],
+[
+"Ramadan bazaar",
+"Bazar Ramadan"
+]
+],
+"a": 3,
+"xe": "You go for one thing and come home with ten.",
+"xm": "Niat beli satu, balik bawa sepuluh plastik!"
+},
+{
+"k": "mtt-135",
+"t": "MC",
+"d": "H",
+"en": "Which number do Malaysians type to laugh in a chat, but in Thai it is 'haha'?",
+"ms": "Orang Thai taip nombor apa untuk 'hahaha'?",
+"o": [
+[
+"000",
+"000"
+],
+[
+"999",
+"999"
+],
+[
+"111",
+"111"
+],
+[
+"555",
+"555"
+]
+],
+"a": 3,
+"xe": "Five is 'ha' in Thai. 555 = hahaha.",
+"xm": "Lima dalam bahasa Thai ialah 'ha'. 555 = hahaha."
+},
+{
+"k": "mtt-136",
+"t": "TX",
+"d": "H",
+"en": "Teka-teki: I'm black when I'm clean and white when I'm dirty. What am I?",
+"ms": "Bersih aku hitam, kotor aku putih. Apakah aku?",
+"a": "Blackboard",
+"ae": [
+"chalkboard",
+"a blackboard",
+"chalk board"
+],
+"am": [
+"Papan hitam",
+"papan tulis"
+],
+"xe": "Chalk makes it white.",
+"xm": "Kapur tulis menjadikannya putih."
+},
+{
+"k": "mtt-137",
+"t": "TX",
+"d": "H",
+"en": "Teka-teki: the more you cut me, the higher I go on your leg. What am I?",
+"ms": "Makin dipotong makin naik, dan aku ada pada kaki. Apakah aku?",
+"a": "Trousers",
+"ae": [
+"pants",
+"trouser",
+"long pants",
+"trouser leg",
+"jeans"
+],
+"am": [
+"Seluar",
+"kaki seluar",
+"seluar panjang"
+],
+"xe": "Cut the trouser leg and it rises.",
+"xm": "Potong kaki seluar, makin singkat dan makin naik."
+},
+{
+"k": "mtt-138",
+"t": "TX",
+"d": "H",
+"en": "Teka-teki: a golden treasure in a white chest without lock or key. What am I?",
+"ms": "Dalam peti putih tanpa kunci, ada emas di dalamnya. Apakah aku?",
+"a": "Egg",
+"ae": [
+"eggs",
+"chicken egg"
+],
+"am": [
+"Telur",
+"telur ayam",
+"telor"
+],
+"xe": "The yolk is the gold.",
+"xm": "Kuning telur itulah emasnya."
+},
+{
+"k": "mtt-139",
+"t": "TX",
+"d": "H",
+"en": "What do you call the Malaysian habit word that means 'takeaway' and comes from Cantonese?",
+"ms": "Perkataan apa yang kita guna untuk 'bungkus makanan', asalnya daripada bahasa Kantonis?",
+"a": "Tapau",
+"ae": [
+"tapao",
+"ta pau",
+"dabao",
+"ta bao"
+],
+"am": [
+"Tapau",
+"tapao",
+"ta pau"
+],
+"xe": "'Boss, tapau satu!'",
+"xm": "'Boss, tapau satu!'"
+},
+{
+"k": "mtt-140",
+"t": "TX",
+"d": "H",
+"en": "Teka-teki: I follow you all day at noon and night by the lamp, fall in water but never get wet. What am I?",
+"ms": "Aku ikut kau ke mana-mana, jatuh dalam air pun tak basah. Apakah aku?",
+"a": "Shadow",
+"ae": [
+"your shadow",
+"my shadow"
+],
+"am": [
+"Bayang-bayang",
+"bayang",
+"bayang bayang"
+],
+"xe": "Shadows never get wet.",
+"xm": "Bayang-bayang tak pernah basah."
+},
+{
+"k": "mtt-141",
+"t": "MC",
+"d": "H",
+"en": "If you write a 3 and a mirrored 3 face to face so they touch, which number appears?",
+"ms": "Kalau angka 3 dicantum dengan angka 3 terbalik secara berhadapan, nombor apa yang muncul?",
+"o": [
+[
+"0",
+"0"
+],
+[
+"8",
+"8"
+],
+[
+"6",
+"6"
+],
+[
+"9",
+"9"
+]
+],
+"a": 1,
+"xe": "Two 3s facing each other form an 8.",
+"xm": "Dua angka 3 yang bertemu membentuk angka 8."
+},
+{
+"k": "mtt-142",
+"t": "MC",
+"d": "H",
+"en": "Which shop is named after the hours 7 a.m. to 11 p.m., yet often never closes?",
+"ms": "Kedai apa yang namanya sempena pukul 7 pagi hingga 11 malam, tapi selalunya tak tutup-tutup?",
+"o": [
+[
+"7-Eleven",
+"7-Eleven"
+],
+[
+"99 Speedmart",
+"99 Speedmart"
+],
+[
+"KK Mart",
+"KK Mart"
+],
+[
+"Mydin",
+"Mydin"
+]
+],
+"a": 0,
+"xe": "Many outlets now open 24 hours.",
+"xm": "Banyak cawangannya kini buka 24 jam."
+},
+{
+"k": "mtt-143",
+"t": "MC",
+"d": "H",
+"en": "Which traditional game is a 'stone' (batu) named after the capital of Negeri Sembilan?",
+"ms": "Batu apa yang dilambung dan disambut, dan namanya ibu negeri Negeri Sembilan?",
+"o": [
+[
+"Batu seremban",
+"Batu seremban"
+],
+[
+"Batu pahat",
+"Batu pahat"
+],
+[
+"Batu giling",
+"Batu giling"
+],
+[
+"Batu caves",
+"Batu caves"
+]
+],
+"a": 0,
+"xe": "Five small sacks or stones, tossed and caught.",
+"xm": "Lima biji batu atau uncang kecil dilambung dan disambut."
+},
+{
+"k": "mtt-144",
+"t": "MC",
+"d": "H",
+"en": "Which crocodile (buaya) lives on dry land and hunts for hearts?",
+"ms": "Buaya apa yang tinggal di darat dan memburu hati wanita?",
+"o": [
+[
+"Lidah buaya (aloe vera)",
+"Lidah buaya"
+],
+[
+"Buaya darat (playboy)",
+"Buaya darat"
+],
+[
+"Buaya tembaga (saltwater crocodile)",
+"Buaya tembaga"
+],
+[
+"Buaya sungai (river crocodile)",
+"Buaya sungai"
+]
+],
+"a": 1,
+"xe": "'Buaya darat' (land crocodile) means a womaniser.",
+"xm": "'Buaya darat' bermaksud lelaki kaki perempuan."
+},
+{
+"k": "mtt-145",
+"t": "MC",
+"d": "H",
+"en": "Which 'child' (anak) do officials look for with a telescope to decide when Raya starts?",
+"ms": "Anak apa yang dicari dengan teleskop sebelum Raya?",
+"o": [
+[
+"Anak sungai (stream)",
+"Anak sungai"
+],
+[
+"Anak kunci (key)",
+"Anak kunci"
+],
+[
+"Anak panah (arrow)",
+"Anak panah"
+],
+[
+"Anak bulan (new crescent moon)",
+"Anak bulan"
+]
+],
+"a": 3,
+"xe": "Sighting the new crescent marks the new Islamic month.",
+"xm": "Cerapan anak bulan menentukan bulan baharu Islam."
+},
+{
+"k": "mtt-146",
+"t": "MC",
+"d": "H",
+"en": "Classic teka-teki: a white elephant in the middle of the house, and mosquitoes hate it. What is it?",
+"ms": "Teka-teki klasik: gajah putih di tengah rumah, nyamuk benci padanya. Apakah dia?",
+"o": [
+[
+"Blanket",
+"Selimut"
+],
+[
+"Fridge",
+"Peti sejuk"
+],
+[
+"Mosquito net",
+"Kelambu"
+],
+[
+"Pillow",
+"Bantal"
+]
+],
+"a": 2,
+"xe": "A big white net hanging over the bed.",
+"xm": "Kelambu putih yang besar tergantung di atas katil."
+},
+{
+"k": "mtt-147",
+"t": "MC",
+"d": "H",
+"en": "I have a moon in my name, I hum in the sky, and I need a string to stay up. What am I?",
+"ms": "Nama aku ada bulan, aku berdengung di langit, dan aku perlukan tali. Apakah aku?",
+"o": [
+[
+"Satellite",
+"Satelit"
+],
+[
+"Drone",
+"Dron"
+],
+[
+"Wau bulan",
+"Wau bulan"
+],
+[
+"Helicopter",
+"Helikopter"
+]
+],
+"a": 2,
+"xe": "The moon kite carries a humming bow.",
+"xm": "Wau bulan ada busur yang berdengung."
+},
+{
+"k": "mtt-148",
+"t": "MC",
+"d": "H",
+"en": "Which 'long hand' (panjang tangan) should you never leave alone with your wallet?",
+"ms": "Orang yang 'panjang tangan' suka buat apa?",
+"o": [
+[
+"Play basketball",
+"Main bola keranjang"
+],
+[
+"Wave",
+"Melambai"
+],
+[
+"Steal",
+"Mencuri"
+],
+[
+"Paint walls",
+"Mengecat dinding"
+]
+],
+"a": 2,
+"xe": "'Panjang tangan' means light-fingered.",
+"xm": "'Panjang tangan' bermaksud suka mencuri."
+},
+{
+"k": "mtt-149",
+"t": "MC",
+"d": "H",
+"en": "Someone arrives just as the food is served. Which 'step' (langkah) did they take?",
+"ms": "Orang yang sampai tepat masa makanan dihidang, langkah apa yang dia ambil?",
+"o": [
+[
+"Langkah seribu (thousand steps)",
+"Langkah seribu"
+],
+[
+"Langkah kiri (left step)",
+"Langkah kiri"
+],
+[
+"Langkah kaki ayam (chicken step)",
+"Langkah ayam"
+],
+[
+"Langkah kanan (right step)",
+"Langkah kanan"
+]
+],
+"a": 3,
+"xe": "'Langkah kanan' means lucky timing, usually with food!",
+"xm": "'Langkah kanan' maksudnya bernasib baik, selalunya dapat makan!"
+},
+{
+"k": "mtt-150",
+"t": "MC",
+"d": "H",
+"en": "Someone runs away in fear. How many 'steps' did they take in Malay?",
+"ms": "Orang yang lari kerana takut membuka langkah berapa?",
+"o": [
+[
+"One",
+"Satu"
+],
+[
+"A million",
+"Sejuta"
+],
+[
+"A hundred",
+"Seratus"
+],
+[
+"A thousand",
+"Seribu"
+]
+],
+"a": 3,
+"xe": "'Langkah seribu' means to run away.",
+"xm": "'Membuka langkah seribu' bermaksud lari."
+},
+{
+"k": "mtt-151",
+"t": "MC",
+"d": "X",
+"en": "Three fruits survive a fire at a fruit shop. Why is 'cempedak' one of them?",
+"ms": "Kedai buah terbakar. Kenapa buah cempedak selamat?",
+"o": [
+[
+"It was sold already",
+"Ia dah terjual"
+],
+[
+"It was outside the fence",
+"Sebab ia di luar pagar"
+],
+[
+"It is fireproof",
+"Ia kalis api"
+],
+[
+"It is too big to burn",
+"Terlalu besar untuk terbakar"
+]
+],
+"a": 1,
+"xe": "From the pantun: 'Buah cempedak di luar pagar'!",
+"xm": "Ikut pantun: 'Buah cempedak di luar pagar'!"
+},
+{
+"k": "mtt-152",
+"t": "MC",
+"d": "X",
+"en": "Pantun riddle: 'Siakap senohong, gelama ikan duri. Bercakap bohong, lama-lama …?'",
+"ms": "Lengkapkan pantun: 'Siakap senohong, gelama ikan duri. Bercakap bohong, lama-lama …?'",
+"o": [
+[
+"Mencuri (steal)",
+"Mencuri"
+],
+[
+"Lari (run)",
+"Lari"
+],
+[
+"Berdiri (stand)",
+"Berdiri"
+],
+[
+"Menari (dance)",
+"Menari"
+]
+],
+"a": 0,
+"xe": "Tell lies and in time you'll steal.",
+"xm": "Bermula dengan bohong, akhirnya mencuri."
+},
+{
+"k": "mtt-153",
+"t": "MC",
+"d": "X",
+"en": "Which two fish in a famous pantun would warn you about lying?",
+"ms": "Dua ikan apa yang selalu disebut dalam pantun tentang bercakap bohong?",
+"o": [
+[
+"Siakap and senohong",
+"Siakap dan senohong"
+],
+[
+"Tenggiri and tongkol",
+"Tenggiri dan tongkol"
+],
+[
+"Keli and patin",
+"Keli dan patin"
+],
+[
+"Bilis and yu",
+"Bilis dan yu"
+]
+],
+"a": 0,
+"xe": "'Siakap senohong, gelama ikan duri.'",
+"xm": "'Siakap senohong, gelama ikan duri.'"
+},
+{
+"k": "mtt-154",
+"t": "MC",
+"d": "X",
+"en": "Who lays just one egg and makes the whole village noisy?",
+"ms": "Siapa bertelur sebiji tapi riuh sekampung?",
+"o": [
+[
+"Penyu (turtle)",
+"Penyu"
+],
+[
+"Itik (duck)",
+"Itik"
+],
+[
+"Burung unta (ostrich)",
+"Burung unta"
+],
+[
+"Ayam (hen)",
+"Ayam"
+]
+],
+"a": 3,
+"xe": "A proverb about people who boast over small deeds.",
+"xm": "Peribahasa untuk orang yang suka menunjuk-nunjuk."
+},
+{
+"k": "mtt-155",
+"t": "MC",
+"d": "X",
+"en": "A frog who thinks the sky is very small. Where does it live?",
+"ms": "Katak yang sangka langit itu kecil. Ia tinggal di mana?",
+"o": [
+[
+"Under a bridge",
+"Bawah jambatan"
+],
+[
+"Under a coconut shell",
+"Bawah tempurung"
+],
+[
+"In a well",
+"Dalam perigi"
+],
+[
+"On a lily pad",
+"Atas daun teratai"
+]
+],
+"a": 1,
+"xe": "'Katak di bawah tempurung': a narrow-minded person.",
+"xm": "'Katak di bawah tempurung': orang yang sempit pandangan."
+},
+{
+"k": "mtt-156",
+"t": "MC",
+"d": "X",
+"en": "Which body part has no bones but can 'break' other people's bones, says the Malay proverb?",
+"ms": "Apa yang tak bertulang tapi boleh melukakan orang?",
+"o": [
+[
+"Nose",
+"Hidung"
+],
+[
+"Tongue",
+"Lidah"
+],
+[
+"Heart",
+"Jantung"
+],
+[
+"Ear",
+"Telinga"
+]
+],
+"a": 1,
+"xe": "'Lidah tidak bertulang': words are easily said.",
+"xm": "'Lidah tidak bertulang': mudah berkata-kata."
+},
+{
+"k": "mtt-157",
+"t": "MC",
+"d": "X",
+"en": "Which 'father' plays with shadows for a living and speaks for every character?",
+"ms": "Tok apa yang bercakap seorang diri dengan banyak suara di belakang kain putih?",
+"o": [
+[
+"Tok Dalang (puppet master)",
+"Tok Dalang"
+],
+[
+"Tok Bomoh (shaman)",
+"Tok Bomoh"
+],
+[
+"Tok Penghulu (headman)",
+"Tok Penghulu"
+],
+[
+"Tok Kadi (marriage registrar)",
+"Tok Kadi"
+]
+],
+"a": 0,
+"xe": "The Tok Dalang voices all wayang kulit characters.",
+"xm": "Tok Dalang menyuarakan semua watak wayang kulit."
+},
+{
+"k": "mtt-158",
+"t": "MC",
+"d": "X",
+"en": "Which 'Tok' asks you to repeat one sentence, and one mistake makes everyone laugh and start over?",
+"ms": "Tok apa yang suruh kau ulang satu ayat sampai betul, dan semua orang jadi saksi?",
+"o": [
+[
+"Tok Sidang",
+"Tok Sidang"
+],
+[
+"Tok Kadi",
+"Tok Kadi"
+],
+[
+"Tok Guru silat",
+"Tok Guru silat"
+],
+[
+"Tok Dalang",
+"Tok Dalang"
+]
+],
+"a": 1,
+"xe": "He conducts the akad nikah (marriage vow).",
+"xm": "Tok Kadi mengendalikan akad nikah."
+},
+{
+"k": "mtt-159",
+"t": "MC",
+"d": "X",
+"en": "Read me backwards: which Malay word for 'frog' stays the same flipped?",
+"ms": "Perkataan Melayu mana yang sama bila dibaca dari belakang?",
+"o": [
+[
+"Ayam",
+"Ayam"
+],
+[
+"Katak",
+"Katak"
+],
+[
+"Kucing",
+"Kucing"
+],
+[
+"Itik",
+"Itik"
+]
+],
+"a": 1,
+"xe": "K-A-T-A-K is a palindrome.",
+"xm": "K-A-T-A-K ialah palindrom."
+},
+{
+"k": "mtt-160",
+"t": "MC",
+"d": "X",
+"en": "Take 'BUKU' (book), swap the first letter and it is on your finger. What is it?",
+"ms": "Tukar huruf pertama 'BUKU', aku ada di hujung jari. Apakah aku?",
+"o": [
+[
+"TUKU",
+"TUKU"
+],
+[
+"SUKU (quarter)",
+"SUKU"
+],
+[
+"KUKU (nail)",
+"KUKU"
+],
+[
+"PUKU",
+"PUKU"
+]
+],
+"a": 2,
+"xe": "B-U-K-U becomes K-U-K-U.",
+"xm": "BUKU jadi KUKU."
+},
+{
+"k": "mtt-161",
+"t": "MC",
+"d": "X",
+"en": "Take 'KERETA' (car) and add one more word to make it run on rails. Which word means 'fire'?",
+"ms": "Tambah satu perkataan pada 'KERETA', terus boleh jalan atas landasan. Apa dia?",
+"o": [
+[
+"TANAH (earth)",
+"TANAH"
+],
+[
+"ANGIN (wind)",
+"ANGIN"
+],
+[
+"AIR",
+"AIR"
+],
+[
+"API",
+"API"
+]
+],
+"a": 3,
+"xe": "Kereta api = train, from the days of steam.",
+"xm": "Kereta + api, sejak zaman enjin wap."
+},
+{
+"k": "mtt-162",
+"t": "MC",
+"d": "X",
+"en": "What has four legs in the morning at the mamak, and 'grows' two more every time a friend arrives?",
+"ms": "Benda apa di kedai mamak yang mula-mula empat kaki, makin ramai kawan datang makin banyak kakinya?",
+"o": [
+[
+"The cat",
+"Kucing"
+],
+[
+"The tables pushed together",
+"Meja yang dicantum"
+],
+[
+"The waiter",
+"Pelayan"
+],
+[
+"The TV",
+"Televisyen"
+]
+],
+"a": 1,
+"xe": "One friend joins, one more table joins.",
+"xm": "Kawan tambah seorang, meja pun dicantum satu lagi!"
+},
+{
+"k": "mtt-163",
+"t": "MC",
+"d": "X",
+"en": "A father and son in Ipoh go to a kopitiam with a grandfather and a grandson. Only three people sit down. How?",
+"ms": "Dua bapa dan dua anak pergi ke kopitiam, tapi hanya tiga orang yang duduk. Macam mana?",
+"o": [
+[
+"Grandfather, father and son",
+"Datuk, bapa dan anak"
+],
+[
+"One sat on the floor",
+"Seorang duduk di lantai"
+],
+[
+"One is a baby",
+"Seorang masih bayi"
+],
+[
+"One went to park",
+"Seorang cari parking"
+]
+],
+"a": 0,
+"xe": "The middle man is both a father and a son.",
+"xm": "Orang tengah ialah bapa dan juga anak."
+},
+{
+"k": "mtt-164",
+"t": "MC",
+"d": "X",
+"en": "Pak Abu has 5 daughters and each has one brother. How many children does Pak Abu have?",
+"ms": "Pak Abu ada 5 anak perempuan. Setiap seorang ada seorang adik lelaki. Berapa jumlah anak Pak Abu?",
+"o": [
+[
+"7",
+"7"
+],
+[
+"10",
+"10"
+],
+[
+"5",
+"5"
+],
+[
+"6",
+"6"
+]
+],
+"a": 3,
+"xe": "They all share the same brother.",
+"xm": "Adik lelaki mereka orang yang sama."
+},
+{
+"k": "mtt-165",
+"t": "MC",
+"d": "X",
+"en": "A mamak has 12 roti canai. All but 5 are sold. How many are left?",
+"ms": "Mamak ada 12 keping roti canai. Semua terjual kecuali 5. Tinggal berapa keping?",
+"o": [
+[
+"7",
+"7"
+],
+[
+"5",
+"5"
+],
+[
+"0",
+"0"
+],
+[
+"12",
+"12"
+]
+],
+"a": 1,
+"xe": "'All but 5' means 5 remain.",
+"xm": "'Kecuali 5' maksudnya 5 yang tinggal."
+},
+{
+"k": "mtt-166",
+"t": "MC",
+"d": "X",
+"en": "You drive a bus from Kuantan with 20 people. 5 get off at Temerloh, 3 get on. What is the driver's name?",
+"ms": "Kau memandu bas dari Kuantan dengan 20 penumpang. 5 turun di Temerloh, 3 naik. Siapa nama pemandu bas?",
+"o": [
+[
+"Pak Mat",
+"Pak Mat"
+],
+[
+"Nobody knows",
+"Tiada siapa tahu"
+],
+[
+"Your own name",
+"Nama kau sendiri"
+],
+[
+"Encik Temerloh",
+"Encik Temerloh"
+]
+],
+"a": 2,
+"xe": "'You drive the bus'. So it's you!",
+"xm": "'Kau memandu bas'. Jadi kaulah pemandunya!"
+},
+{
+"k": "mtt-167",
+"t": "MC",
+"d": "X",
+"en": "If a rooster lays an egg on the Malaysia-Singapore border, who owns the egg?",
+"ms": "Kalau ayam jantan bertelur di sempadan Malaysia dan Singapura, telur itu milik siapa?",
+"o": [
+[
+"Nobody, roosters don't lay eggs",
+"Tiada siapa, ayam jantan tak bertelur"
+],
+[
+"The chicken's owner",
+"Tuan ayam"
+],
+[
+"Singapore",
+"Singapura"
+],
+[
+"Malaysia",
+"Malaysia"
+]
+],
+"a": 0,
+"xe": "Only hens lay eggs.",
+"xm": "Hanya ayam betina bertelur."
+},
+{
+"k": "mtt-168",
+"t": "MC",
+"d": "X",
+"en": "What is always between Johor and Singapura in this sentence?",
+"ms": "Apa yang sentiasa ada di antara 'Johor' dan 'Singapura' dalam ayat ini?",
+"o": [
+[
+"The sea",
+"Laut"
+],
+[
+"A traffic jam",
+"Kesesakan jalan"
+],
+[
+"The Causeway",
+"Tambak Johor"
+],
+[
+"The word 'and'",
+"Perkataan 'dan'"
+]
+],
+"a": 3,
+"xe": "Read again: '... in this sentence'!",
+"xm": "Baca semula: '... dalam ayat ini'!"
+},
+{
+"k": "mtt-169",
+"t": "MC",
+"d": "X",
+"en": "I'm paid by the driver, issued by a camera, and Malaysians wait for a discount before paying me. What am I?",
+"ms": "Aku datang selepas kamera berkelip, dan orang Malaysia tunggu diskaun baru nak bayar. Apakah aku?",
+"o": [
+[
+"Traffic summons",
+"Saman trafik"
+],
+[
+"Road tax",
+"Cukai jalan"
+],
+[
+"Toll",
+"Tol"
+],
+[
+"Petrol",
+"Petrol"
+]
+],
+"a": 0,
+"xe": "Discount campaigns always bring long queues.",
+"xm": "Bila ada diskaun saman, semua beratur!"
+},
+{
+"k": "mtt-170",
+"t": "TX",
+"d": "X",
+"en": "What word do Malaysians add at the end of a sentence that gives this game its name?",
+"ms": "Perkataan pendek apa yang kita tambah di hujung ayat dan ada dalam nama permainan ini?",
+"a": "Lah",
+"ae": [
+"la"
+],
+"am": [
+"Lah",
+"la"
+],
+"xe": "BrainLah, of course lah!",
+"xm": "BrainLah, mestilah!"
+},
+{
+"k": "mtt-171",
+"t": "TX",
+"d": "X",
+"en": "Teka-teki: everybody has me, you got me for free, yet others use me more than you. What am I? (Answer in Malay or English)",
+"ms": "Kau punya, tapi orang lain yang selalu guna. Apakah aku?",
+"a": "Name",
+"ae": [
+"your name",
+"my name"
+],
+"am": [
+"Nama",
+"nama kita",
+"nama saya",
+"nama sendiri"
+],
+"xe": "Others say your name more than you do.",
+"xm": "Orang lain lebih kerap menyebut nama kita."
+},
+{
+"k": "mtt-172",
+"t": "TX",
+"d": "X",
+"en": "Teka-teki: say my name and I'm broken. What am I? (Mum wants it when she naps)",
+"ms": "Sebut nama aku, terus aku hilang. Mak nak aku masa tidur petang. Apakah aku?",
+"a": "Silence",
+"ae": [
+"quiet",
+"quietness"
+],
+"am": [
+"Sunyi",
+"senyap",
+"diam",
+"kesunyian",
+"kesenyapan"
+],
+"xe": "Speak and the silence is gone.",
+"xm": "Sebut saja, terus tak senyap lagi."
+},
+{
+"k": "mtt-173",
+"t": "MC",
+"d": "X",
+"en": "Which sea animal 'lays thousands of eggs and nobody knows', in the Malay proverb?",
+"ms": "Haiwan apa yang bertelur beribu-ribu tapi tak heboh, menurut peribahasa?",
+"o": [
+[
+"Hen",
+"Ayam"
+],
+[
+"Turtle",
+"Penyu"
+],
+[
+"Frog",
+"Katak"
+],
+[
+"Duck",
+"Itik"
+]
+],
+"a": 1,
+"xe": "The hen lays one egg and tells the whole village; the turtle stays humble.",
+"xm": "Ayam bertelur sebiji riuh sekampung, penyu bertelur beribu-ribu diam saja."
+},
+{
+"k": "mtt-174",
+"t": "MC",
+"d": "X",
+"en": "Which mother scolds her child for walking sideways, while walking sideways herself?",
+"ms": "Ibu apa yang suruh anaknya berjalan lurus, sedangkan dia sendiri berjalan senget?",
+"o": [
+[
+"Frog",
+"Katak"
+],
+[
+"Snail",
+"Siput"
+],
+[
+"Snake",
+"Ular"
+],
+[
+"Crab",
+"Ketam"
+]
+],
+"a": 3,
+"xe": "'Seperti ketam mengajar anaknya berjalan betul.'",
+"xm": "'Seperti ketam mengajar anaknya berjalan betul.'"
+},
+{
+"k": "mtt-175",
+"t": "MC",
+"d": "X",
+"en": "The fuller I am, the lower I bow. Which plant am I?",
+"ms": "Makin berisi, makin aku tunduk. Tumbuhan apakah aku?",
+"o": [
+[
+"Bamboo",
+"Buluh"
+],
+[
+"Coconut tree",
+"Pokok kelapa"
+],
+[
+"Rice plant",
+"Padi"
+],
+[
+"Cogon grass",
+"Lalang"
+]
+],
+"a": 2,
+"xe": "'Ikut resmi padi': stay humble as you grow wiser.",
+"xm": "'Ikut resmi padi, makin berisi makin tunduk.'"
+},
+{
+"k": "mtt-176",
+"t": "MC",
+"d": "X",
+"en": "Hornbill (enggang) sits with hornbill. In the Malay proverb, which small bird sits with its own kind?",
+"ms": "Enggang sama enggang. Burung kecil apa pula yang duduk sesama sendiri dalam peribahasa itu?",
+"o": [
+[
+"Gagak (crow)",
+"Gagak"
+],
+[
+"Helang (eagle)",
+"Helang"
+],
+[
+"Merak (peacock)",
+"Merak"
+],
+[
+"Pipit (sparrow)",
+"Pipit"
+]
+],
+"a": 3,
+"xe": "'Enggang sama enggang, pipit sama pipit.'",
+"xm": "'Enggang sama enggang, pipit sama pipit.'"
+},
+{
+"k": "mtt-177",
+"t": "MC",
+"d": "X",
+"en": "Which Sarawak house has dozens of front doors but only one long verandah?",
+"ms": "Rumah apa yang ada berpuluh pintu tapi berkongsi satu ruai?",
+"o": [
+[
+"Lighthouse",
+"Rumah api"
+],
+[
+"Terrace house",
+"Rumah teres"
+],
+[
+"Longhouse",
+"Rumah panjang"
+],
+[
+"Bungalow",
+"Banglo"
+]
+],
+"a": 2,
+"xe": "Its size is counted in doors, one per family.",
+"xm": "Saiznya dikira ikut bilangan pintu, satu untuk setiap keluarga."
+},
+{
+"k": "mtt-178",
+"t": "MC",
+"d": "X",
+"en": "One of these Malay words reads the same backwards. Which one?",
+"ms": "Antara perkataan ini, yang manakah sama bila dibaca dari belakang?",
+"o": [
+[
+"Minum (drink)",
+"Minum"
+],
+[
+"Makan (eat)",
+"Makan"
+],
+[
+"Tidur (sleep)",
+"Tidur"
+],
+[
+"Malam (night)",
+"Malam"
+]
+],
+"a": 3,
+"xe": "'Makan' backwards is 'nakam', but 'malam' stays 'malam'.",
+"xm": "'Makan' terbalik jadi 'nakam', tapi 'malam' tetap 'malam'!"
+},
+{
+"k": "mtt-179",
+"t": "MC",
+"d": "X",
+"en": "Shuffle the letters of KASUT (shoe). Which Malay word can you make?",
+"ms": "Susun semula huruf 'KASUT'. Perkataan mana yang boleh dibentuk?",
+"o": [
+[
+"SIKAT (comb)",
+"SIKAT"
+],
+[
+"SUKAT (measure)",
+"SUKAT"
+],
+[
+"SUDUT (corner)",
+"SUDUT"
+],
+[
+"KUTIP (collect)",
+"KUTIP"
+]
+],
+"a": 1,
+"xe": "S-U-K-A-T uses exactly the same five letters.",
+"xm": "S-U-K-A-T guna lima huruf yang sama."
+},
+{
+"k": "mtt-180",
+"t": "MC",
+"d": "X",
+"en": "Take the first letter off SALAM (greeting). What is left?",
+"ms": "Buang huruf pertama 'SALAM'. Apa yang tinggal?",
+"o": [
+[
+"ALAM (nature)",
+"ALAM"
+],
+[
+"KALAM (pen)",
+"KALAM"
+],
+[
+"MALAM (night)",
+"MALAM"
+],
+[
+"DALAM (inside)",
+"DALAM"
+]
+],
+"a": 0,
+"xe": "S + ALAM.",
+"xm": "S + ALAM."
+},
+{
+"k": "mtt-181",
+"t": "MC",
+"d": "X",
+"en": "Which two letters sit exactly in the middle of the word SELANGOR?",
+"ms": "Dua huruf apa yang duduk betul-betul di tengah perkataan SELANGOR?",
+"o": [
+[
+"AN",
+"AN"
+],
+[
+"GO",
+"GO"
+],
+[
+"LA",
+"LA"
+],
+[
+"NG",
+"NG"
+]
+],
+"a": 0,
+"xe": "Eight letters: S-E-L-A-N-G-O-R. The middle two are A and N.",
+"xm": "Lapan huruf: S-E-L-A-N-G-O-R. Dua di tengah ialah A dan N."
+},
+{
+"k": "mtt-182",
+"t": "MC",
+"d": "X",
+"en": "Ali's father has five children: Isnin, Selasa, Rabu, Khamis and who?",
+"ms": "Bapa Ali ada lima anak: Isnin, Selasa, Rabu, Khamis dan siapa lagi?",
+"o": [
+[
+"Sabtu",
+"Sabtu"
+],
+[
+"Ahad",
+"Ahad"
+],
+[
+"Ali",
+"Ali"
+],
+[
+"Jumaat",
+"Jumaat"
+]
+],
+"a": 2,
+"xe": "He is Ali's father, so the fifth child is Ali!",
+"xm": "Dah kata bapa Ali, jadi anak kelima ialah Ali!"
+},
+{
+"k": "mtt-183",
+"t": "TX",
+"d": "X",
+"en": "Classic teka-teki: the child is already flying in the sky while the father glows on the ground. The child is smoke. Who is the father?",
+"ms": "Teka-teki klasik: anak sudah merantau ke langit, bapa masih menyala di bumi. Anaknya asap. Siapa bapanya?",
+"a": "Fire",
+"ae": [
+"flame",
+"flames",
+"campfire"
+],
+"am": [
+"Api",
+"unggun api"
+],
+"xe": "Smoke rises from the fire.",
+"xm": "Asap datang daripada api."
+},
+{
+"k": "mtt-184",
+"t": "MC",
+"d": "X",
+"en": "I'm so tiny you can see me across the sea, yet nobody notices the elephant right in front of them. What am I?",
+"ms": "Aku nampak di seberang laut, tapi gajah di depan mata orang tak nampak. Apakah aku?",
+"o": [
+[
+"Semut (ant)",
+"Semut"
+],
+[
+"Nyamuk (mosquito)",
+"Nyamuk"
+],
+[
+"Kutu (louse)",
+"Kutu"
+],
+[
+"Kuman (germ)",
+"Kuman"
+]
+],
+"a": 3,
+"xe": "A proverb about seeing others' small faults but not your own big ones.",
+"xm": "'Kuman di seberang laut nampak, gajah di depan mata tak nampak.'"
+},
+{
+"k": "mtt-185",
+"t": "MC",
+"d": "X",
+"en": "A cucumber and a durian bump into each other. Who gets hurt?",
+"ms": "Timun dan durian berlanggar. Siapa yang luka?",
+"o": [
+[
+"Both of them",
+"Kedua-duanya"
+],
+[
+"Always the durian",
+"Durian, setiap kali"
+],
+[
+"Always the cucumber",
+"Timun, setiap kali"
+],
+[
+"Whoever fell first",
+"Siapa yang jatuh dulu"
+]
+],
+"a": 2,
+"xe": "In the proverb the weak always lose, whichever one rolls.",
+"xm": "'Seperti mentimun dengan durian': yang lemah sentiasa kalah."
+},
+{
+"k": "mtt-186",
+"t": "MC",
+"d": "X",
+"en": "Which seafood hides behind a rock when someone is being suspiciously nice to you?",
+"ms": "Bila orang tiba-tiba baik sangat dengan kita, makanan laut apa yang ada di sebalik batu?",
+"o": [
+[
+"Prawn",
+"Udang"
+],
+[
+"Crab",
+"Ketam"
+],
+[
+"Mussel",
+"Kupang"
+],
+[
+"Squid",
+"Sotong"
+]
+],
+"a": 0,
+"xe": "'Ada udang di sebalik batu': there's a hidden motive.",
+"xm": "'Ada udang di sebalik batu': ada maksud tersembunyi."
+},
+{
+"k": "mtt-187",
+"t": "MC",
+"d": "X",
+"en": "The moon falls into your lap (bulan jatuh ke riba). How should you feel?",
+"ms": "Kalau 'bulan jatuh ke riba', apa perasaan kau?",
+"o": [
+[
+"Very hungry",
+"Sangat lapar"
+],
+[
+"Very scared",
+"Sangat takut"
+],
+[
+"Very lucky",
+"Sangat bertuah"
+],
+[
+"Very sleepy",
+"Sangat mengantuk"
+]
+],
+"a": 2,
+"xe": "It means unexpected great fortune.",
+"xm": "Maksudnya mendapat tuah yang besar."
+},
+{
+"k": "mtt-188",
+"t": "MC",
+"d": "X",
+"en": "Which falling fruit is a cause for celebration, not a trip to hospital?",
+"ms": "Buah apa yang kalau 'runtuh', semua orang gembira?",
+"o": [
+[
+"Cempedak",
+"Cempedak"
+],
+[
+"Durian",
+"Durian"
+],
+[
+"Jackfruit",
+"Nangka"
+],
+[
+"Coconut",
+"Kelapa"
+]
+],
+"a": 1,
+"xe": "'Durian runtuh' means a sudden windfall.",
+"xm": "'Durian runtuh' bermaksud rezeki yang tak disangka."
+},
+{
+"k": "mtt-189",
+"t": "MC",
+"d": "X",
+"en": "He has eaten more salt than you. What does he have plenty of?",
+"ms": "Dia 'lebih dulu makan garam'. Apa yang dia ada lebih daripada kita?",
+"o": [
+[
+"Experience",
+"Pengalaman"
+],
+[
+"Vegetables",
+"Sayur"
+],
+[
+"Money",
+"Duit"
+],
+[
+"Thirst",
+"Dahaga"
+]
+],
+"a": 0,
+"xe": "'Lebih dulu makan garam' means more experienced.",
+"xm": "'Lebih dulu makan garam' bermaksud lebih berpengalaman."
+},
+{
+"k": "mtt-190",
+"t": "MC",
+"d": "X",
+"en": "Your teacher says your handwriting is like 'cakar ayam'. What animal wrote it?",
+"ms": "Cikgu kata tulisan kau macam cakar haiwan. Haiwan apa?",
+"o": [
+[
+"Tiger",
+"Harimau"
+],
+[
+"Crow",
+"Gagak"
+],
+[
+"Cat",
+"Kucing"
+],
+[
+"Chicken",
+"Ayam"
+]
+],
+"a": 3,
+"xe": "'Cakar ayam' (chicken scratch) is very messy writing.",
+"xm": "'Tulisan cakar ayam' bermaksud tulisan yang sangat buruk."
+},
+{
+"k": "mtt-191",
+"t": "MC",
+"d": "X",
+"en": "Which bird does your mouth become when you can't stop talking?",
+"ms": "Orang yang tak berhenti bercakap ada mulut macam burung apa?",
+"o": [
+[
+"Helang (eagle)",
+"Helang"
+],
+[
+"Pipit (sparrow)",
+"Pipit"
+],
+[
+"Murai (magpie-robin)",
+"Murai"
+],
+[
+"Puyuh (quail)",
+"Puyuh"
+]
+],
+"a": 2,
+"xe": "'Mulut murai' describes a chatterbox.",
+"xm": "'Mulut murai' ialah orang yang banyak cakap."
+},
+{
+"k": "mtt-192",
+"t": "MC",
+"d": "X",
+"en": "Someone has a 'wall face' (muka tembok). What can't they feel?",
+"ms": "Orang yang 'muka tembok' tak rasa apa?",
+"o": [
+[
+"Hunger",
+"Lapar"
+],
+[
+"Shame",
+"Malu"
+],
+[
+"Rain",
+"Hujan"
+],
+[
+"Heat",
+"Panas"
+]
+],
+"a": 1,
+"xe": "'Muka tembok' means thick-skinned.",
+"xm": "'Muka tembok' bermaksud tidak tahu malu."
+},
+{
+"k": "mtt-193",
+"t": "MC",
+"d": "X",
+"en": "Which creature should you never be told your brain resembles?",
+"ms": "Kalau orang kata otak kau macam haiwan ini, maksudnya kau lembap berfikir. Haiwan apa?",
+"o": [
+[
+"Dolphin",
+"Lumba-lumba"
+],
+[
+"Monkey",
+"Monyet"
+],
+[
+"Prawn",
+"Udang"
+],
+[
+"Mouse-deer",
+"Kancil"
+]
+],
+"a": 2,
+"xe": "'Otak udang' (prawn brain) means dim-witted.",
+"xm": "'Otak udang' bermaksud bodoh atau lambat berfikir."
+},
+{
+"k": "mtt-194",
+"t": "MC",
+"d": "X",
+"en": "My egg sits on the tip of a horn. What is my situation?",
+"ms": "'Bagai telur di hujung tanduk.' Macam mana keadaannya?",
+"o": [
+[
+"Very comfortable",
+"Sangat selesa"
+],
+[
+"Very funny",
+"Sangat lucu"
+],
+[
+"Very dangerous",
+"Sangat berbahaya"
+],
+[
+"Very expensive",
+"Sangat mahal"
+]
+],
+"a": 2,
+"xe": "One wobble and it's over!",
+"xm": "Silap sikit, pecah!"
+},
+{
+"k": "mtt-195",
+"t": "MC",
+"d": "X",
+"en": "Which Malay animal name hides the word 'CING' and says 'meow'?",
+"ms": "Nama haiwan apa yang menyembunyikan perkataan 'CING'?",
+"o": [
+[
+"MUSANG (civet)",
+"MUSANG"
+],
+[
+"KUCING (cat)",
+"KUCING"
+],
+[
+"KAMBING (goat)",
+"KAMBING"
+],
+[
+"ANJING (dog)",
+"ANJING"
+]
+],
+"a": 1,
+"xe": "Ku-CING. Goat ends in 'bing' and dog in 'jing'.",
+"xm": "Ku-CING. Kambing hujungnya 'bing', anjing hujungnya 'jing'."
+},
+{
+"k": "mtt-196",
+"t": "MC",
+"d": "X",
+"en": "If BAPA is father and you swap the two consonants, what word do you get?",
+"ms": "Kalau huruf B dan P dalam 'BAPA' ditukar tempat, jadi perkataan apa?",
+"o": [
+[
+"APAB",
+"APAB"
+],
+[
+"PAPA (poor)",
+"PAPA"
+],
+[
+"BABA",
+"BABA"
+],
+[
+"PABA, which means nothing",
+"PABA, tiada makna"
+]
+],
+"a": 3,
+"xe": "Swap B and P: P-A-B-A. It's not a word at all!",
+"xm": "Tukar B dan P: P-A-B-A. Tak ada makna langsung!"
+},
+{
+"k": "mtt-197",
+"t": "MC",
+"d": "X",
+"en": "What does 'tidur-tidur ayam' (chicken sleep) describe?",
+"ms": "Orang yang 'tidur-tidur ayam' sebenarnya macam mana?",
+"o": [
+[
+"Sleeping all day",
+"Tidur sepanjang hari"
+],
+[
+"Half asleep",
+"Tidur tak lena"
+],
+[
+"Sleeping with chickens",
+"Tidur dengan ayam"
+],
+[
+"Sleeping standing up",
+"Tidur berdiri"
+]
+],
+"a": 1,
+"xe": "A light doze, waking at every sound.",
+"xm": "Tidur yang tidak nyenyak, mudah terjaga."
+},
+{
+"k": "mtt-198",
+"t": "MC",
+"d": "X",
+"en": "Two mak cik share one secret. How many people know it by evening?",
+"ms": "Dua mak cik bawang kongsi satu rahsia. Petang nanti berapa orang yang tahu?",
+"o": [
+[
+"Three",
+"Tiga orang"
+],
+[
+"The whole village",
+"Satu kampung"
+],
+[
+"Nobody",
+"Tiada siapa"
+],
+[
+"Two",
+"Dua orang"
+]
+],
+"a": 1,
+"xe": "News at bawang speed is faster than 5G.",
+"xm": "Berita bawang lebih laju daripada 5G!"
+},
+{
+"k": "mtt-199",
+"t": "MC",
+"d": "X",
+"en": "Which 'onion' (bawang) activity needs no kitchen, just neighbours and time?",
+"ms": "Aktiviti 'membawang' memerlukan apa?",
+"o": [
+[
+"A knife",
+"Pisau"
+],
+[
+"Gossip",
+"Gosip"
+],
+[
+"Cooking oil",
+"Minyak masak"
+],
+[
+"Onions",
+"Bawang"
+]
+],
+"a": 1,
+"xe": "'Membawang' is slang for gossiping.",
+"xm": "'Membawang' ialah slanga untuk bergosip."
+},
+{
+"k": "mtt-200",
+"t": "MC",
+"d": "X",
+"en": "Change the D in PADI (rice plant) to a G. Which Malay word do you get?",
+"ms": "Buang huruf D dalam 'PADI' dan ganti dengan G. Apa jadi?",
+"o": [
+[
+"PATI",
+"PATI"
+],
+[
+"PARI (stingray)",
+"PARI"
+],
+[
+"PAGI (morning)",
+"PAGI"
+],
+[
+"PASI",
+"PASI"
+]
+],
+"a": 2,
+"xe": "P-A-D-I becomes P-A-G-I.",
+"xm": "P-A-D-I jadi P-A-G-I, selamat pagi!"
+}
+]
+}

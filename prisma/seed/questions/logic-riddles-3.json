@@ -1,0 +1,1126 @@
+{
+"category": "logic-riddles",
+"status": "A",
+"questions": [
+{
+"k": "lr-r001",
+"t": "MC",
+"d": "E",
+"en": "I have a thumb and four fingers, but I'm not alive. What am I?",
+"ms": "Aku ada ibu jari dan empat jari, tapi tak hidup. Apakah aku?",
+"o": [
+[
+"Hand",
+"Tangan"
+],
+[
+"Sock",
+"Stoking"
+],
+[
+"Ring",
+"Cincin"
+],
+[
+"Glove",
+"Sarung tangan"
+]
+],
+"a": 3,
+"xe": "It's empty until you wear it.",
+"xm": "Ia kosong sehingga dipakai."
+},
+{
+"k": "lr-r002",
+"t": "MC",
+"d": "E",
+"en": "I have a spine but no bones, and leaves but I'm not a tree. What am I?",
+"ms": "Aku penuh dengan helaian tapi bukan pokok, dan berisi cerita. Apakah aku?",
+"o": [
+[
+"Snake",
+"Ular"
+],
+[
+"Umbrella",
+"Payung"
+],
+[
+"Salad",
+"Salad"
+],
+[
+"Book",
+"Buku"
+]
+],
+"a": 3,
+"xe": "A book has a spine and leaves.",
+"xm": "Buku ada banyak helaian."
+},
+{
+"k": "lr-r003",
+"t": "MC",
+"d": "E",
+"en": "What gets sharper the more you use it?",
+"ms": "Apa yang makin digunakan makin tajam?",
+"o": [
+[
+"Scissors",
+"Gunting"
+],
+[
+"A pencil",
+"Pensel"
+],
+[
+"A knife",
+"Pisau"
+],
+[
+"Your brain",
+"Otak"
+]
+],
+"a": 3,
+"xe": "Which is why you play BrainLah!",
+"xm": "Sebab tu kena main BrainLah!"
+},
+{
+"k": "lr-r004",
+"t": "MC",
+"d": "E",
+"en": "What starts with 'P', ends with 'E' and has thousands of letters? (English riddle)",
+"ms": "Dalam bahasa Inggeris, apa yang bermula dengan 'P', berakhir dengan 'E' dan ada beribu surat?",
+"o": [
+[
+"Plate",
+"Plate"
+],
+[
+"Purse",
+"Purse"
+],
+[
+"Post office",
+"Post office"
+],
+[
+"Pineapple",
+"Pineapple"
+]
+],
+"a": 2,
+"xe": "Letters as in mail!",
+"xm": "'Letters' juga bermaksud surat!"
+},
+{
+"k": "lr-r005",
+"t": "MC",
+"d": "E",
+"en": "What can you see once in a minute, twice in a moment, but never in a thousand years?",
+"ms": "Dalam bahasa Inggeris: sekali dalam 'minute', dua kali dalam 'moment', tiada dalam 'thousand years'. Apakah aku?",
+"o": [
+[
+"A star",
+"Bintang"
+],
+[
+"The letter T",
+"Huruf T"
+],
+[
+"A second",
+"Saat"
+],
+[
+"The letter M",
+"Huruf M"
+]
+],
+"a": 3,
+"xe": "M-inute, M-o-M-ent.",
+"xm": "M-inute, M-o-M-ent."
+},
+{
+"k": "lr-r006",
+"t": "MC",
+"d": "E",
+"en": "What building has the most stories?",
+"ms": "Bangunan apa yang ada paling banyak 'cerita'?",
+"o": [
+[
+"Skyscraper",
+"Pencakar langit"
+],
+[
+"Hospital",
+"Hospital"
+],
+[
+"Airport",
+"Lapangan terbang"
+],
+[
+"Library",
+"Perpustakaan"
+]
+],
+"a": 3,
+"xe": "Every book is a story!",
+"xm": "Setiap buku ada ceritanya!"
+},
+{
+"k": "lr-r007",
+"t": "MC",
+"d": "E",
+"en": "What do you buy to eat but never eat?",
+"ms": "Apa yang dibeli untuk makan, tapi tak pernah dimakan?",
+"o": [
+[
+"Bread",
+"Roti"
+],
+[
+"Fruit",
+"Buah"
+],
+[
+"Rice",
+"Nasi"
+],
+[
+"A plate",
+"Pinggan"
+]
+],
+"a": 3,
+"xe": "You eat from it, not on it... hopefully!",
+"xm": "Kita makan guna pinggan, bukan makan pinggan!"
+},
+{
+"k": "lr-r008",
+"t": "MC",
+"d": "E",
+"en": "Where does today come before yesterday?",
+"ms": "Di mana 'hari ini' datang sebelum 'semalam'?",
+"o": [
+[
+"In a dictionary",
+"Dalam kamus"
+],
+[
+"In a calendar",
+"Dalam kalendar"
+],
+[
+"At the North Pole",
+"Di Kutub Utara"
+],
+[
+"In a dream",
+"Dalam mimpi"
+]
+],
+"a": 0,
+"xe": "T comes before Y, and H comes before S.",
+"xm": "H datang sebelum S dalam kamus."
+},
+{
+"k": "lr-r009",
+"t": "MC",
+"d": "E",
+"en": "What has words but never speaks, and pages but isn't a website?",
+"ms": "Apa yang penuh dengan perkataan tapi tak pernah bercakap?",
+"o": [
+[
+"A parrot",
+"Burung kakak tua"
+],
+[
+"A radio",
+"Radio"
+],
+[
+"A book",
+"Buku"
+],
+[
+"A teacher",
+"Cikgu"
+]
+],
+"a": 2,
+"xe": "Books speak silently.",
+"xm": "Buku bercakap secara senyap."
+},
+{
+"k": "lr-r010",
+"t": "MC",
+"d": "E",
+"en": "What invention lets you look right through a wall?",
+"ms": "Ciptaan apa yang membolehkan kita nampak menembusi dinding?",
+"o": [
+[
+"Window",
+"Tingkap"
+],
+[
+"Door handle",
+"Tombol pintu"
+],
+[
+"Mirror",
+"Cermin muka"
+],
+[
+"X-ray",
+"X-ray"
+]
+],
+"a": 0,
+"xe": "Simple but genius.",
+"xm": "Ringkas tapi bijak."
+},
+{
+"k": "lr-r011",
+"t": "MC",
+"d": "N",
+"en": "I'm light as a feather, but the strongest person can't hold me for ten minutes. What am I?",
+"ms": "Aku ringan macam bulu, tapi orang paling kuat pun tak boleh tahan aku sepuluh minit. Apakah aku?",
+"o": [
+[
+"Paper",
+"Kertas"
+],
+[
+"Bubble",
+"Buih"
+],
+[
+"Balloon",
+"Belon"
+],
+[
+"Breath",
+"Nafas"
+]
+],
+"a": 3,
+"xe": "Try holding it... actually, don't.",
+"xm": "Cuba tahan nafas... eh, jangan."
+},
+{
+"k": "lr-r012",
+"t": "MC",
+"d": "N",
+"en": "The person who makes me sells me. The person who buys me never uses me. The person who uses me never knows. What am I?",
+"ms": "Yang buat menjual, yang beli tak guna, yang guna tak tahu. Apakah aku?",
+"o": [
+[
+"Coffin",
+"Keranda"
+],
+[
+"Medicine",
+"Ubat"
+],
+[
+"Gift",
+"Hadiah"
+],
+[
+"Bed",
+"Katil"
+]
+],
+"a": 0,
+"xe": "A dark old favourite.",
+"xm": "Teka-teki lama yang agak seram."
+},
+{
+"k": "lr-r013",
+"t": "MC",
+"d": "N",
+"en": "What room has no doors or windows, and grows after rain? (English riddle)",
+"ms": "'Room' apa yang tiada pintu dan tingkap, tapi tumbuh selepas hujan? (Teka-teki Inggeris)",
+"o": [
+[
+"Showroom",
+"Showroom (bilik pameran)"
+],
+[
+"Mushroom",
+"Mushroom (cendawan)"
+],
+[
+"Classroom",
+"Classroom (bilik darjah)"
+],
+[
+"Bathroom",
+"Bathroom (bilik air)"
+]
+],
+"a": 1,
+"xe": "Mush-room!",
+"xm": "Mush-room!"
+},
+{
+"k": "lr-r014",
+"t": "MC",
+"d": "N",
+"en": "What kind of band never plays music?",
+"ms": "'Band' apa yang tak pernah main muzik? (Teka-teki Inggeris)",
+"o": [
+[
+"Rock band",
+"Rock band"
+],
+[
+"Rubber band",
+"Rubber band (gelang getah)"
+],
+[
+"Jazz band",
+"Jazz band"
+],
+[
+"Brass band",
+"Brass band (pancaragam)"
+]
+],
+"a": 1,
+"xe": "It only stretches.",
+"xm": "Gelang getah hanya boleh diregang."
+},
+{
+"k": "lr-r015",
+"t": "MC",
+"d": "N",
+"en": "Which word in the dictionary is always spelled incorrectly?",
+"ms": "Perkataan Inggeris apa yang sentiasa dieja 'incorrectly' dalam kamus?",
+"o": [
+[
+"Spelled",
+"Spelled"
+],
+[
+"Always",
+"Always"
+],
+[
+"Incorrectly",
+"Incorrectly"
+],
+[
+"Dictionary",
+"Dictionary"
+]
+],
+"a": 2,
+"xe": "The word 'incorrectly' is spelled 'incorrectly'!",
+"xm": "Perkataan 'incorrectly' memang dieja 'incorrectly'!"
+},
+{
+"k": "lr-r016",
+"t": "MC",
+"d": "N",
+"en": "I shave every day but my beard stays the same. Who am I?",
+"ms": "Aku bercukur berkali-kali setiap hari tapi janggut aku tetap ada. Siapakah aku?",
+"o": [
+[
+"Barber",
+"Tukang gunting rambut"
+],
+[
+"King",
+"Raja"
+],
+[
+"Baby",
+"Bayi"
+],
+[
+"Goat",
+"Kambing"
+]
+],
+"a": 0,
+"xe": "He shaves other people!",
+"xm": "Dia mencukur orang lain!"
+},
+{
+"k": "lr-r017",
+"t": "MC",
+"d": "N",
+"en": "What can run but can't walk, and drips when it's tired of being shut?",
+"ms": "Apa yang boleh mengalir tapi tak boleh berjalan, dan menitis bila tak ditutup rapat?",
+"o": [
+[
+"Train",
+"Kereta api"
+],
+[
+"Horse",
+"Kuda"
+],
+[
+"Tap",
+"Paip"
+],
+[
+"Dog",
+"Anjing"
+]
+],
+"a": 2,
+"xe": "Close it properly to save water.",
+"xm": "Tutup rapat-rapat, jimatkan air."
+},
+{
+"k": "lr-r018",
+"t": "MC",
+"d": "N",
+"en": "What goes up when the rain comes down?",
+"ms": "Apa yang naik bila hujan turun?",
+"o": [
+[
+"Kite",
+"Layang-layang"
+],
+[
+"Bird",
+"Burung"
+],
+[
+"Sun",
+"Matahari"
+],
+[
+"Umbrella",
+"Payung"
+]
+],
+"a": 3,
+"xe": "Open it before you're soaked.",
+"xm": "Buka cepat sebelum basah!"
+},
+{
+"k": "lr-r019",
+"t": "MC",
+"d": "N",
+"en": "The more of me there is, the less you see. What am I?",
+"ms": "Makin banyak aku, makin kurang kau nampak. Apakah aku?",
+"o": [
+[
+"Darkness",
+"Kegelapan"
+],
+[
+"Light",
+"Cahaya"
+],
+[
+"Water",
+"Air"
+],
+[
+"Glasses",
+"Cermin mata"
+]
+],
+"a": 0,
+"xe": "Switch on the light!",
+"xm": "Buka lampu!"
+},
+{
+"k": "lr-r020",
+"t": "MC",
+"d": "N",
+"en": "What can you break without ever touching it?",
+"ms": "Apa yang boleh dimungkiri dan 'pecah' tanpa disentuh?",
+"o": [
+[
+"A promise",
+"Janji"
+],
+[
+"A chair",
+"Kerusi"
+],
+[
+"An egg",
+"Telur"
+],
+[
+"A glass",
+"Gelas"
+]
+],
+"a": 0,
+"xe": "So keep yours!",
+"xm": "Jadi, tunaikanlah janji!"
+},
+{
+"k": "lr-r021",
+"t": "MC",
+"d": "H",
+"en": "A man was outside in heavy rain with no umbrella or hat, yet not one hair got wet. How?",
+"ms": "Seorang lelaki berjalan dalam hujan lebat tanpa payung atau topi, tapi sehelai rambut pun tak basah. Kenapa?",
+"o": [
+[
+"It was a dream",
+"Itu hanya mimpi"
+],
+[
+"He is bald",
+"Dia botak"
+],
+[
+"He ran fast",
+"Dia lari laju"
+],
+[
+"He is a ghost",
+"Dia hantu"
+]
+],
+"a": 1,
+"xe": "No hair, no wet hair!",
+"xm": "Tiada rambut, tiadalah rambut yang basah!"
+},
+{
+"k": "lr-r022",
+"t": "MC",
+"d": "H",
+"en": "A man jumps from a 20-storey building and isn't hurt. How?",
+"ms": "Seorang lelaki terjun dari bangunan 20 tingkat tapi tak cedera. Macam mana?",
+"o": [
+[
+"He landed on a cat",
+"Dia jatuh atas kucing"
+],
+[
+"He jumped from the ground floor",
+"Dia terjun dari tingkat bawah"
+],
+[
+"He wore thick shoes",
+"Dia pakai kasut tebal"
+],
+[
+"He can fly",
+"Dia boleh terbang"
+]
+],
+"a": 1,
+"xe": "Nobody said which floor!",
+"xm": "Tiada siapa kata tingkat berapa!"
+},
+{
+"k": "lr-r023",
+"t": "MC",
+"d": "H",
+"en": "A girl reads at night in a room with no light at all, and no phone or candle. How?",
+"ms": "Seorang budak membaca pada waktu malam dalam bilik tanpa lampu, telefon atau lilin. Macam mana?",
+"o": [
+[
+"She is dreaming",
+"Dia bermimpi"
+],
+[
+"She reads Braille",
+"Dia membaca Braille"
+],
+[
+"She has cat eyes",
+"Dia ada mata kucing"
+],
+[
+"She memorised it",
+"Dia dah hafal"
+]
+],
+"a": 1,
+"xe": "Braille is read by touch.",
+"xm": "Braille dibaca dengan sentuhan."
+},
+{
+"k": "lr-r024",
+"t": "MC",
+"d": "H",
+"en": "What can go through glass without breaking it?",
+"ms": "Apa yang boleh menembusi kaca tanpa memecahkannya?",
+"o": [
+[
+"A stone",
+"Batu"
+],
+[
+"A ball",
+"Bola"
+],
+[
+"A bird",
+"Burung"
+],
+[
+"Light",
+"Cahaya"
+]
+],
+"a": 3,
+"xe": "That's why windows work.",
+"xm": "Sebab itulah tingkap berguna."
+},
+{
+"k": "lr-r025",
+"t": "MC",
+"d": "H",
+"en": "What five-letter word do all smart people pronounce 'wrong'?",
+"ms": "Perkataan Inggeris lima huruf apa yang semua orang sebut 'wrong'?",
+"o": [
+[
+"WRONG",
+"WRONG"
+],
+[
+"WORDS",
+"WORDS"
+],
+[
+"SMART",
+"SMART"
+],
+[
+"RIGHT",
+"RIGHT"
+]
+],
+"a": 0,
+"xe": "It's pronounced 'wrong', of course.",
+"xm": "Memang disebut 'wrong'!"
+},
+{
+"k": "lr-r026",
+"t": "MC",
+"d": "H",
+"en": "How can you drop a raw egg on a concrete floor without cracking it?",
+"ms": "Macam mana nak jatuhkan telur mentah atas lantai konkrit tanpa meretakkannya?",
+"o": [
+[
+"Drop it slowly",
+"Jatuhkan perlahan"
+],
+[
+"Freeze it",
+"Bekukan telur"
+],
+[
+"Any way, concrete won't crack",
+"Apa cara pun, konkrit takkan retak"
+],
+[
+"Paint it first",
+"Cat dulu"
+]
+],
+"a": 2,
+"xe": "'It' could be the floor!",
+"xm": "'Nya' tu boleh jadi lantai!"
+},
+{
+"k": "lr-r027",
+"t": "MC",
+"d": "H",
+"en": "What question can you never truthfully answer 'yes' to?",
+"ms": "Soalan apa yang tak boleh dijawab 'ya' dengan jujur?",
+"o": [
+[
+"'Are you happy?'",
+"'Awak gembira?'"
+],
+[
+"'Are you asleep?'",
+"'Awak dah tidur?'"
+],
+[
+"'Are you hungry?'",
+"'Awak lapar?'"
+],
+[
+"'Are you human?'",
+"'Awak manusia?'"
+]
+],
+"a": 1,
+"xe": "If you answer, you're awake!",
+"xm": "Kalau boleh jawab, maknanya belum tidur!"
+},
+{
+"k": "lr-r028",
+"t": "MC",
+"d": "H",
+"en": "How many times can you subtract 10 from 100?",
+"ms": "Berapa kali kau boleh tolak 10 daripada 100?",
+"o": [
+[
+"Nine times",
+"Sembilan kali"
+],
+[
+"Once, then it's 90",
+"Sekali, lepas tu dah jadi 90"
+],
+[
+"Ten times",
+"Sepuluh kali"
+],
+[
+"Never",
+"Tak boleh langsung"
+]
+],
+"a": 1,
+"xe": "After the first time you subtract from 90.",
+"xm": "Kali kedua kau tolak daripada 90."
+},
+{
+"k": "lr-r029",
+"t": "MC",
+"d": "H",
+"en": "A red house is made of red bricks, a blue house of blue bricks. What is a greenhouse made of?",
+"ms": "'Red house' dibina dengan bata merah, 'blue house' bata biru. 'Greenhouse' pula dibina dengan apa?",
+"o": [
+[
+"Leaves",
+"Daun"
+],
+[
+"Glass",
+"Kaca"
+],
+[
+"Wood",
+"Kayu"
+],
+[
+"Green bricks",
+"Bata hijau"
+]
+],
+"a": 1,
+"xe": "A greenhouse is for plants!",
+"xm": "'Greenhouse' ialah rumah tanaman!"
+},
+{
+"k": "lr-r030",
+"t": "MC",
+"d": "H",
+"en": "You see a boat full of people, yet there isn't a single person on board. How?",
+"ms": "Sebuah bot penuh dengan orang, tapi tiada seorang pun yang bujang. Macam mana?",
+"o": [
+[
+"They are ghosts",
+"Semuanya hantu"
+],
+[
+"They are asleep",
+"Semuanya tidur"
+],
+[
+"They are statues",
+"Semuanya patung"
+],
+[
+"They are all married",
+"Semuanya dah berkahwin"
+]
+],
+"a": 3,
+"xe": "Not a 'single' person!",
+"xm": "Memang tiada yang bujang!"
+},
+{
+"k": "lr-r031",
+"t": "MC",
+"d": "X",
+"en": "Two people are born at the same moment, but don't share a birthday. How?",
+"ms": "Dua orang lahir pada saat yang sama, tapi tarikh lahir mereka berbeza. Macam mana?",
+"o": [
+[
+"One lied",
+"Seorang menipu"
+],
+[
+"They were born in different time zones",
+"Lahir di zon waktu berlainan"
+],
+[
+"One is older",
+"Seorang lebih tua"
+],
+[
+"They are twins",
+"Mereka kembar"
+]
+],
+"a": 1,
+"xe": "It can already be tomorrow elsewhere.",
+"xm": "Di tempat lain mungkin dah esok!"
+},
+{
+"k": "lr-r032",
+"t": "MC",
+"d": "X",
+"en": "Forward I am heavy; backwards I am not. What am I? (English riddle)",
+"ms": "Dalam bahasa Inggeris: dari depan aku berat, dari belakang aku 'not'. Apakah aku?",
+"o": [
+[
+"ROCK",
+"ROCK"
+],
+[
+"TON",
+"TON"
+],
+[
+"LEAD",
+"LEAD"
+],
+[
+"IRON",
+"IRON"
+]
+],
+"a": 1,
+"xe": "TON reversed is NOT.",
+"xm": "TON terbalik jadi NOT."
+},
+{
+"k": "lr-r033",
+"t": "MC",
+"d": "X",
+"en": "What 8-letter English word still leaves a word each time you remove a letter?",
+"ms": "Perkataan Inggeris 8 huruf mana yang masih jadi perkataan setiap kali satu huruf dibuang?",
+"o": [
+[
+"ELEPHANT",
+"ELEPHANT"
+],
+[
+"MOUNTAIN",
+"MOUNTAIN"
+],
+[
+"STARTING",
+"STARTING"
+],
+[
+"COMPUTER",
+"COMPUTER"
+]
+],
+"a": 2,
+"xe": "Starting, staring, string, sting, sing, sin, in, I.",
+"xm": "Starting, staring, string, sting, sing, sin, in, I."
+},
+{
+"k": "lr-r034",
+"t": "MC",
+"d": "X",
+"en": "A long viral riddle starts 'I turn polar bears white' and ends 'Can you guess the riddle?' What is the famous trick answer?",
+"ms": "Teka-teki viral yang panjang bermula 'Aku buat beruang kutub jadi putih' dan berakhir 'Bolehkah kau teka?' Apakah jawapan helahnya?",
+"o": [
+[
+"'Time'",
+"'Masa'"
+],
+[
+"'No'",
+"'Tidak'"
+],
+[
+"'Pressure'",
+"'Tekanan'"
+],
+[
+"'Snow'",
+"'Salji'"
+]
+],
+"a": 1,
+"xe": "It ends 'Can you guess the riddle?' So the honest answer is no!",
+"xm": "Soalan akhirnya 'boleh teka tak?', jadi jawab saja 'tidak'!"
+},
+{
+"k": "lr-r035",
+"t": "MC",
+"d": "X",
+"en": "You're in a room with two doors: one leads to fire, one to a lion that hasn't eaten for a year. Which is safer?",
+"ms": "Dua pintu: satu ada api besar, satu ada singa yang tak makan setahun. Mana lebih selamat?",
+"o": [
+[
+"The fire door",
+"Pintu api"
+],
+[
+"The lion's door",
+"Pintu singa"
+],
+[
+"Neither",
+"Dua-dua bahaya"
+],
+[
+"Both",
+"Dua-dua selamat"
+]
+],
+"a": 1,
+"xe": "The lion starved long ago.",
+"xm": "Singa tu dah lama mati kelaparan."
+},
+{
+"k": "lr-r036",
+"t": "MC",
+"d": "X",
+"en": "A man lives on the 10th floor. He takes the lift down, but going up he stops at the 7th, except on rainy days. Why?",
+"ms": "Seorang lelaki tinggal di tingkat 10. Naik lif, dia berhenti di tingkat 7, kecuali hari hujan. Kenapa?",
+"o": [
+[
+"He likes exercise",
+"Dia suka bersenam"
+],
+[
+"He's short; his umbrella reaches '10'",
+"Dia pendek; payung boleh capai butang 10"
+],
+[
+"The lift is broken",
+"Lif rosak"
+],
+[
+"He visits a friend",
+"Dia melawat kawan"
+]
+],
+"a": 1,
+"xe": "Without the umbrella he can only reach button 7.",
+"xm": "Tanpa payung, tangannya hanya sampai butang 7."
+},
+{
+"k": "lr-r037",
+"t": "MC",
+"d": "X",
+"en": "What gets broken as soon as you name it?",
+"ms": "Apa yang pecah sebaik saja kau sebut namanya?",
+"o": [
+[
+"A promise",
+"Janji"
+],
+[
+"Glass",
+"Kaca"
+],
+[
+"An egg",
+"Telur"
+],
+[
+"Silence",
+"Kesunyian"
+]
+],
+"a": 3,
+"xe": "Shhh!",
+"xm": "Syyy!"
+},
+{
+"k": "lr-r038",
+"t": "MC",
+"d": "X",
+"en": "What English word has three double letters in a row?",
+"ms": "Perkataan Inggeris mana yang ada tiga huruf berganda berturut-turut?",
+"o": [
+[
+"BALLOON",
+"BALLOON"
+],
+[
+"MISSISSIPPI",
+"MISSISSIPPI"
+],
+[
+"BOOKKEEPER",
+"BOOKKEEPER"
+],
+[
+"COFFEE",
+"COFFEE"
+]
+],
+"a": 2,
+"xe": "OO, KK, EE.",
+"xm": "OO, KK, EE."
+},
+{
+"k": "lr-r039",
+"t": "MC",
+"d": "X",
+"en": "I am an odd number. Take away one letter and I become even. Which number am I? (English riddle)",
+"ms": "Aku nombor ganjil dalam bahasa Inggeris. Buang satu huruf, aku jadi 'even' (genap). Nombor apakah aku?",
+"o": [
+[
+"NINE",
+"NINE"
+],
+[
+"FIVE",
+"FIVE"
+],
+[
+"ELEVEN",
+"ELEVEN"
+],
+[
+"SEVEN",
+"SEVEN"
+]
+],
+"a": 3,
+"xe": "S-EVEN!",
+"xm": "S-EVEN!"
+},
+{
+"k": "lr-r040",
+"t": "MC",
+"d": "X",
+"en": "A cowboy rides into town on Friday, stays three days, and leaves on Friday. How?",
+"ms": "Seorang koboi tiba pada hari Jumaat, tinggal tiga hari, dan pulang dengan 'Friday' juga. Macam mana?",
+"o": [
+[
+"He time-travels",
+"Dia merentas masa"
+],
+[
+"His horse is called Friday",
+"Kudanya bernama Friday"
+],
+[
+"He forgot the day",
+"Dia lupa hari"
+],
+[
+"The calendar is wrong",
+"Kalendar salah"
+]
+],
+"a": 1,
+"xe": "Friday is the horse!",
+"xm": "Friday tu nama kuda!"
+}
+]
+}
