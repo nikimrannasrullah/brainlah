@@ -3310,8 +3310,8 @@
 "k": "mtt-119",
 "t": "MC",
 "d": "H",
-"en": "The lion king calls a meeting. All animals come except one. Which one is missing?",
-"ms": "Raja singa buat mesyuarat. Semua haiwan datang kecuali satu. Siapa?",
+"en": "You've just put a giraffe in the fridge. The lion king calls a meeting, and all animals come except one. Which?",
+"ms": "Kau baru masukkan zirafah dalam peti sejuk. Raja singa buat mesyuarat, semua haiwan datang kecuali satu. Siapa?",
 "o": [
 [
 "The tortoise",
@@ -3331,8 +3331,8 @@
 ]
 ],
 "a": 2,
-"xe": "It's still in the fridge from the famous riddle series!",
-"xm": "Ia masih dalam peti sejuk daripada teka-teki tadi!"
+"xe": "It's still stuck in the fridge!",
+"xm": "Ia masih terperangkap dalam peti sejuk!"
 },
 {
 "k": "mtt-120",
